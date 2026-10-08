@@ -1,0 +1,128 @@
+[
+  {
+    "id": "002",
+    "title": "Ivysaur",
+    "number": "002",
+    "front": "assets/Ivysaur_card_KFC_1998.png",
+    "back": "assets/KFC_Card_1998_back.png",
+    "note": "One of seven KFC mini-card designs. The reverse is a shared reference scan, not the reverse of this exact photographed specimen.",
+    "tags": [
+      "Mini card"
+    ],
+    "sources": [
+      {
+        "title": "Bulbagarden Archives",
+        "url": "https://archives.bulbagarden.net/wiki/Category:Fast_food_restaurant_toys",
+        "note": "Original supplied front and reference reverse."
+      }
+    ]
+  },
+  {
+    "id": "006",
+    "title": "Charizard",
+    "number": "006",
+    "front": "assets/Charizard_card_KFC_1998.png",
+    "back": "assets/KFC_Card_1998_back.png",
+    "note": "One of seven KFC mini-card designs. The reverse is a shared reference scan, not the reverse of this exact photographed specimen.",
+    "tags": [
+      "Mini card"
+    ],
+    "sources": [
+      {
+        "title": "Bulbagarden Archives",
+        "url": "https://archives.bulbagarden.net/wiki/Category:Fast_food_restaurant_toys",
+        "note": "Original supplied front and reference reverse."
+      }
+    ]
+  },
+  {
+    "id": "025",
+    "title": "Pikachu",
+    "number": "025",
+    "front": "assets/Pikachu_card_KFC_1998.png",
+    "back": "assets/KFC_Card_1998_back.png",
+    "note": "One of seven KFC mini-card designs. The reverse is a shared reference scan, not the reverse of this exact photographed specimen.",
+    "tags": [
+      "Mini card"
+    ],
+    "sources": [
+      {
+        "title": "Bulbagarden Archives",
+        "url": "https://archives.bulbagarden.net/wiki/Category:Fast_food_restaurant_toys",
+        "note": "Original supplied front and reference reverse."
+      }
+    ]
+  },
+  {
+    "id": "095",
+    "title": "Onix",
+    "number": "095",
+    "front": "assets/Onix_card_KFC_1998.png",
+    "back": "assets/KFC_Card_1998_back.png",
+    "note": "One of seven KFC mini-card designs. The reverse is a shared reference scan, not the reverse of this exact photographed specimen.",
+    "tags": [
+      "Mini card"
+    ],
+    "sources": [
+      {
+        "title": "Bulbagarden Archives",
+        "url": "https://archives.bulbagarden.net/wiki/Category:Fast_food_restaurant_toys",
+        "note": "Original supplied front and reference reverse."
+      }
+    ]
+  },
+  {
+    "id": "123",
+    "title": "Scyther",
+    "number": "123",
+    "front": "assets/Scyther_card_KFC_1998.png",
+    "back": "assets/KFC_Card_1998_back.png",
+    "note": "One of seven KFC mini-card designs. The reverse is a shared reference scan, not the reverse of this exact photographed specimen.",
+    "tags": [
+      "Mini card"
+    ],
+    "sources": [
+      {
+        "title": "Bulbagarden Archives",
+        "url": "https://archives.bulbagarden.net/wiki/Category:Fast_food_restaurant_toys",
+        "note": "Original supplied front and reference reverse."
+      }
+    ]
+  },
+  {
+    "id": "143",
+    "title": "Snorlax",
+    "number": "143",
+    "front": "assets/Snorlax_card_KFC_1998.png",
+    "back": "assets/KFC_Card_1998_back.png",
+    "note": "One of seven KFC mini-card designs. The reverse is a shared reference scan, not the reverse of this exact photographed specimen.",
+    "tags": [
+      "Mini card"
+    ],
+    "sources": [
+      {
+        "title": "Bulbagarden Archives",
+        "url": "https://archives.bulbagarden.net/wiki/Category:Fast_food_restaurant_toys",
+        "note": "Original supplied front and reference reverse."
+      }
+    ]
+  },
+  {
+    "id": "149",
+    "title": "Dragonite",
+    "number": "149",
+    "front": "assets/Dragonite_card_KFC_1998.png",
+    "back": "assets/KFC_Card_1998_back.png",
+    "note": "One of seven KFC mini-card designs. The reverse is a shared reference scan, not the reverse of this exact photographed specimen.",
+    "tags": [
+      "Mini card"
+    ],
+    "sources": [
+      {
+        "title": "Bulbagarden Archives",
+        "url": "https://archives.bulbagarden.net/wiki/Category:Fast_food_restaurant_toys",
+        "note": "Original supplied front and reference reverse."
+      }
+    ]
+  }
+]

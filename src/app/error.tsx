@@ -1,0 +1,2 @@
+"use client";
+export default function ErrorPage({reset}:{reset:()=>void}){return <main id="content" className="wrap page-intro"><p className="kicker">SOMETHING DIDN’T LOAD</p><h1>Let’s try<br/><em>that again.</em></h1><p className="hero-deck">This page couldn’t finish loading. Try again or return to the homepage.</p><div className="actions"><button className="button primary" onClick={reset}>Try again</button><a className="button outline" href="/">Back to Satoshi Finds</a></div></main>}

@@ -1,0 +1,7 @@
+import fs from 'node:fs';
+import path from 'node:path';
+import {createInterface} from 'node:readline/promises';
+let slug=process.argv[2];if(!slug){const input=createInterface({input:process.stdin,output:process.stdout});slug=await input.question('Project folder name (example: 1999-bandai-one-piece): ');input.close();}
+if(!/^[a-z0-9]+(?:-[a-z0-9]+)*$/.test(slug||'')){console.error('Use lowercase words/numbers separated by hyphens. Example: npm run new-project -- 1999-bandai-one-piece');process.exit(1)}
+const destination=path.join('content','projects',slug);if(fs.existsSync(destination)){console.error('That project folder already exists. Nothing was overwritten.');process.exit(1)}
+fs.cpSync('templates/research-project',destination,{recursive:true});const file=path.join(destination,'project.json'),project=JSON.parse(fs.readFileSync(file,'utf8'));project.title=slug.split('-').map(s=>s[0].toUpperCase()+s.slice(1)).join(' ');project.date=new Intl.DateTimeFormat('en-CA',{timeZone:'America/New_York',year:'numeric',month:'2-digit',day:'2-digit'}).format(new Date());fs.writeFileSync(file,JSON.stringify(project,null,2)+'\n');console.log(`\nCreated ${path.resolve(destination)}\n\n1. Write report.md and edit project.json.\n2. Put all original files in assets. Optional: add cards to cards.json.\n3. Change draft to false when ready, then redeploy.\n\nNo route, homepage, navigation, RSS, or sitemap edits are needed.\nFull instructions: docs/DROP-IN-PROJECTS.md\n`);

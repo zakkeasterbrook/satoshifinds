@@ -1,0 +1,11 @@
+V4 production build passed.
+15 main/story/object routes returned HTTP 200.
+Part counts, corrected Paras/Vileplume roster, red/green switching, keyboard flips and full-size reverse links verified.
+Seven KFC designs and shared reverse verified.
+Related stories and topic search verified.
+Book navigation, zoom and full-text search verified. Pikachu modal and KFC search verified.
+9 mobile routes checked at 390px without horizontal overflow. Mobile navigation verified.
+No runtime errors or failed local requests.
+X external widget blocked during testing; fallback profile link works, live external feed not verified.
+Original image resolution is preserved; no claim of higher detail than the source.
+Nine Topps movie orientations X21-X29 verified in archive and modal; full-size viewer tested for four examples and mobile native-size scrolling. Upright movie stickers remain unchanged. Demo Game P054 label and linked story verified.

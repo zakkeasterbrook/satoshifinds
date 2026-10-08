@@ -1,0 +1,37 @@
+{
+  "schemaVersion": 1,
+  "draft": true,
+  "title": "1999 Bandai One Piece research",
+  "excerpt": "A concise description of the objects, the question, and why the history matters.",
+  "date": "2026-10-07",
+  "category": "One Piece",
+  "topics": [
+    "One Piece",
+    "Bandai",
+    "Trading cards"
+  ],
+  "kind": "Research report",
+  "version": "",
+  "cover": "",
+  "coverAlt": "",
+  "report": "report.md",
+  "cards": "cards.json",
+  "parts": [
+    {
+      "id": "part-1",
+      "title": "Part 1",
+      "description": "Add the verified scope here"
+    },
+    {
+      "id": "part-2",
+      "title": "Part 2",
+      "description": "Add the verified scope here"
+    }
+  ],
+  "setImages": [],
+  "visuals": [],
+  "sources": [],
+  "downloads": [],
+  "timeline": [],
+  "book": null
+}

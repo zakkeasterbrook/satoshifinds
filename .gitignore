@@ -1,0 +1,20 @@
+node_modules/
+.next/
+out/
+.env*
+!.env.local.example
+*.tsbuildinfo
+
+# Rebuilt automatically from self-contained research folders.
+public/_projects/
+public/.projects-stage-*/
+
+.vercel
+
+node_modules/
+.next/
+.vercel/
+.env*
+!.env.local.example
+satoshi-update-backups/
+*.tsbuildinfo

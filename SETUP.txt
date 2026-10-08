@@ -1,0 +1,71 @@
+SATOSHI FINDS - COMPLETE WEBSITE / VERSION 5
+
+RUN ON WINDOWS
+1. Stop the old development server with Ctrl+C.
+2. Extract this entire ZIP into a NEW folder. Do not run it inside the ZIP.
+3. Open satoshifinds-complete and double-click START_SITE.cmd.
+4. Open the Local URL printed in the terminal (normally http://localhost:3000).
+
+Node.js 20.9+ is required. Packages install on the first run. The launcher then
+prepares project folders, validates real content/images, and starts the website.
+Keep the terminal open. Your older project is not overwritten.
+
+THE DROP-IN WORKFLOW
+A finished research folder goes into content/projects/. Redeploy and it appears.
+For example, content/projects/1999-bandai-one-piece/ automatically receives:
+  /research/1999-bandai-one-piece
+  /research/1999-bandai-one-piece/cards/001 (for each catalog record)
+  /research/1999-bandai-one-piece/read (when a book is included)
+
+The site automatically updates its homepage, collections, stories search,
+topic filters, RSS feed, and sitemap. No page.tsx or navigation edits are needed.
+
+TO CREATE A NEW FOLDER
+Double-click NEW_RESEARCH.cmd, or run:
+  npm run new-project -- 1999-bandai-one-piece
+
+Write report.md, edit project.json, and put the original files inside assets/.
+Optional: add cards.json, set images, research graphics, PDF, book page images,
+searchable book text, a timeline, and individual object stories.
+Change draft to false only when finished, then redeploy.
+Drafts are excluded from both the public site and its generated assets.
+
+A real complete example is content/projects/1998-kfc-pokemon/.
+The One Piece example in examples/ is an UNPUBLISHED scaffold, not research.
+Complete field examples and instructions: docs/DROP-IN-PROJECTS.md.
+Your next finished report can be delivered as one compatible folder.
+
+EXISTING MATERIAL IS RETAINED
+- Satoshi Finds homepage, X profile/feed fallback, About and Support.
+- Pikachu archive: 159 pictured entries plus the separate marketing specimen.
+- Demo Game Pikachu P054 and its dedicated distribution story.
+- Corrected site display of all nine upside-down Topps movie scans.
+- Full-size Pikachu viewer with fit/original pixel size controls.
+- Carddass: 151 subjects in two colors, seven specials, original reverse photos.
+- Part 1/2 selectors, both complete set images, flipping and individual records.
+- All seven KFC designs and the shared reverse, now in a portable project folder.
+- The 237-page Before the Booster book and searchable page reader.
+- Earlier standalone research infographics remain withheld; optional visual
+  sections stay hidden until you add finished material. Original book retained.
+
+SETTINGS
+The launcher creates .env.local from .env.local.example if needed.
+Add your actual public Bitcoin/Solana receiving addresses to enable donations.
+Add your final site URL before publishing. Optional shop/newsletter links are
+available. Restart after settings changes. No wallet addresses or tweets are
+invented. X controls its embedded feed; a direct profile link remains available.
+
+BUILD / VERCEL
+npm run build
+npm run start
+
+Use npm run build as the Vercel build command. It prepares research folders
+before Next.js builds the pages. This site has not been deployed for you.
+Add the same public environment settings in Vercel. Do not upload node_modules,
+.next or .env.local to your repository. public/_projects is generated automatically.
+
+KNOWN EDITORIAL LIMITS
+This platform update does not independently re-audit all prior history.
+Original resolution and dating uncertainties remain visible. Reference backs
+may not be paired photographs of the pictured front specimen. The corrected
+Carddass roster follows the latest book. KFC is the 1998 promotion, not 1995.

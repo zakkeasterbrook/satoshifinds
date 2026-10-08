@@ -1,0 +1,60 @@
+{
+  "schemaVersion": 1,
+  "draft": false,
+  "title": "Seven little cards: the 1998 KFC Pokémon promotion",
+  "excerpt": "The complete mini-card set, its shared reverse, and the promotional objects that tell the rest of the story.",
+  "date": "2026-10-07",
+  "category": "Pokémon",
+  "topics": [
+    "Pokémon",
+    "KFC",
+    "Promotional objects",
+    "Trading cards"
+  ],
+  "kind": "Collection study",
+  "cover": "assets/Pikachu_card_KFC_1998.png",
+  "coverAlt": "Original 1998 KFC Pikachu mini-card scan",
+  "report": "report.md",
+  "cards": "cards.json",
+  "parts": [],
+  "setImages": [
+    {
+      "title": "The complete seven-design set",
+      "src": "assets/complete-set.svg",
+      "download": "assets/complete-set.png",
+      "caption": "Each design appears once. Original scans from Bulbagarden Archives.",
+      "thumbnail": "assets/complete-set.webp"
+    }
+  ],
+  "visuals": [],
+  "sources": [
+    {
+      "title": "KFC promotional booklet — original scan",
+      "url": "assets/1998KFCBooklet.png",
+      "note": "Primary object evidence for the card game and the six Kids’ Meal toy designs."
+    },
+    {
+      "title": "Original card scans — Bulbagarden Archives",
+      "url": "https://archives.bulbagarden.net/wiki/Category:Fast_food_restaurant_toys",
+      "note": "Source of the supplied fronts, common reverse, booklet, and period promotional images."
+    },
+    {
+      "title": "Riding a Rage — Chief Marketer, November 1, 1998",
+      "url": "https://www.chiefmarketer.com/riding-a-rage/",
+      "note": "Contemporary reporting separates the beanbag offer from the Kids’ Meal promotion and gives their dates."
+    },
+    {
+      "title": "1998 KFC promotional Pokémon toys — Bulbapedia",
+      "url": "https://bulbapedia.bulbagarden.net/wiki/1998_KFC_promotional_Pok%C3%A9mon_toys",
+      "note": "Secondary catalog reference for the promotion and its seven card subjects."
+    },
+    {
+      "title": "Nintendo’s archived KFC announcement",
+      "url": "https://web.archive.org/web/19990218090909/http://www.nintendo.com/corp/press/kfc.html",
+      "note": "Archival lead retained from the original research pack. This snapshot was not retrievable during this site update; it is not the sole evidence for the dates given here."
+    }
+  ],
+  "downloads": [],
+  "timeline": [],
+  "book": null
+}

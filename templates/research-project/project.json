@@ -1,0 +1,24 @@
+{
+  "schemaVersion": 1,
+  "draft": true,
+  "title": "Your research title",
+  "excerpt": "A concise description of the objects, the question, and why the history matters.",
+  "date": "2026-10-07",
+  "category": "Collectibles",
+  "topics": [
+    "Collectibles"
+  ],
+  "kind": "Research report",
+  "version": "",
+  "cover": "",
+  "coverAlt": "",
+  "report": "report.md",
+  "cards": "cards.json",
+  "parts": [],
+  "setImages": [],
+  "visuals": [],
+  "sources": [],
+  "downloads": [],
+  "timeline": [],
+  "book": null
+}

@@ -1,0 +1,13 @@
+Eleven content-publishing tests passed.
+A temporary project folder with two parts, object-specific writing, local scans, and a searchable book was dropped in without any route or homepage edits.
+Automatic homepage, collections, stories, RSS and sitemap discovery verified.
+Relative Markdown assets, part/tag filters, flips, individual object writing, book search/navigation/zoom verified.
+Old KFC URLs redirect to the new folder-based project; all seven fronts and shared reverse verified.
+Six mobile routes tested at 390px without horizontal overflow.
+No page runtime errors or failed local requests.
+Temporary verification content is removed before packaging.
+Live development watcher verified: a new folder became a live project without restarting, and removal unpublished both the record and generated assets.
+Windows launchers checked for CRLF line endings and dependency installation before validation.
+Final clean production build regenerated all public project assets from source folders.
+Final production browser check passed: automatic project links, seven KFC records/flips, Demo story, Topps full scan orientation, legacy redirects, RSS and sitemap; test project returns 404.
+Final desktop/mobile previews captured with no runtime errors, failed local requests, or horizontal overflow.

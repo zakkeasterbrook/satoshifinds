@@ -1,0 +1,58 @@
+[
+  {
+    "id": "venusaur-title",
+    "title": "Venusaur Title",
+    "part": 1,
+    "page": 53,
+    "front": "/archive/carddass/fronts/venusaur-title.jpeg",
+    "back": "/archive/carddass/backs/venusaur-title.jpeg"
+  },
+  {
+    "id": "charizard-title",
+    "title": "Charizard Title",
+    "part": 2,
+    "page": 54,
+    "front": "/archive/carddass/fronts/charizard-title.jpeg",
+    "back": "/archive/carddass/backs/charizard-title.jpeg"
+  },
+  {
+    "id": "blastoise-title-ex",
+    "title": "Blastoise Title EX",
+    "part": 2,
+    "page": 55,
+    "front": "/archive/carddass/fronts/blastoise-title-ex.jpeg",
+    "back": "/archive/carddass/backs/blastoise-title-ex.jpeg"
+  },
+  {
+    "id": "list-1",
+    "title": "Card list 1",
+    "part": 1,
+    "page": 56,
+    "front": "/archive/carddass/fronts/list-1.jpeg",
+    "back": "/archive/carddass/backs/list-1.jpeg"
+  },
+  {
+    "id": "list-2",
+    "title": "Card list 2",
+    "part": 1,
+    "page": 57,
+    "front": "/archive/carddass/fronts/list-2.jpeg",
+    "back": "/archive/carddass/backs/list-2.jpeg"
+  },
+  {
+    "id": "list-3",
+    "title": "Card list 3",
+    "part": 2,
+    "page": 58,
+    "front": "/archive/carddass/fronts/list-3.jpeg",
+    "back": "/archive/carddass/backs/list-3.jpeg"
+  },
+  {
+    "id": "list-4",
+    "title": "Card list 4",
+    "part": 2,
+    "page": 59,
+    "front": "/archive/carddass/fronts/list-4.jpeg",
+    "back": "/archive/carddass/backs/list-4.jpeg"
+  }
+]

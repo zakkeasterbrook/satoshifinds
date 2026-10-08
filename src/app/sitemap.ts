@@ -1,0 +1,79 @@
+import type { MetadataRoute } from "next";
+
+import { getReports } from "../lib/reports";
+import { getProjects } from "../lib/projects";
+import { cards, marketing } from "../lib/pikachu";
+import { siteOrigin } from "../lib/site";
+
+import carddass from "../data/carddass/catalog.json";
+import specials from "../data/carddass/specials.json";
+
+export default function sitemap(): MetadataRoute.Sitemap {
+  const origin = siteOrigin();
+  const url = (pathname: string) => new URL(pathname, origin).href;
+  const entries: MetadataRoute.Sitemap = [];
+
+  const pages = [
+    "/",
+    "/stories",
+    "/collections",
+    "/pokemon",
+    "/one-piece",
+    "/spongebob",
+    "/other",
+    "/pikachu",
+    "/carddass",
+    "/carddass/catalog",
+    "/carddass/read",
+    "/about",
+    "/support",
+  ];
+
+  for (const pathname of pages) {
+    entries.push({ url: url(pathname) });
+  }
+
+  for (const report of getReports()) {
+    entries.push({
+      url: url(`/stories/${encodeURIComponent(report.slug)}`),
+      lastModified: report.date,
+    });
+  }
+
+  for (const card of [marketing, ...cards]) {
+    entries.push({
+      url: url(`/pikachu/${encodeURIComponent(card.id)}`),
+    });
+  }
+
+  for (const card of [...carddass, ...specials]) {
+    entries.push({
+      url: url(`/carddass/${encodeURIComponent(card.id)}`),
+    });
+  }
+
+  for (const project of getProjects()) {
+    const projectPath = `/research/${encodeURIComponent(project.slug)}`;
+
+    entries.push({
+      url: url(projectPath),
+      lastModified: project.updated || project.date,
+    });
+
+    for (const card of project.cards) {
+      entries.push({
+        url: url(`${projectPath}/cards/${encodeURIComponent(card.id)}`),
+      });
+    }
+
+    if (project.book) {
+      entries.push({
+        url: url(`${projectPath}/read`),
+      });
+    }
+  }
+
+  return Array.from(
+    new Map(entries.map((entry) => [entry.url, entry])).values(),
+  );
+}

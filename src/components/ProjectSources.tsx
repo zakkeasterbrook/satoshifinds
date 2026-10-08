@@ -1,0 +1,2 @@
+import type { ProjectSource } from "../lib/projects";
+export default function ProjectSources({sources}:{sources:ProjectSource[]}){if(!sources.length)return null;return <section className="story-evidence story-sources" id="sources"><p className="kicker">FOLLOW THE EVIDENCE</p><h2>Sources & credits.</h2><ol>{sources.map((s,i)=><li key={`${s.url}-${i}`}><a href={s.url} target="_blank" rel="noopener noreferrer">{s.title} ↗</a>{s.note&&<p>{s.note}</p>}</li>)}</ol></section>}

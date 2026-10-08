@@ -1,0 +1,3728 @@
+{
+  "P001": {
+    "history": [
+      "The July 1996 CoroCoro advertisement specifies late June.",
+      "Peelable circular game chips on jumbo sheets, rather than standard rectangular trading cards.",
+      "Earlier than standard Carddass and the TCG."
+    ],
+    "family": "Bandai Chip Shooter #25",
+    "timelineRole": "Public release / distribution",
+    "back": null
+  },
+  "P002": {
+    "history": [
+      "Both front colors are Pikachu Part 1 variants; red does not mean Part 2.",
+      "Part 2 followed in early October but contains a different selection of species."
+    ],
+    "family": "Bandai Carddass Part 1 #25",
+    "timelineRole": "Public release / distribution",
+    "back": {
+      "image": "/archive/pikachu/backs/Bandai_-_Carddass_-_green_back_25.jpg",
+      "width": 530,
+      "height": 782,
+      "rotation": 0,
+      "kind": "variant-reference",
+      "note": "Reverse reference for this variant or shared design. This is not asserted to be the back of the exact front specimen pictured.",
+      "sources": [
+        "https://bulbapedia.bulbagarden.net/wiki/Pok%C3%A9mon_Carddass_Part_1_%26_2",
+        "https://archives.bulbagarden.net/media/upload/0/0e/Bandai_-_Carddass_-_green_back_25.jpg"
+      ]
+    }
+  },
+  "P003": {
+    "history": [
+      "Both front colors are Pikachu Part 1 variants; red does not mean Part 2.",
+      "Part 2 followed in early October but contains a different selection of species."
+    ],
+    "family": "Bandai Carddass Part 1 #25",
+    "timelineRole": "Public release / distribution",
+    "back": {
+      "image": "/archive/pikachu/backs/025.jpeg",
+      "width": 850,
+      "height": 850,
+      "rotation": 0,
+      "kind": "variant-reference",
+      "note": "Reverse reference for this variant or shared design. This is not asserted to be the back of the exact front specimen pictured.",
+      "sources": [
+        "https://bulbapedia.bulbagarden.net/wiki/Pok%C3%A9mon_Carddass_Part_1_%26_2"
+      ]
+    }
+  },
+  "P008": {
+    "history": [
+      "Cards packed with finger puppets.",
+      "Product/series back changes are collectible variants.",
+      "Further 1997–2000 Kids card iterations need a complete back-by-back survey; this family is not closed."
+    ],
+    "family": "Bandai Pokémon Kids: Pikachu #25",
+    "timelineRole": "Public release / distribution",
+    "back": {
+      "image": "/archive/pikachu/backs/Kids-Part-1-back.png",
+      "width": 737,
+      "height": 1024,
+      "rotation": 0,
+      "kind": "design-reference",
+      "note": "Pokémon Kids Part 1 series-back reference from the cited collector study. The front image is shared; inspect the series printing and copyright information to distinguish this release.",
+      "sources": [
+        "https://calvelon.com/guide-pokemon-kids/",
+        "https://calvelon.com/wp-content/uploads/2025/05/Pokemon-Kids-1-Back-737x1024.png"
+      ]
+    }
+  },
+  "P005": {
+    "history": [
+      "Peel-off insert in the November cover-dated CoroCoro issue.",
+      "Shared the first public TCG promo release with Jigglypuff; not a unique first card.",
+      "Art is by Keiji Kinebuchi."
+    ],
+    "family": "Ivy",
+    "timelineRole": "Public release / distribution",
+    "back": {
+      "image": "/archive/pikachu/backs/Incorrect_Illustrator_BK_tb20260529161655824.png",
+      "width": 330,
+      "height": 557,
+      "rotation": 0,
+      "kind": "variant-reference",
+      "note": "CGC reverse photograph for this Ivy variant; reference image, not claimed to match the front specimen shown.",
+      "sources": [
+        "https://www.cgcgrading.com/news/articles/ivy-pikachu-variant-guide-2rcgd5Y1tdEpv53E1FkQgu/",
+        "https://images.ctfassets.net/t8bripszr2o9/newsimg-4652f6310cbc6e5c2da2602ad501857f/c7cd5b93e9809ae45d6d05e6af4e39c2/Incorrect_Illustrator_BK_tb20260529161655824.png"
+      ]
+    }
+  },
+  "P006": {
+    "history": [
+      "Initial Japanese Base print, without a rarity symbol."
+    ],
+    "family": "Expansion Pack Pikachu #025",
+    "timelineRole": "Public release / distribution",
+    "back": {
+      "image": "/archive/pikachu/backs/Pikachu_No_Rarity_PSA_71427336_1.jpg",
+      "width": 1140,
+      "height": 1917,
+      "rotation": 0,
+      "kind": "paired",
+      "note": "Reverse photograph paired with the original front in the source gallery. The full source photograph is retained.",
+      "sources": [
+        "https://www.psacard.com/cert/71427336/psa"
+      ],
+      "crop": [
+        0.08,
+        0.245,
+        0.84,
+        0.715
+      ]
+    }
+  },
+  "P007": {
+    "history": [
+      "Later Japanese Base print with common circle.",
+      "The October 20 product launch does not establish the start of this printing."
+    ],
+    "family": "Expansion Pack Pikachu #025",
+    "timelineRole": "Physical printing · start date unconfirmed",
+    "back": {
+      "image": "/archive/pikachu/backs/Pikachu_No_Rarity_PSA_71427336_1.jpg",
+      "width": 1140,
+      "height": 1917,
+      "rotation": 0,
+      "kind": "design-reference",
+      "note": "Shared Japanese old-back design reference. The exact reverse of this individual specimen has not been documented here.",
+      "sources": [
+        "https://www.psacard.com/cert/71427336/psa"
+      ],
+      "crop": [
+        0.08,
+        0.245,
+        0.84,
+        0.715
+      ]
+    }
+  },
+  "P011": {
+    "history": [
+      "Included in Easily Understand How to Play Pokémon Cards.",
+      "Different surface and artist credit from the October CoroCoro print."
+    ],
+    "family": "Ivy",
+    "timelineRole": "Public release / distribution",
+    "back": {
+      "image": "/archive/pikachu/backs/Non_glossy_BK_tb20260529162821999.png",
+      "width": 330,
+      "height": 557,
+      "rotation": 0,
+      "kind": "variant-reference",
+      "note": "CGC reverse photograph for this Ivy variant; reference image, not claimed to match the front specimen shown.",
+      "sources": [
+        "https://www.cgcgrading.com/news/articles/ivy-pikachu-variant-guide-2rcgd5Y1tdEpv53E1FkQgu/",
+        "https://images.ctfassets.net/t8bripszr2o9/newsimg-4fc16080ad6a479ec5d30caa73cac90c/19b6c9985645824e92ec80451e23a7be/Non_glossy_BK_tb20260529162821999.png"
+      ]
+    }
+  },
+  "P009": {
+    "history": [
+      "Cards packed with finger puppets.",
+      "Product/series back changes are collectible variants.",
+      "Further 1997–2000 Kids card iterations need a complete back-by-back survey; this family is not closed."
+    ],
+    "family": "Bandai Pokémon Kids: Pikachu #25",
+    "timelineRole": "Public release / distribution",
+    "back": {
+      "image": "/archive/pikachu/backs/Kids-Part-2-back.png",
+      "width": 758,
+      "height": 994,
+      "rotation": 0,
+      "kind": "design-reference",
+      "note": "Pokémon Kids Part 2 series-back reference from the cited collector study. The front image is shared; inspect the series printing and copyright information to distinguish this release.",
+      "sources": [
+        "https://calvelon.com/guide-pokemon-kids/",
+        "https://calvelon.com/wp-content/uploads/2025/06/Pokemon-Kids-2-Back.png"
+      ]
+    }
+  },
+  "P012": {
+    "history": [
+      "Early December advertised product window.",
+      "Playing cards are a separate collectible family, not TCG prints.",
+      "Blue, Yellow, and Gold/Silver decks and their Pikachu faces require a complete deck survey."
+    ],
+    "family": "Nintendo playing cards",
+    "timelineRole": "Public release / distribution",
+    "back": {
+      "image": "/archive/pikachu/backs/New_poker_red_1.jpg",
+      "width": 1140,
+      "height": 1917,
+      "rotation": 0,
+      "kind": "paired",
+      "note": "Reverse photograph paired with the original front in the source gallery. The full source photograph is retained.",
+      "sources": [
+        "https://www.psacard.com/cert/70566509/psa",
+        "https://d1htnxwo4o0jhw.cloudfront.net/cert/135280170/large/ZK4lFUs7kU2qVkp0cT92VA.jpg"
+      ],
+      "crop": [
+        0.08,
+        0.245,
+        0.84,
+        0.715
+      ]
+    }
+  },
+  "P013": {
+    "history": [
+      "Early December advertised product window.",
+      "Playing cards are a separate collectible family, not TCG prints.",
+      "Blue, Yellow, and Gold/Silver decks and their Pikachu faces require a complete deck survey."
+    ],
+    "family": "Nintendo playing cards",
+    "timelineRole": "Public release / distribution",
+    "back": {
+      "image": "/archive/pikachu/backs/New_poker_green_1.jpg",
+      "width": 1140,
+      "height": 1915,
+      "rotation": 0,
+      "kind": "paired",
+      "note": "Reverse photograph paired with the original front in the source gallery. The full source photograph is retained.",
+      "sources": [
+        "https://www.psacard.com/cert/141647241/psa",
+        "https://d1htnxwo4o0jhw.cloudfront.net/cert/195930838/large/2fSZD_avdEuKAf_2V7Wddw.jpg"
+      ],
+      "crop": [
+        0.08,
+        0.245,
+        0.84,
+        0.715
+      ]
+    }
+  },
+  "P014": {
+    "history": [
+      "A distribution event, not automatically a new card face.",
+      "Preserve separate identity only if stock or printing differences are demonstrated."
+    ],
+    "family": "Gift Pack",
+    "timelineRole": "Distribution event · may reuse an existing print",
+    "back": {
+      "image": "/archive/pikachu/backs/Pikachu_No_Rarity_PSA_71427336_1.jpg",
+      "width": 1140,
+      "height": 1917,
+      "rotation": 0,
+      "kind": "design-reference",
+      "note": "Shared Japanese old-back design reference. The exact reverse of this individual specimen has not been documented here.",
+      "sources": [
+        "https://www.psacard.com/cert/71427336/psa"
+      ],
+      "crop": [
+        0.08,
+        0.245,
+        0.84,
+        0.715
+      ]
+    }
+  },
+  "P010": {
+    "history": [
+      "Cards packed with finger puppets.",
+      "Product/series back changes are collectible variants.",
+      "Further 1997–2000 Kids card iterations need a complete back-by-back survey; this family is not closed."
+    ],
+    "family": "Bandai Pokémon Kids: Pikachu #25",
+    "timelineRole": "Public release / distribution",
+    "back": {
+      "image": "/archive/pikachu/backs/Kids-Part-3-back-variants.png",
+      "width": 1024,
+      "height": 740,
+      "rotation": 0,
+      "kind": "design-reference",
+      "note": "Pokémon Kids Part 3 series-back reference from the cited collector study. The front image is shared; inspect the series printing and copyright information to distinguish this release. This photograph compares the two documented Part 3 copyright-back versions.",
+      "sources": [
+        "https://calvelon.com/guide-pokemon-kids/",
+        "https://calvelon.com/wp-content/uploads/2025/06/Pokemon-Kids-3-Back-1024x740.png"
+      ]
+    }
+  },
+  "P015": {
+    "history": [
+      "Ken Sugimori Jungle artwork; later translated into English as 60/64."
+    ],
+    "family": "Jungle",
+    "timelineRole": "Public release / distribution",
+    "back": {
+      "image": "/archive/pikachu/backs/Pikachu_No_Rarity_PSA_71427336_1.jpg",
+      "width": 1140,
+      "height": 1917,
+      "rotation": 0,
+      "kind": "design-reference",
+      "note": "Shared Japanese old-back design reference. The exact reverse of this individual specimen has not been documented here.",
+      "sources": [
+        "https://www.psacard.com/cert/71427336/psa"
+      ],
+      "crop": [
+        0.08,
+        0.245,
+        0.84,
+        0.715
+      ]
+    }
+  },
+  "P020": {
+    "history": [
+      "The preview advertises the upcoming Part 3 and Part 4 releases.",
+      "Separate from the standard-size prism #25 card."
+    ],
+    "family": "Tokyo Toy Show jumbo",
+    "timelineRole": "Public release / distribution",
+    "back": null
+  },
+  "P021": {
+    "history": [
+      "Pikachu using an electric attack.",
+      "Part 3 advertised for mid-April, Part 4 for early June; the precise Pikachu distribution within this combined product family is not established here."
+    ],
+    "family": "Carddass #25",
+    "timelineRole": "Public release / distribution",
+    "back": {
+      "image": "/archive/pikachu/backs/Bandai_-_Carddass_-_part3-4_back_25.jpg",
+      "width": 520,
+      "height": 736,
+      "rotation": 0,
+      "kind": "variant-reference",
+      "note": "Reverse reference for this variant or shared design. This is not asserted to be the back of the exact front specimen pictured.",
+      "sources": [
+        "https://bulbapedia.bulbagarden.net/wiki/Pok%C3%A9mon_Carddass_Part_3_%26_4",
+        "https://archives.bulbagarden.net/media/upload/c/c8/Bandai_-_Carddass_-_part3-4_back_25.jpg"
+      ]
+    }
+  },
+  "P022": {
+    "history": [
+      "Holo scratch-game card.",
+      "Scratching is a condition/use state, not a separate launch or alternate factory artwork.",
+      "Exact day unconfirmed."
+    ],
+    "family": "Tomy Scratch #25",
+    "timelineRole": "Public release / distribution",
+    "back": {
+      "image": "/archive/pikachu/backs/Deep_scratch_gallery_14.jpg",
+      "width": 1418,
+      "height": 2385,
+      "rotation": 270,
+      "kind": "paired",
+      "note": "Reverse photograph paired with the original front in the source gallery. The full source photograph is retained.",
+      "sources": [
+        "https://www.psacard.com/psasetregistry/tcg/pokemon-sets/1997-tomy-pokemon-scratch-cards-unscratched/imagegallery/469673",
+        "https://d1htnxwo4o0jhw.cloudfront.net/cert/126904715/356501170.jpg"
+      ],
+      "crop": [
+        0.08,
+        0.245,
+        0.84,
+        0.715
+      ]
+    }
+  },
+  "P025": {
+    "history": [
+      "First tournament trophy, June 14, 1997.",
+      "Later event-text versions have separate records."
+    ],
+    "family": "1st Tournament",
+    "timelineRole": "Public release / distribution",
+    "back": {
+      "image": "/archive/pikachu/backs/Pikachu_No_Rarity_PSA_71427336_1.jpg",
+      "width": 1140,
+      "height": 1917,
+      "rotation": 0,
+      "kind": "design-reference",
+      "note": "Shared Japanese old-back design reference. The exact reverse of this individual specimen has not been documented here.",
+      "sources": [
+        "https://www.psacard.com/cert/71427336/psa"
+      ],
+      "crop": [
+        0.08,
+        0.245,
+        0.84,
+        0.715
+      ]
+    }
+  },
+  "P026": {
+    "history": [
+      "First tournament trophy, June 14, 1997.",
+      "Later event-text versions have separate records."
+    ],
+    "family": "1st Tournament",
+    "timelineRole": "Public release / distribution",
+    "back": {
+      "image": "/archive/pikachu/backs/Pikachu_No_Rarity_PSA_71427336_1.jpg",
+      "width": 1140,
+      "height": 1917,
+      "rotation": 0,
+      "kind": "design-reference",
+      "note": "Shared Japanese old-back design reference. The exact reverse of this individual specimen has not been documented here.",
+      "sources": [
+        "https://www.psacard.com/cert/71427336/psa"
+      ],
+      "crop": [
+        0.08,
+        0.245,
+        0.84,
+        0.715
+      ]
+    }
+  },
+  "P027": {
+    "history": [
+      "First tournament trophy, June 14, 1997.",
+      "Later event-text versions have separate records."
+    ],
+    "family": "1st Tournament",
+    "timelineRole": "Public release / distribution",
+    "back": {
+      "image": "/archive/pikachu/backs/Pikachu_No_Rarity_PSA_71427336_1.jpg",
+      "width": 1140,
+      "height": 1917,
+      "rotation": 0,
+      "kind": "design-reference",
+      "note": "Shared Japanese old-back design reference. The exact reverse of this individual specimen has not been documented here.",
+      "sources": [
+        "https://www.psacard.com/cert/71427336/psa"
+      ],
+      "crop": [
+        0.08,
+        0.245,
+        0.84,
+        0.715
+      ]
+    }
+  },
+  "P028": {
+    "history": [
+      "July cover-dated CoroCoro insert.",
+      "Oversized promotional card with multiple featured Pokémon."
+    ],
+    "family": "Pikachu + Jigglypuff + Clefairy",
+    "timelineRole": "Public release / distribution",
+    "back": null
+  },
+  "P029": {
+    "history": [
+      "Railway rally reward.",
+      "Distinct art/background from the later CoroCoro surfing print."
+    ],
+    "family": "Surfing",
+    "timelineRole": "Public release / distribution",
+    "back": {
+      "image": "/archive/pikachu/backs/Pikachu_No_Rarity_PSA_71427336_1.jpg",
+      "width": 1140,
+      "height": 1917,
+      "rotation": 0,
+      "kind": "design-reference",
+      "note": "Shared Japanese old-back design reference. The exact reverse of this individual specimen has not been documented here.",
+      "sources": [
+        "https://www.psacard.com/cert/71427336/psa"
+      ],
+      "crop": [
+        0.08,
+        0.245,
+        0.84,
+        0.715
+      ]
+    }
+  },
+  "P030": {
+    "history": [
+      "September cover-dated CoroCoro insert.",
+      "Later mail-in redistribution should not be assigned the magazine announcement day as a mailing day."
+    ],
+    "family": "Surfing",
+    "timelineRole": "Public release / distribution",
+    "back": {
+      "image": "/archive/pikachu/backs/Pikachu_No_Rarity_PSA_71427336_1.jpg",
+      "width": 1140,
+      "height": 1917,
+      "rotation": 0,
+      "kind": "design-reference",
+      "note": "Shared Japanese old-back design reference. The exact reverse of this individual specimen has not been documented here.",
+      "sources": [
+        "https://www.psacard.com/cert/71427336/psa"
+      ],
+      "crop": [
+        0.08,
+        0.245,
+        0.84,
+        0.715
+      ]
+    }
+  },
+  "P032": {
+    "history": [
+      "November cover-dated magazine insert.",
+      "Separate from ANA campaign backgrounds."
+    ],
+    "family": "Flying",
+    "timelineRole": "Public release / distribution",
+    "back": {
+      "image": "/archive/pikachu/backs/Pikachu_No_Rarity_PSA_71427336_1.jpg",
+      "width": 1140,
+      "height": 1917,
+      "rotation": 0,
+      "kind": "design-reference",
+      "note": "Shared Japanese old-back design reference. The exact reverse of this individual specimen has not been documented here.",
+      "sources": [
+        "https://www.psacard.com/cert/71427336/psa"
+      ],
+      "crop": [
+        0.08,
+        0.245,
+        0.84,
+        0.715
+      ]
+    }
+  },
+  "P031": {
+    "history": [
+      "Given with Arcanine in a dealership pamphlet.",
+      "Distribution described as October through December; exact start day remains unconfirmed."
+    ],
+    "family": "Toyota dealership promo",
+    "timelineRole": "Public release / distribution",
+    "back": {
+      "image": "/archive/pikachu/backs/Pikachu_No_Rarity_PSA_71427336_1.jpg",
+      "width": 1140,
+      "height": 1917,
+      "rotation": 0,
+      "kind": "design-reference",
+      "note": "Shared Japanese old-back design reference. The exact reverse of this individual specimen has not been documented here.",
+      "sources": [
+        "https://www.psacard.com/cert/71427336/psa"
+      ],
+      "crop": [
+        0.08,
+        0.245,
+        0.84,
+        0.715
+      ]
+    }
+  },
+  "P033": {
+    "history": [
+      "Regional awards November 1997–February 1998.",
+      "Event dates are not a universal printing day."
+    ],
+    "family": "Trophy Pikachu: Lizardon Mega Battle",
+    "timelineRole": "Public release / distribution",
+    "back": {
+      "image": "/archive/pikachu/backs/Pikachu_No_Rarity_PSA_71427336_1.jpg",
+      "width": 1140,
+      "height": 1917,
+      "rotation": 0,
+      "kind": "design-reference",
+      "note": "Shared Japanese old-back design reference. The exact reverse of this individual specimen has not been documented here.",
+      "sources": [
+        "https://www.psacard.com/cert/71427336/psa"
+      ],
+      "crop": [
+        0.08,
+        0.245,
+        0.84,
+        0.715
+      ]
+    }
+  },
+  "P034": {
+    "history": [
+      "Regional awards November 1997–February 1998.",
+      "Event dates are not a universal printing day."
+    ],
+    "family": "Trophy Pikachu: Lizardon Mega Battle",
+    "timelineRole": "Public release / distribution",
+    "back": {
+      "image": "/archive/pikachu/backs/Pikachu_No_Rarity_PSA_71427336_1.jpg",
+      "width": 1140,
+      "height": 1917,
+      "rotation": 0,
+      "kind": "design-reference",
+      "note": "Shared Japanese old-back design reference. The exact reverse of this individual specimen has not been documented here.",
+      "sources": [
+        "https://www.psacard.com/cert/71427336/psa"
+      ],
+      "crop": [
+        0.08,
+        0.245,
+        0.84,
+        0.715
+      ]
+    }
+  },
+  "P035": {
+    "history": [
+      "Regional awards November 1997–February 1998.",
+      "Event dates are not a universal printing day."
+    ],
+    "family": "Trophy Pikachu: Lizardon Mega Battle",
+    "timelineRole": "Public release / distribution",
+    "back": {
+      "image": "/archive/pikachu/backs/Pikachu_No_Rarity_PSA_71427336_1.jpg",
+      "width": 1140,
+      "height": 1917,
+      "rotation": 0,
+      "kind": "design-reference",
+      "note": "Shared Japanese old-back design reference. The exact reverse of this individual specimen has not been documented here.",
+      "sources": [
+        "https://www.psacard.com/cert/71427336/psa"
+      ],
+      "crop": [
+        0.08,
+        0.245,
+        0.84,
+        0.715
+      ]
+    }
+  },
+  "P036": {
+    "history": [
+      "First WHF distribution at Fukuoka; further fairs Jan 10–11 Chiba, Feb 1 Osaka, Feb 8 Sapporo, Feb 15 Nagoya 1998.",
+      "Sugimori artwork, later English promo 4."
+    ],
+    "family": "World Hobby Fair promo",
+    "timelineRole": "Public release / distribution",
+    "back": {
+      "image": "/archive/pikachu/backs/Pikachu_No_Rarity_PSA_71427336_1.jpg",
+      "width": 1140,
+      "height": 1917,
+      "rotation": 0,
+      "kind": "design-reference",
+      "note": "Shared Japanese old-back design reference. The exact reverse of this individual specimen has not been documented here.",
+      "sources": [
+        "https://www.psacard.com/cert/71427336/psa"
+      ],
+      "crop": [
+        0.08,
+        0.245,
+        0.84,
+        0.715
+      ]
+    }
+  },
+  "P016": {
+    "history": [
+      "The 1995 copyright line is not the release year.",
+      "A 1997 licensing/release context is established; exact months and the full prism-pattern inventory remain open.",
+      "Front and back must both be checked."
+    ],
+    "family": "Topsun Pikachu #25",
+    "timelineRole": "Public release / distribution",
+    "back": {
+      "image": "/archive/pikachu/backs/Deep_non_tcg_32.jpg",
+      "width": 1200,
+      "height": 800,
+      "rotation": 0,
+      "kind": "variant-reference",
+      "note": "Blue/green Topsun reverse comparison photographed alongside the corresponding front comparison. The archive displays the relevant reverse area; see the complete source photograph for context.",
+      "sources": [
+        "https://www.elitefourum.com/t/the-giant-pokemon-non-tcg-identification-thread/28955",
+        "https://efour.b-cdn.net/uploads/default/original/3X/c/f/cf179bb4184b6e0e3002a777d32f58eaeee442e5.jpeg"
+      ],
+      "crop": [
+        0.035,
+        0.15,
+        0.287,
+        0.66
+      ]
+    }
+  },
+  "P017": {
+    "history": [
+      "The 1995 copyright line is not the release year.",
+      "A 1997 licensing/release context is established; exact months and the full prism-pattern inventory remain open.",
+      "Front and back must both be checked."
+    ],
+    "family": "Topsun Pikachu #25",
+    "timelineRole": "Public release / distribution",
+    "back": {
+      "image": "/archive/pikachu/backs/Deep_non_tcg_32.jpg",
+      "width": 1200,
+      "height": 800,
+      "rotation": 0,
+      "kind": "variant-reference",
+      "note": "Blue/green Topsun reverse comparison photographed alongside the corresponding front comparison. The archive displays the relevant reverse area; see the complete source photograph for context.",
+      "sources": [
+        "https://www.elitefourum.com/t/the-giant-pokemon-non-tcg-identification-thread/28955",
+        "https://efour.b-cdn.net/uploads/default/original/3X/c/f/cf179bb4184b6e0e3002a777d32f58eaeee442e5.jpeg"
+      ],
+      "crop": [
+        0.365,
+        0.15,
+        0.285,
+        0.66
+      ]
+    }
+  },
+  "P018": {
+    "history": [
+      "The 1995 copyright line is not the release year.",
+      "A 1997 licensing/release context is established; exact months and the full prism-pattern inventory remain open.",
+      "Front and back must both be checked."
+    ],
+    "family": "Topsun Pikachu #25",
+    "timelineRole": "Public release / distribution",
+    "back": {
+      "image": "/archive/pikachu/backs/Deep_non_tcg_32.jpg",
+      "width": 1200,
+      "height": 800,
+      "rotation": 0,
+      "kind": "variant-reference",
+      "note": "Blue/green Topsun reverse comparison photographed alongside the corresponding front comparison. The archive displays the relevant reverse area; see the complete source photograph for context.",
+      "sources": [
+        "https://www.elitefourum.com/t/the-giant-pokemon-non-tcg-identification-thread/28955",
+        "https://efour.b-cdn.net/uploads/default/original/3X/c/f/cf179bb4184b6e0e3002a777d32f58eaeee442e5.jpeg"
+      ],
+      "crop": [
+        0.676,
+        0.15,
+        0.3,
+        0.66
+      ]
+    }
+  },
+  "P019": {
+    "history": [
+      "The 1995 copyright line is not the release year.",
+      "A 1997 licensing/release context is established; exact months and the full prism-pattern inventory remain open.",
+      "Front and back must both be checked."
+    ],
+    "family": "Topsun Pikachu #25",
+    "timelineRole": "Public release / distribution",
+    "back": null
+  },
+  "P023": {
+    "history": [
+      "Chocolate-pack collectible.",
+      "Do not confuse this with the separately numbered Golden Pikachu #152."
+    ],
+    "family": "Meiji Get",
+    "timelineRole": "Public release / distribution",
+    "back": {
+      "image": "/archive/pikachu/backs/Meiji_1997_-_Get_cards_back_25.jpg",
+      "width": 580,
+      "height": 832,
+      "rotation": 0,
+      "kind": "variant-reference",
+      "note": "Reverse reference for this variant or shared design. This is not asserted to be the back of the exact front specimen pictured.",
+      "sources": [
+        "https://bulbapedia.bulbagarden.net/wiki/Pok%C3%A9mon_Meiji_Get_Cards",
+        "https://archives.bulbagarden.net/media/upload/7/73/Meiji_1997_-_Get_cards_back_25.jpg"
+      ]
+    }
+  },
+  "P024": {
+    "history": [
+      "A separate checklist card, not merely the regular #25 re-described as gold foil."
+    ],
+    "family": "Meiji Get",
+    "timelineRole": "Public release / distribution",
+    "back": {
+      "image": "/archive/pikachu/backs/Meiji_1997_-_Get_cards_back_152.jpg",
+      "width": 562,
+      "height": 798,
+      "rotation": 0,
+      "kind": "variant-reference",
+      "note": "Reverse reference for this variant or shared design. This is not asserted to be the back of the exact front specimen pictured.",
+      "sources": [
+        "https://bulbapedia.bulbagarden.net/wiki/Pok%C3%A9mon_Meiji_Get_Cards",
+        "https://archives.bulbagarden.net/media/upload/b/bd/Meiji_1997_-_Get_cards_back_152.jpg"
+      ]
+    }
+  },
+  "P037": {
+    "history": [
+      "Prize from the first CoroCoro illustration contest, with later 1998 contests awarding additional copies.",
+      "Not named Pikachu and not a normal Pokémon card; included because Pikachu is the central illustration.",
+      "Award counts do not establish all copies ever printed."
+    ],
+    "family": "Pokémon Illustrator",
+    "timelineRole": "Public release / distribution",
+    "back": {
+      "image": "/archive/pikachu/backs/Pikachu_No_Rarity_PSA_71427336_1.jpg",
+      "width": 1140,
+      "height": 1917,
+      "rotation": 0,
+      "kind": "design-reference",
+      "note": "Shared Japanese old-back design reference. The exact reverse of this individual specimen has not been documented here.",
+      "sources": [
+        "https://www.psacard.com/cert/71427336/psa"
+      ],
+      "crop": [
+        0.08,
+        0.245,
+        0.84,
+        0.715
+      ]
+    }
+  },
+  "P038": {
+    "history": [
+      "Atsuko Nishida artwork, on Expansion Sheet 1 sheet six.",
+      "Later English promo 27."
+    ],
+    "family": "Vending Series 1",
+    "timelineRole": "Public release / distribution",
+    "back": {
+      "image": "/archive/pikachu/backs/Pikachu_No_Rarity_PSA_71427336_1.jpg",
+      "width": 1140,
+      "height": 1917,
+      "rotation": 0,
+      "kind": "design-reference",
+      "note": "Shared Japanese old-back design reference. The exact reverse of this individual specimen has not been documented here.",
+      "sources": [
+        "https://www.psacard.com/cert/71427336/psa"
+      ],
+      "crop": [
+        0.08,
+        0.245,
+        0.84,
+        0.715
+      ]
+    }
+  },
+  "P039": {
+    "history": [
+      "June cover-dated CoroCoro insert advertising the first movie short."
+    ],
+    "family": "Summer Vacation jumbo",
+    "timelineRole": "Public release / distribution",
+    "back": null
+  },
+  "P043": {
+    "history": [
+      "Ken Sugimori, HP50, Charge / Lightning Tail.",
+      "English Gym Heroes 81 is the later translation."
+    ],
+    "family": "Lt. Surge",
+    "timelineRole": "Public release / distribution",
+    "back": {
+      "image": "/archive/pikachu/backs/Pikachu_No_Rarity_PSA_71427336_1.jpg",
+      "width": 1140,
+      "height": 1917,
+      "rotation": 0,
+      "kind": "design-reference",
+      "note": "Shared Japanese old-back design reference. The exact reverse of this individual specimen has not been documented here.",
+      "sources": [
+        "https://www.psacard.com/cert/71427336/psa"
+      ],
+      "crop": [
+        0.08,
+        0.245,
+        0.84,
+        0.715
+      ]
+    }
+  },
+  "P044": {
+    "history": [
+      "Atsuko Nishida, HP40, Quick Attack.",
+      "English Gym Challenge 84 is the later translation."
+    ],
+    "family": "Lt. Surge",
+    "timelineRole": "Public release / distribution",
+    "back": {
+      "image": "/archive/pikachu/backs/Pikachu_No_Rarity_PSA_71427336_1.jpg",
+      "width": 1140,
+      "height": 1917,
+      "rotation": 0,
+      "kind": "design-reference",
+      "note": "Shared Japanese old-back design reference. The exact reverse of this individual specimen has not been documented here.",
+      "sources": [
+        "https://www.psacard.com/cert/71427336/psa"
+      ],
+      "crop": [
+        0.08,
+        0.245,
+        0.84,
+        0.715
+      ]
+    }
+  },
+  "P040": {
+    "history": [
+      "Regional trophies.",
+      "Do not group all 1997/1998 trophy text variants under one date."
+    ],
+    "family": "Trophy Pikachu: Kamex Mega Battle",
+    "timelineRole": "Public release / distribution",
+    "back": {
+      "image": "/archive/pikachu/backs/Pikachu_No_Rarity_PSA_71427336_1.jpg",
+      "width": 1140,
+      "height": 1917,
+      "rotation": 0,
+      "kind": "design-reference",
+      "note": "Shared Japanese old-back design reference. The exact reverse of this individual specimen has not been documented here.",
+      "sources": [
+        "https://www.psacard.com/cert/71427336/psa"
+      ],
+      "crop": [
+        0.08,
+        0.245,
+        0.84,
+        0.715
+      ]
+    }
+  },
+  "P041": {
+    "history": [
+      "Regional trophies.",
+      "Do not group all 1997/1998 trophy text variants under one date."
+    ],
+    "family": "Trophy Pikachu: Kamex Mega Battle",
+    "timelineRole": "Public release / distribution",
+    "back": {
+      "image": "/archive/pikachu/backs/Pikachu_No_Rarity_PSA_71427336_1.jpg",
+      "width": 1140,
+      "height": 1917,
+      "rotation": 0,
+      "kind": "design-reference",
+      "note": "Shared Japanese old-back design reference. The exact reverse of this individual specimen has not been documented here.",
+      "sources": [
+        "https://www.psacard.com/cert/71427336/psa"
+      ],
+      "crop": [
+        0.08,
+        0.245,
+        0.84,
+        0.715
+      ]
+    }
+  },
+  "P042": {
+    "history": [
+      "Regional trophies.",
+      "Do not group all 1997/1998 trophy text variants under one date."
+    ],
+    "family": "Trophy Pikachu: Kamex Mega Battle",
+    "timelineRole": "Public release / distribution",
+    "back": {
+      "image": "/archive/pikachu/backs/Pikachu_No_Rarity_PSA_71427336_1.jpg",
+      "width": 1140,
+      "height": 1917,
+      "rotation": 0,
+      "kind": "design-reference",
+      "note": "Shared Japanese old-back design reference. The exact reverse of this individual specimen has not been documented here.",
+      "sources": [
+        "https://www.psacard.com/cert/71427336/psa"
+      ],
+      "crop": [
+        0.08,
+        0.245,
+        0.84,
+        0.715
+      ]
+    }
+  },
+  "P045": {
+    "history": [
+      "Announced as a mail-in giveaway in the October CoroCoro issue, to 2,000 winners.",
+      "Actual mailing date unconfirmed.",
+      "Pictured specimen is a graded example."
+    ],
+    "family": "Ivy",
+    "timelineRole": "Public release / distribution",
+    "back": {
+      "image": "/archive/pikachu/backs/Correct_Illustrator_BK_tb20260529162253795.png",
+      "width": 330,
+      "height": 557,
+      "rotation": 0,
+      "kind": "variant-reference",
+      "note": "CGC reverse photograph for this Ivy variant; reference image, not claimed to match the front specimen shown.",
+      "sources": [
+        "https://www.cgcgrading.com/news/articles/ivy-pikachu-variant-guide-2rcgd5Y1tdEpv53E1FkQgu/",
+        "https://images.ctfassets.net/t8bripszr2o9/newsimg-7cbee70b9689cc008b1e77b89874be49/11d6982ac97292776946972fe152f5d8/Correct_Illustrator_BK_tb20260529162253795.png"
+      ]
+    }
+  },
+  "P046": {
+    "history": [
+      "Same Nishida deck art, with rarity symbol.",
+      "The LV.15 Sugimori card did not receive this booster printing."
+    ],
+    "family": "Lt. Surge",
+    "timelineRole": "Public release / distribution",
+    "back": {
+      "image": "/archive/pikachu/backs/Pikachu_No_Rarity_PSA_71427336_1.jpg",
+      "width": 1140,
+      "height": 1917,
+      "rotation": 0,
+      "kind": "design-reference",
+      "note": "Shared Japanese old-back design reference. The exact reverse of this individual specimen has not been documented here.",
+      "sources": [
+        "https://www.psacard.com/cert/71427336/psa"
+      ],
+      "crop": [
+        0.08,
+        0.245,
+        0.84,
+        0.715
+      ]
+    }
+  },
+  "P047": {
+    "history": [
+      "Airline boarding-pass campaign.",
+      "Exact distribution day unclear; some secondary pages contain an impossible November 31 end date, which is not adopted."
+    ],
+    "family": "ANA Flying",
+    "timelineRole": "Public release / distribution",
+    "back": {
+      "image": "/archive/pikachu/backs/Pikachu_No_Rarity_PSA_71427336_1.jpg",
+      "width": 1140,
+      "height": 1917,
+      "rotation": 0,
+      "kind": "design-reference",
+      "note": "Shared Japanese old-back design reference. The exact reverse of this individual specimen has not been documented here.",
+      "sources": [
+        "https://www.psacard.com/cert/71427336/psa"
+      ],
+      "crop": [
+        0.08,
+        0.245,
+        0.84,
+        0.715
+      ]
+    }
+  },
+  "P048": {
+    "history": [
+      "All Card Calendar release.",
+      "White anniversary marking distinguishes this from the later English birthday cards."
+    ],
+    "family": "Birthday",
+    "timelineRole": "Public release / distribution",
+    "back": {
+      "image": "/archive/pikachu/backs/Pikachu_No_Rarity_PSA_71427336_1.jpg",
+      "width": 1140,
+      "height": 1917,
+      "rotation": 0,
+      "kind": "design-reference",
+      "note": "Shared Japanese old-back design reference. The exact reverse of this individual specimen has not been documented here.",
+      "sources": [
+        "https://www.psacard.com/cert/71427336/psa"
+      ],
+      "crop": [
+        0.08,
+        0.245,
+        0.84,
+        0.715
+      ]
+    }
+  },
+  "P049": {
+    "history": [
+      "December CoroCoro announced another four-card mail-in prize campaign for 2,000 winners.",
+      "Sources may catalog receipt in 1999; announcement and actual delivery are different events."
+    ],
+    "family": "Everyone’s Happy Campaign",
+    "timelineRole": "Distribution event · may reuse an existing print",
+    "back": {
+      "image": "/archive/pikachu/backs/Pikachu_No_Rarity_PSA_71427336_1.jpg",
+      "width": 1140,
+      "height": 1917,
+      "rotation": 0,
+      "kind": "design-reference",
+      "note": "Shared Japanese old-back design reference. The exact reverse of this individual specimen has not been documented here.",
+      "sources": [
+        "https://www.psacard.com/cert/71427336/psa"
+      ],
+      "crop": [
+        0.08,
+        0.245,
+        0.84,
+        0.715
+      ]
+    }
+  },
+  "P050": {
+    "history": [
+      "English promotional collectible predating the main English TCG launch.",
+      "Four copies per subject in a 28-card game deck are not four distinct variants."
+    ],
+    "family": "KFC",
+    "timelineRole": "Public release / distribution",
+    "back": {
+      "image": "/archive/pikachu/backs/KFC_Card_1998_back.png",
+      "width": 580,
+      "height": 868,
+      "rotation": 0,
+      "kind": "variant-reference",
+      "note": "Reverse reference for this variant or shared design. This is not asserted to be the back of the exact front specimen pictured.",
+      "sources": [
+        "https://bulbapedia.bulbagarden.net/wiki/1998_KFC_promotional_Pok%C3%A9mon_toys"
+      ]
+    }
+  },
+  "P051": {
+    "history": [
+      "Unusual self-referential comic rules and a nonstandard design; not a regular playable tournament Pokémon card."
+    ],
+    "family": "Ooyama’s Pikachu",
+    "timelineRole": "Public release / distribution",
+    "back": {
+      "image": "/archive/pikachu/backs/Pikachu_No_Rarity_PSA_71427336_1.jpg",
+      "width": 1140,
+      "height": 1917,
+      "rotation": 0,
+      "kind": "design-reference",
+      "note": "Shared Japanese old-back design reference. The exact reverse of this individual specimen has not been documented here.",
+      "sources": [
+        "https://www.psacard.com/cert/71427336/psa"
+      ],
+      "crop": [
+        0.08,
+        0.245,
+        0.84,
+        0.715
+      ]
+    }
+  },
+  "P054": {
+    "history": [
+      "The Pokémon Demo Game was a 24-card teaching pack containing two Pikachu cards. Collector references report distribution in December 1998, with distribution continuing during 1999.",
+      "The loose yellow-cheeked Shadowless Pikachu has no distinguishing print feature that proves it came from a Demo Game pack. Attribution depends on packaging or documented provenance. The image here is a shared reference."
+    ],
+    "family": "Pokémon Demo Game Pikachu",
+    "timelineRole": "Distribution event · may reuse an existing print",
+    "back": {
+      "image": "/archive/pikachu/backs/Pikachu_shadowless_yellow_PSA_118749022_1.jpg",
+      "width": 1140,
+      "height": 1915,
+      "rotation": 0,
+      "kind": "design-reference",
+      "note": "Shared English TCG back reference. Printing differences and specimen-specific marks cannot be inferred from this reference.",
+      "sources": [
+        "https://www.psacard.com/cert/118749022/psa",
+        "https://d1htnxwo4o0jhw.cloudfront.net/cert/181923647/large/0JbHLsms3UeJlNXIgd4nIA.jpg"
+      ],
+      "crop": [
+        0.08,
+        0.245,
+        0.84,
+        0.715
+      ]
+    }
+  },
+  "P052": {
+    "history": [
+      "Two distinct Pikachu cards in the Red Deck."
+    ],
+    "family": "Quick Starter Gift Set Pikachu pair",
+    "timelineRole": "Public release / distribution",
+    "back": {
+      "image": "/archive/pikachu/backs/Pikachu_No_Rarity_PSA_71427336_1.jpg",
+      "width": 1140,
+      "height": 1917,
+      "rotation": 0,
+      "kind": "design-reference",
+      "note": "Shared Japanese old-back design reference. The exact reverse of this individual specimen has not been documented here.",
+      "sources": [
+        "https://www.psacard.com/cert/71427336/psa"
+      ],
+      "crop": [
+        0.08,
+        0.245,
+        0.84,
+        0.715
+      ]
+    }
+  },
+  "P053": {
+    "history": [
+      "Two distinct Pikachu cards in the Red Deck."
+    ],
+    "family": "Quick Starter Gift Set Pikachu pair",
+    "timelineRole": "Public release / distribution",
+    "back": {
+      "image": "/archive/pikachu/backs/Pikachu_No_Rarity_PSA_71427336_1.jpg",
+      "width": 1140,
+      "height": 1917,
+      "rotation": 0,
+      "kind": "design-reference",
+      "note": "Shared Japanese old-back design reference. The exact reverse of this individual specimen has not been documented here.",
+      "sources": [
+        "https://www.psacard.com/cert/71427336/psa"
+      ],
+      "crop": [
+        0.08,
+        0.245,
+        0.84,
+        0.715
+      ]
+    }
+  },
+  "P055": {
+    "history": [
+      "English card distributed with the Japanese CD; exact-stock specimen photograph."
+    ],
+    "family": "Song Best Collection CD",
+    "timelineRole": "Public release / distribution",
+    "back": null
+  },
+  "P056": {
+    "history": [
+      "Base Set launched January 9, 1999.",
+      "This identifies a physical printing; its exact introduction day is not established."
+    ],
+    "family": "English Base Set Pikachu 58/102",
+    "timelineRole": "Physical printing · start date unconfirmed",
+    "back": {
+      "image": "/archive/pikachu/backs/Pikachu_shadowless_yellow_PSA_118749022_1.jpg",
+      "width": 1140,
+      "height": 1915,
+      "rotation": 0,
+      "kind": "design-reference",
+      "note": "Shared English TCG back reference. Printing differences and specimen-specific marks cannot be inferred from this reference.",
+      "sources": [
+        "https://www.psacard.com/cert/118749022/psa",
+        "https://d1htnxwo4o0jhw.cloudfront.net/cert/181923647/large/0JbHLsms3UeJlNXIgd4nIA.jpg"
+      ],
+      "crop": [
+        0.08,
+        0.245,
+        0.84,
+        0.715
+      ]
+    }
+  },
+  "P057": {
+    "history": [
+      "Base Set launched January 9, 1999.",
+      "This identifies a physical printing; its exact introduction day is not established."
+    ],
+    "family": "English Base Set Pikachu 58/102",
+    "timelineRole": "Physical printing · start date unconfirmed",
+    "back": {
+      "image": "/archive/pikachu/backs/Pikachu_shadowless_yellow_PSA_118749022_1.jpg",
+      "width": 1140,
+      "height": 1915,
+      "rotation": 0,
+      "kind": "design-reference",
+      "note": "Shared English TCG back reference. Printing differences and specimen-specific marks cannot be inferred from this reference.",
+      "sources": [
+        "https://www.psacard.com/cert/118749022/psa",
+        "https://d1htnxwo4o0jhw.cloudfront.net/cert/181923647/large/0JbHLsms3UeJlNXIgd4nIA.jpg"
+      ],
+      "crop": [
+        0.08,
+        0.245,
+        0.84,
+        0.715
+      ]
+    }
+  },
+  "P058": {
+    "history": [
+      "Base Set launched January 9, 1999.",
+      "This identifies a physical printing; its exact introduction day is not established."
+    ],
+    "family": "English Base Set Pikachu 58/102",
+    "timelineRole": "Physical printing · start date unconfirmed",
+    "back": {
+      "image": "/archive/pikachu/backs/Pikachu_shadowless_yellow_PSA_118749022_1.jpg",
+      "width": 1140,
+      "height": 1915,
+      "rotation": 0,
+      "kind": "design-reference",
+      "note": "Shared English TCG back reference. Printing differences and specimen-specific marks cannot be inferred from this reference.",
+      "sources": [
+        "https://www.psacard.com/cert/118749022/psa",
+        "https://d1htnxwo4o0jhw.cloudfront.net/cert/181923647/large/0JbHLsms3UeJlNXIgd4nIA.jpg"
+      ],
+      "crop": [
+        0.08,
+        0.245,
+        0.84,
+        0.715
+      ]
+    }
+  },
+  "P059": {
+    "history": [
+      "Base Set launched January 9, 1999.",
+      "This identifies a physical printing; its exact introduction day is not established."
+    ],
+    "family": "English Base Set Pikachu 58/102",
+    "timelineRole": "Physical printing · start date unconfirmed",
+    "back": {
+      "image": "/archive/pikachu/backs/Pikachu_shadowless_yellow_PSA_118749022_1.jpg",
+      "width": 1140,
+      "height": 1915,
+      "rotation": 0,
+      "kind": "design-reference",
+      "note": "Shared English TCG back reference. Printing differences and specimen-specific marks cannot be inferred from this reference.",
+      "sources": [
+        "https://www.psacard.com/cert/118749022/psa",
+        "https://d1htnxwo4o0jhw.cloudfront.net/cert/181923647/large/0JbHLsms3UeJlNXIgd4nIA.jpg"
+      ],
+      "crop": [
+        0.08,
+        0.245,
+        0.84,
+        0.715
+      ]
+    }
+  },
+  "P060": {
+    "history": [
+      "Base Set launched January 9, 1999.",
+      "This identifies a physical printing; its exact introduction day is not established."
+    ],
+    "family": "English Base Set Pikachu 58/102",
+    "timelineRole": "Physical printing · start date unconfirmed",
+    "back": {
+      "image": "/archive/pikachu/backs/Pikachu_shadowless_yellow_PSA_118749022_1.jpg",
+      "width": 1140,
+      "height": 1915,
+      "rotation": 0,
+      "kind": "design-reference",
+      "note": "Shared English TCG back reference. Printing differences and specimen-specific marks cannot be inferred from this reference.",
+      "sources": [
+        "https://www.psacard.com/cert/118749022/psa",
+        "https://d1htnxwo4o0jhw.cloudfront.net/cert/181923647/large/0JbHLsms3UeJlNXIgd4nIA.jpg"
+      ],
+      "crop": [
+        0.08,
+        0.245,
+        0.84,
+        0.715
+      ]
+    }
+  },
+  "P061": {
+    "history": [
+      "Base Set launched January 9, 1999.",
+      "This identifies a physical printing; its exact introduction day is not established."
+    ],
+    "family": "English Base Set Pikachu 58/102",
+    "timelineRole": "Physical printing · start date unconfirmed",
+    "back": {
+      "image": "/archive/pikachu/backs/Pikachu_shadowless_yellow_PSA_118749022_1.jpg",
+      "width": 1140,
+      "height": 1915,
+      "rotation": 0,
+      "kind": "design-reference",
+      "note": "Shared English TCG back reference. Printing differences and specimen-specific marks cannot be inferred from this reference.",
+      "sources": [
+        "https://www.psacard.com/cert/118749022/psa",
+        "https://d1htnxwo4o0jhw.cloudfront.net/cert/181923647/large/0JbHLsms3UeJlNXIgd4nIA.jpg"
+      ],
+      "crop": [
+        0.08,
+        0.245,
+        0.84,
+        0.715
+      ]
+    }
+  },
+  "P062": {
+    "history": [
+      "Hyper CoroCoro Spring issue Japanese insert, in English.",
+      "Distinct from black-star Wizards promo 1."
+    ],
+    "family": "Ivy",
+    "timelineRole": "Public release / distribution",
+    "back": {
+      "image": "/archive/pikachu/backs/Gray_Star_BK_tb20260529162004511.png",
+      "width": 330,
+      "height": 557,
+      "rotation": 0,
+      "kind": "variant-reference",
+      "note": "CGC reverse photograph for this Ivy variant; reference image, not claimed to match the front specimen shown.",
+      "sources": [
+        "https://www.cgcgrading.com/news/articles/ivy-pikachu-variant-guide-2rcgd5Y1tdEpv53E1FkQgu/",
+        "https://images.ctfassets.net/t8bripszr2o9/newsimg-99022ba80f3c92a33e633c0f051efc55/618173569452da0e8e3ede0957b568cf/Gray_Star_BK_tb20260529162004511.png"
+      ]
+    }
+  },
+  "P063": {
+    "history": [
+      "E3 convention distribution.",
+      "Not the later unlimited yellow-cheek Nintendo Power insert."
+    ],
+    "family": "E3",
+    "timelineRole": "Public release / distribution",
+    "back": {
+      "image": "/archive/pikachu/backs/Pikachu_shadowless_yellow_PSA_118749022_1.jpg",
+      "width": 1140,
+      "height": 1915,
+      "rotation": 0,
+      "kind": "design-reference",
+      "note": "Shared English TCG back reference. Printing differences and specimen-specific marks cannot be inferred from this reference.",
+      "sources": [
+        "https://www.psacard.com/cert/118749022/psa",
+        "https://d1htnxwo4o0jhw.cloudfront.net/cert/181923647/large/0JbHLsms3UeJlNXIgd4nIA.jpg"
+      ],
+      "crop": [
+        0.08,
+        0.245,
+        0.84,
+        0.715
+      ]
+    }
+  },
+  "P064": {
+    "history": [
+      "Trainers Volume 1 insert.",
+      "Do not confuse with the custom Snap contest prize Pikachu."
+    ],
+    "family": "Snap",
+    "timelineRole": "Public release / distribution",
+    "back": {
+      "image": "/archive/pikachu/backs/Pikachu_No_Rarity_PSA_71427336_1.jpg",
+      "width": 1140,
+      "height": 1917,
+      "rotation": 0,
+      "kind": "design-reference",
+      "note": "Shared Japanese old-back design reference. The exact reverse of this individual specimen has not been documented here.",
+      "sources": [
+        "https://www.psacard.com/cert/71427336/psa"
+      ],
+      "crop": [
+        0.08,
+        0.245,
+        0.84,
+        0.715
+      ]
+    }
+  },
+  "P065": {
+    "history": [
+      "Second airline campaign background; materially different from plane-right 1998 print."
+    ],
+    "family": "ANA Flying",
+    "timelineRole": "Public release / distribution",
+    "back": {
+      "image": "/archive/pikachu/backs/Pikachu_No_Rarity_PSA_71427336_1.jpg",
+      "width": 1140,
+      "height": 1917,
+      "rotation": 0,
+      "kind": "design-reference",
+      "note": "Shared Japanese old-back design reference. The exact reverse of this individual specimen has not been documented here.",
+      "sources": [
+        "https://www.psacard.com/cert/71427336/psa"
+      ],
+      "crop": [
+        0.08,
+        0.245,
+        0.84,
+        0.715
+      ]
+    }
+  },
+  "P066": {
+    "history": [
+      "First Edition printing.",
+      "Date is the product launch; exact individual run date is not independently established."
+    ],
+    "family": "English Jungle Pikachu 60/64",
+    "timelineRole": "Public release / distribution",
+    "back": {
+      "image": "/archive/pikachu/backs/New_jungle_first_1.jpg",
+      "width": 1140,
+      "height": 1908,
+      "rotation": 0,
+      "kind": "paired",
+      "note": "Reverse photograph paired with the original front in the source gallery. The full source photograph is retained.",
+      "sources": [
+        "https://www.psacard.com/cert/139106603/psa",
+        "https://d1htnxwo4o0jhw.cloudfront.net/cert/194186593/large/ZKsl0sIDHECqC7SyEzpIlw.jpg"
+      ],
+      "crop": [
+        0.08,
+        0.245,
+        0.84,
+        0.715
+      ]
+    }
+  },
+  "P067": {
+    "history": [
+      "Unlimited printing.",
+      "Product launch is recorded separately and does not date this print run."
+    ],
+    "family": "English Jungle Pikachu 60/64",
+    "timelineRole": "Physical printing · start date unconfirmed",
+    "back": {
+      "image": "/archive/pikachu/backs/Pikachu_shadowless_yellow_PSA_118749022_1.jpg",
+      "width": 1140,
+      "height": 1915,
+      "rotation": 0,
+      "kind": "design-reference",
+      "note": "Shared English TCG back reference. Printing differences and specimen-specific marks cannot be inferred from this reference.",
+      "sources": [
+        "https://www.psacard.com/cert/118749022/psa",
+        "https://d1htnxwo4o0jhw.cloudfront.net/cert/181923647/large/0JbHLsms3UeJlNXIgd4nIA.jpg"
+      ],
+      "crop": [
+        0.08,
+        0.245,
+        0.84,
+        0.715
+      ]
+    }
+  },
+  "P068": {
+    "history": [
+      "Found in some 1st Edition Jungle packs, and later distributed in the league in 2001.",
+      "Intentional insert versus error has been debated; do not turn the debate into a release-date certainty."
+    ],
+    "family": "Ivy",
+    "timelineRole": "Public release / distribution",
+    "back": {
+      "image": "/archive/pikachu/backs/Pikachu_shadowless_yellow_PSA_118749022_1.jpg",
+      "width": 1140,
+      "height": 1915,
+      "rotation": 0,
+      "kind": "design-reference",
+      "note": "Shared English TCG back reference. Printing differences and specimen-specific marks cannot be inferred from this reference.",
+      "sources": [
+        "https://www.psacard.com/cert/118749022/psa",
+        "https://d1htnxwo4o0jhw.cloudfront.net/cert/181923647/large/0JbHLsms3UeJlNXIgd4nIA.jpg"
+      ],
+      "crop": [
+        0.08,
+        0.245,
+        0.84,
+        0.715
+      ]
+    }
+  },
+  "P069": {
+    "history": [
+      "Pokémon League distribution."
+    ],
+    "family": "Ivy",
+    "timelineRole": "Public release / distribution",
+    "back": {
+      "image": "/archive/pikachu/backs/Pikachu_shadowless_yellow_PSA_118749022_1.jpg",
+      "width": 1140,
+      "height": 1915,
+      "rotation": 0,
+      "kind": "design-reference",
+      "note": "Shared English TCG back reference. Printing differences and specimen-specific marks cannot be inferred from this reference.",
+      "sources": [
+        "https://www.psacard.com/cert/118749022/psa",
+        "https://d1htnxwo4o0jhw.cloudfront.net/cert/181923647/large/0JbHLsms3UeJlNXIgd4nIA.jpg"
+      ],
+      "crop": [
+        0.08,
+        0.245,
+        0.84,
+        0.715
+      ]
+    }
+  },
+  "P070": {
+    "history": [
+      "Contest accepted entries May 15–June 14.",
+      "Winners announced in July for the August cover issue; promised 20 copies of each winning photo card.",
+      "Exact delivery date and total factory print quantity are unconfirmed."
+    ],
+    "family": "Snap",
+    "timelineRole": "Public release / distribution",
+    "back": {
+      "image": "/archive/pikachu/backs/Pikachu_No_Rarity_PSA_71427336_1.jpg",
+      "width": 1140,
+      "height": 1917,
+      "rotation": 0,
+      "kind": "design-reference",
+      "note": "Shared Japanese old-back design reference. The exact reverse of this individual specimen has not been documented here.",
+      "sources": [
+        "https://www.psacard.com/cert/71427336/psa"
+      ],
+      "crop": [
+        0.08,
+        0.245,
+        0.84,
+        0.715
+      ]
+    }
+  },
+  "P071": {
+    "history": [
+      "Bulbasaur deck, circled 13.",
+      "Exact deck-numbered specimen photograph."
+    ],
+    "family": "Intro Pack: two Pikachu cards",
+    "timelineRole": "Public release / distribution",
+    "back": {
+      "image": "/archive/pikachu/backs/Pikachu_No_Rarity_PSA_71427336_1.jpg",
+      "width": 1140,
+      "height": 1917,
+      "rotation": 0,
+      "kind": "design-reference",
+      "note": "Shared Japanese old-back design reference. The exact reverse of this individual specimen has not been documented here.",
+      "sources": [
+        "https://www.psacard.com/cert/71427336/psa"
+      ],
+      "crop": [
+        0.08,
+        0.245,
+        0.84,
+        0.715
+      ]
+    }
+  },
+  "P072": {
+    "history": [
+      "Intro Pack deck numbering differentiates these from the older Base and Toyota prints."
+    ],
+    "family": "Intro Pack: two Pikachu cards",
+    "timelineRole": "Public release / distribution",
+    "back": {
+      "image": "/archive/pikachu/backs/Pikachu_No_Rarity_PSA_71427336_1.jpg",
+      "width": 1140,
+      "height": 1917,
+      "rotation": 0,
+      "kind": "design-reference",
+      "note": "Shared Japanese old-back design reference. The exact reverse of this individual specimen has not been documented here.",
+      "sources": [
+        "https://www.psacard.com/cert/71427336/psa"
+      ],
+      "crop": [
+        0.08,
+        0.245,
+        0.84,
+        0.715
+      ]
+    }
+  },
+  "P073": {
+    "history": [
+      "Nintendo Power issue 124 insert.",
+      "Often conflated with the earlier red-cheek E3 convention print."
+    ],
+    "family": "E3",
+    "timelineRole": "Public release / distribution",
+    "back": {
+      "image": "/archive/pikachu/backs/Pikachu_shadowless_yellow_PSA_118749022_1.jpg",
+      "width": 1140,
+      "height": 1915,
+      "rotation": 0,
+      "kind": "design-reference",
+      "note": "Shared English TCG back reference. Printing differences and specimen-specific marks cannot be inferred from this reference.",
+      "sources": [
+        "https://www.psacard.com/cert/118749022/psa",
+        "https://d1htnxwo4o0jhw.cloudfront.net/cert/181923647/large/0JbHLsms3UeJlNXIgd4nIA.jpg"
+      ],
+      "crop": [
+        0.08,
+        0.245,
+        0.84,
+        0.715
+      ]
+    }
+  },
+  "P074": {
+    "history": [
+      "Duelist September magazine promotion.",
+      "The standard documented print is 1st Edition; unlimited specimens require individual provenance verification."
+    ],
+    "family": "Duelist magazine W Pikachu",
+    "timelineRole": "Public release / distribution",
+    "back": {
+      "image": "/archive/pikachu/backs/Pikachu_shadowless_yellow_PSA_118749022_1.jpg",
+      "width": 1140,
+      "height": 1915,
+      "rotation": 0,
+      "kind": "design-reference",
+      "note": "Shared English TCG back reference. Printing differences and specimen-specific marks cannot be inferred from this reference.",
+      "sources": [
+        "https://www.psacard.com/cert/118749022/psa",
+        "https://d1htnxwo4o0jhw.cloudfront.net/cert/181923647/large/0JbHLsms3UeJlNXIgd4nIA.jpg"
+      ],
+      "crop": [
+        0.08,
+        0.245,
+        0.84,
+        0.715
+      ]
+    }
+  },
+  "P076": {
+    "history": [
+      "Australian tour promotion.",
+      "Red Tour ran Sep 18–Oct 9; Blue Tour ended Oct 7."
+    ],
+    "family": "Pokétour 1999 stamp",
+    "timelineRole": "Public release / distribution",
+    "back": {
+      "image": "/archive/pikachu/backs/Pikachu_shadowless_yellow_PSA_118749022_1.jpg",
+      "width": 1140,
+      "height": 1915,
+      "rotation": 0,
+      "kind": "design-reference",
+      "note": "Shared English TCG back reference. Printing differences and specimen-specific marks cannot be inferred from this reference.",
+      "sources": [
+        "https://www.psacard.com/cert/118749022/psa",
+        "https://d1htnxwo4o0jhw.cloudfront.net/cert/181923647/large/0JbHLsms3UeJlNXIgd4nIA.jpg"
+      ],
+      "crop": [
+        0.08,
+        0.245,
+        0.84,
+        0.715
+      ]
+    }
+  },
+  "P080": {
+    "history": [
+      "Meal promotion and separately offered Poké Ball metal collectible.",
+      "Red/blue packaging is not a new Pikachu card face."
+    ],
+    "family": "Burger King Pikachu card and metal collectible",
+    "timelineRole": "Public release / distribution",
+    "back": {
+      "image": "/archive/pikachu/backs/Gallery_069.jpg",
+      "width": 1140,
+      "height": 1917,
+      "rotation": 270,
+      "kind": "paired",
+      "note": "Reverse photograph paired with the original front in the source gallery. The full source photograph is retained.",
+      "sources": [
+        "https://www.psacard.com/psasetregistry/tcg/famous-figures/pokemon-pikachu-english-master-set/imagegallery/369832",
+        "https://d1htnxwo4o0jhw.cloudfront.net/cert/181248665/large/AY2lmvSABU-LRmVWG3HSrQ.jpg"
+      ],
+      "crop": [
+        0.08,
+        0.245,
+        0.84,
+        0.715
+      ]
+    }
+  },
+  "P082": {
+    "history": [
+      "Meal promotion and separately offered Poké Ball metal collectible.",
+      "Red/blue packaging is not a new Pikachu card face."
+    ],
+    "family": "Burger King Pikachu card and metal collectible",
+    "timelineRole": "Public release / distribution",
+    "back": null
+  },
+  "P077": {
+    "history": [
+      "Theater ticket promotion.",
+      "Stamp errors share the promotional issue; there is no independently established launch day for each error."
+    ],
+    "family": "First Movie Pikachu promo 4",
+    "timelineRole": "Public release / distribution",
+    "back": {
+      "image": "/archive/pikachu/backs/Pikachu_shadowless_yellow_PSA_118749022_1.jpg",
+      "width": 1140,
+      "height": 1915,
+      "rotation": 0,
+      "kind": "design-reference",
+      "note": "Shared English TCG back reference. Printing differences and specimen-specific marks cannot be inferred from this reference.",
+      "sources": [
+        "https://www.psacard.com/cert/118749022/psa",
+        "https://d1htnxwo4o0jhw.cloudfront.net/cert/181923647/large/0JbHLsms3UeJlNXIgd4nIA.jpg"
+      ],
+      "crop": [
+        0.08,
+        0.245,
+        0.84,
+        0.715
+      ]
+    }
+  },
+  "P078": {
+    "history": [
+      "Stamp error of the movie promotion.",
+      "No separately dated release; exact specimen image still needed."
+    ],
+    "family": "First Movie Pikachu promo 4",
+    "timelineRole": "Production error",
+    "back": {
+      "image": "/archive/pikachu/backs/Pikachu_shadowless_yellow_PSA_118749022_1.jpg",
+      "width": 1140,
+      "height": 1915,
+      "rotation": 0,
+      "kind": "design-reference",
+      "note": "Shared English TCG back reference. Printing differences and specimen-specific marks cannot be inferred from this reference.",
+      "sources": [
+        "https://www.psacard.com/cert/118749022/psa",
+        "https://d1htnxwo4o0jhw.cloudfront.net/cert/181923647/large/0JbHLsms3UeJlNXIgd4nIA.jpg"
+      ],
+      "crop": [
+        0.08,
+        0.245,
+        0.84,
+        0.715
+      ]
+    }
+  },
+  "P079": {
+    "history": [
+      "Stamp error of the movie promotion.",
+      "No separately dated release; exact specimen image still needed."
+    ],
+    "family": "First Movie Pikachu promo 4",
+    "timelineRole": "Production error",
+    "back": {
+      "image": "/archive/pikachu/backs/Pikachu_shadowless_yellow_PSA_118749022_1.jpg",
+      "width": 1140,
+      "height": 1915,
+      "rotation": 0,
+      "kind": "design-reference",
+      "note": "Shared English TCG back reference. Printing differences and specimen-specific marks cannot be inferred from this reference.",
+      "sources": [
+        "https://www.psacard.com/cert/118749022/psa",
+        "https://d1htnxwo4o0jhw.cloudfront.net/cert/181923647/large/0JbHLsms3UeJlNXIgd4nIA.jpg"
+      ],
+      "crop": [
+        0.08,
+        0.245,
+        0.84,
+        0.715
+      ]
+    }
+  },
+  "P084": {
+    "history": [
+      "Logo colors blue/black/green/red and foil textures identify successive printings.",
+      "Do not assume every possible logo × foil combination exists.",
+      "Exact complete print matrix remains open."
+    ],
+    "family": "Topps Series 1 Pikachu #25",
+    "timelineRole": "Public release / distribution",
+    "back": null
+  },
+  "P085": {
+    "history": [
+      "Logo colors blue/black/green/red and foil textures identify successive printings.",
+      "Do not assume every possible logo × foil combination exists.",
+      "Exact complete print matrix remains open."
+    ],
+    "family": "Topps Series 1 Pikachu #25",
+    "timelineRole": "Public release / distribution",
+    "back": {
+      "image": "/archive/pikachu/backs/Gallery_131.jpg",
+      "width": 1140,
+      "height": 1918,
+      "rotation": 270,
+      "kind": "paired",
+      "note": "Reverse photograph paired with the original front in the source gallery. The full source photograph is retained.",
+      "sources": [
+        "https://www.psacard.com/psasetregistry/tcg/famous-figures/pokemon-pikachu-english-master-set/imagegallery/369832",
+        "https://d1htnxwo4o0jhw.cloudfront.net/cert/137494101/large/7pdYeZ93gkqpymsYi3-pIg.jpg"
+      ],
+      "crop": [
+        0.08,
+        0.245,
+        0.84,
+        0.715
+      ]
+    }
+  },
+  "P086": {
+    "history": [
+      "Logo colors blue/black/green/red and foil textures identify successive printings.",
+      "Do not assume every possible logo × foil combination exists.",
+      "Exact complete print matrix remains open."
+    ],
+    "family": "Topps Series 1 Pikachu #25",
+    "timelineRole": "Public release / distribution",
+    "back": {
+      "image": "/archive/pikachu/backs/Gallery_133.jpg",
+      "width": 1140,
+      "height": 1917,
+      "rotation": 270,
+      "kind": "paired",
+      "note": "Reverse photograph paired with the original front in the source gallery. The full source photograph is retained.",
+      "sources": [
+        "https://www.psacard.com/psasetregistry/tcg/famous-figures/pokemon-pikachu-english-master-set/imagegallery/369832",
+        "https://d1htnxwo4o0jhw.cloudfront.net/cert/159488913/large/4I_S2NSXy0aKSaSGysaelQ.jpg"
+      ],
+      "crop": [
+        0.08,
+        0.245,
+        0.84,
+        0.715
+      ]
+    }
+  },
+  "P088": {
+    "history": [
+      "Anime character design, distinct from species #25.",
+      "The photographed family front does not establish each foil texture."
+    ],
+    "family": "Topps Series 1 TV2 Pikachu",
+    "timelineRole": "Public release / distribution",
+    "back": {
+      "image": "/archive/pikachu/backs/Topps_series_1_TV2_back.jpg",
+      "width": 834,
+      "height": 1228,
+      "rotation": 0,
+      "kind": "variant-reference",
+      "note": "Reverse reference for this variant or shared design. This is not asserted to be the back of the exact front specimen pictured.",
+      "sources": [
+        "https://bulbapedia.bulbagarden.net/wiki/Pok%C3%A9mon_Trading_Cards_series_1",
+        "https://archives.bulbagarden.net/media/upload/f/fb/Topps_series_1_TV2_back.jpg"
+      ]
+    }
+  },
+  "P089": {
+    "history": [
+      "Anime character design, distinct from species #25.",
+      "The photographed family front does not establish each foil texture."
+    ],
+    "family": "Topps Series 1 TV2 Pikachu",
+    "timelineRole": "Public release / distribution",
+    "back": {
+      "image": "/archive/pikachu/backs/Gallery_108.jpg",
+      "width": 1140,
+      "height": 1911,
+      "rotation": 0,
+      "kind": "paired",
+      "note": "Reverse photograph paired with the original front in the source gallery. The full source photograph is retained.",
+      "sources": [
+        "https://www.psacard.com/psasetregistry/tcg/famous-figures/pokemon-pikachu-english-master-set/imagegallery/369832",
+        "https://d1htnxwo4o0jhw.cloudfront.net/cert/140971951/large/DyaiieJJ_UeXP1UIxWGPEQ.jpg"
+      ],
+      "crop": [
+        0.08,
+        0.245,
+        0.84,
+        0.715
+      ]
+    }
+  },
+  "P091": {
+    "history": [
+      "Tin-topper Pikachu card.",
+      "Original distribution date needs corroboration; placed in a period band, not a fabricated day."
+    ],
+    "family": "Topps",
+    "timelineRole": "Public release / distribution",
+    "back": {
+      "image": "/archive/pikachu/backs/Topps_series_1_tt1_back.jpg",
+      "width": 1224,
+      "height": 2212,
+      "rotation": 0,
+      "kind": "variant-reference",
+      "note": "Reverse reference for this variant or shared design. This is not asserted to be the back of the exact front specimen pictured.",
+      "sources": [
+        "https://bulbapedia.bulbagarden.net/wiki/Pok%C3%A9mon_Trading_Cards_series_1",
+        "https://archives.bulbagarden.net/media/upload/6/62/Topps_series_1_tt1_back.jpg"
+      ]
+    }
+  },
+  "P092": {
+    "history": [
+      "European promotional Pikachu #25 design.",
+      "Original distribution date needs corroboration; placed in a period band, not a fabricated day."
+    ],
+    "family": "Topps",
+    "timelineRole": "Public release / distribution",
+    "back": null
+  },
+  "P093": {
+    "history": [
+      "European promotional TV2 Pikachu design.",
+      "Original distribution date needs corroboration; placed in a period band, not a fabricated day."
+    ],
+    "family": "Topps",
+    "timelineRole": "Public release / distribution",
+    "back": null
+  },
+  "P094": {
+    "history": [
+      "Oversized album promotional card.",
+      "Original distribution date needs corroboration; placed in a period band, not a fabricated day."
+    ],
+    "family": "Topps",
+    "timelineRole": "Public release / distribution",
+    "back": {
+      "image": "/archive/pikachu/backs/Topps_series_1_album_holo_back.jpg",
+      "width": 1220,
+      "height": 1634,
+      "rotation": 0,
+      "kind": "variant-reference",
+      "note": "Reverse reference for this variant or shared design. This is not asserted to be the back of the exact front specimen pictured.",
+      "sources": [
+        "https://bulbapedia.bulbagarden.net/wiki/Pok%C3%A9mon_Trading_Cards_series_1",
+        "https://archives.bulbagarden.net/media/upload/5/51/Topps_series_1_album_holo_back.jpg"
+      ]
+    }
+  },
+  "P118": {
+    "history": [
+      "Observed specimen; no separately dated release."
+    ],
+    "family": "Base",
+    "timelineRole": "Production error · no separate release",
+    "back": {
+      "image": "/archive/pikachu/backs/Gallery_073.jpg",
+      "width": 1140,
+      "height": 1916,
+      "rotation": 0,
+      "kind": "variant-reference",
+      "note": "Variant-specific reverse reference from the cited source. The original photograph is retained; this is not asserted to be paired with the front specimen shown.",
+      "sources": [
+        "https://www.psacard.com/psasetregistry/tcg/famous-figures/pokemon-pikachu-english-master-set/imagegallery/369832",
+        "https://d1htnxwo4o0jhw.cloudfront.net/cert/140406207/large/wQM0XYGpV0Sr4iDdqtr_2w.jpg"
+      ],
+      "crop": [
+        0.08,
+        0.245,
+        0.84,
+        0.715
+      ]
+    }
+  },
+  "P119": {
+    "history": [
+      "Observed specimen; no separately dated release."
+    ],
+    "family": "Base",
+    "timelineRole": "Production error · no separate release",
+    "back": {
+      "image": "/archive/pikachu/backs/Pikachu_shadowless_yellow_PSA_118749022_1.jpg",
+      "width": 1140,
+      "height": 1915,
+      "rotation": 0,
+      "kind": "design-reference",
+      "note": "Shared English TCG back reference only. This does not document the reverse of the pictured production-error specimen.",
+      "sources": [
+        "https://www.psacard.com/cert/118749022/psa",
+        "https://d1htnxwo4o0jhw.cloudfront.net/cert/181923647/large/0JbHLsms3UeJlNXIgd4nIA.jpg"
+      ],
+      "crop": [
+        0.08,
+        0.245,
+        0.84,
+        0.715
+      ]
+    }
+  },
+  "P120": {
+    "history": [
+      "Observed specimen; no separately dated release."
+    ],
+    "family": "Base",
+    "timelineRole": "Production error · no separate release",
+    "back": {
+      "image": "/archive/pikachu/backs/EF_Base_16.jpg",
+      "width": 1118,
+      "height": 800,
+      "rotation": 0,
+      "kind": "paired",
+      "note": "Reverse area of the original side-by-side comparison photograph. The black transferred stamp impression is a reverse-side printing feature.",
+      "sources": [
+        "https://www.elitefourum.com/t/base-pikachu-artwork-card-variations/15059",
+        "https://efour.b-cdn.net/uploads/default/original/3X/f/a/fae2023d1c0fae45282ce04d4c3e500c59a88d0a.jpeg"
+      ],
+      "crop": [
+        0.5,
+        0,
+        0.5,
+        1
+      ]
+    }
+  },
+  "P121": {
+    "history": [
+      "Observed specimen; no separately dated release."
+    ],
+    "family": "Base",
+    "timelineRole": "Production error · no separate release",
+    "back": {
+      "image": "/archive/pikachu/backs/EF_Base_17.jpg",
+      "width": 1067,
+      "height": 800,
+      "rotation": 0,
+      "kind": "variant-reference",
+      "note": "Close-up photograph of the white transferred stamp impression on the reverse. This documents the reverse-side printing feature; it is not a complete back scan or a separate front-and-back specimen pair.",
+      "sources": [
+        "https://www.elitefourum.com/t/base-pikachu-artwork-card-variations/15059",
+        "https://efour.b-cdn.net/uploads/default/original/3X/e/2/e22990e45ec8b2edbd64b9a1e802e82adf932acf.jpeg"
+      ]
+    }
+  },
+  "P125": {
+    "history": [
+      "Reported repeating error; exact specimen image needed."
+    ],
+    "family": "Base",
+    "timelineRole": "Production error · no separate release",
+    "back": {
+      "image": "/archive/pikachu/backs/Pikachu_shadowless_yellow_PSA_118749022_1.jpg",
+      "width": 1140,
+      "height": 1915,
+      "rotation": 0,
+      "kind": "design-reference",
+      "note": "Shared English TCG back reference only. This does not document the reverse of the pictured production-error specimen.",
+      "sources": [
+        "https://www.psacard.com/cert/118749022/psa",
+        "https://d1htnxwo4o0jhw.cloudfront.net/cert/181923647/large/0JbHLsms3UeJlNXIgd4nIA.jpg"
+      ],
+      "crop": [
+        0.08,
+        0.245,
+        0.84,
+        0.715
+      ]
+    }
+  },
+  "P096": {
+    "history": [
+      "Jumbo specimen photograph; exact issue day unconfirmed.",
+      "Reverse reads Not For Play Use."
+    ],
+    "family": "TopDeck",
+    "timelineRole": "Public release / distribution",
+    "back": null
+  },
+  "P097": {
+    "history": [
+      "Japanese expansion release was February 4, 2000.",
+      "December 10, 1999 is often carried over from the Neo Premium File; that file contains the nine Johto starter cards, not Pikachu."
+    ],
+    "family": "Neo Genesis",
+    "timelineRole": "Public release / distribution",
+    "back": {
+      "image": "/archive/pikachu/backs/Pikachu_No_Rarity_PSA_71427336_1.jpg",
+      "width": 1140,
+      "height": 1917,
+      "rotation": 0,
+      "kind": "design-reference",
+      "note": "Shared Japanese old-back design reference. The exact reverse of this individual specimen has not been documented here.",
+      "sources": [
+        "https://www.psacard.com/cert/71427336/psa"
+      ],
+      "crop": [
+        0.08,
+        0.245,
+        0.84,
+        0.715
+      ]
+    }
+  },
+  "P098": {
+    "history": [
+      "Reprints Arita artwork with Base Set 2 symbol and new number."
+    ],
+    "family": "Base Set 2",
+    "timelineRole": "Public release / distribution",
+    "back": {
+      "image": "/archive/pikachu/backs/Pikachu_shadowless_yellow_PSA_118749022_1.jpg",
+      "width": 1140,
+      "height": 1915,
+      "rotation": 0,
+      "kind": "design-reference",
+      "note": "Shared English TCG back reference. Printing differences and specimen-specific marks cannot be inferred from this reference.",
+      "sources": [
+        "https://www.psacard.com/cert/118749022/psa",
+        "https://d1htnxwo4o0jhw.cloudfront.net/cert/181923647/large/0JbHLsms3UeJlNXIgd4nIA.jpg"
+      ],
+      "crop": [
+        0.08,
+        0.245,
+        0.84,
+        0.715
+      ]
+    }
+  },
+  "P100": {
+    "history": [
+      "August cover-dated Bessatsu CoroCoro insert."
+    ],
+    "family": "Pikachu + Pichu jumbo",
+    "timelineRole": "Public release / distribution",
+    "back": null
+  },
+  "P102": {
+    "history": [
+      "First Edition printing.",
+      "Date is the product launch; exact individual run date is not independently established."
+    ],
+    "family": "English Lt. Surge’s Pikachu 81/132",
+    "timelineRole": "Public release / distribution",
+    "back": {
+      "image": "/archive/pikachu/backs/Pikachu_gym1_first_PSA_79986161_1.jpg",
+      "width": 1140,
+      "height": 1911,
+      "rotation": 0,
+      "kind": "paired",
+      "note": "Reverse photograph paired with the original front in the source gallery. The full source photograph is retained.",
+      "sources": [
+        "https://www.psacard.com/cert/79986161/psa",
+        "https://d1htnxwo4o0jhw.cloudfront.net/cert/146678691/large/RNHDJKSfCkm2yckArMqr4g.jpg"
+      ],
+      "crop": [
+        0.08,
+        0.245,
+        0.84,
+        0.715
+      ]
+    }
+  },
+  "P103": {
+    "history": [
+      "Unlimited printing.",
+      "Product launch is recorded separately and does not date this print run."
+    ],
+    "family": "English Lt. Surge’s Pikachu 81/132",
+    "timelineRole": "Physical printing · start date unconfirmed",
+    "back": {
+      "image": "/archive/pikachu/backs/Pikachu_shadowless_yellow_PSA_118749022_1.jpg",
+      "width": 1140,
+      "height": 1915,
+      "rotation": 0,
+      "kind": "design-reference",
+      "note": "Shared English TCG back reference. Printing differences and specimen-specific marks cannot be inferred from this reference.",
+      "sources": [
+        "https://www.psacard.com/cert/118749022/psa",
+        "https://d1htnxwo4o0jhw.cloudfront.net/cert/181923647/large/0JbHLsms3UeJlNXIgd4nIA.jpg"
+      ],
+      "crop": [
+        0.08,
+        0.245,
+        0.84,
+        0.715
+      ]
+    }
+  },
+  "P104": {
+    "history": [
+      "Sold at Pokémon Park 2000, Sydney University.",
+      "Nine language cards in the collection; there is no Japanese-language member.",
+      "Only the English birthday card is within the requested language scope."
+    ],
+    "family": "World Collection",
+    "timelineRole": "Public release / distribution",
+    "back": {
+      "image": "/archive/pikachu/backs/Pikachu_shadowless_yellow_PSA_118749022_1.jpg",
+      "width": 1140,
+      "height": 1915,
+      "rotation": 0,
+      "kind": "design-reference",
+      "note": "Shared English TCG back reference. Printing differences and specimen-specific marks cannot be inferred from this reference.",
+      "sources": [
+        "https://www.psacard.com/cert/118749022/psa",
+        "https://d1htnxwo4o0jhw.cloudfront.net/cert/181923647/large/0JbHLsms3UeJlNXIgd4nIA.jpg"
+      ],
+      "crop": [
+        0.08,
+        0.245,
+        0.84,
+        0.715
+      ]
+    }
+  },
+  "P105": {
+    "history": [
+      "First Edition printing.",
+      "Date is the product launch; exact individual run date is not independently established."
+    ],
+    "family": "English Lt. Surge’s Pikachu 84/132",
+    "timelineRole": "Public release / distribution",
+    "back": {
+      "image": "/archive/pikachu/backs/New_gym2_first_1.jpg",
+      "width": 1140,
+      "height": 1915,
+      "rotation": 0,
+      "kind": "paired",
+      "note": "Reverse photograph paired with the original front in the source gallery. The full source photograph is retained.",
+      "sources": [
+        "https://www.psacard.com/cert/145383390/psa",
+        "https://d1htnxwo4o0jhw.cloudfront.net/cert/198722073/large/dIwn74YfdEauQmhjMbLvkQ.jpg"
+      ],
+      "crop": [
+        0.08,
+        0.245,
+        0.84,
+        0.715
+      ]
+    }
+  },
+  "P106": {
+    "history": [
+      "Unlimited printing.",
+      "Product launch is recorded separately and does not date this print run."
+    ],
+    "family": "English Lt. Surge’s Pikachu 84/132",
+    "timelineRole": "Physical printing · start date unconfirmed",
+    "back": {
+      "image": "/archive/pikachu/backs/Pikachu_shadowless_yellow_PSA_118749022_1.jpg",
+      "width": 1140,
+      "height": 1915,
+      "rotation": 0,
+      "kind": "design-reference",
+      "note": "Shared English TCG back reference. Printing differences and specimen-specific marks cannot be inferred from this reference.",
+      "sources": [
+        "https://www.psacard.com/cert/118749022/psa",
+        "https://d1htnxwo4o0jhw.cloudfront.net/cert/181923647/large/0JbHLsms3UeJlNXIgd4nIA.jpg"
+      ],
+      "crop": [
+        0.08,
+        0.245,
+        0.84,
+        0.715
+      ]
+    }
+  },
+  "P107": {
+    "history": [
+      "VHS/DVD pack-in.",
+      "Nishida Vending artwork.",
+      "A later Pikachu Center stamp should not be invented for this early print."
+    ],
+    "family": "Power of One",
+    "timelineRole": "Public release / distribution",
+    "back": {
+      "image": "/archive/pikachu/backs/Pikachu_shadowless_yellow_PSA_118749022_1.jpg",
+      "width": 1140,
+      "height": 1915,
+      "rotation": 0,
+      "kind": "design-reference",
+      "note": "Shared English TCG back reference. Printing differences and specimen-specific marks cannot be inferred from this reference.",
+      "sources": [
+        "https://www.psacard.com/cert/118749022/psa",
+        "https://d1htnxwo4o0jhw.cloudfront.net/cert/181923647/large/0JbHLsms3UeJlNXIgd4nIA.jpg"
+      ],
+      "crop": [
+        0.08,
+        0.245,
+        0.84,
+        0.715
+      ]
+    }
+  },
+  "P108": {
+    "history": [
+      "First Edition printing.",
+      "Date is the product launch; exact individual run date is not independently established."
+    ],
+    "family": "English Neo Genesis Pikachu 70/111",
+    "timelineRole": "Public release / distribution",
+    "back": {
+      "image": "/archive/pikachu/backs/New_neo_first_1.jpg",
+      "width": 1140,
+      "height": 1916,
+      "rotation": 0,
+      "kind": "paired",
+      "note": "Reverse photograph paired with the original front in the source gallery. The full source photograph is retained.",
+      "sources": [
+        "https://www.psacard.com/cert/103312989/psa",
+        "https://d1htnxwo4o0jhw.cloudfront.net/cert/171635248/large/YXlAYsGeNUW_gUfBLakoxw.jpg"
+      ],
+      "crop": [
+        0.08,
+        0.245,
+        0.84,
+        0.715
+      ]
+    }
+  },
+  "P109": {
+    "history": [
+      "Unlimited printing.",
+      "Product launch is recorded separately and does not date this print run.",
+      "This run may fall outside 1996–2000; retained as a flagged product-family reference."
+    ],
+    "family": "English Neo Genesis Pikachu 70/111",
+    "timelineRole": "Physical printing · start date unconfirmed",
+    "back": {
+      "image": "/archive/pikachu/backs/Pikachu_shadowless_yellow_PSA_118749022_1.jpg",
+      "width": 1140,
+      "height": 1915,
+      "rotation": 0,
+      "kind": "design-reference",
+      "note": "Shared English TCG back reference. Printing differences and specimen-specific marks cannot be inferred from this reference.",
+      "sources": [
+        "https://www.psacard.com/cert/118749022/psa",
+        "https://d1htnxwo4o0jhw.cloudfront.net/cert/181923647/large/0JbHLsms3UeJlNXIgd4nIA.jpg"
+      ],
+      "crop": [
+        0.08,
+        0.245,
+        0.84,
+        0.715
+      ]
+    }
+  },
+  "P099": {
+    "history": [
+      "Often called the fourth print / UK print.",
+      "The copyright line identifies a physical print; it does not provide an exact release day."
+    ],
+    "family": "Base",
+    "timelineRole": "Public release / distribution",
+    "back": {
+      "image": "/archive/pikachu/backs/Pikachu_shadowless_yellow_PSA_118749022_1.jpg",
+      "width": 1140,
+      "height": 1915,
+      "rotation": 0,
+      "kind": "design-reference",
+      "note": "Shared English TCG back reference. Printing differences and specimen-specific marks cannot be inferred from this reference.",
+      "sources": [
+        "https://www.psacard.com/cert/118749022/psa",
+        "https://d1htnxwo4o0jhw.cloudfront.net/cert/181923647/large/0JbHLsms3UeJlNXIgd4nIA.jpg"
+      ],
+      "crop": [
+        0.08,
+        0.245,
+        0.84,
+        0.715
+      ]
+    }
+  },
+  "P110": {
+    "history": [
+      "Chocolate collectible.",
+      "Separate from the silver and gold product families."
+    ],
+    "family": "Meiji",
+    "timelineRole": "Public release / distribution",
+    "back": {
+      "image": "/archive/pikachu/backs/Gallery_246.jpg",
+      "width": 1140,
+      "height": 1913,
+      "rotation": 0,
+      "kind": "paired",
+      "note": "Reverse photograph paired with the original front in the source gallery. The full source photograph is retained.",
+      "sources": [
+        "https://www.psacard.com/psasetregistry/tcg/pokemon-sets/2000-pokemon-japanese-meiji-promo/imagegallery/621556",
+        "https://d1htnxwo4o0jhw.cloudfront.net/cert/152018522/large/cQ1IpV8pnEqbx1gZAs6yRA.jpg"
+      ],
+      "crop": [
+        0.08,
+        0.245,
+        0.84,
+        0.715
+      ]
+    }
+  },
+  "P111": {
+    "history": [
+      "Collectors and grading labels identify separate silver/gold Pikachu cards, but exact product identities and their release days need a package-backed survey.",
+      "No exact scan included."
+    ],
+    "family": "Meiji Silver / Gold Pikachu",
+    "timelineRole": "Public release / distribution",
+    "back": {
+      "image": "/archive/pikachu/backs/Gallery_250.jpg",
+      "width": 1140,
+      "height": 1925,
+      "rotation": 0,
+      "kind": "paired",
+      "note": "Reverse photograph paired with the original front in the source gallery. The full source photograph is retained.",
+      "sources": [
+        "https://www.psacard.com/psasetregistry/tcg/pokemon-sets/2000-pokemon-japanese-meiji-promo/imagegallery/621556",
+        "https://d1htnxwo4o0jhw.cloudfront.net/cert/145951549/large/7soEQLaQhUicTNzbs77Law.jpg"
+      ],
+      "crop": [
+        0.08,
+        0.245,
+        0.84,
+        0.715
+      ]
+    }
+  },
+  "P112": {
+    "history": [
+      "Collectors and grading labels identify separate silver/gold Pikachu cards, but exact product identities and their release days need a package-backed survey.",
+      "No exact scan included."
+    ],
+    "family": "Meiji Silver / Gold Pikachu",
+    "timelineRole": "Public release / distribution",
+    "back": {
+      "image": "/archive/pikachu/backs/Gallery_248.jpg",
+      "width": 1140,
+      "height": 1913,
+      "rotation": 0,
+      "kind": "paired",
+      "note": "Reverse photograph paired with the original front in the source gallery. The full source photograph is retained.",
+      "sources": [
+        "https://www.psacard.com/psasetregistry/tcg/pokemon-sets/2000-pokemon-japanese-meiji-promo/imagegallery/621556",
+        "https://d1htnxwo4o0jhw.cloudfront.net/cert/146852157/large/BKwjtR_Uxk6y2a5AlmMXpg.jpg"
+      ],
+      "crop": [
+        0.08,
+        0.245,
+        0.84,
+        0.715
+      ]
+    }
+  },
+  "P113": {
+    "history": [
+      "The four named Chrome finishes are separate physical parallels, not four release dates."
+    ],
+    "family": "Topps Chrome #25",
+    "timelineRole": "Public release / distribution",
+    "back": {
+      "image": "/archive/pikachu/backs/Topps_chrome_1_25_back.jpg",
+      "width": 696,
+      "height": 502,
+      "rotation": 0,
+      "kind": "variant-reference",
+      "note": "Reverse reference for this variant or shared design. This is not asserted to be the back of the exact front specimen pictured.",
+      "sources": [
+        "https://bulbapedia.bulbagarden.net/wiki/Pok%C3%A9mon_Chrome_Trading_Cards_Series_1",
+        "https://archives.bulbagarden.net/media/upload/c/ce/Topps_chrome_1_25_back.jpg"
+      ]
+    }
+  },
+  "P114": {
+    "history": [
+      "The four named Chrome finishes are separate physical parallels, not four release dates."
+    ],
+    "family": "Topps Chrome #25",
+    "timelineRole": "Public release / distribution",
+    "back": null
+  },
+  "P115": {
+    "history": [
+      "The four named Chrome finishes are separate physical parallels, not four release dates."
+    ],
+    "family": "Topps Chrome #25",
+    "timelineRole": "Public release / distribution",
+    "back": {
+      "image": "/archive/pikachu/backs/Gallery_218.jpg",
+      "width": 950,
+      "height": 1588,
+      "rotation": 270,
+      "kind": "variant-reference",
+      "note": "Variant-specific reverse reference from the cited source. The original photograph is retained; this is not asserted to be paired with the front specimen shown.",
+      "sources": [
+        "https://www.psacard.com/psasetregistry/tcg/famous-figures/pokemon-pikachu-english-master-set/imagegallery/369832",
+        "https://d1htnxwo4o0jhw.cloudfront.net/cert/124531041/large/354415692.jpg"
+      ],
+      "crop": [
+        0.08,
+        0.245,
+        0.84,
+        0.715
+      ]
+    }
+  },
+  "P116": {
+    "history": [
+      "The four named Chrome finishes are separate physical parallels, not four release dates."
+    ],
+    "family": "Topps Chrome #25",
+    "timelineRole": "Public release / distribution",
+    "back": {
+      "image": "/archive/pikachu/backs/Gallery_220.jpg",
+      "width": 1140,
+      "height": 1923,
+      "rotation": 270,
+      "kind": "variant-reference",
+      "note": "Variant-specific reverse reference from the cited source. The original photograph is retained; this is not asserted to be paired with the front specimen shown.",
+      "sources": [
+        "https://www.psacard.com/psasetregistry/tcg/famous-figures/pokemon-pikachu-english-master-set/imagegallery/369832",
+        "https://d1htnxwo4o0jhw.cloudfront.net/cert/162795688/large/EF0n8Xu0MkaCKK5QS1HhWQ.jpg"
+      ],
+      "crop": [
+        0.08,
+        0.245,
+        0.84,
+        0.715
+      ]
+    }
+  },
+  "P126": {
+    "history": [
+      "Educational set specimen photograph; exact campaign date remains unconfirmed.",
+      "Photo also shows Energy cards."
+    ],
+    "family": "Teach Set 2000",
+    "timelineRole": "Physical variant / date context",
+    "back": null
+  },
+  "X01": {
+    "history": [
+      "2♦",
+      "This record documents the pictured design or finish within its licensed product family. The catalog year supplies product context; it does not establish the exact manufacturing or distribution day of this specimen."
+    ],
+    "family": "Bicycle playing cards",
+    "timelineRole": "Licensed product context",
+    "back": {
+      "image": "/archive/pikachu/backs/Gallery_003.jpg",
+      "width": 1140,
+      "height": 1920,
+      "rotation": 0,
+      "kind": "paired",
+      "note": "Reverse photograph paired with the original front in the source gallery. The full source photograph is retained.",
+      "sources": [
+        "https://www.psacard.com/psasetregistry/tcg/famous-figures/pokemon-pikachu-english-master-set/imagegallery/369832",
+        "https://d1htnxwo4o0jhw.cloudfront.net/cert/167862114/large/VebYAKS_bUSoTSYpNTH5KQ.jpg"
+      ],
+      "crop": [
+        0.08,
+        0.245,
+        0.84,
+        0.715
+      ]
+    }
+  },
+  "X02": {
+    "history": [
+      "3♦",
+      "This record documents the pictured design or finish within its licensed product family. The catalog year supplies product context; it does not establish the exact manufacturing or distribution day of this specimen."
+    ],
+    "family": "Bicycle playing cards",
+    "timelineRole": "Licensed product context",
+    "back": {
+      "image": "/archive/pikachu/backs/Gallery_005.jpg",
+      "width": 1140,
+      "height": 1900,
+      "rotation": 0,
+      "kind": "paired",
+      "note": "Reverse photograph paired with the original front in the source gallery. The full source photograph is retained.",
+      "sources": [
+        "https://www.psacard.com/psasetregistry/tcg/famous-figures/pokemon-pikachu-english-master-set/imagegallery/369832",
+        "https://d1htnxwo4o0jhw.cloudfront.net/cert/167862115/large/q8e3AsE00kGUudnXgDKo_A.jpg"
+      ],
+      "crop": [
+        0.08,
+        0.245,
+        0.84,
+        0.715
+      ]
+    }
+  },
+  "X03": {
+    "history": [
+      "4♦",
+      "This record documents the pictured design or finish within its licensed product family. The catalog year supplies product context; it does not establish the exact manufacturing or distribution day of this specimen."
+    ],
+    "family": "Bicycle playing cards",
+    "timelineRole": "Licensed product context",
+    "back": {
+      "image": "/archive/pikachu/backs/Gallery_007.jpg",
+      "width": 1140,
+      "height": 1916,
+      "rotation": 0,
+      "kind": "paired",
+      "note": "Reverse photograph paired with the original front in the source gallery. The full source photograph is retained.",
+      "sources": [
+        "https://www.psacard.com/psasetregistry/tcg/famous-figures/pokemon-pikachu-english-master-set/imagegallery/369832",
+        "https://d1htnxwo4o0jhw.cloudfront.net/cert/148972631/large/f4gZvMzuiE-pc5m-OHggeA.jpg"
+      ],
+      "crop": [
+        0.08,
+        0.245,
+        0.84,
+        0.715
+      ]
+    }
+  },
+  "X04": {
+    "history": [
+      "5♦",
+      "This record documents the pictured design or finish within its licensed product family. The catalog year supplies product context; it does not establish the exact manufacturing or distribution day of this specimen."
+    ],
+    "family": "Bicycle playing cards",
+    "timelineRole": "Licensed product context",
+    "back": {
+      "image": "/archive/pikachu/backs/Gallery_009.jpg",
+      "width": 1140,
+      "height": 1905,
+      "rotation": 0,
+      "kind": "paired",
+      "note": "Reverse photograph paired with the original front in the source gallery. The full source photograph is retained.",
+      "sources": [
+        "https://www.psacard.com/psasetregistry/tcg/famous-figures/pokemon-pikachu-english-master-set/imagegallery/369832",
+        "https://d1htnxwo4o0jhw.cloudfront.net/cert/167862117/large/jxT38kKnWUm3Ol3950JlMQ.jpg"
+      ],
+      "crop": [
+        0.08,
+        0.245,
+        0.84,
+        0.715
+      ]
+    }
+  },
+  "X05": {
+    "history": [
+      "6♦",
+      "This record documents the pictured design or finish within its licensed product family. The catalog year supplies product context; it does not establish the exact manufacturing or distribution day of this specimen."
+    ],
+    "family": "Bicycle playing cards",
+    "timelineRole": "Licensed product context",
+    "back": {
+      "image": "/archive/pikachu/backs/Gallery_011.jpg",
+      "width": 1140,
+      "height": 1917,
+      "rotation": 0,
+      "kind": "paired",
+      "note": "Reverse photograph paired with the original front in the source gallery. The full source photograph is retained.",
+      "sources": [
+        "https://www.psacard.com/psasetregistry/tcg/famous-figures/pokemon-pikachu-english-master-set/imagegallery/369832",
+        "https://d1htnxwo4o0jhw.cloudfront.net/cert/167862612/large/kWud80jNRUiziT_GtOX-Gg.jpg"
+      ],
+      "crop": [
+        0.08,
+        0.245,
+        0.84,
+        0.715
+      ]
+    }
+  },
+  "X06": {
+    "history": [
+      "7♦",
+      "This record documents the pictured design or finish within its licensed product family. The catalog year supplies product context; it does not establish the exact manufacturing or distribution day of this specimen."
+    ],
+    "family": "Bicycle playing cards",
+    "timelineRole": "Licensed product context",
+    "back": {
+      "image": "/archive/pikachu/backs/Gallery_013.jpg",
+      "width": 1140,
+      "height": 1917,
+      "rotation": 0,
+      "kind": "paired",
+      "note": "Reverse photograph paired with the original front in the source gallery. The full source photograph is retained.",
+      "sources": [
+        "https://www.psacard.com/psasetregistry/tcg/famous-figures/pokemon-pikachu-english-master-set/imagegallery/369832",
+        "https://d1htnxwo4o0jhw.cloudfront.net/cert/142164255/large/T_Wd5ZjWlECCwosVTT7ITA.jpg"
+      ],
+      "crop": [
+        0.08,
+        0.245,
+        0.84,
+        0.715
+      ]
+    }
+  },
+  "X07": {
+    "history": [
+      "9♦",
+      "This record documents the pictured design or finish within its licensed product family. The catalog year supplies product context; it does not establish the exact manufacturing or distribution day of this specimen."
+    ],
+    "family": "Bicycle playing cards",
+    "timelineRole": "Licensed product context",
+    "back": {
+      "image": "/archive/pikachu/backs/Gallery_015.jpg",
+      "width": 1140,
+      "height": 1917,
+      "rotation": 0,
+      "kind": "paired",
+      "note": "Reverse photograph paired with the original front in the source gallery. The full source photograph is retained.",
+      "sources": [
+        "https://www.psacard.com/psasetregistry/tcg/famous-figures/pokemon-pikachu-english-master-set/imagegallery/369832",
+        "https://d1htnxwo4o0jhw.cloudfront.net/cert/142164257/large/IM-QM2qEBEK_h9Lz-EeFww.jpg"
+      ],
+      "crop": [
+        0.08,
+        0.245,
+        0.84,
+        0.715
+      ]
+    }
+  },
+  "X08": {
+    "history": [
+      "10♦",
+      "This record documents the pictured design or finish within its licensed product family. The catalog year supplies product context; it does not establish the exact manufacturing or distribution day of this specimen."
+    ],
+    "family": "Bicycle playing cards",
+    "timelineRole": "Licensed product context",
+    "back": {
+      "image": "/archive/pikachu/backs/Gallery_017.jpg",
+      "width": 1140,
+      "height": 1912,
+      "rotation": 0,
+      "kind": "paired",
+      "note": "Reverse photograph paired with the original front in the source gallery. The full source photograph is retained.",
+      "sources": [
+        "https://www.psacard.com/psasetregistry/tcg/famous-figures/pokemon-pikachu-english-master-set/imagegallery/369832",
+        "https://d1htnxwo4o0jhw.cloudfront.net/cert/167862616/large/NOWMJP7qP0-7g0GYC99KEA.jpg"
+      ],
+      "crop": [
+        0.08,
+        0.245,
+        0.84,
+        0.715
+      ]
+    }
+  },
+  "X09": {
+    "history": [
+      "J♦ · battles Onix",
+      "This record documents the pictured design or finish within its licensed product family. The catalog year supplies product context; it does not establish the exact manufacturing or distribution day of this specimen."
+    ],
+    "family": "Bicycle playing cards",
+    "timelineRole": "Licensed product context",
+    "back": {
+      "image": "/archive/pikachu/backs/Gallery_019.jpg",
+      "width": 1140,
+      "height": 1916,
+      "rotation": 0,
+      "kind": "paired",
+      "note": "Reverse photograph paired with the original front in the source gallery. The full source photograph is retained.",
+      "sources": [
+        "https://www.psacard.com/psasetregistry/tcg/famous-figures/pokemon-pikachu-english-master-set/imagegallery/369832",
+        "https://d1htnxwo4o0jhw.cloudfront.net/cert/178529410/large/DJTh5eY0i0-T3Cg_a8qTxA.jpg"
+      ],
+      "crop": [
+        0.08,
+        0.245,
+        0.84,
+        0.715
+      ]
+    }
+  },
+  "X10": {
+    "history": [
+      "K♦ · Ash + Pikachu",
+      "This record documents the pictured design or finish within its licensed product family. The catalog year supplies product context; it does not establish the exact manufacturing or distribution day of this specimen."
+    ],
+    "family": "Bicycle playing cards",
+    "timelineRole": "Licensed product context",
+    "back": {
+      "image": "/archive/pikachu/backs/Gallery_021.jpg",
+      "width": 1140,
+      "height": 1914,
+      "rotation": 0,
+      "kind": "paired",
+      "note": "Reverse photograph paired with the original front in the source gallery. The full source photograph is retained.",
+      "sources": [
+        "https://www.psacard.com/psasetregistry/tcg/famous-figures/pokemon-pikachu-english-master-set/imagegallery/369832",
+        "https://d1htnxwo4o0jhw.cloudfront.net/cert/178529411/large/T-jRMgeBfE2QqN3u_uWELg.jpg"
+      ],
+      "crop": [
+        0.08,
+        0.245,
+        0.84,
+        0.715
+      ]
+    }
+  },
+  "X11": {
+    "history": [
+      "3♣",
+      "This record documents the pictured design or finish within its licensed product family. The catalog year supplies product context; it does not establish the exact manufacturing or distribution day of this specimen."
+    ],
+    "family": "Bicycle MINI",
+    "timelineRole": "Licensed product context",
+    "back": {
+      "image": "/archive/pikachu/backs/Gallery_023.jpg",
+      "width": 1140,
+      "height": 1908,
+      "rotation": 0,
+      "kind": "paired",
+      "note": "Reverse photograph paired with the original front in the source gallery. The full source photograph is retained.",
+      "sources": [
+        "https://www.psacard.com/psasetregistry/tcg/famous-figures/pokemon-pikachu-english-master-set/imagegallery/369832",
+        "https://d1htnxwo4o0jhw.cloudfront.net/cert/140073084/large/qf5u7tdvsUSPwTWRXYwkTQ.jpg"
+      ],
+      "crop": [
+        0.08,
+        0.245,
+        0.84,
+        0.715
+      ]
+    }
+  },
+  "X12": {
+    "history": [
+      "Q♣ · Pikachu + Bulbasaur",
+      "This record documents the pictured design or finish within its licensed product family. The catalog year supplies product context; it does not establish the exact manufacturing or distribution day of this specimen."
+    ],
+    "family": "Bicycle playing cards",
+    "timelineRole": "Licensed product context",
+    "back": {
+      "image": "/archive/pikachu/backs/Gallery_025.jpg",
+      "width": 1140,
+      "height": 1916,
+      "rotation": 0,
+      "kind": "paired",
+      "note": "Reverse photograph paired with the original front in the source gallery. The full source photograph is retained.",
+      "sources": [
+        "https://www.psacard.com/psasetregistry/tcg/famous-figures/pokemon-pikachu-english-master-set/imagegallery/369832",
+        "https://d1htnxwo4o0jhw.cloudfront.net/cert/178529412/large/ddwavUEFyEy83GWajnABcw.jpg"
+      ],
+      "crop": [
+        0.08,
+        0.245,
+        0.84,
+        0.715
+      ]
+    }
+  },
+  "X13": {
+    "history": [
+      "Gemplus photo-print card",
+      "This record documents the pictured design or finish within its licensed product family. The catalog year supplies product context; it does not establish the exact manufacturing or distribution day of this specimen."
+    ],
+    "family": "Snap",
+    "timelineRole": "Licensed product context",
+    "back": {
+      "image": "/archive/pikachu/backs/Gallery_027.jpg",
+      "width": 1140,
+      "height": 1920,
+      "rotation": 270,
+      "kind": "paired",
+      "note": "Reverse photograph paired with the original front in the source gallery. The full source photograph is retained.",
+      "sources": [
+        "https://www.psacard.com/psasetregistry/tcg/famous-figures/pokemon-pikachu-english-master-set/imagegallery/369832",
+        "https://d1htnxwo4o0jhw.cloudfront.net/cert/179093825/large/NReQgk04qkuMaqitFAD1MA.jpg"
+      ],
+      "crop": [
+        0.08,
+        0.245,
+        0.84,
+        0.715
+      ]
+    }
+  },
+  "X14": {
+    "history": [
+      "Gemplus demonstration card",
+      "This record documents the pictured design or finish within its licensed product family. The catalog year supplies product context; it does not establish the exact manufacturing or distribution day of this specimen."
+    ],
+    "family": "Snap",
+    "timelineRole": "Licensed product context",
+    "back": {
+      "image": "/archive/pikachu/backs/Gallery_031.jpg",
+      "width": 1140,
+      "height": 1916,
+      "rotation": 270,
+      "kind": "paired",
+      "note": "Reverse photograph paired with the original front in the source gallery. The full source photograph is retained.",
+      "sources": [
+        "https://www.psacard.com/psasetregistry/tcg/famous-figures/pokemon-pikachu-english-master-set/imagegallery/369832",
+        "https://d1htnxwo4o0jhw.cloudfront.net/cert/137019867/large/ojl0jOxnGkGgtppCG0qEEQ.jpg"
+      ],
+      "crop": [
+        0.08,
+        0.245,
+        0.84,
+        0.715
+      ]
+    }
+  },
+  "X15": {
+    "history": [
+      "Hand-cut magazine #1",
+      "This record documents the pictured design or finish within its licensed product family. The catalog year supplies product context; it does not establish the exact manufacturing or distribution day of this specimen."
+    ],
+    "family": "Hasbro",
+    "timelineRole": "Licensed product context",
+    "back": {
+      "image": "/archive/pikachu/backs/Gallery_033.jpg",
+      "width": 1140,
+      "height": 1919,
+      "rotation": 0,
+      "kind": "paired",
+      "note": "Reverse photograph paired with the original front in the source gallery. The full source photograph is retained.",
+      "sources": [
+        "https://www.psacard.com/psasetregistry/tcg/famous-figures/pokemon-pikachu-english-master-set/imagegallery/369832",
+        "https://d1htnxwo4o0jhw.cloudfront.net/cert/162736200/large/S314yPx9XEGAJBPQe3y8bg.jpg"
+      ],
+      "crop": [
+        0.08,
+        0.245,
+        0.84,
+        0.715
+      ]
+    }
+  },
+  "X16": {
+    "history": [
+      "Pikachu card",
+      "This record documents the pictured design or finish within its licensed product family. The catalog year supplies product context; it does not establish the exact manufacturing or distribution day of this specimen."
+    ],
+    "family": "Kellogg’s",
+    "timelineRole": "Licensed product context",
+    "back": null
+  },
+  "X17": {
+    "history": [
+      "Lenticular special card",
+      "This record documents the pictured design or finish within its licensed product family. The catalog year supplies product context; it does not establish the exact manufacturing or distribution day of this specimen."
+    ],
+    "family": "Action Flipz",
+    "timelineRole": "Licensed product context",
+    "back": {
+      "image": "/archive/pikachu/backs/Gallery_060.jpg",
+      "width": 1140,
+      "height": 1924,
+      "rotation": 0,
+      "kind": "paired",
+      "note": "Reverse photograph paired with the original front in the source gallery. The full source photograph is retained.",
+      "sources": [
+        "https://www.psacard.com/psasetregistry/tcg/famous-figures/pokemon-pikachu-english-master-set/imagegallery/369832",
+        "https://d1htnxwo4o0jhw.cloudfront.net/cert/137073805/large/XMdyJ9tRIEuwFTws8LJjEw.jpg"
+      ],
+      "crop": [
+        0.08,
+        0.245,
+        0.84,
+        0.715
+      ]
+    }
+  },
+  "X18": {
+    "history": [
+      "Ash + Pikachu lenticular",
+      "This record documents the pictured design or finish within its licensed product family. The catalog year supplies product context; it does not establish the exact manufacturing or distribution day of this specimen."
+    ],
+    "family": "Action Flipz",
+    "timelineRole": "Licensed product context",
+    "back": {
+      "image": "/archive/pikachu/backs/Gallery_062.jpg",
+      "width": 1140,
+      "height": 1901,
+      "rotation": 0,
+      "kind": "paired",
+      "note": "Reverse photograph paired with the original front in the source gallery. The full source photograph is retained.",
+      "sources": [
+        "https://www.psacard.com/psasetregistry/tcg/famous-figures/pokemon-pikachu-english-master-set/imagegallery/369832",
+        "https://d1htnxwo4o0jhw.cloudfront.net/cert/141131154/large/L2XFftfRM0S6MKSwz-Hr1Q.jpg"
+      ],
+      "crop": [
+        0.08,
+        0.245,
+        0.84,
+        0.715
+      ]
+    }
+  },
+  "X19": {
+    "history": [
+      "Raichu / Pikachu lenticular",
+      "This record documents the pictured design or finish within its licensed product family. The catalog year supplies product context; it does not establish the exact manufacturing or distribution day of this specimen."
+    ],
+    "family": "Action Flipz",
+    "timelineRole": "Licensed product context",
+    "back": {
+      "image": "/archive/pikachu/backs/Gallery_064.jpg",
+      "width": 1140,
+      "height": 1909,
+      "rotation": 0,
+      "kind": "paired",
+      "note": "Reverse photograph paired with the original front in the source gallery. The full source photograph is retained.",
+      "sources": [
+        "https://www.psacard.com/psasetregistry/tcg/famous-figures/pokemon-pikachu-english-master-set/imagegallery/369832",
+        "https://d1htnxwo4o0jhw.cloudfront.net/cert/138076302/large/0uxZn4jERk-heZENzCY_Hg.jpg"
+      ],
+      "crop": [
+        0.08,
+        0.245,
+        0.84,
+        0.715
+      ]
+    }
+  },
+  "X20": {
+    "history": [
+      "Pikachu lenticular",
+      "This record documents the pictured design or finish within its licensed product family. The catalog year supplies product context; it does not establish the exact manufacturing or distribution day of this specimen."
+    ],
+    "family": "Stadium Action 3D",
+    "timelineRole": "Licensed product context",
+    "back": {
+      "image": "/archive/pikachu/backs/Gallery_089.jpg",
+      "width": 1140,
+      "height": 1919,
+      "rotation": 270,
+      "kind": "paired",
+      "note": "Reverse photograph paired with the original front in the source gallery. The full source photograph is retained.",
+      "sources": [
+        "https://www.psacard.com/psasetregistry/tcg/famous-figures/pokemon-pikachu-english-master-set/imagegallery/369832",
+        "https://d1htnxwo4o0jhw.cloudfront.net/cert/163908957/large/piOcTAhHAEOKHmx3EMOzqw.jpg"
+      ],
+      "crop": [
+        0.08,
+        0.245,
+        0.84,
+        0.715
+      ]
+    }
+  },
+  "X21": {
+    "history": [
+      "The Chase for Pikachu · nonfoil",
+      "This record documents the pictured design or finish within its licensed product family. The catalog year supplies product context; it does not establish the exact manufacturing or distribution day of this specimen."
+    ],
+    "family": "Topps Movie",
+    "timelineRole": "Licensed product context",
+    "back": {
+      "image": "/archive/pikachu/backs/Gallery_110.jpg",
+      "width": 1140,
+      "height": 1920,
+      "rotation": 270,
+      "kind": "paired",
+      "note": "Reverse photograph paired with the original front in the source gallery. The full source photograph is retained.",
+      "sources": [
+        "https://www.psacard.com/psasetregistry/tcg/famous-figures/pokemon-pikachu-english-master-set/imagegallery/369832",
+        "https://d1htnxwo4o0jhw.cloudfront.net/cert/162258151/large/nMB8PH8glk2oflUI_4_wMQ.jpg"
+      ],
+      "crop": [
+        0.08,
+        0.245,
+        0.84,
+        0.715
+      ]
+    }
+  },
+  "X22": {
+    "history": [
+      "The Chase for Pikachu · silver",
+      "This record documents the pictured design or finish within its licensed product family. The catalog year supplies product context; it does not establish the exact manufacturing or distribution day of this specimen."
+    ],
+    "family": "Topps Movie",
+    "timelineRole": "Licensed product context",
+    "back": {
+      "image": "/archive/pikachu/backs/Gallery_112.jpg",
+      "width": 1140,
+      "height": 1915,
+      "rotation": 270,
+      "kind": "paired",
+      "note": "Reverse photograph paired with the original front in the source gallery. The full source photograph is retained.",
+      "sources": [
+        "https://www.psacard.com/psasetregistry/tcg/famous-figures/pokemon-pikachu-english-master-set/imagegallery/369832",
+        "https://d1htnxwo4o0jhw.cloudfront.net/cert/148840652/large/jqrTlgMJnU-uh6Mzq3mZ3Q.jpg"
+      ],
+      "crop": [
+        0.08,
+        0.245,
+        0.84,
+        0.715
+      ]
+    }
+  },
+  "X23": {
+    "history": [
+      "The Chase for Pikachu · rainbow",
+      "This record documents the pictured design or finish within its licensed product family. The catalog year supplies product context; it does not establish the exact manufacturing or distribution day of this specimen."
+    ],
+    "family": "Topps Movie",
+    "timelineRole": "Licensed product context",
+    "back": {
+      "image": "/archive/pikachu/backs/Gallery_114.jpg",
+      "width": 1140,
+      "height": 1912,
+      "rotation": 270,
+      "kind": "paired",
+      "note": "Reverse photograph paired with the original front in the source gallery. The full source photograph is retained.",
+      "sources": [
+        "https://www.psacard.com/psasetregistry/tcg/famous-figures/pokemon-pikachu-english-master-set/imagegallery/369832",
+        "https://d1htnxwo4o0jhw.cloudfront.net/cert/172776389/large/InAVKU_660W_eZsqqK2rDg.jpg"
+      ],
+      "crop": [
+        0.08,
+        0.245,
+        0.84,
+        0.715
+      ]
+    }
+  },
+  "X24": {
+    "history": [
+      "Pikachu’s Vacation · nonfoil",
+      "This record documents the pictured design or finish within its licensed product family. The catalog year supplies product context; it does not establish the exact manufacturing or distribution day of this specimen."
+    ],
+    "family": "Topps Movie",
+    "timelineRole": "Licensed product context",
+    "back": {
+      "image": "/archive/pikachu/backs/Gallery_116.jpg",
+      "width": 1140,
+      "height": 1917,
+      "rotation": 270,
+      "kind": "paired",
+      "note": "Reverse photograph paired with the original front in the source gallery. The full source photograph is retained.",
+      "sources": [
+        "https://www.psacard.com/psasetregistry/tcg/famous-figures/pokemon-pikachu-english-master-set/imagegallery/369832",
+        "https://d1htnxwo4o0jhw.cloudfront.net/cert/161064570/large/_CHCSc2k30OuxqmPCZfgJA.jpg"
+      ],
+      "crop": [
+        0.08,
+        0.245,
+        0.84,
+        0.715
+      ]
+    }
+  },
+  "X25": {
+    "history": [
+      "Pikachu’s Vacation · foil",
+      "This record documents the pictured design or finish within its licensed product family. The catalog year supplies product context; it does not establish the exact manufacturing or distribution day of this specimen."
+    ],
+    "family": "Topps Movie",
+    "timelineRole": "Licensed product context",
+    "back": {
+      "image": "/archive/pikachu/backs/Gallery_118.jpg",
+      "width": 1140,
+      "height": 1907,
+      "rotation": 270,
+      "kind": "paired",
+      "note": "Reverse photograph paired with the original front in the source gallery. The full source photograph is retained.",
+      "sources": [
+        "https://www.psacard.com/psasetregistry/tcg/famous-figures/pokemon-pikachu-english-master-set/imagegallery/369832",
+        "https://d1htnxwo4o0jhw.cloudfront.net/cert/147587744/large/wWM2zWgmgkC1bmYGN-k13A.jpg"
+      ],
+      "crop": [
+        0.08,
+        0.245,
+        0.84,
+        0.715
+      ]
+    }
+  },
+  "X26": {
+    "history": [
+      "Peacemaker Pikachu · nonfoil",
+      "This record documents the pictured design or finish within its licensed product family. The catalog year supplies product context; it does not establish the exact manufacturing or distribution day of this specimen."
+    ],
+    "family": "Topps Movie",
+    "timelineRole": "Licensed product context",
+    "back": {
+      "image": "/archive/pikachu/backs/Gallery_120.jpg",
+      "width": 1140,
+      "height": 1921,
+      "rotation": 270,
+      "kind": "paired",
+      "note": "Reverse photograph paired with the original front in the source gallery. The full source photograph is retained.",
+      "sources": [
+        "https://www.psacard.com/psasetregistry/tcg/famous-figures/pokemon-pikachu-english-master-set/imagegallery/369832",
+        "https://d1htnxwo4o0jhw.cloudfront.net/cert/171600332/large/HS7iq-mVWk294stmdEo1lw.jpg"
+      ],
+      "crop": [
+        0.08,
+        0.245,
+        0.84,
+        0.715
+      ]
+    }
+  },
+  "X27": {
+    "history": [
+      "Peacemaker Pikachu · foil",
+      "This record documents the pictured design or finish within its licensed product family. The catalog year supplies product context; it does not establish the exact manufacturing or distribution day of this specimen."
+    ],
+    "family": "Topps Movie",
+    "timelineRole": "Licensed product context",
+    "back": {
+      "image": "/archive/pikachu/backs/Gallery_122.jpg",
+      "width": 1140,
+      "height": 1912,
+      "rotation": 270,
+      "kind": "paired",
+      "note": "Reverse photograph paired with the original front in the source gallery. The full source photograph is retained.",
+      "sources": [
+        "https://www.psacard.com/psasetregistry/tcg/famous-figures/pokemon-pikachu-english-master-set/imagegallery/369832",
+        "https://d1htnxwo4o0jhw.cloudfront.net/cert/167318705/large/pEbxPUxrA0SRxGtyIE9a-A.jpg"
+      ],
+      "crop": [
+        0.08,
+        0.245,
+        0.84,
+        0.715
+      ]
+    }
+  },
+  "X28": {
+    "history": [
+      "Pikachu Versus a Titan",
+      "This record documents the pictured design or finish within its licensed product family. The catalog year supplies product context; it does not establish the exact manufacturing or distribution day of this specimen."
+    ],
+    "family": "Topps Movie 2000",
+    "timelineRole": "Licensed product context",
+    "back": {
+      "image": "/archive/pikachu/backs/Gallery_222.jpg",
+      "width": 1140,
+      "height": 1921,
+      "rotation": 270,
+      "kind": "paired",
+      "note": "Reverse photograph paired with the original front in the source gallery. The full source photograph is retained.",
+      "sources": [
+        "https://www.psacard.com/psasetregistry/tcg/famous-figures/pokemon-pikachu-english-master-set/imagegallery/369832",
+        "https://d1htnxwo4o0jhw.cloudfront.net/cert/168466111/large/jCn09jpWGEGPxyBtlZYcSQ.jpg"
+      ],
+      "crop": [
+        0.08,
+        0.245,
+        0.84,
+        0.715
+      ]
+    }
+  },
+  "X29": {
+    "history": [
+      "Pikachu’s Rescue Adventure · foil",
+      "This record documents the pictured design or finish within its licensed product family. The catalog year supplies product context; it does not establish the exact manufacturing or distribution day of this specimen."
+    ],
+    "family": "Topps Movie 2000",
+    "timelineRole": "Licensed product context",
+    "back": {
+      "image": "/archive/pikachu/backs/Gallery_224.jpg",
+      "width": 1140,
+      "height": 1916,
+      "rotation": 270,
+      "kind": "paired",
+      "note": "Reverse photograph paired with the original front in the source gallery. The full source photograph is retained.",
+      "sources": [
+        "https://www.psacard.com/psasetregistry/tcg/famous-figures/pokemon-pikachu-english-master-set/imagegallery/369832",
+        "https://d1htnxwo4o0jhw.cloudfront.net/cert/189470170/large/BQfI_9UXNUyhEXbBNO0pCQ.jpg"
+      ],
+      "crop": [
+        0.08,
+        0.245,
+        0.84,
+        0.715
+      ]
+    }
+  },
+  "X30": {
+    "history": [
+      "Lugia / Pikachu",
+      "This record documents the pictured design or finish within its licensed product family. The catalog year supplies product context; it does not establish the exact manufacturing or distribution day of this specimen."
+    ],
+    "family": "Topps Movie 2000",
+    "timelineRole": "Licensed product context",
+    "back": {
+      "image": "/archive/pikachu/backs/Gallery_226.jpg",
+      "width": 1140,
+      "height": 1918,
+      "rotation": 0,
+      "kind": "paired",
+      "note": "Reverse photograph paired with the original front in the source gallery. The full source photograph is retained.",
+      "sources": [
+        "https://www.psacard.com/psasetregistry/tcg/famous-figures/pokemon-pikachu-english-master-set/imagegallery/369832",
+        "https://d1htnxwo4o0jhw.cloudfront.net/cert/140278403/large/5BNXNiSSsEWuwDkKBqTpFA.jpg"
+      ],
+      "crop": [
+        0.08,
+        0.245,
+        0.84,
+        0.715
+      ]
+    }
+  },
+  "X31": {
+    "history": [
+      "Marill / Pikachu / Hoothoot",
+      "This record documents the pictured design or finish within its licensed product family. The catalog year supplies product context; it does not establish the exact manufacturing or distribution day of this specimen."
+    ],
+    "family": "Topps Movie 2000",
+    "timelineRole": "Licensed product context",
+    "back": {
+      "image": "/archive/pikachu/backs/Gallery_228.jpg",
+      "width": 1140,
+      "height": 1920,
+      "rotation": 0,
+      "kind": "paired",
+      "note": "Reverse photograph paired with the original front in the source gallery. The full source photograph is retained.",
+      "sources": [
+        "https://www.psacard.com/psasetregistry/tcg/famous-figures/pokemon-pikachu-english-master-set/imagegallery/369832",
+        "https://d1htnxwo4o0jhw.cloudfront.net/cert/162258219/large/BmpFCf-6bkaCGG6f4FfcGg.jpg"
+      ],
+      "crop": [
+        0.08,
+        0.245,
+        0.84,
+        0.715
+      ]
+    }
+  },
+  "X32": {
+    "history": [
+      "Clear card · Flying Pikachu",
+      "This record documents the pictured design or finish within its licensed product family. The catalog year supplies product context; it does not establish the exact manufacturing or distribution day of this specimen."
+    ],
+    "family": "Topps Series 2",
+    "timelineRole": "Licensed product context",
+    "back": null
+  },
+  "X33": {
+    "history": [
+      "Oversized tin topper · group art",
+      "This record documents the pictured design or finish within its licensed product family. The catalog year supplies product context; it does not establish the exact manufacturing or distribution day of this specimen."
+    ],
+    "family": "Topps Series 2",
+    "timelineRole": "Licensed product context",
+    "back": {
+      "image": "/archive/pikachu/backs/Gallery_231.jpg",
+      "width": 1140,
+      "height": 2347,
+      "rotation": 0,
+      "kind": "paired",
+      "note": "Reverse photograph paired with the original front in the source gallery. The full source photograph is retained.",
+      "sources": [
+        "https://www.psacard.com/psasetregistry/tcg/famous-figures/pokemon-pikachu-english-master-set/imagegallery/369832",
+        "https://d1htnxwo4o0jhw.cloudfront.net/cert/129550451/large/TWRmTP0z-0O27b-_qQvPWA.jpg"
+      ],
+      "crop": [
+        0.08,
+        0.245,
+        0.84,
+        0.715
+      ]
+    }
+  },
+  "X34": {
+    "history": [
+      "Oversized Pikachu tin topper",
+      "This record documents the pictured design or finish within its licensed product family. The catalog year supplies product context; it does not establish the exact manufacturing or distribution day of this specimen."
+    ],
+    "family": "Topps Series 2",
+    "timelineRole": "Licensed product context",
+    "back": {
+      "image": "/archive/pikachu/backs/Gallery_233.jpg",
+      "width": 1140,
+      "height": 2349,
+      "rotation": 0,
+      "kind": "paired",
+      "note": "Reverse photograph paired with the original front in the source gallery. The full source photograph is retained.",
+      "sources": [
+        "https://www.psacard.com/psasetregistry/tcg/famous-figures/pokemon-pikachu-english-master-set/imagegallery/369832",
+        "https://d1htnxwo4o0jhw.cloudfront.net/cert/129550445/large/8a_q-YPZ5UCcXz3yqQTfjA.jpg"
+      ],
+      "crop": [
+        0.08,
+        0.245,
+        0.84,
+        0.715
+      ]
+    }
+  },
+  "P101": {
+    "history": [
+      "New personalized trophy design; Pikachu appears among the Pokémon.",
+      "Regional nonholo cards and national-finals photo holo cards are different forms.",
+      "Personalization multiplies unique specimens; this registry does not count every winner as one factory variant."
+    ],
+    "family": "World Challenge",
+    "timelineRole": "Public release / distribution",
+    "back": {
+      "image": "/archive/pikachu/backs/Pikachu_No_Rarity_PSA_71427336_1.jpg",
+      "width": 1140,
+      "height": 1917,
+      "rotation": 0,
+      "kind": "design-reference",
+      "note": "Shared Japanese old-back design reference. The exact reverse of this individual specimen has not been documented here.",
+      "sources": [
+        "https://www.psacard.com/cert/71427336/psa"
+      ],
+      "crop": [
+        0.08,
+        0.245,
+        0.84,
+        0.715
+      ]
+    }
+  },
+  "W02": {
+    "history": [
+      "Boy/girl artwork + TMB/SSB text + rank; names / regions vary.",
+      "The date and variant notes on this record define its current catalog placement. Open the linked original sources for supporting material and qualifications."
+    ],
+    "family": "World Challenge",
+    "timelineRole": "Catalog record",
+    "back": {
+      "image": "/archive/pikachu/backs/Pikachu_No_Rarity_PSA_71427336_1.jpg",
+      "width": 1140,
+      "height": 1917,
+      "rotation": 0,
+      "kind": "design-reference",
+      "note": "Shared Japanese old-back design reference. The exact reverse of this individual specimen has not been documented here.",
+      "sources": [
+        "https://www.psacard.com/cert/71427336/psa"
+      ],
+      "crop": [
+        0.08,
+        0.245,
+        0.84,
+        0.715
+      ]
+    }
+  },
+  "W03": {
+    "history": [
+      "Boy/girl artwork + TMB/SSB text + rank; names / regions vary.",
+      "The date and variant notes on this record define its current catalog placement. Open the linked original sources for supporting material and qualifications."
+    ],
+    "family": "World Challenge",
+    "timelineRole": "Catalog record",
+    "back": {
+      "image": "/archive/pikachu/backs/Pikachu_No_Rarity_PSA_71427336_1.jpg",
+      "width": 1140,
+      "height": 1917,
+      "rotation": 0,
+      "kind": "design-reference",
+      "note": "Shared Japanese old-back design reference. The exact reverse of this individual specimen has not been documented here.",
+      "sources": [
+        "https://www.psacard.com/cert/71427336/psa"
+      ],
+      "crop": [
+        0.08,
+        0.245,
+        0.84,
+        0.715
+      ]
+    }
+  },
+  "W04": {
+    "history": [
+      "Boy/girl artwork + TMB/SSB text + rank; names / regions vary.",
+      "The date and variant notes on this record define its current catalog placement. Open the linked original sources for supporting material and qualifications."
+    ],
+    "family": "World Challenge",
+    "timelineRole": "Catalog record",
+    "back": {
+      "image": "/archive/pikachu/backs/Pikachu_No_Rarity_PSA_71427336_1.jpg",
+      "width": 1140,
+      "height": 1917,
+      "rotation": 0,
+      "kind": "design-reference",
+      "note": "Shared Japanese old-back design reference. The exact reverse of this individual specimen has not been documented here.",
+      "sources": [
+        "https://www.psacard.com/cert/71427336/psa"
+      ],
+      "crop": [
+        0.08,
+        0.245,
+        0.84,
+        0.715
+      ]
+    }
+  },
+  "W05": {
+    "history": [
+      "Boy/girl artwork + TMB/SSB text + rank; names / regions vary.",
+      "The date and variant notes on this record define its current catalog placement. Open the linked original sources for supporting material and qualifications."
+    ],
+    "family": "World Challenge",
+    "timelineRole": "Catalog record",
+    "back": {
+      "image": "/archive/pikachu/backs/Pikachu_No_Rarity_PSA_71427336_1.jpg",
+      "width": 1140,
+      "height": 1917,
+      "rotation": 0,
+      "kind": "design-reference",
+      "note": "Shared Japanese old-back design reference. The exact reverse of this individual specimen has not been documented here.",
+      "sources": [
+        "https://www.psacard.com/cert/71427336/psa"
+      ],
+      "crop": [
+        0.08,
+        0.245,
+        0.84,
+        0.715
+      ]
+    }
+  },
+  "W06": {
+    "history": [
+      "Boy/girl artwork + TMB/SSB text + rank; names / regions vary.",
+      "The date and variant notes on this record define its current catalog placement. Open the linked original sources for supporting material and qualifications."
+    ],
+    "family": "World Challenge",
+    "timelineRole": "Catalog record",
+    "back": {
+      "image": "/archive/pikachu/backs/Pikachu_No_Rarity_PSA_71427336_1.jpg",
+      "width": 1140,
+      "height": 1917,
+      "rotation": 0,
+      "kind": "design-reference",
+      "note": "Shared Japanese old-back design reference. The exact reverse of this individual specimen has not been documented here.",
+      "sources": [
+        "https://www.psacard.com/cert/71427336/psa"
+      ],
+      "crop": [
+        0.08,
+        0.245,
+        0.84,
+        0.715
+      ]
+    }
+  },
+  "W07": {
+    "history": [
+      "Boy/girl artwork + TMB/SSB text + rank; names / regions vary.",
+      "The date and variant notes on this record define its current catalog placement. Open the linked original sources for supporting material and qualifications."
+    ],
+    "family": "World Challenge",
+    "timelineRole": "Catalog record",
+    "back": {
+      "image": "/archive/pikachu/backs/Pikachu_No_Rarity_PSA_71427336_1.jpg",
+      "width": 1140,
+      "height": 1917,
+      "rotation": 0,
+      "kind": "design-reference",
+      "note": "Shared Japanese old-back design reference. The exact reverse of this individual specimen has not been documented here.",
+      "sources": [
+        "https://www.psacard.com/cert/71427336/psa"
+      ],
+      "crop": [
+        0.08,
+        0.245,
+        0.84,
+        0.715
+      ]
+    }
+  },
+  "W09": {
+    "history": [
+      "Personalized photo / name award; source redactions retained.",
+      "The date and variant notes on this record define its current catalog placement. Open the linked original sources for supporting material and qualifications."
+    ],
+    "family": "Japan finals",
+    "timelineRole": "Catalog record",
+    "back": {
+      "image": "/archive/pikachu/backs/Pikachu_No_Rarity_PSA_71427336_1.jpg",
+      "width": 1140,
+      "height": 1917,
+      "rotation": 0,
+      "kind": "design-reference",
+      "note": "Shared Japanese old-back design reference. The exact reverse of this individual specimen has not been documented here.",
+      "sources": [
+        "https://www.psacard.com/cert/71427336/psa"
+      ],
+      "crop": [
+        0.08,
+        0.245,
+        0.84,
+        0.715
+      ]
+    }
+  },
+  "W10": {
+    "history": [
+      "Personalized photo / name award; source redactions retained.",
+      "The date and variant notes on this record define its current catalog placement. Open the linked original sources for supporting material and qualifications."
+    ],
+    "family": "Japan finals",
+    "timelineRole": "Catalog record",
+    "back": {
+      "image": "/archive/pikachu/backs/Pikachu_No_Rarity_PSA_71427336_1.jpg",
+      "width": 1140,
+      "height": 1917,
+      "rotation": 0,
+      "kind": "design-reference",
+      "note": "Shared Japanese old-back design reference. The exact reverse of this individual specimen has not been documented here.",
+      "sources": [
+        "https://www.psacard.com/cert/71427336/psa"
+      ],
+      "crop": [
+        0.08,
+        0.245,
+        0.84,
+        0.715
+      ]
+    }
+  },
+  "W15": {
+    "history": [
+      "Boy/girl artwork + TMB/SSB text + rank; names / regions vary.",
+      "The date and variant notes on this record define its current catalog placement. Open the linked original sources for supporting material and qualifications."
+    ],
+    "family": "World Challenge",
+    "timelineRole": "Catalog record",
+    "back": {
+      "image": "/archive/pikachu/backs/Pikachu_No_Rarity_PSA_71427336_1.jpg",
+      "width": 1140,
+      "height": 1917,
+      "rotation": 0,
+      "kind": "design-reference",
+      "note": "Shared Japanese old-back design reference. The exact reverse of this individual specimen has not been documented here.",
+      "sources": [
+        "https://www.psacard.com/cert/71427336/psa"
+      ],
+      "crop": [
+        0.08,
+        0.245,
+        0.84,
+        0.715
+      ]
+    }
+  },
+  "W16": {
+    "history": [
+      "Boy/girl artwork + TMB/SSB text + rank; names / regions vary.",
+      "The date and variant notes on this record define its current catalog placement. Open the linked original sources for supporting material and qualifications."
+    ],
+    "family": "World Challenge",
+    "timelineRole": "Catalog record",
+    "back": {
+      "image": "/archive/pikachu/backs/Pikachu_No_Rarity_PSA_71427336_1.jpg",
+      "width": 1140,
+      "height": 1917,
+      "rotation": 0,
+      "kind": "design-reference",
+      "note": "Shared Japanese old-back design reference. The exact reverse of this individual specimen has not been documented here.",
+      "sources": [
+        "https://www.psacard.com/cert/71427336/psa"
+      ],
+      "crop": [
+        0.08,
+        0.245,
+        0.84,
+        0.715
+      ]
+    }
+  },
+  "P004": {
+    "history": [
+      "This physical Ivy variant is associated with early marketing appearances. Shifted artwork, leaves below Pikachu’s foot, and the correct Keiji Kinebuchi credit identify the design.",
+      "An advertising appearance is not evidence of a public distribution date or a precisely established printing sequence. It remains separate from the public-release timeline."
+    ],
+    "family": "Ivy Pikachu",
+    "timelineRole": "Marketing appearance; no public release documented",
+    "back": {
+      "image": "/archive/pikachu/backs/Marketing_BK_tb20260608152445440.png",
+      "width": 330,
+      "height": 557,
+      "rotation": 0,
+      "kind": "variant-reference",
+      "note": "Reverse reference for this variant or shared design. This is not asserted to be the back of the exact front specimen pictured.",
+      "sources": [
+        "https://www.cgcgrading.com/news/articles/ivy-pikachu-variant-guide-2rcgd5Y1tdEpv53E1FkQgu/",
+        "https://images.ctfassets.net/t8bripszr2o9/newsimg-b0438b55d060ef14acc9d616190f1f0d/6c3c86c9056199a18592d764b6f35b93/Marketing_BK_tb20260608152445440.png"
+      ]
+    }
+  }
+}

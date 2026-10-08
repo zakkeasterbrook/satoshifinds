@@ -1,0 +1,48 @@
+SATOSHI FINDS / ROUTES AND CONTENT
+
+/                        Home, all collections, latest stories, X
+/stories                 Searchable stories across any topic
+/stories/[slug]          A dedicated page for each Markdown story
+/collections             Pikachu, Carddass, and KFC entry points
+/pikachu                 Expanding timeline
+/pikachu/[id]            Individual record and related stories
+/carddass                Before the Booster collection and original book
+/carddass/catalog        Part 1/2 selector, set images, flip galleries
+/carddass/[id]           Individual subject/special, original scans, book link
+/carddass/read?page=N    Searchable original book reader
+/kfc                     Redirect to /research/1998-kfc-pokemon
+/kfc/[id]                Redirect to the matching project object record
+/about                   About the research, corrections and contributions
+/support                 BTC/SOL configuration; no payment custody
+/feed.xml                RSS
+/sitemap.xml             Search engine route list
+
+Old /journal URLs redirect to /stories. /carddass/graphics redirects to the
+new scan catalog. Earlier standalone research infographics are not published.
+
+CONTENT FILES
+content/reports/*.md -- one story per file, draft true until ready
+src/data/pikachu/cards.json -- expand with verified new years and entries
+src/data/carddass/catalog.json -- subjects, part membership, reverse images
+src/data/carddass/specials.json -- all seven specials
+content/projects/1998-kfc-pokemon/cards.json -- seven KFC designs and shared back
+public/archive/* -- real original scan assets
+public/stories/[your-slug]/* -- your future story scans and graphics
+
+See ADDING-CONTENT.md for the complete editing workflow. Content updates take
+effect in development and after a new production build/deployment.
+
+VERSION 5 / PORTABLE PROJECTS
+/research/[slug]                Report, timeline, sources, visuals and catalog
+/research/[slug]/cards/[id]     Each object and optional detailed research
+/research/[slug]/read           PDF or searchable page-image book reader
+content/projects/[slug]/       Complete portable source folder
+project.json                   Publication details and optional sections
+report.md                      Main writing
+cards.json                     Optional object catalog
+assets/                        All publishable files belonging to the project
+
+These folders are discovered automatically by npm run build and npm run dev.
+Do not edit generated manifests or routes to register projects.
+NEW_RESEARCH.cmd creates an unpublished folder from the included template.
+Read DROP-IN-PROJECTS.md for complete examples and publication instructions.
