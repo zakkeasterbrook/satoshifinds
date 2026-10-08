@@ -1,0 +1,1932 @@
+{
+  "updated": "2026-10-08",
+  "entries": 824,
+  "image_width": 2400,
+  "image_height": 3000,
+  "pages": [
+    {
+      "label": "1996",
+      "section": "1996",
+      "section_page": 1,
+      "section_total": 3,
+      "global_page": 1,
+      "ids": [
+        "P001",
+        "P002",
+        "P003",
+        "A529",
+        "A530",
+        "A531",
+        "P013",
+        "P012",
+        "A147"
+      ],
+      "image": "downloads/pages/pikachu-1996-01.jpg"
+    },
+    {
+      "label": "1996",
+      "section": "1996",
+      "section_page": 2,
+      "section_total": 3,
+      "global_page": 2,
+      "ids": [
+        "A148",
+        "A146",
+        "E005",
+        "E007",
+        "E006",
+        "P006",
+        "P014",
+        "P011",
+        "P005"
+      ],
+      "image": "downloads/pages/pikachu-1996-02.jpg"
+    },
+    {
+      "label": "1996",
+      "section": "1996",
+      "section_page": 3,
+      "section_total": 3,
+      "global_page": 3,
+      "ids": [
+        "P008",
+        "A504",
+        "T006",
+        "T005",
+        "T003",
+        "T002",
+        "T001",
+        "T004",
+        "T042"
+      ],
+      "image": "downloads/pages/pikachu-1996-03.jpg"
+    },
+    {
+      "label": "1997",
+      "section": "1997",
+      "section_page": 1,
+      "section_total": 5,
+      "global_page": 4,
+      "ids": [
+        "P020",
+        "P029",
+        "P025",
+        "P026",
+        "P027",
+        "A149",
+        "G019",
+        "G020",
+        "G007"
+      ],
+      "image": "downloads/pages/pikachu-1997-01.jpg"
+    },
+    {
+      "label": "1997",
+      "section": "1997",
+      "section_page": 2,
+      "section_total": 5,
+      "global_page": 5,
+      "ids": [
+        "G008",
+        "G009",
+        "G010",
+        "G011",
+        "G012",
+        "G013",
+        "G014",
+        "G015",
+        "G016"
+      ],
+      "image": "downloads/pages/pikachu-1997-02.jpg"
+    },
+    {
+      "label": "1997",
+      "section": "1997",
+      "section_page": 3,
+      "section_total": 5,
+      "global_page": 6,
+      "ids": [
+        "G017",
+        "A093",
+        "A095",
+        "A094",
+        "N006",
+        "A383",
+        "N001",
+        "P021",
+        "P032"
+      ],
+      "image": "downloads/pages/pikachu-1997-03.jpg"
+    },
+    {
+      "label": "1997",
+      "section": "1997",
+      "section_page": 4,
+      "section_total": 5,
+      "global_page": 7,
+      "ids": [
+        "P015",
+        "P033",
+        "P034",
+        "P035",
+        "P024",
+        "P023",
+        "P028",
+        "P030",
+        "T036"
+      ],
+      "image": "downloads/pages/pikachu-1997-04.jpg"
+    },
+    {
+      "label": "1997",
+      "section": "1997",
+      "section_page": 5,
+      "section_total": 5,
+      "global_page": 8,
+      "ids": [
+        "T007",
+        "P022",
+        "P019",
+        "P016",
+        "P017",
+        "P018",
+        "P031",
+        "P036"
+      ],
+      "image": "downloads/pages/pikachu-1997-05.jpg"
+    },
+    {
+      "label": "1998",
+      "section": "1998",
+      "section_page": 1,
+      "section_total": 13,
+      "global_page": 9,
+      "ids": [
+        "P045",
+        "P049",
+        "P050",
+        "P047",
+        "A163",
+        "A164",
+        "A001",
+        "A018",
+        "A019"
+      ],
+      "image": "downloads/pages/pikachu-1998-01.jpg"
+    },
+    {
+      "label": "1998",
+      "section": "1998",
+      "section_page": 2,
+      "section_total": 13,
+      "global_page": 10,
+      "ids": [
+        "A020",
+        "A021",
+        "A022",
+        "A023",
+        "A024",
+        "A025",
+        "A026",
+        "A027",
+        "A028"
+      ],
+      "image": "downloads/pages/pikachu-1998-02.jpg"
+    },
+    {
+      "label": "1998",
+      "section": "1998",
+      "section_page": 3,
+      "section_total": 13,
+      "global_page": 11,
+      "ids": [
+        "A029",
+        "A030",
+        "A031",
+        "A032",
+        "A033",
+        "A034",
+        "A035",
+        "A002",
+        "A036"
+      ],
+      "image": "downloads/pages/pikachu-1998-03.jpg"
+    },
+    {
+      "label": "1998",
+      "section": "1998",
+      "section_page": 4,
+      "section_total": 13,
+      "global_page": 12,
+      "ids": [
+        "A037",
+        "A038",
+        "A039",
+        "A006",
+        "A040",
+        "A041",
+        "A043",
+        "A044",
+        "A052"
+      ],
+      "image": "downloads/pages/pikachu-1998-04.jpg"
+    },
+    {
+      "label": "1998",
+      "section": "1998",
+      "section_page": 5,
+      "section_total": 13,
+      "global_page": 13,
+      "ids": [
+        "A046",
+        "A047",
+        "A053",
+        "A048",
+        "A007",
+        "A049",
+        "A003",
+        "A008",
+        "A004"
+      ],
+      "image": "downloads/pages/pikachu-1998-05.jpg"
+    },
+    {
+      "label": "1998",
+      "section": "1998",
+      "section_page": 6,
+      "section_total": 13,
+      "global_page": 14,
+      "ids": [
+        "A009",
+        "A005",
+        "A010",
+        "A050",
+        "A011",
+        "A012",
+        "A013",
+        "A014",
+        "A015"
+      ],
+      "image": "downloads/pages/pikachu-1998-06.jpg"
+    },
+    {
+      "label": "1998",
+      "section": "1998",
+      "section_page": 7,
+      "section_total": 13,
+      "global_page": 15,
+      "ids": [
+        "A016",
+        "A017",
+        "B002",
+        "A058",
+        "A055",
+        "A056",
+        "A057",
+        "B001",
+        "P048"
+      ],
+      "image": "downloads/pages/pikachu-1998-07.jpg"
+    },
+    {
+      "label": "1998",
+      "section": "1998",
+      "section_page": 8,
+      "section_total": 13,
+      "global_page": 16,
+      "ids": [
+        "P040",
+        "P041",
+        "P042",
+        "P046",
+        "P044",
+        "P043",
+        "A128",
+        "A129",
+        "A130"
+      ],
+      "image": "downloads/pages/pikachu-1998-08.jpg"
+    },
+    {
+      "label": "1998",
+      "section": "1998",
+      "section_page": 9,
+      "section_total": 13,
+      "global_page": 17,
+      "ids": [
+        "A131",
+        "A132",
+        "A133",
+        "A134",
+        "A135",
+        "A136",
+        "A137",
+        "A138",
+        "A139"
+      ],
+      "image": "downloads/pages/pikachu-1998-09.jpg"
+    },
+    {
+      "label": "1998",
+      "section": "1998",
+      "section_page": 10,
+      "section_total": 13,
+      "global_page": 18,
+      "ids": [
+        "A140",
+        "P051",
+        "P054",
+        "P037",
+        "P053",
+        "P052",
+        "A107",
+        "A111",
+        "J001"
+      ],
+      "image": "downloads/pages/pikachu-1998-10.jpg"
+    },
+    {
+      "label": "1998",
+      "section": "1998",
+      "section_page": 11,
+      "section_total": 13,
+      "global_page": 19,
+      "ids": [
+        "A108",
+        "A109",
+        "A110",
+        "A122",
+        "A125",
+        "A126",
+        "A127",
+        "A123",
+        "A124"
+      ],
+      "image": "downloads/pages/pikachu-1998-11.jpg"
+    },
+    {
+      "label": "1998",
+      "section": "1998",
+      "section_page": 12,
+      "section_total": 13,
+      "global_page": 20,
+      "ids": [
+        "P039",
+        "T010",
+        "T008",
+        "T050",
+        "T051",
+        "T048",
+        "T049",
+        "T009",
+        "T044"
+      ],
+      "image": "downloads/pages/pikachu-1998-12.jpg"
+    },
+    {
+      "label": "1998",
+      "section": "1998",
+      "section_page": 13,
+      "section_total": 13,
+      "global_page": 21,
+      "ids": [
+        "T058",
+        "T047",
+        "T045",
+        "T046",
+        "P038"
+      ],
+      "image": "downloads/pages/pikachu-1998-13.jpg"
+    },
+    {
+      "label": "1999",
+      "section": "1999",
+      "section_page": 1,
+      "section_total": 35,
+      "global_page": 22,
+      "ids": [
+        "P063",
+        "P065",
+        "P068",
+        "P076",
+        "A419",
+        "A420",
+        "A415",
+        "A416",
+        "A218"
+      ],
+      "image": "downloads/pages/pikachu-1999-01.jpg"
+    },
+    {
+      "label": "1999",
+      "section": "1999",
+      "section_page": 2,
+      "section_total": 35,
+      "global_page": 23,
+      "ids": [
+        "A223",
+        "A221",
+        "A222",
+        "A224",
+        "A227",
+        "G006",
+        "A238",
+        "A239",
+        "X19"
+      ],
+      "image": "downloads/pages/pikachu-1999-02.jpg"
+    },
+    {
+      "label": "1999",
+      "section": "1999",
+      "section_page": 3,
+      "section_total": 35,
+      "global_page": 24,
+      "ids": [
+        "X17",
+        "X18",
+        "A229",
+        "A236",
+        "A237",
+        "A230",
+        "A231",
+        "A232",
+        "A233"
+      ],
+      "image": "downloads/pages/pikachu-1999-03.jpg"
+    },
+    {
+      "label": "1999",
+      "section": "1999",
+      "section_page": 4,
+      "section_total": 35,
+      "global_page": 25,
+      "ids": [
+        "A234",
+        "A235",
+        "N002",
+        "A059",
+        "B003",
+        "A060",
+        "A061",
+        "B004",
+        "B005"
+      ],
+      "image": "downloads/pages/pikachu-1999-04.jpg"
+    },
+    {
+      "label": "1999",
+      "section": "1999",
+      "section_page": 5,
+      "section_total": 35,
+      "global_page": 26,
+      "ids": [
+        "A062",
+        "A063",
+        "B006",
+        "B007",
+        "B008",
+        "A064",
+        "B009",
+        "B010",
+        "B011"
+      ],
+      "image": "downloads/pages/pikachu-1999-05.jpg"
+    },
+    {
+      "label": "1999",
+      "section": "1999",
+      "section_page": 6,
+      "section_total": 35,
+      "global_page": 27,
+      "ids": [
+        "A065",
+        "B012",
+        "A066",
+        "B013",
+        "B014",
+        "A067",
+        "B015",
+        "B016",
+        "P056"
+      ],
+      "image": "downloads/pages/pikachu-1999-06.jpg"
+    },
+    {
+      "label": "1999",
+      "section": "1999",
+      "section_page": 7,
+      "section_total": 35,
+      "global_page": 28,
+      "ids": [
+        "P058",
+        "P057",
+        "P120",
+        "P118",
+        "P119",
+        "P059",
+        "P060",
+        "P061",
+        "P121"
+      ],
+      "image": "downloads/pages/pikachu-1999-07.jpg"
+    },
+    {
+      "label": "1999",
+      "section": "1999",
+      "section_page": 8,
+      "section_total": 35,
+      "global_page": 29,
+      "ids": [
+        "P125",
+        "X11",
+        "X08",
+        "X01",
+        "X02",
+        "X03",
+        "X04",
+        "X05",
+        "X06"
+      ],
+      "image": "downloads/pages/pikachu-1999-08.jpg"
+    },
+    {
+      "label": "1999",
+      "section": "1999",
+      "section_page": 9,
+      "section_total": 35,
+      "global_page": 30,
+      "ids": [
+        "X07",
+        "X09",
+        "X10",
+        "X12",
+        "A306",
+        "A410",
+        "P082",
+        "P080",
+        "P074"
+      ],
+      "image": "downloads/pages/pikachu-1999-09.jpg"
+    },
+    {
+      "label": "1999",
+      "section": "1999",
+      "section_page": 10,
+      "section_total": 35,
+      "global_page": 31,
+      "ids": [
+        "A310",
+        "P073",
+        "P078",
+        "P077",
+        "P079",
+        "X15",
+        "P071",
+        "P072",
+        "P069"
+      ],
+      "image": "downloads/pages/pikachu-1999-10.jpg"
+    },
+    {
+      "label": "1999",
+      "section": "1999",
+      "section_page": 11,
+      "section_total": 35,
+      "global_page": 32,
+      "ids": [
+        "P062",
+        "P066",
+        "X16",
+        "A241",
+        "A242",
+        "A243",
+        "A244",
+        "A245",
+        "A343"
+      ],
+      "image": "downloads/pages/pikachu-1999-11.jpg"
+    },
+    {
+      "label": "1999",
+      "section": "1999",
+      "section_page": 12,
+      "section_total": 35,
+      "global_page": 33,
+      "ids": [
+        "A344",
+        "A345",
+        "A346",
+        "A347",
+        "A240",
+        "A247",
+        "A246",
+        "A249",
+        "A248"
+      ],
+      "image": "downloads/pages/pikachu-1999-12.jpg"
+    },
+    {
+      "label": "1999",
+      "section": "1999",
+      "section_page": 13,
+      "section_total": 35,
+      "global_page": 34,
+      "ids": [
+        "A253",
+        "A252",
+        "A255",
+        "A254",
+        "A251",
+        "A250",
+        "A378",
+        "A112",
+        "A113"
+      ],
+      "image": "downloads/pages/pikachu-1999-13.jpg"
+    },
+    {
+      "label": "1999",
+      "section": "1999",
+      "section_page": 14,
+      "section_total": 35,
+      "global_page": 35,
+      "ids": [
+        "A114",
+        "A115",
+        "A116",
+        "A117",
+        "A382",
+        "A120",
+        "A121",
+        "A118",
+        "J002"
+      ],
+      "image": "downloads/pages/pikachu-1999-14.jpg"
+    },
+    {
+      "label": "1999",
+      "section": "1999",
+      "section_page": 15,
+      "section_total": 35,
+      "global_page": 36,
+      "ids": [
+        "A379",
+        "A380",
+        "A381",
+        "A119",
+        "X13",
+        "X14",
+        "P064",
+        "P070",
+        "P055"
+      ],
+      "image": "downloads/pages/pikachu-1999-15.jpg"
+    },
+    {
+      "label": "1999",
+      "section": "1999",
+      "section_page": 16,
+      "section_total": 35,
+      "global_page": 37,
+      "ids": [
+        "X20",
+        "A421",
+        "A413",
+        "A422",
+        "A414",
+        "A313",
+        "A314",
+        "A479",
+        "A480"
+      ],
+      "image": "downloads/pages/pikachu-1999-16.jpg"
+    },
+    {
+      "label": "1999",
+      "section": "1999",
+      "section_page": 17,
+      "section_total": 35,
+      "global_page": 38,
+      "ids": [
+        "A481",
+        "T052",
+        "T053",
+        "T018",
+        "T015",
+        "T017",
+        "T016",
+        "T039",
+        "T013"
+      ],
+      "image": "downloads/pages/pikachu-1999-17.jpg"
+    },
+    {
+      "label": "1999",
+      "section": "1999",
+      "section_page": 18,
+      "section_total": 35,
+      "global_page": 39,
+      "ids": [
+        "T012",
+        "T014",
+        "T038",
+        "T034",
+        "T011",
+        "K002",
+        "K048",
+        "K025",
+        "K003"
+      ],
+      "image": "downloads/pages/pikachu-1999-18.jpg"
+    },
+    {
+      "label": "1999",
+      "section": "1999",
+      "section_page": 19,
+      "section_total": 35,
+      "global_page": 40,
+      "ids": [
+        "K049",
+        "K026",
+        "K004",
+        "K050",
+        "K027",
+        "K005",
+        "K051",
+        "K028",
+        "K006"
+      ],
+      "image": "downloads/pages/pikachu-1999-19.jpg"
+    },
+    {
+      "label": "1999",
+      "section": "1999",
+      "section_page": 20,
+      "section_total": 35,
+      "global_page": 41,
+      "ids": [
+        "K052",
+        "K029",
+        "K007",
+        "K053",
+        "K030",
+        "K008",
+        "K054",
+        "K031",
+        "K009"
+      ],
+      "image": "downloads/pages/pikachu-1999-20.jpg"
+    },
+    {
+      "label": "1999",
+      "section": "1999",
+      "section_page": 21,
+      "section_total": 35,
+      "global_page": 42,
+      "ids": [
+        "K055",
+        "K032",
+        "K010",
+        "K056",
+        "K033",
+        "K011",
+        "K057",
+        "K034",
+        "K012"
+      ],
+      "image": "downloads/pages/pikachu-1999-21.jpg"
+    },
+    {
+      "label": "1999",
+      "section": "1999",
+      "section_page": 22,
+      "section_total": 35,
+      "global_page": 43,
+      "ids": [
+        "K058",
+        "K035",
+        "A201",
+        "K013",
+        "K059",
+        "K036",
+        "K014",
+        "K060",
+        "K037"
+      ],
+      "image": "downloads/pages/pikachu-1999-22.jpg"
+    },
+    {
+      "label": "1999",
+      "section": "1999",
+      "section_page": 23,
+      "section_total": 35,
+      "global_page": 44,
+      "ids": [
+        "K015",
+        "K061",
+        "K038",
+        "A202",
+        "K016",
+        "K062",
+        "K039",
+        "K001",
+        "K047"
+      ],
+      "image": "downloads/pages/pikachu-1999-23.jpg"
+    },
+    {
+      "label": "1999",
+      "section": "1999",
+      "section_page": 24,
+      "section_total": 35,
+      "global_page": 45,
+      "ids": [
+        "K024",
+        "K017",
+        "K063",
+        "K040",
+        "K018",
+        "K064",
+        "K041",
+        "K019",
+        "K065"
+      ],
+      "image": "downloads/pages/pikachu-1999-24.jpg"
+    },
+    {
+      "label": "1999",
+      "section": "1999",
+      "section_page": 25,
+      "section_total": 35,
+      "global_page": 46,
+      "ids": [
+        "K042",
+        "K020",
+        "K066",
+        "K043",
+        "K021",
+        "K067",
+        "K044",
+        "G001",
+        "G003"
+      ],
+      "image": "downloads/pages/pikachu-1999-25.jpg"
+    },
+    {
+      "label": "1999",
+      "section": "1999",
+      "section_page": 26,
+      "section_total": 35,
+      "global_page": 47,
+      "ids": [
+        "G002",
+        "K022",
+        "K068",
+        "K045",
+        "K023",
+        "K069",
+        "K046",
+        "A207",
+        "A205"
+      ],
+      "image": "downloads/pages/pikachu-1999-26.jpg"
+    },
+    {
+      "label": "1999",
+      "section": "1999",
+      "section_page": 27,
+      "section_total": 35,
+      "global_page": 48,
+      "ids": [
+        "A206",
+        "H002",
+        "H003",
+        "H004",
+        "H005",
+        "H006",
+        "H007",
+        "H008",
+        "H009"
+      ],
+      "image": "downloads/pages/pikachu-1999-27.jpg"
+    },
+    {
+      "label": "1999",
+      "section": "1999",
+      "section_page": 28,
+      "section_total": 35,
+      "global_page": 49,
+      "ids": [
+        "H010",
+        "H011",
+        "H012",
+        "H013",
+        "H014",
+        "H015",
+        "H016",
+        "H001",
+        "H017"
+      ],
+      "image": "downloads/pages/pikachu-1999-28.jpg"
+    },
+    {
+      "label": "1999",
+      "section": "1999",
+      "section_page": 29,
+      "section_total": 35,
+      "global_page": 50,
+      "ids": [
+        "H018",
+        "H019",
+        "H020",
+        "H021",
+        "H022",
+        "H023",
+        "H025",
+        "H026",
+        "H027"
+      ],
+      "image": "downloads/pages/pikachu-1999-29.jpg"
+    },
+    {
+      "label": "1999",
+      "section": "1999",
+      "section_page": 30,
+      "section_total": 35,
+      "global_page": 51,
+      "ids": [
+        "H028",
+        "H029",
+        "H030",
+        "H031",
+        "H032",
+        "H033",
+        "H034",
+        "H035",
+        "H036"
+      ],
+      "image": "downloads/pages/pikachu-1999-30.jpg"
+    },
+    {
+      "label": "1999",
+      "section": "1999",
+      "section_page": 31,
+      "section_total": 35,
+      "global_page": 52,
+      "ids": [
+        "H037",
+        "H038",
+        "H039",
+        "H024",
+        "H040",
+        "H041",
+        "H042",
+        "H043",
+        "H044"
+      ],
+      "image": "downloads/pages/pikachu-1999-31.jpg"
+    },
+    {
+      "label": "1999",
+      "section": "1999",
+      "section_page": 32,
+      "section_total": 35,
+      "global_page": 53,
+      "ids": [
+        "H045",
+        "H046",
+        "X21",
+        "X23",
+        "X22",
+        "X25",
+        "X24",
+        "X27",
+        "X26"
+      ],
+      "image": "downloads/pages/pikachu-1999-32.jpg"
+    },
+    {
+      "label": "1999",
+      "section": "1999",
+      "section_page": 33,
+      "section_total": 35,
+      "global_page": 54,
+      "ids": [
+        "P084",
+        "P086",
+        "P085",
+        "A176",
+        "A179",
+        "A178",
+        "A173",
+        "A174",
+        "A180"
+      ],
+      "image": "downloads/pages/pikachu-1999-33.jpg"
+    },
+    {
+      "label": "1999",
+      "section": "1999",
+      "section_page": 34,
+      "section_total": 35,
+      "global_page": 55,
+      "ids": [
+        "A183",
+        "A191",
+        "A193",
+        "A188",
+        "A189",
+        "A195",
+        "A198",
+        "P088",
+        "P089"
+      ],
+      "image": "downloads/pages/pikachu-1999-34.jpg"
+    },
+    {
+      "label": "1999",
+      "section": "1999",
+      "section_page": 35,
+      "section_total": 35,
+      "global_page": 56,
+      "ids": [
+        "P092",
+        "P093",
+        "P091",
+        "P094"
+      ],
+      "image": "downloads/pages/pikachu-1999-35.jpg"
+    },
+    {
+      "label": "2000",
+      "section": "2000",
+      "section_page": 1,
+      "section_total": 34,
+      "global_page": 57,
+      "ids": [
+        "A411",
+        "A412",
+        "A449",
+        "A448",
+        "A452",
+        "A451",
+        "A425",
+        "A445",
+        "A431"
+      ],
+      "image": "downloads/pages/pikachu-2000-01.jpg"
+    },
+    {
+      "label": "2000",
+      "section": "2000",
+      "section_page": 2,
+      "section_total": 34,
+      "global_page": 58,
+      "ids": [
+        "A466",
+        "A468",
+        "A456",
+        "A469",
+        "A446",
+        "P104",
+        "A470",
+        "A440",
+        "N008"
+      ],
+      "image": "downloads/pages/pikachu-2000-02.jpg"
+    },
+    {
+      "label": "2000",
+      "section": "2000",
+      "section_page": 3,
+      "section_total": 34,
+      "global_page": 59,
+      "ids": [
+        "N009",
+        "N010",
+        "A159",
+        "A160",
+        "B095",
+        "A072",
+        "B044",
+        "B045",
+        "B046"
+      ],
+      "image": "downloads/pages/pikachu-2000-03.jpg"
+    },
+    {
+      "label": "2000",
+      "section": "2000",
+      "section_page": 4,
+      "section_total": 34,
+      "global_page": 60,
+      "ids": [
+        "B047",
+        "B038",
+        "B048",
+        "B049",
+        "B050",
+        "B051",
+        "A073",
+        "A074",
+        "B054"
+      ],
+      "image": "downloads/pages/pikachu-2000-04.jpg"
+    },
+    {
+      "label": "2000",
+      "section": "2000",
+      "section_page": 5,
+      "section_total": 34,
+      "global_page": 61,
+      "ids": [
+        "B055",
+        "B056",
+        "B057",
+        "B058",
+        "A075",
+        "B060",
+        "B061",
+        "B062",
+        "B063"
+      ],
+      "image": "downloads/pages/pikachu-2000-05.jpg"
+    },
+    {
+      "label": "2000",
+      "section": "2000",
+      "section_page": 6,
+      "section_total": 34,
+      "global_page": 62,
+      "ids": [
+        "B064",
+        "B065",
+        "A068",
+        "B066",
+        "B067",
+        "B068",
+        "B069",
+        "B040",
+        "A076"
+      ],
+      "image": "downloads/pages/pikachu-2000-06.jpg"
+    },
+    {
+      "label": "2000",
+      "section": "2000",
+      "section_page": 7,
+      "section_total": 34,
+      "global_page": 63,
+      "ids": [
+        "B071",
+        "A077",
+        "B073",
+        "B074",
+        "B075",
+        "B076",
+        "A069",
+        "B077",
+        "B078"
+      ],
+      "image": "downloads/pages/pikachu-2000-07.jpg"
+    },
+    {
+      "label": "2000",
+      "section": "2000",
+      "section_page": 8,
+      "section_total": 34,
+      "global_page": 64,
+      "ids": [
+        "A078",
+        "B080",
+        "B081",
+        "B082",
+        "A079",
+        "B084",
+        "B085",
+        "B086",
+        "A070"
+      ],
+      "image": "downloads/pages/pikachu-2000-08.jpg"
+    },
+    {
+      "label": "2000",
+      "section": "2000",
+      "section_page": 9,
+      "section_total": 34,
+      "global_page": 65,
+      "ids": [
+        "B087",
+        "B088",
+        "A080",
+        "B090",
+        "B091",
+        "B092",
+        "B093",
+        "B094",
+        "B017"
+      ],
+      "image": "downloads/pages/pikachu-2000-09.jpg"
+    },
+    {
+      "label": "2000",
+      "section": "2000",
+      "section_page": 10,
+      "section_total": 34,
+      "global_page": 66,
+      "ids": [
+        "B021",
+        "B022",
+        "A085",
+        "B024",
+        "B025",
+        "A086",
+        "A087",
+        "A088",
+        "B029"
+      ],
+      "image": "downloads/pages/pikachu-2000-10.jpg"
+    },
+    {
+      "label": "2000",
+      "section": "2000",
+      "section_page": 11,
+      "section_total": 34,
+      "global_page": 67,
+      "ids": [
+        "B030",
+        "A089",
+        "A090",
+        "A091",
+        "A092",
+        "B035",
+        "B036",
+        "B037",
+        "A081"
+      ],
+      "image": "downloads/pages/pikachu-2000-11.jpg"
+    },
+    {
+      "label": "2000",
+      "section": "2000",
+      "section_page": 12,
+      "section_total": 34,
+      "global_page": 68,
+      "ids": [
+        "A082",
+        "A083",
+        "P098",
+        "P099",
+        "A307",
+        "A309",
+        "P105",
+        "P102",
+        "W09"
+      ],
+      "image": "downloads/pages/pikachu-2000-12.jpg"
+    },
+    {
+      "label": "2000",
+      "section": "2000",
+      "section_page": 13,
+      "section_total": 34,
+      "global_page": 69,
+      "ids": [
+        "W10",
+        "P110",
+        "P112",
+        "P111",
+        "A351",
+        "A257",
+        "A258",
+        "A288",
+        "A289"
+      ],
+      "image": "downloads/pages/pikachu-2000-13.jpg"
+    },
+    {
+      "label": "2000",
+      "section": "2000",
+      "section_page": 14,
+      "section_total": 34,
+      "global_page": 70,
+      "ids": [
+        "A362",
+        "A290",
+        "A363",
+        "A259",
+        "A364",
+        "A365",
+        "A291",
+        "A260",
+        "A366"
+      ],
+      "image": "downloads/pages/pikachu-2000-14.jpg"
+    },
+    {
+      "label": "2000",
+      "section": "2000",
+      "section_page": 15,
+      "section_total": 34,
+      "global_page": 71,
+      "ids": [
+        "A367",
+        "A352",
+        "A292",
+        "A368",
+        "A293",
+        "A369",
+        "A353",
+        "A370",
+        "A371"
+      ],
+      "image": "downloads/pages/pikachu-2000-15.jpg"
+    },
+    {
+      "label": "2000",
+      "section": "2000",
+      "section_page": 16,
+      "section_total": 34,
+      "global_page": 72,
+      "ids": [
+        "A294",
+        "A261",
+        "A295",
+        "A372",
+        "A373",
+        "A374",
+        "A375",
+        "A376",
+        "A377"
+      ],
+      "image": "downloads/pages/pikachu-2000-16.jpg"
+    },
+    {
+      "label": "2000",
+      "section": "2000",
+      "section_page": 17,
+      "section_total": 34,
+      "global_page": 73,
+      "ids": [
+        "A256",
+        "A296",
+        "A262",
+        "A354",
+        "A263",
+        "A355",
+        "A356",
+        "A264",
+        "A265"
+      ],
+      "image": "downloads/pages/pikachu-2000-17.jpg"
+    },
+    {
+      "label": "2000",
+      "section": "2000",
+      "section_page": 18,
+      "section_total": 34,
+      "global_page": 74,
+      "ids": [
+        "A266",
+        "A267",
+        "A268",
+        "A269",
+        "A270",
+        "A271",
+        "A272",
+        "A273",
+        "A274"
+      ],
+      "image": "downloads/pages/pikachu-2000-18.jpg"
+    },
+    {
+      "label": "2000",
+      "section": "2000",
+      "section_page": 19,
+      "section_total": 34,
+      "global_page": 75,
+      "ids": [
+        "A275",
+        "A357",
+        "A276",
+        "A277",
+        "A278",
+        "A279",
+        "A280",
+        "A281",
+        "A358"
+      ],
+      "image": "downloads/pages/pikachu-2000-19.jpg"
+    },
+    {
+      "label": "2000",
+      "section": "2000",
+      "section_page": 20,
+      "section_total": 34,
+      "global_page": 76,
+      "ids": [
+        "A282",
+        "A348",
+        "A283",
+        "A349",
+        "A284",
+        "A359",
+        "A285",
+        "A360",
+        "A350"
+      ],
+      "image": "downloads/pages/pikachu-2000-20.jpg"
+    },
+    {
+      "label": "2000",
+      "section": "2000",
+      "section_page": 21,
+      "section_total": 34,
+      "global_page": 77,
+      "ids": [
+        "A361",
+        "A286",
+        "A287",
+        "A297",
+        "P108",
+        "P097",
+        "P100",
+        "P107",
+        "G004"
+      ],
+      "image": "downloads/pages/pikachu-2000-21.jpg"
+    },
+    {
+      "label": "2000",
+      "section": "2000",
+      "section_page": 22,
+      "section_total": 34,
+      "global_page": 78,
+      "ids": [
+        "G005",
+        "A417",
+        "A423",
+        "A426",
+        "A428",
+        "A418",
+        "A424",
+        "A429",
+        "A427"
+      ],
+      "image": "downloads/pages/pikachu-2000-22.jpg"
+    },
+    {
+      "label": "2000",
+      "section": "2000",
+      "section_page": 23,
+      "section_total": 34,
+      "global_page": 79,
+      "ids": [
+        "A432",
+        "A434",
+        "A436",
+        "A438",
+        "A441",
+        "A443",
+        "A433",
+        "A435",
+        "A437"
+      ],
+      "image": "downloads/pages/pikachu-2000-23.jpg"
+    },
+    {
+      "label": "2000",
+      "section": "2000",
+      "section_page": 24,
+      "section_total": 34,
+      "global_page": 80,
+      "ids": [
+        "A439",
+        "A442",
+        "A444",
+        "A528",
+        "A450",
+        "A315",
+        "A316",
+        "A317",
+        "A327"
+      ],
+      "image": "downloads/pages/pikachu-2000-24.jpg"
+    },
+    {
+      "label": "2000",
+      "section": "2000",
+      "section_page": 25,
+      "section_total": 34,
+      "global_page": 81,
+      "ids": [
+        "A319",
+        "P126",
+        "T019",
+        "T028",
+        "T027",
+        "T056",
+        "T057",
+        "T026",
+        "T025"
+      ],
+      "image": "downloads/pages/pikachu-2000-25.jpg"
+    },
+    {
+      "label": "2000",
+      "section": "2000",
+      "section_page": 26,
+      "section_total": 34,
+      "global_page": 82,
+      "ids": [
+        "P096",
+        "P113",
+        "P115",
+        "P114",
+        "P116",
+        "K073",
+        "K084",
+        "K085",
+        "G021"
+      ],
+      "image": "downloads/pages/pikachu-2000-26.jpg"
+    },
+    {
+      "label": "2000",
+      "section": "2000",
+      "section_page": 27,
+      "section_total": 34,
+      "global_page": 83,
+      "ids": [
+        "K074",
+        "K086",
+        "K087",
+        "H050",
+        "K088",
+        "H051",
+        "K078",
+        "H047",
+        "K089"
+      ],
+      "image": "downloads/pages/pikachu-2000-27.jpg"
+    },
+    {
+      "label": "2000",
+      "section": "2000",
+      "section_page": 28,
+      "section_total": 34,
+      "global_page": 84,
+      "ids": [
+        "H052",
+        "K075",
+        "K090",
+        "K091",
+        "H053",
+        "K076",
+        "K092",
+        "K093",
+        "H054"
+      ],
+      "image": "downloads/pages/pikachu-2000-28.jpg"
+    },
+    {
+      "label": "2000",
+      "section": "2000",
+      "section_page": 29,
+      "section_total": 34,
+      "global_page": 85,
+      "ids": [
+        "K094",
+        "H055",
+        "K077",
+        "K095",
+        "K096",
+        "H056",
+        "K097",
+        "H057",
+        "K102"
+      ],
+      "image": "downloads/pages/pikachu-2000-29.jpg"
+    },
+    {
+      "label": "2000",
+      "section": "2000",
+      "section_page": 30,
+      "section_total": 34,
+      "global_page": 86,
+      "ids": [
+        "K079",
+        "H048",
+        "K098",
+        "H058",
+        "K099",
+        "H059",
+        "K100",
+        "H060",
+        "K070"
+      ],
+      "image": "downloads/pages/pikachu-2000-30.jpg"
+    },
+    {
+      "label": "2000",
+      "section": "2000",
+      "section_page": 31,
+      "section_total": 34,
+      "global_page": 87,
+      "ids": [
+        "K080",
+        "K101",
+        "H061",
+        "K071",
+        "K081",
+        "K072",
+        "K082",
+        "K083",
+        "H049"
+      ],
+      "image": "downloads/pages/pikachu-2000-31.jpg"
+    },
+    {
+      "label": "2000",
+      "section": "2000",
+      "section_page": 32,
+      "section_total": 34,
+      "global_page": 88,
+      "ids": [
+        "X29",
+        "X28",
+        "X30",
+        "X31",
+        "X32",
+        "X33",
+        "X34",
+        "A406",
+        "A408"
+      ],
+      "image": "downloads/pages/pikachu-2000-32.jpg"
+    },
+    {
+      "label": "2000",
+      "section": "2000",
+      "section_page": 33,
+      "section_total": 34,
+      "global_page": 89,
+      "ids": [
+        "A407",
+        "A209",
+        "A210",
+        "A211",
+        "A212",
+        "A214",
+        "A215",
+        "A217",
+        "W07"
+      ],
+      "image": "downloads/pages/pikachu-2000-33.jpg"
+    },
+    {
+      "label": "2000",
+      "section": "2000",
+      "section_page": 34,
+      "section_total": 34,
+      "global_page": 90,
+      "ids": [
+        "W15",
+        "P101",
+        "W02",
+        "W03",
+        "W16",
+        "W05",
+        "W04",
+        "W06"
+      ],
+      "image": "downloads/pages/pikachu-2000-34.jpg"
+    },
+    {
+      "label": "Prototype designs",
+      "section": "prototypes",
+      "section_page": 1,
+      "section_total": 1,
+      "global_page": 91,
+      "ids": [
+        "E001",
+        "E002",
+        "E003",
+        "E014"
+      ],
+      "image": "downloads/pages/pikachu-prototypes-01.jpg"
+    },
+    {
+      "label": "Undated records",
+      "section": "undated",
+      "section_page": 1,
+      "section_total": 3,
+      "global_page": 92,
+      "ids": [
+        "P007",
+        "P106",
+        "P103",
+        "P067",
+        "P109",
+        "A430",
+        "A453",
+        "T022",
+        "T023"
+      ],
+      "image": "downloads/pages/pikachu-undated-01.jpg"
+    },
+    {
+      "label": "Undated records",
+      "section": "undated",
+      "section_page": 2,
+      "section_total": 3,
+      "global_page": 93,
+      "ids": [
+        "T020",
+        "T021",
+        "T032",
+        "T043",
+        "T040",
+        "T031",
+        "T037",
+        "T041",
+        "T035"
+      ],
+      "image": "downloads/pages/pikachu-undated-02.jpg"
+    },
+    {
+      "label": "Undated records",
+      "section": "undated",
+      "section_page": 3,
+      "section_total": 3,
+      "global_page": 94,
+      "ids": [
+        "T054",
+        "T055",
+        "T033"
+      ],
+      "image": "downloads/pages/pikachu-undated-03.jpg"
+    }
+  ],
+  "sections": [
+    {
+      "slug": "1996",
+      "label": "1996",
+      "entries": 27,
+      "pdf": "downloads/pikachu-1996-pages.pdf",
+      "zip": "downloads/pikachu-1996-jpg.zip",
+      "pages": [
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "slug": "1997",
+      "label": "1997",
+      "entries": 44,
+      "pdf": "downloads/pikachu-1997-pages.pdf",
+      "zip": "downloads/pikachu-1997-jpg.zip",
+      "pages": [
+        4,
+        5,
+        6,
+        7,
+        8
+      ]
+    },
+    {
+      "slug": "1998",
+      "label": "1998",
+      "entries": 113,
+      "pdf": "downloads/pikachu-1998-pages.pdf",
+      "zip": "downloads/pikachu-1998-jpg.zip",
+      "pages": [
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21
+      ]
+    },
+    {
+      "slug": "1999",
+      "label": "1999",
+      "entries": 310,
+      "pdf": "downloads/pikachu-1999-pages.pdf",
+      "zip": "downloads/pikachu-1999-jpg.zip",
+      "pages": [
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31,
+        32,
+        33,
+        34,
+        35,
+        36,
+        37,
+        38,
+        39,
+        40,
+        41,
+        42,
+        43,
+        44,
+        45,
+        46,
+        47,
+        48,
+        49,
+        50,
+        51,
+        52,
+        53,
+        54,
+        55,
+        56
+      ]
+    },
+    {
+      "slug": "2000",
+      "label": "2000",
+      "entries": 305,
+      "pdf": "downloads/pikachu-2000-pages.pdf",
+      "zip": "downloads/pikachu-2000-jpg.zip",
+      "pages": [
+        57,
+        58,
+        59,
+        60,
+        61,
+        62,
+        63,
+        64,
+        65,
+        66,
+        67,
+        68,
+        69,
+        70,
+        71,
+        72,
+        73,
+        74,
+        75,
+        76,
+        77,
+        78,
+        79,
+        80,
+        81,
+        82,
+        83,
+        84,
+        85,
+        86,
+        87,
+        88,
+        89,
+        90
+      ]
+    },
+    {
+      "slug": "prototypes",
+      "label": "Prototype designs",
+      "entries": 4,
+      "pdf": "downloads/pikachu-prototypes-pages.pdf",
+      "zip": "downloads/pikachu-prototypes-jpg.zip",
+      "pages": [
+        91
+      ]
+    },
+    {
+      "slug": "undated",
+      "label": "Undated records",
+      "entries": 21,
+      "pdf": "downloads/pikachu-undated-pages.pdf",
+      "zip": "downloads/pikachu-undated-jpg.zip",
+      "pages": [
+        92,
+        93,
+        94
+      ]
+    }
+  ],
+  "complete": false
+}
