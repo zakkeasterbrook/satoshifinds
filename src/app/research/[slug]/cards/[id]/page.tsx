@@ -67,6 +67,7 @@ export default async function ObjectPage({ params }: { params: Promise<{ slug: s
           frontRotation={card.frontRotation}
           backRotation={card.backRotation}
           eager
+          priority
         />
         <div>
           <p className="kicker">{project.category}{card.part ? ` / ${project.parts.find((part) => part.id === card.part)?.title}` : ""}</p>
