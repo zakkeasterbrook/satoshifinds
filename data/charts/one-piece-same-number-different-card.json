@@ -1,0 +1,52 @@
+{
+ "post": "best-one-piece-cards-under-300-holiday-gifts-2026",
+ "name": "one-piece-same-number-different-card",
+ "type": "bar",
+ "title": "Same card number, very different price",
+ "subtitle": "Single eBay sold rows (raw cards): the alt art we pick vs the look-alike version with the same number.",
+ "unit": "usd",
+ "bars": [
+  {
+   "label": "Shanks OP01-120 alt art",
+   "sublabel": "English, raw, Nov 22",
+   "value": 69.99
+  },
+  {
+   "label": "Shanks OP01-120 manga alt art",
+   "sublabel": "English, raw, Sep 3",
+   "value": 1975.0,
+   "highlight": true
+  },
+  {
+   "label": "Zoro OP06-118 alt art",
+   "sublabel": "English, raw, Nov 29",
+   "value": 66
+  },
+  {
+   "label": "Zoro OP06-118 manga",
+   "sublabel": "English, raw, Oct 24",
+   "value": 2125.0,
+   "highlight": true
+  },
+  {
+   "label": "Zoro OP01-025 alt art",
+   "sublabel": "English, raw, Oct 11",
+   "value": 249.5
+  },
+  {
+   "label": "Zoro OP01-025 'pre-errata'",
+   "sublabel": "Seller label, raw, Oct 23",
+   "value": 600,
+   "highlight": true
+  }
+ ],
+ "source": "Source: PriceCharting sold-listing tables (eBay rows), read December 2, 2026.",
+ "note": "Orange = the look-alike version. One sale each: examples of the gap, not averages.",
+ "alt": "Bar chart of single eBay sold prices for look-alike versions of the same card number. Shanks OP01-120 alt art $70 versus manga alt art $1,975. Zoro OP06-118 alt art $66 versus manga $2,125. Zoro OP01-025 alt art $250 versus a listing labelled pre-errata $600.",
+ "caption": "Original chart by Satoshi Finds, drawn from the sold rows and sources in this article.",
+ "data_sources": [
+  "https://www.pricecharting.com/game/one-piece-romance-dawn/roronoa-zoro-alternate-art-op01-025",
+  "https://www.pricecharting.com/game/one-piece-romance-dawn/shanks-alternate-art-op01-120",
+  "https://www.pricecharting.com/game/one-piece-wings-of-the-captain/roronoa-zoro-alternate-art-op06-118"
+ ]
+}

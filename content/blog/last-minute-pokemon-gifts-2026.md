@@ -154,6 +154,8 @@ These are carrier guidance for the stated services, checked **December 2, 2026**
 
 Before paying, confirm the seller's dispatch date and estimated arrival for your address. If those do not leave enough time, switch to confirmed pickup, an appropriate eGift card or a gift note. Carrier guidance cannot guarantee an individual order.
 
+Shopping for a One Piece fan instead? Our [One Piece cards under $300 gift guide](/blog/best-one-piece-cards-under-300-holiday-gifts-2026) lists seven cards with dated eBay sold prices.
+
 ## Frequently asked questions
 
 ### Can I get a Pokémon gift the same day?
