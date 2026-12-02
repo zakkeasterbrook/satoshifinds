@@ -1,6 +1,7 @@
 "use client";
 
 import Image from "next/image";
+import Link from "next/link";
 import PikachuCardViewer from "./PikachuCardViewer";
 import PikachuHistory from "./PikachuHistory";
 import SharePage from "./SharePage";
@@ -38,7 +39,7 @@ function Arrow({ diagonal = false }: { diagonal?: boolean }) {
 function CardImage({ card, full = false, className = "" }: { card: Card; full?: boolean; className?: string }) {
   const [failed, setFailed] = useState(false);
   if (failed) return <div className={`image-fallback ${className}`} role="img" aria-label={`${card.title}: image unavailable`}><span>{card.id}</span><strong>{card.title}</strong><small>Image unavailable</small></div>;
-  return <Image style={{ rotate: card.imageRotation ? `${card.imageRotation}deg` : undefined }} className={className} src={full ? card.image : card.thumbnail} alt={card.title} width={card.width} height={card.height} unoptimized loading={full || card.id === "P004" ? "eager" : "lazy"} onError={() => setFailed(true)} />;
+  return <Image style={{ rotate: card.imageRotation ? `${card.imageRotation}deg` : undefined }} className={className} src={full ? card.image : card.thumbnail} alt={card.title} width={card.width} height={card.height} sizes={full ? "(max-width: 800px) 90vw, 480px" : "(max-width: 800px) 45vw, 220px"} loading={full || card.id === "P004" ? "eager" : "lazy"} onError={() => setFailed(true)} />;
 }
 
 function Specimen({card, onOpen}: {card: Card; onOpen: (card: Card) => void}) {
@@ -53,7 +54,7 @@ function Specimen({card, onOpen}: {card: Card; onOpen: (card: Card) => void}) {
       {card.variants.length > 0 && <span className="pa-variant-preview">{card.variants[0]}</span>}
       <span className="pa-open-history">History &amp; details <Arrow diagonal/></span>
     </button>
-    <a className="pa-record-link" href={`/pikachu/${card.id}`}>Open the individual page ↗</a>
+    <Link className="pa-record-link" href={`/pikachu/${card.id}`} prefetch={false}>Open the individual page ↗</Link>
   </article>;
 }
 

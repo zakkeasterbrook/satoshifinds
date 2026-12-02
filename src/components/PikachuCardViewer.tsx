@@ -13,7 +13,7 @@ export default function PikachuCardViewer({card, small=false}: {card:Card;small?
     <div className={`${styles.canvas} ${enlarged?styles.enlarged:""}`}>
       <button className={`${styles.flip} ${back?styles.isBack:""}`} type="button" aria-label={`Flip ${card.title} to ${back?"front":"back"}`} aria-pressed={back} onClick={()=>setBack(value=>!value)}>
         <span className={styles.inner}>
-          <span className={`${styles.face} ${styles.front}`} aria-hidden={back}><Image src={small?card.thumbnail:card.image} alt={`${card.title} front or recorded specimen detail`} width={card.width} height={card.height} style={{rotate:card.imageRotation?`${card.imageRotation}deg`:undefined}} unoptimized loading={small?"lazy":"eager"}/></span>
+          <span className={`${styles.face} ${styles.front}`} aria-hidden={back}><Image src={small?card.thumbnail:card.image} alt={`${card.title} front or recorded specimen detail`} width={card.width} height={card.height} style={{rotate:card.imageRotation?`${card.imageRotation}deg`:undefined}} sizes={small?"(max-width: 800px) 45vw, 220px":"(max-width: 800px) 90vw, 560px"} loading={small?"lazy":"eager"}/></span>
           <span className={`${styles.face} ${styles.back}`} aria-hidden={!back}>{back && (card.back ? <ScanImage scan={card.back} alt={`${card.title}: ${label}`}/> : <span className={styles.missing}><span aria-hidden="true">↶</span><strong>Reverse not yet documented.</strong><span>A verified back scan has not been added to this record. Have one? Help complete the archive.</span></span>)}</span>
         </span>
       </button>
