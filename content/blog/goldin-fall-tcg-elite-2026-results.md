@@ -4,6 +4,7 @@ description: "What sold at Goldin's Fall TCG Elite Auction (closed Nov 29, 2026)
 seoTitle: "Goldin Fall TCG Elite 2026 Results: $2.44M Squirtle"
 seoDescription: "Goldin's Fall TCG Elite Auction closed Nov 29, 2026: five Pokémon lots over $1 million, a $2.44M Snap Squirtle and a sealed 1st Edition box record."
 date: "2026-12-02"
+updated: "2026-12-02"
 author: "Satoshi"
 category: "pokemon"
 tags: ["Pokémon", "Auction results", "Market news", "Japanese promos"]
@@ -113,12 +114,12 @@ caption: Ken Goldin on the February sale of the PSA 10 Pikachu Illustrator, the 
 ## What to take from it as a collector
 
 - **Read the premium.** If a price is quoted without saying whether it includes the 22% premium, you cannot compare it to a lot page.
-- **Census numbers are snapshots.** Goldin warns that population figures in its descriptions are accurate when the lot is posted and subject to change. Pops only rise.
-- **Authenticity is the first filter at these prices.** PSA's 2025 fraud report, which we cover in our [guide to spotting fake vintage Pokémon cards](/blog/how-to-spot-fake-vintage-pokemon-cards), records a 125% year-over-year rise in counterfeit Pokémon cards. Buy graded, and verify the certificate yourself.
+- **Census numbers are snapshots.** Goldin warns that population figures in its descriptions are accurate when the lot is posted and subject to change. They are grading records, not a count of every surviving card. [PSA explains](https://www.psacard.com/Pop/Search) that later recognition of varieties and reholder updates can change how examples are recorded. Do not assume a category's count can only rise.
+- **Check the object as well as the certificate.** Use the grader's own verification page, compare any reference photographs with the card and holder being offered, and examine the seller's history and terms. [PSA warns](https://www.psacard.com/cert) that counterfeit labels can copy genuine certification numbers. A successful lookup alone does not authenticate the item in the listing. Our [vintage authentication guide](/blog/how-to-spot-fake-vintage-pokemon-cards) explains the other checks.
 - **Compare grading companies by what they print.** This auction sold a TAG 8, a CGC 9 and PSA 10s side by side; our [PSA vs CGC vs TAG comparison](/blog/psa-vs-cgc-vs-tag-grading-pokemon-cards) covers how their labels and fees differ.
 - **If you own a graded card worth displaying,** see our [display case guide](/blog/best-display-cases-for-graded-pokemon-cards).
 
-To see what comparable cards are selling for on a marketplace you can browse yourself, check [sold Pokémon Gold Star listings on eBay]({{EBAY:Pokemon Gold Star PSA 10}}) or [Pokémon Snap promo cards on eBay]({{EBAY:Pokemon Snap promo card PSA}}). Sold-listing filters show real completed prices; asking prices do not.
+To compare marketplace results, browse [sold Pokémon Gold Star listings on eBay]({{EBAY_SOLD:Pokemon Gold Star PSA 10}}) or [sold Pokémon Snap promo listings]({{EBAY_SOLD:Pokemon Snap promo card PSA}}). These links select sold listings, but a displayed price is not always the accepted offer. [eBay's Product Research](https://www.ebay.com/help/selling/selling-tools/terapeak?id=4853) can show the actual accepted Best Offer price. Match the card, grade, currency, shipping and sale date before treating a result as a comparable sale.
 
 ## What we could not verify
 
@@ -129,7 +130,13 @@ To see what comparable cards are selling for on a marketplace you can browse you
 
 ## Sources
 
+**Correction, December 2, 2026:** removed the claim that populations only rise, clarified certificate-verification limits, and corrected the sold-search links and Best Offer explanation. The reported auction amounts are unchanged.
+
 All pages read December 2, 2026 unless noted.
+
+- PSA, population report notes (variety recognition and reholder updates): https://www.psacard.com/Pop/Search
+- PSA, certification verification and counterfeit-number warning: https://www.psacard.com/cert
+- eBay, Product Research (actual accepted offers and sold-search limits): https://www.ebay.com/help/selling/selling-tools/terapeak?id=4853
 
 1. Goldin, 2026 Fall TCG Elite Auction, sold items, page 1: https://goldin.co/buy/auction?page=1&sort=Highest_Bids&number_of_lots=24&lot_view=grid&show_only=Sold%20Items&Auctions=202610-3017-4307-582ceee6-4951-41c8-8b84-c5decc1e97d3
 2. Goldin, same auction, page 2: https://goldin.co/buy/auction?page=2&sort=Highest_Bids&number_of_lots=24&lot_view=grid&show_only=Sold%20Items&Auctions=202610-3017-4307-582ceee6-4951-41c8-8b84-c5decc1e97d3

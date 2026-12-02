@@ -4,6 +4,7 @@ description: "Last-minute Pokémon gifts for Christmas 2026: in-store pickup, re
 seoTitle: "Last-Minute Pokémon Gifts for Christmas 2026"
 seoDescription: "Last-minute Pokémon gifts for Christmas 2026: in-store pickup, gift card options, free Pokémon TCG Live, printable IOUs and final shipping cutoffs."
 date: "2026-12-02"
+updated: "2026-12-02"
 author: "Satoshi"
 tags: ["Pokémon", "Gift guide", "Parents", "Christmas", "Last minute"]
 keywords: ["last minute pokemon gifts", "pokemon gift card", "pokemon tcg live gift", "pokemon gifts for kids last minute", "pokemon christmas gift ideas"]
@@ -21,9 +22,9 @@ Pokémon Center's own gift card page says its gift cards [cannot be used at pop-
 
 ![Shoppers walking into the Pokémon Center store in Singapore](/images/blog/last-minute-pokemon-gifts-2026/pokemon-center-singapore.jpg)
 
-Pickup is also where you avoid counterfeit risk. Pokémon Support says a [pack priced dramatically below the suggested retail price](https://support.pokemon.com/hc/en-us/articles/360002068953-Did-I-purchase-fake-or-counterfeit-cards) is a near certain sign of counterfeit goods. Buy from a store, not from a stranger.
+Pickup from an established retailer gives you a seller and a receipt to check; it does not automatically authenticate the product. Pokémon Support flags [packs priced dramatically below the suggested retail price](https://support.pokemon.com/hc/en-us/articles/360002068953-Did-I-purchase-fake-or-counterfeit-cards) as a counterfeit warning. Check who is selling the item, including marketplace sellers on retail websites, and keep the receipt.
 
-What to look for: the newest Delta Reign Elite Trainer Box was selling around $82.67 on TCGplayer on December 2 against a $49.99 distributor list price ([Pitt Poke Research](https://www.pittpokeresearch.com/pokemon-set/Delta-Reign); [Printed Price](https://printedprice.com/releases/delta-reign)), so a store shelf with older 2026 sets, a Mini Tin or a ready-to-play deck is often easier to find at a fair price. The [30th Celebration Binder Collection](https://www.pokemon.com/us/pokemon-tcg/product-gallery/30th-celebration-binder-collection), launched December 4, is a good pickup target: a 9-pocket binder and 5 booster packs.
+What to look for: the newest Delta Reign Elite Trainer Box was selling around $82.67 on TCGplayer on December 2 against a $49.99 distributor list price ([Pitt Poke Research](https://www.pittpokeresearch.com/pokemon-set/Delta-Reign); [Printed Price](https://printedprice.com/releases/delta-reign)), so compare older 2026 sets, a Mini Tin or a ready-to-play deck as well. The [30th Celebration Binder Collection](https://www.pokemon.com/us/pokemon-tcg/product-gallery/30th-celebration-binder-collection) is listed for a December 4 US release, after this guide's December 2 research date. It includes a 9-pocket binder and 5 booster packs. Confirm that your store has released stock ready for pickup; a release date is not a stock promise.
 
 ## Gift cards: what actually exists
 
@@ -53,7 +54,7 @@ id: eKC5PlYoboE
 caption: The Pokémon Company's own getting-started video: a good thing to send with an IOU.
 ```
 
-- **IOU: One Binder.** "This card is good for one Pokémon binder and a trip to choose the pages." The [ECLIPSE 9-Pocket PRO-BINDER]({{AFFILIATE:ULTRAPRO:https://ultrapro.com/products/eclipse-9-pocket-pro-binder}}) was $16.19 on sale ($26.99 regular) and [25 Platinum Series pages]({{AFFILIATE:ULTRAPRO:https://ultrapro.com/products/platinum-series-9-pocket-pages-25ct-for-standard-size-cards}}) were $7.69 on sale ($10.99 regular) at Ultra PRO on December 2. Note that Ultra PRO's pages say Ground Advantage takes 5 to 7 days, Standard 3 to 5 and Expedited 1 to 3, excluding processing.
+- **IOU: One Binder.** "This card is good for one Pokémon binder and an afternoon organising your collection." The [ECLIPSE 9-Pocket PRO-BINDER]({{AFFILIATE:ULTRAPRO:https://ultrapro.com/products/eclipse-9-pocket-pro-binder}}) includes its own pockets and was $16.19 on sale ($26.99 regular) on December 2. For a separate 3-ring album, [25 Platinum Series pages]({{AFFILIATE:ULTRAPRO:https://ultrapro.com/products/platinum-series-9-pocket-pages-25ct-for-standard-size-cards}}) were $7.69 on sale ($10.99 regular). These are different binder systems, not a bundle. Ultra PRO lists Ground Advantage at 5 to 7 days, Standard at 3 to 5 and Expedited at 1 to 3, excluding processing.
 - **IOU: Six Packs.** "Good for one Booster Bundle of your choice." A bundle holds [6 booster packs](https://www.pokemon.com/us/pokemon-tcg/product-gallery/mega-evolution-chaos-rising-booster-bundle).
 - **IOU: A Card from Japan.** "We pick one together, and it arrives in January." Buyee's [shipping page](https://www.buyee.jp/helpcenter/guide/shipping-method?lang=en) (accessed 2026-12-02) lists typical EMS delivery of 4 to 8 days after shipping, on top of the time for the seller to reach Buyee's warehouse. Buyee's [notices](https://buyee.jp/information/public/list?lang=en) show a site maintenance window on December 16 (JST). Start at [Buyee]({{AFFILIATE:BUYEE}}) and check its fees first.
 

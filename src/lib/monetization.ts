@@ -17,6 +17,7 @@ export const monetization = {
 };
 
 export type EmailForm = {
+  providerName?: string;
   action: string;
   method: "get" | "post";
   field: string;
@@ -35,14 +36,14 @@ export function emailForm(): EmailForm | null {
   switch (m.emailProvider) {
     case "buttondown":
       return isButtondownUsername(m.buttondownUsername)
-        ? { action: `https://buttondown.com/api/emails/embed-subscribe/${encodeURIComponent(m.buttondownUsername)}`, method: "post", field: "email", hidden: { embed: "1" } }
+        ? { providerName: "Buttondown", action: `https://buttondown.com/api/emails/embed-subscribe/${encodeURIComponent(m.buttondownUsername)}`, method: "post", field: "email", hidden: { embed: "1" } }
         : null;
     case "kit":
       return m.kitFormId
-        ? { action: `https://app.kit.com/forms/${encodeURIComponent(m.kitFormId)}/subscriptions`, method: "post", field: "email_address", hidden: {} }
+        ? { providerName: "Kit", action: `https://app.kit.com/forms/${encodeURIComponent(m.kitFormId)}/subscriptions`, method: "post", field: "email_address", hidden: {} }
         : null;
     case "mailchimp":
-      return m.mailchimpAction ? { action: m.mailchimpAction, method: "post", field: "EMAIL", hidden: {} } : null;
+      return m.mailchimpAction ? { providerName: "Mailchimp", action: m.mailchimpAction, method: "post", field: "EMAIL", hidden: {} } : null;
     case "custom":
       return m.emailAction ? { action: m.emailAction, method: m.emailMethod as "get" | "post", field: m.emailField, hidden: {} } : null;
     default:

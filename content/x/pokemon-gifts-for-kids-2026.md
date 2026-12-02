@@ -2,7 +2,7 @@
 slug: "pokemon-gifts-for-kids-2026"
 url: "https://satoshifinds.org/blog/pokemon-gifts-for-kids-2026"
 article: "content/blog/pokemon-gifts-for-kids-2026.md"
-articleDate: "2026-12-04"
+articleDate: "2026-12-02"
 status: "draft, not posted"
 ---
 

@@ -1174,6 +1174,69 @@
         "https://polkastarter.com/blog/pokemon-card-sales-november-2026",
         "https://www.si.com/collectibles/mew-leads-weekly-tcg-sales-as-naruto-cracks-top-five"
       ]
+    },
+    {
+      "file": "/images/blog/population/same-pop-three.svg",
+      "kind": "original",
+      "post": "how-to-read-psa-population-reports",
+      "title": "Same Pop 3. Different context. Hypothetical census examples",
+      "author": "Satoshi Finds",
+      "author_url": "https://www.satoshifinds.org",
+      "source_url": "",
+      "license": "Original work by Satoshi Finds",
+      "license_url": "",
+      "checked": "2026-12-02",
+      "changes": "none",
+      "subject_note": "Original mathematical illustration and research framework. Contains no card art, logos or third-party imagery. All example figures are hypothetical.",
+      "alt": "Two hypothetical PSA 10 census examples: 3 of 12 results is 25 percent; 3 of 600 is 0.5 percent. Neither figure gives a print run or a grading probability.",
+      "caption": "Original arithmetic illustration by Satoshi Finds. All counts are hypothetical and do not describe actual cards or live population data.",
+      "sha256": "a420f081349ee00f2ec89a65b6192857e2a69167bde62b073d348302f9ecbfe0",
+      "data_sources": [
+        "https://www.psacard.com/articles/articleview/3631/market-report-population-perspective",
+        "https://www.psacard.com/Pop/Search"
+      ]
+    },
+    {
+      "file": "/images/blog/population/same-pop-three.png",
+      "kind": "original",
+      "post": "how-to-read-psa-population-reports",
+      "title": "Same Pop 3. Different context. Hypothetical census examples",
+      "author": "Satoshi Finds",
+      "author_url": "https://www.satoshifinds.org",
+      "source_url": "",
+      "license": "Original work by Satoshi Finds",
+      "license_url": "",
+      "checked": "2026-12-02",
+      "changes": "none",
+      "subject_note": "Original mathematical illustration and research framework. Contains no card art, logos or third-party imagery. All example figures are hypothetical.",
+      "alt": "Two hypothetical PSA 10 census examples: 3 of 12 results is 25 percent; 3 of 600 is 0.5 percent. Neither figure gives a print run or a grading probability.",
+      "caption": "Original arithmetic illustration by Satoshi Finds. All counts are hypothetical and do not describe actual cards or live population data.",
+      "sha256": "127a3a0cae1f795bcb855b62158fefb48526bd0d2ad89fc8f64c62a6c01eaa24",
+      "data_sources": [
+        "https://www.psacard.com/articles/articleview/3631/market-report-population-perspective",
+        "https://www.psacard.com/Pop/Search"
+      ]
+    },
+    {
+      "file": "/images/blog/population/four-counts.svg",
+      "kind": "original",
+      "post": "how-to-read-psa-population-reports",
+      "title": "Four questions: production, survival, census and available inventory",
+      "author": "Satoshi Finds",
+      "author_url": "https://www.satoshifinds.org",
+      "source_url": "",
+      "license": "Original work by Satoshi Finds",
+      "license_url": "",
+      "checked": "2026-12-02",
+      "changes": "none",
+      "subject_note": "Original mathematical illustration and research framework. Contains no card art, logos or third-party imagery. All example figures are hypothetical.",
+      "alt": "Four distinct questions: original production, surviving copies, the grading census and available inventory. Evidence for one does not automatically answer the others.",
+      "caption": "Original research framework by Satoshi Finds. These four quantities require different evidence.",
+      "sha256": "a11d18fb2eb5d85fcc9b710501bfbae17ac04078f1b2ec62d216a5f4faf33579",
+      "data_sources": [
+        "https://www.psacard.com/articles/articleview/3631/market-report-population-perspective",
+        "https://www.psacard.com/Pop/Search"
+      ]
     }
   ]
 }

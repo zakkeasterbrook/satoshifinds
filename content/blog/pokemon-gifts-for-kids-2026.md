@@ -4,6 +4,7 @@ description: "Pokémon gifts for kids by age and budget, what's in each box, sou
 seoTitle: "Pokémon Gifts for Kids: 2026 Parent's Guide"
 seoDescription: "Pokémon gifts for kids by age and budget: what's in each box, prices as of Dec 2, 2026, how to avoid fake packs, and Christmas shipping deadlines."
 date: "2026-12-02"
+updated: "2026-12-02"
 author: "Satoshi"
 tags: ["Pokémon", "Gift guide", "Buying guide", "Parents", "Christmas"]
 keywords: ["pokemon gifts for kids", "pokemon christmas gifts", "pokemon cards gift guide", "pokemon elite trainer box gift", "best pokemon gifts for kids 2026"]
@@ -44,9 +45,9 @@ caption: A five-minute rules video from Pokémon Asia's official channel: watch 
 
 **Teens and kids who already play: an Elite Trainer Box or a deck upgrade.**
 
-- **Elite Trainer Box (ETB).** The [Pitch Black ETB](https://www.pokemon.com/us/pokemon-tcg/product-gallery/mega-evolution-pitch-black-elite-trainer-box) contains 9 booster packs, a full-art foil promo card, 65 card sleeves, 40 Energy cards, a player's guide, 6 damage-counter dice, a coin-flip die, a plastic coin, a collector's box with dividers and a code card for Pokémon TCG Live. The [30th Celebration ETB](https://www.pokemon.com/us/pokemon-tcg/product-gallery/30th-celebration-elite-trainer-box) has the same 9 packs, 65 sleeves, player's guide, 6 damage-counter dice, coin-flip die, plastic coin, collector's box and code card for Pokémon TCG Live, plus a full-art promo card and 16 foil Basic Energy cards instead of the 40 Energy cards in the Pitch Black box. It is the closest thing to a complete starter kit for a kid who plays.
+- **Elite Trainer Box (ETB).** The [Pitch Black ETB](https://www.pokemon.com/us/pokemon-tcg/product-gallery/mega-evolution-pitch-black-elite-trainer-box) contains 9 booster packs, a full-art foil promo card, 65 card sleeves, 40 Energy cards, a player's guide, 6 damage-counter dice, a coin-flip die, a plastic coin, a collector's box with dividers and a code card for Pokémon TCG Live. The [30th Celebration ETB](https://www.pokemon.com/us/pokemon-tcg/product-gallery/30th-celebration-elite-trainer-box) has the same 9 packs, 65 sleeves, player's guide, 6 damage-counter dice, coin-flip die, plastic coin, collector's box and code card for Pokémon TCG Live, plus a full-art promo card and 16 foil Basic Energy cards instead of the 40 Energy cards in the Pitch Black box. These are packs and accessories, not a ready-to-play 60-card deck. Choose one for a child who enjoys opening packs or already has a playable deck; choose Battle Academy for an introduction to playing.
 - **Deck Crafter's Collection.** [Launched October 23, 2026](https://www.pokemon.com/us/pokemon-tcg/product-gallery/deck-crafters-collection): 40 tournament-staple cards (1 foil Meowth ex and 39 Trainer cards), a guide, 9 dividers and 1 booster pack. It upgrades decks a child already has, so skip it for a beginner.
-- **Mega Greninja ex League Battle Deck.** Launches [December 11, 2026](https://www.pokemon.com/us/pokemon-tcg/product-gallery/mega-greninja-ex-league-battle-deck). Pokémon positions it for Trainers who already know the rules, so it is a poor first gift.
+- **Mega Greninja ex League Battle Deck.** Pokémon's [US product page](https://www.pokemon.com/us/pokemon-tcg/product-gallery/mega-greninja-ex-league-battle-deck) and [official November release roundup](https://www.pokemon.com/us/pokemon-news/check-out-every-pokemon-tcg-product-release-in-november-2026) list **November 13, 2026**. It contains a ready-to-play 60-card deck and is aimed at players who already know the rules. Check local stock before making it a gift plan.
 
 **Anyone who collects: a binder.** The [30th Celebration Binder Collection](https://www.pokemon.com/us/pokemon-tcg/product-gallery/30th-celebration-binder-collection) launches **December 4, 2026** and contains a 9-pocket binder and 5 booster packs. It is a ready-made present with something to put in the binder.
 
@@ -56,11 +57,11 @@ caption: A five-minute rules video from Pokémon Asia's official channel: watch 
 | --- | --- | --- |
 | Under $25 | A stocking-stuffer starter kit from Ultra PRO: [100 penny sleeves]({{AFFILIATE:ULTRAPRO:https://ultrapro.com/products/100ct-penny-sleeves-2-5-x-3-5-soft-trading-card-protectors}}), [25 toploaders]({{AFFILIATE:ULTRAPRO:https://ultrapro.com/products/3-inch-x-4-inch-clear-regular-toploaders-25ct-for-standard-size-cards}}) and a [250-card box]({{AFFILIATE:ULTRAPRO:https://ultrapro.com/products/2-piece-clear-250-card-storage-box}}) | $3.19 (sale, regular $3.99) + $5.99 + $4.99 = $14.17 ([Ultra PRO](https://ultrapro.com/products/100ct-penny-sleeves-2-5-x-3-5-soft-trading-card-protectors), accessed 2026-12-02) |
 | Under $25 | One Delta Reign sleeved booster pack, if you want a single pack to open | $6.29 market price vs $4.49 list for the sleeved pack; Printed Price also lists a 1-pack blister at $5.49 ([TCGplayer search](https://www.tcgplayer.com/search/all/product?q=Pokemon+Delta+Reign&view=grid&page=1), [Printed Price](https://printedprice.com/releases/delta-reign), accessed 2026-12-02) |
-| Under $50 | A first binder: [ECLIPSE 9-Pocket PRO-BINDER]({{AFFILIATE:ULTRAPRO:https://ultrapro.com/products/eclipse-9-pocket-pro-binder}}) plus [25 Platinum Series 9-pocket pages]({{AFFILIATE:ULTRAPRO:https://ultrapro.com/products/platinum-series-9-pocket-pages-25ct-for-standard-size-cards}}) | $16.19 (sale, regular $26.99) + $7.69 (sale, regular $10.99) = $23.88 ([Ultra PRO](https://ultrapro.com/products/eclipse-9-pocket-pro-binder), [pages](https://ultrapro.com/products/platinum-series-9-pocket-pages-25ct-for-standard-size-cards), accessed 2026-12-02); sale prices can end |
+| Under $50 | A complete binder: [ECLIPSE 9-Pocket PRO-BINDER, Jet Black]({{AFFILIATE:ULTRAPRO:https://ultrapro.com/products/eclipse-9-pocket-pro-binder-jet-black}}), with its own side-loading pockets | $16.19 sale, regular $26.99 ([Ultra PRO](https://ultrapro.com/products/eclipse-9-pocket-pro-binder-jet-black), accessed 2026-12-02); holds 360 cards in the maker's Deck Protector sleeves. Do not add loose 3-hole pages to this purchase; sale prices and stock can change. |
 | Under $50 | Delta Reign Booster Bundle (6 packs) or Build & Battle Box | Market $41.75 and $33.29 vs list $26.94 and $21.99 ([TCGplayer](https://www.tcgplayer.com/search/all/product?q=Pokemon+Delta+Reign&view=grid&page=1), [Printed Price](https://printedprice.com/releases/delta-reign), accessed 2026-12-02) |
-| Under $100 | An Elite Trainer Box, if you find one near list | List $49.99; market $82.67 for Delta Reign ([Pitt Poke Research](https://www.pittpokeresearch.com/pokemon-set/Delta-Reign), 2026-12-02). At list, an ETB plus the binder and pages above is $73.87; at market the box alone nearly fills the budget |
+| Under $100 | An Elite Trainer Box, if you find one near list | List $49.99; market $82.67 for Delta Reign ([Pitt Poke Research](https://www.pittpokeresearch.com/pokemon-set/Delta-Reign), 2026-12-02). At the quoted list and sale prices, an ETB plus the ECLIPSE binder is $66.18 before tax and shipping; at market the box alone nearly fills the budget. |
 
-Two cautions on that table. The Pokémon items depend on what a store charges that day, and the Ultra PRO figures are web-store prices before shipping. Ultra PRO's pages say orders ship by Ground Advantage (5 to 7 days), Standard (3 to 5 days) or Expedited (1 to 3 days), and that those times exclude processing.
+The Pokémon items depend on what a store charges that day, and the Ultra PRO figures are web-store prices before shipping. Ultra PRO's pages say orders ship by Ground Advantage (5 to 7 days), Standard (3 to 5 days) or Expedited (1 to 3 days), and that those times exclude processing. If you already own a compatible 3-ring album, [Platinum Series loose pages]({{AFFILIATE:ULTRAPRO:https://ultrapro.com/products/platinum-series-9-pocket-pages-25ct-for-standard-size-cards}}) are a separate option: Ultra PRO specifies that their 3-hole spine fits 3-ring binders. They are not an upgrade to the ECLIPSE's built-in pockets.
 
 ## Sealed product or single cards?
 
@@ -120,7 +121,13 @@ caption: The Pokémon Company's getting-started video for new players.
 
 ## Sources
 
+**Corrections, December 2, 2026:** changed the Mega Greninja League Battle Deck date to November 13 using two official Pokémon pages; removed the incompatible ECLIPSE-plus-loose-pages bundle and recalculated its budget; clarified that an ETB does not include a ready-to-play deck.
+
 Prices and pages were read on 2026-12-02. They change quickly, so check the live price before you buy.
+
+- Pokémon, official November 2026 release roundup: https://www.pokemon.com/us/pokemon-news/check-out-every-pokemon-tcg-product-release-in-november-2026
+- Ultra PRO, ECLIPSE Jet Black binder: https://ultrapro.com/products/eclipse-9-pocket-pro-binder-jet-black
+- Ultra PRO, Platinum pages (3-ring compatibility): https://ultrapro.com/products/platinum-series-9-pocket-pages-25ct-for-standard-size-cards
 
 1. Pokémon Support, Did I purchase fake or counterfeit cards?: https://support.pokemon.com/hc/en-us/articles/360002068953-Did-I-purchase-fake-or-counterfeit-cards (accessed 2026-12-02)
 2. Pokemon.com, Pokémon TCG expansions: https://www.pokemon.com/us/pokemon-tcg/trading-card-expansions (accessed 2026-12-02)

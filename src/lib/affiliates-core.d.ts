@@ -32,8 +32,11 @@ export function normalizeProgramKey(value: string): ProgramKey | null;
 export function programId(program: ProgramKey, env?: AffiliateEnv): string;
 export function isProgramApproved(program: string, env?: AffiliateEnv): boolean;
 export function ebayLink(query: string, env?: AffiliateEnv): AffiliateLinkResult;
+export function ebaySoldLink(query: string, env?: AffiliateEnv): AffiliateLinkResult;
 export function buildAffiliateLink(programKey: string, destination?: string, env?: AffiliateEnv): AffiliateLinkResult;
 export function resolveAffiliatePlaceholders(
   markdown: string,
-  options?: { env?: AffiliateEnv; source?: string },
+  options?: { env?: AffiliateEnv; source?: string; placement?: string },
 ): PlaceholderResult;
+
+export function withEbayPlacement(result: AffiliateLinkResult, placement: string): AffiliateLinkResult;

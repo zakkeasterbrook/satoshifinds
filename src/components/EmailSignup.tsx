@@ -1,9 +1,8 @@
 import { emailForm } from "../lib/monetization";
 import EmailSignupForm from "./EmailSignupForm";
+import { site } from "../lib/site";
 
-// Email signup. Until NEXT_PUBLIC_EMAIL_PROVIDER=buttondown and
-// NEXT_PUBLIC_BUTTONDOWN_USERNAME are set, this is a disabled placeholder
-// that does not collect an address or post to a broken form.
+// Offer working follow options until a real subscription provider is connected.
 export default function EmailSignup({
   heading = "Stay curious",
   tag,
@@ -13,19 +12,18 @@ export default function EmailSignup({
 }) {
   const form = emailForm();
   return (
-    <section className="email-signup wrap" aria-labelledby="email-signup-title">
+    <section className="email-signup wrap" aria-label="Follow Satoshi Finds">
       <div>
         <p className="kicker">THE NEXT GOOD FIND</p>
-        <h2 id="email-signup-title">{heading}</h2>
-        <p>New research and overlooked details, sent when there is something worth reading. No spam.</p>
+        <h2>{form ? heading : "Keep finding more."}</h2>
+        <p>{form ? "Original research, practical collecting guides, and new tools. Subscribe for updates when there is something worth reading." : "Follow new investigations and collecting guides on X, or add the free research feed to your RSS reader."}</p>
       </div>
       {form ? (
         <EmailSignupForm form={form} tag={tag} />
       ) : (
-        <div className="email-form" aria-disabled="true">
-          <input type="email" placeholder="Mailing list opening soon" disabled aria-label="Email address (mailing list not open yet)" />
-          <button className="button primary" type="button" disabled>Subscribe</button>
-          <small>The mailing list is not open yet.</small>
+        <div className="email-form">
+          <a className="button primary" href={site.x} target="_blank" rel="noopener noreferrer" data-growth="follow">Follow @satoshifinds</a>
+          <a className="button outline" href="/feed.xml" data-growth="rss">Get the RSS feed</a>
         </div>
       )}
     </section>

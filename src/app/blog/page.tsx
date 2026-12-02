@@ -39,7 +39,7 @@ export default function BlogIndexPage() {
       <section className="page-intro wrap">
         <p className="kicker">GUIDES / NOTES / THE HOBBY</p>
         <h1>The blog.</h1>
-        <p className="hero-deck">Practical collecting guides and research notes, published as they are ready. Future-dated posts stay off the public site until their publish morning in New York.</p>
+        <p className="hero-deck">Practical collecting guides and research notes, published as they are ready. Follow the evidence, compare the details, and make informed decisions about the cards you collect.</p>
         <p className={styles.metaRow}>
           <a className={styles.rss} href="/blog/rss.xml">RSS feed</a>
           {tags.length > 0 && (

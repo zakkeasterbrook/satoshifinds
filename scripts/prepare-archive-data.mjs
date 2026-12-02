@@ -1,0 +1,15 @@
+import fs from "node:fs";
+import path from "node:path";
+import {createHash} from "node:crypto";
+const raw=fs.readFileSync("src/data/pikachu/cards.json","utf8");
+const detailRaw=fs.readFileSync("src/data/pikachu/details.json","utf8");
+const records=JSON.parse(raw),details=JSON.parse(detailRaw);
+const origin="https://www.satoshifinds.org";
+const columns=["id","catalog_year","date_label","title","language","kind","variant_note","reverse_evidence","reverse_note","record_url","source_urls"];
+const rows=records.map(card=>({id:card.id,catalog_year:card.year,date_label:card.date,title:card.title,language:card.language,kind:card.kind,variant_note:card.note,reverse_evidence:details[card.id]?.back?.kind||"not-recorded",reverse_note:details[card.id]?.back?.note||"",record_url:`${origin}/pikachu/${encodeURIComponent(card.id)}`,source_urls:[...new Set([...card.sources,...(details[card.id]?.back?.sources||[])])].join(" | ")}));
+const cell=value=>{let text=String(value??"");if(/^[\s]*[=+@-]/.test(text))text="'"+text;return '"'+text.replace(/"/g,'""')+'"'};
+const dir=path.join("public","data");fs.mkdirSync(dir,{recursive:true});
+fs.writeFileSync(path.join(dir,"pikachu-archive.csv"),"\uFEFF"+[columns.join(","),...rows.map(row=>columns.map(key=>cell(row[key])).join(","))].join("\n")+"\n");
+const snapshot={schemaVersion:1,description:"Catalog metadata, not a print-run or survival census. P004 marketing specimen is excluded because it has no documented public release. Date labels and reverse evidence retain the archive's qualifications.",sourceDigest:createHash("sha256").update(raw).update(detailRaw).digest("hex"),recordCount:rows.length,records:rows};
+fs.writeFileSync(path.join(dir,"pikachu-archive.json"),JSON.stringify(snapshot,null,2)+"\n");
+console.log(`Archive data ready: ${rows.length} source-linked records in CSV and JSON.`);

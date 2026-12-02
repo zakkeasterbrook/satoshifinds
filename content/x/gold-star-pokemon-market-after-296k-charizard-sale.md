@@ -13,7 +13,7 @@ Under 280 characters with the URL counted as 23. Every figure appears in the art
 ## Hook
 
 ```
-Goldin sold a PSA 10 Gold Star Charizard for $296,188 (premium included) on Nov 29, 31.2% below the $430,660 Goldin showed for the card on Oct 25. Different copies, dated sales, and what we couldn't verify:
+Goldin sold a PSA 10 Gold Star Charizard for $296,188 (premium included) on Nov 29, 31.2% below the $430,660 Goldin showed for the card on Oct 25. Dated sale records and what we couldn't verify:
 
 https://satoshifinds.org/blog/gold-star-pokemon-market-after-296k-charizard-sale
 ```
@@ -33,6 +33,6 @@ https://satoshifinds.org/blog/gold-star-pokemon-market-after-296k-charizard-sale
 ```
 
 ```
-4/ 27 English Gold Stars were printed from Nov 2004 to Mar 2007: 25 in nine EX sets plus 2 in POP Series 5. Japan had more; we found no verified count. Sources, populations and what we couldn't verify:
+4/ The original 27 English Gold Stars were released from Nov 2004 to Mar 2007: 25 in nine EX sets plus 2 in POP Series 5. Japan had more; we found no verified count. Sources, populations and what we couldn't verify:
 https://satoshifinds.org/blog/gold-star-pokemon-market-after-296k-charizard-sale
 ```
