@@ -20,6 +20,9 @@ const config: NextConfig = {
   },
   async rewrites() {
     return [
+      // Keep the legacy fallback URL without importing the image renderer
+      // into every page through Next's root metadata file convention.
+      { source: "/opengraph-image", destination: "/share/page/home/card.jpg" },
       { source: "/carddass/:id/opengraph-image", destination: "/share-image?page=/carddass/:id" },
       { source: "/pikachu/:id/opengraph-image", destination: "/share-image?page=/pikachu/:id" },
       { source: "/research/:slug/cards/:id/opengraph-image", destination: "/share-image?page=/research/:slug/cards/:id" },

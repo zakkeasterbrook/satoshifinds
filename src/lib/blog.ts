@@ -93,10 +93,10 @@ function localHeroPath(src: string, name: string): string | undefined {
   if (!src.startsWith("/") || src.startsWith("//")) {
     throw new Error(`${name}: heroImage must be a path under /public (starting with /) or an absolute https URL.`);
   }
-  const file = path.join(process.cwd(), "public", src.replace(/^\/+/, ""));
-  if (!fs.existsSync(file) || fs.statSync(file).size === 0) {
-    throw new Error(`${name}: heroImage file is missing: public${src}`);
-  }
+  // scripts/check-blog.mjs checks existence and size before every build.
+  // A dynamic filesystem check here makes Next trace the entire public
+  // archive into every page that reads blog metadata. The image itself is
+  // served from public assets and does not belong in these server bundles.
   return src;
 }
 

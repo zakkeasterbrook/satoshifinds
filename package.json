@@ -4,7 +4,7 @@
   "private": true,
   "scripts": {
     "dev": "node scripts/dev.mjs",
-    "build": "npm run check && next build && node scripts/check-seo-html.mjs",
+    "build": "npm run check && next build && node scripts/check-seo-html.mjs && node scripts/check-runtime-bundles.mjs",
     "start": "next start",
     "new-report": "node scripts/new-report.mjs",
     "check": "npm run prepare-content && node scripts/check-project.mjs && node scripts/check-blog.mjs && node scripts/check-share-cards.mjs && node scripts/check-image-rights.mjs && node --test scripts/record-seo.test.mjs && node scripts/check-seo.mjs",
@@ -20,7 +20,8 @@
     "share:verify": "node scripts/verify-share-cards.mjs",
     "test:tools": "node --test scripts/buying-cost.test.mjs scripts/ebay-sold.test.mjs scripts/population-math.test.mjs",
     "seo:check": "node scripts/check-seo.mjs && node scripts/check-seo-html.mjs",
-    "seo:indexnow": "node scripts/indexnow.mjs"
+    "seo:indexnow": "node scripts/indexnow.mjs",
+    "bundles:check": "node scripts/check-runtime-bundles.mjs"
   },
   "dependencies": {
     "@vercel/analytics": "2.0.1",
