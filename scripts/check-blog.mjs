@@ -3,6 +3,7 @@ import path from "node:path";
 import matter from "gray-matter";
 import { resolveAffiliatePlaceholders } from "../src/lib/affiliates-core.mjs";
 import { parseGiftAges, parseGiftBudgets } from "../src/lib/gifts.mjs";
+import { findBrokenInternalBlogLinks } from "../src/lib/blog-links.mjs";
 
 const directory = path.join(process.cwd(), "content", "blog");
 if (!fs.existsSync(directory)) {
@@ -61,6 +62,17 @@ for (const name of fs.readdirSync(directory)) {
   } catch (error) {
     failures.push(error.message);
   }
+}
+
+
+const posts = [];
+for (const name of fs.readdirSync(directory)) {
+  if (!/\.(md|mdx)$/i.test(name) || name.toLowerCase() === "readme.md") continue;
+  const { content } = matter(fs.readFileSync(path.join(directory, name), "utf8"));
+  posts.push({ name, content });
+}
+for (const post of posts) {
+  failures.push(...findBrokenInternalBlogLinks(post.content, slugs, post.name));
 }
 
 if (failures.length) {

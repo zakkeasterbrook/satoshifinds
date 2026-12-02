@@ -1,0 +1,23 @@
+# Image requests: 1st Edition series, batch 1
+
+Written December 2, 2026. **No images are used in batch 1.** Both posts ship text-only. Each item below is an image that would help a reader, with why we did not add it and who could grant it.
+
+Rules applied: Media's team-wide policy at `/workspace/satoshi-company/media-rights.md` (written December 2, 2026), which overrides the brief's image rules. In short: owner scans of owner-held cards are fine; CC0, CC BY and CC BY-SA only; **no** scraped photos from Goldin, Heritage, Fanatics, PSA/CGC, eBay or forums, even with credit; any image of publisher artwork (which includes any photo of a Pokémon card) needs owner approval; Bulbapedia images are CC BY-NC-SA and cannot be used. Every asset that ships must be logged in `/workspace/satoshi-media/assets/rights-log.md` first.
+
+Owner scans are credited in Media's format: `Owner scan: "<item>" — scan/photo by Satoshi Finds, <YYYY-MM-DD>.` Strip EXIF and check backgrounds before upload. Files go in `public/images/blog/<slug>/`, never hotlinked.
+
+| # | Post | Image wanted | Candidate source | Why not used | Who to ask |
+| --- | --- | --- | --- | --- | --- |
+| 1 | complete-guide-to-1st-edition-pokemon-cards | Side-by-side of the same holo in 1st Edition, Shadowless and Unlimited, cropped to the stamp and the art-box edge | Owner scans | Need the cards. Card art is © Nintendo/Creatures/GAME FREAK, so even owner scans need owner approval under Media's policy; crop to identification details | Owner (scan) |
+| 2 | complete-guide-to-1st-edition-pokemon-cards | Close-ups of the copyright line on a 1st Edition, a Shadowless, an Unlimited and a ©1999–2000 card | Owner scans | Same as above. These would also settle the "99" question in section 7 if the owner has verified graded copies | Owner (scan) |
+| 3 | complete-guide-to-1st-edition-pokemon-cards | Thin stamp vs thick stamp | Owner scans, or Goldin lot photos: https://goldin.co/item/1999-pokemon-base-set-1st-edition-holo-4-charizard-thin-stamp-bgs-nm-mf76w9 | Scraped auction photos are barred by Media's policy; card art is copyrighted | Owner (scan). Goldin photos are third-party photos: owner approval plus Goldin's written permission would both be needed |
+| 4 | complete-guide-to-1st-edition-pokemon-cards | Red Cheeks vs Yellow Cheeks Pikachu | Owner scans, or Goldin lot photos: https://goldin.co/item/1999-pokemon-base-set-1st-edition-58-red-cheeks-pikachu-psa-gem-mt-10p0q9q | As above | Owner (scan); Goldin photos only with owner approval and Goldin's written permission |
+| 5 | complete-guide-to-1st-edition-pokemon-cards | Bulbapedia's print-run comparison images (CharizardCardComparison.jpg; BaseSetPrintRuns.jpg) | https://bulbapedia.bulbagarden.net/wiki/File:CharizardCardComparison.jpg and https://bulbapedia.bulbagarden.net/wiki/File:BaseSetPrintRuns.jpg | Bulbapedia media is CC BY-NC-SA (non-commercial), per Media's policy, and shows copyrighted card art. Not usable | Do not request; replace with owner scans (items 1 and 2) |
+| 6 | complete-guide-to-1st-edition-pokemon-cards | Sealed 1st Edition box lid showing the Edition 1 badge | Goldin lot photos: https://goldin.co/item/1999-pokemon-base-set-1st-edition-factory-sealed-booster-box-36-packsqlqtq | Scraped auction photos are barred by Media's policy; packaging art is copyrighted | Owner photo of an owned box or pack; Goldin photos only with owner approval and Goldin's written permission |
+| 7 | no-rarity-japanese-base-set-pokemon-cards | Bottom-right corner of a No Rarity card next to a regular Japanese Base Set card | Owner scans | Need the cards | Owner (scan) |
+| 8 | no-rarity-japanese-base-set-pokemon-cards | Charizard's height/weight and type line, No Rarity vs corrected | Owner scans, or Goldin lot photos: https://goldin.co/item/1996-pokemon-japanese-basic-no-rarity-symbol-holofoil-6-charizard-psav2jez | Scraped auction photos are barred by Media's policy; card art copyrighted | Owner (scan); Goldin photos only with owner approval and Goldin's written permission |
+| 9 | no-rarity-japanese-base-set-pokemon-cards | Quick Starter Gift Set Trainer vs No Rarity Base Set Trainer (text layout) | Elite Fourum article images: https://www.elitefourum.com/t/the-no-rarity-cards-that-werent-and-the-lying-pop-report/33531 | Forum user's photos; Media's policy bars forum images | The author (Elite Fourum user "hayo"), or owner scans |
+
+**Hero images:** none set. A hero image should be an owner scan or an owned photo (for example a slab on a plain background), credited as above.
+
+**Before adding any of these:** get owner approval, log the asset in the rights log, download the file into `public/images/blog/<slug>/` (no hotlinking); put the credit line directly under the image in the post.

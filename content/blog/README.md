@@ -104,6 +104,21 @@ A post can list more than one age or budget when the guide covers several. The l
 
 During December in America/New_York, a Gift guide link appears in the header and a banner appears on the home page. Both hide automatically after December 31. You do not need a deploy.
 
+## Links to other posts
+
+You can link to another post with a root-relative path or the public URL, with an optional query string or hash:
+
+```markdown
+[Storage guide](/blog/how-to-store-vintage-pokemon-cards)
+[The same post](https://www.satoshifinds.org/blog/how-to-store-vintage-pokemon-cards#sleeves)
+```
+
+If that post is still a draft or its `date` has not arrived yet, production readers see the link text as plain text plus a small muted "coming soon" label — not a link that 404s. About an hour after the target goes live (the same hourly revalidation as the rest of the blog), the text becomes a real link. In preview and local dev the link stays clickable and is marked **Scheduled** or **Draft**.
+
+`npm run check` fails with a `broken internal link` error if `/blog/<slug>` (or the equivalent satoshifinds.org URL) points at a filename that does not exist. Link to the scheduled post's slug even if it is not public yet; do not invent slugs. External URLs that merely contain `/blog/` in the path are left alone. `/blog/tag/...` is a tag page, not a post.
+
+The RSS feed at `/blog/rss.xml` uses each post's `description` only, not the body HTML, so this rewriting does not apply there.
+
 ## Checklist for a new post
 
 

@@ -34,11 +34,16 @@
 .email-signup{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:center;padding:56px 0;border-top:1px solid var(--line)}
 .email-signup h2{margin:6px 0 10px}
 .email-signup p{color:var(--muted);line-height:1.7}
-.email-form{display:flex;flex-wrap:wrap;gap:10px;align-items:center}
+.email-form{position:relative;display:flex;flex-wrap:wrap;gap:10px;align-items:center}
+.email-form > label{flex-basis:100%;font-size:12px;font-weight:600}
 .email-form input[type=email]{flex:1 1 220px;min-width:0;padding:13px 14px;border:1px solid var(--line);border-radius:3px;background:var(--cream);color:var(--ink);font:inherit}
 .email-form input[disabled],.email-form button[disabled]{opacity:.55;cursor:not-allowed}
 .email-form small{flex-basis:100%;color:var(--muted);font-size:12px}
 .email-form small a{color:inherit;text-decoration:underline}
+.email-form-status{flex-basis:100%;margin:0;font-size:14px;line-height:1.5}
+.email-form-status.is-success{color:var(--green);font-weight:600}
+.email-form-status.is-error{color:#7a2410;font-weight:600}
+.email-honeypot{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
 .legal-page{max-width:760px;padding-top:56px;padding-bottom:80px}
 .legal-page h1{margin-bottom:12px}
 .legal-page h2{font-size:26px;margin:36px 0 8px}
