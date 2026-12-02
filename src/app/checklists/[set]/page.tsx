@@ -6,7 +6,7 @@ import JsonLd from "../../../components/JsonLd";
 import { getChecklist, getChecklistSets, groupLabel, type ChecklistCard } from "../../../lib/checklists";
 import { pageMetadata } from "../../../lib/page-metadata";
 import { checklistDescription, checklistHeading } from "../../../lib/record-seo.mjs";
-import { itemListJsonLd } from "../../../lib/structured-data";
+import { breadcrumbJsonLd, itemListJsonLd } from "../../../lib/structured-data";
 import PrintChecklistButton from "../PrintChecklistButton";
 import styles from "../checklists.module.css";
 
@@ -102,6 +102,13 @@ export default async function ChecklistPage({ params }: { params: Promise<{ set:
             url: card.href,
           })),
         })}
+      />
+      <JsonLd
+        data={breadcrumbJsonLd([
+          { name: "Satoshi Finds", url: "/" },
+          { name: "Checklists", url: "/checklists" },
+          { name: checklist.title, url: `/checklists/${checklist.slug}` },
+        ])}
       />
       <div className={styles.printHeader}>
         <p>Satoshi Finds · Set checklist</p>

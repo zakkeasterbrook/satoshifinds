@@ -8,7 +8,9 @@ import SiteFooter from "../components/SiteFooter";
 import { hiddenHubNavHrefs } from "../lib/categories";
 import { isDecemberInNewYork } from "../lib/gifts.mjs";
 import { defaultTitle } from "../lib/page-metadata";
+import JsonLd from "../components/JsonLd";
 import { site, siteOrigin } from "../lib/site";
+import { siteJsonLd } from "../lib/structured-data";
 
 import "./globals.css";
 
@@ -81,6 +83,7 @@ export default function RootLayout({
         <meta name="impact-site-verification" {...{value: "eb2daa02-752a-4c67-9310-927495f41433"}} />
       </head>
       <body>
+        <JsonLd data={siteJsonLd()} />
         <a className="skip-to-content" href="#content">
           Skip to content
         </a>

@@ -1,6 +1,6 @@
 import type { CardBack } from "../lib/pikachu";
 /** Display original pixels through an SVG viewport; source files stay untouched. */
-export default function ScanImage({scan,alt,className=""}: {scan:CardBack;alt:string;className?:string}) {
+export default function ScanImage({scan,alt,className=""}: {scan:Pick<CardBack, "image" | "width" | "height" | "rotation" | "crop">;alt:string;className?:string}) {
   const crop=scan.crop;
   const x=crop ? crop[0]*scan.width : 0, y=crop ? crop[1]*scan.height : 0;
   const w=crop ? crop[2]*scan.width : scan.width, h=crop ? crop[3]*scan.height : scan.height;

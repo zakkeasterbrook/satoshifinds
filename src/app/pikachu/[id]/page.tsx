@@ -11,7 +11,7 @@ import EbayLink from "../../../components/EbayLink";
 import JsonLd from "../../../components/JsonLd";
 import { pageMetadata } from "../../../lib/page-metadata";
 import { pikachuRecordDescription, pikachuRecordHeading } from "../../../lib/record-seo.mjs";
-import { productJsonLd } from "../../../lib/structured-data";
+import { breadcrumbJsonLd, creativeWorkJsonLd } from "../../../lib/structured-data";
 import "../../pikachu-timeline.css";
 
 function languageLabel(language: string) {
@@ -59,7 +59,7 @@ export default async function SpecimenPage({ params }: { params: Promise<{ id: s
   return (
     <main id="content" className="pc-page wrap">
       <JsonLd
-        data={productJsonLd({
+        data={creativeWorkJsonLd({
           name: pikachuRecordHeading(card),
           description: pikachuRecordDescription(card),
           image: card.image,
@@ -67,6 +67,13 @@ export default async function SpecimenPage({ params }: { params: Promise<{ id: s
           category: card.kind,
           sku: card.id,
         })}
+      />
+      <JsonLd
+        data={breadcrumbJsonLd([
+          { name: "Satoshi Finds", url: "/" },
+          { name: "Pikachu archive", url: "/pikachu" },
+          { name: card.title, url: `/pikachu/${card.id}` },
+        ])}
       />
       <Link className="breadcrumb" href={`/pikachu#timeline-${card.year}`}>← Back to the Pikachu timeline</Link>
       <div className="pc-record">

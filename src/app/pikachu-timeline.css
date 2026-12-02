@@ -210,3 +210,9 @@
 @media(max-width:700px){.pc-record{grid-template-columns:1fr;gap:30px}.pc-record-viewer{position:static}.pc-record-copy h1{font-size:39px}.pc-record-note{font-size:21px}.pc-history p,.pc-history ul{font-size:14px}.pc-related>div{grid-template-columns:1fr}.pc-record-navigation{gap:20px}.pc-record-navigation strong{font-size:20px}.pa-app .pa-inspector-viewer{padding:50px 18px 20px}.pa-app .pa-inspector-viewer>div{position:static}.pa-app .pc-history h3{font-size:25px}}
 
 .pa-app .pa-year { scroll-margin-top:84px; }
+
+.pa-context-actions{display:flex;flex-wrap:wrap;gap:16px 24px;margin-top:12px;align-items:center}
+.pa-specimen-lite{padding:16px 16px 18px;background:#eef0e4;border:1px solid var(--line,#d5d9cb);border-radius:4px;min-height:100%}
+.pa-lite-link{display:grid;gap:8px;min-height:100%;color:inherit}
+.pa-specimen-lite .pa-specimen-title{font:22px/1.25 Georgia,serif}
+.pa-specimen-lite .pa-specimen-date,.pa-specimen-lite .pa-date-kind{font-size:12px;color:#5b6b57}

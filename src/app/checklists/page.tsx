@@ -3,7 +3,7 @@ import Link from "next/link";
 import JsonLd from "../../components/JsonLd";
 import { getChecklistGaps, getChecklistSets, groupLabel } from "../../lib/checklists";
 import { pageMetadata } from "../../lib/page-metadata";
-import { itemListJsonLd } from "../../lib/structured-data";
+import { breadcrumbJsonLd, itemListJsonLd } from "../../lib/structured-data";
 import styles from "./checklists.module.css";
 
 export const metadata: Metadata = pageMetadata({
@@ -28,6 +28,12 @@ export default function ChecklistsPage() {
             url: `/checklists/${encodeURIComponent(set.slug)}`,
           })),
         })}
+      />
+      <JsonLd
+        data={breadcrumbJsonLd([
+          { name: "Satoshi Finds", url: "/" },
+          { name: "Checklists", url: "/checklists" },
+        ])}
       />
       <Link className="breadcrumb" href="/collections">← Research archives</Link>
       <p className="kicker">COLLECTOR CHECKLISTS</p>

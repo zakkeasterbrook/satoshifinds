@@ -10,7 +10,7 @@ import RelatedCards from "../../../components/RelatedCards";
 import JsonLd from "../../../components/JsonLd";
 import { pageMetadata } from "../../../lib/page-metadata";
 import { carddassRecordDescription, carddassRecordHeading } from "../../../lib/record-seo.mjs";
-import { productJsonLd } from "../../../lib/structured-data";
+import { breadcrumbJsonLd, creativeWorkJsonLd } from "../../../lib/structured-data";
 
 const catalog = [...cards, ...specials];
 const find = (id: string) => catalog.find((card) => card.id === id);
@@ -65,7 +65,7 @@ export default async function CardPage({ params }: { params: Promise<{ id: strin
   return (
     <main id="content" className="wrap object-page">
       <JsonLd
-        data={productJsonLd({
+        data={creativeWorkJsonLd({
           name: carddassRecordHeading(card),
           description,
           image: images,
@@ -74,6 +74,14 @@ export default async function CardPage({ params }: { params: Promise<{ id: strin
           category: "1996 Pocket Monsters Carddass",
           sku: card.id,
         })}
+      />
+      <JsonLd
+        data={breadcrumbJsonLd([
+          { name: "Satoshi Finds", url: "/" },
+          { name: "Carddass", url: "/carddass" },
+          { name: "Catalog", url: "/carddass/catalog" },
+          { name: card.title, url: `/carddass/${card.id}` },
+        ])}
       />
       <Link className="breadcrumb" href="/carddass/catalog">← The Carddass catalog</Link>
       <header className="object-header">

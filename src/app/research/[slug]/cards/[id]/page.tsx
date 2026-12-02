@@ -10,7 +10,7 @@ import RelatedCards from "../../../../../components/RelatedCards";
 import JsonLd from "../../../../../components/JsonLd";
 import { pageMetadata } from "../../../../../lib/page-metadata";
 import { researchCardDescription, researchCardHeading } from "../../../../../lib/record-seo.mjs";
-import { productJsonLd } from "../../../../../lib/structured-data";
+import { breadcrumbJsonLd, creativeWorkJsonLd } from "../../../../../lib/structured-data";
 
 export function generateStaticParams() {
   return getProjects().flatMap((project) => project.cards.map((card) => ({ slug: project.slug, id: card.id })));
@@ -51,7 +51,7 @@ export default async function ObjectPage({ params }: { params: Promise<{ slug: s
   return (
     <main id="content" className="wrap object-page">
       <JsonLd
-        data={productJsonLd({
+        data={creativeWorkJsonLd({
           name: researchCardHeading(card, project),
           description: researchCardDescription(card, project),
           image: images,
@@ -59,6 +59,14 @@ export default async function ObjectPage({ params }: { params: Promise<{ slug: s
           category: project.category,
           sku: card.number || card.id,
         })}
+      />
+      <JsonLd
+        data={breadcrumbJsonLd([
+          { name: "Satoshi Finds", url: "/" },
+          { name: "Research archives", url: "/collections" },
+          { name: project.title, url: `/research/${slug}` },
+          { name: card.title, url: `/research/${slug}/cards/${id}` },
+        ])}
       />
       <Link className="breadcrumb" href={`/research/${slug}#catalog`}>← {project.title}</Link>
       <div className="single-object">

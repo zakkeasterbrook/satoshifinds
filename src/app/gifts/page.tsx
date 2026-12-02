@@ -14,7 +14,7 @@ import {
 import { pageMetadata } from "../../lib/page-metadata";
 import { isIndexableCount } from "../../lib/record-seo.mjs";
 import { displayDate } from "../../lib/reports";
-import { collectionPageJsonLd } from "../../lib/structured-data";
+import { breadcrumbJsonLd, collectionPageJsonLd } from "../../lib/structured-data";
 
 export const revalidate = 3600;
 
@@ -107,6 +107,12 @@ export default function GiftsPage() {
             image: post.heroImage,
           })),
         })}
+      />
+      <JsonLd
+        data={breadcrumbJsonLd([
+          { name: "Satoshi Finds", url: "/" },
+          { name: "Gift guides", url: "/gifts" },
+        ])}
       />
 
       <section className="page-intro wrap">

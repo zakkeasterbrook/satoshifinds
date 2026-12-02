@@ -3,9 +3,11 @@ import Link from "next/link";
 import { Arrow } from "../../components/Icons";
 import styles from "../../components/Blog.module.css";
 import { getVisibleBlogPosts, getVisibleTags, tagSlug } from "../../lib/blog";
+import JsonLd from "../../components/JsonLd";
 import { pageMetadata } from "../../lib/page-metadata";
 import { isIndexableCount } from "../../lib/record-seo.mjs";
 import { displayDate } from "../../lib/reports";
+import { breadcrumbJsonLd } from "../../lib/structured-data";
 
 export const revalidate = 3600;
 
@@ -26,6 +28,12 @@ export default function BlogIndexPage() {
 
   return (
     <main id="content">
+      <JsonLd
+        data={breadcrumbJsonLd([
+          { name: "Satoshi Finds", url: "/" },
+          { name: "Blog", url: "/blog" },
+        ])}
+      />
       <section className="page-intro wrap">
         <p className="kicker">GUIDES / NOTES / THE HOBBY</p>
         <h1>The blog.</h1>
