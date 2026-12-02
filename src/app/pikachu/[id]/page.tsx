@@ -9,6 +9,7 @@ import PikachuHistory from "../../../components/PikachuHistory";
 import SharePage from "../../../components/SharePage";
 import EbayLink from "../../../components/EbayLink";
 import JsonLd from "../../../components/JsonLd";
+import { pageMetadata } from "../../../lib/page-metadata";
 import { productJsonLd } from "../../../lib/structured-data";
 import "../../pikachu-timeline.css";
 
@@ -25,29 +26,14 @@ export function generateStaticParams() {
 
 export async function generateMetadata({ params }: { params: Promise<{ id: string }> }): Promise<Metadata> {
   const card = findCard((await params).id);
-  if (!card) return { title: "Specimen not found" };
-  const description = `${card.date}. ${card.note}`;
-  const image = card.imageRotation ? "/opengraph-image" : card.image;
-  return {
+  if (!card) return pageMetadata({ title: "Specimen not found" });
+  return pageMetadata({
     title: card.title,
-    description,
-    alternates: { canonical: `/pikachu/${card.id}` },
-    openGraph: {
-      title: card.title,
-      description,
-      url: `/pikachu/${card.id}`,
-      type: "article",
-      siteName: "Satoshi Finds",
-      images: [{ url: image, alt: card.imageRotation ? "Satoshi Finds research archive" : card.title }],
-    },
-    twitter: {
-      card: "summary_large_image",
-      creator: "@satoshifinds",
-      title: card.title,
-      description,
-      images: [image],
-    },
-  };
+    description: `${card.date}. ${card.note}`,
+    path: `/pikachu/${card.id}`,
+    type: "article",
+    image: "route",
+  });
 }
 
 export default async function SpecimenPage({ params }: { params: Promise<{ id: string }> }) {

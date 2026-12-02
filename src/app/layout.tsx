@@ -5,17 +5,18 @@ import { SpeedInsights } from "@vercel/speed-insights/next";
 
 import SiteHeader from "../components/SiteHeader";
 import SiteFooter from "../components/SiteFooter";
+import { defaultTitle } from "../lib/page-metadata";
 import { site, siteOrigin } from "../lib/site";
 
 import "./globals.css";
-
-const title = "Satoshi Finds | Rare Finds. Real History.";
 
 export const metadata: Metadata = {
   metadataBase: new URL(siteOrigin()),
 
   title: {
-    default: title,
+    default: defaultTitle,
+    // Page titles should not include this suffix themselves. pageMetadata uses
+    // an absolute title so the suffix is applied once.
     template: "%s | Satoshi Finds",
   },
 
@@ -32,30 +33,19 @@ export const metadata: Metadata = {
   creator: site.author,
   publisher: site.name,
 
+  // Keep only site-wide OG/Twitter defaults here. Page title, description, and
+  // images come from generateMetadata / opengraph-image so inner pages do not
+  // inherit the homepage social preview.
   openGraph: {
     type: "website",
     siteName: site.name,
-    title,
-    description: site.description,
     locale: "en_US",
-
-    images: [
-      {
-        url: "/opengraph-image",
-        width: 1200,
-        height: 630,
-        alt: "Satoshi Finds — Rare Finds. Real History.",
-      },
-    ],
   },
 
   twitter: {
     card: "summary_large_image",
     creator: "@satoshifinds",
     site: "@satoshifinds",
-    title,
-    description: site.description,
-    images: ["/opengraph-image"],
   },
 
   alternates: {

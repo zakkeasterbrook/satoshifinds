@@ -8,6 +8,7 @@ import EbayLink from "../../../components/EbayLink";
 import RelatedStories from "../../../components/RelatedStories";
 import RelatedCards from "../../../components/RelatedCards";
 import JsonLd from "../../../components/JsonLd";
+import { pageMetadata } from "../../../lib/page-metadata";
 import { productJsonLd } from "../../../lib/structured-data";
 
 const catalog = [...cards, ...specials];
@@ -38,20 +39,29 @@ export function generateStaticParams() {
   return catalog.map((card) => ({ id: card.id }));
 }
 
+function carddassDescription(card: (typeof catalog)[number]) {
+  const regular = "prism" in card;
+  return regular
+    ? `No. ${card.id} · ${card.prism ? "Prism sticker" : "Regular card"}${card.itoh ? " · Itoh reverse" : ""} · 1996 Bandai Pocket Monsters Carddass, Part ${card.part}.`
+    : `Single-version special card · 1996 Bandai Pocket Monsters Carddass, Part ${card.part}.`;
+}
+
 export async function generateMetadata({ params }: { params: Promise<{ id: string }> }): Promise<Metadata> {
   const card = find((await params).id);
-  if (!card) return { title: "Card not found" };
-  const description = `${card.title} — 1996 Bandai Pocket Monsters Carddass, Part ${card.part}.`;
-  return { title: `${card.title} · 1996 Carddass`, description, alternates: { canonical: `/carddass/${card.id}` } };
+  if (!card) return pageMetadata({ title: "Card not found" });
+  return pageMetadata({
+    title: `${card.title} · 1996 Carddass`,
+    description: carddassDescription(card),
+    path: `/carddass/${card.id}`,
+    image: "route",
+  });
 }
 
 export default async function CardPage({ params }: { params: Promise<{ id: string }> }) {
   const card = find((await params).id);
   if (!card) notFound();
   const regular = "prism" in card;
-  const description = regular
-    ? `No. ${card.id} · ${card.prism ? "Prism sticker" : "Regular card"}${card.itoh ? " · Itoh reverse" : ""} · 1996 Bandai Pocket Monsters Carddass, Part ${card.part}.`
-    : `Single-version special card · 1996 Bandai Pocket Monsters Carddass, Part ${card.part}.`;
+  const description = carddassDescription(card);
   const images = regular
     ? [`/archive/carddass/fronts/${card.id}-green.png`, `/archive/carddass/fronts/${card.id}-red.png`]
     : [card.front];
@@ -78,7 +88,7 @@ export default async function CardPage({ params }: { params: Promise<{ id: strin
       <div className="object-scans">
         {regular ? (
           <>
-            {(["green", "red"] as const).map((color) => (
+            {(["green", "red"] as const).map((color, index) => (
               <div key={color}>
                 <p className="kicker">{color.toUpperCase()} FRONT</p>
                 <FlipCard
@@ -86,12 +96,13 @@ export default async function CardPage({ params }: { params: Promise<{ id: strin
                   front={`/archive/carddass/fronts/${card.id}-${color}.png`}
                   back={color === "green" ? (card.greenBack || card.back) : card.back}
                   eager
+                  priority={index === 0}
                 />
               </div>
             ))}
           </>
         ) : (
-          <FlipCard title={card.title} front={card.front} back={card.back} eager />
+          <FlipCard title={card.title} front={card.front} back={card.back} eager priority />
         )}
       </div>
       <section className="object-notes">

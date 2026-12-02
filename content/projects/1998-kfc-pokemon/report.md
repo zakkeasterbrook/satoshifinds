@@ -23,7 +23,7 @@ The booklet presents six Kids’ Meal items: the Pokémon Card Game, Ivysaur Squ
 
 The four beanbag characters — **Vulpix, Dratini, Seel, and Zubat** — belonged to a separate offer. The period advertisement helps keep that distinction visible. The whole promotion extends beyond the seven card designs.
 
-[Open the original booklet](assets/1998KFCBooklet.png) · [View the beanbag advertisement](assets/KFCBeanbags.png) · [View the period coupon sheet](assets/KFC_1995_Advertisement.jpg)
+[Open the original booklet](assets/originals/1998KFCBooklet.png) · [View the beanbag advertisement](assets/originals/KFCBeanbags.png) · [View the period coupon sheet](assets/originals/KFC_1995_Advertisement.jpg)
 
 ## A record that can keep growing
 

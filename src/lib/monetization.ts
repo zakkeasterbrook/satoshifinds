@@ -44,17 +44,6 @@ export function emailForm(): EmailForm | null {
   }
 }
 
-export function ebayLink(query: string) {
-  const params = new URLSearchParams({ _nkw: query.replace(/\s+/g, " ").trim() });
-  const id = monetization.ebayCampaignId;
-  if (id) {
-    // eBay Partner Network rover-style parameters for a plain search link.
-    params.set("mkcid", "1");
-    params.set("mkrid", "711-53200-19255-0");
-    params.set("siteid", "0");
-    params.set("campid", id);
-    params.set("toolid", "10001");
-    params.set("mkevt", "1");
-  }
-  return { href: `https://www.ebay.com/sch/i.html?${params.toString()}`, affiliate: Boolean(id) };
-}
+// ebayLink lives in the central affiliate config so blog placeholders and
+// on-page "Find this on eBay" buttons share one implementation.
+export { ebayLink } from "./affiliates";

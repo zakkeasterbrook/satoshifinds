@@ -2,14 +2,15 @@ import type { Metadata } from "next";
 import Image from "next/image";
 import Link from "next/link";
 import { site } from "../../lib/site";
+import { pageMetadata } from "../../lib/page-metadata";
 import { Arrow } from "../../components/Icons";
 
-export const metadata: Metadata = {
-  title: "About Satoshi Finds",
+export const metadata: Metadata = pageMetadata({
+  title: "About",
   description:
     "Meet Satoshi, the collector behind Satoshi Finds. Independent research, original sources, and the stories behind cards, games, toys, and unexpected discoveries.",
-  alternates: { canonical: "/about" },
-};
+  path: "/about",
+});
 
 const principles = [
   {
@@ -165,8 +166,8 @@ export default function AboutPage() {
         </div>
         <div className="about-exhibit">
           <div className="about-exhibit-images">
-            <Image className="about-book" src="/before-the-booster/cover.webp" alt="Before the Booster reference book by Satoshi" width={1100} height={1556} sizes="(max-width: 700px) 45vw, 220px" unoptimized />
-            <Image className="about-card" src="/archive/pikachu/thumbs/P006.webp" alt="Japanese No Rarity Pikachu reference scan from the archive" width={898} height={1253} sizes="(max-width: 700px) 32vw, 170px" unoptimized />
+            <Image className="about-book" src="/before-the-booster/cover.webp" alt="Before the Booster reference book by Satoshi" width={1100} height={1556} sizes="(max-width: 700px) 45vw, 220px" />
+            <Image className="about-card" src="/archive/pikachu/thumbs/P006.webp" alt="Japanese No Rarity Pikachu reference scan from the archive" width={898} height={1253} sizes="(max-width: 700px) 32vw, 170px" />
           </div>
           <div className="about-exhibit-copy">
             <p className="kicker">THE OBJECT AND ITS CONTEXT</p>
