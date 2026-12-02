@@ -20,6 +20,10 @@ const ledger = new Map((imageRights.images as LedgerImage[]).map((entry) => [ent
 
 export default function BlogMarkdown({ content, affiliateUrls }: { content: string; affiliateUrls: string[] }) {
   const sponsored = new Set(affiliateUrls);
+  const hasAmazonLinks = affiliateUrls.some((href) => {
+    const hostname = new URL(href).hostname;
+    return hostname === "amazon.com" || hostname.endsWith(".amazon.com");
+  });
   const catalog = getAllBlogPosts();
   const origin = siteOrigin();
 
@@ -79,7 +83,8 @@ export default function BlogMarkdown({ content, affiliateUrls }: { content: stri
               return (
                 <>
                   <span className={styles.disclosure}>
-                    We may earn a commission from this link.{" "}
+                    We may earn a commission from qualifying purchases through these links.{" "}
+                    {hasAmazonLinks && <>As an Amazon Associate I earn from qualifying purchases.{" "}</>}
                     <Link href="/affiliate-disclosure">Affiliate disclosure</Link>.{" "}
                   </span>
                   {link}

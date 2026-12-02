@@ -24,6 +24,8 @@ caption: The official 30th Celebration video from The Pokémon Company.
 
 **30th Celebration Binder Collection.** Per ICv2, the product includes a 9-pocket binder with the 30th Celebration logo and five booster packs, at **$31.99**, for December 4. We could not read the current US product page directly, so the date and MSRP here remain attributed to that trade report. The older UK product page gives a different launch month; regional listings should not be treated as one worldwide date.
 
+To compare listings, [Search Amazon for the 30th Celebration Sylveon ex Tin]({{AFFILIATE:AMAZON:https://www.amazon.com/s?k=Pokemon+TCG+30th+Celebration+Sylveon+ex+Tin}}), [Search Amazon for the 30th Celebration Greninja ex Tin]({{AFFILIATE:AMAZON:https://www.amazon.com/s?k=Pokemon+TCG+30th+Celebration+Greninja+ex+Tin}}), or [Search Amazon for the 30th Celebration Binder Collection]({{AFFILIATE:AMAZON:https://www.amazon.com/s?k=Pokemon+TCG+30th+Celebration+Binder+Collection}}). These are search results, not verified in-stock offers. Confirm the seller, language, sealed condition, exact contents and delivery date; distinguish preorders from released stock and tins from similarly named boxes. The reported prices above are not Amazon price quotes.
+
 **A date to correct: Mega Greninja ex League Battle Deck.** Pokémon's [US product page](https://www.pokemon.com/us/pokemon-tcg/product-gallery/mega-greninja-ex-league-battle-deck) and its [official November roundup](https://www.pokemon.com/us/pokemon-news/check-out-every-pokemon-tcg-product-release-in-november-2026) both list **November 13, 2026**. A December roundup cited in our earlier version placed it alongside December products. We use the publisher's product-specific date, and have corrected our gift guide accordingly.
 
 **What is in a 30th Celebration pack.** Polkastarter, citing The Pokémon Company's June 1 media alert, says each pack has five foil cards, a foil Basic Energy and a Pokémon TCG Live code card, with one of 30 foil Pikachu cards in every pack. That is a secondary summary of the alert; we did not open the alert itself.
@@ -84,6 +86,8 @@ The product-specific pages add information that the summary listing leaves out:
 - **Starter decks:** [ST-37](https://en.onepiece-cardgame.com/products/st37.html) is Red/Blue and [ST-38](https://en.onepiece-cardgame.com/products/st38.html) is Blue/Black. Each lists a 51-card constructed deck, 10 DON!! cards, a three-card bonus pack and a playsheet, at $16.99.
 - **PEB-01:** [Bandai's product page](https://en.onepiece-cardgame.com/products/peb01.html) specifies an all-holo, 16-card pack at $7.99, dated April 23, 2027.
 - **OP-18 The Dominance of God:** Bandai's [product listing](https://en.onepiece-cardgame.com/products/?page=2) dates it to November 20, 2026. Check the correct regional publisher page before planning a purchase or event.
+
+[Search Amazon for One Piece Illustration Box Vol.9]({{AFFILIATE:AMAZON:https://www.amazon.com/s?k=One+Piece+Card+Game+Illustration+Box+Vol+9+English}}) or [Search Amazon for One Piece Illustration Box Vol.10]({{AFFILIATE:AMAZON:https://www.amazon.com/s?k=One+Piece+Card+Game+Illustration+Box+Vol+10+English}}) if you want to compare listings. Match the English edition and volume, and check the listing's preorder status against Bandai's US release date above.
 
 ## What this means if you collect
 

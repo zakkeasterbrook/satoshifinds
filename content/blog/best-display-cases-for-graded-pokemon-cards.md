@@ -49,11 +49,15 @@ If the card is not in a slab, Ultra PRO's ONE-TOUCH line is the standard display
 | [35PT 3-Card Black Border UV ONE-TOUCH]({{AFFILIATE:ULTRAPRO:https://ultrapro.com/products/35pt-3-card-black-border-uv-one-touch-magnetic-holder}}) | Holds three standard cards up to 35pt; UV-resistant, no-PVC and acid-free; sawtooth hangers on top and side for vertical or horizontal display | $13.99 |
 | [ONE-TOUCH Wall Display]({{AFFILIATE:ULTRAPRO:https://ultrapro.com/products/one-touch-wall-display}}) | A snap-in wall or tabletop mount for ONE-TOUCH holders up to 35pt; mounts with a single screw, nail or hanging strip; holder not included | $2.99 |
 
+Compare retailer listings: [Search Amazon for Ultra PRO ONE-TOUCH X for Sleeved Cards]({{AFFILIATE:AMAZON:https://www.amazon.com/s?k=Ultra+PRO+ONE-TOUCH+X+for+Sleeved+Cards}}) or [Search Amazon for Ultra PRO ONE-TOUCH Wall Display]({{AFFILIATE:AMAZON:https://www.amazon.com/s?k=Ultra+PRO+ONE-TOUCH+Wall+Display}}). Check the exact holder model and mount compatibility; the Wall Display is a mount, and its holder is sold separately. Neither product is a case for a graded slab.
+
 Ultra PRO's pages say "UV-blocking additives" or "UV-resistant" without giving a percentage, so we cannot compare them numerically with the slab-case claims above.
 
 ## When the card is not on display
 
 NEDCC advises keeping the lights off when storage is not in use and putting the most sensitive items into boxes. For slabs, BCW's [Graded Trading Card Box]({{AFFILIATE:BCW:https://www.bcwsupplies.com/graded-trading-card-box}}) holds about 30 graded slabs from PSA, BGS, SGC, CSG and HGA (200 lb. test corrugated paper, $4.49 on 2026-12-02), and Ultra PRO's [Graded Card Box]({{AFFILIATE:ULTRAPRO:https://ultrapro.com/products/graded-card-box-for-toploaders-one-touch}}) holds 10 PSA or Beckett graded cards in archival-safe polypropylene ($7.99). Ultra PRO also sells [Graded Card Resealable Sleeves]({{AFFILIATE:ULTRAPRO:https://ultrapro.com/products/graded-card-resealable-sleeves-100ct}}) (100ct, $3.49 on 2026-12-02; about 3¾ × 5¾ in with a 1 inch flap) that it says fit PSA and Beckett holders and keep the holder clean and scratch-free. More on storage in our [storage guide](/blog/how-to-store-vintage-pokemon-cards), and on holders in our [sleeves and top loaders guide](/blog/best-card-sleeves-and-top-loaders-for-pokemon-cards).
+
+[Search Amazon for Ultra PRO Graded Card Resealable Sleeves 100ct]({{AFFILIATE:AMAZON:https://www.amazon.com/s?k=Ultra+PRO+Graded+Card+Resealable+Sleeves+100ct}}). Match the listed dimensions to your slab and check the seller and pack count. These sleeves cover the slab's exterior; they do not replace a rigid display case.
 
 ```youtube
 id: JP3YFlGCFyI

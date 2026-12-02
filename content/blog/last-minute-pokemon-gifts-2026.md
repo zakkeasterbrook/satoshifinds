@@ -26,6 +26,8 @@ Pickup from an established retailer gives you a seller and a receipt to check; i
 
 What to look for: the newest Delta Reign Elite Trainer Box was selling around $82.67 on TCGplayer on December 2 against a $49.99 distributor list price ([Pitt Poke Research](https://www.pittpokeresearch.com/pokemon-set/Delta-Reign); [Printed Price](https://printedprice.com/releases/delta-reign)), so compare older 2026 sets, a Mini Tin or a ready-to-play deck as well. The [30th Celebration Binder Collection](https://www.pokemon.com/us/pokemon-tcg/product-gallery/30th-celebration-binder-collection) is listed for a December 4 US release, after this guide's December 2 research date. It includes a 9-pocket binder and 5 booster packs. Confirm that your store has released stock ready for pickup; a release date is not a stock promise.
 
+If you are comparing online delivery with pickup, [Search Amazon for a Delta Reign Elite Trainer Box]({{AFFILIATE:AMAZON:https://www.amazon.com/s?k=Pokemon+TCG+Delta+Reign+Elite+Trainer+Box}}) or [Search Amazon for the 30th Celebration Binder Collection]({{AFFILIATE:AMAZON:https://www.amazon.com/s?k=Pokemon+TCG+30th+Celebration+Binder+Collection}}). These links open search results, which can include other products or preorders. Match the language, edition and sealed condition, check the seller, and use the delivery estimate for your address at checkout; this guide does not promise Christmas arrival.
+
 ## Gift cards: what actually exists
 
 - **Pokémon Center eGift card.** Per [Pokémon Center Support](https://support.pokemoncenter.com/hc/en-us/articles/20921593144852-Pok%C3%A9mon-Center-Gift-Card-FAQ) (accessed 2026-12-02), it arrives by email with a "claim" button, works only on pokemoncenter.com for online purchases, cannot be used for preorders, cannot be reloaded, and only one card can be used per order. It does not expire, though a code may need reactivating through customer service after five years unused. Cards are sold for the US, Canada and the UK and must be used on the matching regional site.
@@ -33,6 +35,8 @@ What to look for: the newest Delta Reign Elite Trainer Box was selling around $8
 - **eBay gift cards.** eBay's [gift card page](https://www.ebay.com/giftcards) says eBay stopped selling them online from August 3, so look elsewhere. Existing cards still work and do not expire. If you or a relative already holds one, it can be used toward [Pokémon cards on eBay]({{EBAY:Pokemon cards}}).
 
 A gift card needs a short note and a small physical item. A pack of sleeves or a toploader set tucked into the card works well. Ultra PRO's [100 penny sleeves]({{AFFILIATE:ULTRAPRO:https://ultrapro.com/products/100ct-penny-sleeves-2-5-x-3-5-soft-trading-card-protectors}}) were $3.19 on sale ($3.99 regular) on December 2, and its [25 toploaders]({{AFFILIATE:ULTRAPRO:https://ultrapro.com/products/3-inch-x-4-inch-clear-regular-toploaders-25ct-for-standard-size-cards}}) were $5.99.
+
+[Search Amazon for Ultra PRO 100-count penny sleeves]({{AFFILIATE:AMAZON:https://www.amazon.com/s?k=Ultra+Pro+Penny+Sleeves+100+standard+cards}}) or [Search Amazon for Ultra PRO 3 × 4-inch 35pt top loaders]({{AFFILIATE:AMAZON:https://www.amazon.com/s?k=Ultra+Pro+3x4+35pt+Toploaders+25}}) to compare the same types of supplies. Check pack counts and the current total; the prices above are from Ultra PRO's own store.
 
 ## Digital: Pokémon TCG Live
 
@@ -57,6 +61,8 @@ caption: The Pokémon Company's own getting-started video: a good thing to send 
 - **IOU: One Binder.** "This card is good for one Pokémon binder and an afternoon organising your collection." The [ECLIPSE 9-Pocket PRO-BINDER]({{AFFILIATE:ULTRAPRO:https://ultrapro.com/products/eclipse-9-pocket-pro-binder}}) includes its own pockets and was $16.19 on sale ($26.99 regular) on December 2. For a separate 3-ring album, [25 Platinum Series pages]({{AFFILIATE:ULTRAPRO:https://ultrapro.com/products/platinum-series-9-pocket-pages-25ct-for-standard-size-cards}}) were $7.69 on sale ($10.99 regular). These are different binder systems, not a bundle. Ultra PRO lists Ground Advantage at 5 to 7 days, Standard at 3 to 5 and Expedited at 1 to 3, excluding processing.
 - **IOU: Six Packs.** "Good for one Booster Bundle of your choice." A bundle holds [6 booster packs](https://www.pokemon.com/us/pokemon-tcg/product-gallery/mega-evolution-chaos-rising-booster-bundle).
 - **IOU: A Card from Japan.** "We pick one together, and it arrives in January." Buyee's [shipping page](https://www.buyee.jp/helpcenter/guide/shipping-method?lang=en) (accessed 2026-12-02) lists typical EMS delivery of 4 to 8 days after shipping, on top of the time for the seller to reach Buyee's warehouse. Buyee's [notices](https://buyee.jp/information/public/list?lang=en) show a site maintenance window on December 16 (JST). Start at [Buyee]({{AFFILIATE:BUYEE}}) and check its fees first.
+
+For the binder IOU, [Search Amazon for the Ultra PRO ECLIPSE 9-Pocket PRO-BINDER]({{AFFILIATE:AMAZON:https://www.amazon.com/s?k=Ultra+Pro+Eclipse+9+Pocket+Pro+Binder}}). Match the complete album rather than loose pages, and choose the colour and delivery date with the recipient.
 
 ## Final shipping cutoffs (read 2026-12-02)
 

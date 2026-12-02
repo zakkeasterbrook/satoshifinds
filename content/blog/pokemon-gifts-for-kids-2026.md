@@ -27,6 +27,8 @@ The takeaway for a parent: the newest set is the hardest and most expensive to f
 
 ## Gifts by age
 
+The Amazon links below open search results. Match the exact product, language, edition and sealed condition, then check the seller, total price and delivery estimate for your address. A search result is not a stock or authenticity guarantee.
+
 **Young kids, about 6 and up: start with a ready-to-play set.**
 
 ```youtube
@@ -37,11 +39,15 @@ caption: A five-minute rules video from Pokémon Asia's official channel: watch 
 - **Pokémon TCG: My First Battle.** The [official page](https://tcg.pokemon.com/en-us/my-first-battle/) describes a simplified game with mini decks and simpler rules for kids ages 6+. It includes 2 mini decks of 17 cards each, 2 playmats, 1 rulebook, 1 coin, 1 sheet of damage counters and 6 Prize tokens, and it comes in two versions (Pikachu & Bulbasaur, or Charmander & Squirtle).
 - **Pokémon TCG Battle Academy.** The [official page](https://tcg.pokemon.com/en-us/battleacademy/) lists three 60-card decks, a game board, tutorial guides, a 6+ rating and about 30 minutes of play for two players. Pokémon's [parents' site](https://parents.pokemon.com/en-us/trading-card-game/) lists both products under "What to Buy" for newer players. We did not find a price we could verify for either, so check the shelf price.
 
+[Search Amazon for Pokémon TCG My First Battle]({{AFFILIATE:AMAZON:https://www.amazon.com/s?k=Pokemon+TCG+My+First+Battle}}) or [Search Amazon for Pokémon TCG Battle Academy]({{AFFILIATE:AMAZON:https://www.amazon.com/s?k=Pokemon+TCG+Battle+Academy}}).
+
 **Tweens and new collectors: small boxes of packs.**
 
 - **30th Celebration Mini Tin.** [Pokémon describes](https://www.pokemon.com/us/pokemon-tcg/product-gallery/30th-celebration-mini-tin) 2 booster packs, 1 sticker sheet and an art card per tin, with ten tin designs that combine into two large pictures. That collect-them-all angle suits kids who like sets.
 - **Booster Bundle.** A [bundle](https://www.pokemon.com/us/pokemon-tcg/product-gallery/mega-evolution-chaos-rising-booster-bundle) holds 6 booster packs. Best Buy lists the Delta Reign bundle as [suitable for ages 6 and up](https://www.bestbuy.com/product/pokemon-trading-card-game-mega-evolution-delta-reign-booster-bundle/JJG2TL8QGF) (accessed 2026-12-02); check the age label on any box you buy.
 - **30th Celebration Sylveon ex Box or Greninja ex Box.** [Per Pokémon](https://www.pokemon.com/us/pokemon-tcg/product-gallery/30th-celebration-sylveon-ex-box-and-greninja-ex-box): a foil promo card, an oversize foil card and 4 booster packs. It is a good "one favourite Pokémon" gift.
+
+[Search Amazon for a 30th Celebration Mini Tin]({{AFFILIATE:AMAZON:https://www.amazon.com/s?k=Pokemon+TCG+30th+Celebration+Mini+Tin}}), [Search Amazon for the 30th Celebration Sylveon ex Box]({{AFFILIATE:AMAZON:https://www.amazon.com/s?k=Pokemon+TCG+30th+Celebration+Sylveon+ex+Box}}), or [Search Amazon for the 30th Celebration Greninja ex Box]({{AFFILIATE:AMAZON:https://www.amazon.com/s?k=Pokemon+TCG+30th+Celebration+Greninja+ex+Box}}). Check whether a listing is for a complete box, an empty container or a single card.
 
 **Teens and kids who already play: an Elite Trainer Box or a deck upgrade.**
 
@@ -49,7 +55,11 @@ caption: A five-minute rules video from Pokémon Asia's official channel: watch 
 - **Deck Crafter's Collection.** [Launched October 23, 2026](https://www.pokemon.com/us/pokemon-tcg/product-gallery/deck-crafters-collection): 40 tournament-staple cards (1 foil Meowth ex and 39 Trainer cards), a guide, 9 dividers and 1 booster pack. It upgrades decks a child already has, so skip it for a beginner.
 - **Mega Greninja ex League Battle Deck.** Pokémon's [US product page](https://www.pokemon.com/us/pokemon-tcg/product-gallery/mega-greninja-ex-league-battle-deck) and [official November release roundup](https://www.pokemon.com/us/pokemon-news/check-out-every-pokemon-tcg-product-release-in-november-2026) list **November 13, 2026**. It contains a ready-to-play 60-card deck and is aimed at players who already know the rules. Check local stock before making it a gift plan.
 
+[Search Amazon for the 30th Celebration Elite Trainer Box]({{AFFILIATE:AMAZON:https://www.amazon.com/s?k=Pokemon+TCG+30th+Celebration+Elite+Trainer+Box}}) or [Search Amazon for the Mega Greninja ex League Battle Deck]({{AFFILIATE:AMAZON:https://www.amazon.com/s?k=Pokemon+TCG+Mega+Greninja+ex+League+Battle+Deck}}). Compare the contents against the descriptions above before choosing.
+
 **Anyone who collects: a binder.** The [30th Celebration Binder Collection](https://www.pokemon.com/us/pokemon-tcg/product-gallery/30th-celebration-binder-collection) launches **December 4, 2026** and contains a 9-pocket binder and 5 booster packs. It is a ready-made present with something to put in the binder.
+
+[Search Amazon for the 30th Celebration Binder Collection]({{AFFILIATE:AMAZON:https://www.amazon.com/s?k=Pokemon+TCG+30th+Celebration+Binder+Collection}}). Before its regional release, distinguish a preorder from an item ready to ship.
 
 ## Gifts by budget (prices as of December 2, 2026)
 
@@ -89,6 +99,8 @@ Pokémon Support's [counterfeit guidance](https://support.pokemon.com/hc/en-us/a
 ## Stocking stuffers: sleeves, toploaders and a place to keep it all
 
 The cheapest gifts for a card kid are the ones that protect the cards. Our guide to [sleeves and top loaders](/blog/best-card-sleeves-and-top-loaders-for-pokemon-cards) explains the difference, and the [storage](/blog/how-to-store-vintage-pokemon-cards) and [binder](/blog/best-binders-for-vintage-pokemon-cards) guides cover where to keep them. Three facts from Ultra PRO's pages are worth knowing at the shelf: its PENNY SLEEVES are made of [non-PVC, acid-free polypropylene but will not fit in 9-pocket pages](https://ultrapro.com/products/100ct-penny-sleeves-2-5-x-3-5-soft-trading-card-protectors); its regular toploaders are [made of rigid PVC](https://ultrapro.com/products/3-inch-x-4-inch-clear-regular-toploaders-25ct-for-standard-size-cards); and its 250-card box is [labelled no PVC and acid free](https://ultrapro.com/products/2-piece-clear-250-card-storage-box). Pages go in binders, penny sleeves go in toploaders or boxes. You can also compare [BCW's card sleeves]({{AFFILIATE:BCW:https://www.bcwsupplies.com/card-sleeves}}). An Elite Trainer Box already includes 65 sleeves, so a binder is a better add-on there.
+
+[Search Amazon for Ultra PRO 100-count penny sleeves]({{AFFILIATE:AMAZON:https://www.amazon.com/s?k=Ultra+Pro+Penny+Sleeves+100+standard+cards}}) or [Search Amazon for Ultra PRO 3 × 4-inch 35pt top loaders]({{AFFILIATE:AMAZON:https://www.amazon.com/s?k=Ultra+Pro+3x4+35pt+Toploaders+25}}) to compare offers. Check the pack count and holder thickness; the prices quoted above are from Ultra PRO's own store.
 
 ## Japanese Pokémon products via Buyee: honest timing
 

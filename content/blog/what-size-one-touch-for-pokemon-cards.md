@@ -47,6 +47,8 @@ caption: How to use a ONE-TOUCH magnetic holder correctly, from a TCG channel.
 | [23PT UV ONE-TOUCH]({{AFFILIATE:ULTRAPRO:https://ultrapro.com/products/uv-one-touch}}) (SKU 15572; black border version SKU 15747) | "standard cards (2-1/2" X 3-1/2") up to 23pt in thickness" | $3.99 on both listings (black border version listed as sold out) |
 | [35PT UV ONE-TOUCH]({{AFFILIATE:ULTRAPRO:https://ultrapro.com/products/35pt-uv-one-touch-magnetic-card-holder-pos}}) (SKU 81575) | "standard cards (2-1/2" X 3-1/2") up to 35pt in thickness" | $3.99 (listed as sold out on this listing; also offered through the multi-option page) |
 
+Compare retailer listings: [Search Amazon for Ultra PRO 23PT UV ONE-TOUCH]({{AFFILIATE:AMAZON:https://www.amazon.com/s?k=Ultra+PRO+23PT+UV+ONE-TOUCH}}) or [Search Amazon for Ultra PRO 35PT UV ONE-TOUCH]({{AFFILIATE:AMAZON:https://www.amazon.com/s?k=Ultra+PRO+35PT+UV+ONE-TOUCH}}). Confirm the selected size, pack count, seller and condition; results may include other thicknesses.
+
 How to choose:
 
 - **35pt is the safe default.** It is the size Ultra PRO and retailers describe as the standard holder, so it is the easiest to find and to match across a collection. A 12pt card sits well inside its rating.
@@ -60,6 +62,8 @@ The regular ONE-TOUCH pocket is cut for a bare card. CardBlx's guide says "The s
 ![A single playing card inside a clear plastic sleeve on a wooden table](/images/blog/best-card-sleeves-and-top-loaders-for-pokemon-cards/sleeved-playing-card.jpg)
 
 Ultra PRO makes a separate holder for this. The [ONE-TOUCH X for Sleeved Cards]({{AFFILIATE:ULTRAPRO:https://ultrapro.com/products/one-touch-x-for-sleeved-cards}}) "features a bigger inner cavity to hold a standard size collectible card of 35pt in thickness inside a protective sleeve (up to Platinum Sleeve Size #15221)" ([Ultra PRO](https://ultrapro.com/products/one-touch-x-for-sleeved-cards)). It was $3.99 on ultrapro.com on December 2, 2026.
+
+[Search Amazon for Ultra PRO ONE-TOUCH X for Sleeved Cards]({{AFFILIATE:AMAZON:https://www.amazon.com/s?k=Ultra+PRO+ONE-TOUCH+X+for+Sleeved+Cards}}). Look for the **X for Sleeved Cards** version and compare your sleeve with the stated cavity size before ordering.
 
 Use the X if you plan to take the card out again, or if you already keep your best cards in a perfect-fit or penny sleeve and do not want to handle them bare. Our [guide to sleeves and top loaders](/blog/best-card-sleeves-and-top-loaders-for-pokemon-cards) covers which sleeve to put the card in first.
 
