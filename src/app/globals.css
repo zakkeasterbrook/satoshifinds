@@ -186,3 +186,6 @@
 .catalog-index-list a{display:block;font-size:13px;line-height:1.4;text-underline-offset:3px}
 .catalog-index-list a:hover{text-decoration:underline}
 @media(max-width:700px){.catalog-index{width:min(1280px,calc(100% - 40px))}.catalog-index-list{grid-template-columns:1fr}}
+
+/* Long photo-credit URLs and other unbroken strings must wrap on phones, not push the page sideways. */
+.article-shell,.article-body{overflow-wrap:break-word}
