@@ -13,6 +13,7 @@ A short weekly email for rare-card collectors: one object looked at closely, wha
 - Plain, text-first HTML. About 500–700 words; a five-minute read.
 - One lead image at most (a card front/back from the site's own archive scans). No stock art.
 - Subject line states the lead item plainly, for example "A $2.44M Squirtle, and what it is". No all-caps, no "URGENT".
+- **From-name.** The public sender is **Satoshi from Satoshi Finds**. The byline and sign-off in the body are **Satoshi**. Do not use any other personal name.
 
 ## Sections (same order every week)
 
@@ -21,7 +22,7 @@ A short weekly email for rare-card collectors: one object looked at closely, wha
 3. **New on the site.** Links to anything published that week (guides, reports, catalogue updates).
 4. **Check before you buy.** One practical authentication or buying tip, tied to a source (for example, the light test caveat, how to verify a PSA cert).
 5. **Your turn.** An invitation to send photos or corrections (the site already has a contribute section on the About page). Corrections from readers are listed in the next issue.
-6. **Footer.** Affiliate disclosure, unsubscribe link, mailing address, link to the site's [affiliate disclosure](https://www.satoshifinds.org/affiliate-disclosure) and [privacy policy](https://www.satoshifinds.org/privacy).
+6. **Footer.** Signed **Satoshi Finds** (no personal name). Affiliate disclosure, unsubscribe link, a mailing-address placeholder only (see privacy rule below), and links to the site's [affiliate disclosure](https://www.satoshifinds.org/affiliate-disclosure) and [privacy policy](https://www.satoshifinds.org/privacy).
 
 ## Cadence and send day
 
@@ -54,10 +55,16 @@ These apply to every issue and to any post drawn from it.
 9. **Corrections.** If an issue contains an error, correct it in the next issue and on the archive page, and say what changed.
 10. **Affiliate separation.** eBay search links are labelled "Search ..." and sit in a clearly marked links block, never inside the "What sold" section. Each issue carries the disclosure line.
 
+## Privacy
+
+- **Never include the owner's real name, home address, phone or email** in an issue, a draft, or any file in this repository.
+- The public identity is **Satoshi**. The from-name is **Satoshi from Satoshi Finds**. The footer is signed **Satoshi Finds**, with no personal name.
+- This repository is public. **Never commit a real mailing address, phone number or personal email anywhere in it.** The physical mailing address required for commercial email is entered only in Buttondown's account settings, never in git. In drafts and in this plan, the footer uses the placeholder `[Mailing address: set in Buttondown account settings]`.
+
 ## Setup the owner needs to decide or provide
 
 - **Email provider: Buttondown.** The owner has chosen Buttondown. The site already supports it through `NEXT_PUBLIC_EMAIL_PROVIDER=buttondown` (see `.env.local.example` and `src/lib/monetization.ts`). Until that env var is set in production, the signup box still shows "The mailing list is not open yet."
-- **Mailing address.** Commercial email normally needs a valid physical mailing address in the footer. That is the owner's to supply. [NEEDS: owner's mailing address or a mail-handling service address.]
+- **Mailing address.** Commercial email normally needs a valid physical mailing address in the footer. Enter it only in Buttondown's account settings. Do not write the real address into this repository, a draft, or a pull request. In git, use only the placeholder `[Mailing address: set in Buttondown account settings]`.
 - **Opt-in.** Recommend double opt-in and one-click unsubscribe (the signup form copy already promises one-click unsubscribe).
 - **eBay links in email.** The issue draft uses `{{EBAY:search terms}}` placeholders, the same convention as the blog posts. **Those placeholders must be converted to real eBay Partner Network affiliate URLs before the email is sent.** Buttondown will not resolve them, and the `/blog` renderer does not run on newsletter drafts. Use the same query-string format as the site's `ebayLink` helper (`campid` 5339268282).
 - **Measurement.** Opens, clicks and signups come from the provider; affiliate clicks need EPN reporting access. The growth plan flagged both as not yet in place.

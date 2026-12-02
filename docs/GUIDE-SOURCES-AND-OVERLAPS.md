@@ -48,4 +48,4 @@ Fake-cards guide:
 - Heritage prices: the house's published realized prices (Hall of Fame and press releases), which include the buyer's premium.
 - 41 Illustrator copies: the CGC counterfeit alert says 39 contest copies plus 2 later; Goldin says 41.
 - eBay Authenticity Guarantee: eBay's own program page says $200 or more, blue badge, no sets/boxes/packs.
-- Newsletter provider is Buttondown. Issue one remains a draft. The footer mailing address stays a placeholder for the owner to supply.
+- Newsletter provider is Buttondown. Issue one remains a draft. The public from-name is “Satoshi from Satoshi Finds”; the footer is signed “Satoshi Finds.” The mailing address is entered only in Buttondown settings and is represented in git by the placeholder `[Mailing address: set in Buttondown account settings]`. Never commit a real mailing address, phone or personal email to this public repository.

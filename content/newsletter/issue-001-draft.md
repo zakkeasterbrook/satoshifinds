@@ -4,6 +4,7 @@ status: DRAFT: not approved, not sent
 target_send: "Monday, December 14, 2026, 7:30 a.m. ET"
 subject: "A $2.44M Squirtle, and what it actually is"
 preheader: "Plus the 1996 Carddass set, and why the flashlight test is not proof."
+from_name: "Satoshi from Satoshi Finds"
 prices_observed: "December 2, 2026. Refresh the 'What sold' section from the lot pages on the Sunday night before sending."
 ---
 
@@ -58,8 +59,12 @@ These open eBay search results with current listings from independent sellers, n
 - [Search 1996 Bandai Carddass Pikachu]({{EBAY:1996 Bandai Carddass Pokemon Pikachu}})
 - [Search 1996 CoroCoro glossy Pikachu promos]({{EBAY:1996 Pokemon CoroCoro glossy Pikachu promo PSA}})
 
+Satoshi
+
 ---
+
+*Satoshi Finds*
 
 *Affiliate disclosure: links in the "Shop" block go to eBay and Satoshi Finds is an eBay Partner Network affiliate. We may earn a commission if you buy, at no extra cost to you. Research and prices above come from the sources linked, not from those listings. [Details](https://www.satoshifinds.org/affiliate-disclosure).*
 
-*You are receiving this because you subscribed at satoshifinds.org. [Unsubscribe link from provider] · [NEEDS: mailing address] · [Privacy policy](https://www.satoshifinds.org/privacy)*
+*You are receiving this because you subscribed at satoshifinds.org. [Unsubscribe link from provider] · [Mailing address: set in Buttondown account settings] · [Privacy policy](https://www.satoshifinds.org/privacy)*
