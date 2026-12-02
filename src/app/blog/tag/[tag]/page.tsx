@@ -1,12 +1,11 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
-import { Arrow } from "../../../../components/Icons";
+import BlogPostPreview from "../../../../components/BlogPostPreview";
 import JsonLd from "../../../../components/JsonLd";
 import styles from "../../../../components/Blog.module.css";
 import { getVisibleBlogPosts, getVisiblePostsByTag, getVisibleTags, isIndexableTag, type BlogPost } from "../../../../lib/blog";
 import { getTopic, liveTopics, postsForTopic, TOPIC_INDEX_MINIMUM, TOPICS } from "../../../../lib/blog-topics.mjs";
-import { displayDate } from "../../../../lib/reports";
 import { breadcrumbJsonLd, collectionPageJsonLd } from "../../../../lib/structured-data";
 
 export const revalidate = 3600;
@@ -51,17 +50,7 @@ export async function generateMetadata({ params }: { params: Promise<{ tag: stri
 function PostList({ posts }: { posts: BlogPost[] }) {
   return (
     <div className={styles.indexList}>
-      {posts.map((post) => (
-        <article className={styles.indexItem} key={post.slug}>
-          <p className="kicker">
-            {displayDate(post.date)} / {post.minutes} min read
-            {post.badge && <span className={styles.badge}>{post.badge}</span>}
-          </p>
-          <h2><Link href={`/blog/${post.slug}`}>{post.title}</Link></h2>
-          <p>{post.description}</p>
-          <Link className="text-link" href={`/blog/${post.slug}`}>Read the post <Arrow /></Link>
-        </article>
-      ))}
+      {posts.map((post) => <BlogPostPreview key={post.slug} post={post} />)}
     </div>
   );
 }

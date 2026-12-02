@@ -107,7 +107,7 @@ export default function GiftsPage() {
       <ShoppingPicks
         ids={["battle-academy", "anniversary-binder", "eclipse-binder"]}
         placement="gift-hub"
-        title="Compare Amazon options, too."
+        title="More ways to find the right gift."
         description="A starter game, a binder with packs, or a complete album. Match the exact edition and compare the full checkout total and arrival estimate across stores."
       />
     </div>
