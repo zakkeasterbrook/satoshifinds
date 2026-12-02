@@ -26,12 +26,13 @@ keywords: ["japanese promo cards", "pikachu illustrator price"]
 heroImage: "/blog/my-post/cover.jpg"   # optional; path under public/ or an https URL
 heroAlt: "Describe the cover image."   # optional
 draft: false                   # optional; true keeps the post off the public site
+featured: true                 # optional; pins the post as the featured story (see below)
 ---
 ```
 
 Required: `title`, `description`, `date` (a real `YYYY-MM-DD` day).
 
-Optional: `updated` (also `YYYY-MM-DD`), `author`, `tags`, `category`, `keywords`, `heroImage`, `heroAlt`, `draft`, `giftAges`, `giftBudgets` (see Category hubs and Gift guide posts below).
+Optional: `updated` (also `YYYY-MM-DD`), `author`, `tags`, `category`, `keywords`, `heroImage`, `heroAlt`, `draft`, `featured`, `giftAges`, `giftBudgets` (see Category hubs, Featured story and Gift guide posts below).
 
 `tags` and `keywords` are YAML lists of strings. Tags become `/blog/tag/...` pages (accents and apostrophes are folded, so `Pokémon` is `/blog/tag/pokemon` and `Collector's guide` is `/blog/tag/collectors-guide`). `keywords` are used in the page `<meta>` tags and in BlogPosting JSON-LD. `category` also ranks related posts when two posts share the same number of tags. `giftAges` and `giftBudgets` are optional ID lists for the `/gifts` landing page (see below). Other frontmatter keys are ignored.
 
@@ -60,6 +61,14 @@ Drafts and future-dated posts stay off the hubs on the live site until they are 
 Leave `draft` off, or set `draft: false`, for a real post. `draft: true` hides the post from the index, tag pages, RSS, sitemap, and the post URL in production (the URL 404s). In preview and local dev the post is listed with a **Draft** badge so you can review it.
 
 `example-affiliate-placeholders.mdx` is a format sample. Keep it as a draft; do not publish it.
+
+## Featured story and market news
+
+The `/blog` index and the homepage lead with a **featured story** and a **Latest market news** strip.
+
+- **Featured story.** Add `featured: true` to pin a post. If several published posts are marked, the newest one wins. With no `featured` post, the newest published post is used (on a date tie, a post with a `heroImage` is preferred). Remove the flag when the story goes stale. Drafts and future-dated posts are never featured in production.
+- **Market news.** A post is a news post when its `tags` include **`Market news`** (the tag `News` also counts). The strip shows the three most recent published news posts. Other news-flavoured tags such as `Release news` do not count on their own, so add `Market news` as well.
+- Cards use `heroImage` (a 3:2 crop, so keep the subject centred). Posts without one get a branded placeholder.
 
 ## Scheduling
 
