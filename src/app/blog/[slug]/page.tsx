@@ -5,6 +5,8 @@ import { notFound } from "next/navigation";
 import BlogMarkdown from "../../../components/BlogMarkdown";
 import EmailSignup from "../../../components/EmailSignup";
 import RelatedPosts from "../../../components/RelatedPosts";
+import PostShare from "../../../components/PostShare";
+import { siteOrigin } from "../../../lib/site";
 import { Arrow } from "../../../components/Icons";
 import styles from "../../../components/Blog.module.css";
 import { getRelatedBlogPosts, getVisibleBlogPost, getVisibleBlogPosts, tagSlug } from "../../../lib/blog";
@@ -80,6 +82,8 @@ export default async function BlogPostPage({ params }: { params: Promise<{ slug:
   if (!post) notFound();
   const related = getRelatedBlogPosts(post);
   const toc = tocHeadings(post.content);
+  const shareUrl = new URL(`/blog/${post.slug}`, siteOrigin()).href;
+  const pinImage = new URL(blogShareUrl(post.slug, postShareSpec(post, loadLedger())), siteOrigin()).href;
   const faqs = faqFromMarkdown(post.content);
 
   return (
@@ -149,6 +153,7 @@ export default async function BlogPostPage({ params }: { params: Promise<{ slug:
             <span className={styles.heroCredit}>{heroCredit(post.heroImage)}</span>
           )}
         </header>
+        <PostShare url={shareUrl} title={post.title} image={pinImage} />
         {toc.length > 0 && (
           <nav className={styles.toc} aria-label="In this article">
             <p className="kicker">IN THIS ARTICLE</p>
@@ -160,6 +165,7 @@ export default async function BlogPostPage({ params }: { params: Promise<{ slug:
           </nav>
         )}
         <BlogMarkdown content={post.content} affiliateUrls={post.affiliateUrls} />
+        <PostShare url={shareUrl} title={post.title} image={pinImage} variant="end" />
         <footer className="article-end">
           <p>Have a source, a correction, or another piece of the story?</p>
           <Link className="text-link" href="/about#contribute">Add to the research <Arrow /></Link>
