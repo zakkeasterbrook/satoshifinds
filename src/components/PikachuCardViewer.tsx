@@ -1,11 +1,11 @@
 "use client";
 import Image from "next/image";
 import { useState } from "react";
-import type { Card } from "../lib/pikachu";
+import type { ArchiveCard } from "../lib/pikachu-archive";
 import ScanImage from "./ScanImage";
 import styles from "./PikachuCardViewer.module.css";
 
-export default function PikachuCardViewer({card, small=false}: {card:Card;small?:boolean}) {
+export default function PikachuCardViewer({card, small=false}: {card:ArchiveCard;small?:boolean}) {
   const [back,setBack]=useState(false);
   const [enlarged,setEnlarged]=useState(false);
   const label=card.back?.kind === "paired" ? "Paired reverse photograph" : card.back?.kind === "variant-reference" ? "Variant reverse reference" : "Shared back design reference";

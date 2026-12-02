@@ -16,7 +16,7 @@ import {
   type HubContent,
 } from "../lib/categories";
 import { displayDate, type ReportMeta } from "../lib/reports";
-import { collectionPageJsonLd } from "../lib/structured-data";
+import { breadcrumbJsonLd, collectionPageJsonLd } from "../lib/structured-data";
 import { projectAssetUrl } from "../lib/projects";
 import styles from "./CollectionHub.module.css";
 
@@ -102,6 +102,12 @@ export default function CollectionHub({
           url: hub.path,
           items: jsonLdItems(features, content, previewCards),
         })}
+      />
+      <JsonLd
+        data={breadcrumbJsonLd([
+          { name: "Satoshi Finds", url: "/" },
+          { name: hub.name, url: hub.path },
+        ])}
       />
       <section className="page-intro wrap">
         <Link className="breadcrumb" href="/">← Satoshi Finds</Link>

@@ -1,5 +1,6 @@
 export const site = {
   name: "Satoshi Finds",
+  logo: "/images/logo.png",
   handle: "satoshifinds",
   author: "Satoshi",
   description: "Independent research into collectibles, rare finds, and the history worth preserving. Cards, games, toys, pop culture, and whatever the next discovery brings.",

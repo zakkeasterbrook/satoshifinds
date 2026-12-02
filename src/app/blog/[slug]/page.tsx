@@ -9,7 +9,8 @@ import { Arrow } from "../../../components/Icons";
 import styles from "../../../components/Blog.module.css";
 import { getRelatedBlogPosts, getVisibleBlogPost, getVisibleBlogPosts, tagSlug } from "../../../lib/blog";
 import { displayDate } from "../../../lib/reports";
-import { site, siteOrigin } from "../../../lib/site";
+import JsonLd from "../../../components/JsonLd";
+import { articleJsonLd, breadcrumbJsonLd } from "../../../lib/structured-data";
 
 export const revalidate = 3600;
 export const dynamicParams = true;
@@ -59,32 +60,28 @@ export default async function BlogPostPage({ params }: { params: Promise<{ slug:
   if (!post) notFound();
   const related = getRelatedBlogPosts(post);
 
-  const origin = siteOrigin();
-  const canonical = new URL(`/blog/${post.slug}`, origin).href;
-  const image = post.heroImage
-    ? post.heroImage.startsWith("http")
-      ? post.heroImage
-      : new URL(post.heroImage, origin).href
-    : undefined;
-
-  const jsonLd = {
-    "@context": "https://schema.org",
-    "@type": "BlogPosting",
-    headline: post.title,
-    description: post.description,
-    datePublished: post.date,
-    dateModified: post.updated || post.date,
-    author: { "@type": "Organization", name: post.author, url: origin },
-    publisher: { "@type": "Organization", name: site.name, url: origin },
-    mainEntityOfPage: { "@type": "WebPage", "@id": canonical },
-    url: canonical,
-    keywords: post.keywords.join(", "),
-    image,
-  };
-
   return (
     <main id="content">
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }} />
+      <JsonLd
+        data={articleJsonLd({
+          type: "BlogPosting",
+          headline: post.title,
+          description: post.description,
+          datePublished: post.date,
+          dateModified: post.updated || post.date,
+          image: post.heroImage,
+          url: `/blog/${post.slug}`,
+          keywords: post.keywords.join(", "),
+          authorName: post.author,
+        })}
+      />
+      <JsonLd
+        data={breadcrumbJsonLd([
+          { name: "Satoshi Finds", url: "/" },
+          { name: "Blog", url: "/blog" },
+          { name: post.title, url: `/blog/${post.slug}` },
+        ])}
+      />
       <article className="article-shell">
         <Link className="breadcrumb" href="/blog">← All posts</Link>
         <header className="article-header">
