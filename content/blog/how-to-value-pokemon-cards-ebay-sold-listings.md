@@ -150,7 +150,7 @@ There is no universal sample size that makes a valuation reliable. Report the nu
 
 ### What if I cannot find a matching sale?
 
-State that no matching sale was found within your search scope. Expand the dates or research other venues transparently. Avoid creating an exact valuation by averaging unrelated variants or grades.
+State that no matching sale was found within your search scope. Expand the dates or research other venues transparently, including auction-house results such as those in our [Gold Star market article after the $296K Charizard sale](/blog/gold-star-pokemon-market-after-296k-charizard-sale). Avoid creating an exact valuation by averaging unrelated variants or grades.
 
 ## Research notes
 

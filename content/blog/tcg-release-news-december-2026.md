@@ -28,7 +28,7 @@ To compare listings, [Search Amazon for the 30th Celebration Sylveon ex Tin]({{A
 
 **A date to correct: Mega Greninja ex League Battle Deck.** Pokémon's [US product page](https://www.pokemon.com/us/pokemon-tcg/product-gallery/mega-greninja-ex-league-battle-deck) and its [official November roundup](https://www.pokemon.com/us/pokemon-news/check-out-every-pokemon-tcg-product-release-in-november-2026) both list **November 13, 2026**. A December roundup cited in our earlier version placed it alongside December products. We use the publisher's product-specific date, and have corrected our gift guide accordingly.
 
-**What is in a 30th Celebration pack.** Polkastarter, citing The Pokémon Company's June 1 media alert, says each pack has five foil cards, a foil Basic Energy and a Pokémon TCG Live code card, with one of 30 foil Pikachu cards in every pack. That is a secondary summary of the alert; we did not open the alert itself.
+**What is in a 30th Celebration pack.** Polkastarter, citing The Pokémon Company's June 1 media alert, says each pack has five foil cards, a foil Basic Energy and a Pokémon TCG Live code card, with one of 30 foil Pikachu cards in every pack. That is a secondary summary of the alert; we did not open the alert itself. Our [RGB Mew PSA 10 population update](/blog/rgb-mew-psa-10-population-december-2026) follows the three 30th Celebration RGB Mews as a dated look at populations and prices.
 
 ### The Binder Collection is trading far above its price
 
@@ -93,7 +93,7 @@ The product-specific pages add information that the summary listing leaves out:
 
 - **Early prices on sealed novelty boxes are the least reliable prices.** The Binder Collection example above is a market price on a box whose retail date is two days away.
 - **A Saturday release changes the first-day rush.** Plan pre-orders and prerelease registration around January 23 and February 6.
-- **If you want the older cards these new sets are named after,** the ones that actually move auction prices are covered in our [Goldin Fall TCG Elite recap](/blog/goldin-fall-tcg-elite-2026-results) and our [vintage Japanese promo price guide](/blog/vintage-japanese-pokemon-promo-price-guide).
+- **If you want the older cards these new sets are named after,** the ones that actually move auction prices are covered in our [Goldin Fall TCG Elite recap](/blog/goldin-fall-tcg-elite-2026-results), our [Gold Star market article after the $296K Charizard sale](/blog/gold-star-pokemon-market-after-296k-charizard-sale) and our [vintage Japanese promo price guide](/blog/vintage-japanese-pokemon-promo-price-guide).
 
 ![The entrance of the Pokémon Center Tohoku store with shoppers outside](/images/blog/tcg-release-news-december-2026/pokemon-center-tohoku.jpg)
 

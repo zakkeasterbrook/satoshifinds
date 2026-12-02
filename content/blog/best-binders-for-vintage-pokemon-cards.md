@@ -58,7 +58,7 @@ If you hold graded cards, Ultra PRO sells a [4-pocket page for graded Beckett sl
 
 - **A binder to carry to shows:** the side-loading options with a strap or zipper (Ultra PRO's Zippered Premium or Premium), since Ultra PRO says its side-loading pockets keep cards from easily falling out and its binders close with a zipper or elastic strap.
 - **A binder to browse at home:** the ECLIPSE as a complete album. If you already have a compatible 3-ring binder and want replaceable pages, consider the Platinum or LaserWeld loose pages separately.
-- **Your best vintage cards:** a box with sleeves (see [how to store vintage Pokémon cards](/blog/how-to-store-vintage-pokemon-cards)) and a binder for the ones you like to look at.
+- **Your best vintage cards:** a box with sleeves (see [how to store vintage Pokémon cards](/blog/how-to-store-vintage-pokemon-cards)) and a binder for the ones you like to look at, or a [ONE-TOUCH holder](/blog/what-size-one-touch-for-pokemon-cards) for a card you want to display on its own.
 
 ```youtube
 id: gs6mQ5J6Q7s

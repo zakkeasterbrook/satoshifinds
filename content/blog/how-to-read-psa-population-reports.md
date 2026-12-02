@@ -76,7 +76,7 @@ Define the denominator first. Unqualified numeric grades, a total including Auth
 
 ## A second snapshot beats a permanent “Pop 1” badge
 
-PSA says its report is updated daily. A count recorded before an auction may describe that moment accurately and differ by the time you buy ([PSA Population Report](https://www.psacard.com/Pop)).
+PSA says its report is updated daily. A count recorded before an auction may describe that moment accurately and differ by the time you buy ([PSA Population Report](https://www.psacard.com/Pop)). For a current, dated snapshot of a new release, see our [RGB Mew PSA 10 population update for December 2026](/blog/rgb-mew-psa-10-population-december-2026).
 
 Save two observations of the same row:
 

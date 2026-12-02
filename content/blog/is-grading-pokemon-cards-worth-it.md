@@ -122,7 +122,7 @@ Our [buying cost calculator](/tools/buying-cost) can help compare acquisition co
 
 Avoid turning the share of PSA 10 results in a population report into a probability for the card on your desk. PSA's [Population Perspective](https://www.psacard.com/articles/articleview/3631/market-report-population-perspective) explains that submissions are selective and that many lower-quality cards never enter its census.
 
-Your copy has its own condition and history. A population percentage describes the selected recorded results and counting scope. Our [population guide](/blog/how-to-read-psa-population-reports) and [Population Lab](/tools/population) help document that scope without converting it into submission odds.
+Your copy has its own condition and history. A population percentage describes the selected recorded results and counting scope. Our [population guide](/blog/how-to-read-psa-population-reports) and [Population Lab](/tools/population) help document that scope without converting it into submission odds. Our [RGB Mew PSA 10 population update](/blog/rgb-mew-psa-10-population-december-2026) works through that distinction on a current release.
 
 If you cannot support outcome probabilities, keep the worksheet as scenarios. Ask how sensitive the decision is to the sale price, grade and costs. “It works only if everything goes well” is useful information even without an expected-value number.
 
