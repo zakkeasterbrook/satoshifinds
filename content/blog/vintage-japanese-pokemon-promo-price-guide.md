@@ -1,7 +1,7 @@
 ---
 title: "Vintage Japanese Pokémon promo price guide: what the grails actually sold for"
 description: "A dated ledger of what Japanese promo cards from 1996 to 1999 sold for at public auction, from the Pikachu Illustrator to the glossy CoroCoro Pikachu, with lot links."
-date: "2026-12-15"
+date: "2026-12-02"
 author: "Satoshi"
 tags: ["Pokémon", "Price guide", "Japanese promos", "Pikachu"]
 keywords: ["japanese pokemon promo cards price", "pikachu illustrator price", "trophy pikachu price", "pokemon snap squirtle promo", "corocoro glossy pikachu value"]

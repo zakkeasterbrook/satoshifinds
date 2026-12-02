@@ -1,7 +1,7 @@
 ---
 title: "1996 Bandai Carddass Pokémon cards: a collector's guide to Parts 1 and 2"
 description: "What the 1996 Pocket Monsters Carddass set is, how many cards it has, how to identify them, and what PSA 10 copies have sold for, with dates and sources."
-date: "2026-12-18"
+date: "2026-12-02"
 author: "Satoshi"
 tags: ["Pokémon", "Carddass", "Bandai", "Collector's guide"]
 keywords: ["carddass pokemon 1996", "1996 pokemon carddass", "bandai carddass pokemon part 1 part 2", "carddass charizard prism", "pokemon carddass price", "pokemon carddass checklist"]
