@@ -54,3 +54,32 @@ export function articleJsonLd(input: {
     publisher: { "@type": "Organization", name: site.name, url: siteOrigin() },
   });
 }
+
+export function collectionPageJsonLd(input: {
+  name: string;
+  description?: string;
+  url: string;
+  items: { name: string; url: string; image?: string }[];
+}) {
+  const url = absolute(input.url);
+  return compact({
+    "@context": "https://schema.org",
+    "@type": "CollectionPage",
+    name: input.name,
+    description: input.description,
+    url,
+    isPartOf: { "@type": "WebSite", name: site.name, url: siteOrigin() },
+    mainEntity: {
+      "@type": "ItemList",
+      numberOfItems: input.items.length,
+      itemListOrder: "https://schema.org/ItemListOrderAscending",
+      itemListElement: input.items.map((item, index) => compact({
+        "@type": "ListItem",
+        position: index + 1,
+        name: item.name,
+        url: absolute(item.url),
+        image: item.image ? absolute(item.image) : undefined,
+      })),
+    },
+  });
+}
