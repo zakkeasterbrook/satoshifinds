@@ -21,6 +21,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     "/",
     "/stories",
     "/blog",
+    "/gifts",
     "/collections",
     "/pokemon",
     "/one-piece",

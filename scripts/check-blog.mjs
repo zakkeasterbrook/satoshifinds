@@ -2,6 +2,7 @@ import fs from "node:fs";
 import path from "node:path";
 import matter from "gray-matter";
 import { resolveAffiliatePlaceholders } from "../src/lib/affiliates-core.mjs";
+import { parseGiftAges, parseGiftBudgets } from "../src/lib/gifts.mjs";
 import { findBrokenInternalBlogLinks } from "../src/lib/blog-links.mjs";
 
 const directory = path.join(process.cwd(), "content", "blog");
@@ -52,6 +53,12 @@ for (const name of fs.readdirSync(directory)) {
   }
   try {
     resolveAffiliatePlaceholders(content, { source: name });
+  } catch (error) {
+    failures.push(error.message);
+  }
+  try {
+    parseGiftAges(data.giftAges, name);
+    parseGiftBudgets(data.giftBudgets, name);
   } catch (error) {
     failures.push(error.message);
   }
