@@ -1,0 +1,2747 @@
+{
+ "schemaVersion": 1,
+ "status": "proposal-pending-web-dev",
+ "set": {
+  "id": "topps-tv-series-1",
+  "name": "Pokémon TV Animation Edition Series 1",
+  "language": "en",
+  "publisher": "Topps",
+  "releaseDate": "1999-08",
+  "totalCards": 90,
+  "secretCards": 0,
+  "printVariants": [
+   {
+    "id": "non-foil",
+    "name": "Non-foil base card",
+    "description": "Regular printing.",
+    "sources": [
+     "nslists",
+     "bulbapedia-xcheck"
+    ],
+    "confidence": "corroborated"
+   },
+   {
+    "id": "silver-foil",
+    "name": "Silver foil parallel",
+    "description": "One parallel foil per pack in US packs.",
+    "sources": [
+     "nslists",
+     "bulbapedia-xcheck"
+    ],
+    "confidence": "corroborated"
+   },
+   {
+    "id": "rainbow-foil",
+    "name": "Rainbow foil parallel",
+    "description": "Rainbow holofoil parallel in \"Special Collector's Edition\" packs (US).",
+    "sources": [
+     "nslists",
+     "bulbapedia-xcheck"
+    ],
+    "confidence": "corroborated"
+   },
+   {
+    "id": "print-1-blue-logo",
+    "name": "US 1st printing (blue Topps logo)",
+    "description": "Smooth foil texture; oval Nintendo seal.",
+    "sources": [
+     "nslists",
+     "bulbapedia-xcheck"
+    ],
+    "confidence": "corroborated"
+   },
+   {
+    "id": "print-2-black-logo",
+    "name": "US 2nd printing (black Topps logo)",
+    "description": "Back text updated from the 1st printing.",
+    "sources": [
+     "nslists",
+     "bulbapedia-xcheck"
+    ],
+    "confidence": "corroborated"
+   },
+   {
+    "id": "print-3-green-logo",
+    "name": "US 3rd printing (green Topps logo)",
+    "description": "Green logo on non-foil cards.",
+    "sources": [
+     "nslists",
+     "bulbapedia-xcheck"
+    ],
+    "confidence": "corroborated"
+   },
+   {
+    "id": "print-4-red-logo",
+    "name": "US 4th printing (red Topps logo)",
+    "description": "Red logo on non-foil cards.",
+    "sources": [
+     "nslists",
+     "bulbapedia-xcheck"
+    ],
+    "confidence": "corroborated"
+   },
+   {
+    "id": "uk-print-blue-logo-round-seal",
+    "name": "UK printing (blue logo, round Nintendo seal)",
+    "description": "nslists records a first UK printing with a round Nintendo seal.",
+    "sources": [
+     "nslists",
+     "bulbapedia-xcheck"
+    ],
+    "confidence": "corroborated"
+   }
+  ],
+  "notes": "Topps non-sport animation set. Main roster = numbered, TV/HV/EP/OR/puzzle and checklist cards counted in the set total; chase inserts (section \"insert\") are not part of the total."
+ },
+ "sources": [
+  {
+   "id": "nslists",
+   "title": "The House of Checklists (J. Allender), Pokémon TV Animation Edition Series 1",
+   "url": "https://www.nslists.com/poketv1.htm",
+   "kind": "checklist-reference",
+   "accessed": "2026-12-02",
+   "note": "Primary roster for Topps."
+  },
+  {
+   "id": "tcdb",
+   "title": "Trading Card Database — Topps Pokémon TV Animation Edition Series 1",
+   "url": "https://www.tcdb.com/Checklist.cfm/sid/86088/1999-Topps-Pokemon-TV-Animation-Edition-Series-1",
+   "kind": "checklist-reference",
+   "accessed": "2026-12-02",
+   "note": "Second source for set size and structure. Pages were read through search excerpts (direct fetch is blocked), so only the parts shown there were compared: series 1 in full, series 2 partially."
+  },
+  {
+   "id": "bulbapedia-xcheck",
+   "title": "Bulbapedia, Pokémon Trading Cards series 1",
+   "url": "https://bulbapedia.bulbagarden.net/wiki/Pok%C3%A9mon_Trading_Cards_series_1",
+   "kind": "cross-check-only",
+   "accessed": "2026-12-02",
+   "note": "CC BY-NC-SA. Cross-check only; no text or images copied."
+  }
+ ],
+ "cards": [
+  {
+   "id": "topps-tv-series-1-1",
+   "number": "1",
+   "printedNumber": "1",
+   "name": "Bulbasaur",
+   "printedName": null,
+   "rarity": null,
+   "type": null,
+   "category": "pokemon",
+   "section": "main",
+   "secret": false,
+   "variants": [
+    "non-foil",
+    "silver-foil",
+    "rainbow-foil",
+    "print-1-blue-logo",
+    "print-2-black-logo",
+    "print-3-green-logo",
+    "print-4-red-logo",
+    "uk-print-blue-logo-round-seal"
+   ],
+   "notes": null,
+   "image": null,
+   "sources": [
+    "nslists",
+    "bulbapedia-xcheck",
+    "tcdb"
+   ]
+  },
+  {
+   "id": "topps-tv-series-1-2",
+   "number": "2",
+   "printedNumber": "2",
+   "name": "Ivysaur",
+   "printedName": null,
+   "rarity": null,
+   "type": null,
+   "category": "pokemon",
+   "section": "main",
+   "secret": false,
+   "variants": [
+    "non-foil",
+    "silver-foil",
+    "rainbow-foil",
+    "print-1-blue-logo",
+    "print-2-black-logo",
+    "print-3-green-logo",
+    "print-4-red-logo",
+    "uk-print-blue-logo-round-seal"
+   ],
+   "notes": null,
+   "image": null,
+   "sources": [
+    "nslists",
+    "bulbapedia-xcheck",
+    "tcdb"
+   ]
+  },
+  {
+   "id": "topps-tv-series-1-3",
+   "number": "3",
+   "printedNumber": "3",
+   "name": "Venusaur",
+   "printedName": null,
+   "rarity": null,
+   "type": null,
+   "category": "pokemon",
+   "section": "main",
+   "secret": false,
+   "variants": [
+    "non-foil",
+    "silver-foil",
+    "rainbow-foil",
+    "print-1-blue-logo",
+    "print-2-black-logo",
+    "print-3-green-logo",
+    "print-4-red-logo",
+    "uk-print-blue-logo-round-seal"
+   ],
+   "notes": null,
+   "image": null,
+   "sources": [
+    "nslists",
+    "bulbapedia-xcheck",
+    "tcdb"
+   ]
+  },
+  {
+   "id": "topps-tv-series-1-4",
+   "number": "4",
+   "printedNumber": "4",
+   "name": "Charmander",
+   "printedName": null,
+   "rarity": null,
+   "type": null,
+   "category": "pokemon",
+   "section": "main",
+   "secret": false,
+   "variants": [
+    "non-foil",
+    "silver-foil",
+    "rainbow-foil",
+    "print-1-blue-logo",
+    "print-2-black-logo",
+    "print-3-green-logo",
+    "print-4-red-logo",
+    "uk-print-blue-logo-round-seal"
+   ],
+   "notes": null,
+   "image": null,
+   "sources": [
+    "nslists",
+    "bulbapedia-xcheck",
+    "tcdb"
+   ]
+  },
+  {
+   "id": "topps-tv-series-1-5",
+   "number": "5",
+   "printedNumber": "5",
+   "name": "Charmeleon",
+   "printedName": null,
+   "rarity": null,
+   "type": null,
+   "category": "pokemon",
+   "section": "main",
+   "secret": false,
+   "variants": [
+    "non-foil",
+    "silver-foil",
+    "rainbow-foil",
+    "print-1-blue-logo",
+    "print-2-black-logo",
+    "print-3-green-logo",
+    "print-4-red-logo",
+    "uk-print-blue-logo-round-seal"
+   ],
+   "notes": "Checklist reference spells this \"Chameleon\", an apparent typo for Charmeleon; confirm against a card.",
+   "image": null,
+   "sources": [
+    "nslists",
+    "bulbapedia-xcheck",
+    "tcdb"
+   ]
+  },
+  {
+   "id": "topps-tv-series-1-6",
+   "number": "6",
+   "printedNumber": "6",
+   "name": "Charizard",
+   "printedName": null,
+   "rarity": null,
+   "type": null,
+   "category": "pokemon",
+   "section": "main",
+   "secret": false,
+   "variants": [
+    "non-foil",
+    "silver-foil",
+    "rainbow-foil",
+    "print-1-blue-logo",
+    "print-2-black-logo",
+    "print-3-green-logo",
+    "print-4-red-logo",
+    "uk-print-blue-logo-round-seal"
+   ],
+   "notes": null,
+   "image": null,
+   "sources": [
+    "nslists",
+    "bulbapedia-xcheck",
+    "tcdb"
+   ]
+  },
+  {
+   "id": "topps-tv-series-1-7",
+   "number": "7",
+   "printedNumber": "7",
+   "name": "Squirtle",
+   "printedName": null,
+   "rarity": null,
+   "type": null,
+   "category": "pokemon",
+   "section": "main",
+   "secret": false,
+   "variants": [
+    "non-foil",
+    "silver-foil",
+    "rainbow-foil",
+    "print-1-blue-logo",
+    "print-2-black-logo",
+    "print-3-green-logo",
+    "print-4-red-logo",
+    "uk-print-blue-logo-round-seal"
+   ],
+   "notes": null,
+   "image": null,
+   "sources": [
+    "nslists",
+    "bulbapedia-xcheck",
+    "tcdb"
+   ]
+  },
+  {
+   "id": "topps-tv-series-1-8",
+   "number": "8",
+   "printedNumber": "8",
+   "name": "Wartortle",
+   "printedName": null,
+   "rarity": null,
+   "type": null,
+   "category": "pokemon",
+   "section": "main",
+   "secret": false,
+   "variants": [
+    "non-foil",
+    "silver-foil",
+    "rainbow-foil",
+    "print-1-blue-logo",
+    "print-2-black-logo",
+    "print-3-green-logo",
+    "print-4-red-logo",
+    "uk-print-blue-logo-round-seal"
+   ],
+   "notes": null,
+   "image": null,
+   "sources": [
+    "nslists",
+    "bulbapedia-xcheck",
+    "tcdb"
+   ]
+  },
+  {
+   "id": "topps-tv-series-1-9",
+   "number": "9",
+   "printedNumber": "9",
+   "name": "Blastoise",
+   "printedName": null,
+   "rarity": null,
+   "type": null,
+   "category": "pokemon",
+   "section": "main",
+   "secret": false,
+   "variants": [
+    "non-foil",
+    "silver-foil",
+    "rainbow-foil",
+    "print-1-blue-logo",
+    "print-2-black-logo",
+    "print-3-green-logo",
+    "print-4-red-logo",
+    "uk-print-blue-logo-round-seal"
+   ],
+   "notes": null,
+   "image": null,
+   "sources": [
+    "nslists",
+    "bulbapedia-xcheck",
+    "tcdb"
+   ]
+  },
+  {
+   "id": "topps-tv-series-1-10",
+   "number": "10",
+   "printedNumber": "10",
+   "name": "Caterpie",
+   "printedName": null,
+   "rarity": null,
+   "type": null,
+   "category": "pokemon",
+   "section": "main",
+   "secret": false,
+   "variants": [
+    "non-foil",
+    "silver-foil",
+    "rainbow-foil",
+    "print-1-blue-logo",
+    "print-2-black-logo",
+    "print-3-green-logo",
+    "print-4-red-logo",
+    "uk-print-blue-logo-round-seal"
+   ],
+   "notes": null,
+   "image": null,
+   "sources": [
+    "nslists",
+    "bulbapedia-xcheck",
+    "tcdb"
+   ]
+  },
+  {
+   "id": "topps-tv-series-1-11",
+   "number": "11",
+   "printedNumber": "11",
+   "name": "Metapod",
+   "printedName": null,
+   "rarity": null,
+   "type": null,
+   "category": "pokemon",
+   "section": "main",
+   "secret": false,
+   "variants": [
+    "non-foil",
+    "silver-foil",
+    "rainbow-foil",
+    "print-1-blue-logo",
+    "print-2-black-logo",
+    "print-3-green-logo",
+    "print-4-red-logo",
+    "uk-print-blue-logo-round-seal"
+   ],
+   "notes": null,
+   "image": null,
+   "sources": [
+    "nslists",
+    "bulbapedia-xcheck",
+    "tcdb"
+   ]
+  },
+  {
+   "id": "topps-tv-series-1-12",
+   "number": "12",
+   "printedNumber": "12",
+   "name": "Butterfree",
+   "printedName": null,
+   "rarity": null,
+   "type": null,
+   "category": "pokemon",
+   "section": "main",
+   "secret": false,
+   "variants": [
+    "non-foil",
+    "silver-foil",
+    "rainbow-foil",
+    "print-1-blue-logo",
+    "print-2-black-logo",
+    "print-3-green-logo",
+    "print-4-red-logo",
+    "uk-print-blue-logo-round-seal"
+   ],
+   "notes": null,
+   "image": null,
+   "sources": [
+    "nslists",
+    "bulbapedia-xcheck",
+    "tcdb"
+   ]
+  },
+  {
+   "id": "topps-tv-series-1-13",
+   "number": "13",
+   "printedNumber": "13",
+   "name": "Weedle",
+   "printedName": null,
+   "rarity": null,
+   "type": null,
+   "category": "pokemon",
+   "section": "main",
+   "secret": false,
+   "variants": [
+    "non-foil",
+    "silver-foil",
+    "rainbow-foil",
+    "print-1-blue-logo",
+    "print-2-black-logo",
+    "print-3-green-logo",
+    "print-4-red-logo",
+    "uk-print-blue-logo-round-seal"
+   ],
+   "notes": null,
+   "image": null,
+   "sources": [
+    "nslists",
+    "bulbapedia-xcheck",
+    "tcdb"
+   ]
+  },
+  {
+   "id": "topps-tv-series-1-14",
+   "number": "14",
+   "printedNumber": "14",
+   "name": "Kakuna",
+   "printedName": null,
+   "rarity": null,
+   "type": null,
+   "category": "pokemon",
+   "section": "main",
+   "secret": false,
+   "variants": [
+    "non-foil",
+    "silver-foil",
+    "rainbow-foil",
+    "print-1-blue-logo",
+    "print-2-black-logo",
+    "print-3-green-logo",
+    "print-4-red-logo",
+    "uk-print-blue-logo-round-seal"
+   ],
+   "notes": null,
+   "image": null,
+   "sources": [
+    "nslists",
+    "bulbapedia-xcheck",
+    "tcdb"
+   ]
+  },
+  {
+   "id": "topps-tv-series-1-15",
+   "number": "15",
+   "printedNumber": "15",
+   "name": "Beedrill",
+   "printedName": null,
+   "rarity": null,
+   "type": null,
+   "category": "pokemon",
+   "section": "main",
+   "secret": false,
+   "variants": [
+    "non-foil",
+    "silver-foil",
+    "rainbow-foil",
+    "print-1-blue-logo",
+    "print-2-black-logo",
+    "print-3-green-logo",
+    "print-4-red-logo",
+    "uk-print-blue-logo-round-seal"
+   ],
+   "notes": null,
+   "image": null,
+   "sources": [
+    "nslists",
+    "bulbapedia-xcheck",
+    "tcdb"
+   ]
+  },
+  {
+   "id": "topps-tv-series-1-16",
+   "number": "16",
+   "printedNumber": "16",
+   "name": "Pidgey",
+   "printedName": null,
+   "rarity": null,
+   "type": null,
+   "category": "pokemon",
+   "section": "main",
+   "secret": false,
+   "variants": [
+    "non-foil",
+    "silver-foil",
+    "rainbow-foil",
+    "print-1-blue-logo",
+    "print-2-black-logo",
+    "print-3-green-logo",
+    "print-4-red-logo",
+    "uk-print-blue-logo-round-seal"
+   ],
+   "notes": null,
+   "image": null,
+   "sources": [
+    "nslists",
+    "bulbapedia-xcheck",
+    "tcdb"
+   ]
+  },
+  {
+   "id": "topps-tv-series-1-17",
+   "number": "17",
+   "printedNumber": "17",
+   "name": "Pidgeotto",
+   "printedName": null,
+   "rarity": null,
+   "type": null,
+   "category": "pokemon",
+   "section": "main",
+   "secret": false,
+   "variants": [
+    "non-foil",
+    "silver-foil",
+    "rainbow-foil",
+    "print-1-blue-logo",
+    "print-2-black-logo",
+    "print-3-green-logo",
+    "print-4-red-logo",
+    "uk-print-blue-logo-round-seal"
+   ],
+   "notes": null,
+   "image": null,
+   "sources": [
+    "nslists",
+    "bulbapedia-xcheck",
+    "tcdb"
+   ]
+  },
+  {
+   "id": "topps-tv-series-1-18",
+   "number": "18",
+   "printedNumber": "18",
+   "name": "Pidgeot",
+   "printedName": null,
+   "rarity": null,
+   "type": null,
+   "category": "pokemon",
+   "section": "main",
+   "secret": false,
+   "variants": [
+    "non-foil",
+    "silver-foil",
+    "rainbow-foil",
+    "print-1-blue-logo",
+    "print-2-black-logo",
+    "print-3-green-logo",
+    "print-4-red-logo",
+    "uk-print-blue-logo-round-seal"
+   ],
+   "notes": null,
+   "image": null,
+   "sources": [
+    "nslists",
+    "bulbapedia-xcheck",
+    "tcdb"
+   ]
+  },
+  {
+   "id": "topps-tv-series-1-19",
+   "number": "19",
+   "printedNumber": "19",
+   "name": "Rattata",
+   "printedName": null,
+   "rarity": null,
+   "type": null,
+   "category": "pokemon",
+   "section": "main",
+   "secret": false,
+   "variants": [
+    "non-foil",
+    "silver-foil",
+    "rainbow-foil",
+    "print-1-blue-logo",
+    "print-2-black-logo",
+    "print-3-green-logo",
+    "print-4-red-logo",
+    "uk-print-blue-logo-round-seal"
+   ],
+   "notes": null,
+   "image": null,
+   "sources": [
+    "nslists",
+    "bulbapedia-xcheck",
+    "tcdb"
+   ]
+  },
+  {
+   "id": "topps-tv-series-1-20",
+   "number": "20",
+   "printedNumber": "20",
+   "name": "Raticate",
+   "printedName": null,
+   "rarity": null,
+   "type": null,
+   "category": "pokemon",
+   "section": "main",
+   "secret": false,
+   "variants": [
+    "non-foil",
+    "silver-foil",
+    "rainbow-foil",
+    "print-1-blue-logo",
+    "print-2-black-logo",
+    "print-3-green-logo",
+    "print-4-red-logo",
+    "uk-print-blue-logo-round-seal"
+   ],
+   "notes": null,
+   "image": null,
+   "sources": [
+    "nslists",
+    "bulbapedia-xcheck",
+    "tcdb"
+   ]
+  },
+  {
+   "id": "topps-tv-series-1-21",
+   "number": "21",
+   "printedNumber": "21",
+   "name": "Spearow",
+   "printedName": null,
+   "rarity": null,
+   "type": null,
+   "category": "pokemon",
+   "section": "main",
+   "secret": false,
+   "variants": [
+    "non-foil",
+    "silver-foil",
+    "rainbow-foil",
+    "print-1-blue-logo",
+    "print-2-black-logo",
+    "print-3-green-logo",
+    "print-4-red-logo",
+    "uk-print-blue-logo-round-seal"
+   ],
+   "notes": null,
+   "image": null,
+   "sources": [
+    "nslists",
+    "bulbapedia-xcheck",
+    "tcdb"
+   ]
+  },
+  {
+   "id": "topps-tv-series-1-22",
+   "number": "22",
+   "printedNumber": "22",
+   "name": "Fearow",
+   "printedName": null,
+   "rarity": null,
+   "type": null,
+   "category": "pokemon",
+   "section": "main",
+   "secret": false,
+   "variants": [
+    "non-foil",
+    "silver-foil",
+    "rainbow-foil",
+    "print-1-blue-logo",
+    "print-2-black-logo",
+    "print-3-green-logo",
+    "print-4-red-logo",
+    "uk-print-blue-logo-round-seal"
+   ],
+   "notes": null,
+   "image": null,
+   "sources": [
+    "nslists",
+    "bulbapedia-xcheck",
+    "tcdb"
+   ]
+  },
+  {
+   "id": "topps-tv-series-1-23",
+   "number": "23",
+   "printedNumber": "23",
+   "name": "Ekans",
+   "printedName": null,
+   "rarity": null,
+   "type": null,
+   "category": "pokemon",
+   "section": "main",
+   "secret": false,
+   "variants": [
+    "non-foil",
+    "silver-foil",
+    "rainbow-foil",
+    "print-1-blue-logo",
+    "print-2-black-logo",
+    "print-3-green-logo",
+    "print-4-red-logo",
+    "uk-print-blue-logo-round-seal"
+   ],
+   "notes": null,
+   "image": null,
+   "sources": [
+    "nslists",
+    "bulbapedia-xcheck",
+    "tcdb"
+   ]
+  },
+  {
+   "id": "topps-tv-series-1-24",
+   "number": "24",
+   "printedNumber": "24",
+   "name": "Arbok",
+   "printedName": null,
+   "rarity": null,
+   "type": null,
+   "category": "pokemon",
+   "section": "main",
+   "secret": false,
+   "variants": [
+    "non-foil",
+    "silver-foil",
+    "rainbow-foil",
+    "print-1-blue-logo",
+    "print-2-black-logo",
+    "print-3-green-logo",
+    "print-4-red-logo",
+    "uk-print-blue-logo-round-seal"
+   ],
+   "notes": null,
+   "image": null,
+   "sources": [
+    "nslists",
+    "bulbapedia-xcheck",
+    "tcdb"
+   ]
+  },
+  {
+   "id": "topps-tv-series-1-25",
+   "number": "25",
+   "printedNumber": "25",
+   "name": "Pikachu",
+   "printedName": null,
+   "rarity": null,
+   "type": null,
+   "category": "pokemon",
+   "section": "main",
+   "secret": false,
+   "variants": [
+    "non-foil",
+    "silver-foil",
+    "rainbow-foil",
+    "print-1-blue-logo",
+    "print-2-black-logo",
+    "print-3-green-logo",
+    "print-4-red-logo",
+    "uk-print-blue-logo-round-seal"
+   ],
+   "notes": null,
+   "image": null,
+   "sources": [
+    "nslists",
+    "bulbapedia-xcheck",
+    "tcdb"
+   ]
+  },
+  {
+   "id": "topps-tv-series-1-26",
+   "number": "26",
+   "printedNumber": "26",
+   "name": "Raichu",
+   "printedName": null,
+   "rarity": null,
+   "type": null,
+   "category": "pokemon",
+   "section": "main",
+   "secret": false,
+   "variants": [
+    "non-foil",
+    "silver-foil",
+    "rainbow-foil",
+    "print-1-blue-logo",
+    "print-2-black-logo",
+    "print-3-green-logo",
+    "print-4-red-logo",
+    "uk-print-blue-logo-round-seal"
+   ],
+   "notes": null,
+   "image": null,
+   "sources": [
+    "nslists",
+    "bulbapedia-xcheck",
+    "tcdb"
+   ]
+  },
+  {
+   "id": "topps-tv-series-1-27",
+   "number": "27",
+   "printedNumber": "27",
+   "name": "Sandshrew",
+   "printedName": null,
+   "rarity": null,
+   "type": null,
+   "category": "pokemon",
+   "section": "main",
+   "secret": false,
+   "variants": [
+    "non-foil",
+    "silver-foil",
+    "rainbow-foil",
+    "print-1-blue-logo",
+    "print-2-black-logo",
+    "print-3-green-logo",
+    "print-4-red-logo",
+    "uk-print-blue-logo-round-seal"
+   ],
+   "notes": null,
+   "image": null,
+   "sources": [
+    "nslists",
+    "bulbapedia-xcheck",
+    "tcdb"
+   ]
+  },
+  {
+   "id": "topps-tv-series-1-28",
+   "number": "28",
+   "printedNumber": "28",
+   "name": "Sandslash",
+   "printedName": null,
+   "rarity": null,
+   "type": null,
+   "category": "pokemon",
+   "section": "main",
+   "secret": false,
+   "variants": [
+    "non-foil",
+    "silver-foil",
+    "rainbow-foil",
+    "print-1-blue-logo",
+    "print-2-black-logo",
+    "print-3-green-logo",
+    "print-4-red-logo",
+    "uk-print-blue-logo-round-seal"
+   ],
+   "notes": null,
+   "image": null,
+   "sources": [
+    "nslists",
+    "bulbapedia-xcheck",
+    "tcdb"
+   ]
+  },
+  {
+   "id": "topps-tv-series-1-29",
+   "number": "29",
+   "printedNumber": "29",
+   "name": "Nidoran ♀",
+   "printedName": null,
+   "rarity": null,
+   "type": null,
+   "category": "pokemon",
+   "section": "main",
+   "secret": false,
+   "variants": [
+    "non-foil",
+    "silver-foil",
+    "rainbow-foil",
+    "print-1-blue-logo",
+    "print-2-black-logo",
+    "print-3-green-logo",
+    "print-4-red-logo",
+    "uk-print-blue-logo-round-seal"
+   ],
+   "notes": "Checklist reference spells this \"Nidoran (female)\", an apparent typo for Nidoran ♀; confirm against a card.",
+   "image": null,
+   "sources": [
+    "nslists",
+    "bulbapedia-xcheck",
+    "tcdb"
+   ]
+  },
+  {
+   "id": "topps-tv-series-1-30",
+   "number": "30",
+   "printedNumber": "30",
+   "name": "Nidorina",
+   "printedName": null,
+   "rarity": null,
+   "type": null,
+   "category": "pokemon",
+   "section": "main",
+   "secret": false,
+   "variants": [
+    "non-foil",
+    "silver-foil",
+    "rainbow-foil",
+    "print-1-blue-logo",
+    "print-2-black-logo",
+    "print-3-green-logo",
+    "print-4-red-logo",
+    "uk-print-blue-logo-round-seal"
+   ],
+   "notes": null,
+   "image": null,
+   "sources": [
+    "nslists",
+    "bulbapedia-xcheck",
+    "tcdb"
+   ]
+  },
+  {
+   "id": "topps-tv-series-1-31",
+   "number": "31",
+   "printedNumber": "31",
+   "name": "Nidoqueen",
+   "printedName": null,
+   "rarity": null,
+   "type": null,
+   "category": "pokemon",
+   "section": "main",
+   "secret": false,
+   "variants": [
+    "non-foil",
+    "silver-foil",
+    "rainbow-foil",
+    "print-1-blue-logo",
+    "print-2-black-logo",
+    "print-3-green-logo",
+    "print-4-red-logo",
+    "uk-print-blue-logo-round-seal"
+   ],
+   "notes": null,
+   "image": null,
+   "sources": [
+    "nslists",
+    "bulbapedia-xcheck",
+    "tcdb"
+   ]
+  },
+  {
+   "id": "topps-tv-series-1-32",
+   "number": "32",
+   "printedNumber": "32",
+   "name": "Nidoran ♂",
+   "printedName": null,
+   "rarity": null,
+   "type": null,
+   "category": "pokemon",
+   "section": "main",
+   "secret": false,
+   "variants": [
+    "non-foil",
+    "silver-foil",
+    "rainbow-foil",
+    "print-1-blue-logo",
+    "print-2-black-logo",
+    "print-3-green-logo",
+    "print-4-red-logo",
+    "uk-print-blue-logo-round-seal"
+   ],
+   "notes": "Checklist reference spells this \"Nidoran (male)\", an apparent typo for Nidoran ♂; confirm against a card.",
+   "image": null,
+   "sources": [
+    "nslists",
+    "bulbapedia-xcheck",
+    "tcdb"
+   ]
+  },
+  {
+   "id": "topps-tv-series-1-33",
+   "number": "33",
+   "printedNumber": "33",
+   "name": "Nidorino",
+   "printedName": null,
+   "rarity": null,
+   "type": null,
+   "category": "pokemon",
+   "section": "main",
+   "secret": false,
+   "variants": [
+    "non-foil",
+    "silver-foil",
+    "rainbow-foil",
+    "print-1-blue-logo",
+    "print-2-black-logo",
+    "print-3-green-logo",
+    "print-4-red-logo",
+    "uk-print-blue-logo-round-seal"
+   ],
+   "notes": null,
+   "image": null,
+   "sources": [
+    "nslists",
+    "bulbapedia-xcheck",
+    "tcdb"
+   ]
+  },
+  {
+   "id": "topps-tv-series-1-34",
+   "number": "34",
+   "printedNumber": "34",
+   "name": "Nidoking",
+   "printedName": null,
+   "rarity": null,
+   "type": null,
+   "category": "pokemon",
+   "section": "main",
+   "secret": false,
+   "variants": [
+    "non-foil",
+    "silver-foil",
+    "rainbow-foil",
+    "print-1-blue-logo",
+    "print-2-black-logo",
+    "print-3-green-logo",
+    "print-4-red-logo",
+    "uk-print-blue-logo-round-seal"
+   ],
+   "notes": null,
+   "image": null,
+   "sources": [
+    "nslists",
+    "bulbapedia-xcheck",
+    "tcdb"
+   ]
+  },
+  {
+   "id": "topps-tv-series-1-35",
+   "number": "35",
+   "printedNumber": "35",
+   "name": "Clefairy",
+   "printedName": null,
+   "rarity": null,
+   "type": null,
+   "category": "pokemon",
+   "section": "main",
+   "secret": false,
+   "variants": [
+    "non-foil",
+    "silver-foil",
+    "rainbow-foil",
+    "print-1-blue-logo",
+    "print-2-black-logo",
+    "print-3-green-logo",
+    "print-4-red-logo",
+    "uk-print-blue-logo-round-seal"
+   ],
+   "notes": null,
+   "image": null,
+   "sources": [
+    "nslists",
+    "bulbapedia-xcheck",
+    "tcdb"
+   ]
+  },
+  {
+   "id": "topps-tv-series-1-36",
+   "number": "36",
+   "printedNumber": "36",
+   "name": "Clefable",
+   "printedName": null,
+   "rarity": null,
+   "type": null,
+   "category": "pokemon",
+   "section": "main",
+   "secret": false,
+   "variants": [
+    "non-foil",
+    "silver-foil",
+    "rainbow-foil",
+    "print-1-blue-logo",
+    "print-2-black-logo",
+    "print-3-green-logo",
+    "print-4-red-logo",
+    "uk-print-blue-logo-round-seal"
+   ],
+   "notes": null,
+   "image": null,
+   "sources": [
+    "nslists",
+    "bulbapedia-xcheck",
+    "tcdb"
+   ]
+  },
+  {
+   "id": "topps-tv-series-1-37",
+   "number": "37",
+   "printedNumber": "37",
+   "name": "Vulpix",
+   "printedName": null,
+   "rarity": null,
+   "type": null,
+   "category": "pokemon",
+   "section": "main",
+   "secret": false,
+   "variants": [
+    "non-foil",
+    "silver-foil",
+    "rainbow-foil",
+    "print-1-blue-logo",
+    "print-2-black-logo",
+    "print-3-green-logo",
+    "print-4-red-logo",
+    "uk-print-blue-logo-round-seal"
+   ],
+   "notes": null,
+   "image": null,
+   "sources": [
+    "nslists",
+    "bulbapedia-xcheck",
+    "tcdb"
+   ]
+  },
+  {
+   "id": "topps-tv-series-1-38",
+   "number": "38",
+   "printedNumber": "38",
+   "name": "Ninetales",
+   "printedName": "Ninetails",
+   "rarity": null,
+   "type": null,
+   "category": "pokemon",
+   "section": "main",
+   "secret": false,
+   "variants": [
+    "non-foil",
+    "silver-foil",
+    "rainbow-foil",
+    "print-1-blue-logo",
+    "print-2-black-logo",
+    "print-3-green-logo",
+    "print-4-red-logo",
+    "uk-print-blue-logo-round-seal"
+   ],
+   "notes": "Printed with the misspelling \"Ninetails\" (nslists; TCDB flags the same error).",
+   "image": null,
+   "sources": [
+    "nslists",
+    "bulbapedia-xcheck",
+    "tcdb"
+   ]
+  },
+  {
+   "id": "topps-tv-series-1-39",
+   "number": "39",
+   "printedNumber": "39",
+   "name": "Jigglypuff",
+   "printedName": null,
+   "rarity": null,
+   "type": null,
+   "category": "pokemon",
+   "section": "main",
+   "secret": false,
+   "variants": [
+    "non-foil",
+    "silver-foil",
+    "rainbow-foil",
+    "print-1-blue-logo",
+    "print-2-black-logo",
+    "print-3-green-logo",
+    "print-4-red-logo",
+    "uk-print-blue-logo-round-seal"
+   ],
+   "notes": null,
+   "image": null,
+   "sources": [
+    "nslists",
+    "bulbapedia-xcheck",
+    "tcdb"
+   ]
+  },
+  {
+   "id": "topps-tv-series-1-40",
+   "number": "40",
+   "printedNumber": "40",
+   "name": "Wigglytuff",
+   "printedName": null,
+   "rarity": null,
+   "type": null,
+   "category": "pokemon",
+   "section": "main",
+   "secret": false,
+   "variants": [
+    "non-foil",
+    "silver-foil",
+    "rainbow-foil",
+    "print-1-blue-logo",
+    "print-2-black-logo",
+    "print-3-green-logo",
+    "print-4-red-logo",
+    "uk-print-blue-logo-round-seal"
+   ],
+   "notes": null,
+   "image": null,
+   "sources": [
+    "nslists",
+    "bulbapedia-xcheck",
+    "tcdb"
+   ]
+  },
+  {
+   "id": "topps-tv-series-1-41",
+   "number": "41",
+   "printedNumber": "41",
+   "name": "Zubat",
+   "printedName": null,
+   "rarity": null,
+   "type": null,
+   "category": "pokemon",
+   "section": "main",
+   "secret": false,
+   "variants": [
+    "non-foil",
+    "silver-foil",
+    "rainbow-foil",
+    "print-1-blue-logo",
+    "print-2-black-logo",
+    "print-3-green-logo",
+    "print-4-red-logo",
+    "uk-print-blue-logo-round-seal"
+   ],
+   "notes": null,
+   "image": null,
+   "sources": [
+    "nslists",
+    "bulbapedia-xcheck",
+    "tcdb"
+   ]
+  },
+  {
+   "id": "topps-tv-series-1-42",
+   "number": "42",
+   "printedNumber": "42",
+   "name": "Golbat",
+   "printedName": null,
+   "rarity": null,
+   "type": null,
+   "category": "pokemon",
+   "section": "main",
+   "secret": false,
+   "variants": [
+    "non-foil",
+    "silver-foil",
+    "rainbow-foil",
+    "print-1-blue-logo",
+    "print-2-black-logo",
+    "print-3-green-logo",
+    "print-4-red-logo",
+    "uk-print-blue-logo-round-seal"
+   ],
+   "notes": null,
+   "image": null,
+   "sources": [
+    "nslists",
+    "bulbapedia-xcheck",
+    "tcdb"
+   ]
+  },
+  {
+   "id": "topps-tv-series-1-43",
+   "number": "43",
+   "printedNumber": "43",
+   "name": "Oddish",
+   "printedName": null,
+   "rarity": null,
+   "type": null,
+   "category": "pokemon",
+   "section": "main",
+   "secret": false,
+   "variants": [
+    "non-foil",
+    "silver-foil",
+    "rainbow-foil",
+    "print-1-blue-logo",
+    "print-2-black-logo",
+    "print-3-green-logo",
+    "print-4-red-logo",
+    "uk-print-blue-logo-round-seal"
+   ],
+   "notes": null,
+   "image": null,
+   "sources": [
+    "nslists",
+    "bulbapedia-xcheck",
+    "tcdb"
+   ]
+  },
+  {
+   "id": "topps-tv-series-1-44",
+   "number": "44",
+   "printedNumber": "44",
+   "name": "Gloom",
+   "printedName": null,
+   "rarity": null,
+   "type": null,
+   "category": "pokemon",
+   "section": "main",
+   "secret": false,
+   "variants": [
+    "non-foil",
+    "silver-foil",
+    "rainbow-foil",
+    "print-1-blue-logo",
+    "print-2-black-logo",
+    "print-3-green-logo",
+    "print-4-red-logo",
+    "uk-print-blue-logo-round-seal"
+   ],
+   "notes": null,
+   "image": null,
+   "sources": [
+    "nslists",
+    "bulbapedia-xcheck",
+    "tcdb"
+   ]
+  },
+  {
+   "id": "topps-tv-series-1-45",
+   "number": "45",
+   "printedNumber": "45",
+   "name": "Vileplume",
+   "printedName": null,
+   "rarity": null,
+   "type": null,
+   "category": "pokemon",
+   "section": "main",
+   "secret": false,
+   "variants": [
+    "non-foil",
+    "silver-foil",
+    "rainbow-foil",
+    "print-1-blue-logo",
+    "print-2-black-logo",
+    "print-3-green-logo",
+    "print-4-red-logo",
+    "uk-print-blue-logo-round-seal"
+   ],
+   "notes": null,
+   "image": null,
+   "sources": [
+    "nslists",
+    "bulbapedia-xcheck",
+    "tcdb"
+   ]
+  },
+  {
+   "id": "topps-tv-series-1-46",
+   "number": "46",
+   "printedNumber": "46",
+   "name": "Paras",
+   "printedName": null,
+   "rarity": null,
+   "type": null,
+   "category": "pokemon",
+   "section": "main",
+   "secret": false,
+   "variants": [
+    "non-foil",
+    "silver-foil",
+    "rainbow-foil",
+    "print-1-blue-logo",
+    "print-2-black-logo",
+    "print-3-green-logo",
+    "print-4-red-logo",
+    "uk-print-blue-logo-round-seal"
+   ],
+   "notes": null,
+   "image": null,
+   "sources": [
+    "nslists",
+    "bulbapedia-xcheck",
+    "tcdb"
+   ]
+  },
+  {
+   "id": "topps-tv-series-1-47",
+   "number": "47",
+   "printedNumber": "47",
+   "name": "Parasect",
+   "printedName": null,
+   "rarity": null,
+   "type": null,
+   "category": "pokemon",
+   "section": "main",
+   "secret": false,
+   "variants": [
+    "non-foil",
+    "silver-foil",
+    "rainbow-foil",
+    "print-1-blue-logo",
+    "print-2-black-logo",
+    "print-3-green-logo",
+    "print-4-red-logo",
+    "uk-print-blue-logo-round-seal"
+   ],
+   "notes": null,
+   "image": null,
+   "sources": [
+    "nslists",
+    "bulbapedia-xcheck",
+    "tcdb"
+   ]
+  },
+  {
+   "id": "topps-tv-series-1-48",
+   "number": "48",
+   "printedNumber": "48",
+   "name": "Venonat",
+   "printedName": null,
+   "rarity": null,
+   "type": null,
+   "category": "pokemon",
+   "section": "main",
+   "secret": false,
+   "variants": [
+    "non-foil",
+    "silver-foil",
+    "rainbow-foil",
+    "print-1-blue-logo",
+    "print-2-black-logo",
+    "print-3-green-logo",
+    "print-4-red-logo",
+    "uk-print-blue-logo-round-seal"
+   ],
+   "notes": null,
+   "image": null,
+   "sources": [
+    "nslists",
+    "bulbapedia-xcheck",
+    "tcdb"
+   ]
+  },
+  {
+   "id": "topps-tv-series-1-49",
+   "number": "49",
+   "printedNumber": "49",
+   "name": "Venomoth",
+   "printedName": null,
+   "rarity": null,
+   "type": null,
+   "category": "pokemon",
+   "section": "main",
+   "secret": false,
+   "variants": [
+    "non-foil",
+    "silver-foil",
+    "rainbow-foil",
+    "print-1-blue-logo",
+    "print-2-black-logo",
+    "print-3-green-logo",
+    "print-4-red-logo",
+    "uk-print-blue-logo-round-seal"
+   ],
+   "notes": null,
+   "image": null,
+   "sources": [
+    "nslists",
+    "bulbapedia-xcheck",
+    "tcdb"
+   ]
+  },
+  {
+   "id": "topps-tv-series-1-50",
+   "number": "50",
+   "printedNumber": "50",
+   "name": "Diglett",
+   "printedName": null,
+   "rarity": null,
+   "type": null,
+   "category": "pokemon",
+   "section": "main",
+   "secret": false,
+   "variants": [
+    "non-foil",
+    "silver-foil",
+    "rainbow-foil",
+    "print-1-blue-logo",
+    "print-2-black-logo",
+    "print-3-green-logo",
+    "print-4-red-logo",
+    "uk-print-blue-logo-round-seal"
+   ],
+   "notes": null,
+   "image": null,
+   "sources": [
+    "nslists",
+    "bulbapedia-xcheck",
+    "tcdb"
+   ]
+  },
+  {
+   "id": "topps-tv-series-1-51",
+   "number": "51",
+   "printedNumber": "51",
+   "name": "Dugtrio",
+   "printedName": null,
+   "rarity": null,
+   "type": null,
+   "category": "pokemon",
+   "section": "main",
+   "secret": false,
+   "variants": [
+    "non-foil",
+    "silver-foil",
+    "rainbow-foil",
+    "print-1-blue-logo",
+    "print-2-black-logo",
+    "print-3-green-logo",
+    "print-4-red-logo",
+    "uk-print-blue-logo-round-seal"
+   ],
+   "notes": null,
+   "image": null,
+   "sources": [
+    "nslists",
+    "bulbapedia-xcheck",
+    "tcdb"
+   ]
+  },
+  {
+   "id": "topps-tv-series-1-52",
+   "number": "52",
+   "printedNumber": "52",
+   "name": "Meowth",
+   "printedName": null,
+   "rarity": null,
+   "type": null,
+   "category": "pokemon",
+   "section": "main",
+   "secret": false,
+   "variants": [
+    "non-foil",
+    "silver-foil",
+    "rainbow-foil",
+    "print-1-blue-logo",
+    "print-2-black-logo",
+    "print-3-green-logo",
+    "print-4-red-logo",
+    "uk-print-blue-logo-round-seal"
+   ],
+   "notes": null,
+   "image": null,
+   "sources": [
+    "nslists",
+    "bulbapedia-xcheck",
+    "tcdb"
+   ]
+  },
+  {
+   "id": "topps-tv-series-1-53",
+   "number": "53",
+   "printedNumber": "53",
+   "name": "Persian",
+   "printedName": null,
+   "rarity": null,
+   "type": null,
+   "category": "pokemon",
+   "section": "main",
+   "secret": false,
+   "variants": [
+    "non-foil",
+    "silver-foil",
+    "rainbow-foil",
+    "print-1-blue-logo",
+    "print-2-black-logo",
+    "print-3-green-logo",
+    "print-4-red-logo",
+    "uk-print-blue-logo-round-seal"
+   ],
+   "notes": null,
+   "image": null,
+   "sources": [
+    "nslists",
+    "bulbapedia-xcheck",
+    "tcdb"
+   ]
+  },
+  {
+   "id": "topps-tv-series-1-54",
+   "number": "54",
+   "printedNumber": "54",
+   "name": "Psyduck",
+   "printedName": null,
+   "rarity": null,
+   "type": null,
+   "category": "pokemon",
+   "section": "main",
+   "secret": false,
+   "variants": [
+    "non-foil",
+    "silver-foil",
+    "rainbow-foil",
+    "print-1-blue-logo",
+    "print-2-black-logo",
+    "print-3-green-logo",
+    "print-4-red-logo",
+    "uk-print-blue-logo-round-seal"
+   ],
+   "notes": null,
+   "image": null,
+   "sources": [
+    "nslists",
+    "bulbapedia-xcheck",
+    "tcdb"
+   ]
+  },
+  {
+   "id": "topps-tv-series-1-55",
+   "number": "55",
+   "printedNumber": "55",
+   "name": "Golduck",
+   "printedName": null,
+   "rarity": null,
+   "type": null,
+   "category": "pokemon",
+   "section": "main",
+   "secret": false,
+   "variants": [
+    "non-foil",
+    "silver-foil",
+    "rainbow-foil",
+    "print-1-blue-logo",
+    "print-2-black-logo",
+    "print-3-green-logo",
+    "print-4-red-logo",
+    "uk-print-blue-logo-round-seal"
+   ],
+   "notes": null,
+   "image": null,
+   "sources": [
+    "nslists",
+    "bulbapedia-xcheck",
+    "tcdb"
+   ]
+  },
+  {
+   "id": "topps-tv-series-1-56",
+   "number": "56",
+   "printedNumber": "56",
+   "name": "Mankey",
+   "printedName": null,
+   "rarity": null,
+   "type": null,
+   "category": "pokemon",
+   "section": "main",
+   "secret": false,
+   "variants": [
+    "non-foil",
+    "silver-foil",
+    "rainbow-foil",
+    "print-1-blue-logo",
+    "print-2-black-logo",
+    "print-3-green-logo",
+    "print-4-red-logo",
+    "uk-print-blue-logo-round-seal"
+   ],
+   "notes": null,
+   "image": null,
+   "sources": [
+    "nslists",
+    "bulbapedia-xcheck",
+    "tcdb"
+   ]
+  },
+  {
+   "id": "topps-tv-series-1-57",
+   "number": "57",
+   "printedNumber": "57",
+   "name": "Primeape",
+   "printedName": null,
+   "rarity": null,
+   "type": null,
+   "category": "pokemon",
+   "section": "main",
+   "secret": false,
+   "variants": [
+    "non-foil",
+    "silver-foil",
+    "rainbow-foil",
+    "print-1-blue-logo",
+    "print-2-black-logo",
+    "print-3-green-logo",
+    "print-4-red-logo",
+    "uk-print-blue-logo-round-seal"
+   ],
+   "notes": null,
+   "image": null,
+   "sources": [
+    "nslists",
+    "bulbapedia-xcheck",
+    "tcdb"
+   ]
+  },
+  {
+   "id": "topps-tv-series-1-58",
+   "number": "58",
+   "printedNumber": "58",
+   "name": "Growlithe",
+   "printedName": null,
+   "rarity": null,
+   "type": null,
+   "category": "pokemon",
+   "section": "main",
+   "secret": false,
+   "variants": [
+    "non-foil",
+    "silver-foil",
+    "rainbow-foil",
+    "print-1-blue-logo",
+    "print-2-black-logo",
+    "print-3-green-logo",
+    "print-4-red-logo",
+    "uk-print-blue-logo-round-seal"
+   ],
+   "notes": null,
+   "image": null,
+   "sources": [
+    "nslists",
+    "bulbapedia-xcheck",
+    "tcdb"
+   ]
+  },
+  {
+   "id": "topps-tv-series-1-59",
+   "number": "59",
+   "printedNumber": "59",
+   "name": "Arcanine",
+   "printedName": null,
+   "rarity": null,
+   "type": null,
+   "category": "pokemon",
+   "section": "main",
+   "secret": false,
+   "variants": [
+    "non-foil",
+    "silver-foil",
+    "rainbow-foil",
+    "print-1-blue-logo",
+    "print-2-black-logo",
+    "print-3-green-logo",
+    "print-4-red-logo",
+    "uk-print-blue-logo-round-seal"
+   ],
+   "notes": null,
+   "image": null,
+   "sources": [
+    "nslists",
+    "bulbapedia-xcheck",
+    "tcdb"
+   ]
+  },
+  {
+   "id": "topps-tv-series-1-60",
+   "number": "60",
+   "printedNumber": "60",
+   "name": "Poliwag",
+   "printedName": null,
+   "rarity": null,
+   "type": null,
+   "category": "pokemon",
+   "section": "main",
+   "secret": false,
+   "variants": [
+    "non-foil",
+    "silver-foil",
+    "rainbow-foil",
+    "print-1-blue-logo",
+    "print-2-black-logo",
+    "print-3-green-logo",
+    "print-4-red-logo",
+    "uk-print-blue-logo-round-seal"
+   ],
+   "notes": null,
+   "image": null,
+   "sources": [
+    "nslists",
+    "bulbapedia-xcheck",
+    "tcdb"
+   ]
+  },
+  {
+   "id": "topps-tv-series-1-61",
+   "number": "61",
+   "printedNumber": "61",
+   "name": "Poliwhirl",
+   "printedName": null,
+   "rarity": null,
+   "type": null,
+   "category": "pokemon",
+   "section": "main",
+   "secret": false,
+   "variants": [
+    "non-foil",
+    "silver-foil",
+    "rainbow-foil",
+    "print-1-blue-logo",
+    "print-2-black-logo",
+    "print-3-green-logo",
+    "print-4-red-logo",
+    "uk-print-blue-logo-round-seal"
+   ],
+   "notes": null,
+   "image": null,
+   "sources": [
+    "nslists",
+    "bulbapedia-xcheck",
+    "tcdb"
+   ]
+  },
+  {
+   "id": "topps-tv-series-1-62",
+   "number": "62",
+   "printedNumber": "62",
+   "name": "Poliwrath",
+   "printedName": null,
+   "rarity": null,
+   "type": null,
+   "category": "pokemon",
+   "section": "main",
+   "secret": false,
+   "variants": [
+    "non-foil",
+    "silver-foil",
+    "rainbow-foil",
+    "print-1-blue-logo",
+    "print-2-black-logo",
+    "print-3-green-logo",
+    "print-4-red-logo",
+    "uk-print-blue-logo-round-seal"
+   ],
+   "notes": null,
+   "image": null,
+   "sources": [
+    "nslists",
+    "bulbapedia-xcheck",
+    "tcdb"
+   ]
+  },
+  {
+   "id": "topps-tv-series-1-63",
+   "number": "63",
+   "printedNumber": "63",
+   "name": "Abra",
+   "printedName": null,
+   "rarity": null,
+   "type": null,
+   "category": "pokemon",
+   "section": "main",
+   "secret": false,
+   "variants": [
+    "non-foil",
+    "silver-foil",
+    "rainbow-foil",
+    "print-1-blue-logo",
+    "print-2-black-logo",
+    "print-3-green-logo",
+    "print-4-red-logo",
+    "uk-print-blue-logo-round-seal"
+   ],
+   "notes": null,
+   "image": null,
+   "sources": [
+    "nslists",
+    "bulbapedia-xcheck",
+    "tcdb"
+   ]
+  },
+  {
+   "id": "topps-tv-series-1-64",
+   "number": "64",
+   "printedNumber": "64",
+   "name": "Kadabra",
+   "printedName": null,
+   "rarity": null,
+   "type": null,
+   "category": "pokemon",
+   "section": "main",
+   "secret": false,
+   "variants": [
+    "non-foil",
+    "silver-foil",
+    "rainbow-foil",
+    "print-1-blue-logo",
+    "print-2-black-logo",
+    "print-3-green-logo",
+    "print-4-red-logo",
+    "uk-print-blue-logo-round-seal"
+   ],
+   "notes": null,
+   "image": null,
+   "sources": [
+    "nslists",
+    "bulbapedia-xcheck",
+    "tcdb"
+   ]
+  },
+  {
+   "id": "topps-tv-series-1-65",
+   "number": "65",
+   "printedNumber": "65",
+   "name": "Alakazam",
+   "printedName": null,
+   "rarity": null,
+   "type": null,
+   "category": "pokemon",
+   "section": "main",
+   "secret": false,
+   "variants": [
+    "non-foil",
+    "silver-foil",
+    "rainbow-foil",
+    "print-1-blue-logo",
+    "print-2-black-logo",
+    "print-3-green-logo",
+    "print-4-red-logo",
+    "uk-print-blue-logo-round-seal"
+   ],
+   "notes": null,
+   "image": null,
+   "sources": [
+    "nslists",
+    "bulbapedia-xcheck",
+    "tcdb"
+   ]
+  },
+  {
+   "id": "topps-tv-series-1-66",
+   "number": "66",
+   "printedNumber": "66",
+   "name": "Machop",
+   "printedName": null,
+   "rarity": null,
+   "type": null,
+   "category": "pokemon",
+   "section": "main",
+   "secret": false,
+   "variants": [
+    "non-foil",
+    "silver-foil",
+    "rainbow-foil",
+    "print-1-blue-logo",
+    "print-2-black-logo",
+    "print-3-green-logo",
+    "print-4-red-logo",
+    "uk-print-blue-logo-round-seal"
+   ],
+   "notes": null,
+   "image": null,
+   "sources": [
+    "nslists",
+    "bulbapedia-xcheck",
+    "tcdb"
+   ]
+  },
+  {
+   "id": "topps-tv-series-1-67",
+   "number": "67",
+   "printedNumber": "67",
+   "name": "Machoke",
+   "printedName": null,
+   "rarity": null,
+   "type": null,
+   "category": "pokemon",
+   "section": "main",
+   "secret": false,
+   "variants": [
+    "non-foil",
+    "silver-foil",
+    "rainbow-foil",
+    "print-1-blue-logo",
+    "print-2-black-logo",
+    "print-3-green-logo",
+    "print-4-red-logo",
+    "uk-print-blue-logo-round-seal"
+   ],
+   "notes": null,
+   "image": null,
+   "sources": [
+    "nslists",
+    "bulbapedia-xcheck",
+    "tcdb"
+   ]
+  },
+  {
+   "id": "topps-tv-series-1-68",
+   "number": "68",
+   "printedNumber": "68",
+   "name": "Machamp",
+   "printedName": null,
+   "rarity": null,
+   "type": null,
+   "category": "pokemon",
+   "section": "main",
+   "secret": false,
+   "variants": [
+    "non-foil",
+    "silver-foil",
+    "rainbow-foil",
+    "print-1-blue-logo",
+    "print-2-black-logo",
+    "print-3-green-logo",
+    "print-4-red-logo",
+    "uk-print-blue-logo-round-seal"
+   ],
+   "notes": null,
+   "image": null,
+   "sources": [
+    "nslists",
+    "bulbapedia-xcheck",
+    "tcdb"
+   ]
+  },
+  {
+   "id": "topps-tv-series-1-69",
+   "number": "69",
+   "printedNumber": "69",
+   "name": "Bellsprout",
+   "printedName": null,
+   "rarity": null,
+   "type": null,
+   "category": "pokemon",
+   "section": "main",
+   "secret": false,
+   "variants": [
+    "non-foil",
+    "silver-foil",
+    "rainbow-foil",
+    "print-1-blue-logo",
+    "print-2-black-logo",
+    "print-3-green-logo",
+    "print-4-red-logo",
+    "uk-print-blue-logo-round-seal"
+   ],
+   "notes": null,
+   "image": null,
+   "sources": [
+    "nslists",
+    "bulbapedia-xcheck",
+    "tcdb"
+   ]
+  },
+  {
+   "id": "topps-tv-series-1-70",
+   "number": "70",
+   "printedNumber": "70",
+   "name": "Weepinbell",
+   "printedName": null,
+   "rarity": null,
+   "type": null,
+   "category": "pokemon",
+   "section": "main",
+   "secret": false,
+   "variants": [
+    "non-foil",
+    "silver-foil",
+    "rainbow-foil",
+    "print-1-blue-logo",
+    "print-2-black-logo",
+    "print-3-green-logo",
+    "print-4-red-logo",
+    "uk-print-blue-logo-round-seal"
+   ],
+   "notes": null,
+   "image": null,
+   "sources": [
+    "nslists",
+    "bulbapedia-xcheck",
+    "tcdb"
+   ]
+  },
+  {
+   "id": "topps-tv-series-1-71",
+   "number": "71",
+   "printedNumber": "71",
+   "name": "Victreebel",
+   "printedName": "Victreebell",
+   "rarity": null,
+   "type": null,
+   "category": "pokemon",
+   "section": "main",
+   "secret": false,
+   "variants": [
+    "non-foil",
+    "silver-foil",
+    "rainbow-foil",
+    "print-1-blue-logo",
+    "print-2-black-logo",
+    "print-3-green-logo",
+    "print-4-red-logo",
+    "uk-print-blue-logo-round-seal"
+   ],
+   "notes": "Printed with the misspelling \"Victreebell\" (nslists; TCDB flags the same error).",
+   "image": null,
+   "sources": [
+    "nslists",
+    "bulbapedia-xcheck",
+    "tcdb"
+   ]
+  },
+  {
+   "id": "topps-tv-series-1-72",
+   "number": "72",
+   "printedNumber": "72",
+   "name": "Tentacool",
+   "printedName": null,
+   "rarity": null,
+   "type": null,
+   "category": "pokemon",
+   "section": "main",
+   "secret": false,
+   "variants": [
+    "non-foil",
+    "silver-foil",
+    "rainbow-foil",
+    "print-1-blue-logo",
+    "print-2-black-logo",
+    "print-3-green-logo",
+    "print-4-red-logo",
+    "uk-print-blue-logo-round-seal"
+   ],
+   "notes": null,
+   "image": null,
+   "sources": [
+    "nslists",
+    "bulbapedia-xcheck",
+    "tcdb"
+   ]
+  },
+  {
+   "id": "topps-tv-series-1-73",
+   "number": "73",
+   "printedNumber": "73",
+   "name": "Tentacruel",
+   "printedName": null,
+   "rarity": null,
+   "type": null,
+   "category": "pokemon",
+   "section": "main",
+   "secret": false,
+   "variants": [
+    "non-foil",
+    "silver-foil",
+    "rainbow-foil",
+    "print-1-blue-logo",
+    "print-2-black-logo",
+    "print-3-green-logo",
+    "print-4-red-logo",
+    "uk-print-blue-logo-round-seal"
+   ],
+   "notes": null,
+   "image": null,
+   "sources": [
+    "nslists",
+    "bulbapedia-xcheck",
+    "tcdb"
+   ]
+  },
+  {
+   "id": "topps-tv-series-1-74",
+   "number": "74",
+   "printedNumber": "74",
+   "name": "Geodude",
+   "printedName": null,
+   "rarity": null,
+   "type": null,
+   "category": "pokemon",
+   "section": "main",
+   "secret": false,
+   "variants": [
+    "non-foil",
+    "silver-foil",
+    "rainbow-foil",
+    "print-1-blue-logo",
+    "print-2-black-logo",
+    "print-3-green-logo",
+    "print-4-red-logo",
+    "uk-print-blue-logo-round-seal"
+   ],
+   "notes": null,
+   "image": null,
+   "sources": [
+    "nslists",
+    "bulbapedia-xcheck",
+    "tcdb"
+   ]
+  },
+  {
+   "id": "topps-tv-series-1-75",
+   "number": "75",
+   "printedNumber": "75",
+   "name": "Graveler",
+   "printedName": null,
+   "rarity": null,
+   "type": null,
+   "category": "pokemon",
+   "section": "main",
+   "secret": false,
+   "variants": [
+    "non-foil",
+    "silver-foil",
+    "rainbow-foil",
+    "print-1-blue-logo",
+    "print-2-black-logo",
+    "print-3-green-logo",
+    "print-4-red-logo",
+    "uk-print-blue-logo-round-seal"
+   ],
+   "notes": null,
+   "image": null,
+   "sources": [
+    "nslists",
+    "bulbapedia-xcheck",
+    "tcdb"
+   ]
+  },
+  {
+   "id": "topps-tv-series-1-76",
+   "number": "76",
+   "printedNumber": "76",
+   "name": "Golem",
+   "printedName": null,
+   "rarity": null,
+   "type": null,
+   "category": "pokemon",
+   "section": "main",
+   "secret": false,
+   "variants": [
+    "non-foil",
+    "silver-foil",
+    "rainbow-foil",
+    "print-1-blue-logo",
+    "print-2-black-logo",
+    "print-3-green-logo",
+    "print-4-red-logo",
+    "uk-print-blue-logo-round-seal"
+   ],
+   "notes": null,
+   "image": null,
+   "sources": [
+    "nslists",
+    "bulbapedia-xcheck",
+    "tcdb"
+   ]
+  },
+  {
+   "id": "topps-tv-series-1-tv1",
+   "number": "TV1",
+   "printedNumber": "TV1",
+   "name": "Ash Ketchum",
+   "printedName": null,
+   "rarity": null,
+   "type": null,
+   "category": "tv-character",
+   "section": "main",
+   "secret": false,
+   "variants": [
+    "non-foil",
+    "silver-foil",
+    "rainbow-foil",
+    "print-1-blue-logo",
+    "print-2-black-logo",
+    "print-3-green-logo",
+    "print-4-red-logo",
+    "uk-print-blue-logo-round-seal"
+   ],
+   "notes": null,
+   "image": null,
+   "sources": [
+    "nslists",
+    "bulbapedia-xcheck",
+    "tcdb"
+   ]
+  },
+  {
+   "id": "topps-tv-series-1-tv2",
+   "number": "TV2",
+   "printedNumber": "TV2",
+   "name": "Pikachu",
+   "printedName": null,
+   "rarity": null,
+   "type": null,
+   "category": "tv-character",
+   "section": "main",
+   "secret": false,
+   "variants": [
+    "non-foil",
+    "silver-foil",
+    "rainbow-foil",
+    "print-1-blue-logo",
+    "print-2-black-logo",
+    "print-3-green-logo",
+    "print-4-red-logo",
+    "uk-print-blue-logo-round-seal"
+   ],
+   "notes": null,
+   "image": null,
+   "sources": [
+    "nslists",
+    "bulbapedia-xcheck",
+    "tcdb"
+   ]
+  },
+  {
+   "id": "topps-tv-series-1-tv3",
+   "number": "TV3",
+   "printedNumber": "TV3",
+   "name": "Misty",
+   "printedName": null,
+   "rarity": null,
+   "type": null,
+   "category": "tv-character",
+   "section": "main",
+   "secret": false,
+   "variants": [
+    "non-foil",
+    "silver-foil",
+    "rainbow-foil",
+    "print-1-blue-logo",
+    "print-2-black-logo",
+    "print-3-green-logo",
+    "print-4-red-logo",
+    "uk-print-blue-logo-round-seal"
+   ],
+   "notes": null,
+   "image": null,
+   "sources": [
+    "nslists",
+    "bulbapedia-xcheck",
+    "tcdb"
+   ]
+  },
+  {
+   "id": "topps-tv-series-1-tv4",
+   "number": "TV4",
+   "printedNumber": "TV4",
+   "name": "Brock",
+   "printedName": null,
+   "rarity": null,
+   "type": null,
+   "category": "tv-character",
+   "section": "main",
+   "secret": false,
+   "variants": [
+    "non-foil",
+    "silver-foil",
+    "rainbow-foil",
+    "print-1-blue-logo",
+    "print-2-black-logo",
+    "print-3-green-logo",
+    "print-4-red-logo",
+    "uk-print-blue-logo-round-seal"
+   ],
+   "notes": null,
+   "image": null,
+   "sources": [
+    "nslists",
+    "bulbapedia-xcheck",
+    "tcdb"
+   ]
+  },
+  {
+   "id": "topps-tv-series-1-tv5",
+   "number": "TV5",
+   "printedNumber": "TV5",
+   "name": "Staryu",
+   "printedName": null,
+   "rarity": null,
+   "type": null,
+   "category": "tv-character",
+   "section": "main",
+   "secret": false,
+   "variants": [
+    "non-foil",
+    "silver-foil",
+    "rainbow-foil",
+    "print-1-blue-logo",
+    "print-2-black-logo",
+    "print-3-green-logo",
+    "print-4-red-logo",
+    "uk-print-blue-logo-round-seal"
+   ],
+   "notes": "Card pictures Misty with Staryu (Bulbapedia); checklists title it Staryu.",
+   "image": null,
+   "sources": [
+    "nslists",
+    "bulbapedia-xcheck",
+    "tcdb"
+   ]
+  },
+  {
+   "id": "topps-tv-series-1-tv6",
+   "number": "TV6",
+   "printedNumber": "TV6",
+   "name": "Geodude",
+   "printedName": null,
+   "rarity": null,
+   "type": null,
+   "category": "tv-character",
+   "section": "main",
+   "secret": false,
+   "variants": [
+    "non-foil",
+    "silver-foil",
+    "rainbow-foil",
+    "print-1-blue-logo",
+    "print-2-black-logo",
+    "print-3-green-logo",
+    "print-4-red-logo",
+    "uk-print-blue-logo-round-seal"
+   ],
+   "notes": "Card pictures Brock with Geodude (Bulbapedia); checklists title it Geodude.",
+   "image": null,
+   "sources": [
+    "nslists",
+    "bulbapedia-xcheck",
+    "tcdb"
+   ]
+  },
+  {
+   "id": "topps-tv-series-1-tv7",
+   "number": "TV7",
+   "printedNumber": "TV7",
+   "name": "Professor Oak",
+   "printedName": null,
+   "rarity": null,
+   "type": null,
+   "category": "tv-character",
+   "section": "main",
+   "secret": false,
+   "variants": [
+    "non-foil",
+    "silver-foil",
+    "rainbow-foil",
+    "print-1-blue-logo",
+    "print-2-black-logo",
+    "print-3-green-logo",
+    "print-4-red-logo",
+    "uk-print-blue-logo-round-seal"
+   ],
+   "notes": null,
+   "image": null,
+   "sources": [
+    "nslists",
+    "bulbapedia-xcheck",
+    "tcdb"
+   ]
+  },
+  {
+   "id": "topps-tv-series-1-tv8",
+   "number": "TV8",
+   "printedNumber": "TV8",
+   "name": "Gary Oak",
+   "printedName": null,
+   "rarity": null,
+   "type": null,
+   "category": "tv-character",
+   "section": "main",
+   "secret": false,
+   "variants": [
+    "non-foil",
+    "silver-foil",
+    "rainbow-foil",
+    "print-1-blue-logo",
+    "print-2-black-logo",
+    "print-3-green-logo",
+    "print-4-red-logo",
+    "uk-print-blue-logo-round-seal"
+   ],
+   "notes": null,
+   "image": null,
+   "sources": [
+    "nslists",
+    "bulbapedia-xcheck",
+    "tcdb"
+   ]
+  },
+  {
+   "id": "topps-tv-series-1-tv9",
+   "number": "TV9",
+   "printedNumber": "TV9",
+   "name": "Jesse",
+   "printedName": null,
+   "rarity": null,
+   "type": null,
+   "category": "tv-character",
+   "section": "main",
+   "secret": false,
+   "variants": [
+    "non-foil",
+    "silver-foil",
+    "rainbow-foil",
+    "print-1-blue-logo",
+    "print-2-black-logo",
+    "print-3-green-logo",
+    "print-4-red-logo",
+    "uk-print-blue-logo-round-seal"
+   ],
+   "notes": null,
+   "image": null,
+   "sources": [
+    "nslists",
+    "bulbapedia-xcheck",
+    "tcdb"
+   ]
+  },
+  {
+   "id": "topps-tv-series-1-tv10",
+   "number": "TV10",
+   "printedNumber": "TV10",
+   "name": "James",
+   "printedName": null,
+   "rarity": null,
+   "type": null,
+   "category": "tv-character",
+   "section": "main",
+   "secret": false,
+   "variants": [
+    "non-foil",
+    "silver-foil",
+    "rainbow-foil",
+    "print-1-blue-logo",
+    "print-2-black-logo",
+    "print-3-green-logo",
+    "print-4-red-logo",
+    "uk-print-blue-logo-round-seal"
+   ],
+   "notes": null,
+   "image": null,
+   "sources": [
+    "nslists",
+    "bulbapedia-xcheck",
+    "tcdb"
+   ]
+  },
+  {
+   "id": "topps-tv-series-1-tv11",
+   "number": "TV11",
+   "printedNumber": "TV11",
+   "name": "Meowth",
+   "printedName": null,
+   "rarity": null,
+   "type": null,
+   "category": "tv-character",
+   "section": "main",
+   "secret": false,
+   "variants": [
+    "non-foil",
+    "silver-foil",
+    "rainbow-foil",
+    "print-1-blue-logo",
+    "print-2-black-logo",
+    "print-3-green-logo",
+    "print-4-red-logo",
+    "uk-print-blue-logo-round-seal"
+   ],
+   "notes": null,
+   "image": null,
+   "sources": [
+    "nslists",
+    "bulbapedia-xcheck",
+    "tcdb"
+   ]
+  },
+  {
+   "id": "topps-tv-series-1-tv12",
+   "number": "TV12",
+   "printedNumber": "TV12",
+   "name": "Ekans / Arbok",
+   "printedName": null,
+   "rarity": null,
+   "type": null,
+   "category": "tv-character",
+   "section": "main",
+   "secret": false,
+   "variants": [
+    "non-foil",
+    "silver-foil",
+    "rainbow-foil",
+    "print-1-blue-logo",
+    "print-2-black-logo",
+    "print-3-green-logo",
+    "print-4-red-logo",
+    "uk-print-blue-logo-round-seal"
+   ],
+   "notes": null,
+   "image": null,
+   "sources": [
+    "nslists",
+    "bulbapedia-xcheck",
+    "tcdb"
+   ]
+  },
+  {
+   "id": "topps-tv-series-1-tv13",
+   "number": "TV13",
+   "printedNumber": "TV13",
+   "name": "Koffing / Weezing",
+   "printedName": null,
+   "rarity": null,
+   "type": null,
+   "category": "tv-character",
+   "section": "main",
+   "secret": false,
+   "variants": [
+    "non-foil",
+    "silver-foil",
+    "rainbow-foil",
+    "print-1-blue-logo",
+    "print-2-black-logo",
+    "print-3-green-logo",
+    "print-4-red-logo",
+    "uk-print-blue-logo-round-seal"
+   ],
+   "notes": null,
+   "image": null,
+   "sources": [
+    "nslists",
+    "bulbapedia-xcheck",
+    "tcdb"
+   ]
+  },
+  {
+   "id": "topps-tv-series-1-cl",
+   "number": "CL",
+   "printedNumber": "unnumbered",
+   "name": "Checklist",
+   "printedName": null,
+   "rarity": null,
+   "type": null,
+   "category": "checklist",
+   "section": "main",
+   "secret": false,
+   "variants": [
+    "non-foil",
+    "silver-foil",
+    "rainbow-foil"
+   ],
+   "notes": "Unnumbered checklist card; TCDB files it as NNO.",
+   "image": null,
+   "sources": [
+    "nslists",
+    "bulbapedia-xcheck"
+   ]
+  }
+ ],
+ "disagreements": [
+  {
+   "topic": "Tin-topper / jumbo promos",
+   "detail": "Bulbapedia lists five tin toppers (TT1-TT5) and six jumbo cards (P1-P6); nslists lists three MegaChrome tin-toppers (MC1-MC3). Counts disagree, so promos are excluded from the roster."
+  },
+  {
+   "topic": "UK foils",
+   "detail": "Bulbapedia: UK printings had no rainbow foil. nslists: the UK edition had no holofoils at all. Roster lists foil variants only for the US printings in practice; UK foil status unresolved."
+  },
+  {
+   "topic": "Name spellings",
+   "detail": "nslists \"Chameleon\" for #5 is an apparent typo (Charmeleon used). #38 Ninetails and #71 Victreebell are flagged as printed misspellings by nslists and TCDB; roster keeps Pokémon names in \"name\" and the printed spelling in \"printedName\"."
+  },
+  {
+   "topic": "TV5 / TV6 titles",
+   "detail": "Bulbapedia: \"Misty and Staryu\", \"Brock and Geodude\". nslists and TCDB: Staryu, Geodude. Roster uses Staryu/Geodude."
+  }
+ ],
+ "unverifiedLeads": []
+}

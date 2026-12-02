@@ -1,0 +1,1671 @@
+{
+ "schemaVersion": 1,
+ "status": "proposal-pending-web-dev",
+ "set": {
+  "id": "fossil",
+  "name": "Fossil",
+  "language": "en",
+  "publisher": "Wizards of the Coast",
+  "releaseDate": "1999-10-10",
+  "totalCards": 62,
+  "secretCards": 0,
+  "printVariants": [
+   {
+    "id": "1st-edition",
+    "name": "English 1st Edition",
+    "description": "Edition 1 stamp present; shadowed layout.",
+    "sources": [
+     "tcgdex",
+     "pokesaver"
+    ],
+    "confidence": "corroborated"
+   },
+   {
+    "id": "unlimited",
+    "name": "English Unlimited",
+    "description": "Standard Unlimited print run.",
+    "sources": [
+     "tcgdex"
+    ],
+    "confidence": "corroborated"
+   },
+   {
+    "id": "unlimited-1999-2000",
+    "name": "Unlimited, 1999-2000 copyright",
+    "description": "Non-holo Unlimited printing with a 1999-2000 copyright line; TCGdex lists it for all non-holo cards (#16-62). Bulbapedia (cross-check) ties it to Australian red-logo products.",
+    "sources": [
+     "tcgdex"
+    ],
+    "confidence": "single-source (TCGdex); Bulbapedia cross-check agrees"
+   },
+   {
+    "id": "pre-release",
+    "name": "Pokémon League pre-release promo (#1 Aerodactyl)",
+    "description": "TCGdex lists pre-release printings for #1.",
+    "sources": [
+     "tcgdex"
+    ],
+    "confidence": "single-source (TCGdex); Bulbapedia cross-check agrees (gold and brown versions)"
+   },
+   {
+    "id": "evolution-box-error",
+    "name": "Evolution box cut out of the holofoil (#15 Zapdos, error)",
+    "description": "Zapdos holo with the Evolution box missing from the foil.",
+    "sources": [
+     "tcgdex"
+    ],
+    "confidence": "single-source (TCGdex); Bulbapedia cross-check agrees"
+   },
+   {
+    "id": "copyright-1999-2000-holo",
+    "name": "Zapdos holo with 1999-2000 copyright (#15)",
+    "description": "TCGdex lists a 1999-2000-copyright holo for #15 alongside the 1999 version.",
+    "sources": [
+     "tcgdex"
+    ],
+    "confidence": "single-source (TCGdex); Bulbapedia ties it to a gift box"
+   },
+   {
+    "id": "w-promo",
+    "name": "W promo stamp (#50 Kabuto)",
+    "description": "Kabuto printing carrying a W promo stamp (TCGdex variant).",
+    "sources": [
+     "tcgdex"
+    ],
+    "confidence": "single-source (TCGdex); Bulbapedia cross-check agrees"
+   }
+  ],
+  "notes": "English Fossil, 1st Edition and Unlimited runs. Rare slots appear as a holo (#1-15) and a non-holo (#16-30) version. Japanese Mystery of the Fossils, other languages and promos out of scope."
+ },
+ "sources": [
+  {
+   "id": "wotc-archive",
+   "title": "Wizards of the Coast official Fossil checklist (Internet Archive snapshot of wizards.com, 2003)",
+   "url": "https://web.archive.org/web/20030726012247/http://www.wizards.com/default.asp?x=pokemon/fossilchecklists",
+   "kind": "official-archive",
+   "accessed": "2026-12-02",
+   "note": "Primary roster: number, name, rarity."
+  },
+  {
+   "id": "tcgdex",
+   "title": "TCGdex open card database, set base3",
+   "url": "https://api.tcgdex.net/v2/en/sets/base3",
+   "kind": "community-db",
+   "accessed": "2026-12-02",
+   "note": "Second roster source; supplies card category, Pokémon type and print-variant flags."
+  },
+  {
+   "id": "bulbapedia-xcheck",
+   "title": "Bulbapedia, Fossil (TCG)",
+   "url": "https://bulbapedia.bulbagarden.net/wiki/Fossil_(TCG)",
+   "kind": "cross-check-only",
+   "accessed": "2026-12-02",
+   "note": "CC BY-NC-SA. Cross-check only: numbers, names and rarity compared; no text or images copied."
+  },
+  {
+   "id": "pokesaver",
+   "title": "PokéSaver — First Edition, Shadowless or Unlimited? Base Set Explained",
+   "url": "https://pokesaver.com/guides/first-edition-shadowless-base-set",
+   "kind": "reference",
+   "accessed": "2026-12-02",
+   "note": ""
+  }
+ ],
+ "cards": [
+  {
+   "id": "fossil-001",
+   "number": "1",
+   "printedNumber": "1/62",
+   "name": "Aerodactyl",
+   "rarity": "Rare Holo",
+   "type": "Fighting",
+   "category": "pokemon",
+   "energyType": null,
+   "section": "main",
+   "secret": false,
+   "variants": [
+    "1st-edition",
+    "unlimited",
+    "pre-release"
+   ],
+   "notes": null,
+   "image": null,
+   "sources": [
+    "wotc-archive",
+    "tcgdex",
+    "bulbapedia-xcheck",
+    "pokesaver"
+   ]
+  },
+  {
+   "id": "fossil-002",
+   "number": "2",
+   "printedNumber": "2/62",
+   "name": "Articuno",
+   "rarity": "Rare Holo",
+   "type": "Water",
+   "category": "pokemon",
+   "energyType": null,
+   "section": "main",
+   "secret": false,
+   "variants": [
+    "1st-edition",
+    "unlimited"
+   ],
+   "notes": null,
+   "image": null,
+   "sources": [
+    "wotc-archive",
+    "tcgdex",
+    "bulbapedia-xcheck",
+    "pokesaver"
+   ]
+  },
+  {
+   "id": "fossil-003",
+   "number": "3",
+   "printedNumber": "3/62",
+   "name": "Ditto",
+   "rarity": "Rare Holo",
+   "type": "Colorless",
+   "category": "pokemon",
+   "energyType": null,
+   "section": "main",
+   "secret": false,
+   "variants": [
+    "1st-edition",
+    "unlimited"
+   ],
+   "notes": null,
+   "image": null,
+   "sources": [
+    "wotc-archive",
+    "tcgdex",
+    "bulbapedia-xcheck",
+    "pokesaver"
+   ]
+  },
+  {
+   "id": "fossil-004",
+   "number": "4",
+   "printedNumber": "4/62",
+   "name": "Dragonite",
+   "rarity": "Rare Holo",
+   "type": "Colorless",
+   "category": "pokemon",
+   "energyType": null,
+   "section": "main",
+   "secret": false,
+   "variants": [
+    "1st-edition",
+    "unlimited"
+   ],
+   "notes": null,
+   "image": null,
+   "sources": [
+    "wotc-archive",
+    "tcgdex",
+    "bulbapedia-xcheck",
+    "pokesaver"
+   ]
+  },
+  {
+   "id": "fossil-005",
+   "number": "5",
+   "printedNumber": "5/62",
+   "name": "Gengar",
+   "rarity": "Rare Holo",
+   "type": "Psychic",
+   "category": "pokemon",
+   "energyType": null,
+   "section": "main",
+   "secret": false,
+   "variants": [
+    "1st-edition",
+    "unlimited"
+   ],
+   "notes": null,
+   "image": null,
+   "sources": [
+    "wotc-archive",
+    "tcgdex",
+    "bulbapedia-xcheck",
+    "pokesaver"
+   ]
+  },
+  {
+   "id": "fossil-006",
+   "number": "6",
+   "printedNumber": "6/62",
+   "name": "Haunter",
+   "rarity": "Rare Holo",
+   "type": "Psychic",
+   "category": "pokemon",
+   "energyType": null,
+   "section": "main",
+   "secret": false,
+   "variants": [
+    "1st-edition",
+    "unlimited"
+   ],
+   "notes": null,
+   "image": null,
+   "sources": [
+    "wotc-archive",
+    "tcgdex",
+    "bulbapedia-xcheck",
+    "pokesaver"
+   ]
+  },
+  {
+   "id": "fossil-007",
+   "number": "7",
+   "printedNumber": "7/62",
+   "name": "Hitmonlee",
+   "rarity": "Rare Holo",
+   "type": "Fighting",
+   "category": "pokemon",
+   "energyType": null,
+   "section": "main",
+   "secret": false,
+   "variants": [
+    "1st-edition",
+    "unlimited"
+   ],
+   "notes": null,
+   "image": null,
+   "sources": [
+    "wotc-archive",
+    "tcgdex",
+    "bulbapedia-xcheck",
+    "pokesaver"
+   ]
+  },
+  {
+   "id": "fossil-008",
+   "number": "8",
+   "printedNumber": "8/62",
+   "name": "Hypno",
+   "rarity": "Rare Holo",
+   "type": "Psychic",
+   "category": "pokemon",
+   "energyType": null,
+   "section": "main",
+   "secret": false,
+   "variants": [
+    "1st-edition",
+    "unlimited"
+   ],
+   "notes": null,
+   "image": null,
+   "sources": [
+    "wotc-archive",
+    "tcgdex",
+    "bulbapedia-xcheck",
+    "pokesaver"
+   ]
+  },
+  {
+   "id": "fossil-009",
+   "number": "9",
+   "printedNumber": "9/62",
+   "name": "Kabutops",
+   "rarity": "Rare Holo",
+   "type": "Fighting",
+   "category": "pokemon",
+   "energyType": null,
+   "section": "main",
+   "secret": false,
+   "variants": [
+    "1st-edition",
+    "unlimited"
+   ],
+   "notes": null,
+   "image": null,
+   "sources": [
+    "wotc-archive",
+    "tcgdex",
+    "bulbapedia-xcheck",
+    "pokesaver"
+   ]
+  },
+  {
+   "id": "fossil-010",
+   "number": "10",
+   "printedNumber": "10/62",
+   "name": "Lapras",
+   "rarity": "Rare Holo",
+   "type": "Water",
+   "category": "pokemon",
+   "energyType": null,
+   "section": "main",
+   "secret": false,
+   "variants": [
+    "1st-edition",
+    "unlimited"
+   ],
+   "notes": null,
+   "image": null,
+   "sources": [
+    "wotc-archive",
+    "tcgdex",
+    "bulbapedia-xcheck",
+    "pokesaver"
+   ]
+  },
+  {
+   "id": "fossil-011",
+   "number": "11",
+   "printedNumber": "11/62",
+   "name": "Magneton",
+   "rarity": "Rare Holo",
+   "type": "Lightning",
+   "category": "pokemon",
+   "energyType": null,
+   "section": "main",
+   "secret": false,
+   "variants": [
+    "1st-edition",
+    "unlimited"
+   ],
+   "notes": null,
+   "image": null,
+   "sources": [
+    "wotc-archive",
+    "tcgdex",
+    "bulbapedia-xcheck",
+    "pokesaver"
+   ]
+  },
+  {
+   "id": "fossil-012",
+   "number": "12",
+   "printedNumber": "12/62",
+   "name": "Moltres",
+   "rarity": "Rare Holo",
+   "type": "Fire",
+   "category": "pokemon",
+   "energyType": null,
+   "section": "main",
+   "secret": false,
+   "variants": [
+    "1st-edition",
+    "unlimited"
+   ],
+   "notes": null,
+   "image": null,
+   "sources": [
+    "wotc-archive",
+    "tcgdex",
+    "bulbapedia-xcheck",
+    "pokesaver"
+   ]
+  },
+  {
+   "id": "fossil-013",
+   "number": "13",
+   "printedNumber": "13/62",
+   "name": "Muk",
+   "rarity": "Rare Holo",
+   "type": "Grass",
+   "category": "pokemon",
+   "energyType": null,
+   "section": "main",
+   "secret": false,
+   "variants": [
+    "1st-edition",
+    "unlimited"
+   ],
+   "notes": null,
+   "image": null,
+   "sources": [
+    "wotc-archive",
+    "tcgdex",
+    "bulbapedia-xcheck",
+    "pokesaver"
+   ]
+  },
+  {
+   "id": "fossil-014",
+   "number": "14",
+   "printedNumber": "14/62",
+   "name": "Raichu",
+   "rarity": "Rare Holo",
+   "type": "Lightning",
+   "category": "pokemon",
+   "energyType": null,
+   "section": "main",
+   "secret": false,
+   "variants": [
+    "1st-edition",
+    "unlimited"
+   ],
+   "notes": null,
+   "image": null,
+   "sources": [
+    "wotc-archive",
+    "tcgdex",
+    "bulbapedia-xcheck",
+    "pokesaver"
+   ]
+  },
+  {
+   "id": "fossil-015",
+   "number": "15",
+   "printedNumber": "15/62",
+   "name": "Zapdos",
+   "rarity": "Rare Holo",
+   "type": "Lightning",
+   "category": "pokemon",
+   "energyType": null,
+   "section": "main",
+   "secret": false,
+   "variants": [
+    "1st-edition",
+    "unlimited",
+    "evolution-box-error",
+    "copyright-1999-2000-holo"
+   ],
+   "notes": null,
+   "image": null,
+   "sources": [
+    "wotc-archive",
+    "tcgdex",
+    "bulbapedia-xcheck",
+    "pokesaver"
+   ]
+  },
+  {
+   "id": "fossil-016",
+   "number": "16",
+   "printedNumber": "16/62",
+   "name": "Aerodactyl",
+   "rarity": "Rare",
+   "type": "Fighting",
+   "category": "pokemon",
+   "energyType": null,
+   "section": "main",
+   "secret": false,
+   "variants": [
+    "1st-edition",
+    "unlimited",
+    "unlimited-1999-2000"
+   ],
+   "notes": null,
+   "image": null,
+   "sources": [
+    "wotc-archive",
+    "tcgdex",
+    "bulbapedia-xcheck",
+    "pokesaver"
+   ]
+  },
+  {
+   "id": "fossil-017",
+   "number": "17",
+   "printedNumber": "17/62",
+   "name": "Articuno",
+   "rarity": "Rare",
+   "type": "Water",
+   "category": "pokemon",
+   "energyType": null,
+   "section": "main",
+   "secret": false,
+   "variants": [
+    "1st-edition",
+    "unlimited",
+    "unlimited-1999-2000"
+   ],
+   "notes": null,
+   "image": null,
+   "sources": [
+    "wotc-archive",
+    "tcgdex",
+    "bulbapedia-xcheck",
+    "pokesaver"
+   ]
+  },
+  {
+   "id": "fossil-018",
+   "number": "18",
+   "printedNumber": "18/62",
+   "name": "Ditto",
+   "rarity": "Rare",
+   "type": "Colorless",
+   "category": "pokemon",
+   "energyType": null,
+   "section": "main",
+   "secret": false,
+   "variants": [
+    "1st-edition",
+    "unlimited",
+    "unlimited-1999-2000"
+   ],
+   "notes": null,
+   "image": null,
+   "sources": [
+    "wotc-archive",
+    "tcgdex",
+    "bulbapedia-xcheck",
+    "pokesaver"
+   ]
+  },
+  {
+   "id": "fossil-019",
+   "number": "19",
+   "printedNumber": "19/62",
+   "name": "Dragonite",
+   "rarity": "Rare",
+   "type": "Colorless",
+   "category": "pokemon",
+   "energyType": null,
+   "section": "main",
+   "secret": false,
+   "variants": [
+    "1st-edition",
+    "unlimited",
+    "unlimited-1999-2000"
+   ],
+   "notes": null,
+   "image": null,
+   "sources": [
+    "wotc-archive",
+    "tcgdex",
+    "bulbapedia-xcheck",
+    "pokesaver"
+   ]
+  },
+  {
+   "id": "fossil-020",
+   "number": "20",
+   "printedNumber": "20/62",
+   "name": "Gengar",
+   "rarity": "Rare",
+   "type": "Psychic",
+   "category": "pokemon",
+   "energyType": null,
+   "section": "main",
+   "secret": false,
+   "variants": [
+    "1st-edition",
+    "unlimited",
+    "unlimited-1999-2000"
+   ],
+   "notes": null,
+   "image": null,
+   "sources": [
+    "wotc-archive",
+    "tcgdex",
+    "bulbapedia-xcheck",
+    "pokesaver"
+   ]
+  },
+  {
+   "id": "fossil-021",
+   "number": "21",
+   "printedNumber": "21/62",
+   "name": "Haunter",
+   "rarity": "Rare",
+   "type": "Psychic",
+   "category": "pokemon",
+   "energyType": null,
+   "section": "main",
+   "secret": false,
+   "variants": [
+    "1st-edition",
+    "unlimited",
+    "unlimited-1999-2000"
+   ],
+   "notes": null,
+   "image": null,
+   "sources": [
+    "wotc-archive",
+    "tcgdex",
+    "bulbapedia-xcheck",
+    "pokesaver"
+   ]
+  },
+  {
+   "id": "fossil-022",
+   "number": "22",
+   "printedNumber": "22/62",
+   "name": "Hitmonlee",
+   "rarity": "Rare",
+   "type": "Fighting",
+   "category": "pokemon",
+   "energyType": null,
+   "section": "main",
+   "secret": false,
+   "variants": [
+    "1st-edition",
+    "unlimited",
+    "unlimited-1999-2000"
+   ],
+   "notes": null,
+   "image": null,
+   "sources": [
+    "wotc-archive",
+    "tcgdex",
+    "bulbapedia-xcheck",
+    "pokesaver"
+   ]
+  },
+  {
+   "id": "fossil-023",
+   "number": "23",
+   "printedNumber": "23/62",
+   "name": "Hypno",
+   "rarity": "Rare",
+   "type": "Psychic",
+   "category": "pokemon",
+   "energyType": null,
+   "section": "main",
+   "secret": false,
+   "variants": [
+    "1st-edition",
+    "unlimited",
+    "unlimited-1999-2000"
+   ],
+   "notes": null,
+   "image": null,
+   "sources": [
+    "wotc-archive",
+    "tcgdex",
+    "bulbapedia-xcheck",
+    "pokesaver"
+   ]
+  },
+  {
+   "id": "fossil-024",
+   "number": "24",
+   "printedNumber": "24/62",
+   "name": "Kabutops",
+   "rarity": "Rare",
+   "type": "Fighting",
+   "category": "pokemon",
+   "energyType": null,
+   "section": "main",
+   "secret": false,
+   "variants": [
+    "1st-edition",
+    "unlimited",
+    "unlimited-1999-2000"
+   ],
+   "notes": null,
+   "image": null,
+   "sources": [
+    "wotc-archive",
+    "tcgdex",
+    "bulbapedia-xcheck",
+    "pokesaver"
+   ]
+  },
+  {
+   "id": "fossil-025",
+   "number": "25",
+   "printedNumber": "25/62",
+   "name": "Lapras",
+   "rarity": "Rare",
+   "type": "Water",
+   "category": "pokemon",
+   "energyType": null,
+   "section": "main",
+   "secret": false,
+   "variants": [
+    "1st-edition",
+    "unlimited",
+    "unlimited-1999-2000"
+   ],
+   "notes": null,
+   "image": null,
+   "sources": [
+    "wotc-archive",
+    "tcgdex",
+    "bulbapedia-xcheck",
+    "pokesaver"
+   ]
+  },
+  {
+   "id": "fossil-026",
+   "number": "26",
+   "printedNumber": "26/62",
+   "name": "Magneton",
+   "rarity": "Rare",
+   "type": "Lightning",
+   "category": "pokemon",
+   "energyType": null,
+   "section": "main",
+   "secret": false,
+   "variants": [
+    "1st-edition",
+    "unlimited",
+    "unlimited-1999-2000"
+   ],
+   "notes": null,
+   "image": null,
+   "sources": [
+    "wotc-archive",
+    "tcgdex",
+    "bulbapedia-xcheck",
+    "pokesaver"
+   ]
+  },
+  {
+   "id": "fossil-027",
+   "number": "27",
+   "printedNumber": "27/62",
+   "name": "Moltres",
+   "rarity": "Rare",
+   "type": "Fire",
+   "category": "pokemon",
+   "energyType": null,
+   "section": "main",
+   "secret": false,
+   "variants": [
+    "1st-edition",
+    "unlimited",
+    "unlimited-1999-2000"
+   ],
+   "notes": null,
+   "image": null,
+   "sources": [
+    "wotc-archive",
+    "tcgdex",
+    "bulbapedia-xcheck",
+    "pokesaver"
+   ]
+  },
+  {
+   "id": "fossil-028",
+   "number": "28",
+   "printedNumber": "28/62",
+   "name": "Muk",
+   "rarity": "Rare",
+   "type": "Grass",
+   "category": "pokemon",
+   "energyType": null,
+   "section": "main",
+   "secret": false,
+   "variants": [
+    "1st-edition",
+    "unlimited",
+    "unlimited-1999-2000"
+   ],
+   "notes": null,
+   "image": null,
+   "sources": [
+    "wotc-archive",
+    "tcgdex",
+    "bulbapedia-xcheck",
+    "pokesaver"
+   ]
+  },
+  {
+   "id": "fossil-029",
+   "number": "29",
+   "printedNumber": "29/62",
+   "name": "Raichu",
+   "rarity": "Rare",
+   "type": "Lightning",
+   "category": "pokemon",
+   "energyType": null,
+   "section": "main",
+   "secret": false,
+   "variants": [
+    "1st-edition",
+    "unlimited",
+    "unlimited-1999-2000"
+   ],
+   "notes": null,
+   "image": null,
+   "sources": [
+    "wotc-archive",
+    "tcgdex",
+    "bulbapedia-xcheck",
+    "pokesaver"
+   ]
+  },
+  {
+   "id": "fossil-030",
+   "number": "30",
+   "printedNumber": "30/62",
+   "name": "Zapdos",
+   "rarity": "Rare",
+   "type": "Lightning",
+   "category": "pokemon",
+   "energyType": null,
+   "section": "main",
+   "secret": false,
+   "variants": [
+    "1st-edition",
+    "unlimited",
+    "unlimited-1999-2000"
+   ],
+   "notes": null,
+   "image": null,
+   "sources": [
+    "wotc-archive",
+    "tcgdex",
+    "bulbapedia-xcheck",
+    "pokesaver"
+   ]
+  },
+  {
+   "id": "fossil-031",
+   "number": "31",
+   "printedNumber": "31/62",
+   "name": "Arbok",
+   "rarity": "Uncommon",
+   "type": "Grass",
+   "category": "pokemon",
+   "energyType": null,
+   "section": "main",
+   "secret": false,
+   "variants": [
+    "1st-edition",
+    "unlimited",
+    "unlimited-1999-2000"
+   ],
+   "notes": null,
+   "image": null,
+   "sources": [
+    "wotc-archive",
+    "tcgdex",
+    "bulbapedia-xcheck",
+    "pokesaver"
+   ]
+  },
+  {
+   "id": "fossil-032",
+   "number": "32",
+   "printedNumber": "32/62",
+   "name": "Cloyster",
+   "rarity": "Uncommon",
+   "type": "Water",
+   "category": "pokemon",
+   "energyType": null,
+   "section": "main",
+   "secret": false,
+   "variants": [
+    "1st-edition",
+    "unlimited",
+    "unlimited-1999-2000"
+   ],
+   "notes": null,
+   "image": null,
+   "sources": [
+    "wotc-archive",
+    "tcgdex",
+    "bulbapedia-xcheck",
+    "pokesaver"
+   ]
+  },
+  {
+   "id": "fossil-033",
+   "number": "33",
+   "printedNumber": "33/62",
+   "name": "Gastly",
+   "rarity": "Uncommon",
+   "type": "Psychic",
+   "category": "pokemon",
+   "energyType": null,
+   "section": "main",
+   "secret": false,
+   "variants": [
+    "1st-edition",
+    "unlimited",
+    "unlimited-1999-2000"
+   ],
+   "notes": null,
+   "image": null,
+   "sources": [
+    "wotc-archive",
+    "tcgdex",
+    "bulbapedia-xcheck",
+    "pokesaver"
+   ]
+  },
+  {
+   "id": "fossil-034",
+   "number": "34",
+   "printedNumber": "34/62",
+   "name": "Golbat",
+   "rarity": "Uncommon",
+   "type": "Grass",
+   "category": "pokemon",
+   "energyType": null,
+   "section": "main",
+   "secret": false,
+   "variants": [
+    "1st-edition",
+    "unlimited",
+    "unlimited-1999-2000"
+   ],
+   "notes": null,
+   "image": null,
+   "sources": [
+    "wotc-archive",
+    "tcgdex",
+    "bulbapedia-xcheck",
+    "pokesaver"
+   ]
+  },
+  {
+   "id": "fossil-035",
+   "number": "35",
+   "printedNumber": "35/62",
+   "name": "Golduck",
+   "rarity": "Uncommon",
+   "type": "Water",
+   "category": "pokemon",
+   "energyType": null,
+   "section": "main",
+   "secret": false,
+   "variants": [
+    "1st-edition",
+    "unlimited",
+    "unlimited-1999-2000"
+   ],
+   "notes": null,
+   "image": null,
+   "sources": [
+    "wotc-archive",
+    "tcgdex",
+    "bulbapedia-xcheck",
+    "pokesaver"
+   ]
+  },
+  {
+   "id": "fossil-036",
+   "number": "36",
+   "printedNumber": "36/62",
+   "name": "Golem",
+   "rarity": "Uncommon",
+   "type": "Fighting",
+   "category": "pokemon",
+   "energyType": null,
+   "section": "main",
+   "secret": false,
+   "variants": [
+    "1st-edition",
+    "unlimited",
+    "unlimited-1999-2000"
+   ],
+   "notes": null,
+   "image": null,
+   "sources": [
+    "wotc-archive",
+    "tcgdex",
+    "bulbapedia-xcheck",
+    "pokesaver"
+   ]
+  },
+  {
+   "id": "fossil-037",
+   "number": "37",
+   "printedNumber": "37/62",
+   "name": "Graveler",
+   "rarity": "Uncommon",
+   "type": "Fighting",
+   "category": "pokemon",
+   "energyType": null,
+   "section": "main",
+   "secret": false,
+   "variants": [
+    "1st-edition",
+    "unlimited",
+    "unlimited-1999-2000"
+   ],
+   "notes": null,
+   "image": null,
+   "sources": [
+    "wotc-archive",
+    "tcgdex",
+    "bulbapedia-xcheck",
+    "pokesaver"
+   ]
+  },
+  {
+   "id": "fossil-038",
+   "number": "38",
+   "printedNumber": "38/62",
+   "name": "Kingler",
+   "rarity": "Uncommon",
+   "type": "Water",
+   "category": "pokemon",
+   "energyType": null,
+   "section": "main",
+   "secret": false,
+   "variants": [
+    "1st-edition",
+    "unlimited",
+    "unlimited-1999-2000"
+   ],
+   "notes": null,
+   "image": null,
+   "sources": [
+    "wotc-archive",
+    "tcgdex",
+    "bulbapedia-xcheck",
+    "pokesaver"
+   ]
+  },
+  {
+   "id": "fossil-039",
+   "number": "39",
+   "printedNumber": "39/62",
+   "name": "Magmar",
+   "rarity": "Uncommon",
+   "type": "Fire",
+   "category": "pokemon",
+   "energyType": null,
+   "section": "main",
+   "secret": false,
+   "variants": [
+    "1st-edition",
+    "unlimited",
+    "unlimited-1999-2000"
+   ],
+   "notes": null,
+   "image": null,
+   "sources": [
+    "wotc-archive",
+    "tcgdex",
+    "bulbapedia-xcheck",
+    "pokesaver"
+   ]
+  },
+  {
+   "id": "fossil-040",
+   "number": "40",
+   "printedNumber": "40/62",
+   "name": "Omastar",
+   "rarity": "Uncommon",
+   "type": "Water",
+   "category": "pokemon",
+   "energyType": null,
+   "section": "main",
+   "secret": false,
+   "variants": [
+    "1st-edition",
+    "unlimited",
+    "unlimited-1999-2000"
+   ],
+   "notes": null,
+   "image": null,
+   "sources": [
+    "wotc-archive",
+    "tcgdex",
+    "bulbapedia-xcheck",
+    "pokesaver"
+   ]
+  },
+  {
+   "id": "fossil-041",
+   "number": "41",
+   "printedNumber": "41/62",
+   "name": "Sandslash",
+   "rarity": "Uncommon",
+   "type": "Fighting",
+   "category": "pokemon",
+   "energyType": null,
+   "section": "main",
+   "secret": false,
+   "variants": [
+    "1st-edition",
+    "unlimited",
+    "unlimited-1999-2000"
+   ],
+   "notes": null,
+   "image": null,
+   "sources": [
+    "wotc-archive",
+    "tcgdex",
+    "bulbapedia-xcheck",
+    "pokesaver"
+   ]
+  },
+  {
+   "id": "fossil-042",
+   "number": "42",
+   "printedNumber": "42/62",
+   "name": "Seadra",
+   "rarity": "Uncommon",
+   "type": "Water",
+   "category": "pokemon",
+   "energyType": null,
+   "section": "main",
+   "secret": false,
+   "variants": [
+    "1st-edition",
+    "unlimited",
+    "unlimited-1999-2000"
+   ],
+   "notes": null,
+   "image": null,
+   "sources": [
+    "wotc-archive",
+    "tcgdex",
+    "bulbapedia-xcheck",
+    "pokesaver"
+   ]
+  },
+  {
+   "id": "fossil-043",
+   "number": "43",
+   "printedNumber": "43/62",
+   "name": "Slowbro",
+   "rarity": "Uncommon",
+   "type": "Psychic",
+   "category": "pokemon",
+   "energyType": null,
+   "section": "main",
+   "secret": false,
+   "variants": [
+    "1st-edition",
+    "unlimited",
+    "unlimited-1999-2000"
+   ],
+   "notes": null,
+   "image": null,
+   "sources": [
+    "wotc-archive",
+    "tcgdex",
+    "bulbapedia-xcheck",
+    "pokesaver"
+   ]
+  },
+  {
+   "id": "fossil-044",
+   "number": "44",
+   "printedNumber": "44/62",
+   "name": "Tentacruel",
+   "rarity": "Uncommon",
+   "type": "Water",
+   "category": "pokemon",
+   "energyType": null,
+   "section": "main",
+   "secret": false,
+   "variants": [
+    "1st-edition",
+    "unlimited",
+    "unlimited-1999-2000"
+   ],
+   "notes": null,
+   "image": null,
+   "sources": [
+    "wotc-archive",
+    "tcgdex",
+    "bulbapedia-xcheck",
+    "pokesaver"
+   ]
+  },
+  {
+   "id": "fossil-045",
+   "number": "45",
+   "printedNumber": "45/62",
+   "name": "Weezing",
+   "rarity": "Uncommon",
+   "type": "Grass",
+   "category": "pokemon",
+   "energyType": null,
+   "section": "main",
+   "secret": false,
+   "variants": [
+    "1st-edition",
+    "unlimited",
+    "unlimited-1999-2000"
+   ],
+   "notes": null,
+   "image": null,
+   "sources": [
+    "wotc-archive",
+    "tcgdex",
+    "bulbapedia-xcheck",
+    "pokesaver"
+   ]
+  },
+  {
+   "id": "fossil-046",
+   "number": "46",
+   "printedNumber": "46/62",
+   "name": "Ekans",
+   "rarity": "Common",
+   "type": "Grass",
+   "category": "pokemon",
+   "energyType": null,
+   "section": "main",
+   "secret": false,
+   "variants": [
+    "1st-edition",
+    "unlimited",
+    "unlimited-1999-2000"
+   ],
+   "notes": null,
+   "image": null,
+   "sources": [
+    "wotc-archive",
+    "tcgdex",
+    "bulbapedia-xcheck",
+    "pokesaver"
+   ]
+  },
+  {
+   "id": "fossil-047",
+   "number": "47",
+   "printedNumber": "47/62",
+   "name": "Geodude",
+   "rarity": "Common",
+   "type": "Fighting",
+   "category": "pokemon",
+   "energyType": null,
+   "section": "main",
+   "secret": false,
+   "variants": [
+    "1st-edition",
+    "unlimited",
+    "unlimited-1999-2000"
+   ],
+   "notes": null,
+   "image": null,
+   "sources": [
+    "wotc-archive",
+    "tcgdex",
+    "bulbapedia-xcheck",
+    "pokesaver"
+   ]
+  },
+  {
+   "id": "fossil-048",
+   "number": "48",
+   "printedNumber": "48/62",
+   "name": "Grimer",
+   "rarity": "Common",
+   "type": "Grass",
+   "category": "pokemon",
+   "energyType": null,
+   "section": "main",
+   "secret": false,
+   "variants": [
+    "1st-edition",
+    "unlimited",
+    "unlimited-1999-2000"
+   ],
+   "notes": null,
+   "image": null,
+   "sources": [
+    "wotc-archive",
+    "tcgdex",
+    "bulbapedia-xcheck",
+    "pokesaver"
+   ]
+  },
+  {
+   "id": "fossil-049",
+   "number": "49",
+   "printedNumber": "49/62",
+   "name": "Horsea",
+   "rarity": "Common",
+   "type": "Water",
+   "category": "pokemon",
+   "energyType": null,
+   "section": "main",
+   "secret": false,
+   "variants": [
+    "1st-edition",
+    "unlimited",
+    "unlimited-1999-2000"
+   ],
+   "notes": null,
+   "image": null,
+   "sources": [
+    "wotc-archive",
+    "tcgdex",
+    "bulbapedia-xcheck",
+    "pokesaver"
+   ]
+  },
+  {
+   "id": "fossil-050",
+   "number": "50",
+   "printedNumber": "50/62",
+   "name": "Kabuto",
+   "rarity": "Common",
+   "type": "Fighting",
+   "category": "pokemon",
+   "energyType": null,
+   "section": "main",
+   "secret": false,
+   "variants": [
+    "1st-edition",
+    "unlimited",
+    "unlimited-1999-2000",
+    "w-promo"
+   ],
+   "notes": null,
+   "image": null,
+   "sources": [
+    "wotc-archive",
+    "tcgdex",
+    "bulbapedia-xcheck",
+    "pokesaver"
+   ]
+  },
+  {
+   "id": "fossil-051",
+   "number": "51",
+   "printedNumber": "51/62",
+   "name": "Krabby",
+   "rarity": "Common",
+   "type": "Water",
+   "category": "pokemon",
+   "energyType": null,
+   "section": "main",
+   "secret": false,
+   "variants": [
+    "1st-edition",
+    "unlimited",
+    "unlimited-1999-2000"
+   ],
+   "notes": null,
+   "image": null,
+   "sources": [
+    "wotc-archive",
+    "tcgdex",
+    "bulbapedia-xcheck",
+    "pokesaver"
+   ]
+  },
+  {
+   "id": "fossil-052",
+   "number": "52",
+   "printedNumber": "52/62",
+   "name": "Omanyte",
+   "rarity": "Common",
+   "type": "Water",
+   "category": "pokemon",
+   "energyType": null,
+   "section": "main",
+   "secret": false,
+   "variants": [
+    "1st-edition",
+    "unlimited",
+    "unlimited-1999-2000"
+   ],
+   "notes": null,
+   "image": null,
+   "sources": [
+    "wotc-archive",
+    "tcgdex",
+    "bulbapedia-xcheck",
+    "pokesaver"
+   ]
+  },
+  {
+   "id": "fossil-053",
+   "number": "53",
+   "printedNumber": "53/62",
+   "name": "Psyduck",
+   "rarity": "Common",
+   "type": "Water",
+   "category": "pokemon",
+   "energyType": null,
+   "section": "main",
+   "secret": false,
+   "variants": [
+    "1st-edition",
+    "unlimited",
+    "unlimited-1999-2000"
+   ],
+   "notes": null,
+   "image": null,
+   "sources": [
+    "wotc-archive",
+    "tcgdex",
+    "bulbapedia-xcheck",
+    "pokesaver"
+   ]
+  },
+  {
+   "id": "fossil-054",
+   "number": "54",
+   "printedNumber": "54/62",
+   "name": "Shellder",
+   "rarity": "Common",
+   "type": "Water",
+   "category": "pokemon",
+   "energyType": null,
+   "section": "main",
+   "secret": false,
+   "variants": [
+    "1st-edition",
+    "unlimited",
+    "unlimited-1999-2000"
+   ],
+   "notes": null,
+   "image": null,
+   "sources": [
+    "wotc-archive",
+    "tcgdex",
+    "bulbapedia-xcheck",
+    "pokesaver"
+   ]
+  },
+  {
+   "id": "fossil-055",
+   "number": "55",
+   "printedNumber": "55/62",
+   "name": "Slowpoke",
+   "rarity": "Common",
+   "type": "Psychic",
+   "category": "pokemon",
+   "energyType": null,
+   "section": "main",
+   "secret": false,
+   "variants": [
+    "1st-edition",
+    "unlimited",
+    "unlimited-1999-2000"
+   ],
+   "notes": null,
+   "image": null,
+   "sources": [
+    "wotc-archive",
+    "tcgdex",
+    "bulbapedia-xcheck",
+    "pokesaver"
+   ]
+  },
+  {
+   "id": "fossil-056",
+   "number": "56",
+   "printedNumber": "56/62",
+   "name": "Tentacool",
+   "rarity": "Common",
+   "type": "Water",
+   "category": "pokemon",
+   "energyType": null,
+   "section": "main",
+   "secret": false,
+   "variants": [
+    "1st-edition",
+    "unlimited",
+    "unlimited-1999-2000"
+   ],
+   "notes": null,
+   "image": null,
+   "sources": [
+    "wotc-archive",
+    "tcgdex",
+    "bulbapedia-xcheck",
+    "pokesaver"
+   ]
+  },
+  {
+   "id": "fossil-057",
+   "number": "57",
+   "printedNumber": "57/62",
+   "name": "Zubat",
+   "rarity": "Common",
+   "type": "Grass",
+   "category": "pokemon",
+   "energyType": null,
+   "section": "main",
+   "secret": false,
+   "variants": [
+    "1st-edition",
+    "unlimited",
+    "unlimited-1999-2000"
+   ],
+   "notes": null,
+   "image": null,
+   "sources": [
+    "wotc-archive",
+    "tcgdex",
+    "bulbapedia-xcheck",
+    "pokesaver"
+   ]
+  },
+  {
+   "id": "fossil-058",
+   "number": "58",
+   "printedNumber": "58/62",
+   "name": "Mr. Fuji",
+   "rarity": "Uncommon",
+   "type": "Trainer",
+   "category": "trainer",
+   "energyType": null,
+   "section": "main",
+   "secret": false,
+   "variants": [
+    "1st-edition",
+    "unlimited",
+    "unlimited-1999-2000"
+   ],
+   "notes": null,
+   "image": null,
+   "sources": [
+    "wotc-archive",
+    "tcgdex",
+    "bulbapedia-xcheck",
+    "pokesaver"
+   ]
+  },
+  {
+   "id": "fossil-059",
+   "number": "59",
+   "printedNumber": "59/62",
+   "name": "Energy Search",
+   "rarity": "Common",
+   "type": "Trainer",
+   "category": "trainer",
+   "energyType": null,
+   "section": "main",
+   "secret": false,
+   "variants": [
+    "1st-edition",
+    "unlimited",
+    "unlimited-1999-2000"
+   ],
+   "notes": null,
+   "image": null,
+   "sources": [
+    "wotc-archive",
+    "tcgdex",
+    "bulbapedia-xcheck",
+    "pokesaver"
+   ]
+  },
+  {
+   "id": "fossil-060",
+   "number": "60",
+   "printedNumber": "60/62",
+   "name": "Gambler",
+   "rarity": "Common",
+   "type": "Trainer",
+   "category": "trainer",
+   "energyType": null,
+   "section": "main",
+   "secret": false,
+   "variants": [
+    "1st-edition",
+    "unlimited",
+    "unlimited-1999-2000"
+   ],
+   "notes": null,
+   "image": null,
+   "sources": [
+    "wotc-archive",
+    "tcgdex",
+    "bulbapedia-xcheck",
+    "pokesaver"
+   ]
+  },
+  {
+   "id": "fossil-061",
+   "number": "61",
+   "printedNumber": "61/62",
+   "name": "Recycle",
+   "rarity": "Common",
+   "type": "Trainer",
+   "category": "trainer",
+   "energyType": null,
+   "section": "main",
+   "secret": false,
+   "variants": [
+    "1st-edition",
+    "unlimited",
+    "unlimited-1999-2000"
+   ],
+   "notes": null,
+   "image": null,
+   "sources": [
+    "wotc-archive",
+    "tcgdex",
+    "bulbapedia-xcheck",
+    "pokesaver"
+   ]
+  },
+  {
+   "id": "fossil-062",
+   "number": "62",
+   "printedNumber": "62/62",
+   "name": "Mysterious Fossil",
+   "rarity": "Common",
+   "type": "Trainer",
+   "category": "trainer",
+   "energyType": null,
+   "section": "main",
+   "secret": false,
+   "variants": [
+    "1st-edition",
+    "unlimited",
+    "unlimited-1999-2000"
+   ],
+   "notes": null,
+   "image": null,
+   "sources": [
+    "wotc-archive",
+    "tcgdex",
+    "bulbapedia-xcheck",
+    "pokesaver"
+   ]
+  }
+ ],
+ "disagreements": [
+  {
+   "topic": "Holo cards with 1999-2000 copyright",
+   "detail": "TCGdex lists this only for #15; Bulbapedia says it applies to a gift-box Zapdos and names that box inconsistently (Thunderstorm vs Tempest). Not resolved."
+  }
+ ],
+ "unverifiedLeads": [
+  {
+   "card": "6,51",
+   "lead": "Bulbapedia notes Haunter #6 with a stain in the art corner and Krabby #51 with a partial set symbol. Not included until independently sourced."
+  },
+  {
+   "card": "various",
+   "lead": "Bulbapedia says unlimited ©1999 holos can also be found with a Cosmos holofoil pattern, origin unknown. Not included."
+  }
+ ]
+}
