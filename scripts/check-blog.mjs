@@ -2,6 +2,7 @@ import fs from "node:fs";
 import path from "node:path";
 import matter from "gray-matter";
 import { resolveAffiliatePlaceholders } from "../src/lib/affiliates-core.mjs";
+import { parseBlogCategory } from "../src/lib/categories-core.mjs";
 import { parseGiftAges, parseGiftBudgets } from "../src/lib/gifts.mjs";
 import { findBrokenInternalBlogLinks } from "../src/lib/blog-links.mjs";
 
@@ -41,6 +42,11 @@ for (const name of fs.readdirSync(directory)) {
     if (data[field] != null && (!Array.isArray(data[field]) || data[field].some((item) => typeof item !== "string"))) {
       failures.push(`${name}: ${field} must be a list of strings.`);
     }
+  }
+  try {
+    parseBlogCategory(data.category, name);
+  } catch (error) {
+    failures.push(error.message);
   }
   if (data.heroImage) {
     const src = data.heroImage;

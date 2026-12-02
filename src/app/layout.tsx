@@ -5,6 +5,7 @@ import { SpeedInsights } from "@vercel/speed-insights/next";
 
 import SiteHeader from "../components/SiteHeader";
 import SiteFooter from "../components/SiteFooter";
+import { hiddenHubNavHrefs } from "../lib/categories";
 import { isDecemberInNewYork } from "../lib/gifts.mjs";
 import { defaultTitle } from "../lib/page-metadata";
 import { site, siteOrigin } from "../lib/site";
@@ -84,7 +85,7 @@ export default function RootLayout({
           Skip to content
         </a>
 
-        <SiteHeader showGiftGuide={isDecemberInNewYork()} />
+        <SiteHeader hiddenHrefs={hiddenHubNavHrefs()} showGiftGuide={isDecemberInNewYork()} />
 
         {children}
 
