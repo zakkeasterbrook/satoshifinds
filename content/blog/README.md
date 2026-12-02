@@ -21,6 +21,7 @@ date: "2026-12-14"
 updated: "2026-12-20"          # optional
 author: "Satoshi Finds"        # optional; defaults to "Satoshi Finds"
 tags: ["Pokémon", "Price guide"]
+category: "pokemon"            # optional; see Category hubs below
 keywords: ["japanese promo cards", "pikachu illustrator price"]
 heroImage: "/blog/my-post/cover.jpg"   # optional; path under public/ or an https URL
 heroAlt: "Describe the cover image."   # optional
@@ -30,9 +31,31 @@ draft: false                   # optional; true keeps the post off the public si
 
 Required: `title`, `description`, `date` (a real `YYYY-MM-DD` day).
 
-Optional: `updated` (also `YYYY-MM-DD`), `author`, `tags`, `keywords`, `heroImage`, `heroAlt`, `draft`.
+Optional: `updated` (also `YYYY-MM-DD`), `author`, `tags`, `category`, `keywords`, `heroImage`, `heroAlt`, `draft`.
 
 `tags` and `keywords` are YAML lists of strings. Tags become `/blog/tag/...` pages (accents and apostrophes are folded, so `Pokémon` is `/blog/tag/pokemon` and `Collector's guide` is `/blog/tag/collectors-guide`). `keywords` are used in the page `<meta>` tags and in BlogPosting JSON-LD. Extra frontmatter keys are ignored.
+
+## Category hubs
+
+Published posts also appear on the matching category hub: `/pokemon`, `/one-piece`, `/spongebob`, `/sports-cards`, or `/other`.
+
+There are two ways to assign a post, in this order:
+
+1. **`category` frontmatter (authoritative).** Set it to a hub id or display name:
+
+   - `pokemon` or `Pokémon` (aliases: `Pocket Monsters`)
+   - `one-piece` or `One Piece`
+   - `spongebob` or `SpongeBob`
+   - `sports-cards` or `Sports cards`
+   - `other` or `Other Finds`
+
+   When `category` is set, the post appears only on that hub, even if its tags mention another collection. An unrecognized value fails `npm run check` / `npm run build` so typos are caught before deploy.
+
+2. **Tags, when `category` is omitted.** A post is listed on every named hub whose aliases appear in `tags`. Examples: `tags: ["Pokémon"]` → `/pokemon`; `tags: ["One Piece"]` → `/one-piece`; `tags: ["Sports cards"]` → `/sports-cards`. A crossover post can use more than one of those tags and will appear on each matching hub.
+
+`/other` is the residual hub. A post lands there when its `category` is `other` / `Other Finds`, or when it has no `category` and none of its tags match a named hub (including a post with no tags).
+
+Drafts and future-dated posts stay off the hubs on the live site until they are publicly visible, same as the blog index. An empty hub is hidden from the main navigation, omitted from the sitemap, and marked `noindex` until it has at least one published story, research project, card, or blog post.
 
 Leave `draft` off, or set `draft: false`, for a real post. `draft: true` hides the post from the index, tag pages, RSS, sitemap, and the post URL in production (the URL 404s). In preview and local dev the post is listed with a **Draft** badge so you can review it.
 

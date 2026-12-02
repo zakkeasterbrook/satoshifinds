@@ -1,6 +1,7 @@
 import type { MetadataRoute } from "next";
 
 import { getVisibleBlogPosts, getVisibleTags } from "../lib/blog";
+import { indexableHubPaths } from "../lib/categories";
 import { getReports } from "../lib/reports";
 import { getProjects } from "../lib/projects";
 import { cards, marketing } from "../lib/pikachu";
@@ -21,10 +22,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     "/stories",
     "/blog",
     "/collections",
-    "/pokemon",
-    "/one-piece",
-    "/spongebob",
-    "/other",
+    ...indexableHubPaths(),
     "/pikachu",
     "/carddass",
     "/carddass/catalog",

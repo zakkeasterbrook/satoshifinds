@@ -12,14 +12,16 @@ const links = [
   { href: "/pokemon", label: "Pokémon", sections: ["/pokemon", "/pikachu", "/carddass", "/kfc", "/research/1998-kfc-pokemon"] },
   { href: "/one-piece", label: "One Piece", sections: ["/one-piece"] },
   { href: "/spongebob", label: "SpongeBob", sections: ["/spongebob"] },
+  { href: "/sports-cards", label: "Sports Cards", sections: ["/sports-cards"] },
   { href: "/other", label: "Other Finds", sections: ["/other"] },
   { href: "/stories", label: "Reports", sections: ["/stories"] },
   { href: "/blog", label: "Blog", sections: ["/blog"] },
   { href: "/about", label: "About", sections: ["/about"] },
 ];
 
-export default function SiteHeader() {
+export default function SiteHeader({ hiddenHrefs = [] }: { hiddenHrefs?: string[] }) {
   const pathname = usePathname();
+  const hidden = new Set(hiddenHrefs);
   const [menuPath, setMenuPath] = useState<string | null>(null);
   const toggle = useRef<HTMLButtonElement>(null);
   const open = menuPath === pathname;
@@ -40,7 +42,7 @@ export default function SiteHeader() {
           {open ? "Close ×" : "Menu +"}
         </button>
         <nav id="main-menu" className={`${styles.nav} ${open ? styles.open : ""}`} aria-label="Main navigation">
-          {links.map(link => <Link key={link.href} href={link.href} className={active(link.sections) ? styles.active : undefined} aria-current={pathname === link.href ? "page" : active(link.sections) ? "location" : undefined} onClick={close}>{link.label}</Link>)}
+          {links.filter(link => !hidden.has(link.href)).map(link => <Link key={link.href} href={link.href} className={active(link.sections) ? styles.active : undefined} aria-current={pathname === link.href ? "page" : active(link.sections) ? "location" : undefined} onClick={close}>{link.label}</Link>)}
           <a className={styles.x} href={site.x} target="_blank" rel="noopener noreferrer" aria-label="Satoshi Finds on X"><XIcon /></a>
           <Link className={styles.support} href="/support" onClick={close}>Support <Arrow diagonal /></Link>
         </nav>
