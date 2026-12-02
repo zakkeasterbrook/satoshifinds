@@ -16,6 +16,12 @@ export async function buildSearchIndex(): Promise<SearchIndexResponse> {
   );
 
   const entries: SearchEntry[] = [
+    ...[
+      {type:"tool" as const,id:"tool:population",title:"Population report worksheet",href:"/tools/population",subtitle:"PSA census shares and dated comparisons",q:"grading pop rarity sample"},
+      {type:"tool" as const,id:"tool:buying-cost",title:"Total purchase cost calculator",href:"/tools/buying-cost",subtitle:"Buyer’s premium, shipping, tax and maximum bid",q:"budget bid auction price"},
+      {type:"tool" as const,id:"tool:data",title:"Pikachu archive data and downloads",href:"/data",subtitle:"Complete CSV, JSON and source-linked index",q:"data research counts statistics"},
+      {type:"tool" as const,id:"tool:buying-guides",title:"Pokémon card buying guides",href:"/buying-guides",subtitle:"Protection, binders, gifts and collecting decisions",q:"buy shop sleeves supplies"},
+    ],
     ...getCardSearchIndex(),
     ...posts,
     ...(await loadChecklistSearchEntries()),
@@ -26,7 +32,7 @@ export async function buildSearchIndex(): Promise<SearchIndexResponse> {
       summary[entry.type] += 1;
       return summary;
     },
-    { card: 0, post: 0, checklist: 0 } as Record<SearchType, number>,
+    { card: 0, post: 0, checklist: 0, tool: 0 } as Record<SearchType, number>,
   );
 
   return { generatedAt: new Date().toISOString(), entries, counts };

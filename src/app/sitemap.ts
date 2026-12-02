@@ -97,7 +97,12 @@ export default function sitemap(): MetadataRoute.Sitemap {
   const reports = getReports();
 
   const pages: Array<{ path: string; lastModified?: Date }> = [
-    { path: "/" },
+    { path: "/", lastModified: sourceLastModified("src/app/page.tsx") },
+    { path: "/tools", lastModified: sourceLastModified("src/app/tools/page.tsx") },
+    { path: "/tools/population", lastModified: sourceLastModified("src/app/tools/population/page.tsx", "src/lib/population-math.mjs") },
+    { path: "/tools/buying-cost", lastModified: sourceLastModified("src/app/tools/buying-cost/page.tsx", "src/lib/buying-cost.mjs") },
+    { path: "/data", lastModified: pikachuDate },
+    { path: "/buying-guides", lastModified: sourceLastModified("src/app/buying-guides/page.tsx") },
     { path: "/stories", lastModified: latestPostDate(reports) },
     { path: "/collections", lastModified: projectDate },
     { path: "/pikachu", lastModified: pikachuDate },

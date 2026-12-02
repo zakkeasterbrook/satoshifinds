@@ -17,7 +17,8 @@
     "images:charts": "node scripts/make-charts.mjs && node scripts/make-diagrams.mjs",
     "images:audit": "node scripts/audit-images.mjs",
     "images:check": "node scripts/check-image-rights.mjs",
-    "share:verify": "node scripts/verify-share-cards.mjs"
+    "share:verify": "node scripts/verify-share-cards.mjs",
+    "test:tools": "node --test scripts/buying-cost.test.mjs scripts/ebay-sold.test.mjs scripts/population-math.test.mjs"
   },
   "dependencies": {
     "@vercel/analytics": "2.0.1",

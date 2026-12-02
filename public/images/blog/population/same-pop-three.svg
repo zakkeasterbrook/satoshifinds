@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900" role="img" aria-labelledby="title desc">
+  <title id="title">Same Pop 3. Different context.</title>
+  <desc id="desc">Two hypothetical PSA 10 census examples. Three out of twelve results is 25 percent. Three out of six hundred results is 0.5 percent. Neither calculation gives a print run or grading probability.</desc>
+  <rect width="1600" height="900" fill="#f5f2e9"/>
+  <rect x="0" y="0" width="1600" height="14" fill="#254c3a"/>
+  <g fill="#253c2e" font-family="Arial,Helvetica,sans-serif">
+    <text x="84" y="90" font-size="25" font-weight="700" letter-spacing="4">SATOSHI FINDS / THE POPULATION REPORT</text>
+    <text x="84" y="201" font-family="Georgia,serif" font-size="83">Same Pop 3. Different context.</text>
+    <text x="84" y="262" font-size="32" fill="#52624a">Hypothetical examples. These are not actual cards or live populations.</text>
+    <rect x="84" y="322" width="692" height="360" rx="9" fill="#e5ebda" stroke="#bdcbb2" stroke-width="2"/>
+    <rect x="824" y="322" width="692" height="360" rx="9" fill="#e5ebda" stroke="#bdcbb2" stroke-width="2"/>
+    <text x="124" y="381" font-size="26" font-weight="700" letter-spacing="2">EXAMPLE A</text>
+    <text x="864" y="381" font-size="26" font-weight="700" letter-spacing="2">EXAMPLE B</text>
+    <text x="124" y="481" font-family="Georgia,serif" font-size="75">3 / 12 = 25%</text>
+    <text x="864" y="481" font-family="Georgia,serif" font-size="75">3 / 600 = 0.5%</text>
+    <text x="124" y="538" font-size="29">PSA 10 share of the selected total</text>
+    <text x="864" y="538" font-size="29">PSA 10 share of the selected total</text>
+    <rect x="124" y="578" width="612" height="24" rx="4" fill="#c3cfb5"/>
+    <rect x="124" y="578" width="153" height="24" rx="4" fill="#254c3a"/>
+    <rect x="864" y="578" width="612" height="24" rx="4" fill="#c3cfb5"/>
+    <rect x="864" y="578" width="3.06" height="24" fill="#254c3a"/>
+    <text x="124" y="646" font-size="26" fill="#52624a">3 at PSA 10 · 9 other results in scope</text>
+    <text x="864" y="646" font-size="26" fill="#52624a">3 at PSA 10 · 597 other results in scope</text>
+    <line x1="84" x2="1516" y1="736" y2="736" stroke="#bdcbb2" stroke-width="2"/>
+    <text x="84" y="794" font-size="34" font-weight="700">A census share is not a print run or a grading probability.</text>
+    <text x="84" y="852" font-size="24" fill="#52624a">Original arithmetic illustration · Method: PSA Population Perspective · satoshifinds.org/tools/population</text>
+  </g>
+</svg>

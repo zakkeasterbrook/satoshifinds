@@ -1,0 +1,46 @@
+# Editorial corrections and verification record — December 2, 2026
+
+This record covers a bounded review of the existing buying guides and market-news posts during the December 2 growth update. It does not certify every historical statement, price or specimen in the archive. Current public pages were fetched directly; primary publisher, manufacturer, grader and marketplace documentation was used for corrections. Sources below were checked on December 2, 2026.
+
+## Corrections made
+
+| Issue | Decision and affected content | Evidence |
+| --- | --- | --- |
+| One Piece Illustration Boxes described as December 4 releases without region | Added the explicit **December 11 US date**, preserving December 4 as Bandai's general date. Corrected the release article and its unposted X draft. | Bandai's [IB-09](https://en.onepiece-cardgame.com/products/ib09.html) and [IB-10](https://en.onepiece-cardgame.com/products/ib10.html) product pages. Both include the US exception that the product index omits. |
+| Mega Greninja ex League Battle Deck described as launching December 11 | Corrected to **November 13, 2026**, as listed in two official US sources. Updated the kids' gift guide and the release article. | Pokémon's [product page](https://www.pokemon.com/us/pokemon-tcg/product-gallery/mega-greninja-ex-league-battle-deck) and [November release roundup](https://www.pokemon.com/us/pokemon-news/check-out-every-pokemon-tcg-product-release-in-november-2026). Search-retrieved publisher text was available; direct product fetch returned an iframe-only page. |
+| ECLIPSE binder bundled with loose Platinum pages | Removed the incompatible bundle from the kids' guide, binder guide and last-minute IOU. Recalculated the ETB-plus-binder example to **$66.18** from the previously quoted $49.99 ETB list price and verified $16.19 binder sale price. | [ECLIPSE Jet Black](https://ultrapro.com/products/eclipse-9-pocket-pro-binder-jet-black) is a complete album with side-loading pockets. [Platinum pages](https://ultrapro.com/products/platinum-series-9-pocket-pages-25ct-for-standard-size-cards) have a 3-hole spine for 3-ring binders. |
+| An ETB called a complete starter kit | Clarified that the listed ETB contents are packs and accessories, not a ready-to-play 60-card deck. The existing Battle Academy suggestion remains the beginner path. | Pokémon's published ETB contents and the distinction from its ready-to-play deck products. No invented playability guarantee added. |
+| Populations said to only rise | Removed this certainty from both Goldin articles. Population records can be reclassified or corrected; the figures remain attributed, dated counts rather than a census of surviving cards. | [PSA's population search notes](https://www.psacard.com/Pop/Search) discuss later recognition of varieties and reholder updates; [PSA's report](https://www.psacard.com/Pop) also warns of data-entry errors. |
+| Valid certificate lookup treated as sufficient reassurance | Added the copied-number caveat and instructions to compare the item, holder and available reference photographs in the Goldin, Gold Star and RGB Mew posts. | [PSA's certificate verification page](https://www.psacard.com/cert) warns that genuine numbers can appear on counterfeit labels. |
+| Sold-search wording pointed to active eBay search | Changed price-comparison links to `EBAY_SOLD` placeholders in four articles. Root implementation supplies the sold/completed flags; active shopping links remain `EBAY`. | Inspection of live links showed no sold flags despite sold-link labels. This is a routing correction, not a claim to have authenticated each result. |
+| Public sold prices described as necessarily actual completed prices | Added the Best Offer limitation and Product Research link. | [eBay Product Research](https://www.ebay.com/help/selling/selling-tools/terapeak?id=4853) describes accepted-offer data; [eBay's offers guide](https://www.ebay.com/sellercenter/growth/seller-hub-discounts/offers-to-buyers-best-offer?rmvHdr=true) explains what public history can display. |
+| RGB Mew grading break-even could be mistaken for probability | Rewrote as a **23.7% threshold in a simplified PSA 9/10-only model** with the tracker's unverified fee assumption. Explicitly excludes lower grades, rejection and other costs. | Arithmetic from the article's existing figures: `(3985.09 − 3150) / (6674.27 − 3150)`. No prediction of grade outcome or return added. |
+| Gold Star premium arithmetic described as exact match | Flagged that `$242,777 × 1.22 = $296,188.94`, while the article reports a displayed result of `$296,188`. Retained the reported price; did not invent a rounding policy. | Recalculation using the stated hammer and premium. The difference is $0.94. |
+| Gold Star sales called different copies while identity was unconfirmed | Intro now describes separate sale records; it preserves the uncertainty over whether Goldin's October and November records concern the same specimen. Updated the unposted X hook. | Internal contradiction in the existing article's introduction and verification-limits section. |
+| Release period presented as factory printing period | Changed the original English Gold Star era's wording to releases, including its unposted X draft. | A release date does not establish the manufacturing window. |
+| ST-37 price left as unreadable | Replaced with directly verified **$16.99**, and linked its product page. Added primary verification of deck contents and PEB-01 pack contents. | Bandai [ST-37](https://en.onepiece-cardgame.com/products/st37.html), [ST-38](https://en.onepiece-cardgame.com/products/st38.html), [PEB-01](https://en.onepiece-cardgame.com/products/peb01.html). |
+| Future release written in past tense after early publication | Changed the last-minute guide's December 4 binder statement to a listed future release as of December 2. | Article date and announced date. |
+| Retail pickup described as eliminating counterfeit risk | Replaced with practical seller/receipt checks and a qualifier. | No retailer-collection method authenticates every product; [Pokémon's counterfeit guidance](https://support.pokemon.com/hc/en-us/articles/360002068953-Did-I-purchase-fake-or-counterfeit-cards) supplies warning signs. |
+
+## Claims checked and retained
+
+- **Flowing Fists calendar:** Pokémon's [November 19 press release](https://press.pokemon.com/en/MEDIA-ALERT-Z-Mega-Evolution-Pokemon-to-Debut-in-New-Pokemon-Trading-C) supports the January 23 prerelease start, February 4 digital availability and February 6, 2027 retail date. The article's paragraph was paraphrased and linked directly.
+- **Large Goldin results:** Goldin's own [company LinkedIn page](https://in.linkedin.com/company/goldin) describes the $2.44 million Squirtle and $1,830,012 TAG 8 Illustrator results. The unusual scale alone is not a reason to delete a reported result. [Star City Games' report](https://articles.starcitygames.com/news/vintage-pokemon-cards-sell-for-over-seven-figures-at-auction/) independently carries the same major results, but is secondary evidence. This pass does not certify settlement or every lot amount.
+- **Bandai's 2027 dates:** the [English product index](https://en.onepiece-cardgame.com/products/) supports the EB-06, OP-19 and PEB-01 dates already in the article. Product-specific pages supersede abbreviated index entries for regional exceptions.
+
+## Unresolved evidence and boundaries
+
+1. The RGB Mew counts remain explicitly attributed to Collectr and BetterPop; no direct, matching PSA population rows were retrieved. A social account's population statement is not upgraded to a verified PSA census.
+2. Secondary market trackers disagree on sale windows and price marks. Existing qualified prices remain attributed to their providers. No aggregate was relabelled as a live valuation.
+3. Several Goldin lot pages returned JavaScript-only or unavailable text. This pass retains prior source attribution and stated limits; it does not claim a fresh verification of every original lot or the payment of every sale.
+4. The US 30th Celebration Binder Collection release remains attributed to ICv2 because the current US page could not be read directly. Older UK publisher text has a different month. Region and source must remain attached to the date.
+5. Supply prices are dated snapshots before tax/shipping, not guaranteed checkout prices. No stock counts, commission rates or revenue were invented.
+6. The full 1st Edition, No Rarity, Carddass and historical specimen archives need their own claim-by-claim review. This pass should not be described as a complete factual certification of the site.
+
+## Implementation and validation
+
+- Added `updated: "2026-12-02"` to the seven edited blog posts.
+- Preserved reported auction totals, existing images and the original publication dates. Added visible correction or method notes to major corrected posts.
+- Changed X drafts only; no social posts or other messages were sent.
+- Main integration must validate `EBAY_SOLD` tokens and regenerate any generated article/share data after merging these content edits.
+- A small text sanity check and `git diff --check` cover the bounded edits; full content/build validation belongs to the root integration after the new token helper lands.

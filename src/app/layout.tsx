@@ -1,7 +1,6 @@
 import type { Metadata, Viewport } from "next";
 import type { ReactNode } from "react";
-import { Analytics } from "@vercel/analytics/next";
-import { SpeedInsights } from "@vercel/speed-insights/next";
+import GrowthAnalytics from "../components/GrowthAnalytics";
 
 import SiteHeader from "../components/SiteHeader";
 import SiteFooter from "../components/SiteFooter";
@@ -87,10 +86,7 @@ export default function RootLayout({
   children: ReactNode;
 }>) {
   return (
-    <html lang="en">
-      <head>
-        <meta name="impact-site-verification" {...{value: "eb2daa02-752a-4c67-9310-927495f41433"}} />
-      </head>
+    <html lang="en" data-scroll-behavior="smooth">
       <body>
         <JsonLd data={siteJsonLd()} />
         <a className="skip-to-content" href="#content">
@@ -102,8 +98,7 @@ export default function RootLayout({
         {children}
 
         <SiteFooter />
-        <Analytics />
-        <SpeedInsights />
+        <GrowthAnalytics />
       </body>
     </html>
   );

@@ -163,3 +163,7 @@ The RSS feed at `/blog/rss.xml` uses each post's `description` only, not the bod
 5. Run `npm run check` (and `npm run build` before opening a PR). Both must pass.
 
 The public index is newest `date` first. The RSS feed is at `/blog/rss.xml`. Each post ends with up to three related posts, ranked by shared tags, then the same `category`, then recency. If nothing shares a tag, the most recent other posts are shown instead.
+
+## Sold comparisons and attribution
+
+Use `{{EBAY_SOLD:exact card and grade}}` for sold-filter comparisons and `{{EBAY:exact card and grade}}` for available listings. Sold filters do not guarantee that an accepted Best Offer amount is visible. Explain that limitation in price comparisons. Approved eBay links include a static article placement in `customid`; no visitor identity or email is included.

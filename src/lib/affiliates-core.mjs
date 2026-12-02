@@ -160,6 +160,26 @@ export function ebayLink(query, env = process.env) {
   };
 }
 
+/** A sold-result comparison is a different destination from available stock. */
+export function ebaySoldLink(query, env = process.env) {
+  const result = ebayLink(query, env);
+  const url = new URL(result.href);
+  url.searchParams.set("LH_Sold", "1");
+  url.searchParams.set("LH_Complete", "1");
+  url.searchParams.set("_sop", "13");
+  return { ...result, href: url.href };
+}
+
+/** Stable editorial placement, never a visitor identifier. EPN supports customid. */
+export function withEbayPlacement(result, placement) {
+  if (!result.affiliate || result.program !== "ebay") return result;
+  const customId = String(placement || "").toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "").slice(0, 160);
+  if (!customId) return result;
+  const url = new URL(result.href);
+  if (!url.searchParams.has("customid")) url.searchParams.set("customid", customId);
+  return { ...result, href: url.href };
+}
+
 function wrapEbay(destination, id) {
   return appendParams(destination, {
     mkcid: "1",
@@ -276,6 +296,7 @@ export function buildAffiliateLink(programKey, destination, env = process.env) {
 const PLACEHOLDER = /\{\{([^{}]+)\}\}/g;
 const AFFILIATE_TOKEN = /^AFFILIATE:([A-Za-z]+)(?::(https:\/\/[^}]+))?$/i;
 const EBAY_TOKEN = /^EBAY:(.*)$/i;
+const EBAY_SOLD_TOKEN = /^EBAY_SOLD:(.*)$/i;
 
 /**
  * Replace {{AFFILIATE:PROGRAM}}, {{AFFILIATE:PROGRAM:https://...}}, and
@@ -286,6 +307,7 @@ const EBAY_TOKEN = /^EBAY:(.*)$/i;
 export function resolveAffiliatePlaceholders(markdown, options = {}) {
   const env = options.env ?? process.env;
   const source = options.source ?? "content";
+  const placement = options.placement ?? "";
   const text = String(markdown ?? "");
   const urls = [];
   const errors = [];
@@ -304,7 +326,7 @@ export function resolveAffiliatePlaceholders(markdown, options = {}) {
         return full;
       }
       try {
-        const result = buildAffiliateLink(key, dest, env);
+        const result = withEbayPlacement(buildAffiliateLink(key, dest, env), placement);
         if (result.affiliate) urls.push(result.href);
         return result.href;
       } catch (error) {
@@ -313,19 +335,20 @@ export function resolveAffiliatePlaceholders(markdown, options = {}) {
       }
     }
 
-    const ebay = EBAY_TOKEN.exec(trimmed);
+    const sold = EBAY_SOLD_TOKEN.exec(trimmed);
+    const ebay = sold || EBAY_TOKEN.exec(trimmed);
     if (ebay) {
       const query = ebay[1].trim();
       if (!query) {
         errors.push(`${source}: ${full} is missing search terms. Use {{EBAY:search terms}}.`);
         return full;
       }
-      const result = ebayLink(query, env);
+      const result = withEbayPlacement(sold ? ebaySoldLink(query, env) : ebayLink(query, env), placement ? `${placement}-${sold ? "sold" : "active"}` : "");
       if (result.affiliate) urls.push(result.href);
       return result.href;
     }
 
-    if (/^AFFILIATE:/i.test(trimmed) || /^EBAY$/i.test(trimmed) || /^EBAY:/i.test(trimmed)) {
+    if (/^AFFILIATE:/i.test(trimmed) || /^EBAY(?:_SOLD)?(?::|$)/i.test(trimmed)) {
       errors.push(
         `${source}: invalid affiliate placeholder ${full}. Use {{AFFILIATE:PROGRAM}}, {{AFFILIATE:PROGRAM:https://example.com/path}}, or {{EBAY:search terms}}.`,
       );

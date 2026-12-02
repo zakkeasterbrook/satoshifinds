@@ -1,937 +1,145 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import Image from "next/image";
-
-import { Arrow } from "../components/Icons";
-import XFeed from "../components/XFeed";
-import ReportCards from "../components/ReportCards";
-import ProjectCards from "../components/ProjectCards";
-import StayConnected from "../components/StayConnected";
 import EmailSignup from "../components/EmailSignup";
-import GiftSeasonBanner from "../components/GiftSeasonBanner";
-
-import { isDecemberInNewYork } from "../lib/gifts.mjs";
-import { reportMetas } from "../lib/reports";
+import { getVisibleBlogPosts } from "../lib/blog";
 import { cards, coverageLabel } from "../lib/pikachu";
 import { defaultTitle, pageMetadata } from "../lib/page-metadata";
-import { site } from "../lib/site";
+import { getProjects } from "../lib/projects";
+import { displayDate } from "../lib/reports";
+import { isDecemberInNewYork } from "../lib/gifts.mjs";
+import book from "../data/carddass/book.json";
+import carddass from "../data/carddass/catalog.json";
+import specials from "../data/carddass/specials.json";
+import imageRights from "../../data/image-rights.json";
+import styles from "./home.module.css";
 
 export const revalidate = 3600;
-
 export const metadata: Metadata = pageMetadata({
   title: defaultTitle,
-  description:
-    "Independent research into trading cards, games, toys, and rare collectibles. Illustrated archives, original sources, and detailed reports from Satoshi Finds.",
+  description: "Know what you collect. Explore Pokémon card archives, photographed variants, original research, practical buying guides, and free collector tools.",
   path: "/",
 });
 
 export default function Home() {
-  const latestReports = reportMetas().slice(0, 3);
-
+  const posts = getVisibleBlogPosts();
+  const featuredPost = posts.find((post) => post.slug === "how-to-read-psa-population-reports") || posts[0];
+  const featuredImageCredit = (imageRights.images as { file: string; kind: string; author?: string; title?: string; source_url?: string; license?: string; license_url?: string }[])
+    .find((entry) => entry.file === featuredPost?.heroImage && entry.kind === "third-party");
+  const recentPosts = posts.filter((post) => post.slug !== featuredPost?.slug).slice(0, 3);
+  const kfc = getProjects().find((project) => project.slug === "1998-kfc-pokemon");
   const timelineYears = [...new Set(cards.map((card) => card.year))]
     .sort((a, b) => a - b)
-    .map((year) => ({
-      year,
-      count: cards.filter((card) => card.year === year).length,
-    }));
+    .map((year) => ({ year, count: cards.filter((card) => card.year === year).length }));
+  const largestYearCount = Math.max(1, ...timelineYears.map((item) => item.count));
+  const peakYear = [...timelineYears].sort((a, b) => b.count - a.count)[0];
 
   return (
-    <main id="content" className="satoshi-home">
-      <style>{HOME_STYLES}</style>
-      {isDecemberInNewYork() && <GiftSeasonBanner />}
-
-      <section className="home-hero wrap sf-home-hero">
-        <div className="home-hero-copy">
-          <p className="kicker">
-            <span className="signal-dot" aria-hidden="true" />
-            SATOSHI FINDS / FOLLOW THE CURIOSITY
-          </p>
-
-          <h1>
-            Rare finds.
-            <br />
-            <em>Real history.</em>
-          </h1>
-
-          <p className="hero-deck">
-            I’m Satoshi. I collect the things that make me stop and ask:
-            what’s the story behind that?
-          </p>
-
-          <p className="home-intro-note">
-            Sometimes it starts with a card. Sometimes a forgotten toy, an
-            old advertisement, or something nobody thought to save. This is
-            where I follow those questions and document what I find.
-          </p>
-
-          <div className="actions">
-            <a className="button primary" href="#research">
-              Explore the research <Arrow />
-            </a>
-
-            <a
-              className="text-link"
-              href={site.x}
-              target="_blank"
-              rel="noopener noreferrer"
-            >
-              Follow @satoshifinds <Arrow diagonal />
-            </a>
+    <main id="content" className={styles.home}>
+      {isDecemberInNewYork() && (
+        <aside className={styles.seasonal} aria-label="Seasonal gift guide">
+          <div className={styles.container}>
+            <span>GIVING TO A COLLECTOR?</span>
+            <Link href="/gifts">Find a Pokémon gift by age and budget</Link>
           </div>
-
-          <div className="home-principles" aria-label="Research approach">
-            <span>Look closely.</span>
-            <span>Follow the evidence.</span>
-            <span>Keep the story.</span>
+        </aside>
+      )}
+      <section className={`${styles.container} ${styles.hero}`} aria-labelledby="home-title">
+        <div className={styles.heroCopy}>
+          <p className={styles.eyebrow}>INDEPENDENT COLLECTIBLE RESEARCH</p>
+          <h1 id="home-title">Know what<br />you <em>collect.</em></h1>
+          <p className={styles.heroDeck}>Look past the listing. Discover the history, examine the details, and make your next collecting decision with better evidence.</p>
+          <div className={styles.actions}>
+            <Link className={styles.primaryButton} href="/collections">Explore the archives</Link>
+            <Link className={styles.secondaryButton} href="/buying-guides">Buy with better information</Link>
           </div>
+          <p className={styles.heroNote}>Real scans. Linked sources. Room for what we don’t yet know.</p>
         </div>
-
-        <div className="finds-desk">
-          <div className="desk-label">
-            <span>FROM THE RESEARCH DESK</span>
-            <span>LOOK CLOSER ↗</span>
-          </div>
-
-          <div className="desk-images">
-            <Image
-              className="desk-book"
-              src="/before-the-booster/cover.webp"
-              width={1100}
-              height={1556}
-              alt="Before the Booster, the Satoshi Finds research book about 1996 Pocket Monsters Carddass"
-              priority
-              sizes="(max-width: 800px) 70vw, 380px"
-            />
-
-            <Image
-              className="desk-card"
-              src="/archive/pikachu/thumbs/P006.webp"
-              width={898}
-              height={1253}
-              alt="Japanese No Rarity Pikachu specimen from the archive"
-              sizes="(max-width: 800px) 50vw, 270px"
-              loading="eager"
-            />
-          </div>
-
-          <div className="desk-caption">
-            <span>THE FIND IS ONLY THE START.</span>
-            <b aria-hidden="true">s.</b>
-          </div>
-        </div>
-      </section>
-
-      <div className="interest-strip">
-        <div className="wrap">
-          <span>NO SINGLE CATEGORY</span>
-          <b>Trading cards</b>
-          <i aria-hidden="true">✳</i>
-          <b>Video games</b>
-          <i aria-hidden="true">✳</i>
-          <b>Toys &amp; figures</b>
-          <i aria-hidden="true">✳</i>
-          <b>Pop culture</b>
-          <i aria-hidden="true">✳</i>
-          <b>The unexpected</b>
-        </div>
-      </div>
-
-      <section className="section wrap" id="research">
-        <div className="section-head">
-          <div>
-            <p className="kicker">PICK A RABBIT HOLE</p>
-            <h2>The research starts here.</h2>
-          </div>
-
-          <Link className="text-link" href="/collections">
-            All archives <Arrow />
-          </Link>
-        </div>
-
-        <div className="archive-feature-grid">
-          <Link
-            className="archive-feature pikachu-feature"
-            href="/pikachu"
-          >
-            <div className="archive-feature-copy">
-              <span className="kicker">THE PIKACHU ARCHIVE</span>
-
-              <h3>
-                One character.
-                <br />
-                A history in cards.
-              </h3>
-
-              <p>
-                Follow the timeline through Japanese and English cards,
-                promotions, and print variants. Flip the scans, open an
-                individual record, and explore the evidence behind each
-                entry.
-              </p>
-
-              <span className="feature-meta">
-                {coverageLabel} · {cards.length} cataloged entries
-              </span>
-
-              <div className="home-feature-tags">
-                <span>Visual timeline</span>
-                <span>Fronts &amp; backs</span>
-                <span>Individual records</span>
-              </div>
-
-              <span className="text-link">
-                Explore the Pikachu timeline <Arrow />
-              </span>
-            </div>
-
-            <div className="feature-scan">
-              <Image
-                src="/archive/pikachu/thumbs/P006.webp"
-                alt="Japanese No Rarity Pikachu"
-                width={898}
-                height={1253}
-                sizes="(max-width: 800px) 40vw, 220px"
-              />
-            </div>
-          </Link>
-
-          <Link
-            className="archive-feature carddass-feature"
-            href="/carddass"
-          >
-            <div className="archive-feature-copy">
-              <span className="kicker">
-                1996 POCKET MONSTERS CARDDASS
-              </span>
-
-              <h3>
-                Before
-                <br />
-                the Booster.
-              </h3>
-
-              <p>
-                Explore Part 1 and Part 2 through the illustrated book,
-                individual card records, photographed reverses, English
-                interpretations, and complete set views.
-              </p>
-
-              <span className="feature-meta">
-                Parts 1 &amp; 2 · 237 illustrated pages
-              </span>
-
-              <div className="home-feature-tags">
-                <span>Complete set views</span>
-                <span>Reverse photographs</span>
-                <span>Read the book</span>
-              </div>
-
-              <span className="text-link">
-                Enter the Carddass archive <Arrow />
-              </span>
-            </div>
-
-            <div className="feature-book">
-              <Image
-                src="/before-the-booster/cover.webp"
-                alt="Before the Booster book cover"
-                width={1100}
-                height={1556}
-                sizes="(max-width: 800px) 40vw, 220px"
-              />
-            </div>
-          </Link>
-        </div>
-
-        {timelineYears.length > 0 && (
-          <aside
-            className="home-year-index"
-            aria-labelledby="home-timeline-title"
-          >
-            <div className="home-year-intro">
-              <p className="kicker">A QUICK WAY INTO THE ARCHIVE</p>
-
-              <h3 id="home-timeline-title">
-                Pick a year.
-                <br />
-                Follow the details.
-              </h3>
-
-              <p>
-                Browse the Pikachu timeline by catalog year. Each record
-                keeps its date notes, sources, and image qualifications.
-              </p>
-            </div>
-
-            <nav
-              className="home-year-links"
-              aria-label="Browse the Pikachu timeline by year"
-            >
-              {timelineYears.map(({ year, count }) => (
-                <Link
-                  href={`/pikachu#timeline-${year}`}
-                  key={year}
-                  aria-label={`Browse ${year}: ${count} Pikachu archive entries`}
-                >
-                  <span className="home-year-number">{year}</span>
-
-                  <span className="home-year-count">
-                    {count} {count === 1 ? "entry" : "entries"}
-                  </span>
-
-                  <Arrow diagonal />
-                </Link>
-              ))}
-            </nav>
-          </aside>
-        )}
-
-        <div className="section-head project-home-heading">
-          <div>
-            <p className="kicker">COLLECTIBLES, IN CONTEXT</p>
-            <h2>Every find has a home.</h2>
-          </div>
-
-          <Link className="text-link" href="/collections#projects">
-            All projects <Arrow />
-          </Link>
-        </div>
-
-        <p className="home-section-intro">
-          A single object can lead to an entire report. A promotion can
-          become an archive of its own. Explore the collections and
-          investigations taking shape.
-        </p>
-
-        <ProjectCards limit={6} />
-
-        <Link className="home-kfc-link" href="/research/1998-kfc-pokemon">
-          <div>
-            <span className="kicker">FROM THE ARCHIVE / 1998 KFC</span>
-            <h3>A different kind of Pokémon meal.</h3>
-            <p>
-              Explore the promotion, its seven card designs, and the
-              collectibles that brought Pokémon to the dinner table.
-            </p>
-          </div>
-
-          <span className="text-link">
-            Open the KFC report <Arrow />
-          </span>
-        </Link>
-
-        <Link className="journal-door" href="/stories">
-          <span className="kicker">THE STORIES &amp; REPORTS</span>
-
-          <h3>There’s always another rabbit hole.</h3>
-
-          <p>
-            Research reports, collection notes, and the next discovery.
-            Pokémon, One Piece, SpongeBob, or something completely
-            unexpected. If there’s a story worth documenting, it belongs
-            here.
-          </p>
-
-          <span className="text-link">
-            Explore the stories <Arrow />
-          </span>
-        </Link>
-      </section>
-
-      <section className="archive-feature-band">
-        <div className="section wrap">
-          <div className="section-head">
-            <div>
-              <p className="kicker">LATEST FROM THE RESEARCH DESK</p>
-              <h2>Stories worth keeping.</h2>
-            </div>
-
-            <Link className="text-link" href="/stories">
-              All reports <Arrow />
+        <figure className={styles.specimenDesk}>
+          <div className={styles.deskHeader}><span>LOOK CLOSER</span><span>SATOSHI FINDS / RESEARCH DESK</span></div>
+          <div className={styles.specimens}>
+            <span className={styles.orbit} aria-hidden="true" />
+            <span className={styles.specimenYear} aria-hidden="true">1996</span>
+            <Link href="/carddass/read" className={styles.heroBook} aria-label="Read Before the Booster, the Carddass research book">
+              <Image src="/before-the-booster/cover.webp" width={1100} height={1556} alt="Before the Booster, Satoshi’s illustrated reference to 1996 Pocket Monsters Carddass" loading="eager" fetchPriority="high" sizes="(max-width: 600px) 48vw, (max-width: 960px) 33vw, 280px" />
             </Link>
+            <Link href="/pikachu/P006" className={styles.heroCard} aria-label="Examine the Japanese No Rarity Pikachu record">
+              <Image src="/archive/pikachu/thumbs/P006.webp" width={898} height={1253} alt="Japanese No Rarity Pikachu card from the archive" loading="eager" sizes="(max-width: 600px) 40vw, (max-width: 960px) 28vw, 225px" />
+            </Link>
+            <div className={styles.specimenTag}><span>ONE DETAIL. A DIFFERENT STORY.</span><strong>The missing rarity symbol.</strong><Link href="/pikachu/P006">Open the specimen record</Link></div>
           </div>
-
-          {latestReports.length > 0 ? (
-            <ReportCards reports={latestReports} />
-          ) : (
-            <div className="home-report-empty">
-              <h3>The next story is taking shape.</h3>
-              <p>
-                Explore the current archives or follow @satoshifinds for
-                research updates.
-              </p>
-              <Link className="text-link" href="/collections">
-                Browse the archives <Arrow />
-              </Link>
-            </div>
-          )}
+          <figcaption><span>Explore the images, sources, and qualifications in each record.</span><b aria-hidden="true">s.</b></figcaption>
+        </figure>
+      </section>
+      <section className={styles.proofBand} aria-label="Current publication coverage">
+        <div className={`${styles.container} ${styles.proofGrid}`}>
+          <Link href="/pikachu"><strong>{cards.length}</strong><span>Pikachu archive entries</span></Link>
+          <Link href="/carddass/catalog"><strong>{carddass.length + specials.length}</strong><span>Carddass catalog records</span></Link>
+          <Link href="/carddass/read"><strong>{book.pages.length}</strong><span>Illustrated book pages</span></Link>
+          <Link href="/blog"><strong>{posts.length}</strong><span>Published collecting guides &amp; posts</span></Link>
         </div>
       </section>
-
-      <section
-        className="section wrap home-approach"
-        aria-labelledby="home-approach-title"
-      >
-        <div className="section-head">
-          <div>
-            <p className="kicker">WHAT GOES INTO THE WORK</p>
-            <h2 id="home-approach-title">
-              The small details matter.
-            </h2>
-          </div>
-
-          <Link className="text-link" href="/about">
-            About Satoshi Finds <Arrow />
-          </Link>
+      <section className={`${styles.container} ${styles.section}`} aria-labelledby="start-title">
+        <div className={styles.sectionHeading}><div><p className={styles.eyebrow}>THE COLLECTOR’S DESK</p><h2 id="start-title">A better place to start.</h2></div><p>Find the context before you commit to the card.</p></div>
+        <div className={styles.pathGrid}>
+          <Link href="/collections" className={styles.pathCard}><span className={styles.pathIcon} aria-hidden="true">✳</span><h3>Identify the find.</h3><p>Compare scans, print variants, card backs, and the evidence behind the date.</p><span className={styles.inlineLink}>Browse research archives</span></Link>
+          <Link href="/tools" className={styles.pathCard}><span className={styles.pathIcon} aria-hidden="true">＋</span><h3>Work out the numbers.</h3><p>Understand a population report and calculate what a purchase will really cost.</p><span className={styles.inlineLink}>Open free collector tools</span></Link>
+          <Link href="/buying-guides" className={styles.pathCard}><span className={styles.pathIcon} aria-hidden="true">▤</span><h3>Choose with context.</h3><p>Read practical guides to buying, grading, storing, and protecting your collection.</p><span className={styles.inlineLink}>Explore buying guides</span></Link>
         </div>
-
-        <div className="home-approach-grid">
-          <article>
-            <span className="home-approach-number" aria-hidden="true">
-              01
-            </span>
-
-            <h3>Look at the whole object.</h3>
-
-            <p>
-              The front gets the attention. The back, packaging, fine
-              print, and distribution can tell a different part of the
-              story.
-            </p>
+      </section>
+      <section className={`${styles.container} ${styles.section} ${styles.archiveSection}`} id="research" aria-labelledby="archives-title">
+        <div className={styles.sectionHeading}><div><p className={styles.eyebrow}>THE ORIGINAL RESEARCH</p><h2 id="archives-title">Go beyond the front of the card.</h2></div><Link className={styles.inlineLink} href="/collections">All research archives</Link></div>
+        <div className={styles.archiveGrid}>
+          <article className={styles.bookFeature}>
+            <div className={styles.bookCopy}>
+              <p className={styles.eyebrow}>JAPAN / BANDAI / 1996</p><h3>Before<br /><em>the Booster.</em></h3>
+              <p>The Carddass story, from vending machines to the illustrations on the back. Read the book, compare red and green, and follow the sources.</p>
+              <p className={styles.featureMeta}>{book.pages.length} illustrated pages · Parts 1 &amp; 2</p>
+              <div className={styles.actions}><Link className={styles.lightButton} href="/carddass/read">Read the book</Link><Link className={styles.inlineLink} href="/carddass/catalog">Browse the catalog</Link></div>
+            </div>
+            <Link className={styles.archiveBook} href="/carddass/read" tabIndex={-1} aria-hidden="true"><Image src="/before-the-booster/cover.webp" width={1100} height={1556} alt="" sizes="(max-width: 600px) 48vw, 250px" /></Link>
           </article>
-
-          <article>
-            <span className="home-approach-number" aria-hidden="true">
-              02
-            </span>
-
-            <h3>Make the evidence visible.</h3>
-
-            <p>
-              Scans, original materials, and linked sources let you
-              follow the research. Uncertain dates and shared image
-              references should be easy to recognize.
-            </p>
-          </article>
-
-          <article>
-            <span className="home-approach-number" aria-hidden="true">
-              03
-            </span>
-
-            <h3>Leave room to learn more.</h3>
-
-            <p>
-              A clearer photograph or a newly found source can change
-              the record. These archives are built to grow as the
-              evidence improves.
-            </p>
+          <article className={styles.pikachuFeature}>
+            <div><p className={styles.eyebrow}>THE PIKACHU ARCHIVE / {coverageLabel}</p><h3>One character.<br />So many stories.</h3><p>Promotions, packaging, print differences, and the details a listing title can miss.</p><Link className={styles.inlineLink} href="/pikachu">Explore {cards.length} cataloged entries</Link></div>
+            <div className={styles.pikachuScans} aria-hidden="true"><Image src="/archive/pikachu/thumbs/P002.webp" width={600} height={850} alt="" sizes="(max-width: 600px) 30vw, 130px" /><Image src="/archive/pikachu/thumbs/P005.webp" width={600} height={850} alt="" sizes="(max-width: 600px) 30vw, 130px" /><Image src="/archive/pikachu/thumbs/P006.webp" width={898} height={1253} alt="" sizes="(max-width: 600px) 30vw, 130px" /></div>
           </article>
         </div>
+        {kfc && <Link href={`/research/${kfc.slug}`} className={styles.kfcFeature}><div className={styles.kfcImage}><Image src={kfc.cover} width={350} height={400} alt={kfc.coverAlt} sizes="110px" /></div><div><p className={styles.eyebrow}>A PROMOTION WORTH REMEMBERING</p><h3>Seven little cards. The 1998 KFC Pokémon story.</h3><p>The mini-card designs, the shared reverse, and the objects that put the promotion in context.</p></div><span className={styles.inlineLink}>Open the collection study</span></Link>}
       </section>
-
-      <section
-        className="section wrap social-section"
-        id="from-x"
-        aria-labelledby="home-social-title"
-      >
-        <div className="social-copy">
-          <p className="kicker">THE CONVERSATION CONTINUES ON X</p>
-
-          <h2 id="home-social-title">
-            Follow
-            <br />
-            <em>the next find.</em>
-          </h2>
-
-          <p>
-            New discoveries, close looks at unusual collectibles,
-            conversations with other collectors, and updates as the
-            research develops.
-          </p>
-
-          <a
-            className="text-link"
-            href={site.x}
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            Follow @satoshifinds <Arrow diagonal />
-          </a>
-
-          <div className="desk-note">
-            <span className="kicker">HAVE SOMETHING TO ADD?</span>
-
-            <h3>
-              A clearer scan.
-              <br />
-              A forgotten source.
-              <br />
-              A detail I missed.
-            </h3>
-
-            <p>
-              A piece of original packaging or a photograph sitting in
-              someone’s collection might answer a question the archive
-              couldn’t.
-            </p>
-
-            <Link className="text-link" href="/about#contribute">
-              Contribute to the record <Arrow />
-            </Link>
+      {peakYear && (
+        <section className={`${styles.container} ${styles.coverage}`} aria-labelledby="coverage-title">
+          <div className={styles.coverageCopy}><p className={styles.eyebrow}>INSIDE OUR DATA</p><h2 id="coverage-title">The record,<br /><em>with its limits.</em></h2><p>{peakYear.year} has the most entries in our Pikachu archive: <strong>{peakYear.count} of {cards.length}</strong>. Open any year to compare the actual records.</p><p className={styles.dataCaveat}>These are counts of our catalog entries, including variants. They measure archive coverage—not print runs, surviving supply, or rarity.</p><Link href="/data" className={styles.inlineLink}>Explore and download the data</Link></div>
+          <figure className={styles.yearChart}><figcaption>Pikachu archive entries by catalog year</figcaption><ul>{timelineYears.map((item) => <li key={item.year}><Link href={`/pikachu#timeline-${item.year}`} aria-label={`Explore ${item.count} Pikachu archive entries from ${item.year}`}><span className={styles.chartYear}>{item.year}</span><span className={styles.chartTrack}><span className={styles.chartFill} style={{ width: `${(item.count / largestYearCount) * 100}%` }} /></span><strong>{item.count}</strong></Link></li>)}</ul><p>Calculated from the current <Link href="/pikachu">Pikachu catalog</Link>. Research dates and image qualifications remain in each record.</p></figure>
+        </section>
+      )}
+      <section className={styles.toolsBand} aria-labelledby="tools-title">
+        <div className={`${styles.container} ${styles.section}`}>
+          <div className={styles.sectionHeading}><div><p className={styles.eyebrow}>USE THE RESEARCH</p><h2 id="tools-title">Better questions.<br /><em>Better collecting.</em></h2></div><Link className={styles.lightButton} href="/tools">All collector tools</Link></div>
+          <div className={styles.toolsGrid}>
+            <Link href="/tools/population" className={styles.toolCard}><span className={styles.toolLabel}>THE POPULATION REPORT LAB</span><div className={styles.populationPreview} aria-hidden="true"><span>POP 1</span><b>≠</b><span>ONE OF ONE</span></div><h3>A census is only part of the story.</h3><p>Calculate grade shares, compare dated snapshots, and keep the report’s scope visible.</p><span className={styles.inlineLink}>Explore the population lab</span></Link>
+            <Link href="/tools/buying-cost" className={styles.toolCard}><span className={styles.toolLabel}>THE BUYING COST CALCULATOR</span><div className={styles.costPreview} aria-hidden="true"><span>Price</span><b>+</b><span>Fees</span><b>+</b><span>Shipping</span></div><h3>The winning bid isn’t the whole bill.</h3><p>Plan for the costs around a purchase before deciding what you’re comfortable spending.</p><span className={styles.inlineLink}>Calculate your buying cost</span></Link>
           </div>
-        </div>
-
-        <XFeed />
-      </section>
-
-      <section className="support-banner">
-        <div className="wrap">
-          <div>
-            <p className="kicker">
-              HELP BUY IT. DOCUMENT IT. SHARE ITS HISTORY.
-            </p>
-
-            <h2>
-              Help make the
-              <br />
-              next find possible.
-            </h2>
-
-            <p>
-              Every donation goes toward buying and documenting
-              collectibles for Satoshi Finds. Your support helps bring
-              more objects into the research, capture the details, and
-              share their stories.
-            </p>
-          </div>
-
-          <div className="support-banner-actions">
-            <Link className="button cream" href="/support">
-              Support the research <Arrow />
-            </Link>
-
-            <span>Bitcoin · Solana · Any amount helps</span>
-
-            <Link className="text-link" href="/about#contribute">
-              Share a source or contribute a scan <Arrow />
-            </Link>
-          </div>
+          <p className={styles.toolNote}>Free to use. Enter your own numbers. No account required.</p>
         </div>
       </section>
-
-      <EmailSignup />
-      <StayConnected />
+      {featuredPost && (
+        <section className={`${styles.container} ${styles.section}`} aria-labelledby="reading-title">
+          <div className={styles.sectionHeading}><div><p className={styles.eyebrow}>FROM THE RESEARCH DESK</p><h2 id="reading-title">Worth a closer read.</h2></div><Link className={styles.inlineLink} href="/blog">Browse all {posts.length} posts</Link></div>
+          <div className={styles.readingGrid}>
+            <article className={styles.featuredArticle}>
+              <Link href={`/blog/${featuredPost.slug}`} className={styles.featuredImage} tabIndex={-1} aria-hidden="true">{featuredPost.heroImage && !featuredPost.heroImage.startsWith("https://") ? <Image src={featuredPost.heroImage} alt="" fill sizes="(max-width: 800px) 90vw, 600px" /> : <span className={styles.articleWordmark}>Look<br /><em>closer.</em></span>}<span className={styles.articleBadge}>THE READING LIST</span></Link>
+              {featuredImageCredit && <p className={styles.imageCredit}><a href={featuredImageCredit.source_url} target="_blank" rel="noopener noreferrer">{featuredImageCredit.title || "Photograph"}</a> by {featuredImageCredit.author}. <a href={featuredImageCredit.license_url} target="_blank" rel="noopener noreferrer">{featuredImageCredit.license}</a>. Resized and cropped for this preview.</p>}
+              <div className={styles.featuredArticleCopy}><p className={styles.articleMeta}><time dateTime={featuredPost.date}>{displayDate(featuredPost.date)}</time><span>{featuredPost.minutes} min read</span></p><h3><Link href={`/blog/${featuredPost.slug}`}>{featuredPost.title}</Link></h3><p>{featuredPost.description}</p><Link className={styles.inlineLink} href={`/blog/${featuredPost.slug}`}>Read the full guide</Link></div>
+            </article>
+            <div className={styles.recentList}>{recentPosts.map((post) => <article className={styles.recentArticle} key={post.slug}><p className={styles.articleMeta}><time dateTime={post.date}>{displayDate(post.date)}</time><span>{post.minutes} min read</span></p><h3><Link href={`/blog/${post.slug}`}>{post.title}</Link></h3><p>{post.description}</p><Link className={styles.inlineLink} href={`/blog/${post.slug}`}>Read the guide</Link></article>)}</div>
+          </div>
+        </section>
+      )}
+      <section className={`${styles.container} ${styles.standard}`} aria-labelledby="standards-title">
+        <div><p className={styles.eyebrow}>RARE FINDS. REAL HISTORY.</p><h2 id="standards-title">The evidence stays<br />with the story.</h2></div>
+        <div className={styles.standardCopy}><p>Sources you can open. Dates attached to changing figures. Image references identified as references. A clear distinction between what an object shows and what we infer.</p><p>See something we missed? A better scan, original packaging, or a contemporary advertisement can improve the record.</p><div className={styles.actions}><Link className={styles.secondaryButton} href="/about#contribute">Contribute a source</Link><Link className={styles.inlineLink} href="/support">Support the research</Link></div></div>
+      </section>
+      <EmailSignup heading="Keep a place at the research desk." tag="home" />
     </main>
   );
 }
-
-const HOME_STYLES = `
-  .satoshi-home {
-    --home-ink: #254536;
-    --home-muted: var(--muted);
-    --home-line: #d1d9c8;
-    --home-paper: #f8f6ed;
-    --home-wash: #e8ecdf;
-    --home-accent: #9e552e;
-  }
-
-  .satoshi-home #research,
-  .satoshi-home #from-x {
-    scroll-margin-top: 32px;
-  }
-
-  .satoshi-home .home-principles {
-    display: flex;
-    flex-wrap: wrap;
-    gap: 10px 22px;
-    margin-top: 32px;
-    padding-top: 20px;
-    border-top: 1px solid var(--home-line);
-    color: var(--home-muted);
-    font-size: 10px;
-    line-height: 1.6;
-    letter-spacing: 0.35px;
-  }
-
-  .satoshi-home .home-principles span {
-    display: inline-flex;
-    align-items: center;
-    gap: 8px;
-  }
-
-  .satoshi-home .home-principles span::before {
-    content: "";
-    width: 4px;
-    height: 4px;
-    border-radius: 50%;
-    background: var(--home-accent);
-    flex: 0 0 auto;
-  }
-
-  .satoshi-home .home-feature-tags {
-    display: flex;
-    flex-wrap: wrap;
-    gap: 7px;
-    margin: 17px 0 21px;
-  }
-
-  .satoshi-home .home-feature-tags span {
-    display: inline-flex;
-    align-items: center;
-    padding: 5px 8px;
-    border: 1px solid currentColor;
-    border-radius: 3px;
-    font-size: 9px;
-    line-height: 1.45;
-    opacity: 0.8;
-  }
-
-  .satoshi-home .archive-feature {
-    min-width: 0;
-  }
-
-  .satoshi-home .archive-feature-copy {
-    min-width: 0;
-  }
-
-  .satoshi-home .archive-feature-copy > p {
-    line-height: 1.85;
-  }
-
-  .satoshi-home .home-year-index {
-    display: grid;
-    grid-template-columns: minmax(220px, 0.9fr) minmax(0, 1.8fr);
-    align-items: center;
-    gap: 34px;
-    margin-top: 26px;
-    padding: 30px;
-    border: 1px solid var(--home-line);
-    background: var(--home-wash);
-  }
-
-  .satoshi-home .home-year-intro h3 {
-    margin: 13px 0 0;
-    color: var(--home-ink);
-    font: 31px / 1.12 Georgia, "Times New Roman", serif;
-    letter-spacing: -0.6px;
-  }
-
-  .satoshi-home .home-year-intro > p:last-child {
-    max-width: 350px;
-    margin-top: 15px;
-    color: var(--home-muted);
-    font-size: 12px;
-    line-height: 1.8;
-  }
-
-  .satoshi-home .home-year-links {
-    display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(90px, 1fr));
-    gap: 10px;
-    min-width: 0;
-  }
-
-  .satoshi-home .home-year-links > a {
-    position: relative;
-    display: flex;
-    flex-direction: column;
-    align-items: flex-start;
-    gap: 9px;
-    min-height: 134px;
-    padding: 19px 13px 15px;
-    border: 1px solid #cad4bf;
-    background: var(--home-paper);
-    color: var(--home-ink);
-    text-decoration: none;
-    transition:
-      background-color 160ms ease,
-      border-color 160ms ease,
-      transform 160ms ease;
-  }
-
-  .satoshi-home .home-year-links > a:hover {
-    transform: translateY(-3px);
-    border-color: #809775;
-    background: #ffffff;
-  }
-
-  .satoshi-home .home-year-links > a:focus-visible,
-  .satoshi-home .home-kfc-link:focus-visible {
-    outline: 3px solid var(--home-accent);
-    outline-offset: 4px;
-  }
-
-  .satoshi-home .home-year-number {
-    font: 30px / 1 Georgia, "Times New Roman", serif;
-    letter-spacing: -1px;
-  }
-
-  .satoshi-home .home-year-count {
-    color: var(--home-muted);
-    font-size: 10px;
-    line-height: 1.5;
-  }
-
-  .satoshi-home .home-year-links svg {
-    width: 15px;
-    height: 15px;
-    margin-top: auto;
-    margin-left: auto;
-  }
-
-  .satoshi-home .project-home-heading {
-    margin-top: 66px;
-  }
-
-  .satoshi-home .home-section-intro {
-    max-width: 690px;
-    margin: -7px 0 28px;
-    color: var(--home-muted);
-    font-size: 14px;
-    line-height: 1.9;
-  }
-
-  .satoshi-home .home-kfc-link {
-    display: flex;
-    align-items: center;
-    justify-content: space-between;
-    gap: 30px;
-    margin-top: 25px;
-    padding: 27px 30px;
-    border: 1px solid var(--home-line);
-    background: #f2eee1;
-    color: var(--home-ink);
-    text-decoration: none;
-    transition: background-color 160ms ease;
-  }
-
-  .satoshi-home .home-kfc-link:hover {
-    background: #ece6d6;
-  }
-
-  .satoshi-home .home-kfc-link h3 {
-    margin: 12px 0 0;
-    font: 29px / 1.2 Georgia, "Times New Roman", serif;
-    letter-spacing: -0.5px;
-  }
-
-  .satoshi-home .home-kfc-link p {
-    max-width: 620px;
-    margin-top: 12px;
-    color: var(--home-muted);
-    font-size: 12px;
-    line-height: 1.85;
-  }
-
-  .satoshi-home .home-kfc-link > .text-link {
-    flex-shrink: 0;
-  }
-
-  .satoshi-home .journal-door {
-    margin-top: 27px;
-  }
-
-  .satoshi-home .home-report-empty {
-    padding: 35px;
-    border: 1px solid var(--home-line);
-    background: var(--home-paper);
-  }
-
-  .satoshi-home .home-report-empty h3 {
-    font: 31px / 1.2 Georgia, "Times New Roman", serif;
-  }
-
-  .satoshi-home .home-report-empty p {
-    max-width: 600px;
-    margin-top: 15px;
-    color: var(--home-muted);
-    font-size: 14px;
-    line-height: 1.8;
-  }
-
-  .satoshi-home .home-report-empty .text-link {
-    margin-top: 22px;
-  }
-
-  .satoshi-home .home-approach {
-    padding-bottom: 20px;
-  }
-
-  .satoshi-home .home-approach-grid {
-    display: grid;
-    grid-template-columns: repeat(3, minmax(0, 1fr));
-    gap: 30px;
-  }
-
-  .satoshi-home .home-approach-grid article {
-    min-width: 0;
-    padding-top: 22px;
-    border-top: 1px solid var(--home-line);
-  }
-
-  .satoshi-home .home-approach-number {
-    display: block;
-    margin-bottom: 22px;
-    color: var(--home-accent);
-    font: 12px / 1.5 Arial, sans-serif;
-    letter-spacing: 1px;
-  }
-
-  .satoshi-home .home-approach-grid h3 {
-    max-width: 300px;
-    color: var(--home-ink);
-    font: 29px / 1.15 Georgia, "Times New Roman", serif;
-    letter-spacing: -0.4px;
-  }
-
-  .satoshi-home .home-approach-grid p {
-    max-width: 370px;
-    margin-top: 17px;
-    color: var(--home-muted);
-    font-size: 13px;
-    line-height: 1.9;
-  }
-
-  .satoshi-home .support-banner-actions > .text-link {
-    margin-top: 12px;
-    color: inherit;
-    font-size: 12px;
-  }
-
-  @media (max-width: 1000px) {
-    .satoshi-home .home-year-index {
-      grid-template-columns: 1fr;
-      gap: 24px;
-    }
-
-    .satoshi-home .home-year-intro h3 br {
-      display: none;
-    }
-
-    .satoshi-home .home-year-intro > p:last-child {
-      max-width: 680px;
-    }
-
-    .satoshi-home .home-year-links {
-      grid-template-columns: repeat(auto-fit, minmax(100px, 1fr));
-    }
-  }
-
-  @media (max-width: 760px) {
-    .satoshi-home .home-kfc-link {
-      align-items: flex-start;
-      flex-direction: column;
-      gap: 21px;
-    }
-
-    .satoshi-home .home-approach-grid {
-      grid-template-columns: 1fr;
-      gap: 30px;
-    }
-
-    .satoshi-home .home-approach-grid article {
-      display: grid;
-      grid-template-columns: 30px minmax(0, 1fr);
-      gap: 0 15px;
-    }
-
-    .satoshi-home .home-approach-number {
-      grid-column: 1;
-      grid-row: 1 / span 2;
-      margin: 3px 0 0;
-    }
-
-    .satoshi-home .home-approach-grid h3,
-    .satoshi-home .home-approach-grid p {
-      grid-column: 2;
-      max-width: none;
-    }
-  }
-
-  @media (max-width: 480px) {
-    .satoshi-home .home-principles {
-      gap: 9px 15px;
-      margin-top: 26px;
-      font-size: 9px;
-    }
-
-    .satoshi-home .home-year-index {
-      gap: 22px;
-      padding: 23px 19px;
-    }
-
-    .satoshi-home .home-year-intro h3 {
-      font-size: 28px;
-    }
-
-    .satoshi-home .home-year-links {
-      grid-template-columns: repeat(2, minmax(0, 1fr));
-      gap: 9px;
-    }
-
-    .satoshi-home .home-year-links > a {
-      min-height: 117px;
-      padding: 17px 14px 13px;
-    }
-
-    .satoshi-home .home-year-number {
-      font-size: 31px;
-    }
-
-    .satoshi-home .home-year-count {
-      font-size: 11px;
-    }
-
-    .satoshi-home .project-home-heading {
-      margin-top: 48px;
-    }
-
-    .satoshi-home .home-section-intro {
-      font-size: 13px;
-    }
-
-    .satoshi-home .home-kfc-link {
-      padding: 24px 21px;
-    }
-
-    .satoshi-home .home-kfc-link h3 {
-      font-size: 27px;
-    }
-
-    .satoshi-home .home-approach-grid h3 {
-      font-size: 27px;
-    }
-  }
-
-  @media (max-width: 800px) {
-    .satoshi-home .home-principles {
-      font-size: 12px;
-    }
-
-    .satoshi-home .home-feature-tags span,
-    .satoshi-home .home-year-count,
-    .satoshi-home .home-approach-number {
-      font-size: 12px;
-    }
-
-    .satoshi-home .home-year-intro > p:last-child,
-    .satoshi-home .home-kfc-link p,
-    .satoshi-home .home-approach-grid p,
-    .satoshi-home .home-section-intro,
-    .satoshi-home .support-banner-actions > .text-link {
-      font-size: 14px;
-    }
-  }
-
-  @media (prefers-reduced-motion: reduce) {
-    .satoshi-home .home-year-links > a,
-    .satoshi-home .home-kfc-link {
-      transition: none;
-    }
-
-    .satoshi-home .home-year-links > a:hover {
-      transform: none;
-    }
-  }
-`;

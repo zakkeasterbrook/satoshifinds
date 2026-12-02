@@ -12,6 +12,8 @@ export {
   programId,
   isProgramApproved,
   ebayLink,
+  ebaySoldLink,
+  withEbayPlacement,
   buildAffiliateLink,
   resolveAffiliatePlaceholders,
 } from "./affiliates-core.mjs";

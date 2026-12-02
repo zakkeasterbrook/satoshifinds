@@ -4,6 +4,7 @@ description: "Three months after launch, the three RGB Mews have 970 combined PS
 seoTitle: "RGB Mew PSA 10 Population and Prices (Dec 2026)"
 seoDescription: "The three 30th Celebration RGB Mews have 970 combined PSA 10s in one tracker's count. Populations, raw and graded prices, and what they show."
 date: "2026-12-02"
+updated: "2026-12-02"
 author: "Satoshi"
 category: "pokemon"
 tags: ["Pokémon", "Market news", "30th Celebration", "Grading"]
@@ -76,7 +77,7 @@ CardGameInsight measured the set's decline in October: one of each of 158 cards 
 
 ## Is it worth grading?
 
-PokeInsider's calculator assumes **cost to grade = raw price + $349 PSA fee**. For the blue Mew that is $3,985.09. Its PSA 9 price ($3,150) is below the raw price ($3,636), and the PSA 10 price is $6,674, so on its numbers the card breaks even only if about **24% of copies grade PSA 10**. Check the math yourself: with a $3,985 cost, a PSA 9 loses about $835, and a PSA 10 gains about $2,689. We do not verify the $349 figure; fees, turnaround and tiers change, and our [PSA vs CGC vs TAG comparison](/blog/psa-vs-cgc-vs-tag-grading-pokemon-cards) lists the current ones. Shipping, insurance and the risk of damage in transit are not in that math.
+PokeInsider's calculator uses **raw price + an assumed $349 PSA fee**, giving $3,985.09 for the blue Mew. Its quoted PSA 9 value is $3,150 and its PSA 10 value is $6,674.27. In a deliberately simplified model with only those two outcomes, the break-even share of PSA 10 results is ($3,985.09 − $3,150) ÷ ($6,674.27 − $3,150), or about **23.7%**. That is an arithmetic threshold under the stated assumptions, not an estimated chance that your card will receive a 10. Lower grades, rejection, selling fees, shipping and insurance would make the result worse. The $349 fee is the tracker's assumption, not a fee we independently verified; check the grader's current tier and declared-value rules and our [grading-service comparison](/blog/psa-vs-cgc-vs-tag-grading-pokemon-cards) before submitting.
 
 ```youtube
 id: mJmCrIk8Hfs
@@ -85,10 +86,10 @@ caption: A news-and-opinion take on the RGB Mews and the 30th Celebration set.
 
 Two practical points for anyone buying one of these:
 
-- **Buy graded, or buy raw only from a seller you trust.** A card in this price range is a target. PSA's 2025 fraud report, discussed in our [guide to spotting fake vintage Pokémon cards](/blog/how-to-spot-fake-vintage-pokemon-cards), records a 125% year-over-year rise in counterfeit Pokémon cards, and the same checks (side-by-side comparison, certificate verification) apply to modern chase cards.
-- **Read "market price" as a few sales, not a rate.** With nine sales in 30 days on the blue Mew, one listing moves it.
+- **Verify the seller, card and holder.** For a slab, look up the number on the grader's own site and compare the offered item with any available certificate photographs. [PSA warns](https://www.psacard.com/cert) that counterfeit labels can reuse valid numbers, so a lookup is one check rather than proof of the item being sold. For raw cards, ask for clear front, back and edge photographs and use the checks in our [authentication guide](/blog/how-to-spot-fake-vintage-pokemon-cards).
+- **Read "market price" with its sample size.** Nine reported sales in 30 days is a small sample. A single additional sale can meaningfully change a simple average; each tracker may use a different method.
 
-For a look at what a graded Pokémon card of any era brings at a major auction, see our [Goldin Fall TCG Elite recap](/blog/goldin-fall-tcg-elite-2026-results). To see current sold prices for these Mews yourself, [browse RGB Mew listings on eBay]({{EBAY:Pokemon 30th Celebration Mew RGB PSA 10}}) and filter to sold items.
+For a look at what graded Pokémon cards brought at a major auction, see our [Goldin Fall TCG Elite recap](/blog/goldin-fall-tcg-elite-2026-results). You can also [browse sold RGB Mew listings on eBay]({{EBAY_SOLD:Pokemon 30th Celebration Mew RGB PSA 10}}). Compare the exact colour and grade; public sold results may conceal accepted Best Offer prices. [eBay Product Research](https://www.ebay.com/help/selling/selling-tools/terapeak?id=4853) provides actual accepted-offer amounts when available.
 
 ## What we could not verify
 
@@ -98,7 +99,12 @@ For a look at what a graded Pokémon card of any era brings at a major auction, 
 
 ## Sources
 
+**Method update, December 2, 2026:** clarified the two-outcome grading calculation and its exclusions, certification limits and the difference between a public sold listing and its accepted offer. Tracker population figures remain attributed snapshots, not independently confirmed PSA counts.
+
 All pages read December 2, 2026 unless noted.
+
+- PSA, certification verification caveats: https://www.psacard.com/cert
+- eBay, Product Research and accepted offers: https://www.ebay.com/help/selling/selling-tools/terapeak?id=4853
 
 1. Collectr (@getcollectrapp) on X, Nov 30, 2026: https://x.com/getcollectrapp/status/2127432807727157693
 2. CardGameInsight, "30th Celebration, a month on: the set gave back 42%, the RGB Mew found a price, and PSA has graded 125 copies" (Oct 13, 2026): https://www.cardgameinsight.com/news/30th-celebration-a-month-on-rgb-mew-and-the-first-psa-population

@@ -3,6 +3,7 @@ import Image from "next/image";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import BlogMarkdown from "../../../components/BlogMarkdown";
+import CollectorNextStep from "../../../components/CollectorNextStep";
 import EmailSignup from "../../../components/EmailSignup";
 import RelatedPosts from "../../../components/RelatedPosts";
 import PostShare from "../../../components/PostShare";
@@ -172,6 +173,7 @@ export default async function BlogPostPage({ params }: { params: Promise<{ slug:
           </nav>
         )}
         <BlogMarkdown content={post.content} affiliateUrls={post.affiliateUrls} />
+        <CollectorNextStep tags={post.tags} />
         <PostShare url={shareUrl} title={post.title} image={pinImage} variant="end" />
         <footer className="article-end">
           <p>Have a source, a correction, or another piece of the story?</p>

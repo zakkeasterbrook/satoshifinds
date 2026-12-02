@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import Link from "next/link";
+import { emailForm } from "../../lib/monetization";
 import { pageMetadata } from "../../lib/page-metadata";
 
 export const metadata: Metadata = pageMetadata({
@@ -9,6 +10,7 @@ export const metadata: Metadata = pageMetadata({
 });
 
 export default function Privacy() {
+  const email = emailForm();
   return (
     <main id="content" className="wrap legal-page">
       <p className="kicker">PRIVACY</p>
@@ -17,9 +19,12 @@ export default function Privacy() {
       <h2>What we collect</h2>
       <p>We do not run accounts or logins. The website host (Vercel) keeps standard server logs such as IP address, browser, and pages requested, for security and reliability.</p>
       <h2>Email signup</h2>
-      <p>If you subscribe to the mailing list, your email address is handled by Buttondown and used only to send you Satoshi Finds updates. You can unsubscribe at any time. We do not sell your address.</p>
+      <p>{email ? `If you subscribe, your email address is submitted directly to ${email.providerName || "the configured email provider"} to complete registration and receive Satoshi Finds updates. The form also includes the page and topic where you subscribed. You can unsubscribe from the emails. We do not sell your address.` : "Email signup is not currently enabled. The site links to X and RSS so you can follow updates without submitting an email address here."}</p>
+      <h2>Collector tools and site measurement</h2>
+      <p>Population and purchase-cost calculations run in your browser. Their inputs are not uploaded to us, saved to an account, or included in analytics. A CSV download or copied estimate is created on your device.</p>
+      <p>We use Vercel Web Analytics and Speed Insights to understand page use and performance. If custom-event measurement is enabled, it records action types, page paths and merchant domains, not calculator inputs, search terms or email addresses. Our analytics integration removes query strings and respects the browser’s Do Not Track setting.</p>
       <h2>Affiliate links</h2>
-      <p>Links to eBay may carry an affiliate tracking code. When you click one, eBay may set cookies to record that the visit came from us, so a commission can be credited if you buy. See the <Link href="/affiliate-disclosure">affiliate disclosure</Link>.</p>
+      <p>Links to retailers and marketplaces may carry affiliate tracking codes. eBay links can include a static page or placement label so we can see which research helps readers shop; this label does not identify a visitor. When you click one, eBay may set cookies to record that the visit came from us, so a commission can be credited if you buy. See the <Link href="/affiliate-disclosure">affiliate disclosure</Link>.</p>
       <h2>Advertising</h2>
       <p>If ads are enabled, Google AdSense may use cookies or similar technology to show ads and measure them, including ads based on your earlier visits to this and other websites. You can manage ad personalization at <a href="https://adssettings.google.com" target="_blank" rel="noopener noreferrer">Google Ads Settings</a> or opt out of personalized advertising at <a href="https://www.aboutads.info" target="_blank" rel="noopener noreferrer">aboutads.info</a>. Google&rsquo;s own explanation is at <a href="https://policies.google.com/technologies/partner-sites" target="_blank" rel="noopener noreferrer">How Google uses information from sites that use its services</a>.</p>
       <h2>Donations</h2>

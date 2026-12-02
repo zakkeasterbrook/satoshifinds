@@ -2,6 +2,7 @@
 title: "Gold Star Charizard PSA 10 sells for $296,188 at Goldin: where the Gold Star market stands after the Nov 29 close"
 description: "Goldin sold a PSA 10 Gold Star Charizard for $296,188 on Nov 29, 2026, down from $430,660 there in October. Dated sales, populations and the 27-card Gold Star history, with what we could not verify."
 date: "2026-12-02"
+updated: "2026-12-02"
 author: "Satoshi"
 category: "pokemon"
 tags: ["Pokémon", "Market news", "Auction results", "Gold Star"]
@@ -11,11 +12,11 @@ shareStatLabel: "Gold Star Charizard PSA 10 at Goldin, Nov 29, 2026 (premium inc
 heroImage: "/images/blog/gold-star-pokemon-market-after-296k-charizard-sale/gold-star-charizard-psa10-2026-sales.png"
 heroAlt: "Bar chart of eight reported PSA 10 Gold Star Charizard sales in 2026, from $195,200 in May to $504,000 on October 25, with the November 29 Goldin sale at $296,188 highlighted."
 ---
-**Short version.** On the night of November 29, 2026, Goldin sold a PSA 10 2006 EX Dragon Frontiers Gold Star Charizard #100 for **$296,188** including buyer's premium (a $242,777 winning bid, 26 bids), per the lot page we read on December 2. The same auction house showed **$430,660** for a PSA 10 of this card on October 25, so the November price is **31.2% lower**. Other houses reported **$408,000** (Fanatics Collect, November 1) and **$504,000** (Fanatics Collect, October 25). These are different copies sold in different rooms, so none of it is a price list. Below: the verified details of the sale, the other Gold Star results at Goldin that night, the populations, and the history of the 27 English Gold Stars.
+**Short version.** On the night of November 29, 2026, Goldin sold a PSA 10 2006 EX Dragon Frontiers Gold Star Charizard #100 for **$296,188** including buyer's premium (a $242,777 winning bid, 26 bids), per the lot page we read on December 2. The same auction house showed **$430,660** for a PSA 10 of this card on October 25, so the November price is **31.2% lower**. Other houses reported **$408,000** (Fanatics Collect, November 1) and **$504,000** (Fanatics Collect, October 25). These are separate auction records across several venues, not a price list. We have not established whether Goldin’s October and November results concern the same physical copy. Below: the verified details of the sale, the other Gold Star results at Goldin that night, the populations, and the history of the 27 English Gold Stars.
 
 ## The headline sale, checked against Goldin's own page
 
-The "$296K" figure circulating on social media is right, and it includes the premium. Goldin's lot page for [lot 10 of its 2026 Fall TCG Elite Auction](https://goldin.co/item/2006-pokemon-ex-dragon-frontiers-gold-star-holo-100-charizard-psa-gem7jyze) shows $296,188 with a $242,777 winning bid. Goldin's premium was 22% on the lots we checked ([see our results article](/blog/goldin-fall-tcg-elite-2026-results)), and $242,777 × 1.22 = $296,188.94, which matches the page.
+The "$296K" figure circulating on social media is right, and it includes the premium. Goldin's lot page for [lot 10 of its 2026 Fall TCG Elite Auction](https://goldin.co/item/2006-pokemon-ex-dragon-frontiers-gold-star-holo-100-charizard-psa-gem7jyze) shows $296,188 with a $242,777 winning bid. Goldin's premium was 22% on the lots we checked ([see our results article](/blog/goldin-fall-tcg-elite-2026-results)), and $242,777 × 1.22 = $296,188.94. The displayed total is $0.94 lower than that calculation; we retain the reported whole-dollar result and do not infer an invoice total or rounding policy.
 
 | Detail | What Goldin's page says (read Dec 2, 2026) |
 | --- | --- |
@@ -58,7 +59,7 @@ So the November 29 price is the third lowest of the eight: level with August's G
 
 For a year-earlier comparison, PSA's Auction Prices Realized page for this card lists a PSA 10 sold on eBay on October 12, 2025 for **$58,723** (we saw a copy of that page through a search result, because PSA blocks our fetch; its newest sale is dated November 30, 2025). The November 29 price is about 5.0 times that, between a marketplace sale with no buyer's premium and an auction price with one.
 
-Card Ladder's page for the card, read December 2, lists a last sale of $296,188 and 98 PSA 10 copies, and shows "market cap $29.03m". That number is simply 98 × $296,188 = $29,026,424. It is arithmetic, not an offer for every copy, and one sale at Goldin says little about what the other 97 would bring. Card Ladder also lists seven sales between September 1 and December 2 with a high of $475,000 and an average of $403,920. We found six in that window with a high of $504,000, so Card Ladder's list does not match ours, and we have not tried to reconcile them.
+Card Ladder's page for the card, read December 2, lists a last sale of $296,188 and 98 PSA 10 copies, and shows "market cap $29.03m". That number is simply 98 × $296,188 = $29,026,424. It is arithmetic, not an offer for every copy, and one sale at Goldin says little about what other graded examples would bring. A population count is also not proof of 98 distinct cards currently available to buy. Card Ladder also lists seven sales between September 1 and December 2 with a high of $475,000 and an average of $403,920. We found six in that window with a high of $504,000, so Card Ladder's list does not match ours, and we have not tried to reconcile them.
 
 ## The other Gold Stars at Goldin that night
 
@@ -106,18 +107,18 @@ The PSA 10 price was 9.6 times the CGC 10 price, but they are different companie
 
 - **Fanatics Collect.** Polkastarter, reading Fanatics' public sales records on November 27, reported the $408,000 and $504,000 sales above, and a PSA 10 population of 98 on the lot page. Sports Illustrated independently reported the $408,000 sale, noting that the auction listing misdated the set as 2003.
 - **Alt.** Dork and The Pack Report reported that Alt sold a PSA 10 Gold Star **Torchic** (EX Team Rocket Returns #108) for **$2,700,000** on September 10, 2026, and that PSA lists 19 copies at PSA 10. Alt called it the most expensive English-language Pokémon card sale on record; that is Alt's claim as relayed by those outlets.
-- **Heritage and eBay.** We found no Heritage result for this card in 2026. eBay's sold-listing pages block our fetch, so we cannot quote 2026 eBay sold prices for PSA 10 copies. You can check [sold Gold Star Charizard listings on eBay]({{EBAY:Pokemon Gold Star Charizard 100 PSA 10}}) yourself, using the sold filter.
+- **Heritage and eBay.** We found no Heritage result for this card in 2026. eBay's sold-listing pages block our fetch, so we cannot quote 2026 eBay sold prices for PSA 10 copies. You can check [sold Gold Star Charizard listings on eBay]({{EBAY_SOLD:Pokemon Gold Star Charizard 100 PSA 10}}) yourself. The link selects sold results; accepted Best Offer prices can require eBay Product Research to verify.
 - **A third-party index.** Vintage Chase Tracker, a collector site, publishes an index of all 27 English Gold Stars built on its own sales marks. When we read it on December 2 it showed +165.3% over twelve months and −24.8% over three months. That is that site's own basket and method, not an official figure.
 
 ## What a Gold Star is, and how many exist
 
-A "Gold Star" is a collector's name for a card officially written "Pokémon ★": a shiny-colored Pokémon with a gold star after its name and artwork that breaks out of the picture window. Collectors count **27 English Gold Stars**: 25 across nine EX-era sets, plus Espeon ★ and Umbreon ★ from the small POP Series 5 organized-play set, printed from **November 2004 to March 2007**, according to [Pooka](https://pooka.app/card-spotlights/gold-star-phenomenon) (updated September 27, 2026) and [Pokemon Pricing](https://pokemonpricing.com/how-many-english-pokemon-gold-star-cards-exist-the-27-card-checklist/) (August 11, 2026). We tallied the per-set numbers from their lists:
+A "Gold Star" is a collector's name for a card officially written "Pokémon ★": a shiny-colored Pokémon with a gold star after its name and artwork that breaks out of the picture window. Collectors count **27 English Gold Stars**: 25 across nine EX-era sets, plus Espeon ★ and Umbreon ★ from the small POP Series 5 organized-play set, released from **November 2004 to March 2007**, according to [Pooka](https://pooka.app/card-spotlights/gold-star-phenomenon) (updated September 27, 2026) and [Pokemon Pricing](https://pokemonpricing.com/how-many-english-pokemon-gold-star-cards-exist-the-27-card-checklist/) (August 11, 2026). We tallied the per-set numbers from their lists:
 
 ![Bar chart of English Gold Star cards per set: Team Rocket Returns 3, Deoxys 3, Unseen Forces 3, Delta Species 3, Legend Maker 3, Holon Phantoms 3, Crystal Guardians 2, Dragon Frontiers 2, Power Keepers 3, POP Series 5 2; total 27.](/images/blog/gold-star-pokemon-market-after-296k-charizard-sale/gold-stars-per-english-set.svg)
 
 - **First:** Mudkip, Torchic and Treecko in EX Team Rocket Returns (November 2004).
 - **Charizard's set:** EX Dragon Frontiers (November 2006) has two, Charizard #100 and Mew #101, both Delta Species. Gyarados in Holon Phantoms is the third Gold Star with the δ mark.
-- **Last new English printings:** Flareon, Jolteon and Vaporeon in EX Power Keepers (February 2007), then Espeon and Umbreon in POP Series 5 (March 2007).
+- **Last original English releases in this period:** Flareon, Jolteon and Vaporeon in EX Power Keepers (February 2007), then Espeon and Umbreon in POP Series 5 (March 2007).
 - **Artist:** Pooka and Pokemon Pricing both credit all 27 to Masakazu Fukuda. In play, a deck could include only one Pokémon ★.
 - **Counts differ by scope.** Pokemon Pricing notes that lists of 29 or 33 count later printings, such as the 2021 Celebrations Umbreon ★ reprint and the Greninja ★ SWSH144 promo, and some World Championships deck reproductions. Those are different printings, not extra original cards. Pokemon Pricing also says English EX-era Gold Stars were never issued as 1st Edition, so a listing for an English "1st Edition Gold Star" is a red flag; see our [guide to spotting fake vintage cards](/blog/how-to-spot-fake-vintage-pokemon-cards) and our [1st Edition guide](/blog/complete-guide-to-1st-edition-pokemon-cards).
 
@@ -127,7 +128,7 @@ A "Gold Star" is a collector's name for a card officially written "Pokémon ★"
 
 ## Populations, as dated snapshots
 
-PSA's own population pages block our fetch, so these come from Goldin lot descriptions and trackers, each at the date shown. Pops only go up.
+We could not independently retrieve the specific PSA population rows used here. These figures come from Goldin lot descriptions and named trackers at the dates shown. [PSA’s population notes](https://www.psacard.com/Pop/Search) explain that later variety recognition and reholder updates can affect the records. A grading population is not a surviving-card census, and a particular category’s count should not be assumed to increase forever.
 
 | Card (PSA 10) | PSA 10 count | Source and date |
 | --- | --- | --- |
@@ -141,8 +142,8 @@ PSA's own population pages block our fetch, so these come from Goldin lot descri
 - **Read the premium and the date.** Goldin's $296,188 includes a 22% premium; an eBay price does not. A price quoted without saying which is not comparable to a lot page.
 - **Match grader, grade and set.** A CGC 10, a BGS 8.5 and a PSA 10 of the same card sit in different markets, as the ladder above shows.
 - **One result is one result.** Two PSA 10s of the same card sold five weeks apart at Goldin for $430,660 and $296,188. That is a fact about those two auctions, not a forecast of the next one.
-- **Check the certificate.** At these prices authenticity comes first. Look the cert number up on the grader's own site before relying on a listing, and keep graded cards in a [display case built for slabs](/blog/best-display-cases-for-graded-pokemon-cards).
-- **To browse completed sales yourself,** try [Gold Star PSA 10 listings on eBay]({{EBAY:Pokemon Gold Star PSA 10}}) or [Gold Star Charizard Dragon Frontiers listings]({{EBAY:Pokemon Charizard Gold Star Dragon Frontiers 100/101}}) and filter to sold items.
+- **Check the certificate and the physical item.** Look up the number on the grader’s own site, compare any available reference photos with the offered card and holder, and check the seller. [PSA explicitly warns](https://www.psacard.com/cert) that counterfeit labels can reuse real numbers. A successful lookup is not proof that the item offered is genuine. For storage after purchase, see our [slab display guide](/blog/best-display-cases-for-graded-pokemon-cards).
+- **To compare reported sales,** try [sold Gold Star PSA 10 listings on eBay]({{EBAY_SOLD:Pokemon Gold Star PSA 10}}) or [sold Gold Star Charizard Dragon Frontiers listings]({{EBAY_SOLD:Pokemon Charizard Gold Star Dragon Frontiers 100/101}}). Match the exact card and grade. Public sold results may show a price other than the accepted offer; [eBay Product Research](https://www.ebay.com/help/selling/selling-tools/terapeak?id=4853) includes accepted Best Offer amounts.
 
 ```youtube
 id: CeDfPbu-SFk
@@ -168,7 +169,13 @@ caption: A look at Gold Star Charizard sales and PSA population, published about
 
 ## Sources
 
+**Corrections, December 2, 2026:** clarified the $0.94 difference between the premium calculation and displayed result, unconfirmed specimen identity between auctions, population-report limitations, certificate checks and sold-search interpretation. Release dates are not asserted to be factory printing dates. Reported auction amounts are unchanged.
+
 All pages read December 2, 2026, unless noted.
+
+- PSA, population report notes: https://www.psacard.com/Pop/Search
+- PSA, certification verification warning: https://www.psacard.com/cert
+- eBay, Product Research: https://www.ebay.com/help/selling/selling-tools/terapeak?id=4853
 
 1. Goldin, lot 10, 2006 EX Dragon Frontiers Gold Star #100 Charizard PSA 10: https://goldin.co/item/2006-pokemon-ex-dragon-frontiers-gold-star-holo-100-charizard-psa-gem7jyze
 2. Goldin, 2026 Fall TCG Elite Auction, sold items, pages 1 and 2: https://goldin.co/buy/auction?page=1&sort=Highest_Bids&number_of_lots=24&lot_view=grid&show_only=Sold%20Items&Auctions=202610-3017-4307-582ceee6-4951-41c8-8b84-c5decc1e97d3 and https://goldin.co/buy/auction?page=2&sort=Highest_Bids&number_of_lots=24&lot_view=grid&show_only=Sold%20Items&Auctions=202610-3017-4307-582ceee6-4951-41c8-8b84-c5decc1e97d3

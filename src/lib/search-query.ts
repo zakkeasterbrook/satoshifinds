@@ -1,4 +1,4 @@
-export type SearchType = "card" | "post" | "checklist";
+export type SearchType = "card" | "post" | "checklist" | "tool";
 
 export type SearchEntry = {
   type: SearchType;
@@ -11,6 +11,7 @@ export type SearchEntry = {
 };
 
 export const SEARCH_GROUPS: { type: SearchType; label: string }[] = [
+  { type: "tool", label: "Tools & data" },
   { type: "card", label: "Cards" },
   { type: "post", label: "Posts" },
   { type: "checklist", label: "Checklists" },
@@ -59,7 +60,7 @@ export function searchEntries(index: SearchEntry[], query: string, perType = 8):
   );
 
   const used = new Set<SearchType>();
-  const counts: Record<SearchType, number> = { card: 0, post: 0, checklist: 0 };
+  const counts: Record<SearchType, number> = { card: 0, post: 0, checklist: 0, tool: 0 };
   const picked: SearchEntry[] = [];
   for (const item of ranked) {
     if (counts[item.entry.type] >= perType) continue;

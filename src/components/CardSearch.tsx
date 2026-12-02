@@ -118,7 +118,7 @@ export default function CardSearch() {
         onClick={() => setOpen(true)}
         aria-haspopup="dialog"
         aria-expanded={open}
-        aria-label="Search cards, posts, and checklists"
+        aria-label="Search cards, posts, checklists, and tools"
       >
         Search <kbd>{shortcut}</kbd>
       </button>
@@ -126,7 +126,7 @@ export default function CardSearch() {
         <div className={styles.backdrop} onMouseDown={(event) => { if (event.target === event.currentTarget) close(); }}>
           <div className={styles.dialog} role="dialog" aria-modal="true" aria-labelledby={inputId}>
             <div className={styles.header}>
-              <label htmlFor={inputId} className="visually-hidden">Search cards, posts, and checklists</label>
+              <label htmlFor={inputId} className="visually-hidden">Search cards, posts, checklists, and tools</label>
               <input
                 ref={inputRef}
                 id={inputId}
@@ -135,7 +135,7 @@ export default function CardSearch() {
                 value={query}
                 onChange={(event) => setQuery(event.target.value)}
                 onKeyDown={onInputKey}
-                placeholder={index ? `Search ${total} records` : "Search cards, posts, and checklists"}
+                placeholder={index ? `Search ${total} records` : "Search cards, posts, checklists, and tools"}
                 autoComplete="off"
                 autoCorrect="off"
                 spellCheck={false}
@@ -146,7 +146,7 @@ export default function CardSearch() {
             </div>
             {!query.trim() && (
               <p className={styles.hint}>
-                Type a card name, post title, or set — results are grouped as Cards, Posts, and Checklists. Press Esc to close.
+                Type a card name, post title, set, or tool. Results are grouped as Tools & data, Cards, Posts, and Checklists. Press Esc to close.
               </p>
             )}
             {loadError && <p className={styles.status} role="status">The search index could not be loaded. Try again in a moment.</p>}
