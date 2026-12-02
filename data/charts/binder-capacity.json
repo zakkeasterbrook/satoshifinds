@@ -1,0 +1,35 @@
+{
+ "post": "best-binders-for-vintage-pokemon-cards",
+ "name": "binder-capacity",
+ "type": "bar",
+ "title": "Binder capacity, as the maker states it",
+ "subtitle": "Ultra PRO 9-pocket binders, read December 2, 2026.",
+ "unit": "cards",
+ "bars": [
+  {
+   "label": "Premium 9-Pocket PRO-BINDER",
+   "sublabel": "in Deck Protector sleeves",
+   "value": 360
+  },
+  {
+   "label": "ECLIPSE 9-Pocket PRO-BINDER",
+   "sublabel": "in Deck Protector sleeves",
+   "value": 360
+  },
+  {
+   "label": "9-Pocket Zippered Premium",
+   "sublabel": "standard cards, 20 pages",
+   "value": 180,
+   "highlight": true
+  }
+ ],
+ "source": "Source: Ultra PRO product pages linked in this article.",
+ "note": "Penny sleeves will not fit 9-pocket pages, per Ultra PRO.",
+ "alt": "Bar chart of stated binder capacity: Ultra PRO Premium 9-Pocket PRO-BINDER 360 cards, ECLIPSE 360 cards, both in Deck Protector sleeves; 9-Pocket Zippered Premium 180 standard cards.",
+ "caption": "Original chart by Satoshi Finds, drawn from the figures and sources in this article.",
+ "data_sources": [
+  "https://ultrapro.com/products/premium-9-pocket-pro-binder",
+  "https://ultrapro.com/products/eclipse-9-pocket-pro-binder",
+  "https://ultrapro.com/products/9-pocket-zippered-premium-pro-binder"
+ ]
+}

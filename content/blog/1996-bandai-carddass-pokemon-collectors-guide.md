@@ -5,6 +5,8 @@ date: "2026-12-02"
 author: "Satoshi"
 tags: ["Pokémon", "Carddass", "Bandai", "Collector's guide"]
 keywords: ["carddass pokemon 1996", "1996 pokemon carddass", "bandai carddass pokemon part 1 part 2", "carddass charizard prism", "pokemon carddass price", "pokemon carddass checklist"]
+heroImage: "/images/blog/1996-bandai-carddass-pokemon-collectors-guide/bandai-data-carddass-initial-type-20121013.jpg"
+heroAlt: "A row of colourful Bandai Data Carddass arcade machines with stools in front of them"
 ---
 **In short.** Bandai's 1996 *Pocket Monsters* Carddass cards were sold from vending machines in Japan in late September and early October 1996, a few weeks before the first Pokémon TCG booster set. They are **not** TCG cards. The full set is 309 designs, because every Pokémon appears in two front colours, red and green. Prices for graded copies moved sharply in 2026. Every price below is dated and linked to where we read it, and where we could not confirm a figure, we say so.
 
@@ -13,6 +15,13 @@ keywords: ["carddass pokemon 1996", "1996 pokemon carddass", "bandai carddass po
 ## What Carddass is
 
 Carddass is Bandai's vending-machine card line, and the Pokémon release is the one collectors usually mean by "1996 Carddass." [Bulbapedia](https://bulbapedia.bulbagarden.net/wiki/Pokémon_Carddass_Part_1_%26_2) says the cards have no attacks, abilities or HP and cannot be used to battle, and that they were sold in two machine types: one card for ¥20, or a stack of five for ¥100. The cards were released only in Japanese.
+
+![A yellow trading card vending machine standing in a shopping mall](/images/blog/1996-bandai-carddass-pokemon-collectors-guide/trading-cards-vending-machine.jpg)
+
+```youtube
+id: 9REP5TD4NEo
+caption: An explainer on the 1996 Carddass cards, the first Pokémon cards.
+```
 
 Our own research, *Before the Booster*, describes the product family this way: the video games supply the creatures, Carddass is Bandai's vending-card system, and the Pokémon Trading Card Game is a separate game ([book page 8](/carddass/read?page=8)). The book also notes that a 2014 interview with a Bandai card-division representative traced the "Carddass" name to AMeDAS, a weather-information system ([page 14](/carddass/read?page=14)).
 
@@ -73,6 +82,8 @@ Our book describes the stock as thin coated cardboard that creases easily, and r
 
 The best public record we found for recent Carddass prices is a set of market reports by **Carddass Census**, an independent tracker that says it holds 5,841 sales of PSA 7–10 copies from January 2024 to October 13, 2026, drawn from Fanatics Collect, eBay and Goldin, plus PSA's own sale records. We read two of its reports, published October 7 and October 14, 2026. **We could not independently confirm the underlying sales on the original venue pages (PSA cert and Auction Prices Realized pages returned errors from this research pass; the cited eBay listing was no longer retrievable). The figures below are therefore Carddass Census's figures, as of mid-October 2026, not a primary auction-house record.** Check any card on the current sold listings before you pay.
 
+![Bar chart of median PSA 10 sale prices for the twelve 1996 Bandai Carddass prism cards in the twelve months to October 13, 2026, per Carddass Census: Charizard $47,696, Mewtwo $9,091, Gengar $7,300, Mew $5,877, Blastoise $4,925, Venusaur $4,900, Golem $4,000, Machamp $3,801, Moltres $2,709, Alakazam $2,100, Articuno $1,812, Zapdos $1,260.](/images/blog/1996-bandai-carddass-pokemon-collectors-guide/carddass-psa10-median-prices.svg)
+
 **The set as a whole.** Per [Carddass Census (Oct 14, 2026)](https://www.bandaicarddassvending.com/blog/bandai-carddass-psa-10-prices):
 
 - The median PSA 10 sale across every card was **$840** in the twelve months to October 13, 2026, against $160 in the twelve months before.
@@ -122,6 +133,13 @@ Browse current listings on eBay (these show asking prices and recent offers, not
 ## After 1996
 
 The 1996 set is complete on its own. Our book's timeline of what came next ([page 65](/carddass/read?page=65)) lists Jumbo Carddass W in December 1996 (announced for early December, with some collectors recalling November), a Tokyo Toy Show Pikachu in March 1997, Carddass Parts 3 and 4 in April and June 1997, and anime-era Bandai cards from 1998 to 2000. For the context around the Pikachu cards, see the [Pikachu archive](/pikachu).
+
+![Two Miracle Battle Carddass card packs and a box on a table](/images/blog/1996-bandai-carddass-pokemon-collectors-guide/miracle-battle-carddass.jpg)
+
+```youtube
+id: EeQNmH4KHYA
+caption: What came next: the 1997 Carddass releases, from the same channel.
+```
 
 ## Related reading
 

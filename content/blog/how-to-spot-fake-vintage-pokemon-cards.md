@@ -5,6 +5,8 @@ date: "2026-12-02"
 author: "Satoshi"
 tags: ["Pokémon", "Authentication", "Counterfeits", "Buying guide"]
 keywords: ["how to spot fake pokemon cards", "fake pokemon cards", "how to tell if a pokemon card is fake", "fake vintage pokemon cards", "pokemon card authentication"]
+heroImage: "/images/blog/how-to-spot-fake-vintage-pokemon-cards/seven-red-flags.png"
+heroAlt: "Checklist graphic of seven red flags: a price far below sold prices; stock or cropped photos; no photos of the back or edge; a missing or mismatched cert number; a raw find of a normally slabbed card; packs under retail or from flea markets; a claim that one flashlight test proves a card real."
 ---
 **Short version.** There is no single test that proves a vintage Pokémon card is real. The reliable approach is to **identify exactly which print you are holding, compare it side by side with a card you know is genuine, run several physical checks, and for anything valuable, buy it graded and verify the certificate yourself.** This guide covers how each check works, what its limits are, and which cards need extra caution. Facts are dated and sourced; where we could not verify something, we say so.
 
@@ -36,6 +38,11 @@ This matters because a 1st Edition stamp is a high-value detail on a very valuab
 
 Put the suspect card next to a card you know is genuine, ideally from the same set. Look at the back first.
 
+```youtube
+id: pwrFN-JunCY
+caption: A collector compares real and fake cards.
+```
+
 - **Back colour.** Bulbapedia's [border test](https://bulbapedia.bulbagarden.net/wiki/Counterfeit_card): the back border of a real card is a deep, dark blue, and a pale blue background is definitely fake.
 - **Text and symbols.** Bulbapedia lists common errors in counterfeits: a missing accent on "é", wrong or mis-sized energy symbols, misnamed Pokémon, and a misspelled illustrator name (it gives "Mistuhiro Arita" as an example).
 - **Print and holo.** Bulbapedia says counterfeits are generally made with cheaper paper and printing techniques, which can diminish the foil effect and make attack text hard to read.
@@ -51,11 +58,18 @@ Early fakes tended to be crude. Bulbapedia also warns that recent counterfeits c
 | **Back border colour** | Deep, dark blue on a genuine card (Bulbapedia). | Needs a known-genuine reference to judge shade. |
 | **Printing under magnification** | Counterfeits often show weaker colour and a different holo pattern (see the CGC example below). | Needs a loupe and a genuine comparison card. |
 
+```youtube
+id: HtNvKgU-Za0
+caption: A popular explainer on common tells. As this guide says, no single test proves a card is real.
+```
+
 **Rule of thumb from these sources: run several tests, not one, and always against a genuine reference card.**
 
 ## Step 4: Graded cards are not automatically safe
 
 Buying a graded card is safer than buying a raw one, but the slab itself needs checking.
+
+![A vintage baseball card sealed in a clear plastic grading slab with a label at the top](/images/blog/best-display-cases-for-graded-pokemon-cards/john-malangone-graded-baseball-card-new-york-yankees-minor-l.jpg)
 
 - **Verify the certificate yourself.** PSA publishes a [public certification lookup](https://www.psacard.com/cert/148047110/psa) for each cert number (the link is a sample record). Type the number from the slab into PSA's lookup rather than trusting a seller's screenshot, and confirm the card and grade match what you are holding or being shown. Auction houses such as Goldin print the cert number and population in the lot text, as in the [Pikachu Illustrator lot](https://bit.ly/4pMYi48) (cert 23000982).
 - **Tampered and counterfeit holders exist.** PSA's [Buyer's Guide](https://www.psacard.com/services/psasecurityabuyersguide) says people attempt to counterfeit or tamper with PSA holders, and that the holders are tamper-evident rather than tamper-proof: a broken sonic weld can show as "frosting" or cracks along the edges, the plastic can become flexible again, and some people try to glue a holder back together. The same page describes forgers adding a fake front to a real PSA label. Inspect the holder itself, not only the cert number.
@@ -90,6 +104,8 @@ The Pokémon Company's guidance is blunt: fake booster packs "are very difficult
 - **Prefer cards with a verifiable cert** and check it yourself before you pay.
 - **Look for eBay's Authenticity Guarantee badge.** According to [eBay's program page](https://pages.ebay.com/authenticity-guarantee-tradingcards-seller/) (observed December 2, 2026), eligible trading cards of $200 or more are sent to PSA for authentication before they reach the buyer, and eligible listings carry a blue "Authenticity Guarantee" badge. eBay says there is no grading or re-grading in the process, and that sets, lots, decks, boxes and packs are not eligible, so it does not help with sealed product. Eligibility rules can change, so read the listing itself.
 - **Keep a genuine reference card** from the same era beside you.
+
+![A trading card shop window with posters and boxed products on display](/images/blog/how-to-spot-fake-vintage-pokemon-cards/window-of-a-trading-card-shop-in-hsinchu-city.jpg)
 
 These links open eBay searches for vintage Pokémon items. They show current listings from independent sellers, so apply the checks above to anything you consider.
 

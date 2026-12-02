@@ -6,6 +6,8 @@ author: "Satoshi"
 category: "pokemon"
 tags: ["Supplies", "Card protection", "Pokémon", "Buying guide"]
 keywords: ["what size one touch for pokemon cards", "one touch size for pokemon cards", "35pt one touch pokemon", "23pt vs 35pt one touch", "one touch x sleeved cards", "magnetic card holder pokemon"]
+heroImage: "/images/blog/what-size-one-touch-for-pokemon-cards/5-ultra-pro-one-touch-magnetic-card-holders-81909uv-fits-up-.jpg"
+heroAlt: "Five Ultra PRO ONE-TOUCH magnetic card holders in retail packaging, stacked"
 ---
 **Short version.** A bare, regular Pokémon card fits Ultra PRO's **35pt ONE-TOUCH**, the holder Ultra PRO describes as fitting "standard cards (2-1/2" X 3-1/2") up to 35pt in thickness." Collector measurements put a Pokémon card at roughly 0.3 mm, about 12pt, so it is also inside the **23pt** holder's rating. If you want the card to stay in its sleeve, the regular holders are the wrong product: buy the **ONE-TOUCH X**, which Ultra PRO cut for a 35pt card inside a sleeve. Graded slabs do not go in a ONE-TOUCH at all. Every spec below comes from Ultra PRO's own product pages, read on December 2, 2026, unless another source is named.
 
@@ -31,6 +33,13 @@ Two details from those guides matter for holders. All three say Japanese Pokémo
 
 Both are rated for a card of that thickness. Here is what Ultra PRO says about each:
 
+![Bar chart: a Pokémon card is about 12 points thick; Ultra PRO's 23PT ONE-TOUCH holds cards up to 23 points and the 35PT model up to 35 points.](/images/blog/what-size-one-touch-for-pokemon-cards/pokemon-card-vs-one-touch-thickness.svg)
+
+```youtube
+id: PK7pb4vA2jU
+caption: How to use a ONE-TOUCH magnetic holder correctly, from a TCG channel.
+```
+
 | Holder | Ultra PRO's fit statement | Price on ultrapro.com, Dec 2, 2026 |
 | --- | --- | --- |
 | [23PT UV ONE-TOUCH]({{AFFILIATE:ULTRAPRO:https://ultrapro.com/products/uv-one-touch}}) (SKU 15572; black border version SKU 15747) | "standard cards (2-1/2" X 3-1/2") up to 23pt in thickness" | $3.99 on both listings (black border version listed as sold out) |
@@ -45,6 +54,8 @@ How to choose:
 ## Sleeved card? Buy the ONE-TOUCH X instead
 
 The regular ONE-TOUCH pocket is cut for a bare card. CardBlx's guide says "The standard ONE-TOUCH is built for an unsleeved card," and that a sleeved card either will not seat in the recess or seats with the sleeve folded under a corner.
+
+![A single playing card inside a clear plastic sleeve on a wooden table](/images/blog/best-card-sleeves-and-top-loaders-for-pokemon-cards/sleeved-playing-card.jpg)
 
 Ultra PRO makes a separate holder for this. The [ONE-TOUCH X for Sleeved Cards]({{AFFILIATE:ULTRAPRO:https://ultrapro.com/products/one-touch-x-for-sleeved-cards}}) "features a bigger inner cavity to hold a standard size collectible card of 35pt in thickness inside a protective sleeve (up to Platinum Sleeve Size #15221)" ([Ultra PRO](https://ultrapro.com/products/one-touch-x-for-sleeved-cards)). It was $3.99 on ultrapro.com on December 2, 2026.
 
@@ -76,6 +87,11 @@ Ultra PRO's pages say only that the holders use "UV-blocking additives." They do
 ## Where to buy
 
 Ultra PRO sells direct, and several of the listings above were sold out on December 2, 2026, so you may need a retailer. To compare current listings, including multi-packs and used lots, [browse 35pt ONE-TOUCH holders on eBay]({{EBAY:Ultra Pro One Touch 35pt magnetic holder}}) or [ONE-TOUCH X sleeved holders on eBay]({{EBAY:Ultra Pro One Touch X sleeved}}). Check the pt rating and whether the listing is the regular or the X version before you buy.
+
+```youtube
+id: Y0p58R7LHL0
+caption: A short review of the 35pt ONE-TOUCH.
+```
 
 *Prices are as listed on the date shown and change often.*
 

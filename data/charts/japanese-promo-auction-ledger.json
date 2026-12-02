@@ -1,0 +1,59 @@
+{
+ "post": "vintage-japanese-pokemon-promo-price-guide",
+ "name": "japanese-promo-auction-ledger",
+ "type": "bar",
+ "title": "Vintage Japanese promos: the biggest public sales we found",
+ "subtitle": "Price with buyer's premium, 2026 sales. Goldin and Heritage.",
+ "unit": "usd",
+ "bars": [
+  {
+   "label": "Pikachu Illustrator",
+   "sublabel": "PSA 10, Goldin, Feb 16",
+   "value": 16492000,
+   "highlight": true
+  },
+  {
+   "label": "Pikachu Illustrator",
+   "sublabel": "PSA 9 (MBA), Heritage, Sep 19",
+   "value": 5000000,
+   "highlight": true
+  },
+  {
+   "label": "Gold 1st Place Trophy Pikachu",
+   "sublabel": "PSA 8, Goldin, Oct 25",
+   "value": 3080500
+  },
+  {
+   "label": "Snap Squirtle (64 Mario Stadium)",
+   "sublabel": "CGC 9, Goldin, Nov 30",
+   "value": 2440000
+  },
+  {
+   "label": "Pikachu Illustrator",
+   "sublabel": "TAG 8, Goldin, Nov 30",
+   "value": 1830012,
+   "highlight": true
+  },
+  {
+   "label": "Bronze 3rd Place Trophy Pikachu",
+   "sublabel": "PSA 10 (MBA), Goldin, May 17",
+   "value": 1769000
+  },
+  {
+   "label": "Secret Super Battle Trainer",
+   "sublabel": "PSA 10, Goldin, Nov 30",
+   "value": 1586000
+  },
+  {
+   "label": "Pikachu Illustrator",
+   "sublabel": "PSA 9, Heritage, Mar 27",
+   "value": 1406250,
+   "highlight": true
+  }
+ ],
+ "source": "Source: the auction ledger in this article (Goldin and Heritage lot pages), read December 2, 2026.",
+ "note": "Orange = copies of the Pikachu Illustrator.",
+ "alt": "Bar chart of the largest 2026 public sales of vintage Japanese promos: Pikachu Illustrator PSA 10 $16,492,000; Illustrator PSA 9 $5,000,000; Gold Trophy Pikachu PSA 8 $3,080,500; Snap Squirtle CGC 9 $2,440,000; Illustrator TAG 8 $1,830,012; Bronze Trophy Pikachu PSA 10 $1,769,000; Secret Super Battle Trainer PSA 10 $1,586,000; Illustrator PSA 9 $1,406,250.",
+ "caption": "Original chart by Satoshi Finds, drawn from the figures and sources in this article.",
+ "data_sources": []
+}

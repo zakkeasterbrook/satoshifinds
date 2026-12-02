@@ -1,0 +1,42 @@
+{
+ "post": "goldin-fall-tcg-elite-2026-results",
+ "name": "fall-tcg-elite-million-dollar-lots",
+ "type": "bar",
+ "title": "Goldin Fall TCG Elite: the five lots over $1 million",
+ "subtitle": "Final price including buyer's premium. Auction closed November 29, 2026.",
+ "unit": "usd",
+ "bars": [
+  {
+   "label": "Snap Squirtle (1999 JP promo)",
+   "sublabel": "CGC Mint 9, 47 bids",
+   "value": 2440000,
+   "highlight": true
+  },
+  {
+   "label": "Illustrator Pikachu (1998)",
+   "sublabel": "TAG NM-MT 8, 45 bids",
+   "value": 1830012
+  },
+  {
+   "label": "Gold Star Rayquaza (2005)",
+   "sublabel": "PSA 10, EU print, 53 bids",
+   "value": 1689700
+  },
+  {
+   "label": "Secret Super Battle Trainer",
+   "sublabel": "PSA 10, 46 bids",
+   "value": 1586000
+  },
+  {
+   "label": "1st Edition booster box",
+   "sublabel": "factory sealed, 33 bids",
+   "value": 1171200
+  }
+ ],
+ "source": "Source: Goldin sold-item and lot pages, read December 2, 2026 (links in this article).",
+ "alt": "Bar chart of the five Goldin Fall TCG Elite lots that sold for more than $1 million: Snap Squirtle CGC 9 $2,440,000; Illustrator Pikachu TAG 8 $1,830,012; Gold Star Rayquaza PSA 10 $1,689,700; Secret Super Battle Trainer PSA 10 $1,586,000; sealed 1st Edition Base Set booster box $1,171,200.",
+ "caption": "Original chart by Satoshi Finds, drawn from the figures and sources in this article. Prices include buyer's premium.",
+ "data_sources": [
+  "https://goldin.co/item/1999-pokemon-japanese-promo-secret-super-battle-no-2-trainer-psa-gem-mf7m0g"
+ ]
+}

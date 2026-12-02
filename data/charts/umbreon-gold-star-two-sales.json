@@ -1,0 +1,29 @@
+{
+ "post": "goldin-fall-tcg-elite-2026-results",
+ "name": "umbreon-gold-star-two-sales",
+ "type": "bar",
+ "title": "Same card, same grade, seven months apart",
+ "subtitle": "2007 POP Series 5 Gold Star Umbreon, PSA 10, at Goldin. Price with premium.",
+ "unit": "usd",
+ "bars": [
+  {
+   "label": "April 19, 2026",
+   "sublabel": "38 bids",
+   "value": 104920
+  },
+  {
+   "label": "November 29, 2026",
+   "sublabel": "18 bids",
+   "value": 341600,
+   "highlight": true
+  }
+ ],
+ "source": "Source: the two Goldin lot pages linked in this article, read December 2, 2026.",
+ "note": "About 3.3 times the April price. Two sales are not a trend.",
+ "alt": "Bar chart comparing two Goldin sales of a PSA 10 Gold Star Umbreon: $104,920 on April 19, 2026 and $341,600 on November 29, 2026.",
+ "caption": "Original chart by Satoshi Finds, drawn from the figures and sources in this article.",
+ "data_sources": [
+  "https://goldin.co/item/2007-pokemon-pop-series-5-gold-star-17-umbreon-psa-gem-mt-101pb4o",
+  "https://goldin.co/item/2007-pokemon-pop-series-5-gold-star-holo-17-umbreon-psa-gem-mt-109ysi4"
+ ]
+}

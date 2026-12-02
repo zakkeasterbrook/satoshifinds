@@ -1,0 +1,35 @@
+{
+ "post": "psa-vs-cgc-vs-tag-grading-pokemon-cards",
+ "name": "grading-fees-25-cards-cheapest-tier",
+ "type": "bar",
+ "png": true,
+ "title": "Grading 25 Pokémon cards at each grader's cheapest tier",
+ "subtitle": "Fees only, read December 2, 2026. Excludes shipping, insurance, memberships and upcharges.",
+ "unit": "usd",
+ "bars": [
+  {
+   "label": "CGC Bulk",
+   "sublabel": "25 × $17",
+   "value": 425
+  },
+  {
+   "label": "TAG Value",
+   "sublabel": "25 × $29.95",
+   "value": 748.75
+  },
+  {
+   "label": "PSA Bulk (Collectors Club)",
+   "sublabel": "25 × $31.99",
+   "value": 799.75
+  }
+ ],
+ "source": "Sources: PSA, CGC and TAG pricing pages, read December 2, 2026 (linked in this article).",
+ "note": "Minimums apply: CGC Bulk 25 cards, TAG Value 10, PSA Bulk 15 per submission.",
+ "alt": "Bar chart of fees to grade 25 cards at the cheapest tier: CGC Bulk $425, TAG Value $748.75, PSA Bulk through Collectors Club $799.75.",
+ "caption": "Original chart by Satoshi Finds, drawn from the figures and sources in this article.",
+ "data_sources": [
+  "https://www.psacard.com/services/tradingcardgrading",
+  "https://www.cgccards.com/submit/services-fees/cgc-grading/",
+  "https://taggrading.com/pages/pricing"
+ ]
+}

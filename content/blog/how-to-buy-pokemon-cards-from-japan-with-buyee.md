@@ -5,6 +5,8 @@ date: "2026-12-02"
 author: "Satoshi"
 tags: ["Buyee", "Japan", "Buying guide", "Proxy services", "Pokémon"]
 keywords: ["how to buy pokemon cards from japan", "buyee pokemon cards", "buyee fees", "buy japanese pokemon cards", "japanese proxy service pokemon cards"]
+heroImage: "/images/blog/how-to-buy-pokemon-cards-from-japan-with-buyee/japan-post-box-in-kamakura-city-tokyo-area-japan.jpg"
+heroAlt: "A red cylindrical Japan Post mailbox on a street in Kamakura"
 ---
 **Short version.** Buyee is a Japanese proxy service: it buys the item from a Japanese marketplace or shop on your behalf, holds it in a warehouse in Japan, and ships it abroad. The headline fee is a flat ¥500 per order, but a real total also includes the Japanese marketplace's price, domestic shipping inside Japan, an optional protection plan, and international shipping, and the fees apply per order or per successful bid or purchase, not per card. This guide walks through each fee as Buyee currently publishes it (read 2 December 2026), then covers storage deadlines, shipping speeds and what to search for. Fees are in yen because Buyee settles at a market rate that changes daily.
 
@@ -13,6 +15,11 @@ keywords: ["how to buy pokemon cards from japan", "buyee pokemon cards", "buyee 
 ## What Buyee is, and what it buys from
 
 Buyee's help pages list the sites it can buy from, including JDirectItems Auction, JDirectItems Fleamarket, JDirectItems Shopping, Mercari, Rakuten, Rakuten Rakuma and Amazon ([Buyee guide](https://www.buyee.jp/helpcenter/guide/how-to-buy?lang=en)). You can place a bid or purchase request from within Buyee, or by giving it the URL of the item you want. Buyee says items first go to its warehouse, where you can choose package consolidation and protective packaging before it ships them on ([Buyee fees page](https://www.buyee.jp/helpcenter/guide/fees?lang=en)).
+
+```youtube
+id: L94h-vGH1KI
+caption: A step-by-step Buyee order from a Pokémon collector. Fees change; check them against the table below.
+```
 
 ## The fees, one by one
 
@@ -52,6 +59,10 @@ The ¥10,000 is our example, not a market price. The point is the structure: if 
 
 Buyee's [shipping methods page](https://www.buyee.jp/helpcenter/guide/shipping-method?lang=en) lists these options for JDirectItems Auction and Shopping, with estimated days:
 
+![Bar chart of the upper end of Buyee's delivery estimates: UPS 3 days, DHL 4, FedEx 7, EMS 8, FedEx Economy 10, Japan Post AIR 12, SAL 26 days (shown as suspended).](/images/blog/how-to-buy-pokemon-cards-from-japan-with-buyee/buyee-shipping-days.svg)
+
+![The glass entrance of the Osaka Central Post Office with Japan Post signage](/images/blog/how-to-buy-pokemon-cards-from-japan-with-buyee/osaka-central-postal-office-japan-post-bank-osaka-branch.jpg)
+
 | Method | Estimated days |
 | --- | --- |
 | EMS (Japan Post International Courier) | 4–8 days |
@@ -84,6 +95,11 @@ Collectors of vintage Japanese Pokémon use the term "old back" (旧裏, *kyū-u
 3. Count the fees per order and per bid, and compare against buying fewer, larger lots.
 4. Pick the shipping method when the item is at the warehouse and you can see the real weight, unless you chose Ship Directly.
 5. Do not let a package sit beyond 30 days.
+
+```youtube
+id: yve0ZjOjDaE
+caption: A longer guide to buying cards online from Japan, including services other than Buyee.
+```
 
 You can start from the [Buyee home page]({{AFFILIATE:BUYEE}}) or paste a Japanese listing's URL into Buyee. If you would rather skip the proxy step, compare Japanese-origin cards that already sit in US listings with [vintage Japanese Pokémon cards on eBay]({{EBAY:Japanese Pokemon card old back 1996}}). Prices will usually differ from what you see on Japanese marketplaces, so compare sold listings, not asking prices.
 

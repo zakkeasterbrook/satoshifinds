@@ -5,6 +5,8 @@ date: "2026-12-02"
 author: "Satoshi"
 tags: ["Pokémon", "Japanese", "Base Set", "No Rarity", "Collector's guide", "Price guide"]
 keywords: ["no rarity japanese base set", "no rarity charizard", "japanese base set no rarity symbol", "1996 japanese pokemon cards", "no rarity pokemon cards how to tell"]
+heroImage: "/images/blog/no-rarity-japanese-base-set-pokemon-cards/no-rarity-charizard-sales.png"
+heroAlt: "Bar chart of Goldin sales: No Rarity Charizard in an Arita-signed PSA 10 holder $1,232,200; No Rarity PSA 10 $641,721; No Rarity CGC 7.5 $13,420; No Rarity PSA 4 $8,550; regular Japanese Base Set Charizard BGS 9.5 $6,232."
 ---
 **Pricing note.** Every price here is a completed public auction result, linked to the lot page, with grade and date. "Price" is the winning bid plus the buyer's premium, the figure Goldin shows as the final price. We opened the lot pages on **December 2, 2026**. Population figures are what Goldin quoted from PSA's or CGC's census when each lot was posted; they change.
 
@@ -20,6 +22,8 @@ Our original plan was to open the special-release run with the Pikachu Illustrat
 
 The Japanese Base Set is the original Pokémon card game set, published by Media Factory in Japan. The basics, with their sources:
 
+![A tall Pokémon Trading Card Game vending machine inside a shop in Japan](/images/blog/no-rarity-japanese-base-set-pokemon-cards/poke-mon-trading-card-vending-machine.jpg)
+
 - **Release date.** The 2017 [Elite Fourum guide by shizzlemetimbers](https://www.elitefourum.com/t/a-guide-explaining-why-no-rarity-comes-from-packs-and-decks/16617) dates the release to **October 20, 1996**, with the Starter Deck and the booster packs out the same day. That is a little over 26 months before the English set launched on January 9, 1999, the date in [Wizards of the Coast's February 1999 press release](https://web.archive.org/web/20000311110525/http://www.wizards.com:80/news/pressrelease.asp?19990204c) (our arithmetic).
 - **No 1st Edition stamp.** [CGC's guide to first editions](https://www.cgccards.com/news/article/10262/pokemon-first-editions/) (June 3, 2022) says Japanese cards gained first edition symbols only in 2001, with the Pokémon VS set. So in 1996 there was no stamp to mark the first print, and collectors look for a missing rarity symbol instead.
 - **Magazine promos came first.** The earliest Japanese promos are covered in our [promo guide](/blog/vintage-japanese-pokemon-promo-price-guide), with their sales.
@@ -27,6 +31,13 @@ The Japanese Base Set is the original Pokémon card game set, published by Media
 ## What "No Rarity" means
 
 Japanese cards show rarity with a small symbol in the bottom-right corner. Goldin's lot descriptions put it next to the Pokémon's Pokédex number ([Goldin, No Rarity Charizard CGC 7.5](https://goldin.co/item/1996-pokemon-japanese-base-set-no-rarity-symbol-holo-6-charizard-cgc-nv4nxb)). On a No Rarity card, that symbol is simply not there.
+
+![Two schematic card corners side by side. The regular Japanese Base Set print shows a rarity symbol beside the Pokédex number at bottom right; the No Rarity print has an empty space there.](/images/blog/no-rarity-japanese-base-set-pokemon-cards/no-rarity-corner.svg)
+
+```youtube
+id: U6AvU1PPDA0
+caption: A collector's explainer on what No Rarity cards are.
+```
 
 Collectors treat the version without symbols as the earlier print, the closest thing Japan has to a "1st Edition", because it carries errors that later printings fixed. Goldin's own lot description calls the Charizard error "the early printing error" (details below). That is the collectors' and the auction house's reading of the evidence, not a record. We found no Media Factory or Pokémon Company document that dates the change.
 
@@ -54,6 +65,11 @@ Elite Fourum's 2017 article also names Venusaur, Raichu and Gastly as error card
 4. **Be very careful with Trainers.** This is the big trap, and it gets its own section below.
 5. **For valuable cards, buy graded and read the label.** PSA tracks the print separately; its Set Registry has a dedicated ["1996 Pokemon Japanese Basic No Rarity Symbol" set](https://www.psacard.com/psasetregistry/tcg/pokemon-sets/1996-pokemon-japanese-basic-no-rarity-symbol/19646). Goldin titles its lots "No Rarity Symbol". A slab without that wording is graded as the regular print. But read on before you assume the label settles it.
 
+```youtube
+id: SHi01M9CXsw
+caption: On grading-company mislabels of No Rarity cards: a reason to check the card, not just the label.
+```
+
 ## The Quick Starter Gift Set trap
 
 In September 2021, the Elite Fourum user hayo published ["The No Rarity cards that weren't, and the lying POP report"](https://www.elitefourum.com/t/the-no-rarity-cards-that-werent-and-the-lying-pop-report/33531). The article's claim, as of that date:
@@ -68,6 +84,8 @@ The 2017 Elite Fourum timeline dates the Quick Starter Gift Set to December 12, 
 ## Population: how scarce is it?
 
 Goldin quotes PSA's census in its descriptions. Across four No Rarity Charizard lots, the numbers it printed were:
+
+![Bar chart of PSA-graded No Rarity Charizard counts quoted in Goldin lots: more than 930 in September 2025, more than 1,000 in March 2026, just over 1,100 in October 2026, slightly more than 1,200 in December 2026.](/images/blog/no-rarity-japanese-base-set-pokemon-cards/no-rarity-charizard-psa-population.svg)
 
 | Lot posted for | PSA No Rarity Charizards (as quoted) | PSA Charizards with the rarity symbol (as quoted) | Source |
 | --- | --- | --- | --- |

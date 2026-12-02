@@ -8,7 +8,7 @@
 import fs from "node:fs";
 import path from "node:path";
 import { barChartSvg, lineChartSvg } from "../src/lib/svg-charts.mjs";
-import { BLOG_IMAGE_ROOT, upsertOriginal } from "../src/lib/image-ledger.mjs";
+import { BLOG_IMAGE_ROOT, upsertOriginal, svgToPng } from "../src/lib/image-ledger.mjs";
 
 const dir = path.join(process.cwd(), "data", "charts");
 const only = process.argv[2];
@@ -23,4 +23,11 @@ for (const f of fs.readdirSync(dir).filter((x) => x.endsWith(".json"))) {
   fs.writeFileSync(out, svg);
   upsertOriginal(out, { post: spec.post, title: spec.title, alt: spec.alt, caption: spec.caption, data_sources: spec.data_sources || [] });
   console.log("wrote", path.relative(process.cwd(), out));
+  // "png": true also writes a 1600px PNG copy, for use as a heroImage (social cards cannot show SVG).
+  if (spec.png) {
+    const png = out.replace(/\.svg$/, ".png");
+    await svgToPng(svg, png);
+    upsertOriginal(png, { post: spec.post, title: spec.title, alt: spec.alt, caption: spec.caption, data_sources: spec.data_sources || [] });
+    console.log("wrote", path.relative(process.cwd(), png));
+  }
 }

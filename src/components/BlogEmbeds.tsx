@@ -1,0 +1,65 @@
+import { parseBlock } from "../lib/blog-embeds.mjs";
+import videoLedger from "../../data/videos.json";
+import styles from "./Blog.module.css";
+
+type Video = { id: string; title: string; channel: string; channel_url: string };
+const videos = new Map((videoLedger.videos as Video[]).map((v) => [v.id, v]));
+
+// Privacy-enhanced, lazy-loaded YouTube embed. The iframe is only fetched when it nears the viewport.
+export function YouTube({ id, caption }: { id: string; caption: string }) {
+  const v = videos.get(id);
+  if (!v) return null; // the build check fails before this can happen
+  return (
+    <span className={styles.video}>
+      <span className={styles.videoFrame}>
+        <iframe
+          src={`https://www.youtube-nocookie.com/embed/${id}?rel=0`}
+          title={`${v.title} (YouTube, ${v.channel})`}
+          loading="lazy"
+          allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+          referrerPolicy="strict-origin-when-cross-origin"
+          allowFullScreen
+        />
+      </span>
+      <span className={styles.credit}>
+        {caption}{" "}
+        <a href={`https://www.youtube.com/watch?v=${id}`} target="_blank" rel="noopener noreferrer">
+          “{v.title}”
+        </a>{" "}
+        by {v.channel} on YouTube.
+      </span>
+    </span>
+  );
+}
+
+// Static card for an X post: the quoted text, who posted it and a link. No X script is loaded.
+export function XPost({ url, author, handle, date, text }: Record<string, string>) {
+  return (
+    <span className={styles.xpost}>
+      <span className={styles.xpostHead}>
+        <b>{author}</b> <span>@{handle}</span> · <span>{date}</span>
+      </span>
+      <span className={styles.xpostText}>{text}</span>
+      <a className={styles.xpostLink} href={url} target="_blank" rel="noopener noreferrer">
+        View the post on X →
+      </a>
+    </span>
+  );
+}
+
+// react-markdown `pre` override: turns ```youtube and ```x-post fences into embeds; leaves other code alone.
+type HastNode = { type: string; tagName?: string; value?: string; properties?: { className?: unknown }; children?: HastNode[] };
+const textOf = (n?: HastNode): string => (!n ? "" : n.type === "text" ? n.value || "" : (n.children || []).map(textOf).join(""));
+export function embedFromPre(node?: HastNode) {
+  const code = node?.children?.find((c) => c.tagName === "code");
+  const cls = code?.properties?.className;
+  const lang = Array.isArray(cls) ? String(cls.find((c) => String(c).startsWith("language-")) || "") : "";
+  if (lang === "language-youtube") {
+    const d = parseBlock(textOf(code)) as Record<string, string>;
+    return <YouTube id={d.id} caption={d.caption} />;
+  }
+  if (lang === "language-x-post") {
+    return <XPost {...(parseBlock(textOf(code)) as Record<string, string>)} />;
+  }
+  return null;
+}

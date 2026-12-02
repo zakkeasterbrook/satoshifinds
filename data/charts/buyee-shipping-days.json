@@ -1,0 +1,51 @@
+{
+ "post": "how-to-buy-pokemon-cards-from-japan-with-buyee",
+ "name": "buyee-shipping-days",
+ "type": "bar",
+ "title": "Buyee international shipping: estimated delivery days",
+ "subtitle": "Upper end of Buyee's estimate for each method, read December 2, 2026.",
+ "unit": "days",
+ "bars": [
+  {
+   "label": "UPS",
+   "sublabel": "1–3 days",
+   "value": 3
+  },
+  {
+   "label": "DHL",
+   "sublabel": "1–4 days",
+   "value": 4
+  },
+  {
+   "label": "FedEx",
+   "sublabel": "2–7 days",
+   "value": 7
+  },
+  {
+   "label": "EMS",
+   "sublabel": "4–8 days",
+   "value": 8
+  },
+  {
+   "label": "FedEx Economy",
+   "sublabel": "4–10 days",
+   "value": 10
+  },
+  {
+   "label": "AIR (Japan Post Airmail)",
+   "sublabel": "6–12 days",
+   "value": 12
+  },
+  {
+   "label": "SAL",
+   "sublabel": "12–26 days, shown as suspended",
+   "value": 26,
+   "highlight": true
+  }
+ ],
+ "source": "Source: Buyee's shipping-method estimates as quoted in this article.",
+ "note": "Not shown: Japan Post Seamail, estimated at 1–3 months.",
+ "alt": "Bar chart of the upper end of Buyee's delivery estimates: UPS 3 days, DHL 4, FedEx 7, EMS 8, FedEx Economy 10, Japan Post AIR 12, SAL 26 days (shown as suspended).",
+ "caption": "Original chart by Satoshi Finds, drawn from the figures and sources in this article.",
+ "data_sources": []
+}

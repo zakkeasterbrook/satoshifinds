@@ -1,0 +1,29 @@
+{
+ "post": "psa-vs-cgc-vs-tag-grading-pokemon-cards",
+ "name": "grading-standard-tier-fee-per-card",
+ "type": "bar",
+ "title": "Fee per card at each grader's \"Standard\" tier",
+ "subtitle": "Read December 2, 2026. Turnaround and insured value differ a lot between them.",
+ "unit": "usd",
+ "bars": [
+  {
+   "label": "CGC Standard",
+   "sublabel": "10 working days, up to $3,000",
+   "value": 55
+  },
+  {
+   "label": "TAG Standard",
+   "sublabel": "45 business days, up to $1,000",
+   "value": 59.95
+  },
+  {
+   "label": "PSA Standard",
+   "sublabel": "60–70 business days, up to $1,000",
+   "value": 59.99
+  }
+ ],
+ "source": "Sources: PSA, CGC and TAG pricing pages, read December 2, 2026 (linked in this article).",
+ "alt": "Bar chart of the per-card fee at the Standard tier: CGC $55 with a 10 working day estimate, TAG $59.95 with 45 business days, PSA $59.99 with 60 to 70 business days.",
+ "caption": "Original chart by Satoshi Finds, drawn from the figures and sources in this article.",
+ "data_sources": []
+}

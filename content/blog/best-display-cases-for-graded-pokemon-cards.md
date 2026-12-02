@@ -5,6 +5,8 @@ date: "2026-12-02"
 author: "Satoshi"
 tags: ["Display", "Graded cards", "Slabs", "Buying guide", "Pokémon"]
 keywords: ["best display case for graded cards", "pokemon slab display case", "psa slab display case", "uv protection card display", "one touch magnetic holder"]
+heroImage: "/images/blog/best-display-cases-for-graded-pokemon-cards/john-malangone-graded-baseball-card-new-york-yankees-minor-l.jpg"
+heroAlt: "A vintage baseball card sealed in a clear plastic grading slab with a label at the top"
 ---
 **Short version.** A graded slab protects a card from handling. Whether it also protects it from light is a separate question, and a display case is where that gets decided. The makers' UV figures vary (97%+ and "up to 99.6%" among the cases below) and none of them is independently tested, so treat them as claims. What conservation guidance does give you is a simpler rule: keep cards away from windows and direct light, and keep lighting low. This guide covers cases for slabs, holders for raw and sleeved cards, and the boxes to use when a card is not on display.
 
@@ -18,6 +20,13 @@ So the display rules are: no direct sun, no spotlights, a case with a UV-blockin
 
 Slabs from different graders have different dimensions, so a case has to be bought for your grader. Phantom Display, a maker of acrylic cases, says its displays are sized per grading company: its [guide](https://phantomdisplay.com/blogs/blog/psa-slab-case-101) (updated 2026-11-26) lists Magneto cases for PSA/CGC/TAG or BGS slabs, and an Ultra line for PSA/CGC/TAG, BGS or SGC. Phantom also says on its [PSA collection page](https://phantomdisplay.com/collections/shop-psa) that the PSA holder does not block UV, which is why it pitches cast acrylic as the protective layer. That is Phantom's statement, not a test result, and other graders describe their own slabs differently: TAG's pricing page describes its slab as archival-grade, UV-protected acrylic.
 
+![Bar chart of claimed UV protection: Phantom Display Magneto up to 99.6 percent, M2VAULT acrylic case 97 percent or more. Neither maker publishes test data.](/images/blog/best-display-cases-for-graded-pokemon-cards/slab-case-uv-claims.svg)
+
+```youtube
+id: -ZZWdpulYnw
+caption: A hands-on look at an acrylic slab case. Compare any case against the UV and fit questions above.
+```
+
 | Case | What the maker states | Price (accessed 2026-12-02) |
 | --- | --- | --- |
 | [Phantom Display Magneto](https://phantomdisplay.com/blogs/blog/psa-slab-case-101) | "Up to 99.6%" UV protection; magnetic closure; sizes for PSA/CGC/TAG or BGS; pairs with a base stand or wall mount | Collection page lists Magneto × GradedGuard from $60; confirm the plain Magneto price on Phantom's site |
@@ -30,6 +39,8 @@ Notice that the two UV figures differ and neither maker publishes test data on t
 
 If the card is not in a slab, Ultra PRO's ONE-TOUCH line is the standard display option. All of the following are the maker's statements:
 
+![Five Ultra PRO ONE-TOUCH magnetic card holders in retail packaging, stacked](/images/blog/what-size-one-touch-for-pokemon-cards/5-ultra-pro-one-touch-magnetic-card-holders-81909uv-fits-up-.jpg)
+
 | Holder | What the maker states | Price (accessed 2026-12-02) |
 | --- | --- | --- |
 | [ONE-TOUCH X for Sleeved Cards]({{AFFILIATE:ULTRAPRO:https://ultrapro.com/products/one-touch-x-for-sleeved-cards}}) | Holds a 35pt standard card inside a sleeve (up to Platinum sleeve size #15221); UV-blocking additives; non-PVC; diamond corners; slide-in hinge and magnetic closure | $3.99 |
@@ -41,6 +52,11 @@ Ultra PRO's pages say "UV-blocking additives" or "UV-resistant" without giving a
 ## When the card is not on display
 
 NEDCC advises keeping the lights off when storage is not in use and putting the most sensitive items into boxes. For slabs, BCW's [Graded Trading Card Box]({{AFFILIATE:BCW:https://www.bcwsupplies.com/graded-trading-card-box}}) holds about 30 graded slabs from PSA, BGS, SGC, CSG and HGA (200 lb. test corrugated paper, $4.49 on 2026-12-02), and Ultra PRO's [Graded Card Box]({{AFFILIATE:ULTRAPRO:https://ultrapro.com/products/graded-card-box-for-toploaders-one-touch}}) holds 10 PSA or Beckett graded cards in archival-safe polypropylene ($7.99). Ultra PRO also sells [Graded Card Resealable Sleeves]({{AFFILIATE:ULTRAPRO:https://ultrapro.com/products/graded-card-resealable-sleeves-100ct}}) (100ct, $3.49 on 2026-12-02; about 3¾ × 5¾ in with a 1 inch flap) that it says fit PSA and Beckett holders and keep the holder clean and scratch-free. More on storage in our [storage guide](/blog/how-to-store-vintage-pokemon-cards), and on holders in our [sleeves and top loaders guide](/blog/best-card-sleeves-and-top-loaders-for-pokemon-cards).
+
+```youtube
+id: JP3YFlGCFyI
+caption: A comparison of slab protectors and cases for graded cards.
+```
 
 ## What we would do
 

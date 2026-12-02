@@ -5,6 +5,8 @@ date: "2026-12-02"
 author: "Satoshi"
 tags: ["Grading", "PSA", "CGC", "TAG", "Pokémon"]
 keywords: ["psa vs cgc vs tag", "psa vs cgc pokemon cards", "tag grading vs psa", "best grading company for pokemon cards", "grading company comparison"]
+heroImage: "/images/blog/psa-vs-cgc-vs-tag-grading-pokemon-cards/grading-fees-25-cards-cheapest-tier.png"
+heroAlt: "Bar chart of fees to grade 25 cards at the cheapest tier: CGC Bulk $425, TAG Value $748.75, PSA Bulk through Collectors Club $799.75."
 ---
 **Short version.** As of 2 December 2026, the three graders sell the same basic service at very different prices and waits. At the cheapest tiers CGC lists the lowest fee, TAG sits in the middle, and PSA's cheapest tier costs the most and requires a membership. At the fast end CGC lists two working days and TAG lists three to five business days, while PSA's fastest tier is seven to ten business days. Prices, minimums and turnaround change often, so every figure below carries the date it was read and a link. This is a comparison of what the graders publish, not a prediction of what a grade is worth.
 
@@ -13,6 +15,8 @@ keywords: ["psa vs cgc vs tag", "psa vs cgc pokemon cards", "tag grading vs psa"
 ## Published fees and turnaround (read 2026-12-02)
 
 ### PSA
+
+![Bar chart of the per-card fee at the Standard tier: CGC $55 with a 10 working day estimate, TAG $59.95 with 45 business days, PSA $59.99 with 60 to 70 business days.](/images/blog/psa-vs-cgc-vs-tag-grading-pokemon-cards/grading-standard-tier-fee-per-card.svg)
 
 [PSA's trading card grading page](https://www.psacard.com/services/tradingcardgrading) lists the following. PSA says its estimated turnaround begins when the order is received and scanned into its facility, and that times "may change rapidly without notice."
 
@@ -62,6 +66,8 @@ Two things to know about TAG. First, Collector Nation records a **price change o
 
 Using the fees above (our arithmetic; shipping, insurance and membership are not included):
 
+![Bar chart of fees to grade 25 cards at the cheapest tier: CGC Bulk $425, TAG Value $748.75, PSA Bulk through Collectors Club $799.75.](/images/blog/psa-vs-cgc-vs-tag-grading-pokemon-cards/grading-fees-25-cards-cheapest-tier.svg)
+
 | Grader and tier | Math | Fees only |
 | --- | --- | --- |
 | CGC Bulk | 25 × $17 | $425.00 |
@@ -76,6 +82,13 @@ Each of these cheap tiers has a catch: PSA Bulk is for Collectors Club members o
 - **CGC** uses half-point grades and has two 10s: a Pristine 10, which it says is reserved for cards that are flawless under 10x magnification with 50/50 centering, and a Gem Mint 10 for cards that earn a 10 overall but miss one of the Pristine criteria ([CGC grading scale](https://www.cgccards.com/card-grading/grading-scale/)). CGC says all of its holders lock and stack together ([CGC holder and label](https://www.cgccards.com/card-grading/holder-label/)).
 - **TAG** grades 1 to 10 plus a 10 Pristine. Per its Help Center, every tier includes a digital grading report (DIG) accessible by QR code, and the 1000-point TAG Score and Card Rank start at the Standard tier ([TAG Help Center](https://help.taggrading.com/en/articles/10692075)). TAG's pricing page describes its slab as built from archival-grade, UV-protected acrylic.
 
+![Three graded baseball cards in clear slabs side by side, each with a printed label](/images/blog/psa-vs-cgc-vs-tag-grading-pokemon-cards/shohei-ohtani-2018-topps-future-stars-fs-5-black-parallel-mi.jpg)
+
+```youtube
+id: ypFBWYszEc8
+caption: TAG's own video on grading a Pikachu Illustrator with its technology.
+```
+
 The materials claims above (archival, UV-protected, sonic sealing) are each grader's own statements.
 
 ## Pokémon-specific rules to check
@@ -89,6 +102,11 @@ The materials claims above (archival, UV-protected, sonic sealing) are each grad
 - **A large batch of modest cards, no hurry:** compare the cheap tiers above, remembering the caps, minimums and PSA's membership requirement.
 - **One high-value card, you want it back soon:** compare the fast tiers: CGC WalkThrough ($300, two working days), TAG Premier ($299.95, three to five business days) and PSA Premier ($599, seven to ten business days per GradingTimes).
 - **Carddass items or odd 1990s releases:** confirm eligibility first; TAG's list excludes several.
+
+```youtube
+id: QeY8TZWGjFg
+caption: A card shop compares PSA, Beckett, SGC, CGC and TAG. Check fees against the tables above, which we read on December 2.
+```
 
 None of this tells you whether a grading company's slab will sell for more. That depends on the card, the grade and the market, and we have not tested it here.
 

@@ -11,6 +11,11 @@ import { getRelatedBlogPosts, getVisibleBlogPost, getVisibleBlogPosts, tagSlug }
 import { displayDate } from "../../../lib/reports";
 import JsonLd from "../../../components/JsonLd";
 import { articleJsonLd, breadcrumbJsonLd } from "../../../lib/structured-data";
+import imageRights from "../../../../data/image-rights.json";
+
+// Hero images come from the licence ledger; their credit is printed under the image, like inline images.
+const heroLedger = new Map((imageRights.images as { file: string; caption: string }[]).map((e) => [e.file, e.caption]));
+const heroCredit = (file: string) => heroLedger.get(file) || "";
 
 export const revalidate = 3600;
 export const dynamicParams = true;
@@ -119,6 +124,9 @@ export default async function BlogPostPage({ params }: { params: Promise<{ slug:
               unoptimized
               priority
             />
+          )}
+          {post.heroImage && heroCredit(post.heroImage) && (
+            <span className={styles.heroCredit}>{heroCredit(post.heroImage)}</span>
           )}
         </header>
         <BlogMarkdown content={post.content} affiliateUrls={post.affiliateUrls} />

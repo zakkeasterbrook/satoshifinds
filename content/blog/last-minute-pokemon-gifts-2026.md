@@ -8,12 +8,16 @@ keywords: ["last minute pokemon gifts", "pokemon gift card", "pokemon tcg live g
 category: "pokemon"
 giftAges: ["young-kids", "tweens", "teens", "all-ages"]
 giftBudgets: ["under-25", "under-50", "under-100"]
+heroImage: "/images/blog/last-minute-pokemon-gifts-2026/poke-mon-center-shibuya-52506444605.jpg"
+heroAlt: "The interior of the Pokémon Center Shibuya store, lit in blue, with shoppers browsing"
 ---
 **Short version.** If it is mid-December and nothing is wrapped, there are four reliable options: pick something up in a store, send a gift card by email, point your child to the free Pokémon TCG Live game, or wrap an IOU for something that will arrive after Christmas. Shipping cutoffs for packages are close or past: USPS Ground Advantage is **December 17**, Priority Mail **December 18** and Priority Mail Express **December 19**. This is the short companion to our full [Pokémon gifts for kids guide](/blog/pokemon-gifts-for-kids-2026). Facts and prices below were read on **2 December 2026**; stock and sale prices change daily, so confirm before you pay.
 
 ## In-store pickup
 
 Pokémon Center's own gift card page says its gift cards [cannot be used at pop-up stores or physical retailers](https://support.pokemoncenter.com/hc/en-us/articles/20921593144852-Pok%C3%A9mon-Center-Gift-Card-FAQ), and its standard shipping to the continental US is listed at [5 to 7 business days](https://www.pokemoncenter.com/shipping), so counting from December 16 it is too tight to rely on. For something physical, a store that offers pickup is the safer route: use the retailer's own site to check your local store's stock and the pickup option before you leave, and remember that local game stores may stock sets that big retailers have sold out of. Call before you drive.
+
+![Shoppers walking into the Pokémon Center store in Singapore](/images/blog/last-minute-pokemon-gifts-2026/pokemon-center-singapore.jpg)
 
 Pickup is also where you avoid counterfeit risk. Pokémon Support says a [pack priced dramatically below the suggested retail price](https://support.pokemon.com/hc/en-us/articles/360002068953-Did-I-purchase-fake-or-counterfeit-cards) is a near certain sign of counterfeit goods. Buy from a store, not from a stranger.
 
@@ -31,11 +35,21 @@ A gift card needs a short note and a small physical item. A pack of sleeves or a
 
 [Pokémon TCG Live](https://www.pokemon.com/uk/pokemon-video-games/pokemon-trading-card-game-live) is described by Pokémon as a free-to-download, free-to-play online version of the Pokémon Trading Card Game for Windows, Mac, iPad, Android tablets and mobile devices, played with a free Pokémon Trainer Central account. It has an interactive tutorial, which Pokémon's [parents' page](https://parents.pokemon.com/en-us/trading-card-game/) recommends as a way to learn the basics, and the game enforces the rules for you. That makes it a legitimate last-minute gift: nothing to buy, but a good way to try the game before a child gets cards.
 
+```youtube
+id: 4Fau6-dsnyc
+caption: The official trailer for Pokémon Trading Card Game Live.
+```
+
 If you do buy a physical product, code cards inside specially marked products can be redeemed for digital items. [Pokémon Support](https://support.pokemon.com/hc/en-us/articles/6488400519444-Code-Card-Redemption-FAQ) explains the steps: in the app go to Shop and choose Redeem (on Android or desktop), or redeem on the Pokémon TCG Live website with the same account. A booster pack code gives a digital pack from the same expansion, not necessarily the same cards, and only specially marked products contain a code. Pokémon's [Elite Trainer Box page](https://www.pokemon.com/us/pokemon-tcg/product-gallery/mega-evolution-pitch-black-elite-trainer-box) lists a code card for the game.
 
 ## Printable "IOU" ideas
 
 When the gift cannot arrive by December 25, put the promise on a card. Print or hand-write one of these:
+
+```youtube
+id: eKC5PlYoboE
+caption: The Pokémon Company's own getting-started video: a good thing to send with an IOU.
+```
 
 - **IOU: One Binder.** "This card is good for one Pokémon binder and a trip to choose the pages." The [ECLIPSE 9-Pocket PRO-BINDER]({{AFFILIATE:ULTRAPRO:https://ultrapro.com/products/eclipse-9-pocket-pro-binder}}) was $16.19 on sale ($26.99 regular) and [25 Platinum Series pages]({{AFFILIATE:ULTRAPRO:https://ultrapro.com/products/platinum-series-9-pocket-pages-25ct-for-standard-size-cards}}) were $7.69 on sale ($10.99 regular) at Ultra PRO on December 2. Note that Ultra PRO's pages say Ground Advantage takes 5 to 7 days, Standard 3 to 5 and Expedited 1 to 3, excluding processing.
 - **IOU: Six Packs.** "Good for one Booster Bundle of your choice." A bundle holds [6 booster packs](https://www.pokemon.com/us/pokemon-tcg/product-gallery/mega-evolution-chaos-rising-booster-bundle).
@@ -49,6 +63,8 @@ When the gift cannot arrive by December 25, put the promise on a card. Print or 
 | [FedEx](https://www.fedex.com/content/dam/fedex/us-united-states/services/2026_Peak_Last_Day_to_ship.pdf) (arrival by Dec 24) | Express Saver Dec 21; 2Day Dec 22; Priority and Standard Overnight Dec 23; Ground and Home Delivery run to Dec 23 for 1-day transit |
 | [UPS](https://www.ups.com/us/en/support/shipping-support/shipping-services/holiday-shipping-schedule) | Closed Dec 25; Air pickup on Dec 24 only if prearranged by Dec 18; check transit at ups.com/ctc |
 | [Pokémon Center](https://www.pokemoncenter.com/shipping) | Standard 5 to 7 business days; no 2026 holiday order-by list found on Dec 2 |
+
+![Timeline of 2026 holiday shipping cutoffs: USPS Ground Advantage and First-Class Dec 17, Priority Mail Dec 18, Priority Mail Express Dec 19; FedEx Express Saver Dec 21, 2Day Dec 22, Priority and Standard Overnight Dec 23; UPS closed Dec 25.](/images/blog/last-minute-pokemon-gifts-2026/holiday-shipping-cutoffs-2026.svg)
 
 Those dates are recommendations, and they are for packages you send. If you are ordering from a store, a gift card is the only option with no delivery risk. For anything else, pickup beats shipping this late.
 

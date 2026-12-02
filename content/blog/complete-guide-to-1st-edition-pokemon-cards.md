@@ -5,6 +5,8 @@ date: "2026-12-02"
 author: "Satoshi"
 tags: ["Pokémon", "1st Edition", "Base Set", "Collector's guide", "Price guide"]
 keywords: ["1st edition pokemon cards", "1st edition base set", "shadowless vs unlimited", "shadowless pokemon cards how to tell", "1st edition charizard price", "base set charizard 1st edition"]
+heroImage: "/images/blog/complete-guide-to-1st-edition-pokemon-cards/first-edition-2026-top-sales.png"
+heroAlt: "Bar chart of 2026 Goldin sales: sealed 1st Edition Base Set booster box $1,171,200; 1st Edition Charizard Logan Paul Break PSA 10 $954,800; 1st Edition Charizard PSA 10 $518,500; 1st Edition Blastoise PSA 10 $79,307; 1st Edition Charizard PSA 9 $53,680; 1st Edition Venusaur PSA 10 $39,040; Unlimited Charizard PSA 10 $34,770."
 ---
 **Pricing note.** Every price in this guide is a completed public sale or a sale reported by a named source, with its grade and date beside it. "Price" means the winning bid **plus** the buyer's premium unless a row says otherwise. We opened every Goldin lot page linked below on **December 2, 2026**. Population counts are the figures the auction house printed in its lot description at the time of posting, and they change. Treat all of it as dated reference points, not a valuation of your card.
 
@@ -54,6 +56,13 @@ The set itself has 102 cards, and the 16 holofoil Pokémon are numbered 1 to 16,
 ## 3. The four English Base Set prints
 
 CGC and [CardLens](https://cardlens.app/learn/first-edition-shadowless-pokemon-cards) both describe four English Base Set prints:
+
+![Schematic of four Base Set card layouts. Only the 1st Edition print has the Edition 1 stamp. 1st Edition and Shadowless have no drop shadow beside the artwork box; both Unlimited prints do. Unlimited prints have bolder HP text, and the last one carries a 1999 to 2000 copyright line.](/images/blog/complete-guide-to-1st-edition-pokemon-cards/four-english-base-set-prints.svg)
+
+```youtube
+id: WhduHJ0MHr0
+caption: A short video on telling Shadowless from 1st Edition, to go with the table above.
+```
 
 | Print | Edition 1 stamp | Shadow on the right of the art box | HP text | Copyright line |
 | --- | --- | --- | --- | --- |
@@ -128,6 +137,11 @@ Beyond the four prints, several Base Set variants are recognized on grading labe
 
 Not every 1st Edition card is a grail. Most of the value sits in the 16 holos, and within those, in a handful of names.
 
+```youtube
+id: JPU2ToBJWRw
+caption: Base Set Charizard across its prints, with notes on prices and fakes.
+```
+
 **Charizard (#4).** The anchor of the whole category. Goldin's lot descriptions credit the art to Mitsuhiro Arita and say 1st Edition copies are 17 times scarcer than Unlimited ones by PSA's census counts ([Goldin lot, March 8, 2026](https://goldin.co/item/1999-pokemon-base-set-1st-edition-holo-4-charizard-psa-gem-mt-1078q4a)). Prices are in the ledger below.
 
 **Blastoise (#2) and Venusaur (#15).** The other two fully evolved starters. Goldin's [1st Edition Blastoise PSA 10 lot](https://goldin.co/item/1999-pokemon-base-set-1st-edition-holo-2-blastoise-psa-gem-mt-10vz9o4) (posted for its May 17, 2026 sale) says just 101 Blastoise of more than 3,920 graded had reached PSA 10, against 125 Charizard and 144 Venusaur. That is why a PSA 10 Blastoise can outsell a PSA 10 Venusaur by about two to one at the same auction (see the ledger).
@@ -143,6 +157,16 @@ Not every 1st Edition card is a grail. Most of the value sits in the 16 holos, a
 ## 10. Record sales: the 2026 ledger
 
 These are the results we could open on the auction house's own lot page on December 2, 2026. Each links to the lot.
+
+![Horizontal bar chart of 2026 Goldin sale prices for Base Set Charizard #4. A 1st Edition PSA 10 sold for $518,500, a PSA 9 for $53,680, an Unlimited PSA 10 for $34,770, a thin-stamp BGS 8.5 for $24,400, a BGS 5 for $13,420 and a PSA 1 for $7,991.](/images/blog/complete-guide-to-1st-edition-pokemon-cards/charizard-4-sale-ledger.svg)
+
+```x-post
+url: https://x.com/GoldinCo/status/2127279764687790113
+author: Goldin
+handle: GoldinCo
+date: 2026-11-30
+text: Final Sale Price on this 1999 Pokemon Base Set 1st Edition Factory-Sealed Booster Box: $1,171,200 …
+```
 
 | Card | Grade | Price (with premium) | Winning bid | Sold | Source |
 | --- | --- | --- | --- | --- | --- |

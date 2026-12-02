@@ -1,0 +1,33 @@
+{
+ "post": "no-rarity-japanese-base-set-pokemon-cards",
+ "name": "no-rarity-charizard-psa-population",
+ "type": "bar",
+ "title": "PSA-graded No Rarity Charizards, as Goldin quoted them",
+ "subtitle": "Each figure is a lower bound from a lot description (\"more than\", \"just over\", \"slightly more than\").",
+ "unit": "count",
+ "bars": [
+  {
+   "label": "Sep 13, 2025 lot",
+   "value": 930
+  },
+  {
+   "label": "Mar 7, 2026 lot",
+   "value": 1000
+  },
+  {
+   "label": "Oct 25, 2026 lot",
+   "value": 1100
+  },
+  {
+   "label": "Dec 16, 2026 lot",
+   "sublabel": "open when checked",
+   "value": 1200,
+   "highlight": true
+  }
+ ],
+ "source": "Source: Goldin lot descriptions linked in this article's population table.",
+ "note": "For comparison, the Dec 16 lot quotes more than 23,000 PSA Charizards with the rarity symbol.",
+ "alt": "Bar chart of PSA-graded No Rarity Charizard counts quoted in Goldin lots: more than 930 in September 2025, more than 1,000 in March 2026, just over 1,100 in October 2026, slightly more than 1,200 in December 2026.",
+ "caption": "Original chart by Satoshi Finds, drawn from the figures and sources in this article. Counts are as quoted by Goldin, not read from PSA.",
+ "data_sources": []
+}

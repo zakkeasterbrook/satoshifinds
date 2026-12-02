@@ -1,0 +1,45 @@
+{
+ "post": "no-rarity-japanese-base-set-pokemon-cards",
+ "name": "no-rarity-charizard-sales",
+ "type": "bar",
+ "png": true,
+ "title": "No Rarity Charizard: what graded copies sold for at Goldin",
+ "subtitle": "Price with buyer's premium. A rarity-symbol Charizard is shown for comparison.",
+ "unit": "usd",
+ "bars": [
+  {
+   "label": "No Rarity, Arita-signed holder",
+   "sublabel": "PSA 10, Mar 7, 2026",
+   "value": 1232200,
+   "highlight": true
+  },
+  {
+   "label": "No Rarity",
+   "sublabel": "PSA 10, Sep 13, 2025",
+   "value": 641721,
+   "highlight": true
+  },
+  {
+   "label": "No Rarity",
+   "sublabel": "CGC 7.5, Oct 25, 2026",
+   "value": 13420,
+   "highlight": true
+  },
+  {
+   "label": "No Rarity",
+   "sublabel": "PSA 4, Oct 25, 2026",
+   "value": 8550,
+   "highlight": true
+  },
+  {
+   "label": "With rarity symbol",
+   "sublabel": "BGS 9.5, Oct 25, 2026",
+   "value": 6232
+  }
+ ],
+ "source": "Source: Goldin lot pages linked in this article's sales table, read December 2, 2026.",
+ "note": "Orange = No Rarity. Green = regular print with the rarity symbol.",
+ "alt": "Bar chart of Goldin sales: No Rarity Charizard in an Arita-signed PSA 10 holder $1,232,200; No Rarity PSA 10 $641,721; No Rarity CGC 7.5 $13,420; No Rarity PSA 4 $8,550; regular Japanese Base Set Charizard BGS 9.5 $6,232.",
+ "caption": "Original chart by Satoshi Finds, drawn from the figures and sources in this article.",
+ "data_sources": []
+}

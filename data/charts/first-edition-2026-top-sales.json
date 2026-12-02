@@ -1,0 +1,57 @@
+{
+ "post": "complete-guide-to-1st-edition-pokemon-cards",
+ "name": "first-edition-2026-top-sales",
+ "type": "bar",
+ "png": true,
+ "title": "1st Edition Base Set: the top public sales of 2026",
+ "subtitle": "Goldin results, price with buyer's premium. Unlimited Charizard shown for comparison.",
+ "unit": "usd",
+ "bars": [
+  {
+   "label": "1st Edition booster box",
+   "sublabel": "sealed, Nov 30",
+   "value": 1171200,
+   "highlight": true
+  },
+  {
+   "label": "Charizard #4, \"Logan Paul Break\"",
+   "sublabel": "PSA 10, Feb 16",
+   "value": 954800,
+   "highlight": true
+  },
+  {
+   "label": "Charizard #4",
+   "sublabel": "PSA 10, Mar 8",
+   "value": 518500,
+   "highlight": true
+  },
+  {
+   "label": "Blastoise #2",
+   "sublabel": "PSA 10, May 17",
+   "value": 79307,
+   "highlight": true
+  },
+  {
+   "label": "Charizard #4",
+   "sublabel": "PSA 9, Jun 17",
+   "value": 53680,
+   "highlight": true
+  },
+  {
+   "label": "Venusaur #15",
+   "sublabel": "PSA 10, May 17",
+   "value": 39040,
+   "highlight": true
+  },
+  {
+   "label": "Unlimited Charizard #4",
+   "sublabel": "PSA 10, Mar 8",
+   "value": 34770
+  }
+ ],
+ "source": "Source: Goldin lot pages in this article's 2026 sales ledger (section 10), read December 2, 2026.",
+ "note": "Orange = 1st Edition. Green = Unlimited.",
+ "alt": "Bar chart of 2026 Goldin sales: sealed 1st Edition Base Set booster box $1,171,200; 1st Edition Charizard Logan Paul Break PSA 10 $954,800; 1st Edition Charizard PSA 10 $518,500; 1st Edition Blastoise PSA 10 $79,307; 1st Edition Charizard PSA 9 $53,680; 1st Edition Venusaur PSA 10 $39,040; Unlimited Charizard PSA 10 $34,770.",
+ "caption": "Original chart by Satoshi Finds, drawn from the Goldin results in this article's sales ledger (section 10).",
+ "data_sources": []
+}

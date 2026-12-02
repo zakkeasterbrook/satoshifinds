@@ -5,6 +5,7 @@ import { resolveAffiliatePlaceholders } from "../src/lib/affiliates-core.mjs";
 import { parseBlogCategory } from "../src/lib/categories-core.mjs";
 import { parseGiftAges, parseGiftBudgets } from "../src/lib/gifts.mjs";
 import { findBrokenInternalBlogLinks } from "../src/lib/blog-links.mjs";
+import { embedProblems, findEmbeds } from "../src/lib/blog-embeds.mjs";
 
 const directory = path.join(process.cwd(), "content", "blog");
 if (!fs.existsSync(directory)) {
@@ -16,6 +17,9 @@ const DATE = /^\d{4}-\d{2}-\d{2}$/;
 const SLUG = /^[a-z0-9]+(?:-[a-z0-9]+)*$/;
 const reserved = new Set(["tag", "rss", "feed", "readme"]);
 const failures = [];
+const warnings = [];
+const videoLedgerPath = path.join(process.cwd(), "data", "videos.json");
+const videoLedger = fs.existsSync(videoLedgerPath) ? JSON.parse(fs.readFileSync(videoLedgerPath, "utf8")) : { videos: [] };
 const slugs = new Set();
 
 function realDate(value) {
@@ -62,6 +66,15 @@ for (const name of fs.readdirSync(directory)) {
   } catch (error) {
     failures.push(error.message);
   }
+  // Media: every post should carry a hero, inline images and at least one video (docs/NEWS-ARTICLES.md).
+  failures.push(...embedProblems(content, videoLedger, name));
+  if (!data.draft) {
+    const inline = (content.match(/!\[[^\]]*\]\(/g) || []).length;
+    const vids = findEmbeds(content).filter((e) => e.kind === "youtube").length;
+    if (!data.heroImage) warnings.push(`${name}: no heroImage.`);
+    if (inline < 2) warnings.push(`${name}: only ${inline} inline image(s); aim for 2-4 (photos via the licence pipeline, or charts/diagrams).`);
+    if (!vids) warnings.push(`${name}: no YouTube video embedded.`);
+  }
   try {
     parseGiftAges(data.giftAges, name);
     parseGiftBudgets(data.giftBudgets, name);
@@ -80,6 +93,8 @@ for (const name of fs.readdirSync(directory)) {
 for (const post of posts) {
   failures.push(...findBrokenInternalBlogLinks(post.content, slugs, post.name));
 }
+
+if (warnings.length) console.warn("\nBlog media warnings (not blocking):\n" + warnings.map((w) => "  - " + w).join("\n") + "\n");
 
 if (failures.length) {
   console.error("\nBlog content needs attention:\n" + failures.join("\n") + "\n");

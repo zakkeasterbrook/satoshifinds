@@ -1,0 +1,76 @@
+{
+ "post": "1996-bandai-carddass-pokemon-collectors-guide",
+ "name": "carddass-psa10-median-prices",
+ "type": "bar",
+ "title": "1996 Carddass prisms: median PSA 10 sale, by card",
+ "subtitle": "Twelve months to October 13, 2026, per Carddass Census reports. Not independently verified.",
+ "unit": "usd",
+ "bars": [
+  {
+   "label": "#6 Charizard",
+   "value": 47696,
+   "highlight": true
+  },
+  {
+   "label": "#150 Mewtwo",
+   "value": 9091,
+   "highlight": false
+  },
+  {
+   "label": "#94 Gengar",
+   "value": 7300,
+   "highlight": false
+  },
+  {
+   "label": "#151 Mew",
+   "value": 5877,
+   "highlight": false
+  },
+  {
+   "label": "#9 Blastoise",
+   "value": 4925,
+   "highlight": false
+  },
+  {
+   "label": "#3 Venusaur",
+   "value": 4900,
+   "highlight": false
+  },
+  {
+   "label": "#76 Golem",
+   "value": 4000,
+   "highlight": false
+  },
+  {
+   "label": "#68 Machamp",
+   "value": 3801,
+   "highlight": false
+  },
+  {
+   "label": "#146 Moltres",
+   "value": 2709,
+   "highlight": false
+  },
+  {
+   "label": "#65 Alakazam",
+   "value": 2100,
+   "highlight": false
+  },
+  {
+   "label": "#144 Articuno",
+   "value": 1812,
+   "highlight": false
+  },
+  {
+   "label": "#145 Zapdos",
+   "value": 1260,
+   "highlight": false
+  }
+ ],
+ "source": "Source: Carddass Census market report (Oct 14, 2026), as tabulated in this article.",
+ "alt": "Bar chart of median PSA 10 sale prices for the twelve 1996 Bandai Carddass prism cards in the twelve months to October 13, 2026, per Carddass Census: Charizard $47,696, Mewtwo $9,091, Gengar $7,300, Mew $5,877, Blastoise $4,925, Venusaur $4,900, Golem $4,000, Machamp $3,801, Moltres $2,709, Alakazam $2,100, Articuno $1,812, Zapdos $1,260.",
+ "caption": "Original chart by Satoshi Finds, drawn from the Carddass Census figures tabulated in this article (twelve months to October 13, 2026). Carddass Census figures were not independently verified.",
+ "data_sources": [
+  "https://www.bandaicarddassvending.com/blog/bandai-carddass-psa-10-prices"
+ ]
+}

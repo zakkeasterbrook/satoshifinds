@@ -1,0 +1,28 @@
+{
+ "post": "best-display-cases-for-graded-pokemon-cards",
+ "name": "slab-case-uv-claims",
+ "type": "bar",
+ "title": "UV protection claimed by slab-case makers",
+ "subtitle": "The makers' own words, read December 2, 2026. Neither page publishes test data.",
+ "unit": "pct",
+ "bars": [
+  {
+   "label": "Phantom Display Magneto",
+   "sublabel": "\"up to 99.6%\"",
+   "value": 99.6
+  },
+  {
+   "label": "M2VAULT acrylic case",
+   "sublabel": "\"97%+\"",
+   "value": 97
+  }
+ ],
+ "source": "Sources: Phantom Display guide and M2VAULT product page, linked in this article.",
+ "note": "Claims, not measurements. Ask the seller for test data if UV is your main concern.",
+ "alt": "Bar chart of claimed UV protection: Phantom Display Magneto up to 99.6 percent, M2VAULT acrylic case 97 percent or more. Neither maker publishes test data.",
+ "caption": "Original chart by Satoshi Finds, drawn from the figures and sources in this article.",
+ "data_sources": [
+  "https://phantomdisplay.com/blogs/blog/psa-slab-case-101",
+  "https://www.them2vault.com/products/psa-cgc-tag-slab-acrylic-case-with-stand"
+ ]
+}
