@@ -16,6 +16,16 @@ import "./globals.css";
 // Hourly ISR so the December Gift guide nav appears and hides without a deploy.
 export const revalidate = 3600;
 
+// An ordinary image URL keeps renderer dependencies out of page functions.
+// /opengraph-image rewrites to the existing pre-rendered homepage share card.
+const fallbackShareImage = {
+  url: "/opengraph-image",
+  width: 1200,
+  height: 630,
+  alt: "Satoshi Finds: Rare finds. Real history.",
+  type: "image/jpeg",
+};
+
 export const metadata: Metadata = {
   metadataBase: new URL(siteOrigin()),
 
@@ -39,19 +49,19 @@ export const metadata: Metadata = {
   creator: site.author,
   publisher: site.name,
 
-  // Keep only site-wide OG/Twitter defaults here. Page title, description, and
-  // images come from generateMetadata / opengraph-image so inner pages do not
-  // inherit the homepage social preview.
+  // Pages with their own previews override these site-wide defaults.
   openGraph: {
     type: "website",
     siteName: site.name,
     locale: "en_US",
+    images: [fallbackShareImage],
   },
 
   twitter: {
     card: "summary_large_image",
     creator: "@satoshifinds",
     site: "@satoshifinds",
+    images: [fallbackShareImage],
   },
 
   alternates: {
