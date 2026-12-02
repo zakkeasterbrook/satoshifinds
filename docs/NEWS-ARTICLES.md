@@ -40,6 +40,15 @@ Written 2 December 2026 after the first news pass (PR for `goldin-fall-tcg-elite
 4. **What we could not verify** list. Always include it, even if short.
 5. **Sources**: numbered, with URL and the date read.
 
+## Share cards (the picture shown when a link is shared)
+
+Every post gets a branded 1200x630 share card automatically (dark template, wordmark, large headline). It is pre-rendered at build to `/share/blog/<slug>/card.jpg` and wired into `og:image`, `twitter:image` and the alt text, so you do nothing for a normal post. Rules:
+- A post with a **JPEG `heroImage`** uses that licensed photo (credit printed on the card). Add `shareImage: "/images/blog/<slug>/<file>.jpg"` to use a different ledgered photo.
+- A post whose hero is a chart or diagram needs **`shareStat`** and **`shareStatLabel`** (the headline number and what it is, copied from the post), e.g. `shareStat: "$518,500"`. A photo post can also carry them: the number appears as a badge on the photo.
+- The headline is the title shortened at the first colon (or `shareTitle: "..."` to set it by hand, 90 characters max).
+- `npm run check` fails the build for any live post with none of these, so a link can never share with a gray placeholder.
+- After deploying, run `npm run share:verify` (add `-- --sheet /path/sheet.png` for a contact sheet). Networks cache cards: X for about 7 days per page URL, Facebook until the Sharing Debugger scrapes again.
+
 ## Photos, charts, videos and X posts (every post, by default)
 
 No post ships text-only. `npm run check` prints a non-blocking warning for any live post with no `heroImage`, fewer than 2 inline images, or no YouTube video; fix the warning before you open the PR.

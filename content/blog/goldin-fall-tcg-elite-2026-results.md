@@ -6,6 +6,8 @@ author: "Satoshi"
 category: "pokemon"
 tags: ["Pokémon", "Auction results", "Market news", "Japanese promos"]
 keywords: ["goldin fall tcg elite auction results", "pokemon snap squirtle promo sold", "secret super battle no 2 trainer psa 10", "1st edition base set booster box record", "pikachu illustrator tag 8 sold"]
+shareStat: "$2.44M"
+shareStatLabel: "Pokémon Snap Squirtle, the top lot of Goldin's Fall TCG Elite"
 heroImage: "/images/blog/goldin-fall-tcg-elite-2026-results/3d-illustration-image-of-a-gavel-auction-hammer-free-to-use-.jpg"
 heroAlt: "A 3D illustration of a wooden auction gavel and sound block"
 ---

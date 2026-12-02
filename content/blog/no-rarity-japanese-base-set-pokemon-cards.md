@@ -5,6 +5,8 @@ date: "2026-12-02"
 author: "Satoshi"
 tags: ["Pokémon", "Japanese", "Base Set", "No Rarity", "Collector's guide", "Price guide"]
 keywords: ["no rarity japanese base set", "no rarity charizard", "japanese base set no rarity symbol", "1996 japanese pokemon cards", "no rarity pokemon cards how to tell"]
+shareStat: "$1.23M"
+shareStatLabel: "No Rarity Charizard in an Arita-signed PSA 10 holder, Goldin, March 2026"
 heroImage: "/images/blog/no-rarity-japanese-base-set-pokemon-cards/no-rarity-charizard-sales.png"
 heroAlt: "Bar chart of Goldin sales: No Rarity Charizard in an Arita-signed PSA 10 holder $1,232,200; No Rarity PSA 10 $641,721; No Rarity CGC 7.5 $13,420; No Rarity PSA 4 $8,550; regular Japanese Base Set Charizard BGS 9.5 $6,232."
 ---

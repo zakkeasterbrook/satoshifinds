@@ -27,6 +27,11 @@ export type BlogPost = {
   keywords: string[];
   heroImage?: string;
   heroAlt?: string;
+  /** Share card (social preview) overrides; see docs/NEWS-ARTICLES.md. */
+  shareTitle?: string;
+  shareImage?: string;
+  shareStat?: string;
+  shareStatLabel?: string;
   giftAges: string[];
   giftBudgets: string[];
   draft: boolean;
@@ -134,6 +139,10 @@ function readPostFile(file: string): BlogPost {
     keywords,
     heroImage,
     heroAlt,
+    shareTitle: optionalString(record, "shareTitle", name),
+    shareImage: optionalString(record, "shareImage", name),
+    shareStat: optionalString(record, "shareStat", name),
+    shareStatLabel: optionalString(record, "shareStatLabel", name),
     giftAges,
     giftBudgets,
     draft,

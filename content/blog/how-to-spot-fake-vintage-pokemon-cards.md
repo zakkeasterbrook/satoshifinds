@@ -5,6 +5,8 @@ date: "2026-12-02"
 author: "Satoshi"
 tags: ["Pokémon", "Authentication", "Counterfeits", "Buying guide"]
 keywords: ["how to spot fake pokemon cards", "fake pokemon cards", "how to tell if a pokemon card is fake", "fake vintage pokemon cards", "pokemon card authentication"]
+shareStat: "7 red flags"
+shareStatLabel: "to check before you buy a vintage Pokémon card"
 heroImage: "/images/blog/how-to-spot-fake-vintage-pokemon-cards/seven-red-flags.png"
 heroAlt: "Checklist graphic of seven red flags: a price far below sold prices; stock or cropped photos; no photos of the back or edge; a missing or mismatched cert number; a raw find of a normally slabbed card; packs under retail or from flea markets; a claim that one flashlight test proves a card real."
 ---

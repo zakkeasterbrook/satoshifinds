@@ -2,6 +2,8 @@ import type { Metadata } from "next";
 
 import { alreadyHasTitleSuffix, fitSiteTitle, TITLE_SUFFIX } from "./record-seo.mjs";
 import { site } from "./site";
+import { loadLedger, pageKeyForPath, pageShareSpec, pageShareUrl } from "./share-card.mjs";
+import { getAllBlogPosts } from "./blog";
 
 export const defaultTitle = "Satoshi Finds | Rare Finds. Real History.";
 const titleSuffix = TITLE_SUFFIX;
@@ -56,11 +58,15 @@ export function pageMetadata({
 }: PageMetadataInput): Metadata {
   const documentTitle =
     maxDocumentTitle != null ? fitSiteTitle(title, maxDocumentTitle) : siteTitle(title);
+  const cardKey = path ? pageKeyForPath(path) : undefined;
+  const card = cardKey ? pageShareSpec(cardKey, { posts: getAllBlogPosts().filter((p) => !p.draft && !p.scheduled).length, ledger: loadLedger() }) : undefined;
   const socialImage =
     image === "route" && path
       ? { url: `${path}/opengraph-image`, width: 1200, height: 630, alt: title }
       : image === "default"
-        ? fallbackImage
+        ? cardKey && card
+          ? { url: pageShareUrl(cardKey, card), width: 1200, height: 630, alt: card.alt, type: "image/jpeg" }
+          : fallbackImage
         : undefined;
   const canonical = alternates && "canonical" in alternates && alternates.canonical != null
     ? alternates.canonical
