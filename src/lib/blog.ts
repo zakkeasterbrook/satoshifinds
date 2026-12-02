@@ -4,6 +4,7 @@ import matter from "gray-matter";
 
 import { resolveAffiliatePlaceholders } from "./affiliates";
 import { isPubliclyVisible, postVisibilityBadge, tagSlug } from "./blog-publish.mjs";
+import { getRelatedBlogPosts as selectRelatedBlogPosts } from "./blog-related.mjs";
 import { parseBlogCategory } from "./categories-core.mjs";
 import { parseGiftAges, parseGiftBudgets } from "./gifts.mjs";
 
@@ -182,6 +183,14 @@ export function getVisibleBlogPosts(options?: { now?: Date; env?: Record<string,
 
 export function getVisibleBlogPost(slug: string, options?: { now?: Date; env?: Record<string, string | undefined> }): BlogPost | undefined {
   return getVisibleBlogPosts(options).find((post) => post.slug === slug);
+}
+
+/** Other visible posts related to `post`, ranked at render time so ISR stays correct. */
+export function getRelatedBlogPosts(
+  post: BlogPost,
+  options?: { now?: Date; env?: Record<string, string | undefined>; limit?: number },
+): BlogPost[] {
+  return selectRelatedBlogPosts(post, getAllBlogPosts(), options);
 }
 
 export function getBlogPostBySlug(slug: string): BlogPost | undefined {

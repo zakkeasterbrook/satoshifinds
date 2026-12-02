@@ -33,7 +33,7 @@ Required: `title`, `description`, `date` (a real `YYYY-MM-DD` day).
 
 Optional: `updated` (also `YYYY-MM-DD`), `author`, `tags`, `category`, `keywords`, `heroImage`, `heroAlt`, `draft`, `giftAges`, `giftBudgets` (see Category hubs and Gift guide posts below).
 
-`tags` and `keywords` are YAML lists of strings. Tags become `/blog/tag/...` pages (accents and apostrophes are folded, so `Pokémon` is `/blog/tag/pokemon` and `Collector's guide` is `/blog/tag/collectors-guide`). `keywords` are used in the page `<meta>` tags and in BlogPosting JSON-LD. `giftAges` and `giftBudgets` are optional ID lists for the `/gifts` landing page (see below). Other frontmatter keys are ignored.
+`tags` and `keywords` are YAML lists of strings. Tags become `/blog/tag/...` pages (accents and apostrophes are folded, so `Pokémon` is `/blog/tag/pokemon` and `Collector's guide` is `/blog/tag/collectors-guide`). `keywords` are used in the page `<meta>` tags and in BlogPosting JSON-LD. `category` also ranks related posts when two posts share the same number of tags. `giftAges` and `giftBudgets` are optional ID lists for the `/gifts` landing page (see below). Other frontmatter keys are ignored.
 
 ## Category hubs
 
@@ -151,4 +151,4 @@ The RSS feed at `/blog/rss.xml` uses each post's `description` only, not the bod
 4. For a gift guide, add the `Gift guide` tag. If it should also appear under an age or budget heading on `/gifts`, add `giftAges` and/or `giftBudgets` using only the IDs listed above.
 5. Run `npm run check` (and `npm run build` before opening a PR). Both must pass.
 
-The public index is newest `date` first. The RSS feed is at `/blog/rss.xml`.
+The public index is newest `date` first. The RSS feed is at `/blog/rss.xml`. Each post ends with up to three related posts, ranked by shared tags, then the same `category`, then recency. If nothing shares a tag, the most recent other posts are shown instead.

@@ -12,7 +12,7 @@
     "new-story": "node scripts/new-report.mjs",
     "prepare-content": "node scripts/prepare-content.mjs",
     "new-project": "node scripts/new-project.mjs",
-    "test:content": "node --test scripts/project-content.test.mjs scripts/affiliates.test.mjs scripts/gifts.test.mjs scripts/blog-links.test.mjs scripts/categories.test.mjs"
+    "test:content": "node --test scripts/project-content.test.mjs scripts/affiliates.test.mjs scripts/gifts.test.mjs scripts/blog-links.test.mjs scripts/categories.test.mjs scripts/blog-related.test.mjs"
   },
   "dependencies": {
     "@vercel/analytics": "2.0.1",
