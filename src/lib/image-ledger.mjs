@@ -38,3 +38,10 @@ export function upsertOriginal(abs, { post, title, alt, caption, data_sources = 
   if (i >= 0) ledger.images[i] = { ...ledger.images[i], ...entry }; else ledger.images.push(entry);
   writeLedger(ledger);
 }
+
+// Render one of our SVGs to a PNG (used for hero images: Open Graph and X cards do not accept SVG).
+// sharp ships with Next.js; it is only needed when (re)generating images, never at build time.
+export async function svgToPng(svg, out, width = 1600) {
+  const { default: sharp } = await import("sharp");
+  await sharp(Buffer.from(svg), { density: 192 }).resize({ width }).flatten({ background: "#f5f2e9" }).png({ compressionLevel: 9 }).toFile(out);
+}

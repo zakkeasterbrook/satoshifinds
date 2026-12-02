@@ -5,14 +5,20 @@
 import fs from "node:fs";
 import path from "node:path";
 import { PALETTE as C, svgDoc, text, esc } from "../src/lib/svg-charts.mjs";
-import { BLOG_IMAGE_ROOT, upsertOriginal } from "../src/lib/image-ledger.mjs";
+import { BLOG_IMAGE_ROOT, upsertOriginal, svgToPng } from "../src/lib/image-ledger.mjs";
 
-function write(post, name, svg, meta) {
+const pending = [];
+// meta.png = true also writes a PNG copy for use as a heroImage (social cards cannot show SVG).
+function write(post, name, svg, { png, ...meta }) {
   const out = path.join(BLOG_IMAGE_ROOT, post, `${name}.svg`);
   fs.mkdirSync(path.dirname(out), { recursive: true });
   fs.writeFileSync(out, svg);
   upsertOriginal(out, { post, ...meta });
   console.log("wrote", path.relative(process.cwd(), out));
+  if (png) {
+    const pngOut = out.replace(/\.svg$/, ".png");
+    pending.push(svgToPng(svg, pngOut).then(() => { upsertOriginal(pngOut, { post, ...meta }); console.log("wrote", path.relative(process.cwd(), pngOut)); }));
+  }
 }
 
 // Schematic card: grey blocks only. x,y = top-left.
@@ -93,3 +99,178 @@ function card(x, y, o) {
     data_sources: ["https://goldin.co/item/1996-pokemon-japanese-base-set-no-rarity-symbol-holo-6-charizard-cgc-nv4nxb"],
   });
 }
+
+// ---- 3. Card, sleeve and top loader, to scale -------------------------------------------------
+{
+  const W = 1000, H = 560, k = 4; // 4 px per mm
+  const box = (w, h, fill, stroke, dash = "") => ({ w: w * k, h: h * k, fill, stroke, dash });
+  const layers = [
+    { ...box(76.2, 103.2, "#e4ecf2", C.green, ""), label: "Top loader (BCW 3x4, exterior)", dims: "76.2 × 103.2 mm" },
+    { ...box(66.7, 92.1, "#fbf6e4", C.accent, "6 4"), label: "Penny sleeve (BCW standard, exterior)", dims: "66.7 × 92.1 mm" },
+    { ...box(63.5, 88.9, "#e9e3c9", C.ink, ""), label: "Standard card", dims: "63.5 × 88.9 mm (2½ × 3½ in)" },
+  ];
+  const cx = 230, cy = 300;
+  let b = text(40, 46, "Card, sleeve and top loader, drawn to scale", { size: 26, weight: 700, fill: C.green });
+  b += text(40, 74, "Each layer is a little larger than the one inside it. Sizes are the makers' stated exterior dimensions.", { size: 14, fill: C.muted });
+  layers.forEach((l) => { b += `<rect x="${cx - l.w / 2}" y="${cy - l.h / 2}" width="${l.w}" height="${l.h}" rx="6" fill="${l.fill}" stroke="${l.stroke}" stroke-width="3"${l.dash ? ` stroke-dasharray="${l.dash}"` : ""}/>`; });
+  b += text(cx, cy + 4, "(card)", { anchor: "middle", size: 13, fill: C.muted });
+  layers.forEach((l, i) => {
+    const y = 150 + i * 110;
+    b += `<rect x="470" y="${y - 16}" width="22" height="22" rx="3" fill="${l.fill}" stroke="${l.stroke}" stroke-width="3"${l.dash ? ` stroke-dasharray="${l.dash}"` : ""}/>`;
+    b += text(506, y, l.label, { size: 17, weight: 700 }) + text(506, y + 24, l.dims, { size: 15, fill: C.muted });
+  });
+  b += text(40, H - 40, "Card size: Ultra PRO toploader page. Sleeve and top loader: BCW product pages. Read December 2, 2026. Metric figures for BCW are our conversions.", { size: 12, fill: C.muted });
+  b += text(W - 40, H - 14, "Satoshi Finds · satoshifinds.org", { size: 11, anchor: "end", fill: C.muted });
+  write("best-card-sleeves-and-top-loaders-for-pokemon-cards", "card-sleeve-toploader-to-scale", svgDoc(W, H, "Card, sleeve and top loader, drawn to scale", "Three nested rectangles to scale: a standard card 63.5 by 88.9 mm inside a BCW penny sleeve 66.7 by 92.1 mm inside a BCW 3x4 top loader 76.2 by 103.2 mm.", b), {
+    title: "Card, sleeve and top loader, to scale",
+    alt: "Scale drawing of three nested rectangles: a standard 63.5 × 88.9 mm card inside a 66.7 × 92.1 mm BCW penny sleeve inside a 76.2 × 103.2 mm BCW 3x4 top loader.",
+    caption: "Original diagram by Satoshi Finds, drawn to scale from the Ultra PRO and BCW dimensions quoted in this article.",
+    data_sources: ["https://ultrapro.com/products/3-inch-x-4-inch-clear-regular-toploaders-25ct-for-standard-size-cards", "https://www.bcwsupplies.com/card-sleeves", "https://www.bcwsupplies.com/3x4-topload-card-holder"],
+  });
+}
+
+// ---- 4. Side-loading vs top-loading binder pockets ---------------------------------------------
+{
+  const W = 1000, H = 470;
+  const page = (x, title, side) => {
+    let s = `<rect x="${x}" y="110" width="300" height="280" rx="6" fill="${C.cream}" stroke="${C.ink}" stroke-width="2"/>`;
+    for (let r = 0; r < 3; r++) for (let c = 0; c < 3; c++) {
+      const px = x + 14 + c * 94, py = 124 + r * 86;
+      s += `<rect x="${px}" y="${py}" width="84" height="76" rx="3" fill="#e9e3c9" stroke="${C.muted}" stroke-width="1.5"/>`;
+      if (side) s += `<line x1="${px + (c === 2 ? 84 : 0)}" y1="${py + 8}" x2="${px + (c === 2 ? 84 : 0)}" y2="${py + 68}" stroke="${C.accent}" stroke-width="5"/>`;
+      else s += `<line x1="${px + 8}" y1="${py}" x2="${px + 76}" y2="${py}" stroke="${C.accent}" stroke-width="5"/>`;
+    }
+    s += text(x + 150, 420, title, { anchor: "middle", size: 17, weight: 700 });
+    return s;
+  };
+  let b = text(40, 46, "Where the card goes in: side-loading vs top-loading pockets", { size: 26, weight: 700, fill: C.green });
+  b += text(40, 74, "Orange marks the open edge of each pocket (schematic).", { size: 14, fill: C.muted });
+  b += page(110, "Side-loading (e.g. Ultra PRO PRO-BINDER)", true) + page(590, "Top-loading (e.g. BCW LaserWeld 9-pocket)", false);
+  b += text(W - 40, H - 14, "Satoshi Finds · satoshifinds.org", { size: 11, anchor: "end", fill: C.muted });
+  write("best-binders-for-vintage-pokemon-cards", "side-vs-top-loading-pockets", svgDoc(W, H, "Side-loading vs top-loading binder pockets", "Two schematic 9-pocket pages. On the side-loading page each pocket opens on its side edge; on the top-loading page each pocket opens at the top.", b), {
+    title: "Side-loading vs top-loading binder pockets (schematic)",
+    alt: "Two schematic 9-pocket binder pages. Orange lines show the open edge: on the left, side-loading pockets open on the side; on the right, top-loading pockets open at the top.",
+    caption: "Original diagram by Satoshi Finds. Schematic; pocket types as described on the Ultra PRO and BCW pages cited in this article.",
+    data_sources: ["https://ultrapro.com/products/premium-9-pocket-pro-binder", "https://www.bcwsupplies.com/laserweld-pages-9-pocket-50-pack"],
+  });
+}
+
+// ---- 5. Storage climate ranges (NEDCC) -------------------------------------------------------
+{
+  const W = 1000, H = 470, L = 330, R = 60, fMin = 40, fMax = 90;
+  const X = (f) => L + ((f - fMin) / (fMax - fMin)) * (W - L - R);
+  let b = text(40, 46, "Where to keep cards: NEDCC's temperature ranges", { size: 26, weight: 700, fill: C.green });
+  b += text(40, 74, "Both settings: relative humidity 30%–60%. Steady conditions matter as much as the numbers.", { size: 14, fill: C.muted });
+  for (let f = fMin; f <= fMax; f += 10) b += `<line x1="${X(f)}" y1="110" x2="${X(f)}" y2="330" stroke="${C.line}"/>` + text(X(f), 352, `${f}°F`, { anchor: "middle", size: 13, fill: C.muted });
+  const rows = [["Collection storage, accessed regularly", "55–65°F (about 13–18°C)", 55, 65, C.green], ["Combined use area (storage + living space)", "64–72°F (68°F ± 4°F)", 64, 72, C.accent]];
+  rows.forEach(([lab, sub, a, z, col], i) => {
+    const y = 140 + i * 100;
+    b += text(L - 14, y + 20, lab, { anchor: "end", size: 15, weight: 600 }) + text(L - 14, y + 40, sub, { anchor: "end", size: 12, fill: C.muted });
+    b += `<rect x="${X(a)}" y="${y}" width="${X(z) - X(a)}" height="34" rx="4" fill="${col}"/>`;
+  });
+  b += text(40, H - 64, "NEDCC: storage near exterior walls follows the outside temperature. Our reading: avoid attics, garages and outside walls.", { size: 13 });
+  b += text(40, H - 38, "Source: NEDCC Preservation Leaflet 2.1, as quoted in this article. Read December 2, 2026.", { size: 12, fill: C.muted });
+  b += text(W - 40, H - 14, "Satoshi Finds · satoshifinds.org", { size: 11, anchor: "end", fill: C.muted });
+  write("how-to-store-vintage-pokemon-cards", "nedcc-temperature-ranges", svgDoc(W, H, "NEDCC temperature ranges for storing paper", "Collection storage accessed regularly: 55 to 65 degrees Fahrenheit. Combined use area: 64 to 72 degrees Fahrenheit. Both at 30 to 60 percent relative humidity.", b), {
+    title: "NEDCC temperature ranges for paper collections",
+    alt: "Range chart: NEDCC's collection-storage range is 55 to 65°F and its combined-use-area range is 64 to 72°F, both at 30 to 60 percent relative humidity.",
+    caption: "Original chart by Satoshi Finds, drawn from the NEDCC figures quoted in this article.",
+    data_sources: ["https://nedcc.org/free-resources/preservation-leaflets/2.-the-environment/2.1-temperature,-relative-humidity,-light,-and-air-quality-basic-guidelines-for-preservation"],
+  });
+}
+
+// ---- shared: horizontal date timeline --------------------------------------------------------
+function timeline({ post, name, title, subtitle, start, end, ticks, events, source, alt, caption, data_sources, H = 560 }) {
+  const W = 1000, L = 70, R = 70, axisY = 150;
+  const day = (d) => Date.parse(d + "T12:00:00Z");
+  const X = (d) => L + ((day(d) - day(start)) / (day(end) - day(start))) * (W - L - R);
+  let b = text(40, 46, title, { size: 26, weight: 700, fill: C.green }) + text(40, 74, subtitle, { size: 14, fill: C.muted });
+  b += `<line x1="${L}" y1="${axisY}" x2="${W - R}" y2="${axisY}" stroke="${C.ink}" stroke-width="2"/>`;
+  for (const [d, lab] of ticks) b += `<line x1="${X(d)}" y1="${axisY - 6}" x2="${X(d)}" y2="${axisY + 6}" stroke="${C.ink}"/>` + text(X(d), axisY - 14, lab, { anchor: "middle", size: 12, fill: C.muted });
+  events.forEach((e, i) => {
+    const x = X(e.date), y = axisY + 40 + i * 42;
+    b += `<line x1="${x}" y1="${axisY}" x2="${x}" y2="${y - 6}" stroke="${e.color || C.green}" stroke-dasharray="3 3"/>`;
+    b += `<circle cx="${x}" cy="${axisY}" r="6" fill="${e.color || C.green}"/>`;
+    const anchor = x > W * 0.6 ? "end" : "start";
+    b += text(x + (anchor === "end" ? -4 : 4), y + 6, `${e.label}: ${e.text}`, { size: 14, anchor, weight: e.bold ? 700 : 400 });
+  });
+  b += text(40, H - 38, source, { size: 12, fill: C.muted });
+  b += text(W - 40, H - 14, "Satoshi Finds · satoshifinds.org", { size: 11, anchor: "end", fill: C.muted });
+  const desc = events.map((e) => `${e.label}: ${e.text}`).join("; ");
+  write(post, name, svgDoc(W, H, title, `${subtitle} ${desc}`, b), { title, alt, caption, data_sources });
+}
+
+// ---- 6. Holiday shipping cutoffs 2026 --------------------------------------------------------
+timeline({
+  post: "last-minute-pokemon-gifts-2026", name: "holiday-shipping-cutoffs-2026",
+  title: "Last days to ship for Christmas 2026", subtitle: "USPS: lower 48, arrival before Dec 25. FedEx: arrival by Dec 24. Read December 2, 2026.",
+  start: "2026-12-15", end: "2026-12-26",
+  ticks: [["2026-12-15", "Dec 15"], ["2026-12-17", "Dec 17"], ["2026-12-19", "Dec 19"], ["2026-12-21", "Dec 21"], ["2026-12-23", "Dec 23"], ["2026-12-25", "Dec 25"]],
+  events: [
+    { date: "2026-12-17", label: "Dec 17", text: "USPS Ground Advantage and First-Class Mail", color: C.green },
+    { date: "2026-12-18", label: "Dec 18", text: "USPS Priority Mail", color: C.green },
+    { date: "2026-12-19", label: "Dec 19", text: "USPS Priority Mail Express", color: C.green },
+    { date: "2026-12-21", label: "Dec 21", text: "FedEx Express Saver", color: C.accent },
+    { date: "2026-12-22", label: "Dec 22", text: "FedEx 2Day", color: C.accent },
+    { date: "2026-12-23", label: "Dec 23", text: "FedEx Priority and Standard Overnight", color: C.accent },
+    { date: "2026-12-25", label: "Dec 25", text: "UPS closed", color: C.muted },
+  ],
+  source: "Sources: USPS holiday shipping dates, FedEx 2026 peak last-day-to-ship PDF, UPS holiday schedule, as linked in this article.",
+  alt: "Timeline of 2026 holiday shipping cutoffs: USPS Ground Advantage and First-Class Dec 17, Priority Mail Dec 18, Priority Mail Express Dec 19; FedEx Express Saver Dec 21, 2Day Dec 22, Priority and Standard Overnight Dec 23; UPS closed Dec 25.",
+  caption: "Original timeline by Satoshi Finds, drawn from the carrier pages linked in this article (read December 2, 2026). Check the carrier before you ship.",
+  data_sources: ["https://www.usps.com/holiday/holiday-shipping-dates.htm", "https://www.fedex.com/content/dam/fedex/us-united-states/services/2026_Peak_Last_Day_to_ship.pdf", "https://www.ups.com/us/en/support/shipping-support/shipping-services/holiday-shipping-schedule"],
+});
+
+// ---- 7. Release calendar Dec 2026 - Apr 2027 -------------------------------------------------
+timeline({
+  post: "tcg-release-news-december-2026", name: "release-calendar-dec-2026-apr-2027",
+  title: "Pokémon and One Piece: dated releases, Dec 2026 to Apr 2027", subtitle: "English releases. Green = Pokémon TCG, orange = One Piece Card Game.",
+  start: "2026-12-01", end: "2027-04-30", H: 640,
+  ticks: [["2026-12-01", "Dec"], ["2027-01-01", "Jan"], ["2027-02-01", "Feb"], ["2027-03-01", "Mar"], ["2027-04-01", "Apr"]],
+  events: [
+    { date: "2026-12-04", label: "Dec 4", text: "30th Celebration ex Tins and Binder Collection", color: C.green, bold: true },
+    { date: "2026-12-18", label: "Dec 18", text: "Starter Decks ST-37 and ST-38; Official Card Sleeves 17", color: C.accent },
+    { date: "2027-01-23", label: "Jan 23", text: "Flowing Fists prerelease events begin", color: C.green },
+    { date: "2027-01-29", label: "Jan 29", text: "Extra Booster East Blue (EB-06)", color: C.accent },
+    { date: "2027-02-04", label: "Feb 4", text: "Flowing Fists in Pokémon TCG Live", color: C.green },
+    { date: "2027-02-06", label: "Feb 6", text: "Mega Evolution—Flowing Fists retail release", color: C.green, bold: true },
+    { date: "2027-03-05", label: "Mar 5", text: "Booster Pack Come In, World (OP-19)", color: C.accent, bold: true },
+    { date: "2027-04-23", label: "Apr 23", text: "Premium Extra Booster (PEB-01)", color: C.accent },
+  ],
+  source: "Sources: Pokémon press release and ICv2 (Pokémon); Bandai's English One Piece Card Game products page (One Piece). Read Dec 2, 2026.",
+  alt: "Timeline from December 2026 to April 2027: Dec 4 30th Celebration ex Tins and Binder Collection; Dec 18 One Piece ST-37, ST-38 and sleeves; Jan 23 Flowing Fists prereleases; Jan 29 EB-06; Feb 4 Flowing Fists in TCG Live; Feb 6 Flowing Fists retail; Mar 5 OP-19; Apr 23 PEB-01.",
+  caption: "Original timeline by Satoshi Finds, drawn from the release dates and sources in this article. Dates can move; check the publisher's page.",
+  data_sources: ["https://en.onepiece-cardgame.com/products/"],
+});
+
+// ---- 8. Fake-card red flags (also used as the post's hero, so it gets a PNG) ------------------
+{
+  const W = 1000, H = 600;
+  const flags = [
+    "Price far below recent sold prices for the same card and grade",
+    "Stock, cropped or blurry photos that hide corners and edges",
+    "Seller won't show the back or the edge",
+    "Cert number missing, or it doesn't match PSA's or CGC's lookup",
+    "A \"raw find\" of a card that is normally slabbed for its value",
+    "Packs or boxes well under retail, or from flea markets",
+    "Anyone saying one test (a flashlight) proves it's real",
+  ];
+  let b = text(40, 50, "Seven red flags before you buy a vintage Pokémon card", { size: 28, weight: 700, fill: C.green });
+  b += text(40, 80, "Any one of these is a reason to slow down and check before you pay.", { size: 15, fill: C.muted });
+  flags.forEach((f, i) => {
+    const y = 125 + i * 60;
+    b += `<rect x="40" y="${y}" width="${W - 80}" height="48" rx="6" fill="${i % 2 ? C.cream : "#efe9d6"}" stroke="${C.line}"/>`;
+    b += `<circle cx="72" cy="${y + 24}" r="15" fill="${C.accent}"/>` + text(72, y + 30, String(i + 1), { anchor: "middle", size: 16, weight: 700, fill: "#fff" });
+    b += text(102, y + 30, f, { size: 18 });
+  });
+  b += text(40, H - 14, "From the checklist in this article.", { size: 12, fill: C.muted });
+  b += text(W - 40, H - 14, "Satoshi Finds · satoshifinds.org", { size: 11, anchor: "end", fill: C.muted });
+  write("how-to-spot-fake-vintage-pokemon-cards", "seven-red-flags", svgDoc(W, H, "Seven red flags before you buy a vintage Pokémon card", flags.join(". "), b), {
+    png: true,
+    title: "Seven red flags before you buy a vintage Pokémon card",
+    alt: "Checklist graphic of seven red flags: a price far below sold prices; stock or cropped photos; no photos of the back or edge; a missing or mismatched cert number; a raw find of a normally slabbed card; packs under retail or from flea markets; a claim that one flashlight test proves a card real.",
+    caption: "Original graphic by Satoshi Finds, summarising the red-flags checklist in this article.",
+  });
+}
+
+await Promise.all(pending);

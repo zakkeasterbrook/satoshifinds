@@ -5,6 +5,8 @@ date: "2026-12-02"
 author: "Satoshi"
 tags: ["Supplies", "Buying guide", "Card protection", "Pokémon"]
 keywords: ["best card sleeves for pokemon cards", "best top loaders for pokemon cards", "penny sleeves vs top loaders", "bcw vs ultra pro sleeves", "pvc free card sleeves", "card sleeves and top loaders"]
+heroImage: "/images/blog/best-card-sleeves-and-top-loaders-for-pokemon-cards/sleeved-playing-card.jpg"
+heroAlt: "A single playing card inside a clear plastic sleeve on a wooden table"
 ---
 **Short version.** Put every card you care about in a soft polypropylene sleeve first, then add a rigid or semi-rigid holder only when you need to carry, ship or display it. Both BCW and Ultra PRO make solid, inexpensive versions of each layer. The one real trade-off is rigid PVC: it is fine for short-term handling, but conservation sources say it can degrade into an acid over time, so it is a poor choice for decades-long storage. Below is what each maker states about its own products, with prices and dates so you can check them.
 
@@ -12,9 +14,16 @@ keywords: ["best card sleeves for pokemon cards", "best top loaders for pokemon 
 
 A standard trading card is 2½ × 3½ inches (63.5 × 88.9 mm), according to [Ultra PRO's toploader page](https://ultrapro.com/products/3-inch-x-4-inch-clear-regular-toploaders-25ct-for-standard-size-cards). Every product below is built around that size, so check the listed *interior* dimensions rather than the pack name. Thicker items need a thicker holder, covered below.
 
+![Scale drawing of three nested rectangles: a standard 63.5 × 88.9 mm card inside a 66.7 × 92.1 mm BCW penny sleeve inside a 76.2 × 103.2 mm BCW 3x4 top loader.](/images/blog/best-card-sleeves-and-top-loaders-for-pokemon-cards/card-sleeve-toploader-to-scale.svg)
+
 ## Layer one: soft sleeves ("penny sleeves")
 
 A soft sleeve is a thin polypropylene pouch. Its job is to keep dust, fingerprints and surface scratches off the card, and it is the layer that actually touches the card, so its material matters most.
+
+```youtube
+id: kD6ibQ5pogY
+caption: How to sleeve a card properly.
+```
 
 | Product | What the maker states | Price (accessed 2026-12-02) |
 | --- | --- | --- |
@@ -29,6 +38,11 @@ A soft sleeve is a thin polypropylene pouch. Its job is to keep dust, fingerprin
 ## Layer two: top loaders
 
 A top loader is a rigid holder that stops bending. The two standard 3 × 4 inch versions are very close in spec:
+
+```youtube
+id: q2CYGMMm7K0
+caption: Two minutes on common top loader mistakes.
+```
 
 | Product | What the maker states | Price (accessed 2026-12-02) |
 | --- | --- | --- |
@@ -52,6 +66,8 @@ Ultra PRO sells a [Card Grading Submission Combo Pack of semi-rigid holders and 
 - **Everyday sleeves for a large collection:** BCW Standard Card Sleeves for price, or Ultra PRO's non-PVC PENNY SLEEVES if you want the maker to state "non-PVC" on the label.
 - **Cards you will carry or mail:** a sleeve plus a 35pt top loader. [BCW's](https://www.bcwsupplies.com/3x4-topload-card-holder) are cheaper per pack and [Ultra PRO's](https://ultrapro.com/products/3-inch-x-4-inch-clear-regular-toploaders-25ct-for-standard-size-cards) are the same stated spec; compare today's prices.
 - **Cards you will store for the long term:** sleeve plus box, not top loader.
+
+![An open black zip case holding sleeved Pokémon cards, next to colourful deck boxes on a folding table](/images/blog/best-binders-for-vintage-pokemon-cards/pokemon-cards.jpg)
 
 If you would rather buy a mixed lot of used supplies or compare current listings, browse [BCW top loaders on eBay]({{EBAY:BCW 3x4 top loader 35pt}}) or [100-count penny sleeves on eBay]({{EBAY:penny sleeves 100 count standard}}). You can also shop the full [BCW catalogue]({{AFFILIATE:BCW}}) or [Ultra PRO catalogue]({{AFFILIATE:ULTRAPRO}}) directly.
 

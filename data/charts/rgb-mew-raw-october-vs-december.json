@@ -1,0 +1,45 @@
+{
+ "post": "rgb-mew-psa-10-population-december-2026",
+ "name": "rgb-mew-raw-october-vs-december",
+ "type": "bar",
+ "title": "Raw RGB Mew: October 13 vs December 2",
+ "subtitle": "October: CardGameInsight's read of TCGplayer market prices. December: PokePrices (red) and PokeInsider (blue, green).",
+ "unit": "usd",
+ "bars": [
+  {
+   "label": "Red, Oct 13",
+   "value": 6000.27
+  },
+  {
+   "label": "Red, Dec 2",
+   "sublabel": "about -39%",
+   "value": 3681.27,
+   "highlight": true
+  },
+  {
+   "label": "Green, Oct 13",
+   "value": 3738.75
+  },
+  {
+   "label": "Green, Dec 2",
+   "sublabel": "about -21%",
+   "value": 2949.09,
+   "highlight": true
+  },
+  {
+   "label": "Blue, Oct 13",
+   "value": 3746.75
+  },
+  {
+   "label": "Blue, Dec 2",
+   "sublabel": "about -3%",
+   "value": 3636.09,
+   "highlight": true
+  }
+ ],
+ "source": "Sources: CardGameInsight (Oct 13), PokePrices and PokeInsider (Dec 2), as cited in this article.",
+ "note": "Different trackers reading TCGplayer: read the direction, not the exact percentage.",
+ "alt": "Bar chart of raw RGB Mew prices. Red fell from $6,000 on October 13 to $3,681 on December 2, green from $3,739 to $2,949, and blue from $3,747 to $3,636.",
+ "caption": "Original chart by Satoshi Finds, drawn from the figures and sources in this article.",
+ "data_sources": []
+}

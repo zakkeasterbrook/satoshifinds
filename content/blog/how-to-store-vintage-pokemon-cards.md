@@ -5,6 +5,8 @@ date: "2026-12-02"
 author: "Satoshi"
 tags: ["Storage", "Preservation", "How-to", "Pokémon"]
 keywords: ["how to store vintage pokemon cards", "how to store pokemon cards long term", "pokemon card storage box", "storing graded cards", "protect pokemon cards from light"]
+heroImage: "/images/blog/how-to-store-vintage-pokemon-cards/pokemon-cards-box-outside.jpg"
+heroAlt: "A small handmade wooden box with a dark wooden lid inlay, closed"
 ---
 **Short version.** Vintage Pokémon cards are printed on paperboard, so the best guidance comes from the people who preserve paper: keep them cool and stable, dry but not bone-dry, out of light, off exterior walls, and in enclosures that are the right size. This guide takes the climate and light numbers from a conservation institute, then matches them to specific boxes and holders, with each maker's stated size and capacity.
 
@@ -13,6 +15,8 @@ keywords: ["how to store vintage pokemon cards", "how to store pokemon cards lon
 ## Where to keep them: temperature and humidity
 
 The Northeast Document Conservation Center (NEDCC) explains that warm, humid conditions can lead to mold growth, while warm, dry conditions can make paper-based materials more brittle, and that wide swings in temperature and humidity cause damage ([NEDCC Preservation Leaflet 2.1](https://nedcc.org/free-resources/preservation-leaflets/2.-the-environment/2.1-temperature,-relative-humidity,-light,-and-air-quality-basic-guidelines-for-preservation)). Its chart for paper, books and textiles gives these ranges:
+
+![Range chart: NEDCC's collection-storage range is 55 to 65°F and its combined-use-area range is 64 to 72°F, both at 30 to 60 percent relative humidity.](/images/blog/how-to-store-vintage-pokemon-cards/nedcc-temperature-ranges.svg)
 
 | Where the paper is kept | Temperature | Relative humidity |
 | --- | --- | --- |
@@ -29,11 +33,20 @@ NEDCC is blunt about light: visible light fades colors, ultraviolet light speeds
 
 Sleeve first, always. Ultra PRO states that its [PENNY SLEEVES](https://ultrapro.com/products/100ct-penny-sleeves-2-5-x-3-5-soft-trading-card-protectors) protect cards from dust, dirt and the natural oils from your hands during handling and storage; they are listed as non-PVC, acid-free polypropylene. NEDCC says polyester, polypropylene and polyethylene are [generally safe for storing paper and photographs](https://www.nedcc.org/preservation101/session-3/3storage-enclosures), but also warns that plastic can trap acidic byproducts of decay, so the choice of paper or plastic enclosures is a compromise between protection from handling and protection from chemical damage. It lists rubber bands, paper clips and similar fasteners as things that can stain and tear paper. That is a good reason not to bundle loose cards with a rubber band.
 
+![A large loose pile of Pokémon cards spread across a surface](/images/blog/how-to-store-vintage-pokemon-cards/pokemon-collection.jpg)
+
+```youtube
+id: nzoYmpLG_yM
+caption: A practical walkthrough of sleeving and boxing cards for storage.
+```
+
 **Rigid PVC.** Many top loaders are rigid PVC. The [SPNHC plastics chapter](https://spnhc.org/storage-materials-plastics/) says rigid PVC contains no plasticizer, but that PVC exposed to UV or high temperatures degrades and produces hydrochloric acid. For cards you will keep untouched for years, prefer a soft sleeve inside a box over a top loader. (For a size-by-size comparison of sleeves and top loaders, see our [sleeves and top loaders guide](/blog/best-card-sleeves-and-top-loaders-for-pokemon-cards).)
 
 ## Boxes by use
 
 Here is each box's stated capacity and size. Capacities are the makers' figures.
+
+![The handmade wooden box open, showing a stack of Pokémon cards inside](/images/blog/how-to-store-vintage-pokemon-cards/pokemon-cards-box-inside.jpg)
 
 | Box | Holds (per the maker) | Size and material | Price (accessed 2026-12-02) |
 | --- | --- | --- | --- |
@@ -57,6 +70,11 @@ To keep slab faces scratch-free in a box, Ultra PRO sells [Graded Card Resealabl
 3. Put the box in a room you live in, away from windows and exterior walls, and off the top shelf.
 4. Check the box once or twice a year for dampness, and keep a thermometer or hygrometer nearby if you can.
 5. Keep display separate from storage: a card on a shelf gets light every day; a card in a box does not.
+
+```youtube
+id: LGwcc9okpCk
+caption: Another collector channel on storing and protecting cards.
+```
 
 If you are filling gaps in a collection, [vintage Pokémon cards on eBay]({{EBAY:vintage pokemon cards base set}}) are one place to compare listings, and our [Pikachu archive](/pikachu) and [Carddass archive](/carddass) are the right place to identify what you have.
 

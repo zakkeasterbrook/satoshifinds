@@ -8,12 +8,12 @@ Companion files: `data/image-rights.json` (the ledger), `/workspace/satoshi-comp
 
 | Step | What | Result |
 |---|---|---|
-| 0 | Ask: does this post really need an image? A table or text often does the job better. | Text-only is a fine, legitimate outcome. |
+| 0 | Every post gets a hero and 2 to 4 inline images (owner's rule, Dec 2026). If no licensed photo fits, the answer is an original chart or diagram (step 2), not text-only. | `npm run check` warns about any live post without a hero, with fewer than 2 inline images, or without a video. |
 | 1 | **Search the free sources** with `npm run images:find -- search "keyword" "keyword 2"`. Sources: Openverse (Flickr, Wikimedia and others) and Wikimedia Commons. Only CC0, Public Domain, CC BY and CC BY-SA come back. | A licensed photo, usually of a place, a store, a product on a shelf, a person collecting. Vintage cards are rarely there. |
 | 2 | **Make an original**: a diagram (`scripts/make-diagrams.mjs`) or a chart from our own data (`data/charts/*.json` + `scripts/make-charts.mjs`). No card art, logos or copied images inside. | Fully ours, no licence issue, often better than a photo for "how to tell" posts. |
 | 3 | **Partner product images**, only after the affiliate program has approved us and only as its terms allow (its own link/widget/creative, or an API it grants). Record the programme terms in the ledger `notes`. Never re-host a retailer's catalogue photos "because we have an affiliate link". | Product shots for buyer's guides. |
 | 4 | **Permission request** (draft only). Add a draft to `image-permission-drafts.md`, tell the owner, and wait. Nothing is sent without his say-so. Publish only after written permission is saved with the ledger entry (`kind: "permission"` is not yet supported: ask the owner first, then extend the checker). | A seller or auction photo, with written permission. |
-| 5 | Ship the post text-only, and note the wanted image in `content/blog-planning/IMAGE-REQUESTS.md`. | |
+| 5 | Use original charts/diagrams for now, and note the wanted photo in `content/blog-planning/IMAGE-REQUESTS.md`. | |
 
 ## NEVER, whatever the pressure
 - Bulbapedia / Bulbagarden Archives (CC BY-NC-SA: non-commercial, and the files are mostly non-free card art).
@@ -37,8 +37,12 @@ A CC licence covers the **photograph**, never the artwork on a card or pack in i
    ```
    `promote` copies the file to `public/images/blog/<slug>/` and writes the ledger entry (source URL, author, licence, licence URL, date checked, sha256). Add `alt` text to the ledger entry.
 4. Original chart/diagram: edit or add `data/charts/<name>.json` (bar or line; every number must already be in the post with its source) or add a diagram in `scripts/make-diagrams.mjs`; run `npm run images:charts`. The ledger entry is written automatically.
-5. Embed in the post with plain Markdown: `![alt text](/images/blog/<slug>/<file>)`. The site renders the ledger's caption/credit under the image automatically, so the attribution cannot be forgotten. The build fails if a post embeds an image that is not in the ledger.
-6. `npm run check` (includes `images:check`), `npm run typecheck`, then open the PR. Never merge your own image PR without the ledger passing.
+5. Resize before promoting (about 1400 px on the long side, JPEG, metadata stripped). Record it in the ledger `changes` field and end the caption with "Resized."
+6. Hero: set `heroImage` (JPEG or PNG, never SVG: social cards cannot show it) and `heroAlt`. The page prints the ledger caption under the hero too. For an original chart hero, set `"png": true` in its `data/charts/*.json` spec (diagrams: `png: true` in `make-diagrams.mjs`) and use the `.png`. A photo whose subject is card or pack art is never the hero.
+7. Reuse is fine: any ledgered image may appear in other posts; the credit travels with it.
+8. Embed in the post with plain Markdown: `![alt text](/images/blog/<slug>/<file>)`. The site renders the ledger's caption/credit under the image automatically, so the attribution cannot be forgotten. The build fails if a post embeds an image that is not in the ledger.
+9. Videos and X posts are not images: see "Photos, charts, videos and X posts" in `docs/NEWS-ARTICLES.md` (```youtube / ```x-post blocks, `node scripts/verify-videos.mjs`).
+10. `npm run check` (includes `images:check`), `npm run typecheck`, then open the PR. Never merge your own image PR without the ledger passing.
 
 ## Licence rules in one table
 | Licence | OK? | What we must do |

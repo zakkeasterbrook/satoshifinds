@@ -3,7 +3,14 @@
 export const PALETTE = { paper: "#f5f2e9", ink: "#253c2e", green: "#254c3a", muted: "#545f51", line: "#d5d9cb", accent: "#b85c32", yellow: "#dedba0", cream: "#fffaf0" };
 const FONT = "Arial, Helvetica, sans-serif";
 export const esc = (s) => String(s).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
-const fmt = (n, unit) => (unit === "usd" ? "$" + Math.round(n).toLocaleString("en-US") : Math.round(n).toLocaleString("en-US"));
+// unit: "usd" ($1,234), "count" (1,234), "pct" (97.5%), "yen" (¥1,234) or any other word, printed after the number ("26 days", "35 pt").
+const fmt = (n, unit) => {
+  if (unit === "usd") return "$" + Math.round(n).toLocaleString("en-US");
+  if (unit === "yen") return "¥" + Math.round(n).toLocaleString("en-US");
+  if (unit === "pct") return (Math.round(n * 10) / 10).toLocaleString("en-US") + "%";
+  const v = Number.isInteger(n) ? n.toLocaleString("en-US") : (Math.round(n * 100) / 100).toLocaleString("en-US");
+  return !unit || unit === "count" ? v : `${v} ${unit}`;
+};
 
 export function svgDoc(w, h, title, desc, body) {
   return `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ${w} ${h}" width="${w}" height="${h}" role="img" aria-labelledby="t d" font-family="${FONT}">\n<title id="t">${esc(title)}</title>\n<desc id="d">${esc(desc)}</desc>\n<rect width="${w}" height="${h}" fill="${PALETTE.paper}"/>\n${body}\n</svg>\n`;

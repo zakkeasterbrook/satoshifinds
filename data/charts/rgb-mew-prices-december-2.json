@@ -1,0 +1,44 @@
+{
+ "post": "rgb-mew-psa-10-population-december-2026",
+ "name": "rgb-mew-prices-december-2",
+ "type": "bar",
+ "title": "RGB Mew prices on December 2, 2026",
+ "subtitle": "Red from PokePrices (aggregated sales); blue from PokeInsider (TCGplayer market price).",
+ "unit": "usd",
+ "bars": [
+  {
+   "label": "Red, raw",
+   "value": 3681.27
+  },
+  {
+   "label": "Red, PSA 9",
+   "value": 4399
+  },
+  {
+   "label": "Red, PSA 10",
+   "value": 7378.48,
+   "highlight": true
+  },
+  {
+   "label": "Blue, raw",
+   "value": 3636.09
+  },
+  {
+   "label": "Blue, PSA 9",
+   "value": 3150
+  },
+  {
+   "label": "Blue, PSA 10",
+   "value": 6674.27,
+   "highlight": true
+  }
+ ],
+ "source": "Sources: PokePrices R/RGB page and PokeInsider B/RGB page, both read December 2, 2026.",
+ "note": "Thin markets: the blue Mew had 9 sales in 30 days.",
+ "alt": "Bar chart of December 2, 2026 prices. Red RGB Mew: raw $3,681, PSA 9 $4,399, PSA 10 $7,378. Blue RGB Mew: raw $3,636, PSA 9 $3,150, PSA 10 $6,674.",
+ "caption": "Original chart by Satoshi Finds, drawn from the figures and sources in this article.",
+ "data_sources": [
+  "https://www.pokeprices.io/set/30th%20Celebration/card/mew-rrgb",
+  "https://pokeinsider.com/card-data/mew-b-rgb-30th-celebration-b/"
+ ]
+}

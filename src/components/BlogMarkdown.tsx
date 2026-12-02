@@ -7,6 +7,7 @@ import { internalBlogLinkState } from "../lib/blog-links.mjs";
 import { siteOrigin } from "../lib/site";
 import imageRights from "../../data/image-rights.json";
 import styles from "./Blog.module.css";
+import { embedFromPre } from "./BlogEmbeds";
 
 type LedgerImage = { file: string; alt?: string; caption: string };
 const ledger = new Map((imageRights.images as LedgerImage[]).map((entry) => [entry.file, entry]));
@@ -89,6 +90,8 @@ export default function BlogMarkdown({ content, affiliateUrls }: { content: stri
               </span>
             );
           },
+          // ```youtube and ```x-post fences become embeds (see src/lib/blog-embeds.mjs).
+          pre: ({ node, children }) => embedFromPre(node as never) ?? <pre>{children}</pre>,
           table: ({ children }) => <div className="table-scroll"><table>{children}</table></div>,
         }}
       >

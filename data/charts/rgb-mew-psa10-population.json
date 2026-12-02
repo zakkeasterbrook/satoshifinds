@@ -1,0 +1,31 @@
+{
+ "post": "rgb-mew-psa-10-population-december-2026",
+ "name": "rgb-mew-psa10-population",
+ "type": "bar",
+ "png": true,
+ "title": "30th Celebration RGB Mew: PSA 10 population",
+ "subtitle": "As quoted by Collectr on X, November 30, 2026. Combined: 970.",
+ "unit": "count",
+ "bars": [
+  {
+   "label": "Red (R/RGB)",
+   "value": 389,
+   "highlight": true
+  },
+  {
+   "label": "Blue (B/RGB)",
+   "value": 302
+  },
+  {
+   "label": "Green (G/RGB)",
+   "value": 279
+  }
+ ],
+ "source": "Source: Collectr post on X, Nov 30, 2026 (linked in this article). PSA's own report was not read directly.",
+ "note": "A population counts graded copies returned so far, not copies printed.",
+ "alt": "Bar chart of PSA 10 population for the three 30th Celebration RGB Mew cards as quoted by Collectr on November 30, 2026: red 389, blue 302, green 279.",
+ "caption": "Original chart by Satoshi Finds, drawn from the figures and sources in this article. Population figures as quoted by Collectr.",
+ "data_sources": [
+  "https://x.com/getcollectrapp/status/2127432807727157693"
+ ]
+}

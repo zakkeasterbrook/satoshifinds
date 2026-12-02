@@ -1,0 +1,31 @@
+{
+ "post": "what-size-one-touch-for-pokemon-cards",
+ "name": "pokemon-card-vs-one-touch-thickness",
+ "type": "bar",
+ "title": "How much room a ONE-TOUCH leaves a Pokémon card",
+ "subtitle": "Thickness in points (1 pt = 0.001 in). Card figure is the roughly 12 pt quoted by three card-size guides.",
+ "unit": "pt",
+ "bars": [
+  {
+   "label": "Pokémon card",
+   "sublabel": "about 0.3 mm",
+   "value": 12,
+   "highlight": true
+  },
+  {
+   "label": "23PT UV ONE-TOUCH",
+   "sublabel": "Ultra PRO: up to 23pt",
+   "value": 23
+  },
+  {
+   "label": "35PT UV ONE-TOUCH",
+   "sublabel": "Ultra PRO: up to 35pt",
+   "value": 35
+  }
+ ],
+ "source": "Sources: Rorz Cards, xBindr and District TCG (card); Ultra PRO product pages (holders), read Dec 2, 2026.",
+ "note": "A sleeve adds thickness: for sleeved cards Ultra PRO sells the ONE-TOUCH X.",
+ "alt": "Bar chart: a Pokémon card is about 12 points thick; Ultra PRO's 23PT ONE-TOUCH holds cards up to 23 points and the 35PT model up to 35 points.",
+ "caption": "Original chart by Satoshi Finds, drawn from the figures and sources in this article.",
+ "data_sources": []
+}

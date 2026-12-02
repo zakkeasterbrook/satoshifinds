@@ -40,6 +40,44 @@ Written 2 December 2026 after the first news pass (PR for `goldin-fall-tcg-elite
 4. **What we could not verify** list. Always include it, even if short.
 5. **Sources**: numbered, with URL and the date read.
 
+## Photos, charts, videos and X posts (every post, by default)
+
+No post ships text-only. `npm run check` prints a non-blocking warning for any live post with no `heroImage`, fewer than 2 inline images, or no YouTube video; fix the warning before you open the PR.
+
+**Images.** One hero (`heroImage` + `heroAlt` in frontmatter) and 2 to 4 inline images, each placed under the section it illustrates.
+- Follow `docs/IMAGE-PLAYBOOK.md` for every new file: licensed photo via `npm run images:find` (search, look, verify, promote) or an original chart/diagram (`data/charts/*.json` + `npm run images:charts`).
+- Images already in `public/images/blog/` can be reused in any post; their ledger credit follows them.
+- The hero must be a JPEG or PNG (social cards cannot show SVG). For an original chart hero, add `"png": true` to the chart spec (or `png: true` in `make-diagrams.mjs`) and use the `.png`.
+- A photo where card or pack art is the subject is not a hero. Use a place, an object or one of our charts instead.
+- Resize photos before promoting (about 1400 px on the long side, JPEG); note it in the ledger `changes` field and end the caption with "Resized."
+- News posts: a chart of the headline numbers is usually the best hero (prices, populations, a release timeline).
+
+**Videos (1 to 3).** Prefer official channels (The Official Pokémon YouTube channel, Pokémon Asia ENG, Official Bandai Card Games Channel, TAG, PSA, CGC, Ken Goldin) and then well-known collector channels whose title matches the section.
+~~~
+```youtube
+id: 0-cpsmnTqFA
+caption: One sentence on why this video helps here (no claims you have not checked).
+```
+~~~
+- Find candidates: `python3 scripts/find-videos.py "search terms"` (lists id, title, channel, age, views), or YouTube search by hand.
+- Run `node scripts/verify-videos.mjs` after adding a block. It checks each id with YouTube oEmbed and records the real title and channel in `data/videos.json`. The build fails on any id that is not in that file.
+- The site renders a privacy-enhanced (`youtube-nocookie.com`), lazy-loaded iframe with the caption and a credit line ("title" by channel on YouTube).
+
+**X posts.** Quote the post exactly (an excerpt is fine; mark cuts with "…") and link it. Rendered as a static card, no X script.
+~~~
+```x-post
+url: https://x.com/GoldinCo/status/2127515540335817213
+author: Goldin
+handle: GoldinCo
+date: 2026-11-30
+text: The exact words of the post …
+```
+~~~
+- Read the post with the `x` MCP tool (`search_posts_all` with `from:GoldinCo`, or `get_posts_by_ids`; use `note_tweet.text` for long posts).
+- Leave promotional or investment wording out of the quote (consignment pitches, buy or sell talk): quote the part with the fact.
+
+**Primary sources inline.** Link the lot page, the official product page, or the population source in the sentence that uses the figure, as well as in Sources.
+
 ## Verification checklist (before opening the PR)
 
 - [ ] Every figure traced to a page opened this run. Re-read each table row against the source.
@@ -50,6 +88,7 @@ Written 2 December 2026 after the first news pass (PR for `goldin-fall-tcg-elite
 - [ ] No banned language; no real name, address or phone; author is Satoshi.
 - [ ] `{{EBAY:...}}` links only for affiliate; no hand-written disclosure.
 - [ ] Every internal `/blog/` link resolves (`npm run check` and the crawl catch typos).
+- [ ] Hero + 2 to 4 inline images, 1 to 3 videos; `node scripts/verify-videos.mjs` run; no media warnings from `npm run check`.
 - [ ] X hook under 280 characters with every URL counted as 23, figures matched to the article.
 
 ## X hook format (`content/x/<slug>.md`)

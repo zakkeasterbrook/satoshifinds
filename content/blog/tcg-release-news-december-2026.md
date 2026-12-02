@@ -5,12 +5,19 @@ date: "2026-12-02"
 author: "Satoshi"
 tags: ["Pokémon", "One Piece", "Release news", "Market news"]
 keywords: ["pokemon tcg december 2026 releases", "flowing fists release date", "30th celebration binder collection", "one piece op-19 release date", "one piece starter deck st-38"]
+heroImage: "/images/blog/tcg-release-news-december-2026/mega-tokyo-poke-mon-center-wares-2.jpg"
+heroAlt: "Store shelves stocked with Pokémon plush toys and products inside the Pokémon Center Mega Tokyo"
 ---
 **Short version.** Pokémon's last 2026 products are dated **December 4**: the 30th Celebration ex Tins ($21.99) and, per ICv2, the 30th Celebration Binder Collection ($31.99). The next Pokémon expansion, **Mega Evolution—Flowing Fists, is dated Saturday, February 6, 2027**, with Prerelease events starting January 23. One Piece has two Illustration Boxes on December 4, two starter decks on December 18, **EB-06 East Blue on January 29, OP-19 on March 5** and its first Premium Extra Booster on April 23, 2027. Dates are from The Pokémon Company's press site and Bandai's English One Piece site where we could open them, and we say where a date comes from a secondary source. All pages were read on December 2, 2026. Dates can move.
 
 ## Pokémon: December 4 and the 30th Celebration wrap-up
 
 **30th Celebration ex Tin (Sylveon ex or Greninja ex).** ICv2 reported on August 31 that the Pokémon Company International announced two new 30th Celebration products for December 4, 2026. The tins "showcase either Sylveon ex or Greninja ex" and come with one foil card and four 30th Celebration booster packs, at **$21.99**. GoNintendo's December 1 post, which reproduces Pokémon's December release announcement, confirms the tins for December 4 and describes the choice of a foil promo of Sylveon ex or Greninja ex.
+
+```youtube
+id: 0-cpsmnTqFA
+caption: The official 30th Celebration video from The Pokémon Company.
+```
 
 **30th Celebration Binder Collection.** Per the same ICv2 report, a 9-pocket binder with the 30th Celebration logo plus five 30th Celebration booster packs, **$31.99**, December 4. One caution: the GoNintendo excerpt we could read describes the tins and a Mega Greninja ex League Battle Deck as the year's last products and does not mention the binder, so the binder's date rests on ICv2 and retailer listings, not on a Pokémon page we could open. Polkastarter, which also cites ICv2, lists a Unova Heavy Hitters Premium Collection at $59.99 for the same day (Black Bolt and White Flare packs, not 30th Celebration). We could not confirm that product on a Pokémon page and mention it only for completeness.
 
@@ -24,6 +31,13 @@ The Lab TCG's page for the Binder Collection, using TCGplayer data as of Decembe
 
 The Pokémon Company International's November 19 media alert says the expansion "will be available at participating retailers around the world beginning Saturday, Feb. 6, 2027," and that "subsequent Pokémon TCG expansions will continue to release on Saturdays." It debuts Z Mega Evolution Pokémon, headlined by **Mega Lucario Z**, with Mega Garchomp Z, Mega Absol Z and Mega Glimmora also named. The alert lists noteworthy cards: five Mega Evolution Pokémon ex, four Pokémon ex, 11 illustration rare Pokémon, 17 ultra rare Pokémon, Trainer cards and Special Energy cards, and six special illustration rare Pokémon and Supporter cards.
 
+![Timeline from December 2026 to April 2027: Dec 4 30th Celebration ex Tins and Binder Collection; Dec 18 One Piece ST-37, ST-38 and sleeves; Jan 23 Flowing Fists prereleases; Jan 29 EB-06; Feb 4 Flowing Fists in TCG Live; Feb 6 Flowing Fists retail; Mar 5 OP-19; Apr 23 PEB-01.](/images/blog/tcg-release-news-december-2026/release-calendar-dec-2026-apr-2027.svg)
+
+```youtube
+id: d1w-iYEx3Zc
+caption: A collector channel's rundown of the Flowing Fists reveal. Dates above are from the official press release.
+```
+
 | Date | Event | Source |
 | --- | --- | --- |
 | January 23, 2027 | Prerelease tournaments begin at participating independent retailers | Pokémon press release |
@@ -35,6 +49,19 @@ PokeBeach, a fan site, adds that Prerelease runs January 23 to 31, that it will 
 ## One Piece Card Game: December through April
 
 Bandai's English products page, read December 2, lists:
+
+```x-post
+url: https://x.com/ONEPIECE_tcg_EN/status/2127211665292689782
+author: Official One Piece Card Game English Version
+handle: ONEPIECE_tcg_EN
+date: 2026-11-30
+text: -EAST BLUE- [EB-06] The Leader of [EB-06] is here! Releases January 2027! #ONEPIECE #onepiececardgame
+```
+
+```youtube
+id: i6hIad20L0U
+caption: A One Piece news channel on the English ST-37 and ST-38 starter decks.
+```
 
 | English release date | Product | MSRP on Bandai's page |
 | --- | --- | --- |
@@ -57,6 +84,8 @@ Poke Pop Up, a UK retailer that says it takes its dates and contents from Bandai
 - **Early prices on sealed novelty boxes are the least reliable prices.** The Binder Collection example above is a market price on a box whose retail date is two days away.
 - **A Saturday release changes the first-day rush.** Plan pre-orders and prerelease registration around January 23 and February 6.
 - **If you want the older cards these new sets are named after,** the ones that actually move auction prices are covered in our [Goldin Fall TCG Elite recap](/blog/goldin-fall-tcg-elite-2026-results) and our [vintage Japanese promo price guide](/blog/vintage-japanese-pokemon-promo-price-guide).
+
+![The entrance of the Pokémon Center Tohoku store with shoppers outside](/images/blog/tcg-release-news-december-2026/pokemon-center-tohoku.jpg)
 
 To compare sealed One Piece product and promo singles across sellers, browse [One Piece Illustration Box listings on eBay]({{EBAY:One Piece Card Game Illustration Box}}) or [30th Celebration Binder Collection listings on eBay]({{EBAY:Pokemon 30th Celebration Binder Collection sealed}}). Check the sold filter before you pay a premium.
 

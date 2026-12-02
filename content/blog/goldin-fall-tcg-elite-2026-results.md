@@ -6,12 +6,22 @@ author: "Satoshi"
 category: "pokemon"
 tags: ["Pokémon", "Auction results", "Market news", "Japanese promos"]
 keywords: ["goldin fall tcg elite auction results", "pokemon snap squirtle promo sold", "secret super battle no 2 trainer psa 10", "1st edition base set booster box record", "pikachu illustrator tag 8 sold"]
+heroImage: "/images/blog/goldin-fall-tcg-elite-2026-results/3d-illustration-image-of-a-gavel-auction-hammer-free-to-use-.jpg"
+heroAlt: "A 3D illustration of a wooden auction gavel and sound block"
 ---
 **Short version.** Goldin's Fall TCG Elite Auction closed on the night of November 29, 2026 with five Pokémon lots above $1 million: a CGC 9 Pokémon Snap contest Squirtle at **$2,440,000**, a TAG 8 Pikachu Illustrator at **$1,830,012**, a PSA 10 Gold Star Rayquaza at **$1,689,700**, a PSA 10 Secret Super Battle No. 2 Trainer at **$1,586,000**, and a factory-sealed 1st Edition Base Set booster box at **$1,171,200**. Together those five lots came to $8,716,912. Every price below includes Goldin's buyer's premium and comes from Goldin's own auction page or lot pages, read on December 2, 2026, unless another source is named. We could not find a verified total for the whole auction, so this article does not quote one.
 
 ## How the auction ran
 
 Goldin's auction page shows the 2026 Fall TCG Elite Auction **starting Friday, November 6 at 8:00 PM EST and ending Sunday, November 29 at 10:00 PM EST**, with 1,127 lots listed. Bidding then moved into Goldin's "Open Extended Bidding": the lot pages show the top lots finishing between 10:33 PM EST on November 29 and 2:54 AM EST on November 30. One lot page we read says bids are placed as max bids in 30-minute extended bidding intervals.
+
+```x-post
+url: https://x.com/GoldinCo/status/2127477881005625366
+author: Goldin
+handle: GoldinCo
+date: 2026-11-30
+text: The TCG record books just got REWRITTEN. 🔥🙌 Our Fall TCG Elite Auction closed last night with historic results, including a Pokémon Snap Squirtle selling for $2,440,000, setting the all-time record for any Pokémon Snap card, and a TAG 8 Pikachu Illustrator selling for a …
+```
 
 **Buyer's premium is 22% on the lots we checked.** The Gold Star Umbreon shows a $280,000 winning bid and a $341,600 price, and a March PSA 8 Secret Super Battle Trainer shows $150,000 and $183,000. Each is exactly 22% on top. Treat any "hammer price" you see quoted elsewhere as roughly 18% lower than the numbers here.
 
@@ -24,6 +34,21 @@ Goldin's auction page shows the 2026 Fall TCG Elite Auction **starting Friday, N
 | 5 | 2005 EX Deoxys Gold Star holo #107 Rayquaza, EU print | PSA 10 | $1,689,700 | 53 |
 | 1 | 1999 Japanese promo, Secret Super Battle No. 2 Trainer | PSA 10 (Goldin title: "Pop 4") | $1,586,000 | 46 |
 | 4 | 1999 Base Set 1st Edition factory-sealed booster box (36 packs), X-Ray Authority LOA | n/a (sealed) | $1,171,200 | 33 |
+
+![Bar chart of the five Goldin Fall TCG Elite lots that sold for more than $1 million: Snap Squirtle CGC 9 $2,440,000; Illustrator Pikachu TAG 8 $1,830,012; Gold Star Rayquaza PSA 10 $1,689,700; Secret Super Battle Trainer PSA 10 $1,586,000; sealed 1st Edition Base Set booster box $1,171,200.](/images/blog/goldin-fall-tcg-elite-2026-results/fall-tcg-elite-million-dollar-lots.svg)
+
+```x-post
+url: https://x.com/GoldinCo/status/2127515540335817213
+author: Goldin
+handle: GoldinCo
+date: 2026-11-30
+text: 🚨 POKÉMON HISTORY MADE! 🚨 The legendary 2005 Pokémon EX Deoxys Gold Star Rayquaza, graded PSA GEM MT 10, just sold for an incredible $1,689,700! 🐉⭐ 🏆 ALL-TIME HIGHEST PUBLIC SALE FOR THIS CARD!
+```
+
+```youtube
+id: bShkPMt_kdo
+caption: A collector channel on the Rayquaza result and other recent sales.
+```
 
 *Source: [Goldin auction results page](https://goldin.co/buy/auction?page=1&sort=Highest_Bids&number_of_lots=24&lot_view=grid&show_only=Sold%20Items&Auctions=202610-3017-4307-582ceee6-4951-41c8-8b84-c5decc1e97d3).*
 
@@ -46,6 +71,8 @@ One caution on history: Goldin's own wording about how the card was awarded is n
 ## Gold Stars: two Umbreons, one price gap
 
 The same POP Series 5 Gold Star Umbreon (#17) in PSA 10 sold at Goldin twice this year, and Goldin's pages let you compare them:
+
+![Bar chart comparing two Goldin sales of a PSA 10 Gold Star Umbreon: $104,920 on April 19, 2026 and $341,600 on November 29, 2026.](/images/blog/goldin-fall-tcg-elite-2026-results/umbreon-gold-star-two-sales.svg)
 
 | Sale | Price | Bids | Goldin's census note at listing |
 | --- | --- | --- | --- |
@@ -73,6 +100,11 @@ Outside Pokémon, ICv2 reported a **PSA 8 Magic: The Gathering - Final Fantasy S
 ## How this fits the year
 
 ICv2 reported on November 19 that Goldin's Pokémon 30th Anniversary auction, which closed on October 25, totaled over $28 million. A third-party database lists Goldin's Summer TCG Elite Auction (August 9, 2026) at $16,433,575 across 897 of 914 lots sold. Goldin's 2026 TCG auctions are therefore running at eight-figure totals, but we found no verified total for this one.
+
+```youtube
+id: gWpJ2gJ_cgQ
+caption: Ken Goldin on the February sale of the PSA 10 Pikachu Illustrator, the record that frames this year.
+```
 
 ## What to take from it as a collector
 

@@ -22,3 +22,4 @@ satoshi-update-backups/
 .vercel
 .image-staging/
 image-audit-out/
+.image-staging*/

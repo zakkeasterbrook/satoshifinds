@@ -5,6 +5,8 @@ date: "2026-12-02"
 author: "Satoshi"
 tags: ["Pokémon", "Price guide", "Japanese promos", "Pikachu"]
 keywords: ["japanese pokemon promo cards price", "pikachu illustrator price", "trophy pikachu price", "pokemon snap squirtle promo", "corocoro glossy pikachu value"]
+heroImage: "/images/blog/vintage-japanese-pokemon-promo-price-guide/poke-mon-world-championships-2014.jpg"
+heroAlt: "A convention centre concourse at the Pokémon World Championships 2014 with banners and attendees"
 ---
 **Pricing note.** Every figure below is a completed public-auction result, not an appraisal or an asking price. Each one links to the lot page or record where we read it, and each carries the date we observed it (**December 2, 2026**). Prices change; use these as dated reference points, not a quote.
 
@@ -34,6 +36,8 @@ Japanese promo cards are the part of the Pokémon hobby where a single sale can 
 | White Star Anniversary "Birthday" Pikachu #25 (1998) | PSA 10, MBA Silver Diamond | $13,420 | Nov 30, 2026 | Goldin | [Goldin lot](https://goldin.co/item/1998-pokemon-japanese-white-star-anniversary-promo-25-pikachu-birthday9225j) |
 | CoroCoro glossy Pikachu (1996) | PSA 7 | $7,930 | Oct 25, 2026 | Goldin | [Goldin lot](https://goldin.co/item/1996-pokemon-japanese-promo-corocoro-comics-25-ivy-pikachu-glossy-psavpouy) |
 
+![Bar chart of the largest 2026 public sales of vintage Japanese promos: Pikachu Illustrator PSA 10 $16,492,000; Illustrator PSA 9 $5,000,000; Gold Trophy Pikachu PSA 8 $3,080,500; Snap Squirtle CGC 9 $2,440,000; Illustrator TAG 8 $1,830,012; Bronze Trophy Pikachu PSA 10 $1,769,000; Secret Super Battle Trainer PSA 10 $1,586,000; Illustrator PSA 9 $1,406,250.](/images/blog/vintage-japanese-pokemon-promo-price-guide/japanese-promo-auction-ledger.svg)
+
 *Prices observed December 2, 2026 on the linked Goldin lot pages, Heritage's Hall of Fame and Heritage press releases (the Guinness page confirms the top row). Sorted by price, highest first.*
 
 ## Card by card
@@ -41,6 +45,19 @@ Japanese promo cards are the part of the Pokémon hobby where a single sale can 
 ### Pikachu Illustrator (1998)
 
 The Illustrator is the reference point for the whole category. [CGC's counterfeit alert](https://www.cgccards.uk/news/article/11934/) says 39 contestants each received a copy as a prize in art contests hosted by CoroCoro Comics in 1997 and 1998, and that two more were later released by a private seller involved in creating the Pokémon TCG, for 41 known in total. Goldin's lot descriptions use the same estimate of 41 officially issued copies.
+
+```youtube
+id: gWpJ2gJ_cgQ
+caption: Ken Goldin on selling the PSA 10 Pikachu Illustrator in February.
+```
+
+```x-post
+url: https://x.com/GoldinCo/status/2127310883651039586
+author: Goldin
+handle: GoldinCo
+date: 2026-11-30
+text: Final Sale Price on this 1998 Pokemon Japanese CoroCoro Comics Prize Promo Holo Illustrator Pikachu: $1,830,012 …
+```
 
 The grade ladder shows how much condition and grader matter:
 
@@ -55,6 +72,8 @@ Do not subtract one row from another and call the result a "grade premium". The 
 ### Trophy Pikachu (1997–1998 tournament prizes)
 
 Goldin's lot descriptions say these were prizes for top-three finishers at early Japanese tournaments, illustrated by Mitsuhiro Arita.
+
+![Crowds at the entrance of the 2022 Pokémon World Championships in London, with a Pokémon Center stand behind them](/images/blog/vintage-japanese-pokemon-promo-price-guide/entrance-of-the-2022-london-poke-mon-world-championships-aug.jpg)
 
 - **Gold 1st Place, PSA 8: $3,080,500 on Oct 25, 2026.** Goldin says it is one of eight copies in PSA's census, and that the card was awarded at the first official Pokémon TCG tournament, held at Makuhari Messe in Chiba in June 1997.
 - **Bronze 3rd Place, 1998 third tournament, PSA 10 with MBA Gold Diamond: $1,769,000 on May 17, 2026.** Goldin calls it the only PSA 10 among five recorded in PSA's census at the time.
@@ -88,6 +107,11 @@ A PSA 10 sold for **$13,420 on Nov 30, 2026**. Goldin describes it as an anniver
 
 These links open eBay search results for the cards you can realistically look for. They show current listings, not the prices above, so compare any listing to the dated results in this guide and check the seller, photos and return policy.
 
+```youtube
+id: 1Z3_3YJ1NGU
+caption: A collector's guide to Japanese promos, for the cards well below the grails above.
+```
+
 - [Search 1996 CoroCoro glossy Pikachu promos]({{EBAY:1996 Pokemon CoroCoro glossy Pikachu promo PSA}})
 - [Search 1998 Birthday Pikachu promos]({{EBAY:1998 Pokemon Japanese Birthday Pikachu white star anniversary promo PSA}})
 - [Search 1996 Bandai Carddass Pikachu]({{EBAY:1996 Bandai Carddass Pokemon Pikachu PSA}})
@@ -97,6 +121,8 @@ These links open eBay search results for the cards you can realistically look fo
 
 - **eBay sold-listing ranges.** We did not publish sold-price ranges for raw or lower-grade promos. We could not independently retrieve eBay's sold listings, or a complete, dated extract from PSA's Auction Prices Realized pages, for those cards.
 - **Private sales.** Private deals are excluded unless a record body such as Guinness documents them.
+
+![A long line of people under trees waiting to buy merchandise at the Pokémon World Championships](/images/blog/vintage-japanese-pokemon-promo-price-guide/line-to-buy-merchandise-at-pokemon-world-championships-54277.jpg)
 
 ## Sources
 

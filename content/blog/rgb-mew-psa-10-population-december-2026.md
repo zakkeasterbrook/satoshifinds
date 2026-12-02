@@ -6,12 +6,19 @@ author: "Satoshi"
 category: "pokemon"
 tags: ["Pokémon", "Market news", "30th Celebration", "Grading"]
 keywords: ["rgb mew psa 10 population", "30th celebration rgb mew price", "r/rgb mew price", "30th celebration mew psa 10", "is rgb mew worth grading"]
+heroImage: "/images/blog/rgb-mew-psa-10-population-december-2026/rgb-mew-psa10-population.png"
+heroAlt: "Bar chart of PSA 10 population for the three 30th Celebration RGB Mew cards as quoted by Collectr on November 30, 2026: red 389, blue 302, green 279."
 ---
 **Short version.** Collectr reported on November 30 that the three 30th Celebration "RGB" Mews have a combined **970 PSA 10s**: 389 for the red (R/RGB), 302 for the blue (B/RGB) and 279 for the green (G/RGB), with latest PSA 10 sales of $6,950, $7,100 and $6,300. Meanwhile raw prices have fallen: the red Mew's TCGplayer-based price was **$3,681 on December 2, down 18.2% in 30 days** and about 39% below the $6,000 a market tracker read on October 13. All figures here come from trackers that aggregate sales (we could not open PSA's population report from this site), they disagree a little with each other, and they move daily. This is a dated snapshot, not a forecast.
 
 ## What the three cards are
 
 The RGB Mews are the Mew cards numbered R, G and B in the 30th Celebration set. CardGameInsight, a card-data site, reported on October 13 that all three were unpriced on September 25 and that **TCGplayer's study of more than 3,000 packs opened none**, which is why their first prices came from a handful of listings. See the site's [October 13 note](https://www.cardgameinsight.com/news/30th-celebration-a-month-on-rgb-mew-and-the-first-psa-population) for the full set read.
+
+```youtube
+id: Psvdi8bfeQk
+caption: An explainer on the RGB Mew mystery from the set's early weeks.
+```
 
 ## Population: from a handful to 970 PSA 10s
 
@@ -21,6 +28,14 @@ The RGB Mews are the Mew cards numbered R, G and B in the 30th Celebration set. 
 | Collectr on X, Nov 30: PSA 10 population | 389 | 302 | 279 |
 | Collectr: latest PSA 10 sale | $6,950 | $7,100 | $6,300 |
 
+```x-post
+url: https://x.com/getcollectrapp/status/2127432807727157693
+author: Collectr - TCG Collector App
+handle: getcollectrapp
+date: 2026-11-30
+text: … Here are the latest PSA 10 sales and populations: 🔴 Mew (R/RGB): $6,950 | POP 389 🔵 Mew (B/RGB): $7,100 | POP 302 🟢 Mew (G/RGB): $6,300 | POP 279. With a combined PSA 10 population of just 970 across all three variants … (excerpt)
+```
+
 Collectr's 389 + 302 + 279 adds to the 970 it quotes. Two things to keep in mind. First, the October and November figures come from different providers (BetterPop's build uses PSA data via GemRate; Collectr does not say where its counts come from), so the jump from one PSA 10 of the red Mew to 389 shows direction, not an exact growth rate. Second, **a population is graded copies only.** It reflects how many have been submitted and returned, which depends on PSA's turnaround as much as on how many cards exist. CardGameInsight said the same about the October figures.
 
 Collectr's post asked whether pull rates could be as low as first estimated. A graded population cannot answer that, and we are not drawing that conclusion.
@@ -28,6 +43,8 @@ Collectr's post asked whether pull rates could be as low as first estimated. A g
 ## Prices on December 2
 
 Two price trackers that cite sold or market data show these figures on December 2:
+
+![Bar chart of December 2, 2026 prices. Red RGB Mew: raw $3,681, PSA 9 $4,399, PSA 10 $7,378. Blue RGB Mew: raw $3,636, PSA 9 $3,150, PSA 10 $6,674.](/images/blog/rgb-mew-psa-10-population-december-2026/rgb-mew-prices-december-2.svg)
 
 | Card | Raw | PSA 9 | PSA 10 | Change |
 | --- | --- | --- | --- | --- |
@@ -40,6 +57,8 @@ Two price trackers that cite sold or market data show these figures on December 
 ### Against October
 
 CardGameInsight's October 13 read of TCGplayer market prices was $6,000.27 (red, 9 listings), $3,738.75 (green, 16 listings) and $3,746.75 (blue, 8 listings). Using today's trackers:
+
+![Bar chart of raw RGB Mew prices. Red fell from $6,000 on October 13 to $3,681 on December 2, green from $3,739 to $2,949, and blue from $3,747 to $3,636.](/images/blog/rgb-mew-psa-10-population-december-2026/rgb-mew-raw-october-vs-december.svg)
 
 - Red: $6,000.27 to $3,681.27 is **about −39%**.
 - Green: $3,738.75 to $2,949.09 is **about −21%**.
@@ -54,6 +73,11 @@ CardGameInsight measured the set's decline in October: one of each of 158 cards 
 ## Is it worth grading?
 
 PokeInsider's calculator assumes **cost to grade = raw price + $349 PSA fee**. For the blue Mew that is $3,985.09. Its PSA 9 price ($3,150) is below the raw price ($3,636), and the PSA 10 price is $6,674, so on its numbers the card breaks even only if about **24% of copies grade PSA 10**. Check the math yourself: with a $3,985 cost, a PSA 9 loses about $835, and a PSA 10 gains about $2,689. We do not verify the $349 figure; fees, turnaround and tiers change, and our [PSA vs CGC vs TAG comparison](/blog/psa-vs-cgc-vs-tag-grading-pokemon-cards) lists the current ones. Shipping, insurance and the risk of damage in transit are not in that math.
+
+```youtube
+id: mJmCrIk8Hfs
+caption: A news-and-opinion take on the RGB Mews and the 30th Celebration set.
+```
 
 Two practical points for anyone buying one of these:
 
