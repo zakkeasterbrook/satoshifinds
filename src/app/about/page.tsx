@@ -7,7 +7,7 @@ import { Arrow } from "../../components/Icons";
 export const metadata: Metadata = {
   title: "About Satoshi Finds",
   description:
-    "Meet satoshi, the collector behind Satoshi Finds. Independent research, original sources, and the stories behind cards, games, toys, and unexpected discoveries.",
+    "Meet Satoshi, the collector behind Satoshi Finds. Independent research, original sources, and the stories behind cards, games, toys, and unexpected discoveries.",
   alternates: { canonical: "/about" },
 };
 
@@ -69,7 +69,7 @@ export default function AboutPage() {
         <div>
           <p className="kicker"><span className="signal-dot" /> ABOUT SATOSHI FINDS</p>
           <h1 id="about-title">The find is<br /><em>only the start.</em></h1>
-          <p className="about-lead">I’m satoshi. I collect things that make me curious.</p>
+          <p className="about-lead">I’m Satoshi. I collect things that make me curious.</p>
           <p className="about-copy">
             A familiar character on an unfamiliar card. A detail on the back
             that nobody seems to mention. Something that makes you stop and
@@ -81,7 +81,7 @@ export default function AboutPage() {
             <a className="text-link" href={site.x} target="_blank" rel="noopener noreferrer">Follow @satoshifinds <Arrow diagonal /></a>
           </div>
         </div>
-        <aside className="about-note" aria-label="A note from satoshi">
+        <aside className="about-note" aria-label="A note from Satoshi">
           <div className="about-note-top"><span>A NOTE FROM THE COLLECTOR</span><span aria-hidden="true">↗</span></div>
           <p className="about-note-title">One find.<br />A hundred questions.</p>
           <p>
@@ -89,7 +89,7 @@ export default function AboutPage() {
             Before long, I’m trying to work out how it all fits together.
           </p>
           <p>That’s the part of collecting I want to share here.</p>
-          <div className="about-signature"><span>satoshi</span><small>COLLECTOR &amp; RESEARCHER</small></div>
+          <div className="about-signature"><span>Satoshi</span><small>COLLECTOR &amp; RESEARCHER</small></div>
         </aside>
       </section>
 
@@ -165,7 +165,7 @@ export default function AboutPage() {
         </div>
         <div className="about-exhibit">
           <div className="about-exhibit-images">
-            <Image className="about-book" src="/before-the-booster/cover.webp" alt="Before the Booster reference book by satoshi" width={1100} height={1556} sizes="(max-width: 700px) 45vw, 220px" unoptimized />
+            <Image className="about-book" src="/before-the-booster/cover.webp" alt="Before the Booster reference book by Satoshi" width={1100} height={1556} sizes="(max-width: 700px) 45vw, 220px" unoptimized />
             <Image className="about-card" src="/archive/pikachu/thumbs/P006.webp" alt="Japanese No Rarity Pikachu reference scan from the archive" width={898} height={1253} sizes="(max-width: 700px) 32vw, 170px" unoptimized />
           </div>
           <div className="about-exhibit-copy">
