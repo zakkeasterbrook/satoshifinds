@@ -7,6 +7,7 @@ import EmailSignup from "../../../components/EmailSignup";
 import RelatedPosts from "../../../components/RelatedPosts";
 import PostShare from "../../../components/PostShare";
 import { siteOrigin } from "../../../lib/site";
+import { topicsForPost } from "../../../lib/blog-topics.mjs";
 import { Arrow } from "../../../components/Icons";
 import styles from "../../../components/Blog.module.css";
 import { getRelatedBlogPosts, getVisibleBlogPost, getVisibleBlogPosts, tagSlug } from "../../../lib/blog";
@@ -82,6 +83,8 @@ export default async function BlogPostPage({ params }: { params: Promise<{ slug:
   if (!post) notFound();
   const related = getRelatedBlogPosts(post);
   const toc = tocHeadings(post.content);
+  const topics = topicsForPost(post);
+  const primaryTopic = topics[0];
   const shareUrl = new URL(`/blog/${post.slug}`, siteOrigin()).href;
   const pinImage = new URL(blogShareUrl(post.slug, postShareSpec(post, loadLedger())), siteOrigin()).href;
   const faqs = faqFromMarkdown(post.content);
@@ -108,11 +111,15 @@ export default async function BlogPostPage({ params }: { params: Promise<{ slug:
         data={breadcrumbJsonLd([
           { name: "Satoshi Finds", url: "/" },
           { name: "Blog", url: "/blog" },
+          ...(primaryTopic ? [{ name: primaryTopic.name, url: `/blog/tag/${primaryTopic.slug}` }] : []),
           { name: post.title, url: `/blog/${post.slug}` },
         ])}
       />
       <article className="article-shell">
-        <Link className="breadcrumb" href="/blog">← All posts</Link>
+        <nav className={`breadcrumb ${styles.crumbs}`} aria-label="Breadcrumb">
+          <Link href="/">Home</Link> / <Link href="/blog">Blog</Link>
+          {primaryTopic && <> / <Link href={`/blog/tag/${primaryTopic.slug}`}>{primaryTopic.name}</Link></>}
+        </nav>
         <header className="article-header">
           <p className="kicker">
             BLOG
@@ -171,6 +178,16 @@ export default async function BlogPostPage({ params }: { params: Promise<{ slug:
           <Link className="text-link" href="/about#contribute">Add to the research <Arrow /></Link>
         </footer>
         <RelatedPosts posts={related} />
+        {topics.length > 0 && (
+          <nav className={styles.topicNav} aria-label="Topics in this article">
+            <p className="kicker">MORE IN</p>
+            <p className={styles.tags}>
+              {topics.map((topic) => (
+                <Link className="small-tag" key={topic.slug} href={`/blog/tag/${topic.slug}`}>{topic.name}</Link>
+              ))}
+            </p>
+          </nav>
+        )}
       </article>
       <EmailSignup heading="Get the next post" tag="blog" />
     </main>

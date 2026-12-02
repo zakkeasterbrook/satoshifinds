@@ -8,14 +8,15 @@ import { pageMetadata } from "../../lib/page-metadata";
 import { isIndexableCount } from "../../lib/record-seo.mjs";
 import { displayDate } from "../../lib/reports";
 import { breadcrumbJsonLd } from "../../lib/structured-data";
+import { liveTopics } from "../../lib/blog-topics.mjs";
 
 export const revalidate = 3600;
 
 export function generateMetadata(): Metadata {
   const posts = getVisibleBlogPosts();
   return pageMetadata({
-    title: "Blog",
-    description: "Guides, price notes, and collecting advice from Satoshi Finds. New posts are published as they are ready.",
+    title: "Pokémon Card Collecting Guides & Market News",
+    description: "Guides to vintage and Japanese Pokémon cards, grading, storage and supplies, plus auction results and release news, with every figure sourced.",
     path: "/blog",
     robots: isIndexableCount(posts.length) ? undefined : { index: false, follow: true },
     alternates: { types: { "application/rss+xml": "/blog/rss.xml" } },
@@ -25,6 +26,7 @@ export function generateMetadata(): Metadata {
 export default function BlogIndexPage() {
   const posts = getVisibleBlogPosts();
   const tags = getVisibleTags();
+  const topics = liveTopics(posts);
 
   return (
     <main id="content">
@@ -50,6 +52,18 @@ export default function BlogIndexPage() {
             </span>
           )}
         </p>
+        {topics.length > 0 && (
+          <nav aria-label="Browse by topic">
+            <div className={styles.topicGrid}>
+              {topics.map((topic) => (
+                <Link className={styles.topicCard} key={topic.slug} href={`/blog/tag/${topic.slug}`}>
+                  <strong>{topic.name}</strong>
+                  <span>{topic.posts.length} guides</span>
+                </Link>
+              ))}
+            </div>
+          </nav>
+        )}
       </section>
       <section className="wrap journal-section">
         {posts.length === 0 ? (

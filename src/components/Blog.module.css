@@ -165,3 +165,11 @@
 .toc li{break-inside:avoid;margin:0 0 6px}
 .toc a{text-decoration:underline;text-decoration-color:#b6c1ae;text-underline-offset:3px}
 .toc a:hover{text-decoration-color:currentColor}
+.topicNav{margin-top:48px;padding-top:24px;border-top:1px solid var(--line)}
+.topicGrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:12px;margin:22px 0 4px}
+.topicCard{display:block;padding:16px 18px;border:1px solid var(--line);background:#fbf8ef;border-radius:3px}
+.topicCard:hover{background:#eef0e4}
+.topicCard strong{display:block;font:20px/1.25 Georgia,serif}
+.topicCard span{display:block;font-size:12px;color:var(--muted);margin-top:4px}
+.crumbs{font-size:12px;color:var(--muted)}
+.crumbs a{text-decoration:underline;text-underline-offset:3px}
