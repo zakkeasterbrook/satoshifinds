@@ -12,6 +12,8 @@ export default function BlogMarkdown({ content, affiliateUrls }: { content: stri
   const catalog = getAllBlogPosts();
   const origin = siteOrigin();
 
+  let disclosed = false;
+
   return (
     <div className="article-body">
       <Markdown
@@ -44,10 +46,21 @@ export default function BlogMarkdown({ content, affiliateUrls }: { content: stri
             }
 
             if (sponsored.has(href)) {
-              return (
+              const link = (
                 <a href={href} target="_blank" rel={AFFILIATE_REL}>
                   {children}
                 </a>
+              );
+              if (disclosed) return link;
+              disclosed = true;
+              return (
+                <>
+                  <span className={styles.disclosure}>
+                    We may earn a commission from this link.{" "}
+                    <Link href="/affiliate-disclosure">Affiliate disclosure</Link>.{" "}
+                  </span>
+                  {link}
+                </>
               );
             }
             if (href.startsWith("http")) {
