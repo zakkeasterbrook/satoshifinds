@@ -1,6 +1,7 @@
 ---
 title: "The Complete Guide to 1st Edition Pokémon Cards"
 description: "How to identify Base Set 1st Edition, Shadowless and Unlimited Pokémon cards, which cards matter, and what they sold for, with every sale linked and dated."
+seoTitle: "1st Edition Pokémon Cards: How to Identify + Prices"
 date: "2026-12-02"
 author: "Satoshi"
 tags: ["Pokémon", "1st Edition", "Base Set", "Collector's guide", "Price guide"]

@@ -1,6 +1,8 @@
 ---
 title: "30th Celebration RGB Mew: PSA 10 population reaches 970 as raw prices slide (December 2026)"
 description: "Three months after launch, the three RGB Mews have 970 combined PSA 10s in one tracker's count. A dated look at populations, raw and graded prices, and what the numbers do and don't show."
+seoTitle: "RGB Mew PSA 10 Population and Prices (Dec 2026)"
+seoDescription: "The three 30th Celebration RGB Mews have 970 combined PSA 10s in one tracker's count. Populations, raw and graded prices, and what they show."
 date: "2026-12-02"
 author: "Satoshi"
 category: "pokemon"

@@ -10,7 +10,8 @@ import styles from "../../../components/Blog.module.css";
 import { getRelatedBlogPosts, getVisibleBlogPost, getVisibleBlogPosts, tagSlug } from "../../../lib/blog";
 import { displayDate } from "../../../lib/reports";
 import JsonLd from "../../../components/JsonLd";
-import { articleJsonLd, breadcrumbJsonLd } from "../../../lib/structured-data";
+import { articleJsonLd, breadcrumbJsonLd, faqPageJsonLd } from "../../../lib/structured-data";
+import { faqFromMarkdown, searchDescription, searchTitle, tocHeadings, wordCount } from "../../../lib/blog-seo.mjs";
 import imageRights from "../../../../data/image-rights.json";
 import { site } from "../../../lib/site";
 import { blogShareUrl, loadLedger, postShareSpec } from "../../../lib/share-card.mjs";
@@ -18,6 +19,12 @@ import { blogShareUrl, loadLedger, postShareSpec } from "../../../lib/share-card
 // Hero images come from the licence ledger; their credit is printed under the image, like inline images.
 const heroLedger = new Map((imageRights.images as { file: string; caption: string }[]).map((e) => [e.file, e.caption]));
 const heroCredit = (file: string) => heroLedger.get(file) || "";
+// Every ledger image in the post body (hero first) for BlogPosting.image.
+const postImages = (post: { heroImage?: string; content: string }) => {
+  const files = new Set<string>(post.heroImage ? [post.heroImage] : []);
+  for (const m of post.content.matchAll(/\]\((\/images\/[^)\s]+)/g)) if (heroLedger.has(m[1])) files.add(m[1]);
+  return [...files];
+};
 
 export const revalidate = 3600;
 export const dynamicParams = true;
@@ -36,8 +43,8 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
     ? [{ url: "/opengraph-image", width: 1200, height: 630, alt: post.title }]
     : [{ url: blogShareUrl(post.slug, spec), width: 1200, height: 630, alt: spec.alt, type: "image/jpeg" }];
   return {
-    title: post.title,
-    description: post.description,
+    title: { absolute: searchTitle(post) },
+    description: searchDescription(post),
     authors: [{ name: post.author }],
     keywords: post.keywords,
     alternates: {
@@ -72,6 +79,8 @@ export default async function BlogPostPage({ params }: { params: Promise<{ slug:
   const post = getVisibleBlogPost((await params).slug);
   if (!post) notFound();
   const related = getRelatedBlogPosts(post);
+  const toc = tocHeadings(post.content);
+  const faqs = faqFromMarkdown(post.content);
 
   return (
     <main id="content">
@@ -82,12 +91,15 @@ export default async function BlogPostPage({ params }: { params: Promise<{ slug:
           description: post.description,
           datePublished: post.date,
           dateModified: post.updated || post.date,
-          image: post.heroImage,
+          image: postImages(post),
           url: `/blog/${post.slug}`,
           keywords: post.keywords.join(", "),
           authorName: post.author,
+          wordCount: wordCount(post.content),
+          articleSection: post.tags[0],
         })}
       />
+      {faqs.length > 0 && <JsonLd data={faqPageJsonLd({ url: `/blog/${post.slug}`, faqs })} />}
       <JsonLd
         data={breadcrumbJsonLd([
           { name: "Satoshi Finds", url: "/" },
@@ -109,8 +121,8 @@ export default async function BlogPostPage({ params }: { params: Promise<{ slug:
             <span>
               By <b>{post.author}</b>
               <small>
-                {displayDate(post.date)}
-                {post.updated && post.updated !== post.date ? ` · Updated ${displayDate(post.updated)}` : ""}
+                <time dateTime={post.date}>{displayDate(post.date)}</time>
+                {post.updated && post.updated !== post.date ? <> · Updated <time dateTime={post.updated}>{displayDate(post.updated)}</time></> : ""}
                 {` · ${post.minutes} min read`}
               </small>
             </span>
@@ -137,6 +149,16 @@ export default async function BlogPostPage({ params }: { params: Promise<{ slug:
             <span className={styles.heroCredit}>{heroCredit(post.heroImage)}</span>
           )}
         </header>
+        {toc.length > 0 && (
+          <nav className={styles.toc} aria-label="In this article">
+            <p className="kicker">IN THIS ARTICLE</p>
+            <ol>
+              {toc.map((h) => (
+                <li key={h.id}><a href={`#${h.id}`}>{h.text}</a></li>
+              ))}
+            </ol>
+          </nav>
+        )}
         <BlogMarkdown content={post.content} affiliateUrls={post.affiliateUrls} />
         <footer className="article-end">
           <p>Have a source, a correction, or another piece of the story?</p>

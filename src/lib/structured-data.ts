@@ -91,13 +91,16 @@ export function articleJsonLd(input: {
   description?: string;
   datePublished?: string;
   dateModified?: string;
-  image?: string;
+  image?: string | string[];
   url: string;
   type?: "Article" | "BlogPosting";
   keywords?: string;
   authorName?: string;
+  wordCount?: number;
+  articleSection?: string;
 }) {
   const url = absolute(input.url);
+  const images = (Array.isArray(input.image) ? input.image : input.image ? [input.image] : []).map(absolute);
   return compact({
     "@context": "https://schema.org",
     "@type": input.type || "Article",
@@ -105,12 +108,16 @@ export function articleJsonLd(input: {
     description: input.description,
     datePublished: input.datePublished,
     dateModified: input.dateModified || input.datePublished,
-    image: input.image ? absolute(input.image) : undefined,
+    image: images.length === 1 ? images[0] : images.length ? images : undefined,
     url,
     mainEntityOfPage: { "@type": "WebPage", "@id": url },
+    isPartOf: { "@id": webSiteId() },
+    inLanguage: "en-US",
     author: { "@type": "Person", name: input.authorName || site.author, url: site.x },
     publisher: publisherOrganization(),
     keywords: input.keywords,
+    wordCount: input.wordCount,
+    articleSection: input.articleSection,
   });
 }
 
@@ -176,6 +183,20 @@ export function breadcrumbJsonLd(items: { name: string; url: string }[]) {
       position: index + 1,
       name: item.name,
       item: absolute(item.url),
+    })),
+  };
+}
+
+/** FAQPage built only from question headings and answers already visible on the page. */
+export function faqPageJsonLd(input: { url: string; faqs: { question: string; answer: string }[] }) {
+  return {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    url: absolute(input.url),
+    mainEntity: input.faqs.map((faq) => ({
+      "@type": "Question",
+      name: faq.question,
+      acceptedAnswer: { "@type": "Answer", text: faq.answer },
     })),
   };
 }

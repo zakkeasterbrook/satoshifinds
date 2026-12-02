@@ -1,6 +1,7 @@
 ---
 title: "Best card sleeves and top loaders for Pokémon cards (what the makers actually say)"
 description: "Penny sleeves, semi-rigid holders and top loaders compared by size, material and price, with the PVC question answered from conservation sources."
+seoTitle: "Best Sleeves and Top Loaders for Pokémon Cards"
 date: "2026-12-02"
 author: "Satoshi"
 tags: ["Supplies", "Buying guide", "Card protection", "Pokémon"]

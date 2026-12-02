@@ -19,6 +19,10 @@ export type BlogPost = {
   slug: string;
   title: string;
   description: string;
+  /** Search-result title (<title>), max 60 chars with the brand suffix. Falls back to title. */
+  seoTitle?: string;
+  /** Search-result meta description, max 155 chars. Falls back to description. */
+  seoDescription?: string;
   date: string;
   updated?: string;
   author: string;
@@ -131,6 +135,8 @@ function readPostFile(file: string): BlogPost {
     slug,
     title,
     description,
+    seoTitle: optionalString(record, "seoTitle", name),
+    seoDescription: optionalString(record, "seoDescription", name),
     date,
     updated,
     author,

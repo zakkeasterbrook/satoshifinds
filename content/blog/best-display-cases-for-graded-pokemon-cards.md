@@ -1,6 +1,8 @@
 ---
 title: "Best display cases for graded Pokémon cards and slabs (with UV claims checked against the source)"
 description: "Slab display cases, ONE-TOUCH holders and wall mounts for graded and raw Pokémon cards, with each maker's UV and fit claims and today's prices."
+seoTitle: "Best Display Cases for Graded Pokémon Cards"
+seoDescription: "Slab display cases, ONE-TOUCH holders and wall mounts for graded Pokémon cards, with each maker's UV and fit claims checked and current prices."
 date: "2026-12-02"
 author: "Satoshi"
 tags: ["Display", "Graded cards", "Slabs", "Buying guide", "Pokémon"]

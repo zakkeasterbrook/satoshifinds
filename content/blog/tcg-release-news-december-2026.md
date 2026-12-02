@@ -1,6 +1,8 @@
 ---
 title: "Pokémon and One Piece release news, December 2026: what's out Dec 4 and Dec 18, and what's dated for 2027"
 description: "Dated Pokémon TCG and One Piece Card Game releases from December 2026 into spring 2027, with MSRPs and contents from official pages, plus the early secondary price on the 30th Celebration Binder Collection."
+seoTitle: "Pokémon & One Piece TCG Releases: December 2026"
+seoDescription: "Pokémon TCG and One Piece Card Game releases from December 2026 into 2027, with dates, MSRPs and contents from official pages."
 date: "2026-12-02"
 author: "Satoshi"
 tags: ["Pokémon", "One Piece", "Release news", "Market news"]

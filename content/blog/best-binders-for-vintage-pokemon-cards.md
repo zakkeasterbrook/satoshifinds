@@ -1,6 +1,7 @@
 ---
 title: "Best binders for vintage Pokémon cards: pages, pockets and what to check first"
 description: "Compare Ultra PRO and BCW binders and 9-pocket pages for vintage Pokémon cards by material, capacity and loading style, with prices and sources."
+seoTitle: "Best Binders for Vintage Pokémon Cards (2026)"
 date: "2026-12-02"
 author: "Satoshi"
 tags: ["Binders", "Storage", "Buying guide", "Pokémon"]

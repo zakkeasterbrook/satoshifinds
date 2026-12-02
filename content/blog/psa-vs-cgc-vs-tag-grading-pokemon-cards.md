@@ -1,6 +1,7 @@
 ---
 title: "PSA vs CGC vs TAG for Pokémon cards: fees, turnaround and rules compared (December 2026)"
 description: "PSA, CGC and TAG grading compared for Pokémon cards: per-card fees, posted turnaround, minimums, scales and eligibility, all dated December 2026."
+seoTitle: "PSA vs CGC vs TAG: Grading Pokémon Cards (2026)"
 date: "2026-12-02"
 author: "Satoshi"
 tags: ["Grading", "PSA", "CGC", "TAG", "Pokémon"]

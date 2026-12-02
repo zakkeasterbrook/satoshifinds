@@ -1,6 +1,8 @@
 ---
 title: "Last-minute Pokémon gifts: pickup, gift cards, digital options and IOUs (2026)"
 description: "Last-minute Pokémon gifts for Christmas 2026: in-store pickup, real gift card options, free Pokémon TCG Live, printable IOU ideas and the final shipping cutoffs."
+seoTitle: "Last-Minute Pokémon Gifts for Christmas 2026"
+seoDescription: "Last-minute Pokémon gifts for Christmas 2026: in-store pickup, gift card options, free Pokémon TCG Live, printable IOUs and final shipping cutoffs."
 date: "2026-12-02"
 author: "Satoshi"
 tags: ["Pokémon", "Gift guide", "Parents", "Christmas", "Last minute"]
