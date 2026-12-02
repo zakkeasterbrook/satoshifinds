@@ -16,7 +16,7 @@ export const site = {
 };
 
 export function siteOrigin() {
+  // Canonical URLs always resolve to the public site, including on previews.
   const configured = process.env.NEXT_PUBLIC_SITE_URL;
-  const vercel = process.env.VERCEL_PROJECT_PRODUCTION_URL;
-  return configured ? new URL(configured).origin : vercel ? `https://${vercel}` : "http://localhost:3000";
+  return configured ? new URL(configured).origin : "https://www.satoshifinds.org";
 }

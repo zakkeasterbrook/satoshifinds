@@ -7,6 +7,7 @@ import XFeed from "../components/XFeed";
 import ReportCards from "../components/ReportCards";
 import ProjectCards from "../components/ProjectCards";
 import StayConnected from "../components/StayConnected";
+import EmailSignup from "../components/EmailSignup";
 
 import { reportMetas } from "../lib/reports";
 import { cards, coverageLabel } from "../lib/pikachu";
@@ -517,6 +518,7 @@ export default function Home() {
         </div>
       </section>
 
+      <EmailSignup />
       <StayConnected />
     </main>
   );

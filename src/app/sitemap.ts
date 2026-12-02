@@ -27,6 +27,8 @@ export default function sitemap(): MetadataRoute.Sitemap {
     "/carddass/read",
     "/about",
     "/support",
+    "/affiliate-disclosure",
+    "/privacy",
   ];
 
   for (const pathname of pages) {
