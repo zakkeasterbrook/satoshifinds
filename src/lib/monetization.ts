@@ -23,12 +23,18 @@ export type EmailForm = {
   hidden: Record<string, string>;
 };
 
+// Buttondown usernames are the last path segment of buttondown.com/<username>.
+function isButtondownUsername(value: string) {
+  return /^[A-Za-z0-9](?:[A-Za-z0-9._-]{0,62}[A-Za-z0-9])?$/.test(value);
+}
+
 // Returns null until a provider and its required value are configured.
+// A missing or invalid value must never produce a broken form action.
 export function emailForm(): EmailForm | null {
   const m = monetization;
   switch (m.emailProvider) {
     case "buttondown":
-      return m.buttondownUsername
+      return isButtondownUsername(m.buttondownUsername)
         ? { action: `https://buttondown.com/api/emails/embed-subscribe/${encodeURIComponent(m.buttondownUsername)}`, method: "post", field: "email", hidden: { embed: "1" } }
         : null;
     case "kit":

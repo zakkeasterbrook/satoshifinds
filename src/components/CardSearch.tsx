@@ -3,10 +3,10 @@
 import Link from "next/link";
 import { useCallback, useEffect, useId, useRef, useState, type KeyboardEvent } from "react";
 import { usePathname, useRouter } from "next/navigation";
-import { cardSearchCount, searchCards, type CardSearchEntry } from "../lib/card-index";
+import { groupSearchResults, searchEntries, type SearchEntry, type SearchIndexResponse } from "../lib/search-query";
 import styles from "./CardSearch.module.css";
 
-const LIMIT = 12;
+const LIMIT_PER_TYPE = 8;
 
 export default function CardSearch() {
   const router = useRouter();
@@ -18,8 +18,12 @@ export default function CardSearch() {
   const [query, setQuery] = useState("");
   const [active, setActive] = useState(0);
   const [shortcut, setShortcut] = useState("Ctrl K");
-  const total = cardSearchCount();
-  const results = query.trim() ? searchCards(query, LIMIT) : [];
+  const [index, setIndex] = useState<SearchEntry[] | null>(null);
+  const [loadError, setLoadError] = useState(false);
+
+  const total = index?.length ?? 0;
+  const results = index && query.trim() ? searchEntries(index, query, LIMIT_PER_TYPE) : [];
+  const groups = groupSearchResults(results);
 
   const close = useCallback(() => {
     setOpen(false);
@@ -45,6 +49,25 @@ export default function CardSearch() {
   }, []);
 
   useEffect(() => {
+    if (index || loadError) return;
+    let cancelled = false;
+    fetch("/search-index.json")
+      .then((response) => {
+        if (!response.ok) throw new Error(`search index ${response.status}`);
+        return response.json() as Promise<SearchIndexResponse>;
+      })
+      .then((data) => {
+        if (!cancelled) setIndex(data.entries ?? []);
+      })
+      .catch(() => {
+        if (!cancelled) setLoadError(true);
+      });
+    return () => {
+      cancelled = true;
+    };
+  }, [index, loadError]);
+
+  useEffect(() => {
     if (!open) return;
     const frame = window.requestAnimationFrame(() => inputRef.current?.focus());
     const onKey = (event: globalThis.KeyboardEvent) => {
@@ -64,9 +87,9 @@ export default function CardSearch() {
     setActive(0);
   }, [query]);
 
-  const go = (card: CardSearchEntry) => {
+  const go = (entry: SearchEntry) => {
     close();
-    router.push(card.href);
+    router.push(entry.href);
   };
 
   const onInputKey = (event: KeyboardEvent<HTMLInputElement>) => {
@@ -77,24 +100,33 @@ export default function CardSearch() {
       event.preventDefault();
       setActive((current) => Math.max(current - 1, 0));
     } else if (event.key === "Enter") {
-      const card = results[active];
-      if (card) {
+      const entry = results[active];
+      if (entry) {
         event.preventDefault();
-        go(card);
+        go(entry);
       }
     }
   };
 
+  let offset = 0;
+
   return (
     <>
-      <button className={styles.searchButton} type="button" onClick={() => setOpen(true)} aria-haspopup="dialog" aria-expanded={open}>
-        Search cards <kbd>{shortcut}</kbd>
+      <button
+        className={styles.searchButton}
+        type="button"
+        onClick={() => setOpen(true)}
+        aria-haspopup="dialog"
+        aria-expanded={open}
+        aria-label="Search cards, posts, and checklists"
+      >
+        Search <kbd>{shortcut}</kbd>
       </button>
       {open && (
         <div className={styles.backdrop} onMouseDown={(event) => { if (event.target === event.currentTarget) close(); }}>
           <div className={styles.dialog} role="dialog" aria-modal="true" aria-labelledby={inputId}>
             <div className={styles.header}>
-              <label htmlFor={inputId} className="visually-hidden">Search cards</label>
+              <label htmlFor={inputId} className="visually-hidden">Search cards, posts, and checklists</label>
               <input
                 ref={inputRef}
                 id={inputId}
@@ -103,7 +135,7 @@ export default function CardSearch() {
                 value={query}
                 onChange={(event) => setQuery(event.target.value)}
                 onKeyDown={onInputKey}
-                placeholder={`Search ${total} cards`}
+                placeholder={index ? `Search ${total} records` : "Search cards, posts, and checklists"}
                 autoComplete="off"
                 autoCorrect="off"
                 spellCheck={false}
@@ -114,32 +146,48 @@ export default function CardSearch() {
             </div>
             {!query.trim() && (
               <p className={styles.hint}>
-                Type a name, number, or set — Carddass, the Pikachu archive, and research collections. Press Esc to close.
+                Type a card name, post title, or set — results are grouped as Cards, Posts, and Checklists. Press Esc to close.
               </p>
             )}
-            {query.trim() && (
+            {loadError && <p className={styles.status} role="status">The search index could not be loaded. Try again in a moment.</p>}
+            {!loadError && !index && query.trim() && <p className={styles.status} role="status">Loading the catalog…</p>}
+            {query.trim() && index && (
               <p className={styles.status} role="status">
                 {results.length === 0
-                  ? "No matching cards."
-                  : `${results.length}${results.length === LIMIT ? "+" : ""} matching ${results.length === 1 ? "card" : "cards"}.`}
+                  ? "No matching cards, posts, or checklists."
+                  : `${results.length} matching ${results.length === 1 ? "result" : "results"}.`}
               </p>
             )}
-            {results.length > 0 && (
-              <ul className={styles.list} id={listId} role="listbox">
-                {results.map((card, index) => (
-                  <li key={card.id} role="option" id={`${listId}-${index}`} aria-selected={index === active}>
-                    <Link
-                      href={card.href}
-                      className={`${styles.hit} ${index === active ? styles.active : ""}`}
-                      onMouseEnter={() => setActive(index)}
-                      onClick={close}
-                    >
-                      <strong>{card.title}</strong>
-                      <span>{card.collection}{card.subtitle ? ` · ${card.subtitle}` : ""}</span>
-                    </Link>
-                  </li>
-                ))}
-              </ul>
+            {groups.length > 0 && (
+              <div className={styles.results} id={listId} role="listbox">
+                {groups.map((group) => {
+                  const start = offset;
+                  offset += group.items.length;
+                  return (
+                    <section key={group.type} className={styles.group} aria-label={group.label}>
+                      <h2 className={styles.groupTitle}>{group.label}</h2>
+                      <ul className={styles.list}>
+                        {group.items.map((entry, indexInGroup) => {
+                          const position = start + indexInGroup;
+                          return (
+                            <li key={entry.id} role="option" id={`${listId}-${position}`} aria-selected={position === active}>
+                              <Link
+                                href={entry.href}
+                                className={`${styles.hit} ${position === active ? styles.active : ""}`}
+                                onMouseEnter={() => setActive(position)}
+                                onClick={close}
+                              >
+                                <strong>{entry.title}</strong>
+                                <span>{entry.subtitle}</span>
+                              </Link>
+                            </li>
+                          );
+                        })}
+                      </ul>
+                    </section>
+                  );
+                })}
+              </div>
             )}
           </div>
         </div>

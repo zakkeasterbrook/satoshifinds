@@ -1,0 +1,447 @@
+{
+ "schemaVersion": 1,
+ "status": "final",
+ "set": {
+  "id": "world-challenge-summer-2000",
+  "name": "Pokémon Card Game World Challenge Summer 2000 (Japan) promo cards",
+  "language": "ja",
+  "publisher": "Pokémon Card Game (Japan)",
+  "releaseDate": "2000-07",
+  "totalCards": null,
+  "totalCardsNote": "Not a numbered set: these are event prizes with no official total. Roster size is the number of distinct designs documented.",
+  "secretCards": 0,
+  "printVariants": [
+   {
+    "id": "regional-print",
+    "name": "Regional print",
+    "description": "Each of eight Japanese regionals handed out its own art.",
+    "sources": [
+     "pokumon-wc",
+     "pokeboon-wc"
+    ],
+    "confidence": "corroborated",
+    "fullName": "Region-specific Lucky Stadium print"
+   },
+   {
+    "id": "bilingual",
+    "name": "Bilingual print",
+    "description": "Hawaii event print.",
+    "sources": [
+     "pokumon-tmb"
+    ],
+    "confidence": "corroborated",
+    "fullName": "Bilingual Tropical Mega Battle print"
+   },
+   {
+    "id": "boy-template",
+    "name": "Boy template",
+    "description": "Trophy art for boy winners.",
+    "sources": [
+     "pokumon-wc"
+    ],
+    "confidence": "corroborated",
+    "fullName": "Boy trainer template"
+   },
+   {
+    "id": "girl-template",
+    "name": "Girl template",
+    "description": "Trophy art for girl winners; scarcer because fewer girls won.",
+    "sources": [
+     "pokumon-wc"
+    ],
+    "confidence": "corroborated",
+    "fullName": "Girl trainer template"
+   },
+   {
+    "id": "personalized-regional-text",
+    "name": "Name and region",
+    "description": "Intended to be stamped with name and region; blank copies are also reported.",
+    "sources": [
+     "pokumon-wc"
+    ],
+    "confidence": "single-source",
+    "fullName": "Winner name and region printed"
+   }
+  ],
+  "notes": "IDENTITY OF \"WORLD CHALLENGE\": the site's Pikachu archive uses \"World Challenge\" for the Japanese Pokémon Card Game tournament series of 2000 (World Challenge Spring, then Summer, July-August 2000). It is NOT a 1999-2000 \"World Championship decks\" product; no source reviewed documents such a product. This roster covers Summer 2000 participation and trophy cards only. Spring 2000 prizes and the personalized Best-in-Japan finals trophies (photo/name awards) are not enumerated."
+ },
+ "sources": [
+  {
+   "id": "pokumon-wc",
+   "title": "Pokumon — World Challenge Spring & Summer 2000",
+   "url": "https://pokumon.com/article/world-challenge-summer-2000/",
+   "kind": "collector-reference",
+   "accessed": "2026-12-02",
+   "note": "Primary: regional venues, dates, Lucky Stadium prints, trophy cards."
+  },
+  {
+   "id": "pokeboon-wc",
+   "title": "Pokéboon — ポケモンカードワールドチャレンジ（夏）【2000年】",
+   "url": "https://pokeboon.com/jp/promo_event/pokemon-card-world-challenge-summer/",
+   "kind": "collector-reference",
+   "accessed": "2026-12-02",
+   "note": "Second source (Japanese): regional dates, two tournament formats, No.1-3 Trainer cards."
+  },
+  {
+   "id": "pokumon-tmb",
+   "title": "Pokumon — International Tropical Mega Battle 2000",
+   "url": "https://pokumon.com/article/international-tropical-mega-battle-2000/",
+   "kind": "collector-reference",
+   "accessed": "2026-12-02",
+   "note": "Hawaii event; bilingual Lucky Stadium for all players."
+  },
+  {
+   "id": "bulbapedia-xcheck",
+   "title": "Bulbapedia, Unnumbered Promotional cards (TCG)/1996-2005 and Lucky Stadium (World Challenge Summer promo)",
+   "url": "https://bulbapedia.bulbagarden.net/wiki/Lucky_Stadium_(World_Challenge_Summer_promo)",
+   "kind": "cross-check-only",
+   "accessed": "2026-12-02",
+   "note": "CC BY-NC-SA. Cross-check only; no text or images copied."
+  }
+ ],
+ "cards": [
+  {
+   "id": "world-challenge-summer-2000-ls-01",
+   "number": "LS1",
+   "printedNumber": "unnumbered",
+   "name": "Lucky Stadium (Kantō print, Lugia)",
+   "rarity": null,
+   "type": "Trainer",
+   "category": "trainer",
+   "section": "participation-prize",
+   "secret": false,
+   "variants": [
+    "regional-print"
+   ],
+   "notes": "Participation prize at the Kantō regional (2000-07-01 to 2000-07-02, Pacifico Yokohama, Yokohama). Regional landmark art with Lugia.",
+   "image": null,
+   "sources": [
+    "pokumon-wc",
+    "pokeboon-wc",
+    "bulbapedia-xcheck"
+   ]
+  },
+  {
+   "id": "world-challenge-summer-2000-ls-02",
+   "number": "LS2",
+   "printedNumber": "unnumbered",
+   "name": "Lucky Stadium (Kansai print, Ho-Oh)",
+   "rarity": null,
+   "type": "Trainer",
+   "category": "trainer",
+   "section": "participation-prize",
+   "secret": false,
+   "variants": [
+    "regional-print"
+   ],
+   "notes": "Participation prize at the Kansai regional (2000-07-08 to 2000-07-09, Asia & Pacific Trade Center (ATC), Osaka). Regional landmark art with Ho-Oh.",
+   "image": null,
+   "sources": [
+    "pokumon-wc",
+    "pokeboon-wc",
+    "bulbapedia-xcheck"
+   ]
+  },
+  {
+   "id": "world-challenge-summer-2000-ls-03",
+   "number": "LS3",
+   "printedNumber": "unnumbered",
+   "name": "Lucky Stadium (Hokkaidō print, Pikachu)",
+   "rarity": null,
+   "type": "Trainer",
+   "category": "trainer",
+   "section": "participation-prize",
+   "secret": false,
+   "variants": [
+    "regional-print"
+   ],
+   "notes": "Participation prize at the Hokkaidō regional (2000-07-16, Tsukisamu Green Dome, Sapporo). Regional landmark art with Pikachu.",
+   "image": null,
+   "sources": [
+    "pokumon-wc",
+    "pokeboon-wc",
+    "bulbapedia-xcheck"
+   ]
+  },
+  {
+   "id": "world-challenge-summer-2000-ls-04",
+   "number": "LS4",
+   "printedNumber": "unnumbered",
+   "name": "Lucky Stadium (Chūbu print, Zapdos)",
+   "rarity": null,
+   "type": "Trainer",
+   "category": "trainer",
+   "section": "participation-prize",
+   "secret": false,
+   "variants": [
+    "regional-print"
+   ],
+   "notes": "Participation prize at the Chūbu regional (2000-07-22, Nagoya Trade & Industry Center, Nagoya). Regional landmark art with Zapdos.",
+   "image": null,
+   "sources": [
+    "pokumon-wc",
+    "pokeboon-wc",
+    "bulbapedia-xcheck"
+   ]
+  },
+  {
+   "id": "world-challenge-summer-2000-ls-05",
+   "number": "LS5",
+   "printedNumber": "unnumbered",
+   "name": "Lucky Stadium (Hokushin'etsu print, Mew)",
+   "rarity": null,
+   "type": "Trainer",
+   "category": "trainer",
+   "section": "participation-prize",
+   "secret": false,
+   "variants": [
+    "regional-print"
+   ],
+   "notes": "Participation prize at the Hokushin'etsu regional (2000-07-26, Niigata City Industrial Promotion Center, Niigata). Regional landmark art with Mew.",
+   "image": null,
+   "sources": [
+    "pokumon-wc",
+    "pokeboon-wc",
+    "bulbapedia-xcheck"
+   ]
+  },
+  {
+   "id": "world-challenge-summer-2000-ls-06",
+   "number": "LS6",
+   "printedNumber": "unnumbered",
+   "name": "Lucky Stadium (Kyūshū print, Onix)",
+   "rarity": null,
+   "type": "Trainer",
+   "category": "trainer",
+   "section": "participation-prize",
+   "secret": false,
+   "variants": [
+    "regional-print"
+   ],
+   "notes": "Participation prize at the Kyūshū regional (2000-07-30, West Japan General Exhibition Center, Fukuoka). Regional landmark art with Onix.",
+   "image": null,
+   "sources": [
+    "pokumon-wc",
+    "pokeboon-wc",
+    "bulbapedia-xcheck"
+   ]
+  },
+  {
+   "id": "world-challenge-summer-2000-ls-07",
+   "number": "LS7",
+   "printedNumber": "unnumbered",
+   "name": "Lucky Stadium (Chūgoku/Shikoku print, Gyarados)",
+   "rarity": null,
+   "type": "Trainer",
+   "category": "trainer",
+   "section": "participation-prize",
+   "secret": false,
+   "variants": [
+    "regional-print"
+   ],
+   "notes": "Participation prize at the Chūgoku/Shikoku regional (2000-08-02, Hiroshima Sun Plaza, Hiroshima). Regional landmark art with Gyarados.",
+   "image": null,
+   "sources": [
+    "pokumon-wc",
+    "pokeboon-wc",
+    "bulbapedia-xcheck"
+   ]
+  },
+  {
+   "id": "world-challenge-summer-2000-ls-08",
+   "number": "LS8",
+   "printedNumber": "unnumbered",
+   "name": "Lucky Stadium (Tōhoku print, Diglett)",
+   "rarity": null,
+   "type": "Trainer",
+   "category": "trainer",
+   "section": "participation-prize",
+   "secret": false,
+   "variants": [
+    "regional-print"
+   ],
+   "notes": "Participation prize at the Tōhoku regional (2000-08-06, Sendai Wasse, Sendai). Regional landmark art with Diglett.",
+   "image": null,
+   "sources": [
+    "pokumon-wc",
+    "pokeboon-wc",
+    "bulbapedia-xcheck"
+   ]
+  },
+  {
+   "id": "world-challenge-summer-2000-ls-09",
+   "number": "LS9",
+   "printedNumber": "unnumbered",
+   "name": "Lucky Stadium (Tropical Mega Battle bilingual print)",
+   "rarity": null,
+   "type": "Trainer",
+   "category": "trainer",
+   "section": "participation-prize",
+   "secret": false,
+   "variants": [
+    "bilingual"
+   ],
+   "notes": "Given to every player at the international Tropical Mega Battle in Hawaii (Aug 26-27, 2000), which Japanese World Challenge Summer Tropical Mega Battle winners also attended.",
+   "image": null,
+   "sources": [
+    "pokumon-tmb",
+    "pokumon-wc",
+    "bulbapedia-xcheck"
+   ]
+  },
+  {
+   "id": "world-challenge-summer-2000-tr-tmb-1",
+   "number": "TMB1",
+   "printedNumber": "unnumbered",
+   "name": "No.1 Trainer (Tropical Mega Battle)",
+   "rarity": null,
+   "type": "Trainer",
+   "category": "trainer",
+   "section": "trophy",
+   "secret": false,
+   "variants": [
+    "boy-template",
+    "girl-template",
+    "personalized-regional-text"
+   ],
+   "notes": "Regional trophy card for 1st-3rd place. Artwork shows more Pokémon at higher rank; the gender template follows the winner. Examples of boy and girl templates are documented across the six cards but not every rank/gender/event combination is individually confirmed.",
+   "image": null,
+   "sources": [
+    "pokumon-wc",
+    "pokeboon-wc",
+    "bulbapedia-xcheck"
+   ]
+  },
+  {
+   "id": "world-challenge-summer-2000-tr-tmb-2",
+   "number": "TMB2",
+   "printedNumber": "unnumbered",
+   "name": "No.2 Trainer (Tropical Mega Battle)",
+   "rarity": null,
+   "type": "Trainer",
+   "category": "trainer",
+   "section": "trophy",
+   "secret": false,
+   "variants": [
+    "boy-template",
+    "girl-template",
+    "personalized-regional-text"
+   ],
+   "notes": "Regional trophy card for 1st-3rd place. Artwork shows more Pokémon at higher rank; the gender template follows the winner. Examples of boy and girl templates are documented across the six cards but not every rank/gender/event combination is individually confirmed.",
+   "image": null,
+   "sources": [
+    "pokumon-wc",
+    "pokeboon-wc",
+    "bulbapedia-xcheck"
+   ]
+  },
+  {
+   "id": "world-challenge-summer-2000-tr-tmb-3",
+   "number": "TMB3",
+   "printedNumber": "unnumbered",
+   "name": "No.3 Trainer (Tropical Mega Battle)",
+   "rarity": null,
+   "type": "Trainer",
+   "category": "trainer",
+   "section": "trophy",
+   "secret": false,
+   "variants": [
+    "boy-template",
+    "girl-template",
+    "personalized-regional-text"
+   ],
+   "notes": "Regional trophy card for 1st-3rd place. Artwork shows more Pokémon at higher rank; the gender template follows the winner. Examples of boy and girl templates are documented across the six cards but not every rank/gender/event combination is individually confirmed.",
+   "image": null,
+   "sources": [
+    "pokumon-wc",
+    "pokeboon-wc",
+    "bulbapedia-xcheck"
+   ]
+  },
+  {
+   "id": "world-challenge-summer-2000-tr-ssb-1",
+   "number": "SSB1",
+   "printedNumber": "unnumbered",
+   "name": "No.1 Trainer (Secret Super Battle)",
+   "rarity": null,
+   "type": "Trainer",
+   "category": "trainer",
+   "section": "trophy",
+   "secret": false,
+   "variants": [
+    "boy-template",
+    "girl-template",
+    "personalized-regional-text"
+   ],
+   "notes": "Regional trophy card for 1st-3rd place. Artwork shows more Pokémon at higher rank; the gender template follows the winner. Examples of boy and girl templates are documented across the six cards but not every rank/gender/event combination is individually confirmed.",
+   "image": null,
+   "sources": [
+    "pokumon-wc",
+    "pokeboon-wc",
+    "bulbapedia-xcheck"
+   ]
+  },
+  {
+   "id": "world-challenge-summer-2000-tr-ssb-2",
+   "number": "SSB2",
+   "printedNumber": "unnumbered",
+   "name": "No.2 Trainer (Secret Super Battle)",
+   "rarity": null,
+   "type": "Trainer",
+   "category": "trainer",
+   "section": "trophy",
+   "secret": false,
+   "variants": [
+    "boy-template",
+    "girl-template",
+    "personalized-regional-text"
+   ],
+   "notes": "Regional trophy card for 1st-3rd place. Artwork shows more Pokémon at higher rank; the gender template follows the winner. Examples of boy and girl templates are documented across the six cards but not every rank/gender/event combination is individually confirmed.",
+   "image": null,
+   "sources": [
+    "pokumon-wc",
+    "pokeboon-wc",
+    "bulbapedia-xcheck"
+   ]
+  },
+  {
+   "id": "world-challenge-summer-2000-tr-ssb-3",
+   "number": "SSB3",
+   "printedNumber": "unnumbered",
+   "name": "No.3 Trainer (Secret Super Battle)",
+   "rarity": null,
+   "type": "Trainer",
+   "category": "trainer",
+   "section": "trophy",
+   "secret": false,
+   "variants": [
+    "boy-template",
+    "girl-template",
+    "personalized-regional-text"
+   ],
+   "notes": "Regional trophy card for 1st-3rd place. Artwork shows more Pokémon at higher rank; the gender template follows the winner. Examples of boy and girl templates are documented across the six cards but not every rank/gender/event combination is individually confirmed.",
+   "image": null,
+   "sources": [
+    "pokumon-wc",
+    "pokeboon-wc",
+    "bulbapedia-xcheck"
+   ]
+  }
+ ],
+ "disagreements": [
+  {
+   "topic": "Age division",
+   "detail": "Pokumon: Tropical Mega Battle is for ages 14 and under, Secret Super Battle for 15+. Pokéboon: TMB is elementary-school only; SSB covers 3rd grade through 12th grade. Roster does not state an age rule."
+  },
+  {
+   "topic": "Spring prints",
+   "detail": "Pokumon says a Lucky Stadium was handed out at both spring and summer tournaments; this roster lists the eight Summer regionals only."
+  }
+ ],
+ "unverifiedLeads": [
+  {
+   "card": "finals",
+   "lead": "Personalized \"Best in Japan\" trophies appear on pokumon.com card pages the site already cites in its Pikachu archive; counts not established."
+  }
+ ]
+}

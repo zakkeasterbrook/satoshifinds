@@ -3,6 +3,7 @@ import Image from "next/image";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import BlogMarkdown from "../../../components/BlogMarkdown";
+import EmailSignup from "../../../components/EmailSignup";
 import { Arrow } from "../../../components/Icons";
 import styles from "../../../components/Blog.module.css";
 import { getVisibleBlogPost, getVisibleBlogPosts, tagSlug } from "../../../lib/blog";
@@ -133,6 +134,7 @@ export default async function BlogPostPage({ params }: { params: Promise<{ slug:
           <Link className="text-link" href="/about#contribute">Add to the research <Arrow /></Link>
         </footer>
       </article>
+      <EmailSignup heading="Get the next post" tag="blog" />
     </main>
   );
 }

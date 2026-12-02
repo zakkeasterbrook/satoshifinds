@@ -8,7 +8,9 @@ import { site } from "../lib/site";
 import CardSearch from "./CardSearch";
 import styles from "./SiteHeader.module.css";
 
-const links = [
+type NavLink = { href: string; label: string; sections: string[] };
+
+const links: NavLink[] = [
   { href: "/pokemon", label: "Pokémon", sections: ["/pokemon", "/pikachu", "/carddass", "/kfc", "/research/1998-kfc-pokemon"] },
   { href: "/one-piece", label: "One Piece", sections: ["/one-piece"] },
   { href: "/spongebob", label: "SpongeBob", sections: ["/spongebob"] },
@@ -19,7 +21,9 @@ const links = [
   { href: "/about", label: "About", sections: ["/about"] },
 ];
 
-export default function SiteHeader({ hiddenHrefs = [] }: { hiddenHrefs?: string[] }) {
+const giftGuideLink: NavLink = { href: "/gifts", label: "Gift guide", sections: ["/gifts"] };
+
+export default function SiteHeader({ hiddenHrefs = [], showGiftGuide = false }: { hiddenHrefs?: string[]; showGiftGuide?: boolean }) {
   const pathname = usePathname();
   const hidden = new Set(hiddenHrefs);
   const [menuPath, setMenuPath] = useState<string | null>(null);
@@ -42,7 +46,7 @@ export default function SiteHeader({ hiddenHrefs = [] }: { hiddenHrefs?: string[
           {open ? "Close ×" : "Menu +"}
         </button>
         <nav id="main-menu" className={`${styles.nav} ${open ? styles.open : ""}`} aria-label="Main navigation">
-          {links.filter(link => !hidden.has(link.href)).map(link => <Link key={link.href} href={link.href} className={active(link.sections) ? styles.active : undefined} aria-current={pathname === link.href ? "page" : active(link.sections) ? "location" : undefined} onClick={close}>{link.label}</Link>)}
+          {(showGiftGuide ? [...links.slice(0, -1), giftGuideLink, links[links.length - 1]] : links).filter(link => !hidden.has(link.href)).map(link => <Link key={link.href} href={link.href} className={active(link.sections) ? styles.active : undefined} aria-current={pathname === link.href ? "page" : active(link.sections) ? "location" : undefined} onClick={close}>{link.label}</Link>)}
           <a className={styles.x} href={site.x} target="_blank" rel="noopener noreferrer" aria-label="Satoshi Finds on X"><XIcon /></a>
           <Link className={styles.support} href="/support" onClick={close}>Support <Arrow diagonal /></Link>
         </nav>

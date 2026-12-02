@@ -6,6 +6,7 @@ import { getReports } from "../lib/reports";
 import { getProjects } from "../lib/projects";
 import { cards, marketing } from "../lib/pikachu";
 import { siteOrigin } from "../lib/site";
+import { getChecklistSets } from "../lib/checklists";
 
 import carddass from "../data/carddass/catalog.json";
 import specials from "../data/carddass/specials.json";
@@ -21,6 +22,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     "/",
     "/stories",
     "/blog",
+    "/gifts",
     "/collections",
     ...indexableHubPaths(),
     "/pikachu",
@@ -31,10 +33,17 @@ export default function sitemap(): MetadataRoute.Sitemap {
     "/support",
     "/affiliate-disclosure",
     "/privacy",
+    "/checklists",
   ];
 
   for (const pathname of pages) {
     entries.push({ url: url(pathname) });
+  }
+
+  for (const set of getChecklistSets()) {
+    entries.push({
+      url: url(`/checklists/${encodeURIComponent(set.slug)}`),
+    });
   }
 
   for (const report of getReports()) {

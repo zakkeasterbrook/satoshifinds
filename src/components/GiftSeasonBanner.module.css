@@ -1,0 +1,40 @@
+.banner {
+  border-bottom: 1px solid var(--line);
+  background: #e8ecdf;
+}
+
+.inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px 28px;
+  flex-wrap: wrap;
+  padding-block: 16px;
+}
+
+.inner :global(.kicker) {
+  margin: 0;
+}
+
+.copy {
+  margin: 0;
+  flex: 1 1 240px;
+  color: var(--ink);
+  font-size: 14px;
+  line-height: 1.6;
+}
+
+.inner :global(.text-link) {
+  flex-shrink: 0;
+}
+
+@media (max-width: 800px) {
+  .copy,
+  .inner :global(.text-link) {
+    font-size: 14px;
+  }
+
+  .inner :global(.kicker) {
+    font-size: 12px;
+  }
+}

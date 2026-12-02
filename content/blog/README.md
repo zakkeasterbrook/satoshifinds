@@ -31,9 +31,9 @@ draft: false                   # optional; true keeps the post off the public si
 
 Required: `title`, `description`, `date` (a real `YYYY-MM-DD` day).
 
-Optional: `updated` (also `YYYY-MM-DD`), `author`, `tags`, `category`, `keywords`, `heroImage`, `heroAlt`, `draft`.
+Optional: `updated` (also `YYYY-MM-DD`), `author`, `tags`, `category`, `keywords`, `heroImage`, `heroAlt`, `draft`, `giftAges`, `giftBudgets` (see Category hubs and Gift guide posts below).
 
-`tags` and `keywords` are YAML lists of strings. Tags become `/blog/tag/...` pages (accents and apostrophes are folded, so `Pokémon` is `/blog/tag/pokemon` and `Collector's guide` is `/blog/tag/collectors-guide`). `keywords` are used in the page `<meta>` tags and in BlogPosting JSON-LD. Extra frontmatter keys are ignored.
+`tags` and `keywords` are YAML lists of strings. Tags become `/blog/tag/...` pages (accents and apostrophes are folded, so `Pokémon` is `/blog/tag/pokemon` and `Collector's guide` is `/blog/tag/collectors-guide`). `keywords` are used in the page `<meta>` tags and in BlogPosting JSON-LD. `giftAges` and `giftBudgets` are optional ID lists for the `/gifts` landing page (see below). Other frontmatter keys are ignored.
 
 ## Category hubs
 
@@ -96,11 +96,59 @@ If the post body contains at least one placeholder, a short affiliate disclosure
 
 Ordinary Markdown links (`[text](https://example.com)`) are unchanged.
 
+## Gift guide posts
+
+The `/gifts` landing page features published posts tagged **`Gift guide`**. The shorter tag `gifts` is also accepted. Content's Christmas guides should use `Gift guide` (already used in the kids' gift guide and last-minute gifts drafts).
+
+Optional frontmatter places a gift-guide post into one or more age or budget sections on `/gifts`. Use only the IDs below; a typo fails `npm run check` and the build. Omit either key, or both, if the post should appear in the featured list only.
+
+```yaml
+tags: ["Gift guide", "Pokémon", "Parents"]
+giftAges: ["young-kids", "tweens", "teens"]
+giftBudgets: ["under-25", "under-50", "under-100"]
+```
+
+`giftAges` IDs:
+
+- `young-kids` — Young kids (about 6+)
+- `tweens` — Tweens
+- `teens` — Teens
+- `adults` — Adults
+- `all-ages` — Any age
+
+`giftBudgets` IDs:
+
+- `under-25` — Under $25
+- `under-50` — Under $50
+- `under-100` — Under $100
+- `100-plus` — $100 and up
+
+A post can list more than one age or budget when the guide covers several. The landing page does not invent products or prices; those belong in the post, using affiliate placeholders.
+
+During December in America/New_York, a Gift guide link appears in the header and a banner appears on the home page. Both hide automatically after December 31. You do not need a deploy.
+
+## Links to other posts
+
+You can link to another post with a root-relative path or the public URL, with an optional query string or hash:
+
+```markdown
+[Storage guide](/blog/how-to-store-vintage-pokemon-cards)
+[The same post](https://www.satoshifinds.org/blog/how-to-store-vintage-pokemon-cards#sleeves)
+```
+
+If that post is still a draft or its `date` has not arrived yet, production readers see the link text as plain text plus a small muted "coming soon" label — not a link that 404s. About an hour after the target goes live (the same hourly revalidation as the rest of the blog), the text becomes a real link. In preview and local dev the link stays clickable and is marked **Scheduled** or **Draft**.
+
+`npm run check` fails with a `broken internal link` error if `/blog/<slug>` (or the equivalent satoshifinds.org URL) points at a filename that does not exist. Link to the scheduled post's slug even if it is not public yet; do not invent slugs. External URLs that merely contain `/blog/` in the path are left alone. `/blog/tag/...` is a tag page, not a post.
+
+The RSS feed at `/blog/rss.xml` uses each post's `description` only, not the body HTML, so this rewriting does not apply there.
+
 ## Checklist for a new post
+
 
 1. Add `content/blog/your-slug.md` with the frontmatter above.
 2. Use placeholders for eBay searches and any affiliate destinations; do not hardcode tracking URLs.
 3. Set `date` to the intended New York publish morning. Use `draft: true` only while the post is not ready to schedule.
-4. Run `npm run check` (and `npm run build` before opening a PR). Both must pass.
+4. For a gift guide, add the `Gift guide` tag. If it should also appear under an age or budget heading on `/gifts`, add `giftAges` and/or `giftBudgets` using only the IDs listed above.
+5. Run `npm run check` (and `npm run build` before opening a PR). Both must pass.
 
 The public index is newest `date` first. The RSS feed is at `/blog/rss.xml`.
