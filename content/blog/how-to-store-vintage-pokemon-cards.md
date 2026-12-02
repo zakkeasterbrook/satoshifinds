@@ -70,7 +70,7 @@ To keep slab faces scratch-free in a box, Ultra PRO sells [Graded Card Resealabl
 2. Box them in a stackable box sized for their holder.
 3. Put the box in a room you live in, away from windows and exterior walls, and off the top shelf.
 4. Check the box once or twice a year for dampness, and keep a thermometer or hygrometer nearby if you can.
-5. Keep display separate from storage: a card on a shelf gets light every day; a card in a box does not.
+5. Keep display separate from storage: a card on a shelf gets light every day; a card in a box does not. If you do put a raw card on display, our [ONE-TOUCH size guide](/blog/what-size-one-touch-for-pokemon-cards) explains 23pt vs 35pt and the sleeved ONE-TOUCH X.
 
 ```youtube
 id: LGwcc9okpCk

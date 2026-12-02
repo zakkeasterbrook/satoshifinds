@@ -39,7 +39,7 @@ Notice that the two UV figures differ and neither maker publishes test data on t
 
 ## Holders for raw and sleeved cards
 
-If the card is not in a slab, Ultra PRO's ONE-TOUCH line is the standard display option. All of the following are the maker's statements:
+If the card is not in a slab, Ultra PRO's ONE-TOUCH line is the standard display option; our [ONE-TOUCH size guide](/blog/what-size-one-touch-for-pokemon-cards) compares 23pt, 35pt and the sleeved ONE-TOUCH X. All of the following are the maker's statements:
 
 ![Five Ultra PRO ONE-TOUCH magnetic card holders in retail packaging, stacked](/images/blog/what-size-one-touch-for-pokemon-cards/5-ultra-pro-one-touch-magnetic-card-holders-81909uv-fits-up-.jpg)
 

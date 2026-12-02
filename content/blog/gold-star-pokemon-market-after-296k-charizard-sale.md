@@ -1,6 +1,8 @@
 ---
 title: "Gold Star Charizard PSA 10 sells for $296,188 at Goldin: where the Gold Star market stands after the Nov 29 close"
 description: "Goldin sold a PSA 10 Gold Star Charizard for $296,188 on Nov 29, 2026, down from $430,660 there in October. Dated sales, populations and the 27-card Gold Star history, with what we could not verify."
+seoTitle: "Gold Star Charizard PSA 10: $296K at Goldin"
+seoDescription: "Goldin sold a PSA 10 Gold Star Charizard for $296,188 on Nov 29, 2026, 31.2% below its October $430,660 result, plus dated 2026 sales and populations."
 date: "2026-12-02"
 updated: "2026-12-02"
 author: "Satoshi"

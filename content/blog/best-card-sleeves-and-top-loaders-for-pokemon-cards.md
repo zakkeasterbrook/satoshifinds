@@ -66,13 +66,14 @@ Our reading: a rigid PVC toploader is a sensible tool for carrying a card to a s
 
 ## Layer two, alternative: semi-rigid holders
 
-Ultra PRO sells a [Card Grading Submission Combo Pack of semi-rigid holders and Easy Pull sleeves](https://ultrapro.com/products/card-grading-submission-combo-pack). Its page describes the holders as thin, made from clear PVC, with a ½ inch lip, rated for cards up to 2½ × 3½ in and 35 points, and calls them "the ideal protection choice for graded card submissions." Ultra PRO also sells an [Official PSA Grading Submission Kit](https://ultrapro.com/products/official-psa-card-grading-submission-kit) at $19.99 (accessed 2026-12-02) that, per its page, contains a mailer, 20 Easy Grip Card Sleeves, 20 Semi-Rigid Card Holders, a microfiber cloth, shipping materials and four Ultra PRO × PSA card protectors. If you are submitting cards, read the grader's current packing instructions before you ship; this guide does not replace them.
+Ultra PRO sells a [Card Grading Submission Combo Pack of semi-rigid holders and Easy Pull sleeves](https://ultrapro.com/products/card-grading-submission-combo-pack). Its page describes the holders as thin, made from clear PVC, with a ½ inch lip, rated for cards up to 2½ × 3½ in and 35 points, and calls them "the ideal protection choice for graded card submissions." Ultra PRO also sells an [Official PSA Grading Submission Kit](https://ultrapro.com/products/official-psa-card-grading-submission-kit) at $19.99 (accessed 2026-12-02) that, per its page, contains a mailer, 20 Easy Grip Card Sleeves, 20 Semi-Rigid Card Holders, a microfiber cloth, shipping materials and four Ultra PRO × PSA card protectors. If you are submitting cards, read the grader's current packing instructions before you ship; this guide does not replace them. For a dated comparison of PSA, CGC and TAG fees and labels, see our [PSA vs CGC vs TAG comparison](/blog/psa-vs-cgc-vs-tag-grading-pokemon-cards).
 
 ## What we would buy
 
 - **Everyday sleeves for a large collection:** BCW Standard Card Sleeves for price, or Ultra PRO's non-PVC PENNY SLEEVES if you want the maker to state "non-PVC" on the label.
 - **Cards you will carry or mail:** a sleeve plus a 35pt top loader. [BCW's](https://www.bcwsupplies.com/3x4-topload-card-holder) are cheaper per pack and [Ultra PRO's](https://ultrapro.com/products/3-inch-x-4-inch-clear-regular-toploaders-25ct-for-standard-size-cards) are the same stated spec; compare today's prices.
 - **Cards you will store for the long term:** sleeve plus box, not top loader.
+- **Cards you want on display:** see our [display case guide](/blog/best-display-cases-for-graded-pokemon-cards) for slabs and for raw cards in magnetic holders.
 
 ![An open black zip case holding sleeved Pokémon cards, next to colourful deck boxes on a folding table](/images/blog/best-binders-for-vintage-pokemon-cards/pokemon-cards.jpg)
 
