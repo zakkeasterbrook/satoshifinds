@@ -7,22 +7,16 @@ import { site } from "../../lib/site";
 import { Arrow } from "../../components/Icons";
 import JsonLd from "../../components/JsonLd";
 import { collectionPageJsonLd } from "../../lib/structured-data";
+import { pageMetadata } from "../../lib/page-metadata";
 import { sortTimeline } from "../../lib/pikachu-timeline";
 import "../pikachu.css";
 import "../pikachu-timeline.css";
 
-export const metadata: Metadata = {
+export const metadata: Metadata = pageMetadata({
   title: "Pikachu Card Timeline & Archive",
   description: `Explore ${cards.length} cataloged Pikachu entries in a visual timeline or card grid. Japanese and English cards, print variants, scans, and research notes. Current coverage: ${coverageLabel}.`,
-  alternates: { canonical: "/pikachu" },
-  openGraph: {
-    title: "Pikachu Card Timeline & Archive",
-    description: `Explore ${cards.length} cataloged Pikachu entries in a visual timeline or card grid. Current coverage: ${coverageLabel}.`,
-    url: "/pikachu",
-    type: "website",
-    siteName: "Satoshi Finds",
-  },
-};
+  path: "/pikachu",
+});
 
 export default function PikachuPage() {
   const featured = ["P002", "P006", "P054"]

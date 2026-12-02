@@ -4,15 +4,14 @@ import QRCode from "qrcode";
 
 import DonationWallet from "../../components/DonationWallet";
 import { Arrow } from "../../components/Icons";
+import { pageMetadata } from "../../lib/page-metadata";
 
-export const metadata: Metadata = {
+export const metadata: Metadata = pageMetadata({
   title: "Support the Research",
   description:
     "Every donation to Satoshi Finds goes toward buying and documenting collectibles. Help fund the next discovery with Bitcoin or Solana.",
-  alternates: {
-    canonical: "/support",
-  },
-};
+  path: "/support",
+});
 
 const wallets = [
   {
