@@ -118,6 +118,8 @@ If you cannot connect the record to the physical specimen, its population number
 
 A scarce grade and an attractive price are separate questions. PSA’s Auction Prices Realized database can help locate sale records; use them to inspect the particular item and transaction ([PSA auction records](https://www.psacard.com/auctionprices)).
 
+For a repeatable comparison, use our [eBay sold-listings worksheet](/blog/how-to-value-pokemon-cards-ebay-sold-listings). It separates asking prices, accepted offers, shipping and mismatched results. Before buying a slab, work through the [PSA verification checklist](/blog/how-to-verify-psa-graded-pokemon-cards-before-buying); before submitting a raw card, compare the alternatives in our [grading-cost guide](/blog/is-grading-pokemon-cards-worth-it).
+
 For each comparison, record the exact variety, grader, grade, qualifiers, date, currency, sale format, certification if visible, and whether the price includes a buyer’s premium.
 
 Heritage distinguishes the winning bid, or hammer price, from the premium added by the auction house; the applicable charge comes from that auction’s terms ([Heritage buyer’s-premium explanation](https://currency.ha.com/information/appraise-buyer-premium.s)).
