@@ -20,3 +20,5 @@ satoshi-update-backups/
 *.tsbuildinfo
 
 .vercel
+.image-staging/
+image-audit-out/
