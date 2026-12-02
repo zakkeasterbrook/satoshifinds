@@ -24,7 +24,6 @@ export type BlogPost = {
   author: string;
   category?: BlogCategory;
   tags: string[];
-  category?: string;
   keywords: string[];
   heroImage?: string;
   heroAlt?: string;
@@ -105,7 +104,6 @@ function readPostFile(file: string): BlogPost {
   const author = optionalString(record, "author", name) || "Satoshi Finds";
   const category = parseBlogCategory(record.category, name);
   const tags = stringList(record.tags, name, "tags");
-  const category = optionalString(record, "category", name);
   const keywords = stringList(record.keywords, name, "keywords");
   const heroImage = localHeroPath(optionalString(record, "heroImage", name) || "", name);
   const heroAlt = optionalString(record, "heroAlt", name);
@@ -133,7 +131,6 @@ function readPostFile(file: string): BlogPost {
     author,
     category,
     tags,
-    category,
     keywords,
     heroImage,
     heroAlt,
