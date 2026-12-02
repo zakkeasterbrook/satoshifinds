@@ -2,15 +2,15 @@
 
 **Internal planning document, not for publication.** It lives in `docs/` rather than `content/blog/` because the blog check treats every other `.md` file in `content/blog/` as a post.
 
-Written 2026-12-02. Updated the same day after the site’s scope expanded beyond Pokémon into One Piece TCG and sports cards (vintage and modern), and after a recurring series, “Rare cards under $300 with real historic value,” was added. Dates are proposals. Future-dated posts stay hidden until 00:00 America/New_York on their date.
+Written 2026-12-02. Revised later the same day after Growth’s keyword check on the first version of this calendar (the check used Google Autocomplete, Google Trends, and Bing SERP; there is no paid SEO tool, so demand ratings are qualitative). Dates are proposals. Future-dated posts stay hidden until 00:00 America/New_York on their date.
 
 Do not invent prices, fees or sold comps when writing any of these posts. If a figure cannot be verified that week, cut it.
 
-## Frontmatter conventions (PRs #17 and #18)
+## Frontmatter conventions (PRs #17 and #18, now on main)
 
-These fields are documented in Web Dev’s open PRs and typo in an ID fails the build once those PRs are on main.
+These fields shipped in the category-hub and gifts-landing PRs, which have merged. A typo in an ID fails `npm run check`.
 
-**Hubs (PR #18, `feat/category-hubs`).** Set `category` so the post appears on the right collection hub:
+**Hubs.** Set `category` so the post appears on the right collection hub:
 
 | `category` value | Hub |
 | --- | --- |
@@ -20,33 +20,58 @@ These fields are documented in Web Dev’s open PRs and typo in an ID fails the 
 | `spongebob` (or `SpongeBob`) | `/spongebob` |
 | `other` (or `Other Finds`) | `/other` |
 
-If `category` is omitted, tags route the post: `Pokémon`, `One Piece`, `Sports cards`. A typo in `category` fails `npm run check`. Every One Piece entry below is `category: one-piece`. Every sports-cards entry is `category: sports-cards`. Pokémon and supply posts that are about Pokémon use `category: pokemon`.
+If `category` is omitted, tags route the post: `Pokémon`, `One Piece`, `Sports cards`. Every One Piece entry below is `category: one-piece`. Every sports-cards entry is `category: sports-cards`. Pokémon and supply posts that are about Pokémon use `category: pokemon`. Cross-hobby supply posts (for example penny sleeves and top loaders) can use `category: other` if they are not tied to one game.
 
-**Gift guides (PR #17, `feat/gifts-landing`).** Featured guides are posts tagged `Gift guide` (the shorter tag `gifts` also works). Optional lists:
+**Gift guides.** Featured guides are posts tagged `Gift guide` (the shorter tag `gifts` also works). Optional lists:
 
 - `giftAges`: `young-kids` (about 6+), `tweens`, `teens`, `adults`, `all-ages`
 - `giftBudgets`: `under-25`, `under-50`, `under-100`, `100-plus`
 
-A typo in those IDs fails the build once #17 has merged. Omit either key if the post should only appear in the featured list. The already-published (scheduled) gift guides are `pokemon-gifts-for-kids-2026` (4 December) and `last-minute-pokemon-gifts-2026` (16 December). They already have the `Gift guide` tag. Adding `giftAges`, `giftBudgets` and `category: pokemon` is a follow-up to the merged gift-guide PR, and should land after #17 and #18, or with keys that current main still ignores. See the “Merge order” note at the end.
+The already-scheduled gift guides are `pokemon-gifts-for-kids-2026` (4 December) and `last-minute-pokemon-gifts-2026` (16 December). They already have the `Gift guide` tag plus `giftAges`, `giftBudgets` and `category: pokemon` (PR #24).
 
 **Internal `/blog/<slug>` links.** Use only a slug that already has a file in `content/blog/`. A link to a slug that does not exist fails the content check (PR #19). Links to scheduled posts are fine. Planned slugs in this document are written as `proposed-slug` text, not as `/blog/` links.
 
 ## 1st Edition series (do not collide)
 
-Growth has historically published Monday/Wednesday/Friday. The 1st Edition series is expected at about two posts a week and is tracked separately in `content/blog/SERIES-PLAN.md` if that file is present. **It was not in the repo when this calendar was written (2 December 2026).** The schedule below uses **Tuesday / Thursday / Saturday** and leaves Monday, Wednesday and Friday clear for that series. Re-check `SERIES-PLAN.md` before locking a date.
+The flagship 1st Edition series is planned in `content/blog-planning/SERIES-PLAN.md` (PR #16, now on main). It publishes on **Tuesdays and Thursdays** from the cornerstone through mid-February, not on the Monday/Wednesday/Friday cadence that earlier drafts of this calendar left open.
 
-## Affiliate commission tiers (publicly documented, otherwise unknown)
+**Series dates that must stay clear:**
 
-Rates change. Re-check the official page the week a post is written. These are planning tiers, not earnings forecasts.
-
-| Program | Publicly documented tier (accessed 2 December 2026) | Source |
+| Date | Piece | Target keyword |
 | --- | --- | --- |
-| EBAY | **3.0%** of sale for Collectibles (cap $550). Trading-card examples on eBay’s own partner page also use 3%. | Official rate card: [https://partnernetwork.ebay.com/our-program/rate-card](https://partnernetwork.ebay.com/our-program/rate-card) and the PDF it serves, [https://secureir.ebaystatic.com/cr/v/c1/EPN/Rate%20Card.pdf](https://secureir.ebaystatic.com/cr/v/c1/EPN/Rate%20Card.pdf) (read 2026-12-02). Collectibles row: “Art & Antiques; Coins & Paper Money; Crafts; Dolls & Bears; Entertainment Memorabilia; Miscellaneous Collectibles; Pottery & Glass; Sports & Leisure; Stamps, Toys, Hobbies, and Games,” 3.0%, cap $550. Trading-card examples: [https://partnernetwork.ebay.com/page/trading-cards](https://partnernetwork.ebay.com/page/trading-cards). |
-| AMAZON | **Unknown here.** Amazon publishes a Standard Commission Income Statement, linked from Associates Central, but the live table was login-gated from this environment on 2 December 2026, so no category percentage is quoted. Writers should open the official statement in Associates Central and cite that. | [https://affiliate-program.amazon.com/help/operating/cis](https://affiliate-program.amazon.com/help/operating/cis) and the Commission Income Statement link on [https://affiliate-program.amazon.com/help/operating/policies](https://affiliate-program.amazon.com/help/operating/policies). |
-| TCGPLAYER | **Unknown.** The official program page confirms the program runs on Impact, with 48-hour first-click attribution, but does not publish a percentage. | [https://docs.tcgplayer.com/docs/tcgplayer-affiliate-program](https://docs.tcgplayer.com/docs/tcgplayer-affiliate-program) (accessed 2026-12-02). |
-| BCW | **Unknown.** BCW has an affiliate program page; no public rate was readable on it. | [https://www.bcwsupplies.com/affiliate/account/welcome/](https://www.bcwsupplies.com/affiliate/account/welcome/) |
-| ULTRAPRO | **Unknown.** Ultra PRO has a Refersion application page; the rate is not listed in the public text. | [https://up.refersion.com/](https://up.refersion.com/) |
-| BUYEE | **Unknown.** No official Buyee rate card was found. A June 2026 Indoleads press release said “up to 4.2%”; that is not a Buyee official card and is not used as a planning rate. | Official rate not found, 2026-12-02. |
+| Tue Dec 22 | Complete Guide to 1st Edition Pokémon Cards (`complete-guide-to-1st-edition-pokemon-cards`) | 1st edition pokemon cards |
+| Tue Dec 29 | No Rarity Japanese Base Set (`no-rarity-japanese-base-set-pokemon-cards`) | no rarity japanese base set |
+| Thu Dec 31 | Pikachu Illustrator (also Growth’s Dec 31 slot) | pikachu illustrator card price |
+| Tue Jan 5 | Trophy cards | pokemon trophy cards |
+| Thu Jan 7 | Prerelease and Staff stamps | pokemon prerelease raichu |
+| Tue Jan 12 | Gold Star cards | gold star pokemon cards |
+| Thu Jan 14 | Neo 1st Editions | neo genesis 1st edition |
+| Tue Jan 19 | Shining Pokémon | shining charizard 1st edition |
+| Thu Jan 21 | Crystal cards | crystal charizard skyridge |
+| Tue Jan 26 | Pikachu promo identification | vintage pikachu promo cards |
+| Thu Jan 28 | Errors and misprints | pokemon error cards value |
+| Tue Feb 2 | Topsun (1995) | topsun pokemon cards |
+| Thu Feb 4 | Jungle, Fossil and Team Rocket 1st Editions | team rocket 1st edition dark charizard |
+| Tue Feb 9 | Gym Heroes and Gym Challenge 1st Editions | gym challenge 1st edition blaines charizard |
+| Thu Feb 11 | Japanese Vending Series and Masaki promos | pokemon vending series cards |
+| Tue Feb 16 | Legendary Collection reverse holos and Base Set 2 | legendary collection reverse holo charizard |
+
+An earlier draft of this calendar placed posts on Tue Dec 22 (storage boxes) and Tue Dec 29 (Yahoo / Buyee), and then used a Tuesday/Thursday/Saturday grid in January and February. Those dates clash with the series. This revision **moves the Dec 22 and Dec 29 posts** (Dec 22 cannot move by a single day: Dec 21 is Growth’s Snap slot and Dec 23 is Growth’s Shadowless slot, so storage moves to Sun Dec 20; Dec 29 moves one day to Wed Dec 30). From January onward the cadence is **Monday / Wednesday / Saturday**, 2–3 posts a week, and **every Tuesday and Thursday through at least 16 February, and the rest of February as a buffer, stays clear** in case the series is extended.
+
+Also stay off Growth’s remaining December slots: Mon Dec 21 (Snap), Wed Dec 23 (Shadowless), Mon Dec 28 (KFC), Wed Dec 31 (Illustrator). Skip Dec 24–25 (Christmas) and Jan 1 (New Year’s). Martin Luther King Jr. Day (Mon Jan 18) and Presidents’ Day (Mon Feb 15) are still used for evergreen posts.
+
+## Affiliate commission tiers
+
+Rates change. Re-check the official page the week a post is written. These are planning tiers, not earnings forecasts. Figures that could not be confirmed on an official page are labelled **unverified**.
+
+| Program | Planning rate (accessed 2 December 2026) | Source and date |
+| --- | --- | --- |
+| EBAY | **3%** for Collectibles and Sports; **4%** for All Other; **capped at $550**. On the official rate card, Collectibles is 3.0% cap $550 and includes “Sports & Leisure; Stamps, Toys, Hobbies, and Games.” Lifestyle “Sports” is also 3.0% cap $550. All Other is 4.0% cap $550. | Official rate card PDF, read 2 December 2026: [https://secureir.ebaystatic.com/cr/v/c1/EPN/Rate%20Card.pdf](https://secureir.ebaystatic.com/cr/v/c1/EPN/Rate%20Card.pdf). The partner-network rate-card page that serves it: [https://partnernetwork.ebay.com/our-program/rate-card](https://partnernetwork.ebay.com/our-program/rate-card). Trading-card examples on [https://partnernetwork.ebay.com/page/trading-cards](https://partnernetwork.ebay.com/page/trading-cards) also use 3%. |
+| AMAZON | **3%** for Toys, Sports, and Business & Industrial Supplies (the 3.00% band also includes Furniture, Home, Home Improvement, Lawn & Garden, Pets Products, Headphones, Beauty, Musical Instruments, Outdoors, Tools, Baby Products, and Amazon Coins). **4%** for All Other Categories. | Official Associates Program Standard Commission Income Statement, verified 2 December 2026: [https://affiliate-program.amazon.com/help/node/topic/GRXPHT8U84RAYDXZ](https://affiliate-program.amazon.com/help/node/topic/GRXPHT8U84RAYDXZ). |
+| TCGPLAYER | **No public rate.** The official program page confirms the program runs on Impact, with 48-hour first-click attribution, but does not publish a percentage. | [https://docs.tcgplayer.com/docs/tcgplayer-affiliate-program](https://docs.tcgplayer.com/docs/tcgplayer-affiliate-program) (accessed 2 December 2026). |
+| BCW | **Unverified.** A 2021 post described **5% on coupon-code sales plus $0.02 per click**. That figure could not be re-verified on BCW’s current affiliate pages. | 2021 third-party post, not re-verified 2 December 2026. BCW program page: [https://www.bcwsupplies.com/affiliate/account/welcome/](https://www.bcwsupplies.com/affiliate/account/welcome/). |
+| ULTRAPRO | **Unverified.** Public figures contradict each other: **3%** vs **1%**. Materials fetched 2 December 2026 included a Refersion listing of a 3.00% base commission and program terms stating 1.0% of net sales. Do not treat either number as confirmed. | Contradictory program materials, accessed 2 December 2026. Application page: [https://up.refersion.com/](https://up.refersion.com/). |
+| BUYEE | **No public rate.** No official Buyee rate card was found. A June 2026 Indoleads press release said “up to 4.2%”; that is not a Buyee official card and is not used as a planning rate. | Official rate not found, 2 December 2026. |
 
 Priority topics, per the owner: supplies (BCW, ULTRAPRO, AMAZON), grading (monetized through supplies and the marketplaces, not a PSA affiliate key), Buyee, and TCGplayer. eBay remains the documented 3% collectibles path for sold-comp and “where to buy” posts.
 
@@ -71,105 +96,229 @@ Valid placeholder keys remain `EBAY`, `BCW`, `ULTRAPRO`, `TCGPLAYER`, `BUYEE`, `
 | Thu Dec 17 | Batch 1 | How to buy Pokémon cards from Japan with Buyee (`how-to-buy-pokemon-cards-from-japan-with-buyee`) | how to buy pokemon cards from japan |
 | Fri Dec 18 | Growth + cornerstone | 1996 Bandai Carddass collector's guide (`1996-bandai-carddass-pokemon-collectors-guide`) | carddass pokemon 1996 |
 | Mon Dec 21 | Growth | Pokémon Snap cards | pokemon snap cards value |
+| Tue Dec 22 | 1st Edition series (PR #16) | Complete Guide to 1st Edition Pokémon Cards (`complete-guide-to-1st-edition-pokemon-cards`) | 1st edition pokemon cards |
 | Wed Dec 23 | Growth | Shadowless, how to tell | shadowless pokemon cards how to tell |
 | Mon Dec 28 | Growth | KFC Pokémon cards | kfc pokemon cards value |
-| Wed Dec 31 | Growth | Pikachu Illustrator price | pikachu illustrator card price |
+| Tue Dec 29 | 1st Edition series (PR #16) | No Rarity Japanese Base Set (`no-rarity-japanese-base-set-pokemon-cards`) | no rarity japanese base set |
+| Wed Dec 31 | Growth + 1st Edition series | Pikachu Illustrator | pikachu illustrator card price |
+
+Growth’s December keyword check flagged **`carddass pokemon 1996`** as rising with low difficulty. That is the target keyword for the already-scheduled 18 December Carddass guide; do not retarget it and do not add a second Carddass post in this window.
 
 Also already scheduled, before this window: the 4 December gift guide `pokemon-gifts-for-kids-2026`. The last-minute guide on 16 December shares the day with Growth’s “most valuable 1999” post; they do not need the same keyword.
 
+## Growth’s keyword verdicts (2 December 2026)
+
+Applied in the schedule below. Pattern for every post: **no hyphens and no grades in the target keyword**; grades belong in the title.
+
+**Pokémon — keep.** `how to prepare pokemon cards for grading` (with **`how to prepare pokemon cards for psa grading` as an H2**), `best pokemon card storage box`, `is it worth grading pokemon cards`, `how to ship pokemon cards` (top autocomplete is **`how to ship pokemon cards on ebay`**; use that as an H2), `japanese vs english pokemon cards`.
+
+**Pokémon — rename.** The budget-vintage post is now **`best cheap vintage pokemon cards`**, written as an editorial list, not a price-dump.
+
+**Pokémon — swap.** Yahoo Auctions becomes **`yahoo auction japan pokemon`**. This calendar makes it a **distinct companion post** on 30 December, not a rewrite of the 17 December Buyee guide (`how-to-buy-pokemon-cards-from-japan-with-buyee`). The new post covers Yahoo Auction search terms, category paths, auction vs buy-it-now, and closing-time practice, and links the Buyee guide for account setup, fees and shipping. Do not recap those fees. ONE-TOUCH becomes **`what size one touch for pokemon cards`**. Insure becomes **`how to insure pokemon cards`** (low priority; moved to the backlog).
+
+**Pokémon — drop.** The price-checker post is dropped. It is replaced by **`old pokemon cards worth money`**.
+
+**One Piece.** Merge the OP-01 collector’s guide into **`one piece romance dawn set list`** (supporting phrase: `op01 romance dawn card list`). Merge “fake one piece cards” into **`how to spot fake one piece cards`**. Make **`one piece manga rare`** its own post (Growth’s best One Piece money page) and fold “manga rare vs alt art” into it. **`one piece card binder`** is rising sharply (Trends last-eight-week shape 13 / 37 / 88 in the 2 December check) and moves much earlier. The sleeves post needs an angle distinct from the 3 December Pokémon sleeves guide; it is in the backlog for early March so the January binder post can lead on One Piece supplies. Buyee becomes **`buy one piece cards from japan`**. Card-number keywords lose their hyphens: **`nami op01 016 alternate art`**, **`shanks op01 120 alternate art`**. The Nami title must distinguish the alternate art from the manga rare that shares the same number. Shanks has a hard SERP and is held for a later instalment.
+
+**Sports.** Griffey becomes **`1989 upper deck ken griffey jr rookie card`**, with PSA 8 kept in the title. Rookie basics becomes **`what is a rookie card`**. Drop `sports card rookie card`. Use **`how to tell if a baseball card is a rookie card`** as an H2. **`psa vs sgc`** overlaps the 10 December PSA vs CGC vs TAG Pokémon post, so the sports post must be a sports-holder / sports-service comparison, not a restatement; link the December post. 1952 Topps becomes **`1952 topps baseball cards price guide`** (checklist as a section). Storage becomes **`how to store sports cards`**. Henderson and Marino become **`…rookie card value`**. Display becomes **`best way to display graded sports cards`** and must not collide with the 12 December display-cases post. “Modern vs vintage sports cards” is retargeted to **`modern vs vintage pokemon cards`** and re-slotted as a Pokémon post. Montana gets **`1981 topps joe montana rookie card value` as an H2**.
+
+**Supplies and series.** Penny sleeves becomes **`best penny sleeves and top loaders`**, with an angle that does not repeat the 3 December Pokémon sleeves guide. `base set unlimited venusaur price` and `base set unlimited blastoise value` need an editorial angle. **`rare cards under $300` is a series label, not a target keyword.**
+
 ## Proposed schedule: 19 December 2026 to 28 February 2027
 
-The original ten follow-ups from the 2 December batch-1 calendar are kept (rows 1–10) and merged with new One Piece, sports, supplies and “Rare cards under $300” pieces. Cadence is 2–3 posts a week on Tue/Thu/Sat.
+Twenty-nine posts, 2–3 a week in this window (Christmas week is the exception: only Saturday 26 December is free after Growth, the series, and the holiday). Cadence after 1 January is Monday / Wednesday / Saturday.
 
-Each row lists: date, working title, proposed slug (not a `/blog/` link until the file exists), target keyword, primary affiliate programs with the planning tier above, the main sources the article will need, and category / `category` frontmatter.
+### Week of 14–20 December 2026 (2 posts in this window)
 
-### Week of 14–20 December (1 post in the new window; Sat 19)
+**Sat Dec 19 — How to prepare Pokémon cards for grading**
+- Category: `pokemon`. Proposed slug: `how-to-prepare-pokemon-cards-for-grading`.
+- Target keyword: `how to prepare pokemon cards for grading`.
+- H2: `how to prepare pokemon cards for psa grading` (also a top autocomplete suggestion). A short, sourced section on cleaning is fine here; do not spin “how to clean pokemon cards before grading” out as its own post (Trends was empty in the 2 December check).
+- Why this week: sits after the 9 December PSA Bulk cost post and the 10 December PSA vs CGC vs TAG comparison, and before anyone sending a Christmas-break submission. Need: PSA current submission rules, what “raw NM” usually means, no invented fees.
 
-| # | Date | Working title | Proposed slug | Target keyword | Affiliates (tier) | Primary sources needed | Category |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| 1 | Sat Dec 19 | How to prepare Pokémon cards for grading: sleeves, semi-rigids and packing | `how-to-prepare-pokemon-cards-for-grading` | how to prepare pokemon cards for grading | ULTRAPRO (unknown), BCW (unknown), EBAY (3% collectibles) | PSA/CGC/TAG packing rules; Ultra PRO and BCW size pages; link the existing grader comparison `psa-vs-cgc-vs-tag-grading-pokemon-cards` and sleeves guide `best-card-sleeves-and-top-loaders-for-pokemon-cards` | Pokémon (`category: pokemon`) |
+**Sun Dec 20 — Best Pokémon card storage box**
+- Category: `pokemon`. Proposed slug: `best-pokemon-card-storage-box`.
+- Target keyword: `best pokemon card storage box`.
+- Moved from Tue Dec 22 to clear the 1st Edition cornerstone. Dec 21 and Dec 23 are Growth slots, so the nearest free day before Christmas is Sunday the 20th (also better timing for shipping a box before the holiday).
+- Need: BCW and Ultra PRO sizes, toploader-box vs cardboard-box, a cardboard-smells warning. Link `how-to-store-vintage-pokemon-cards` rather than repeating it.
 
-### Week of 21–27 December (2 posts; Christmas Eve/Day left clear)
+### Week of 21–27 December 2026 (1 post)
 
-| # | Date | Working title | Proposed slug | Target keyword | Affiliates (tier) | Primary sources needed | Category |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| 2 | Tue Dec 22 | Best Pokémon card storage boxes: 800-count to graded-card boxes | `best-pokemon-card-storage-boxes` | best pokemon card storage box | BCW (unknown), ULTRAPRO (unknown), AMAZON (unknown; confirm official table) | Manufacturer capacity and material pages; extend `how-to-store-vintage-pokemon-cards` without repeating its climate section | Pokémon / supplies (`category: pokemon`) |
-| 3 | Sat Dec 26 | Is grading worth it? A fees-versus-value worksheet | `is-grading-pokemon-cards-worth-it` | is it worth grading pokemon cards | EBAY (3%), TCGPLAYER (unknown) | Current grader fee schedules; dated eBay sold comps; fees already cited in the 10 December comparison. No price predictions. | Pokémon (`category: pokemon`) |
+Mon 21, Tue 22, Wed 23, Thu 24, Fri 25 are Growth, series, or Christmas. This week stays at one post.
 
-### Week of 28 December – 3 January (2 posts; New Year’s Day left clear)
+**Sat Dec 26 — Is it worth grading Pokémon cards?**
+- Category: `pokemon`. Proposed slug: `is-it-worth-grading-pokemon-cards`.
+- Target keyword: `is it worth grading pokemon cards`.
+- Holiday-week evergreen. Decision framework, not a yes/no: fee vs likely grade, population, shipping risk. Re-state 10 December comparisons only by linking `psa-vs-cgc-vs-tag-grading-pokemon-cards`. No “investment” framing.
 
-| # | Date | Working title | Proposed slug | Target keyword | Affiliates (tier) | Primary sources needed | Category |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| 4 | Tue Dec 29 | Yahoo Auctions Japan for Pokémon cards: search terms and bidding through Buyee | `yahoo-auctions-japan-pokemon-cards-buyee` | yahoo auctions japan pokemon cards | BUYEE (unknown), EBAY (3%) | Yahoo Auctions Japan terms; Buyee fee pages; follows `how-to-buy-pokemon-cards-from-japan-with-buyee` and the promo hub `vintage-japanese-pokemon-promo-price-guide` | Pokémon (`category: pokemon`) |
-| 5 | Sat Jan 2 | Best ONE-TOUCH magnetic holders for Pokémon cards | `best-one-touch-holders-for-pokemon-cards` | best one touch holders for pokemon cards | ULTRAPRO (unknown), BCW (unknown), AMAZON (unknown) | Ultra PRO ONE-TOUCH and BCW magnetic-holder spec pages; extends `best-display-cases-for-graded-pokemon-cards` for raw cards | Pokémon / supplies (`category: pokemon`) |
+### Week of 28 December 2026 – 3 January 2027 (2 posts)
 
-### Week of 4–10 January (3 posts)
+Mon 28 is Growth’s KFC slot, Tue 29 is the No Rarity series post, Thu 31 is Illustrator, Fri 1 January is New Year’s.
 
-| # | Date | Working title | Proposed slug | Target keyword | Affiliates (tier) | Primary sources needed | Category |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| 6 | Tue Jan 5 | How to ship Pokémon cards safely when you sell them | `how-to-ship-pokemon-cards` | how to ship pokemon cards | BCW (unknown), ULTRAPRO (unknown), EBAY (3%) | USPS and eBay official shipping guidance; sleeve/toploader/team-bag product pages | Pokémon / supplies (`category: pokemon`) |
-| 7 | Thu Jan 7 | Where to check Pokémon card prices: TCGplayer vs eBay sold vs graded price guides | `pokemon-card-price-checker-tcgplayer-ebay` | pokemon card price checker | TCGPLAYER (unknown), EBAY (3%) | Each service’s own “what this price means” page; do not mix list, market and asking prices | Pokémon (`category: pokemon`) |
-| 8 | Sat Jan 9 | Japanese vs English Pokémon cards: what collectors should know | `japanese-vs-english-pokemon-cards` | japanese vs english pokemon cards | EBAY (3%), TCGPLAYER (unknown), BUYEE (unknown) | Official set and language pages; the promo hub and Buyee guide, without repeating their price tables | Pokémon (`category: pokemon`) |
+**Wed Dec 30 — Yahoo Auction Japan Pokémon**
+- Category: `pokemon`. Proposed slug: `yahoo-auction-japan-pokemon`.
+- Target keyword: `yahoo auction japan pokemon`.
+- Moved one day from Tue Dec 29 to clear the No Rarity post. **Distinct companion** to the 17 December Buyee guide, not a second Buyee how-to. Cover search terms, category paths, auction vs buy-it-now, and closing times. Link `how-to-buy-pokemon-cards-from-japan-with-buyee` for account setup, fees and shipping, and do not recap those fees.
 
-### Week of 11–17 January (3 posts)
+**Sat Jan 2 — What size ONE-TOUCH for Pokémon cards**
+- Category: `pokemon`. Proposed slug: `what-size-one-touch-for-pokemon-cards`.
+- Target keyword: `what size one touch for pokemon cards`.
+- Size and spec post, not a generic “best holders” roundup: 35 pt vs 55 pt vs 75 pt, inner sleeve, vintage holos vs modern, when a magnetic holder is the wrong size. Link the 3 December sleeves guide and the 20 December storage-box post.
 
-| # | Date | Working title | Proposed slug | Target keyword | Affiliates (tier) | Primary sources needed | Category |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| 9 | Tue Jan 12 | Building a vintage Pokémon collection on a budget | `building-a-vintage-pokemon-collection-on-a-budget` | cheap vintage pokemon cards | EBAY (3%), TCGPLAYER (unknown) | Dated sold comps, not asking prices. Complements the under-$300 series; this is the method post, not a single-card deep dive. | Pokémon (`category: pokemon`) |
-| 10 | Thu Jan 14 | Cataloguing and insuring a Pokémon card collection | `how-to-insure-a-pokemon-card-collection` | how to insure pokemon card collection | BCW (unknown), EBAY (3%) | Primary insurer pages (collectibles riders, appraisals). Drop or shrink if no insurer source can be verified. | Pokémon (`category: pokemon`) |
-| 11 | Sat Jan 16 | OP-01 Romance Dawn: a collector’s guide to the first One Piece set | `one-piece-op01-romance-dawn-collectors-guide` | op01 romance dawn collectors guide | TCGPLAYER (unknown), EBAY (3%), BUYEE (unknown) | Bandai / official One Piece TCG set pages (JP 2022-12-01 and EN release); official rarity list; language print notes. No invented checklist prices. | One Piece (`category: one-piece`) |
+### Week of 4–10 January 2027 (3 posts)
 
-### Week of 18–24 January (3 posts)
+**Mon Jan 4 — How to ship Pokémon cards**
+- Category: `pokemon`. Proposed slug: `how-to-ship-pokemon-cards`.
+- Target keyword: `how to ship pokemon cards`.
+- H2: `how to ship pokemon cards on ebay` (top autocomplete suggestion). Moved off Tue Jan 5 (Trophy cards). Carrier rules, toploader vs team bag, insurance, and what “in a top loader” means to a buyer. No invented postage rates. “How to sell pokemon cards on ebay” stays in the backlog (low affiliate value); do not expand this post into a full selling guide.
 
-| # | Date | Working title | Proposed slug | Target keyword | Affiliates (tier) | Primary sources needed | Category |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| 12 | Tue Jan 19 | Rare cards under $300: 1989 Upper Deck Ken Griffey Jr. #1, PSA 8 | `rare-cards-under-300-1989-upper-deck-ken-griffey-jr-psa-8` | 1989 upper deck ken griffey jr psa 8 | EBAY (3%) | Format in the series section. Refresh the Dec 2 comps the week of publication. Official PSA pop. | Sports cards (`category: sports-cards`) |
-| 13 | Thu Jan 21 | Rookie card basics for sports collectors | `sports-card-rookie-card-basics` | what is a rookie card sports | EBAY (3%), BCW (unknown), ULTRAPRO (unknown) | Industry definitions (PSA CardFacts, set checklists); how RC designation actually appears on 1980s–90s cards; common mix-ups (first solo card vs first card). | Sports cards (`category: sports-cards`) |
-| 14 | Sat Jan 23 | PSA vs SGC for sports cards | `psa-vs-sgc-for-sports-cards` | psa vs sgc sports cards | EBAY (3%), BCW (unknown), ULTRAPRO (unknown) | Official PSA and SGC service, holder and fee pages, dated. Do not restate the Pokémon CGC/TAG comparison; link `psa-vs-cgc-vs-tag-grading-pokemon-cards` only for method. | Sports cards (`category: sports-cards`) |
+**Wed Jan 6 — Old Pokémon cards worth money**
+- Category: `pokemon`. Proposed slug: `old-pokemon-cards-worth-money`.
+- Target keyword: `old pokemon cards worth money`.
+- **Replaces the dropped price-checker post.** A dated, sourced editorial on which older cards actually trade for meaningful money (and which do not), with identification caveats. Distinct from the 11 January “best cheap vintage” list (affordable cards, not the expensive ones). Link the 1st Edition cornerstone and the December promo and fake-card guides rather than restating them. No invented comps; no investment language. Trends for this exact string failed to pull in the 2 December check, but it is a close sibling of autocomplete around cheap / old vintage cards, and it fills the money-page gap left by dropping the checker.
 
-### Week of 25–31 January (3 posts)
+**Sat Jan 9 — Japanese vs English Pokémon cards**
+- Category: `pokemon`. Proposed slug: `japanese-vs-english-pokemon-cards`.
+- Target keyword: `japanese vs english pokemon cards`.
+- Print quality, set timing, language-premium, authenticity tells. Links `how-to-buy-pokemon-cards-from-japan-with-buyee` and the 30 December Yahoo Auction companion. A later One Piece post covers the same question for that game; keep this one on Pokémon.
 
-| # | Date | Working title | Proposed slug | Target keyword | Affiliates (tier) | Primary sources needed | Category |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| 15 | Tue Jan 26 | How to spot fake One Piece cards | `how-to-spot-fake-one-piece-cards` | fake one piece cards | EBAY (3%), TCGPLAYER (unknown) | Official Bandai / One Piece TCG authenticity guidance if published; authorized-retailer lists; comparison method from `how-to-spot-fake-vintage-pokemon-cards` without copying Pokémon-only tells. | One Piece (`category: one-piece`) |
-| 16 | Thu Jan 28 | One Piece alt-art and manga rares: how to tell the prints apart | `one-piece-alt-art-manga-rares-guide` | one piece manga rare vs alt art | TCGPLAYER (unknown), EBAY (3%), BUYEE (unknown) | Official rarity and set pages; pre-errata vs post-errata notes for OP-01 (especially Nami OP01-016). Do not treat manga rares as under-$300 without new comps; several English copies trade over that line. | One Piece (`category: one-piece`) |
-| 17 | Sat Jan 30 | Rare cards under $300: Japanese OP-01 Nami alternate art, PSA 10 | `rare-cards-under-300-japanese-op01-nami-alt-art-psa-10` | nami op01-016 psa 10 japanese | EBAY (3%), BUYEE (unknown), TCGPLAYER (unknown) | Series format. Distinguish Japanese AA from English AA, special AA, promos and customs. Official PSA pop. | One Piece (`category: one-piece`) |
+### Week of 11–17 January 2027 (3 posts)
 
-### Week of 1–7 February (3 posts)
+**Mon Jan 11 — Best cheap vintage Pokémon cards**
+- Category: `pokemon`. Proposed slug: `best-cheap-vintage-pokemon-cards`.
+- Target keyword: `best cheap vintage pokemon cards`.
+- Renamed from the earlier “cheap vintage” / budget-vintage slot. **Editorial list angle:** a dated handful of actually cheap, identifiable vintage cards, with comps and condition notes, not a ranked investment list. Moved off Tue Jan 12 (Gold Star). Complements 6 January rather than repeating it.
 
-| # | Date | Working title | Proposed slug | Target keyword | Affiliates (tier) | Primary sources needed | Category |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| 18 | Tue Feb 2 | How to buy Japanese One Piece cards with Buyee | `how-to-buy-japanese-one-piece-cards-with-buyee` | buy one piece cards from japan buyee | BUYEE (unknown), EBAY (3%) | Buyee fee and shipping pages; Yahoo / Mercari / Suruga-ya notes; link `how-to-buy-pokemon-cards-from-japan-with-buyee` and add OP-specific search terms and set codes. Honest transit times. | One Piece (`category: one-piece`) |
-| 19 | Thu Feb 4 | The 1952 Topps era: what collectors should know before they buy | `1952-topps-baseball-era-guide` | 1952 topps baseball cards guide | EBAY (3%) | Official / catalogue set history (1952 Topps checklist, high-number scarcity, condition issues). Date every sold comp. Do not use unverified “poor condition” title-match comps as if they were a single grade. | Sports cards (`category: sports-cards`) |
-| 20 | Sat Feb 6 | Storing and grading modern sports cards | `storing-and-grading-modern-sports-cards` | how to store modern sports cards | BCW (unknown), ULTRAPRO (unknown), AMAZON (unknown), EBAY (3%) | Grader modern-card rules; penny sleeve / standard vs thick card sizes; magnetic holders and graded-card boxes. | Sports cards / supplies (`category: sports-cards`) |
+**Wed Jan 13 — One Piece card binder**
+- Category: `one-piece`. Proposed slug: `one-piece-card-binder`.
+- Target keyword: `one piece card binder`.
+- **Moved much earlier.** Growth’s Trends check showed a sharp recent rise (last eight weeks 13 / 37 / 88). This is the first One Piece post in the window and the lead One Piece supply piece. Cover official and 9-pocket options, toploader binders, and zipper vs standard. Link the 8 December vintage Pokémon binder guide only for shared supply basics; the product and sizing advice should be One Piece-specific.
 
-### Week of 8–14 February (3 posts)
+**Sat Jan 16 — One Piece Romance Dawn set list**
+- Category: `one-piece`. Proposed slug: `one-piece-romance-dawn-set-list`.
+- Target keyword: `one piece romance dawn set list`. Supporting / H2: `op01 romance dawn card list`.
+- **Merges** the former OP-01 collector’s guide into this set-list post. Identification, parallel types, and how the first set is organised. Prices only with dated comps. Point to the 18 January manga-rare post and the later under-$300 Nami instalment rather than making this a second money page.
 
-| # | Date | Working title | Proposed slug | Target keyword | Affiliates (tier) | Primary sources needed | Category |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| 21 | Tue Feb 9 | Card supplies that actually fit: penny sleeves, toploaders and semi-rigids (sports and TCG) | `best-penny-sleeves-and-toploaders-sports-and-tcg` | best penny sleeves and toploaders | ULTRAPRO (unknown), BCW (unknown), AMAZON (unknown) | Size charts from Ultra PRO and BCW (standard 2.5×3.5 vs thicker modern sports). High-commission supply angle. Link the Pokémon sleeves post rather than repeating it. | Supplies (`category: sports-cards` if the lead is sports sizing; otherwise `pokemon` if the lead stays TCG — pick one primary hub and say so in the post) |
-| 22 | Thu Feb 11 | Rare cards under $300: 1999 Base Set Unlimited Venusaur 15/102, ungraded | `rare-cards-under-300-base-set-unlimited-venusaur` | base set venusaur unlimited value | EBAY (3%), TCGPLAYER (unknown) | Series format. Unlimited only, not Shadowless or 1st Edition. Official PSA pop at writing (a December 2026 PriceCharting pop table for this issue looked unreliable). | Pokémon (`category: pokemon`) |
-| 23 | Sat Feb 13 | How to buy sports cards on eBay without getting burned | `how-to-buy-sports-cards-on-ebay` | how to buy sports cards on ebay | EBAY (3%), BCW (unknown) | eBay authenticity and grading-program pages; sold vs asking prices; common auction pitfalls. | Sports cards (`category: sports-cards`) |
+### Week of 18–24 January 2027 (3 posts)
 
-### Week of 15–21 February (3 posts)
+**Mon Jan 18 — One Piece manga rare** (Martin Luther King Jr. Day; evergreen, still publish)
+- Category: `one-piece`. Proposed slug: `one-piece-manga-rare`.
+- Target keyword: `one piece manga rare`.
+- Growth’s best One Piece money page. **Fold “manga rare vs alt art” into this post** (the comparison string itself had essentially no Trends interest; `one piece manga rare` did). How to identify a manga rare, how it differs from alternate art and special/SP printings, and a dated look at the market. Nami OP01-016 appears here as the manga rare; the later under-$300 instalment is the alternate art of the same number and must stay distinct.
 
-| # | Date | Working title | Proposed slug | Target keyword | Affiliates (tier) | Primary sources needed | Category |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| 24 | Tue Feb 16 | English vs Japanese One Piece cards | `english-vs-japanese-one-piece-cards` | japanese vs english one piece cards | BUYEE (unknown), TCGPLAYER (unknown), EBAY (3%) | Official language releases, block legality if Bandai publishes it, and print-quality notes. Complements the Buyee post. | One Piece (`category: one-piece`) |
-| 25 | Thu Feb 18 | Rare cards under $300: 1980 Topps Rickey Henderson #482, PSA 7 | `rare-cards-under-300-1980-topps-rickey-henderson-psa-7` | 1980 topps rickey henderson psa 7 | EBAY (3%) | Series format. Refresh comps. Official PSA pop. | Sports cards (`category: sports-cards`) |
-| 26 | Sat Feb 20 | Modern vs vintage sports cards: what actually differs | `modern-vs-vintage-sports-cards` | modern vs vintage sports cards | EBAY (3%), BCW (unknown), ULTRAPRO (unknown) | Print-run and relic/auto era context from manufacturer and grader pages; storage differences already covered on 6 February should be linked, not repeated. | Sports cards (`category: sports-cards`) |
+**Wed Jan 20 — How to spot fake One Piece cards**
+- Category: `one-piece`. Proposed slug: `how-to-spot-fake-one-piece-cards`.
+- Target keyword: `how to spot fake one piece cards`.
+- **Merges** the former “fake one piece cards” slot into this how-to. Texture, font, holo, and packaging tells, with sourced examples. Link `how-to-spot-fake-vintage-pokemon-cards` for shared habits, but do not reuse Pokémon tells as if they applied unchanged.
 
-### Week of 22–28 February (3 posts)
+**Sat Jan 23 — Rare cards under $300: 1989 Upper Deck Ken Griffey Jr. #1, PSA 8**
+- Category: `sports-cards`. Proposed slug: `1989-upper-deck-ken-griffey-jr-rookie-card-psa-8`.
+- Target keyword: `1989 upper deck ken griffey jr rookie card`. **PSA 8 stays in the title.**
+- Opens the series (see the series section for comps). Series label is not the keyword.
 
-| # | Date | Working title | Proposed slug | Target keyword | Affiliates (tier) | Primary sources needed | Category |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| 27 | Tue Feb 23 | Displaying graded sports cards: slabs, stands and UV | `best-display-for-graded-sports-cards` | best display for graded sports cards | ULTRAPRO (unknown), BCW (unknown), AMAZON (unknown) | Product spec pages; UV and light claims only if the manufacturer states them. Link `best-display-cases-for-graded-pokemon-cards`. | Sports cards / supplies (`category: sports-cards`) |
-| 28 | Thu Feb 25 | Rare cards under $300: English OP-01 Shanks alternate art OP01-120, ungraded | `rare-cards-under-300-op01-shanks-alt-art` | shanks op01-120 alternate art | TCGPLAYER (unknown), EBAY (3%) | Series format. This is the SEC alternate art, not the regular SEC and not the manga rare (verify the title on every comp). | One Piece (`category: one-piece`) |
-| 29 | Sat Feb 27 | Sleeves, binders and deck boxes for One Piece cards | `best-sleeves-and-binders-for-one-piece-cards` | best sleeves for one piece cards | ULTRAPRO (unknown), BCW (unknown), TCGPLAYER (unknown) | Confirm standard Japanese/English card size against Ultra PRO and BCW charts; Bandai official sleeve size if published. | One Piece / supplies (`category: one-piece`) |
+### Week of 25–31 January 2027 (3 posts)
 
-Weekly counts in this proposal: 14–20 Dec (1 new post beside already-scheduled work); 21–27 Dec (2); 28 Dec–3 Jan (2); then 3 posts in each week from 4 January through 28 February.
+**Mon Jan 25 — What is a rookie card**
+- Category: `sports-cards`. Proposed slug: `what-is-a-rookie-card`.
+- Target keyword: `what is a rookie card`.
+- Drop `sports card rookie card`. H2: `how to tell if a baseball card is a rookie card`. Definition, the usual “first licensed card” rule of thumb, and the cases that break it (multi-year true rookies, update issues, XRC). Points at the Griffey instalment as a worked example.
 
-Five “Rare cards under $300” slots are on the calendar (19 Jan, 30 Jan, 11 Feb, 18 Feb, 25 Feb). Further instalments can use the remaining verified candidates in March.
+**Wed Jan 27 — PSA vs SGC for sports cards**
+- Category: `sports-cards`. Proposed slug: `psa-vs-sgc-for-sports-cards`.
+- Target keyword: `psa vs sgc`.
+- **Must be distinct from 10 December** (`psa-vs-cgc-vs-tag-grading-pokemon-cards`). This is a sports-card comparison: SGC’s vintage-sports holders and reputation, label types, fees and turnaround for baseball and football, and population-report differences. Link the December post for the Pokémon / TCG choice and do not restack CGC vs TAG here.
+
+**Sat Jan 30 — How to store sports cards**
+- Category: `sports-cards`. Proposed slug: `how-to-store-sports-cards`.
+- Target keyword: `how to store sports cards`.
+- Retargeted from the earlier “how to store modern sports cards.” Covers modern and vintage: penny sleeve and top loader, team bags, humidity, and binder vs box. Link `how-to-store-vintage-pokemon-cards` only for shared material-safety points.
+
+### Week of 1–7 February 2027 (3 posts)
+
+**Mon Feb 1 — Pokémon promo cards worth money**
+- Category: `pokemon`. Proposed slug: `pokemon-promo-cards-worth-money`.
+- Target keyword: `pokemon promo cards worth money`.
+- Growth addition, slotted here. Angle: English and later promo lines, with a **McDonald’s promos** section (`are mcdonalds pokemon promo cards worth anything` was weak as a standalone in Trends). **Do not repeat** the 15 December vintage Japanese promo hub (`vintage-japanese-pokemon-promo-price-guide`); link it for those cards. Dated comps only; no investment language.
+
+**Wed Feb 3 — Buy One Piece cards from Japan**
+- Category: `one-piece`. Proposed slug: `buy-one-piece-cards-from-japan`.
+- Target keyword: `buy one piece cards from japan`.
+- Retargeted from a Buyee-branded One Piece post. The keyword is the job the reader is trying to do, not the proxy brand. Link the December Pokémon Buyee guide for the shared checkout path; the examples, searches and pitfalls should be One Piece-specific (Romance Dawn, manga rares, Japanese vs English).
+
+**Sat Feb 6 — Japanese vs English One Piece cards**
+- Category: `one-piece`. Proposed slug: `japanese-vs-english-one-piece-cards`.
+- Target keyword: `japanese vs english one piece cards`.
+- Same structure as the 9 January Pokémon post, different objects: official print differences, set timing, and where the premium usually sits. Link 3 February and 18 January rather than repeating them.
+
+### Week of 8–14 February 2027 (3 posts)
+
+**Mon Feb 8 — Most valuable One Piece cards**
+- Category: `one-piece`. Proposed slug: `most-valuable-one-piece-cards`.
+- Target keyword: `most valuable one piece cards`.
+- Growth addition, and a strong money page in the 2 December check (recent Trends interest in the 20–28 range). A dated editorial list, not a ranking to buy. Link `one-piece-manga-rare` and do not turn this into a second manga-rare explainer. No invented comps.
+
+**Wed Feb 10 — 1952 Topps baseball cards price guide**
+- Category: `sports-cards`. Proposed slug: `1952-topps-baseball-cards-price-guide`.
+- Target keyword: `1952 topps baseball cards price guide`. Include a **checklist** section (low vs high numbers, the famous short prints). History, condition, and a handful of dated comps for accessible cards. The Mantle is the next post, not a full recap here.
+
+**Sat Feb 13 — 1952 Topps Mickey Mantle**
+- Category: `sports-cards`. Proposed slug: `1952-topps-mickey-mantle`.
+- Target keyword: `1952 topps mickey mantle`.
+- Growth addition, and the strongest sports query in the 2 December check (interest in almost every week of the past year). This is **not** an under-$300 series instalment; say so. History, identification, condition and authentication, and dated comps at whatever grades can actually be verified that week. No invented prices, no investment language.
+
+### Week of 15–21 February 2027 (3 posts)
+
+**Mon Feb 15 — Modern vs vintage Pokémon cards** (Presidents’ Day; evergreen, still publish)
+- Category: `pokemon`. Proposed slug: `modern-vs-vintage-pokemon-cards`.
+- Target keyword: `modern vs vintage pokemon cards`.
+- Retargeted from “modern vs vintage sports cards” and re-slotted as a Pokémon post, after the Japanese vs English and cheap-vintage pieces. Print tells, set structure, and how the markets differ. Not a sports post, and not a second cheap-vintage list.
+
+**Wed Feb 17 — Rare cards under $300: 1980 Topps Rickey Henderson #482, PSA 7**
+- Category: `sports-cards`. Proposed slug: `1980-topps-rickey-henderson-rookie-card-psa-7`.
+- Target keyword: `1980 topps rickey henderson rookie card value`. **PSA 7 in the title only.**
+
+**Sat Feb 20 — Best way to display graded sports cards**
+- Category: `sports-cards`. Proposed slug: `best-way-to-display-graded-sports-cards`.
+- Target keyword: `best way to display graded sports cards`.
+- **Do not collide with 12 December** (`best-display-cases-for-graded-pokemon-cards`). This is about sports slabs: wall vs shelf, UV and sun-fade on glossy moderns, and room for SGC / BGS holders. Link the December cases post; do not repeat that product roundup.
+
+### Week of 22–28 February 2027 (3 posts)
+
+**Mon Feb 22 — Best penny sleeves and top loaders**
+- Category: `other` (cross-hobby) or `pokemon` if the examples stay Pokémon-led; prefer `other` if both sports and TCG are covered evenly. Proposed slug: `best-penny-sleeves-and-top-loaders`.
+- Target keyword: `best penny sleeves and top loaders`.
+- **Do not collide with 3 December** (`best-card-sleeves-and-top-loaders-for-pokemon-cards`). This is the cross-hobby size chart: penny sleeve plus top loader as the default, sports-card thickness vs TCG, and when a penny sleeve is the wrong inner. Link the December Pokémon sleeves guide.
+
+**Wed Feb 24 — Rare cards under $300: 1999 Base Set Unlimited Venusaur 15/102, raw**
+- Category: `pokemon`. Proposed slug: `base-set-unlimited-venusaur-price`.
+- Target keyword: `base set unlimited venusaur price`.
+- Editorial angle as in the series section. Unlimited only; say how to tell it from Shadowless and 1st Edition.
+
+**Sat Feb 27 — Rare cards under $300: Japanese Romance Dawn Nami alternate art OP01-016, PSA 10**
+- Category: `one-piece`. Proposed slug: `nami-op01-016-alternate-art-psa-10`.
+- Target keyword: `nami op01 016 alternate art`. **PSA 10 in the title only.** The title must say this is the **alternate art, not the manga rare**, of the same number. Link `one-piece-manga-rare`.
+
+## Additions slotted, and the backlog
+
+Growth also suggested additions. The ones dated above are:
+
+- `old pokemon cards worth money` (6 January; replaces the price-checker post)
+- `pokemon promo cards worth money`, with McDonald’s as a section (1 February)
+- `most valuable one piece cards` (8 February)
+- `1952 topps mickey mantle` (13 February)
+
+**Backlog (not dated in this window):**
+
+- `how to insure pokemon cards` — retargeted from the earlier insurance post; **low priority**.
+- `how to tell if pokemon card is first edition` — strong recent Trends spike, but it overlaps the 22 December cornerstone (`complete-guide-to-1st-edition-pokemon-cards`) and the 23 December Shadowless slot. Do not publish a third identification piece until there is a short, practical checklist angle that only points at the cornerstone.
+- `one piece card grading` (and the related `psa or cgc for one piece cards`) — Trends was empty for the PSA-or-CGC phrasing. Worth a later One Piece grading post once there is a distinct sports-vs-TCG-style angle.
+- `how to sell pokemon cards on ebay` — some Trends interest, but **low affiliate value**. A shipping H2 already covers the top “on ebay” autocomplete; leave a full selling guide for later.
+- `best sleeves for one piece cards` — still needed, with an angle **distinct from the 3 December Pokémon sleeves guide**: official / character One Piece sleeves, inner vs outer for the OPTCG, Japanese vs English fit, and `best toploaders for one piece cards` as a supporting query. Link the December guide and the 13 January binder post. Slot in early March so January can lead with the rising binder query.
+- `how to buy sports cards on ebay` — useful eBay-affiliate piece; hold for March rather than crowding February.
+- `shanks op01 120 alternate art` — verified under-$300 candidate, but Growth flagged a **hard SERP**. Hold for a later series instalment with a tighter angle. Not the regular SEC and not the manga rare.
+- `base set unlimited blastoise value` — verified under-$300 candidate, same editorial angle as Venusaur; later instalment.
+- `1981 topps joe montana` (H2: `1981 topps joe montana rookie card value`) and `1984 topps dan marino rookie card value` — verified under-$300 candidates, later instalments. Grades stay in the titles (PSA 7 and PSA 4).
+- McDonald’s promo as a standalone (`are mcdonalds pokemon promo cards worth anything`) — weak on its own; already a section of the 1 February promo post.
 
 ## Rare cards under $300 with real historic value
 
@@ -188,6 +337,8 @@ Picks must be **established cards with lasting collector demand**, not short-cyc
 
 **Frontmatter:** `category` follows the card (`pokemon`, `one-piece`, or `sports-cards`). Suggested tags include the game plus `Price guide`.
 
+**Keywords:** “Rare cards under $300” is a **series label, not a target keyword.** Do not target it. Each instalment targets the card name with **no hyphens and no grades** in the keyword; the grade belongs in the title only.
+
 **Refresh:** comps and pop in this document were read on 2 December 2026. Re-verify the week the instalment is written. If the card no longer trades under $300 in the stated grade, change the grade, swap in another verified candidate, or hold the post.
 
 ### Candidates verified on 2 December 2026
@@ -196,42 +347,58 @@ Eight picks, across Pokémon, One Piece and sports. Each has at least three date
 
 **1. 1989 Upper Deck Ken Griffey Jr. #1 (Star Rookie), PSA 8** — sports. The set-defining late-1980s rookie, card number 1 in Upper Deck’s first baseball set. Stated grade: PSA 8 (PSA 9 medians in 2026 at Fanatics Collect were above $300 and are out of scope).
 
+- **Target keyword (no grade, no hyphens):** `1989 upper deck ken griffey jr rookie card`. Keep **PSA 8** in the title, not in the keyword. Series label “Rare cards under $300” is not a target keyword.
+
 - eBay sold, via [My Card Post’s PSA 8 sold table](https://mycardpost.com/marketplace/baseball/1989-upper-deck-ken-griffey-jr-1-star-rookie-psa-8/1504076) (read 2026-12-02; the table lists eBay as the venue): **$164.99** on 1 Dec 2026 (Best Offer); **$163.50** on 1 Dec 2026 (Auction); **$160.00** on 30 Nov 2026 (Best Offer). The same table’s 90-day eBay-heavy average was $154.15 over 12 sales.
 - Additional auction-house context (not a substitute for the eBay comps): [What The Slab’s Fanatics Collect series](https://whattheslab.com/1989-upper-deck-ken-griffey-jr-1-price-history/) (updated 28 Nov 2026) counts 98 PSA 8 sales in 2026 with a median of $151, buyer’s premium included.
 - PSA pop, via GemRate on that My Card Post page, updated **29 Nov 2026**: PSA 8 population **49,154**; total PSA **140,656**; 35,076 PSA 9 and 4,380 PSA 10. Re-check the official PSA report when writing. This is a high-pop grade; scarcity is not the story, the card’s history is.
 
 **2. 1980 Topps Rickey Henderson #482, PSA 7** — sports. Henderson’s widely collected rookie, from the year he began the stolen-base career that defines the card. Stated grade: PSA 7 (the same source’s PSA 8 90-day average was $377.71, over $300).
 
+- **Target keyword:** `1980 topps rickey henderson rookie card value`. Keep **PSA 7** in the title only.
+
 - eBay sold, via [My Card Post’s PSA 7 sold table](https://mycardpost.com/marketplace/baseball/1980-topps-rickey-henderson/994027) (read 2026-12-02): **$189.00** on 28 Nov 2026 (Best Offer); **$185.00** on 27 Nov 2026 (Auction); **$163.50** on 27 Nov 2026 (Auction). Fifteen-sale average $170.26.
 - PSA pop, GemRate on that page, updated **3 Sep 2026** (older than the Griffey pull; refresh): PSA 7 **12,465**; total PSA **50,161**; PSA 8 **14,135**. Official PSA report at writing.
 
 **3. 1981 Topps Joe Montana #216, PSA 7** — sports. Montana’s Topps rookie. Stated grade: PSA 7 (PSA 8 last sale on the same site was $590 on 30 Nov 2026, over $300).
+
+- **Target keyword:** `1981 topps joe montana`. Use **`1981 topps joe montana rookie card value` as an H2**. Keep **PSA 7** in the title only. Candidate for a later instalment (not dated in this window).
 
 - eBay sold, via [My Card Post’s PSA 7 sold table](https://mycardpost.com/marketplace/football/1981-topps-joe-montana-216-rookie-psa-7/1514232) (read 2026-12-02): **$280.00** on 30 Nov 2026 (Best Offer); **$255.00** on 29 Nov 2026 (BIN); **$265.50** on 27 Nov 2026 (Best Offer). All 15 listed recent sales were under $300 (range $216.50–$285). Ninety-day average $257.97.
 - PSA pop, GemRate, updated **28 Nov 2026**: PSA 7 **9,369**; total PSA **38,740**; PSA 8 **10,440**. Official PSA report at writing.
 
 **4. 1984 Topps Dan Marino, PSA 4** — sports. Marino’s Topps rookie (typically listed as #123; confirm the number on the slab). Stated grade: PSA 4, which is a modest grade; it is included because the comps are clean and under $300. A higher grade should replace it if, the week of writing, PSA 7 or 8 can be documented under $300 with three eBay sold results. The PSA 4 page teases a PSA 8 figure, but that grade’s individual eBay comps were not independently read here.
 
+- **Target keyword:** `1984 topps dan marino rookie card value`. Keep **PSA 4** in the title only. Candidate for a later instalment (not dated in this window).
+
 - eBay sold, via [My Card Post’s PSA 4 sold table](https://mycardpost.com/marketplace/football/1984-topps-dan-marino-psa-4/1428495) (read 2026-12-02): **$45.00** on 25 Nov 2026 (Best Offer); **$49.99** on 22 Nov 2026 (Best Offer); **$45.00** on 21 Nov 2026 (Best Offer). Eight-sale average $43.50.
 - PSA pop, GemRate, updated **28 Nov 2026**: PSA 4 **556**; total PSA **36,925**; much of the population sits in higher grades (PSA 8 **16,032**). Official PSA report at writing.
 
 **5. 1999 Base Set Unlimited Venusaur 15/102, ungraded (raw)** — Pokémon. One of the three original English Base Set starter holos, the first widely distributed English Venusaur. Stated condition: ungraded / raw, Unlimited print only (not Shadowless, not 1st Edition). PriceCharting’s grade-8 market figure was $255 on 2 Dec 2026, but individual PSA 8 eBay rows were not pulled in enough number here, so the verified condition is raw.
+
+- **Target keyword:** `base set unlimited venusaur price`. Needs an **editorial angle**, not a raw price dump: how to tell Unlimited from Shadowless and 1st Edition, why Unlimited trades lower, dated raw comps, and what a buyer should check on the card and in the sold record.
 
 - eBay sold, via [PriceCharting’s Venusaur #15 sold table](https://www.pricecharting.com/game/pokemon-base-set/venusaur-15) (read 2026-12-02): **$69.88** on 2 Dec 2026, “Vintage 1999 Pokemon VENUSAUR HOLO 15/102 Base Set”; **$49.00** on 1 Dec 2026, “Venusaur 15/102 Base Set Unlimited Holo Rare … LP/MP”; **$73.00** on 30 Nov 2026, “1999 Pokemon VENUSAUR #15/102 Base Set Unlimited Holo Rare Grass English (C).” Ignore any row whose title is a later set (one “Mega Venusaur ex” row was misfiled on the same table).
 - PSA pop: **not cited.** PriceCharting’s pop page for this issue showed a PSA total of 4, which is not a credible census for Unlimited Venusaur. Use the official PSA report at writing, or omit pop if it cannot be read.
 
 **6. 1999 Base Set Unlimited Blastoise 2/102, ungraded (raw)** — Pokémon. The matching Water starter holo from the same English set. Stated condition: ungraded / raw, Unlimited only. PriceCharting’s grade-8 market figure was $329.23 on 2 Dec 2026 (over $300), so graded NM-MT is out of scope unless new comps say otherwise.
 
+- **Target keyword:** `base set unlimited blastoise value`. Same editorial angle as Venusaur. Verified candidate for a later instalment (not dated in this window).
+
 - eBay sold, via [PriceCharting’s Blastoise #2 sold table](https://www.pricecharting.com/game/pokemon-base-set/blastoise-2) (read 2026-12-02): **$81.00** on 2 Dec 2026, “Blastoise Base Set Holo 2/102 Pokemon 1999”; **$107.50** on 1 Dec 2026, “Blastoise 2/102 Base Set Unlimited Holo Rare … LP”; **$127.00** on 1 Dec 2026, “Blastoise - 2/102 - 1999 Base Set Unlimited WOTC Holo Near mint.” Ignore later-set rows (for example an XY Full Art) if they appear in the same table.
 - PSA pop: pull from the official PSA report at writing.
 
 **7. Japanese OP-01 Romance Dawn Nami alternate art OP01-016, PSA 10** — One Piece. The Japanese first-set alternate-art Nami (Bandai, set released 1 Dec 2022 per PriceCharting’s item record). Stated grade: PSA 10, Japanese AA only — not English AA, not the Special / SP printing, not magazine minis, not customs.
+
+- **Target keyword (no hyphens, no grade):** `nami op01 016 alternate art`. Keep **PSA 10** in the title only. The title must distinguish this **alternate art** from the **manga rare** that shares the same number (OP01-016). Example title shape: “Rare cards under $300: Japanese Romance Dawn Nami alternate art OP01-016 (not the manga rare), PSA 10.” Link the January `one-piece-manga-rare` post rather than restating the manga-rare comparison.
 
 - eBay sold, via [PriceCharting’s Japanese Nami AA sold table](https://www.pricecharting.com/game/one-piece-japanese-romance-dawn/nami-alternate-art-op01-016) (read 2026-12-02), PSA 10 tab: **$100.00** on 30 Nov 2026, “2022 ONE PIECE JAPANESE OP01-ROMANCE DAWN ALTERNATE ART #016 NAMI PSA 10”; **$149.99** on 29 Nov 2026, “Alternate Art Nami … OP01 Romance Dawn Japanese #016 PSA 10”; **$98.00** on 29 Nov 2026, same Japanese OP-01 AA PSA 10 title. Other late-November PSA 10 sales on the same table also sat under $300 ($132.50, $190.00, $223.47). Skip rows that are Saikyo Jump minis or two-card lots.
 - Raw copies on the same page also sold under $300 in October 2026 (for example $115.90 on 28 Oct, $94.82 and $98.72 on 11 Oct). Useful context; the instalment grade is still PSA 10.
 - PSA pop: not successfully read from an official report on 2 Dec 2026. Capture it when writing. PriceCharting has a pop module on the page but no trustworthy count was copied off it.
 
 **8. English OP-01 Romance Dawn Shanks alternate art OP01-120, ungraded** — One Piece. The first-set English secret-rare alternate art of Shanks, not the regular SEC and not the manga rare. Stated condition: ungraded, English AA.
+
+- **Target keyword (no hyphens):** `shanks op01 120 alternate art`. Growth flagged a **hard SERP** for this query. Not dated in this window; hold for a later instalment once there is a tighter angle that can compete. Do not confuse it with the regular SEC or the manga rare.
 
 - eBay sold, via [PriceCharting’s Shanks AA sold table](https://www.pricecharting.com/game/one-piece-romance-dawn/shanks-alternate-art-op01-120) (read 2026-12-02): **$69.99** on 22 Nov 2026, “Shanks OP01-120 SEC (Alt Art) Romance Dawn - One Piece Card Game English”; **$75.00** on 30 Oct 2026, “One Piece Shanks SEC OP01-120 Alt Art Parallel English Romance Dawn”; **$82.00** on 23 Oct 2026, “Shanks Parallel OP01-120 SEC Romance Dawn … NM/LP”; and **$69.95** on 13 Oct 2026, “… Alt Art Parallel English Romance Dawn NM Foil.”
 - PriceCharting’s PSA 10 market figure on the same day was $174.00, also under $300, but the verified instalment condition is raw unless PSA 10 eBay rows are pulled at writing.
@@ -248,38 +415,31 @@ Eight picks, across Pokémon, One Piece and sports. Each has at least three date
 - **1984 Topps John Elway PSA 8**: a search snippet pointed to under-$300 activity, but the individual eBay sold rows were not successfully read, so it is not a candidate yet.
 - **Team Rocket Unlimited Dark Charizard 4/82**, raw: several November 2026 eBay sales were under $300 and several (including a $600 listing) were over. Too mixed for a stated-condition claim.
 
-## Keywords for Growth to verify
+## Target keywords (after the 2 December 2026 check)
 
-The keywords below are proposals based on how collectors phrase the topics. They are **not volume-validated.** Growth should check them against Google autocomplete and Search Console, as it did for its earlier SEO guides, before each post is written.
+These are the working target keywords for the dated posts in this window. Demand is qualitative (Autocomplete, Trends, Bing SERP). Re-check Autocomplete and Search Console the week a post is written.
 
-**Already used or proposed in the prior calendar (re-check if still writing them):**
-how to prepare pokemon cards for grading; best pokemon card storage box; is it worth grading pokemon cards; yahoo auctions japan pokemon cards; best one touch holders for pokemon cards; how to ship pokemon cards; pokemon card price checker; japanese vs english pokemon cards; cheap vintage pokemon cards; how to insure pokemon card collection.
+**Pokémon:** how to prepare pokemon cards for grading (H2: how to prepare pokemon cards for psa grading); best pokemon card storage box; is it worth grading pokemon cards; yahoo auction japan pokemon; what size one touch for pokemon cards; how to ship pokemon cards (H2: how to ship pokemon cards on ebay); old pokemon cards worth money; japanese vs english pokemon cards; best cheap vintage pokemon cards; pokemon promo cards worth money; modern vs vintage pokemon cards; base set unlimited venusaur price.
 
-**New — One Piece:**
-op01 romance dawn collectors guide; one piece romance dawn set list; fake one piece cards; how to spot fake one piece cards; one piece manga rare vs alt art; one piece manga rare; nami op01-016 psa 10 japanese; nami op01-016 alternate art; buy one piece cards from japan buyee; japanese vs english one piece cards; shanks op01-120 alternate art; best sleeves for one piece cards; one piece card binder.
+**One Piece:** one piece card binder; one piece romance dawn set list (H2: op01 romance dawn card list); one piece manga rare; how to spot fake one piece cards; buy one piece cards from japan; japanese vs english one piece cards; most valuable one piece cards; nami op01 016 alternate art.
 
-**New — sports:**
-1989 upper deck ken griffey jr psa 8; what is a rookie card sports; sports card rookie card; psa vs sgc sports cards; 1952 topps baseball cards guide; 1952 topps high numbers; how to store modern sports cards; how to buy sports cards on ebay; 1980 topps rickey henderson psa 7; modern vs vintage sports cards; best display for graded sports cards; 1981 topps joe montana psa 7; 1984 topps dan marino psa 4.
+**Sports:** 1989 upper deck ken griffey jr rookie card; what is a rookie card (H2: how to tell if a baseball card is a rookie card); psa vs sgc; how to store sports cards; 1952 topps baseball cards price guide; 1952 topps mickey mantle; 1980 topps rickey henderson rookie card value; best way to display graded sports cards.
 
-**New — supplies and series:**
-best penny sleeves and toploaders; rare cards under $300; base set venusaur unlimited value; base set blastoise unlimited value.
+**Supplies:** best penny sleeves and top loaders.
 
-**Already scheduled gift-guide keywords (for reference, not new work):**
-pokemon gifts for kids; last minute pokemon gifts.
+**Already scheduled, for reference:** carddass pokemon 1996 (18 December guide; rising, low difficulty in Growth’s December targets); 1st edition pokemon cards (22 December cornerstone); no rarity japanese base set (29 December).
 
 ## Rules for every post
 
-- Every price, fee, size, turnaround and material claim needs a cited primary source (manufacturer, grader, carrier or retailer page) with the access date.
-- No unresolved source-gap markers in published or PR content: cite it, attribute it with a date, or cut it.
-- Affiliate links use `{{AFFILIATE:KEY}}`, `{{AFFILIATE:KEY:https://...}}` and `{{EBAY:query}}` only.
-- Internal `/blog/<slug>` links go only to slugs that exist as files, and should point backward in time so a live post does not depend on a still-hidden one unless the unpublished-link behaviour in PR #19 is intended.
-- If a topic overlaps a Growth or cornerstone piece, link it and add something new.
-- Public byline is “Satoshi” only. No personal names, addresses, phones or emails in posts or metadata.
-- Images only with clear rights under the media-rights policy. If rights are not clear, add no image.
-- No “investment” language in the under-$300 series or anywhere else we discuss prices.
+- Author is “Satoshi”. No personal biography. Dates and times are America/New_York.
+- No invented prices, fees, sold comps or population counts. If a source cannot be opened that week, cut the figure.
+- No investment language: no “appreciate,” “upside,” “hold,” or “portfolio.”
+- Images only with clear rights, following the site’s image-licensing rules.
+- Valid affiliate placeholders only (`{{AFFILIATE:KEY}}`, `{{AFFILIATE:KEY:https://...}}`, `{{EBAY:query}}`). Keys: `EBAY`, `BCW`, `ULTRAPRO`, `TCGPLAYER`, `BUYEE`, `AMAZON`.
+- Do not link `/blog/<slug>` unless that slug already exists as a file. Planned slugs in this document stay plain text.
+- Re-verify affiliate rates and series comps the week of writing.
 
-## Merge order and follow-ups
+## Follow-ups
 
-- This calendar PR is content-only (`docs/BLOG-CALENDAR.md`).
-- PR #14 (the gift guides) is already merged. Adding `giftAges`, `giftBudgets` and `category` to those two posts is a separate follow-up. Current `origin/main` (after #19) still ignores unknown frontmatter keys in `scripts/check-blog.mjs`, but PR #17 validates `giftAges` / `giftBudgets` and PR #18 validates `category`. **Recommended merge order:** #17 and #18 first (so `/gifts` and the hubs exist), then the gift-guide frontmatter follow-up, so a typo cannot be committed against a checker that does not yet exist, and so the Dec 4 gift guide is never put at risk by a checker that might later reject keys. If the follow-up is merged onto main before #17/#18, the extra keys should still be ignored by today’s checker — but that should be re-tested at merge time, not assumed.
-- `content/blog/SERIES-PLAN.md` was not present. Leave Mon/Wed/Fri free until Growth publishes that plan.
+This file revises the calendar that shipped in PR #23, after Growth’s keyword check and after PR #16 (the 1st Edition series plan and its December posts) landed on main. Do not merge this planning PR unless asked. Writing the posts themselves is separate work, one post at a time, against current main.
+
