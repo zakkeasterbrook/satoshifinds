@@ -77,7 +77,7 @@ Ultra PRO's pages say only that the holders use "UV-blocking additives." They do
 
 Ultra PRO sells direct, and several of the listings above were sold out on December 2, 2026, so you may need a retailer. To compare current listings, including multi-packs and used lots, [browse 35pt ONE-TOUCH holders on eBay]({{EBAY:Ultra Pro One Touch 35pt magnetic holder}}) or [ONE-TOUCH X sleeved holders on eBay]({{EBAY:Ultra Pro One Touch X sleeved}}). Check the pt rating and whether the listing is the regular or the X version before you buy.
 
-*Some links on this page are affiliate links. If you buy through them, Satoshi Finds may earn a commission at no extra cost to you. Prices are as listed on the date shown and change often.*
+*Prices are as listed on the date shown and change often.*
 
 ## Sources
 

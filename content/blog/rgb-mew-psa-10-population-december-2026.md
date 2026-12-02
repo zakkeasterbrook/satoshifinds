@@ -1,0 +1,79 @@
+---
+title: "30th Celebration RGB Mew: PSA 10 population reaches 970 as raw prices slide (December 2026)"
+description: "Three months after launch, the three RGB Mews have 970 combined PSA 10s in one tracker's count. A dated look at populations, raw and graded prices, and what the numbers do and don't show."
+date: "2026-12-02"
+author: "Satoshi"
+category: "pokemon"
+tags: ["Pokémon", "Market news", "30th Celebration", "Grading"]
+keywords: ["rgb mew psa 10 population", "30th celebration rgb mew price", "r/rgb mew price", "30th celebration mew psa 10", "is rgb mew worth grading"]
+---
+**Short version.** Collectr reported on November 30 that the three 30th Celebration "RGB" Mews have a combined **970 PSA 10s**: 389 for the red (R/RGB), 302 for the blue (B/RGB) and 279 for the green (G/RGB), with latest PSA 10 sales of $6,950, $7,100 and $6,300. Meanwhile raw prices have fallen: the red Mew's TCGplayer-based price was **$3,681 on December 2, down 18.2% in 30 days** and about 39% below the $6,000 a market tracker read on October 13. All figures here come from trackers that aggregate sales (we could not open PSA's population report from this site), they disagree a little with each other, and they move daily. This is a dated snapshot, not a forecast.
+
+## What the three cards are
+
+The RGB Mews are the Mew cards numbered R, G and B in the 30th Celebration set. CardGameInsight, a card-data site, reported on October 13 that all three were unpriced on September 25 and that **TCGplayer's study of more than 3,000 packs opened none**, which is why their first prices came from a handful of listings. See the site's [October 13 note](https://www.cardgameinsight.com/news/30th-celebration-a-month-on-rgb-mew-and-the-first-psa-population) for the full set read.
+
+## Population: from a handful to 970 PSA 10s
+
+| Source and date | Red R/RGB | Blue B/RGB | Green G/RGB |
+| --- | --- | --- | --- |
+| BetterPop build via CardGameInsight, Oct 8 (22 days after release) | 9 graded (1 PSA 10, 8 PSA 9) | not listed | not listed |
+| Collectr on X, Nov 30: PSA 10 population | 389 | 302 | 279 |
+| Collectr: latest PSA 10 sale | $6,950 | $7,100 | $6,300 |
+
+Collectr's 389 + 302 + 279 adds to the 970 it quotes. Two things to keep in mind. First, the October and November figures come from different providers (BetterPop's build uses PSA data via GemRate; Collectr does not say where its counts come from), so the jump from one PSA 10 of the red Mew to 389 shows direction, not an exact growth rate. Second, **a population is graded copies only.** It reflects how many have been submitted and returned, which depends on PSA's turnaround as much as on how many cards exist. CardGameInsight said the same about the October figures.
+
+Collectr's post asked whether pull rates could be as low as first estimated. A graded population cannot answer that, and we are not drawing that conclusion.
+
+## Prices on December 2
+
+Two price trackers that cite sold or market data show these figures on December 2:
+
+| Card | Raw | PSA 9 | PSA 10 | Change |
+| --- | --- | --- | --- | --- |
+| R/RGB (PokePrices, aggregated sales) | $3,681.27 | $4,399.00 | $7,378.48 | raw −8.0% in 7 days, −18.2% in 30 days |
+| B/RGB (PokeInsider, TCGplayer market price) | $3,636.09 | $3,150.00 | $6,674.27 | raw −15.0% in 7 days, −14.3% in 30 days; 9 sales in 30 days |
+| G/RGB (PokeInsider) | $2,949.09 | not on page | not on page | PokeInsider ranks the blue Mew #2 of 27 tracked 30th Celebration cards, ahead of the green |
+
+*Sources: [PokePrices R/RGB page](https://www.pokeprices.io/set/30th%20Celebration/card/mew-rrgb) and [PokeInsider B/RGB page](https://pokeinsider.com/card-data/mew-b-rgb-30th-celebration-b/), both read December 2, 2026.*
+
+### Against October
+
+CardGameInsight's October 13 read of TCGplayer market prices was $6,000.27 (red, 9 listings), $3,738.75 (green, 16 listings) and $3,746.75 (blue, 8 listings). Using today's trackers:
+
+- Red: $6,000.27 to $3,681.27 is **about −39%**.
+- Green: $3,738.75 to $2,949.09 is **about −21%**.
+- Blue: $3,746.75 to $3,636.09 is **about −3%**. CardGameInsight noted the blue's price had been $1,702.50 five days earlier, so its October reading was itself a very thin, fast-moving number.
+
+These are different tracker sites reading TCGplayer, so small gaps are not meaningful, but the direction is. PokeInsider's own page flags that nine sales in 30 days is "too few to make a buy or sell call," which is the right way to read all of this: a few sales set the price.
+
+### The wider set
+
+CardGameInsight measured the set's decline in October: one of each of 158 cards cost **$1,267.51 on September 25 and $731.96 by its latest reads (mostly October 8), down 42%**, with pack contents worth 49% of a $13.37 pack, down from 60%. We did not find a newer whole-set figure to update that. For a current example of an early premium fading, the 30th Celebration Binder Collection's market price was $89.39 against a $31.99 MSRP on December 2, per The Lab TCG's page (see our [release news piece](/blog/tcg-release-news-december-2026)).
+
+## Is it worth grading?
+
+PokeInsider's calculator assumes **cost to grade = raw price + $349 PSA fee**. For the blue Mew that is $3,985.09. Its PSA 9 price ($3,150) is below the raw price ($3,636), and the PSA 10 price is $6,674, so on its numbers the card breaks even only if about **24% of copies grade PSA 10**. Check the math yourself: with a $3,985 cost, a PSA 9 loses about $835, and a PSA 10 gains about $2,689. We do not verify the $349 figure; fees, turnaround and tiers change, and our [PSA vs CGC vs TAG comparison](/blog/psa-vs-cgc-vs-tag-grading-pokemon-cards) lists the current ones. Shipping, insurance and the risk of damage in transit are not in that math.
+
+Two practical points for anyone buying one of these:
+
+- **Buy graded, or buy raw only from a seller you trust.** A card in this price range is a target. PSA's 2025 fraud report, discussed in our [guide to spotting fake vintage Pokémon cards](/blog/how-to-spot-fake-vintage-pokemon-cards), records a 125% year-over-year rise in counterfeit Pokémon cards, and the same checks (side-by-side comparison, certificate verification) apply to modern chase cards.
+- **Read "market price" as a few sales, not a rate.** With nine sales in 30 days on the blue Mew, one listing moves it.
+
+For a look at what a graded Pokémon card of any era brings at a major auction, see our [Goldin Fall TCG Elite recap](/blog/goldin-fall-tcg-elite-2026-results). To see current sold prices for these Mews yourself, [browse RGB Mew listings on eBay]({{EBAY:Pokemon 30th Celebration Mew RGB PSA 10}}) and filter to sold items.
+
+## What we could not verify
+
+- **PSA's own population numbers.** We read them through Collectr and BetterPop, not PSA.
+- **Collectr's source for the 970 count** and which date the three PSA 10 sale prices are from.
+- **The green Mew's graded prices**, which neither tracker page we opened listed.
+
+## Sources
+
+All pages read December 2, 2026 unless noted.
+
+1. Collectr (@getcollectrapp) on X, Nov 30, 2026: https://x.com/getcollectrapp/status/2127432807727157693
+2. CardGameInsight, "30th Celebration, a month on: the set gave back 42%, the RGB Mew found a price, and PSA has graded 125 copies" (Oct 13, 2026): https://www.cardgameinsight.com/news/30th-celebration-a-month-on-rgb-mew-and-the-first-psa-population
+3. PokePrices, Mew R/RGB, 30th Celebration: https://www.pokeprices.io/set/30th%20Celebration/card/mew-rrgb
+4. PokeInsider, Mew B/RGB, 30th Celebration: https://pokeinsider.com/card-data/mew-b-rgb-30th-celebration-b/
+5. The Lab TCG, 30th Celebration Binder Collection price page (TCGplayer data, Dec 2, 2026): https://thelabtcg.com/card/704169%3ANormal
