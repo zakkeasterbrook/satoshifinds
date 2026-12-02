@@ -7,6 +7,8 @@ import CollectorNextStep from "../../../components/CollectorNextStep";
 import EmailSignup from "../../../components/EmailSignup";
 import RelatedPosts from "../../../components/RelatedPosts";
 import PostShare from "../../../components/PostShare";
+import ShoppingPicks from "../../../components/ShoppingPicks";
+import { getPostShoppingPicks } from "../../../lib/shopping-picks";
 import { siteOrigin } from "../../../lib/site";
 import { topicsForPost } from "../../../lib/blog-topics.mjs";
 import { Arrow } from "../../../components/Icons";
@@ -89,6 +91,7 @@ export default async function BlogPostPage({ params }: { params: Promise<{ slug:
   const shareUrl = new URL(`/blog/${post.slug}`, siteOrigin()).href;
   const pinImage = new URL(blogShareUrl(post.slug, postShareSpec(post, loadLedger())), siteOrigin()).href;
   const faqs = faqFromMarkdown(post.content);
+  const shoppingPicks = getPostShoppingPicks(post.slug);
 
   return (
     <main id="content">
@@ -162,6 +165,14 @@ export default async function BlogPostPage({ params }: { params: Promise<{ slug:
           )}
         </header>
         <PostShare url={shareUrl} title={post.title} image={pinImage} />
+        {shoppingPicks && (
+          <ShoppingPicks
+            ids={shoppingPicks.ids}
+            placement={`blog-${post.slug}`}
+            title={shoppingPicks.title}
+            description={shoppingPicks.description}
+          />
+        )}
         {toc.length > 0 && (
           <nav className={styles.toc} aria-label="In this article">
             <p className="kicker">IN THIS ARTICLE</p>
