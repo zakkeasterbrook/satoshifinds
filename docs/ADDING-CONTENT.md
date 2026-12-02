@@ -63,3 +63,8 @@ Run `npm run build` to validate content and image paths, then deploy the updated
 ## Scan orientation
 
 An optional `imageRotation: 180` field in a Pikachu record corrects upside-down source scans everywhere they appear in the archive, modal, record, and full-size viewer. This preserves original image bytes. The nine landscape Topps movie entries X21–X29 use this correction; upright stickers are unchanged.
+
+
+## Blog posts
+
+For `/blog` guides and notes, see [content/blog/README.md](../content/blog/README.md). Add a Markdown file in `content/blog/`, set the frontmatter (`title`, `description`, `date`, optional `tags`, `keywords`, `draft`, and the rest), and use `{{EBAY:...}}` or `{{AFFILIATE:PROGRAM}}` placeholders for affiliate links. Future `date` values stay off the production site until 00:00 America/New_York on that day.

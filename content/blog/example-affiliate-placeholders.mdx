@@ -1,0 +1,35 @@
+---
+title: "Example post: affiliate placeholders (draft — do not publish)"
+description: "A format sample for authors. This file is a draft and is excluded from the public blog, sitemap, and RSS in production."
+date: "2026-01-15"
+author: "Satoshi Finds"
+tags: ["Example", "Affiliates"]
+keywords: ["example blog post", "affiliate placeholders"]
+draft: true
+---
+
+This is a **draft example post** for authors and tests. Leave `draft: true` so it never appears on the live site. Real posts should delete this file's patterns and set `draft: false` (or omit `draft`) when they are ready to schedule.
+
+The body below uses every supported placeholder form. They are resolved at build time. If a program's ID env var is unset, the link goes to the plain destination. Links that came from a placeholder get `rel="sponsored nofollow noopener"` and `target="_blank"`. An affiliate disclosure is added automatically above this text — do not write one yourself.
+
+## Default landing pages
+
+- [eBay]({{AFFILIATE:EBAY}})
+- [BCW Supplies]({{AFFILIATE:BCW}})
+- [Ultra PRO]({{AFFILIATE:ULTRAPRO}})
+- [TCGplayer]({{AFFILIATE:TCGPLAYER}})
+- [Buyee]({{AFFILIATE:BUYEE}})
+- [Amazon]({{AFFILIATE:AMAZON}})
+
+## Specific product or page URLs
+
+- [BCW 3x4 top loaders]({{AFFILIATE:BCW:https://www.bcwsupplies.com/toploaders}})
+- [Ultra PRO deck protector sleeves]({{AFFILIATE:ULTRAPRO:https://ultrapro.com/collections/deck-protectors}})
+- [TCGplayer homepage]({{AFFILIATE:TCGPLAYER:https://www.tcgplayer.com/}})
+- [Buyee Mercari search]({{AFFILIATE:BUYEE:https://buyee.jp/item/search/query/pokemon}})
+- [Amazon card sleeves]({{AFFILIATE:AMAZON:https://www.amazon.com/s?k=card+sleeves}})
+- [eBay sold listings for a card]({{AFFILIATE:EBAY:https://www.ebay.com/sch/i.html?_nkw=1998+KFC+Pokemon}})
+
+## eBay search
+
+- [Find this on eBay]({{EBAY:1998 KFC Pokemon Charizard}})
