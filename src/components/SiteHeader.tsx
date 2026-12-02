@@ -5,6 +5,7 @@ import { usePathname } from "next/navigation";
 import { useRef, useState } from "react";
 import { Arrow, XIcon } from "./Icons";
 import { site } from "../lib/site";
+import CardSearch from "./CardSearch";
 import styles from "./SiteHeader.module.css";
 
 const links = [
@@ -32,14 +33,17 @@ export default function SiteHeader() {
         <span className="brand-seal">s.</span>
         <span>satoshi finds<span className="brand-caption">RARE FINDS. REAL HISTORY.</span></span>
       </Link>
-      <button ref={toggle} className={styles.toggle} type="button" onClick={() => setMenuPath(open ? null : pathname)} aria-expanded={open} aria-controls="main-menu">
-        {open ? "Close ×" : "Menu +"}
-      </button>
-      <nav id="main-menu" className={`${styles.nav} ${open ? styles.open : ""}`} aria-label="Main navigation">
-        {links.map(link => <Link key={link.href} href={link.href} className={active(link.sections) ? styles.active : undefined} aria-current={pathname === link.href ? "page" : active(link.sections) ? "location" : undefined} onClick={close}>{link.label}</Link>)}
-        <a className={styles.x} href={site.x} target="_blank" rel="noopener noreferrer" aria-label="Satoshi Finds on X"><XIcon /></a>
-        <Link className={styles.support} href="/support" onClick={close}>Support <Arrow diagonal /></Link>
-      </nav>
+      <div className={styles.tools}>
+        <CardSearch />
+        <button ref={toggle} className={styles.toggle} type="button" onClick={() => setMenuPath(open ? null : pathname)} aria-expanded={open} aria-controls="main-menu">
+          {open ? "Close ×" : "Menu +"}
+        </button>
+        <nav id="main-menu" className={`${styles.nav} ${open ? styles.open : ""}`} aria-label="Main navigation">
+          {links.map(link => <Link key={link.href} href={link.href} className={active(link.sections) ? styles.active : undefined} aria-current={pathname === link.href ? "page" : active(link.sections) ? "location" : undefined} onClick={close}>{link.label}</Link>)}
+          <a className={styles.x} href={site.x} target="_blank" rel="noopener noreferrer" aria-label="Satoshi Finds on X"><XIcon /></a>
+          <Link className={styles.support} href="/support" onClick={close}>Support <Arrow diagonal /></Link>
+        </nav>
+      </div>
     </header>
   );
 }

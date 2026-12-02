@@ -6,7 +6,103 @@ import specials from "../../../data/carddass/specials.json";
 import FlipCard from "../../../components/FlipCard";
 import EbayLink from "../../../components/EbayLink";
 import RelatedStories from "../../../components/RelatedStories";
-const find=(id:string)=>cards.find(c=>c.id===id)||specials.find(c=>c.id===id);
-export function generateStaticParams(){return [...cards,...specials].map(c=>({id:c.id}))}
-export async function generateMetadata({params}:{params:Promise<{id:string}>}):Promise<Metadata>{const c=find((await params).id);return {title:c?`${c.title} · 1996 Carddass`:"Card not found",alternates:{canonical:c?`/carddass/${c.id}`:undefined}}}
-export default async function CardPage({params}:{params:Promise<{id:string}>}){const c=find((await params).id);if(!c)notFound();const regular="prism" in c;return <main id="content" className="wrap object-page"><Link className="breadcrumb" href="/carddass/catalog">← The Carddass catalog</Link><header className="object-header"><p className="kicker">BANDAI / JAPAN / 1996 / PART {c.part}</p><h1>{c.title}</h1><p>{regular?`No. ${c.id} · ${c.prism?"Prism sticker":"Regular card"}${c.itoh?" · Itoh reverse":""}`:"Single-version special card"}</p></header><div className="object-scans">{regular?<>{["green","red"].map(color=><div key={color}><p className="kicker">{color.toUpperCase()} FRONT</p><FlipCard title={`${color} ${c.title}`} front={`/archive/carddass/fronts/${c.id}-${color}.png`} back={color==="green"?(c.greenBack||c.back):c.back} eager/></div>)}</>:<FlipCard title={c.title} front={c.front} back={c.back} eager/>}</div><section className="object-notes"><h2>The other side of the story.</h2><p>Turn the card over to inspect its reverse. The illustrated book places the original photograph beside an English interpretation and records the card’s place in the release.</p><Link className="button primary" href={`/carddass/read?page=${c.page}`}>Read page {c.page} in the book ↗</Link><p className="fine-print">Front images: PokeBoon JAPAN. Reverse photographs: JapanPokeDB; Card lists 1 and 2 use the original checklist listing credited on book page 236. These are reference photographs, not paired images of one physical specimen. Source resolution varies.</p></section><EbayLink query={`${c.title} 1996 Bandai Carddass Pokemon`}/><RelatedStories object={`carddass:${c.id}`}/></main>}
+import RelatedCards from "../../../components/RelatedCards";
+import JsonLd from "../../../components/JsonLd";
+import { productJsonLd } from "../../../lib/structured-data";
+
+const catalog = [...cards, ...specials];
+const find = (id: string) => catalog.find((card) => card.id === id);
+
+function relatedFor(current: (typeof catalog)[number]) {
+  const number = (id: string) => {
+    const value = Number.parseInt(id, 10);
+    return Number.isFinite(value) ? value : null;
+  };
+  const self = number(current.id);
+  return catalog
+    .filter((card) => card.id !== current.id && card.part === current.part)
+    .sort((a, b) => {
+      const da = self === null ? 0 : Math.abs((number(a.id) ?? 10_000) - self);
+      const db = self === null ? 0 : Math.abs((number(b.id) ?? 10_000) - self);
+      return da - db || a.title.localeCompare(b.title);
+    })
+    .slice(0, 6)
+    .map((card) => ({
+      href: `/carddass/${card.id}`,
+      title: card.title,
+      meta: number(card.id) !== null ? `No. ${card.id} · Part ${card.part}` : `Special · Part ${card.part}`,
+    }));
+}
+
+export function generateStaticParams() {
+  return catalog.map((card) => ({ id: card.id }));
+}
+
+export async function generateMetadata({ params }: { params: Promise<{ id: string }> }): Promise<Metadata> {
+  const card = find((await params).id);
+  if (!card) return { title: "Card not found" };
+  const description = `${card.title} — 1996 Bandai Pocket Monsters Carddass, Part ${card.part}.`;
+  return { title: `${card.title} · 1996 Carddass`, description, alternates: { canonical: `/carddass/${card.id}` } };
+}
+
+export default async function CardPage({ params }: { params: Promise<{ id: string }> }) {
+  const card = find((await params).id);
+  if (!card) notFound();
+  const regular = "prism" in card;
+  const description = regular
+    ? `No. ${card.id} · ${card.prism ? "Prism sticker" : "Regular card"}${card.itoh ? " · Itoh reverse" : ""} · 1996 Bandai Pocket Monsters Carddass, Part ${card.part}.`
+    : `Single-version special card · 1996 Bandai Pocket Monsters Carddass, Part ${card.part}.`;
+  const images = regular
+    ? [`/archive/carddass/fronts/${card.id}-green.png`, `/archive/carddass/fronts/${card.id}-red.png`]
+    : [card.front];
+
+  return (
+    <main id="content" className="wrap object-page">
+      <JsonLd
+        data={productJsonLd({
+          name: `${card.title} · 1996 Carddass`,
+          description,
+          image: images,
+          url: `/carddass/${card.id}`,
+          brand: "Bandai",
+          category: "1996 Pocket Monsters Carddass",
+          sku: card.id,
+        })}
+      />
+      <Link className="breadcrumb" href="/carddass/catalog">← The Carddass catalog</Link>
+      <header className="object-header">
+        <p className="kicker">BANDAI / JAPAN / 1996 / PART {card.part}</p>
+        <h1>{card.title}</h1>
+        <p>{regular ? `No. ${card.id} · ${card.prism ? "Prism sticker" : "Regular card"}${card.itoh ? " · Itoh reverse" : ""}` : "Single-version special card"}</p>
+      </header>
+      <div className="object-scans">
+        {regular ? (
+          <>
+            {(["green", "red"] as const).map((color) => (
+              <div key={color}>
+                <p className="kicker">{color.toUpperCase()} FRONT</p>
+                <FlipCard
+                  title={`${color} ${card.title}`}
+                  front={`/archive/carddass/fronts/${card.id}-${color}.png`}
+                  back={color === "green" ? (card.greenBack || card.back) : card.back}
+                  eager
+                />
+              </div>
+            ))}
+          </>
+        ) : (
+          <FlipCard title={card.title} front={card.front} back={card.back} eager />
+        )}
+      </div>
+      <section className="object-notes">
+        <h2>The other side of the story.</h2>
+        <p>Turn the card over to inspect its reverse. The illustrated book places the original photograph beside an English interpretation and records the card’s place in the release.</p>
+        <Link className="button primary" href={`/carddass/read?page=${card.page}`}>Read page {card.page} in the book ↗</Link>
+        <p className="fine-print">Front images: PokeBoon JAPAN. Reverse photographs: JapanPokeDB; Card lists 1 and 2 use the original checklist listing credited on book page 236. These are reference photographs, not paired images of one physical specimen. Source resolution varies.</p>
+      </section>
+      <EbayLink query={`${card.title} 1996 Bandai Carddass Pokemon`} />
+      <RelatedCards cards={relatedFor(card)} heading="Other cards in this part" kicker="1996 CARDDASS" />
+      <RelatedStories object={`carddass:${card.id}`} />
+    </main>
+  );
+}

@@ -1,0 +1,22 @@
+.searchButton{display:inline-flex;align-items:center;gap:8px;background:transparent;border:1px solid #cbd3c2;padding:9px 13px;font-size:11px;border-radius:3px;cursor:pointer;color:inherit;white-space:nowrap}
+.searchButton kbd{font:10px/1 ui-monospace,Menlo,monospace;border:1px solid #d1d9c8;border-radius:2px;padding:2px 4px;color:var(--muted)}
+.backdrop{position:fixed;inset:0;z-index:80;background:#223c2d33;display:flex;justify-content:center;padding:12vh 16px 16px}
+.dialog{width:min(640px,100%);max-height:min(70vh,640px);background:var(--paper);border:1px solid var(--line);box-shadow:0 18px 40px #223c2d26;display:flex;flex-direction:column}
+.header{padding:16px 16px 0}
+.input{width:100%;padding:14px 16px;border:1px solid var(--line);border-radius:3px;background:var(--cream);color:var(--ink)}
+.hint,.empty,.status{margin:10px 16px 0;color:var(--muted);font-size:12px;line-height:1.6}
+.list{list-style:none;margin:12px 0 0;padding:8px;overflow:auto}
+.list li+li{margin-top:4px}
+.hit{display:flex;flex-direction:column;gap:4px;padding:12px 14px;border-radius:3px;text-decoration:none;color:inherit}
+.hit:hover,.active{background:#e7ebdf}
+.hit strong{font:16px/1.3 Georgia,serif}
+.hit span{font-size:11px;color:var(--muted)}
+.close{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0,0,0,0)}
+
+@media(max-width:1100px){
+  .searchButton kbd{display:none}
+}
+@media(max-width:580px){
+  .backdrop{padding:10vh 10px 10px;align-items:flex-start}
+  .searchButton{padding:9px 10px}
+}
