@@ -1,7 +1,7 @@
 ---
 title: "Pokémon gifts for kids: a 2026 Christmas guide for parents who aren't collectors"
 description: "Pokémon gifts for kids by age and budget, what's in each box, sourced prices as of Dec 2, 2026, how to dodge fake packs, and the Christmas shipping deadlines."
-date: "2026-12-04"
+date: "2026-12-02"
 author: "Satoshi"
 tags: ["Pokémon", "Gift guide", "Buying guide", "Parents", "Christmas"]
 keywords: ["pokemon gifts for kids", "pokemon christmas gifts", "pokemon cards gift guide", "pokemon elite trainer box gift", "best pokemon gifts for kids 2026"]

@@ -1,7 +1,7 @@
 ---
 title: "The Complete Guide to 1st Edition Pokémon Cards"
 description: "How to identify Base Set 1st Edition, Shadowless and Unlimited Pokémon cards, which cards matter, and what they sold for, with every sale linked and dated."
-date: "2026-12-22"
+date: "2026-12-02"
 author: "Satoshi"
 tags: ["Pokémon", "1st Edition", "Base Set", "Collector's guide", "Price guide"]
 keywords: ["1st edition pokemon cards", "1st edition base set", "shadowless vs unlimited", "shadowless pokemon cards how to tell", "1st edition charizard price", "base set charizard 1st edition"]
@@ -221,7 +221,7 @@ These open eBay searches. They show current listings, not the results above, so 
 
 Base Set is the start, not the whole story. CGC says English 1st Edition runs continued through Neo Destiny, with Base Set 2 the exception, and that Japan had no first edition symbols until Pokémon VS in 2001. One rule does not carry over: "Shadowless" is a Base Set question only. [Cardboard Terminal](https://cardboardterminal.app/guides/base-set-1st-edition-shadowless-unlimited) says Jungle, Fossil and later sets are not Shadowless, and CardLens says the stamp is the only difference between their 1st Edition and Unlimited prints. So the thin-HP and shadow tests in this guide are Base Set tests. On later sets, look for the stamp.
 
-The rest of this series takes the special releases one at a time: the Japanese No Rarity Base Set (next week), the Pikachu Illustrator, Trophy cards, Prerelease and Staff stamps, Gold Stars, Crystal and Shining cards, the Neo 1st Editions, Topsun, Carddass, and errors and misprints.
+The rest of this series takes the special releases one at a time: the Japanese No Rarity Base Set ([now live](/blog/no-rarity-japanese-base-set-pokemon-cards)), the Pikachu Illustrator, Trophy cards, Prerelease and Staff stamps, Gold Stars, Crystal and Shining cards, the Neo 1st Editions, Topsun, Carddass (see our [1996 Carddass guide](/blog/1996-bandai-carddass-pokemon-collectors-guide)), and errors and misprints.
 
 ## 14. Sources
 

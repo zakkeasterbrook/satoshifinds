@@ -1,7 +1,7 @@
 ---
 title: "How to store vintage Pokémon cards: temperature, light, boxes and what to avoid"
 description: "A practical guide to storing vintage Pokémon cards long term, using conservation-institute guidance for climate and light, plus boxes and holders by size."
-date: "2026-12-05"
+date: "2026-12-02"
 author: "Satoshi"
 tags: ["Storage", "Preservation", "How-to", "Pokémon"]
 keywords: ["how to store vintage pokemon cards", "how to store pokemon cards long term", "pokemon card storage box", "storing graded cards", "protect pokemon cards from light"]
