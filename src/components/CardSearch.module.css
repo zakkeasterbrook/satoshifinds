@@ -20,3 +20,18 @@
   .backdrop{padding:10vh 10px 10px;align-items:flex-start}
   .searchButton{padding:9px 10px}
 }
+
+/* a11y mobile type */
+@media (max-width: 800px) {
+  .searchButton,
+  .searchButton kbd,
+  .hit span {
+    font-size: 12px;
+  }
+
+  .hint,
+  .empty,
+  .status {
+    font-size: 14px;
+  }
+}

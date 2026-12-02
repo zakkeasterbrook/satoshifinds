@@ -524,11 +524,11 @@ export default function Home() {
 const HOME_STYLES = `
   .satoshi-home {
     --home-ink: #254536;
-    --home-muted: #63725c;
+    --home-muted: var(--muted);
     --home-line: #d1d9c8;
     --home-paper: #f8f6ed;
     --home-wash: #e8ecdf;
-    --home-accent: #a65d36;
+    --home-accent: #9e552e;
   }
 
   .satoshi-home #research,
@@ -896,6 +896,26 @@ const HOME_STYLES = `
 
     .satoshi-home .home-approach-grid h3 {
       font-size: 27px;
+    }
+  }
+
+  @media (max-width: 800px) {
+    .satoshi-home .home-principles {
+      font-size: 12px;
+    }
+
+    .satoshi-home .home-feature-tags span,
+    .satoshi-home .home-year-count,
+    .satoshi-home .home-approach-number {
+      font-size: 12px;
+    }
+
+    .satoshi-home .home-year-intro > p:last-child,
+    .satoshi-home .home-kfc-link p,
+    .satoshi-home .home-approach-grid p,
+    .satoshi-home .home-section-intro,
+    .satoshi-home .support-banner-actions > .text-link {
+      font-size: 14px;
     }
   }
 
