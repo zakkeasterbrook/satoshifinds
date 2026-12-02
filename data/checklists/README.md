@@ -77,7 +77,7 @@ a loader change (optional `front`) or a separate roster loader.
   only Bulbapedia supports are not in the cards. They sit in `unverifiedLeads`.
 * Topps: The House of Checklists (nslists.com) primary, Trading Card Database as second, Bulbapedia cross-check.
 * World Challenge: Pokumon.com and Pokéboon (Japanese), Bulbapedia cross-check.
-* Images: none. All `image` fields are `null` (see `/workspace/satoshi-company/media-rights.md`:
+* Images: none. All `image` fields are `null` (per the team media-rights policy:
   publisher scans and third-party photos need owner approval).
 * No prices appear in this data.
 
