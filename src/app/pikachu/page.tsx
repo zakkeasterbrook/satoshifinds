@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import Image from "next/image";
 import Link from "next/link";
 import PikachuArchive from "../../components/PikachuArchive";
-import { cards, coverageLabel, years } from "../../lib/pikachu";
+import { cards, coverageLabel, marketing, years } from "../../lib/pikachu";
 import { site } from "../../lib/site";
 import { Arrow } from "../../components/Icons";
 import JsonLd from "../../components/JsonLd";
@@ -14,7 +14,7 @@ import "../pikachu-timeline.css";
 
 export const metadata: Metadata = pageMetadata({
   title: "Pikachu Card Timeline & Archive",
-  description: `Explore ${cards.length} cataloged Pikachu entries in a visual timeline or card grid. Japanese and English cards, print variants, scans, and research notes. Current coverage: ${coverageLabel}.`,
+  description: `A timeline and grid of ${[marketing, ...cards].length} cataloged Pikachu cards, ${coverageLabel}: Japanese and English printings, variants, scans, and research notes.`,
   path: "/pikachu",
 });
 

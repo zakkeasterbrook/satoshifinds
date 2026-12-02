@@ -10,6 +10,7 @@ import SharePage from "../../../components/SharePage";
 import EbayLink from "../../../components/EbayLink";
 import JsonLd from "../../../components/JsonLd";
 import { pageMetadata } from "../../../lib/page-metadata";
+import { pikachuRecordDescription, pikachuRecordHeading } from "../../../lib/record-seo.mjs";
 import { productJsonLd } from "../../../lib/structured-data";
 import "../../pikachu-timeline.css";
 
@@ -27,12 +28,14 @@ export function generateStaticParams() {
 export async function generateMetadata({ params }: { params: Promise<{ id: string }> }): Promise<Metadata> {
   const card = findCard((await params).id);
   if (!card) return pageMetadata({ title: "Specimen not found" });
+  const heading = pikachuRecordHeading(card);
   return pageMetadata({
-    title: card.title,
-    description: `${card.date}. ${card.note}`,
+    title: heading,
+    description: pikachuRecordDescription(card),
     path: `/pikachu/${card.id}`,
     type: "article",
     image: "route",
+    maxDocumentTitle: 60,
   });
 }
 
@@ -57,8 +60,8 @@ export default async function SpecimenPage({ params }: { params: Promise<{ id: s
     <main id="content" className="pc-page wrap">
       <JsonLd
         data={productJsonLd({
-          name: card.title,
-          description: `${card.date}. ${card.note}`,
+          name: pikachuRecordHeading(card),
+          description: pikachuRecordDescription(card),
           image: card.image,
           url: `/pikachu/${card.id}`,
           category: card.kind,
@@ -73,7 +76,7 @@ export default async function SpecimenPage({ params }: { params: Promise<{ id: s
         </div>
         <div className="pc-record-copy">
           <p className="kicker">THE PIKACHU ARCHIVE / SPECIMEN {card.id}</p>
-          <h1>{card.title}</h1>
+          <h1>{pikachuRecordHeading(card)}</h1>
           <dl className="pc-facts">
             <div><dt>Recorded date / context</dt><dd>{card.date}</dd></div>
             <div><dt>Language</dt><dd>{languageLabel(card.language)}</dd></div>

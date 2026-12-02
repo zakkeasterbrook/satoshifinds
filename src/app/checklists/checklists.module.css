@@ -241,9 +241,11 @@
     margin-bottom: 4px;
   }
 
-  .printHeader h1 {
+  .printHeader .printTitle {
     font: 18pt/1.15 Georgia, serif;
     letter-spacing: 0;
+    text-transform: none;
+    margin-bottom: 0;
   }
 
   .note {

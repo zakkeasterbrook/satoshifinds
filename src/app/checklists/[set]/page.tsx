@@ -5,6 +5,7 @@ import EbayLink from "../../../components/EbayLink";
 import JsonLd from "../../../components/JsonLd";
 import { getChecklist, getChecklistSets, groupLabel, type ChecklistCard } from "../../../lib/checklists";
 import { pageMetadata } from "../../../lib/page-metadata";
+import { checklistDescription, checklistHeading } from "../../../lib/record-seo.mjs";
 import { itemListJsonLd } from "../../../lib/structured-data";
 import PrintChecklistButton from "../PrintChecklistButton";
 import styles from "../checklists.module.css";
@@ -17,9 +18,10 @@ export async function generateMetadata({ params }: { params: Promise<{ set: stri
   const checklist = getChecklist((await params).set);
   if (!checklist) return pageMetadata({ title: "Checklist not found" });
   return pageMetadata({
-    title: `${checklist.title} checklist`,
-    description: checklist.description,
+    title: checklistHeading(checklist),
+    description: checklistDescription(checklist),
     path: `/checklists/${checklist.slug}`,
+    maxDocumentTitle: 60,
   });
 }
 
@@ -103,7 +105,7 @@ export default async function ChecklistPage({ params }: { params: Promise<{ set:
       />
       <div className={styles.printHeader}>
         <p>Satoshi Finds · Set checklist</p>
-        <h1>{checklist.title}</h1>
+        <p className={styles.printTitle}>{checklist.title}</p>
       </div>
       <Link className={`breadcrumb ${styles.screenOnly}`} href="/checklists">← All set checklists</Link>
       <p className={`kicker ${styles.screenOnly}`}>{checklist.kicker}</p>

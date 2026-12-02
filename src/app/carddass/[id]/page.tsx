@@ -9,6 +9,7 @@ import RelatedStories from "../../../components/RelatedStories";
 import RelatedCards from "../../../components/RelatedCards";
 import JsonLd from "../../../components/JsonLd";
 import { pageMetadata } from "../../../lib/page-metadata";
+import { carddassRecordDescription, carddassRecordHeading } from "../../../lib/record-seo.mjs";
 import { productJsonLd } from "../../../lib/structured-data";
 
 const catalog = [...cards, ...specials];
@@ -39,21 +40,16 @@ export function generateStaticParams() {
   return catalog.map((card) => ({ id: card.id }));
 }
 
-function carddassDescription(card: (typeof catalog)[number]) {
-  const regular = "prism" in card;
-  return regular
-    ? `No. ${card.id} · ${card.prism ? "Prism sticker" : "Regular card"}${card.itoh ? " · Itoh reverse" : ""} · 1996 Bandai Pocket Monsters Carddass, Part ${card.part}.`
-    : `Single-version special card · 1996 Bandai Pocket Monsters Carddass, Part ${card.part}.`;
-}
 
 export async function generateMetadata({ params }: { params: Promise<{ id: string }> }): Promise<Metadata> {
   const card = find((await params).id);
   if (!card) return pageMetadata({ title: "Card not found" });
   return pageMetadata({
-    title: `${card.title} · 1996 Carddass`,
-    description: carddassDescription(card),
+    title: carddassRecordHeading(card),
+    description: carddassRecordDescription(card),
     path: `/carddass/${card.id}`,
     image: "route",
+    maxDocumentTitle: 60,
   });
 }
 
@@ -61,7 +57,7 @@ export default async function CardPage({ params }: { params: Promise<{ id: strin
   const card = find((await params).id);
   if (!card) notFound();
   const regular = "prism" in card;
-  const description = carddassDescription(card);
+  const description = carddassRecordDescription(card);
   const images = regular
     ? [`/archive/carddass/fronts/${card.id}-green.png`, `/archive/carddass/fronts/${card.id}-red.png`]
     : [card.front];
@@ -70,7 +66,7 @@ export default async function CardPage({ params }: { params: Promise<{ id: strin
     <main id="content" className="wrap object-page">
       <JsonLd
         data={productJsonLd({
-          name: `${card.title} · 1996 Carddass`,
+          name: carddassRecordHeading(card),
           description,
           image: images,
           url: `/carddass/${card.id}`,
