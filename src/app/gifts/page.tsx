@@ -5,6 +5,7 @@ import Link from "next/link";
 import GiftProductCard from "../../components/GiftProductCard";
 import JsonLd from "../../components/JsonLd";
 import ShoppingPicks from "../../components/ShoppingPicks";
+import EbayListings from "../../components/EbayListings";
 import styles from "../../components/GiftGuide.module.css";
 import { getVisibleBlogPosts, type BlogPost } from "../../lib/blog";
 import { getGiftGuidePosts } from "../../lib/gifts.mjs";
@@ -101,6 +102,12 @@ export default function GiftsPage() {
       <div className={styles.sectionHead}><div><p className={styles.eyebrow}>FOR PEOPLE WHO WANT TO PLAY</p><h2 id="play-title">A first game.<br />Or their next deck.</h2></div><Link className={styles.textLink} href="/blog/pokemon-gifts-for-kids-2026">Read the parent’s guide</Link></div>
       <p className={styles.sectionIntro}>Experience matters more than the size of the box. Start with guided play for a beginner; choose a more advanced deck for someone who already knows the rules.</p>
       <div className={styles.playerGrid}>{playerIds.map((id) => <GiftProductCard key={id} id={id} placement="gifts-christmas-2026" />)}</div>
+      <EbayListings
+        kind="starter-games"
+        placement="gift-hub"
+        title="See what a first game looks like."
+        description="Explore Battle Academy boxes on eBay. Editions and contents vary, so check the listing and delivery estimate before choosing a gift."
+      />
     </section>
 
     <div className={`wrap ${styles.section}`}>

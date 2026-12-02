@@ -8,6 +8,7 @@ import EmailSignup from "../../../components/EmailSignup";
 import RelatedPosts from "../../../components/RelatedPosts";
 import PostShare from "../../../components/PostShare";
 import ShoppingPicks from "../../../components/ShoppingPicks";
+import EbayListings, { type EbayListingsKind } from "../../../components/EbayListings";
 import { getPostShoppingPicks } from "../../../lib/shopping-picks";
 import { siteOrigin } from "../../../lib/site";
 import { topicsForPost } from "../../../lib/blog-topics.mjs";
@@ -25,6 +26,12 @@ import { blogShareUrl, loadLedger, postShareSpec } from "../../../lib/share-card
 // Hero images come from the licence ledger; their credit is printed under the image, like inline images.
 const heroLedger = new Map((imageRights.images as { file: string; caption: string }[]).map((e) => [e.file, e.caption]));
 const heroCredit = (file: string) => heroLedger.get(file) || "";
+const ebayPlacements: Record<string, EbayListingsKind> = {
+  "pokemon-gifts-for-kids-2026": "starter-games",
+  "last-minute-pokemon-gifts-2026": "albums",
+  "best-binders-for-vintage-pokemon-cards": "albums",
+  "best-card-sleeves-and-top-loaders-for-pokemon-cards": "protection",
+};
 // Every ledger image in the post body (hero first) for BlogPosting.image.
 const postImages = (post: { heroImage?: string; content: string }) => {
   const files = new Set<string>(post.heroImage ? [post.heroImage] : []);
@@ -92,6 +99,7 @@ export default async function BlogPostPage({ params }: { params: Promise<{ slug:
   const pinImage = new URL(blogShareUrl(post.slug, postShareSpec(post, loadLedger())), siteOrigin()).href;
   const faqs = faqFromMarkdown(post.content);
   const shoppingPicks = getPostShoppingPicks(post.slug);
+  const ebayPlacement = ebayPlacements[post.slug];
 
   return (
     <main id="content">
@@ -184,6 +192,7 @@ export default async function BlogPostPage({ params }: { params: Promise<{ slug:
           </nav>
         )}
         <BlogMarkdown content={post.content} affiliateUrls={post.affiliateUrls} placement={`blog-${post.slug}`} />
+        {ebayPlacement && <EbayListings key={post.slug} kind={ebayPlacement} placement={`blog-${post.slug}`} />}
         <CollectorNextStep tags={post.tags} />
         <PostShare url={shareUrl} title={post.title} image={pinImage} variant="end" />
         <footer className="article-end">
