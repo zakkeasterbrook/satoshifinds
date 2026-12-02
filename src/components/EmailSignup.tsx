@@ -16,13 +16,14 @@ export default function EmailSignup({
       <div>
         <p className="kicker">THE NEXT GOOD FIND</p>
         <h2>{form ? heading : "Keep finding more."}</h2>
-        <p>{form ? "Original research, practical collecting guides, and new tools. Subscribe for updates when there is something worth reading." : "Follow new investigations and collecting guides on X, or add the free research feed to your RSS reader."}</p>
+        <p>{form ? "Original research, practical collecting guides, and new tools. Subscribe for updates when there is something worth reading." : "Follow new investigations on Instagram or X, or add the free research feed to your RSS reader."}</p>
       </div>
       {form ? (
         <EmailSignupForm form={form} tag={tag} />
       ) : (
         <div className="email-form">
-          <a className="button primary" href={site.x} target="_blank" rel="noopener noreferrer" data-growth="follow">Follow @satoshifinds</a>
+          <a className="button primary" href={site.instagram} target="_blank" rel="noopener noreferrer" data-growth="follow">Follow on Instagram</a>
+          <a className="button outline" href={site.x} target="_blank" rel="noopener noreferrer" data-growth="follow">Follow on X</a>
           <a className="button outline" href="/feed.xml" data-growth="rss">Get the RSS feed</a>
         </div>
       )}

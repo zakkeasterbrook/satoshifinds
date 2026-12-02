@@ -18,6 +18,14 @@ The release adds buying guides, purchase-cost and population tools, archive down
 
 Static `customid` labels identify editorial placements, never visitors. Current examples are `buying-guides-active`, `buying-guides-sold`, `blog-<slug>-active`, `blog-<slug>-sold` and `record-<editorial-query>-active|sold`. Keep labels stable across ordinary copy edits so reports remain comparable. EPN documents this use in [tracking parameters](https://partnernetwork.ebay.com/solutions/optimizing-using-tracking-parameters). The labels work independently of Vercel custom events.
 
+## Social entry points
+
+Use `https://www.satoshifinds.org/start/instagram` in the Satoshi Finds Instagram profile and `https://www.satoshifinds.org/start/x` in its X profile. Both render the same fast research hub as `/start`; they do not redirect. A post about one particular guide should link directly to that guide wherever the network supports a clickable post link. Update profile links only through authenticated access to the brand account, not by assuming that a publishing connection also permits profile edits.
+
+These channel paths allow existing page analytics to count visits to distinct entry URLs without retaining query parameters or enabling paid custom events. They are placement labels, not proof of a visitor's identity, original network, or conversion: a copied link can be opened from anywhere. Compare page visits with the separate affiliate reports; do not treat a pageview or outbound click as revenue. Query and fragment redaction, Do Not Track handling, and the optional-event flag remain unchanged.
+
+Only `/start` belongs in the sitemap. `/start/instagram` and `/start/x` are `noindex, follow` and canonicalize to `/start`. Keep the three routes on the same shared component so the linked research and public brand profiles stay consistent. No contact list, invitations, or personal profile linking is part of this flow.
+
 ## Configuration rules
 
 Use the variable names in `.env.local.example`; keep account values in the deployment settings and rebuild after changes. Never commit private credentials. `NEXT_PUBLIC_*` values are public configuration.

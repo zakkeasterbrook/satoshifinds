@@ -98,6 +98,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
 
   const pages: Array<{ path: string; lastModified?: Date }> = [
     { path: "/", lastModified: sourceLastModified("src/app/page.tsx") },
+    { path: "/start", lastModified: sourceLastModified("src/app/start/page.tsx", "src/components/SocialStart.tsx") },
     { path: "/tools", lastModified: sourceLastModified("src/app/tools/page.tsx") },
     { path: "/tools/population", lastModified: sourceLastModified("src/app/tools/population/page.tsx", "src/lib/population-math.mjs") },
     { path: "/tools/buying-cost", lastModified: sourceLastModified("src/app/tools/buying-cost/page.tsx", "src/lib/buying-cost.mjs") },
