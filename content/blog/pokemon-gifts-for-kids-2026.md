@@ -5,6 +5,9 @@ date: "2026-12-04"
 author: "Satoshi"
 tags: ["Pokémon", "Gift guide", "Buying guide", "Parents", "Christmas"]
 keywords: ["pokemon gifts for kids", "pokemon christmas gifts", "pokemon cards gift guide", "pokemon elite trainer box gift", "best pokemon gifts for kids 2026"]
+category: "pokemon"
+giftAges: ["young-kids", "tweens", "teens", "all-ages"]
+giftBudgets: ["under-25", "under-50", "under-100"]
 ---
 **Short version.** You do not need to know what a "chase card" is to buy a good Pokémon gift. Pick a product by what is in the box and who is opening it: a ready-to-play starter set for a new player, a Mini Tin or booster bundle for a kid who likes opening packs, an Elite Trainer Box for a teen who plays, and a binder for anyone who collects. Buy from stores the Pokémon Company itself points to, ignore "too good to be true" pack prices, and note that the carrier deadlines for Christmas start on **December 17** for USPS Ground Advantage. This guide uses prices only where we could read one on a real product page, and every price carries the date we saw it (**2 December 2026**).
 

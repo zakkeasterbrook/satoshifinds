@@ -77,9 +77,33 @@ export function collectionPageJsonLd(input: {
         "@type": "ListItem",
         position: index + 1,
         name: item.name,
-        url: absolute(item.url),
+        url: item.url ? absolute(item.url) : undefined,
         image: item.image ? absolute(item.image) : undefined,
       })),
     },
+  });
+}
+
+export function itemListJsonLd(input: {
+  name: string;
+  description?: string;
+  url: string;
+  items: { name: string; url?: string }[];
+}) {
+  return compact({
+    "@context": "https://schema.org",
+    "@type": "ItemList",
+    name: input.name,
+    description: input.description,
+    url: absolute(input.url),
+    numberOfItems: input.items.length,
+    itemListElement: input.items.map((item, index) =>
+      compact({
+        "@type": "ListItem",
+        position: index + 1,
+        name: item.name,
+        url: item.url ? absolute(item.url) : undefined,
+      }),
+    ),
   });
 }

@@ -30,6 +30,7 @@ export type PlaceholderResult = {
 
 export function normalizeProgramKey(value: string): ProgramKey | null;
 export function programId(program: ProgramKey, env?: AffiliateEnv): string;
+export function isProgramApproved(program: string, env?: AffiliateEnv): boolean;
 export function ebayLink(query: string, env?: AffiliateEnv): AffiliateLinkResult;
 export function buildAffiliateLink(programKey: string, destination?: string, env?: AffiliateEnv): AffiliateLinkResult;
 export function resolveAffiliatePlaceholders(

@@ -2,6 +2,8 @@ import fs from "node:fs";
 import path from "node:path";
 import matter from "gray-matter";
 import { resolveAffiliatePlaceholders } from "../src/lib/affiliates-core.mjs";
+import { parseBlogCategory } from "../src/lib/categories-core.mjs";
+import { parseGiftAges, parseGiftBudgets } from "../src/lib/gifts.mjs";
 import { findBrokenInternalBlogLinks } from "../src/lib/blog-links.mjs";
 
 const directory = path.join(process.cwd(), "content", "blog");
@@ -41,6 +43,11 @@ for (const name of fs.readdirSync(directory)) {
       failures.push(`${name}: ${field} must be a list of strings.`);
     }
   }
+  try {
+    parseBlogCategory(data.category, name);
+  } catch (error) {
+    failures.push(error.message);
+  }
   if (data.heroImage) {
     const src = data.heroImage;
     if (typeof src !== "string" || (!src.startsWith("/") && !src.startsWith("https://"))) {
@@ -52,6 +59,12 @@ for (const name of fs.readdirSync(directory)) {
   }
   try {
     resolveAffiliatePlaceholders(content, { source: name });
+  } catch (error) {
+    failures.push(error.message);
+  }
+  try {
+    parseGiftAges(data.giftAges, name);
+    parseGiftBudgets(data.giftBudgets, name);
   } catch (error) {
     failures.push(error.message);
   }

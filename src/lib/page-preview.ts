@@ -2,7 +2,7 @@ import { createHash } from "node:crypto";
 import { findCard } from "./pikachu";
 import { getReport, reportMetas } from "./reports";
 import { getProject, projectAssetUrl } from "./projects";
-import { reportsForCategory, type CollectionCategory } from "./categories";
+import { HUBS, reportsForCategory, type CollectionCategory } from "./categories";
 import catalog from "../data/carddass/catalog.json";
 import specials from "../data/carddass/specials.json";
 import book from "../data/carddass/book.json";
@@ -63,11 +63,11 @@ export function getPagePreview(route: string): PagePreview | undefined {
     }
     return;
   }
-  const categoryNames: Record<string, string> = { pokemon: "Pokémon", "one-piece": "One Piece", spongebob: "SpongeBob", other: "Other Finds" };
-  if (segments.length === 1 && categoryNames[segments[0]]) {
+  if (segments.length === 1 && segments[0] in HUBS) {
     const category = segments[0] as CollectionCategory;
     const reports = reportsForCategory(category);
-    return { title: `${categoryNames[category]} · Satoshi Finds`, description: reports.length ? "Collectible discoveries, documented objects, and detailed research reports." : "Coming soon. A dedicated home for documented finds and their stories.", label: reports.length ? "THE RESEARCH COLLECTIONS" : "COMING SOON", image: category === "pokemon" ? "/archive/pikachu/scans/P006.jpg" : reports.find(report => report.image)?.image, path: pathname };
+    const hub = HUBS[category];
+    return { title: `${hub.name} · Satoshi Finds`, description: reports.length ? "Collectible discoveries, documented objects, and detailed research reports." : "Coming soon. A dedicated home for documented finds and their stories.", label: reports.length ? "THE RESEARCH COLLECTIONS" : "COMING SOON", image: category === "pokemon" ? "/archive/pikachu/scans/P006.jpg" : reports.find(report => report.image)?.image, path: pathname };
   }
   if (pathname === "/stories") {
     const report = reportMetas().find(item => item.image);

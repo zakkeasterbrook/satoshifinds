@@ -1,0 +1,2428 @@
+{
+ "schemaVersion": 1,
+ "status": "final",
+ "set": {
+  "id": "topps-tv-series-2",
+  "name": "Pokémon TV Animation Edition Series 2",
+  "language": "en",
+  "publisher": "Topps",
+  "releaseDate": "2000-06",
+  "totalCards": 72,
+  "secretCards": 0,
+  "printVariants": [
+   {
+    "id": "non-foil",
+    "name": "Non-foil",
+    "description": "Regular printing.",
+    "sources": [
+     "nslists",
+     "bulbapedia-xcheck"
+    ],
+    "confidence": "corroborated",
+    "fullName": "Non-foil base card"
+   },
+   {
+    "id": "silver-foil",
+    "name": "Silver foil",
+    "description": "One parallel foil per pack in US packs.",
+    "sources": [
+     "nslists",
+     "bulbapedia-xcheck"
+    ],
+    "confidence": "corroborated",
+    "fullName": "Silver foil parallel"
+   },
+   {
+    "id": "rainbow-foil",
+    "name": "Rainbow foil",
+    "description": "Rainbow holofoil parallel in \"Special Collector's Edition\" packs (US).",
+    "sources": [
+     "nslists",
+     "bulbapedia-xcheck"
+    ],
+    "confidence": "corroborated",
+    "fullName": "Rainbow foil parallel"
+   },
+   {
+    "id": "stick-on",
+    "name": "Stick-on insert",
+    "description": "1 in 6 packs (nslists).",
+    "sources": [
+     "nslists",
+     "bulbapedia-xcheck"
+    ],
+    "confidence": "corroborated",
+    "fullName": "Animation stick-on chase insert"
+   },
+   {
+    "id": "clear",
+    "name": "Clear insert",
+    "description": "1 in 9 packs (nslists).",
+    "sources": [
+     "nslists",
+     "bulbapedia-xcheck"
+    ],
+    "confidence": "corroborated",
+    "fullName": "Clear chase insert"
+   },
+   {
+    "id": "die-cut",
+    "name": "Die-cut insert",
+    "description": "1 in 12 packs (nslists).",
+    "sources": [
+     "nslists",
+     "bulbapedia-xcheck"
+    ],
+    "confidence": "corroborated",
+    "fullName": "Die-cut embossed chase insert"
+   }
+  ],
+  "notes": "Topps non-sport animation set. Main roster = numbered, TV/HV/EP/OR/puzzle and checklist cards counted in the set total; chase inserts (section \"insert\") are not part of the total."
+ },
+ "sources": [
+  {
+   "id": "nslists",
+   "title": "The House of Checklists (J. Allender), Pokémon TV Animation Edition Series 2",
+   "url": "https://www.nslists.com/poketv2.htm",
+   "kind": "checklist-reference",
+   "accessed": "2026-12-02",
+   "note": "Primary roster for Topps."
+  },
+  {
+   "id": "tcdb",
+   "title": "Trading Card Database — Topps Pokémon TV Animation Edition Series 2",
+   "url": "https://www.tcdb.com/ChecklistByLastName.cfm/sid/98151/2000-Topps-Pokemon-TV-Animation-Edition-Series-2-Foil",
+   "kind": "checklist-reference",
+   "accessed": "2026-12-02",
+   "note": "Second source for set size and structure. Pages were read through search excerpts (direct fetch is blocked), so only the parts shown there were compared: series 1 in full, series 2 partially."
+  },
+  {
+   "id": "bulbapedia-xcheck",
+   "title": "Bulbapedia, Pokémon Trading Cards series 2",
+   "url": "https://bulbapedia.bulbagarden.net/wiki/Pok%C3%A9mon_Trading_Cards_series_2",
+   "kind": "cross-check-only",
+   "accessed": "2026-12-02",
+   "note": "CC BY-NC-SA. Cross-check only; no text or images copied."
+  }
+ ],
+ "cards": [
+  {
+   "id": "topps-tv-series-2-77",
+   "number": "77",
+   "printedNumber": "77",
+   "name": "Ponyta",
+   "printedName": null,
+   "rarity": null,
+   "type": null,
+   "category": "pokemon",
+   "section": "main",
+   "secret": false,
+   "variants": [
+    "non-foil",
+    "silver-foil",
+    "rainbow-foil"
+   ],
+   "notes": null,
+   "image": null,
+   "sources": [
+    "nslists",
+    "bulbapedia-xcheck",
+    "tcdb"
+   ]
+  },
+  {
+   "id": "topps-tv-series-2-78",
+   "number": "78",
+   "printedNumber": "78",
+   "name": "Rapidash",
+   "printedName": null,
+   "rarity": null,
+   "type": null,
+   "category": "pokemon",
+   "section": "main",
+   "secret": false,
+   "variants": [
+    "non-foil",
+    "silver-foil",
+    "rainbow-foil"
+   ],
+   "notes": null,
+   "image": null,
+   "sources": [
+    "nslists",
+    "bulbapedia-xcheck",
+    "tcdb"
+   ]
+  },
+  {
+   "id": "topps-tv-series-2-79",
+   "number": "79",
+   "printedNumber": "79",
+   "name": "Slowpoke",
+   "printedName": null,
+   "rarity": null,
+   "type": null,
+   "category": "pokemon",
+   "section": "main",
+   "secret": false,
+   "variants": [
+    "non-foil",
+    "silver-foil",
+    "rainbow-foil"
+   ],
+   "notes": null,
+   "image": null,
+   "sources": [
+    "nslists",
+    "bulbapedia-xcheck",
+    "tcdb"
+   ]
+  },
+  {
+   "id": "topps-tv-series-2-80",
+   "number": "80",
+   "printedNumber": "80",
+   "name": "Slowbro",
+   "printedName": null,
+   "rarity": null,
+   "type": null,
+   "category": "pokemon",
+   "section": "main",
+   "secret": false,
+   "variants": [
+    "non-foil",
+    "silver-foil",
+    "rainbow-foil"
+   ],
+   "notes": null,
+   "image": null,
+   "sources": [
+    "nslists",
+    "bulbapedia-xcheck",
+    "tcdb"
+   ]
+  },
+  {
+   "id": "topps-tv-series-2-81",
+   "number": "81",
+   "printedNumber": "81",
+   "name": "Magnemite",
+   "printedName": null,
+   "rarity": null,
+   "type": null,
+   "category": "pokemon",
+   "section": "main",
+   "secret": false,
+   "variants": [
+    "non-foil",
+    "silver-foil",
+    "rainbow-foil"
+   ],
+   "notes": null,
+   "image": null,
+   "sources": [
+    "nslists",
+    "bulbapedia-xcheck",
+    "tcdb"
+   ]
+  },
+  {
+   "id": "topps-tv-series-2-82",
+   "number": "82",
+   "printedNumber": "82",
+   "name": "Magneton",
+   "printedName": null,
+   "rarity": null,
+   "type": null,
+   "category": "pokemon",
+   "section": "main",
+   "secret": false,
+   "variants": [
+    "non-foil",
+    "silver-foil",
+    "rainbow-foil"
+   ],
+   "notes": null,
+   "image": null,
+   "sources": [
+    "nslists",
+    "bulbapedia-xcheck",
+    "tcdb"
+   ]
+  },
+  {
+   "id": "topps-tv-series-2-83",
+   "number": "83",
+   "printedNumber": "83",
+   "name": "Farfetch'd",
+   "printedName": null,
+   "rarity": null,
+   "type": null,
+   "category": "pokemon",
+   "section": "main",
+   "secret": false,
+   "variants": [
+    "non-foil",
+    "silver-foil",
+    "rainbow-foil"
+   ],
+   "notes": null,
+   "image": null,
+   "sources": [
+    "nslists",
+    "bulbapedia-xcheck",
+    "tcdb"
+   ]
+  },
+  {
+   "id": "topps-tv-series-2-84",
+   "number": "84",
+   "printedNumber": "84",
+   "name": "Doduo",
+   "printedName": null,
+   "rarity": null,
+   "type": null,
+   "category": "pokemon",
+   "section": "main",
+   "secret": false,
+   "variants": [
+    "non-foil",
+    "silver-foil",
+    "rainbow-foil"
+   ],
+   "notes": null,
+   "image": null,
+   "sources": [
+    "nslists",
+    "bulbapedia-xcheck",
+    "tcdb"
+   ]
+  },
+  {
+   "id": "topps-tv-series-2-85",
+   "number": "85",
+   "printedNumber": "85",
+   "name": "Dodrio",
+   "printedName": null,
+   "rarity": null,
+   "type": null,
+   "category": "pokemon",
+   "section": "main",
+   "secret": false,
+   "variants": [
+    "non-foil",
+    "silver-foil",
+    "rainbow-foil"
+   ],
+   "notes": null,
+   "image": null,
+   "sources": [
+    "nslists",
+    "bulbapedia-xcheck",
+    "tcdb"
+   ]
+  },
+  {
+   "id": "topps-tv-series-2-86",
+   "number": "86",
+   "printedNumber": "86",
+   "name": "Seel",
+   "printedName": null,
+   "rarity": null,
+   "type": null,
+   "category": "pokemon",
+   "section": "main",
+   "secret": false,
+   "variants": [
+    "non-foil",
+    "silver-foil",
+    "rainbow-foil"
+   ],
+   "notes": null,
+   "image": null,
+   "sources": [
+    "nslists",
+    "bulbapedia-xcheck",
+    "tcdb"
+   ]
+  },
+  {
+   "id": "topps-tv-series-2-87",
+   "number": "87",
+   "printedNumber": "87",
+   "name": "Dewgong",
+   "printedName": null,
+   "rarity": null,
+   "type": null,
+   "category": "pokemon",
+   "section": "main",
+   "secret": false,
+   "variants": [
+    "non-foil",
+    "silver-foil",
+    "rainbow-foil"
+   ],
+   "notes": null,
+   "image": null,
+   "sources": [
+    "nslists",
+    "bulbapedia-xcheck",
+    "tcdb"
+   ]
+  },
+  {
+   "id": "topps-tv-series-2-88",
+   "number": "88",
+   "printedNumber": "88",
+   "name": "Grimer",
+   "printedName": null,
+   "rarity": null,
+   "type": null,
+   "category": "pokemon",
+   "section": "main",
+   "secret": false,
+   "variants": [
+    "non-foil",
+    "silver-foil",
+    "rainbow-foil"
+   ],
+   "notes": null,
+   "image": null,
+   "sources": [
+    "nslists",
+    "bulbapedia-xcheck",
+    "tcdb"
+   ]
+  },
+  {
+   "id": "topps-tv-series-2-89",
+   "number": "89",
+   "printedNumber": "89",
+   "name": "Muk",
+   "printedName": null,
+   "rarity": null,
+   "type": null,
+   "category": "pokemon",
+   "section": "main",
+   "secret": false,
+   "variants": [
+    "non-foil",
+    "silver-foil",
+    "rainbow-foil"
+   ],
+   "notes": null,
+   "image": null,
+   "sources": [
+    "nslists",
+    "bulbapedia-xcheck",
+    "tcdb"
+   ]
+  },
+  {
+   "id": "topps-tv-series-2-90",
+   "number": "90",
+   "printedNumber": "90",
+   "name": "Shellder",
+   "printedName": null,
+   "rarity": null,
+   "type": null,
+   "category": "pokemon",
+   "section": "main",
+   "secret": false,
+   "variants": [
+    "non-foil",
+    "silver-foil",
+    "rainbow-foil"
+   ],
+   "notes": null,
+   "image": null,
+   "sources": [
+    "nslists",
+    "bulbapedia-xcheck",
+    "tcdb"
+   ]
+  },
+  {
+   "id": "topps-tv-series-2-91",
+   "number": "91",
+   "printedNumber": "91",
+   "name": "Cloyster",
+   "printedName": null,
+   "rarity": null,
+   "type": null,
+   "category": "pokemon",
+   "section": "main",
+   "secret": false,
+   "variants": [
+    "non-foil",
+    "silver-foil",
+    "rainbow-foil"
+   ],
+   "notes": null,
+   "image": null,
+   "sources": [
+    "nslists",
+    "bulbapedia-xcheck",
+    "tcdb"
+   ]
+  },
+  {
+   "id": "topps-tv-series-2-92",
+   "number": "92",
+   "printedNumber": "92",
+   "name": "Gastly",
+   "printedName": null,
+   "rarity": null,
+   "type": null,
+   "category": "pokemon",
+   "section": "main",
+   "secret": false,
+   "variants": [
+    "non-foil",
+    "silver-foil",
+    "rainbow-foil"
+   ],
+   "notes": null,
+   "image": null,
+   "sources": [
+    "nslists",
+    "bulbapedia-xcheck",
+    "tcdb"
+   ]
+  },
+  {
+   "id": "topps-tv-series-2-93",
+   "number": "93",
+   "printedNumber": "93",
+   "name": "Haunter",
+   "printedName": null,
+   "rarity": null,
+   "type": null,
+   "category": "pokemon",
+   "section": "main",
+   "secret": false,
+   "variants": [
+    "non-foil",
+    "silver-foil",
+    "rainbow-foil"
+   ],
+   "notes": null,
+   "image": null,
+   "sources": [
+    "nslists",
+    "bulbapedia-xcheck",
+    "tcdb"
+   ]
+  },
+  {
+   "id": "topps-tv-series-2-94",
+   "number": "94",
+   "printedNumber": "94",
+   "name": "Gengar",
+   "printedName": null,
+   "rarity": null,
+   "type": null,
+   "category": "pokemon",
+   "section": "main",
+   "secret": false,
+   "variants": [
+    "non-foil",
+    "silver-foil",
+    "rainbow-foil"
+   ],
+   "notes": null,
+   "image": null,
+   "sources": [
+    "nslists",
+    "bulbapedia-xcheck",
+    "tcdb"
+   ]
+  },
+  {
+   "id": "topps-tv-series-2-95",
+   "number": "95",
+   "printedNumber": "95",
+   "name": "Onix",
+   "printedName": null,
+   "rarity": null,
+   "type": null,
+   "category": "pokemon",
+   "section": "main",
+   "secret": false,
+   "variants": [
+    "non-foil",
+    "silver-foil",
+    "rainbow-foil"
+   ],
+   "notes": null,
+   "image": null,
+   "sources": [
+    "nslists",
+    "bulbapedia-xcheck",
+    "tcdb"
+   ]
+  },
+  {
+   "id": "topps-tv-series-2-96",
+   "number": "96",
+   "printedNumber": "96",
+   "name": "Drowzee",
+   "printedName": null,
+   "rarity": null,
+   "type": null,
+   "category": "pokemon",
+   "section": "main",
+   "secret": false,
+   "variants": [
+    "non-foil",
+    "silver-foil",
+    "rainbow-foil"
+   ],
+   "notes": null,
+   "image": null,
+   "sources": [
+    "nslists",
+    "bulbapedia-xcheck",
+    "tcdb"
+   ]
+  },
+  {
+   "id": "topps-tv-series-2-97",
+   "number": "97",
+   "printedNumber": "97",
+   "name": "Hypno",
+   "printedName": null,
+   "rarity": null,
+   "type": null,
+   "category": "pokemon",
+   "section": "main",
+   "secret": false,
+   "variants": [
+    "non-foil",
+    "silver-foil",
+    "rainbow-foil"
+   ],
+   "notes": null,
+   "image": null,
+   "sources": [
+    "nslists",
+    "bulbapedia-xcheck",
+    "tcdb"
+   ]
+  },
+  {
+   "id": "topps-tv-series-2-98",
+   "number": "98",
+   "printedNumber": "98",
+   "name": "Krabby",
+   "printedName": null,
+   "rarity": null,
+   "type": null,
+   "category": "pokemon",
+   "section": "main",
+   "secret": false,
+   "variants": [
+    "non-foil",
+    "silver-foil",
+    "rainbow-foil"
+   ],
+   "notes": null,
+   "image": null,
+   "sources": [
+    "nslists",
+    "bulbapedia-xcheck",
+    "tcdb"
+   ]
+  },
+  {
+   "id": "topps-tv-series-2-99",
+   "number": "99",
+   "printedNumber": "99",
+   "name": "Kingler",
+   "printedName": null,
+   "rarity": null,
+   "type": null,
+   "category": "pokemon",
+   "section": "main",
+   "secret": false,
+   "variants": [
+    "non-foil",
+    "silver-foil",
+    "rainbow-foil"
+   ],
+   "notes": null,
+   "image": null,
+   "sources": [
+    "nslists",
+    "bulbapedia-xcheck",
+    "tcdb"
+   ]
+  },
+  {
+   "id": "topps-tv-series-2-100",
+   "number": "100",
+   "printedNumber": "100",
+   "name": "Voltorb",
+   "printedName": null,
+   "rarity": null,
+   "type": null,
+   "category": "pokemon",
+   "section": "main",
+   "secret": false,
+   "variants": [
+    "non-foil",
+    "silver-foil",
+    "rainbow-foil"
+   ],
+   "notes": null,
+   "image": null,
+   "sources": [
+    "nslists",
+    "bulbapedia-xcheck",
+    "tcdb"
+   ]
+  },
+  {
+   "id": "topps-tv-series-2-101",
+   "number": "101",
+   "printedNumber": "101",
+   "name": "Electrode",
+   "printedName": null,
+   "rarity": null,
+   "type": null,
+   "category": "pokemon",
+   "section": "main",
+   "secret": false,
+   "variants": [
+    "non-foil",
+    "silver-foil",
+    "rainbow-foil"
+   ],
+   "notes": null,
+   "image": null,
+   "sources": [
+    "nslists",
+    "bulbapedia-xcheck",
+    "tcdb"
+   ]
+  },
+  {
+   "id": "topps-tv-series-2-102",
+   "number": "102",
+   "printedNumber": "102",
+   "name": "Exeggcute",
+   "printedName": null,
+   "rarity": null,
+   "type": null,
+   "category": "pokemon",
+   "section": "main",
+   "secret": false,
+   "variants": [
+    "non-foil",
+    "silver-foil",
+    "rainbow-foil"
+   ],
+   "notes": null,
+   "image": null,
+   "sources": [
+    "nslists",
+    "bulbapedia-xcheck",
+    "tcdb"
+   ]
+  },
+  {
+   "id": "topps-tv-series-2-103",
+   "number": "103",
+   "printedNumber": "103",
+   "name": "Exeggutor",
+   "printedName": null,
+   "rarity": null,
+   "type": null,
+   "category": "pokemon",
+   "section": "main",
+   "secret": false,
+   "variants": [
+    "non-foil",
+    "silver-foil",
+    "rainbow-foil"
+   ],
+   "notes": null,
+   "image": null,
+   "sources": [
+    "nslists",
+    "bulbapedia-xcheck",
+    "tcdb"
+   ]
+  },
+  {
+   "id": "topps-tv-series-2-104",
+   "number": "104",
+   "printedNumber": "104",
+   "name": "Cubone",
+   "printedName": null,
+   "rarity": null,
+   "type": null,
+   "category": "pokemon",
+   "section": "main",
+   "secret": false,
+   "variants": [
+    "non-foil",
+    "silver-foil",
+    "rainbow-foil"
+   ],
+   "notes": null,
+   "image": null,
+   "sources": [
+    "nslists",
+    "bulbapedia-xcheck",
+    "tcdb"
+   ]
+  },
+  {
+   "id": "topps-tv-series-2-105",
+   "number": "105",
+   "printedNumber": "105",
+   "name": "Marowak",
+   "printedName": null,
+   "rarity": null,
+   "type": null,
+   "category": "pokemon",
+   "section": "main",
+   "secret": false,
+   "variants": [
+    "non-foil",
+    "silver-foil",
+    "rainbow-foil"
+   ],
+   "notes": null,
+   "image": null,
+   "sources": [
+    "nslists",
+    "bulbapedia-xcheck",
+    "tcdb"
+   ]
+  },
+  {
+   "id": "topps-tv-series-2-106",
+   "number": "106",
+   "printedNumber": "106",
+   "name": "Hitmonlee",
+   "printedName": null,
+   "rarity": null,
+   "type": null,
+   "category": "pokemon",
+   "section": "main",
+   "secret": false,
+   "variants": [
+    "non-foil",
+    "silver-foil",
+    "rainbow-foil"
+   ],
+   "notes": null,
+   "image": null,
+   "sources": [
+    "nslists",
+    "bulbapedia-xcheck",
+    "tcdb"
+   ]
+  },
+  {
+   "id": "topps-tv-series-2-107",
+   "number": "107",
+   "printedNumber": "107",
+   "name": "Hitmonchan",
+   "printedName": null,
+   "rarity": null,
+   "type": null,
+   "category": "pokemon",
+   "section": "main",
+   "secret": false,
+   "variants": [
+    "non-foil",
+    "silver-foil",
+    "rainbow-foil"
+   ],
+   "notes": null,
+   "image": null,
+   "sources": [
+    "nslists",
+    "bulbapedia-xcheck",
+    "tcdb"
+   ]
+  },
+  {
+   "id": "topps-tv-series-2-108",
+   "number": "108",
+   "printedNumber": "108",
+   "name": "Lickitung",
+   "printedName": null,
+   "rarity": null,
+   "type": null,
+   "category": "pokemon",
+   "section": "main",
+   "secret": false,
+   "variants": [
+    "non-foil",
+    "silver-foil",
+    "rainbow-foil"
+   ],
+   "notes": null,
+   "image": null,
+   "sources": [
+    "nslists",
+    "bulbapedia-xcheck",
+    "tcdb"
+   ]
+  },
+  {
+   "id": "topps-tv-series-2-109",
+   "number": "109",
+   "printedNumber": "109",
+   "name": "Koffing",
+   "printedName": null,
+   "rarity": null,
+   "type": null,
+   "category": "pokemon",
+   "section": "main",
+   "secret": false,
+   "variants": [
+    "non-foil",
+    "silver-foil",
+    "rainbow-foil"
+   ],
+   "notes": null,
+   "image": null,
+   "sources": [
+    "nslists",
+    "bulbapedia-xcheck",
+    "tcdb"
+   ]
+  },
+  {
+   "id": "topps-tv-series-2-110",
+   "number": "110",
+   "printedNumber": "110",
+   "name": "Weezing",
+   "printedName": null,
+   "rarity": null,
+   "type": null,
+   "category": "pokemon",
+   "section": "main",
+   "secret": false,
+   "variants": [
+    "non-foil",
+    "silver-foil",
+    "rainbow-foil"
+   ],
+   "notes": null,
+   "image": null,
+   "sources": [
+    "nslists",
+    "bulbapedia-xcheck",
+    "tcdb"
+   ]
+  },
+  {
+   "id": "topps-tv-series-2-111",
+   "number": "111",
+   "printedNumber": "111",
+   "name": "Rhyhorn",
+   "printedName": null,
+   "rarity": null,
+   "type": null,
+   "category": "pokemon",
+   "section": "main",
+   "secret": false,
+   "variants": [
+    "non-foil",
+    "silver-foil",
+    "rainbow-foil"
+   ],
+   "notes": null,
+   "image": null,
+   "sources": [
+    "nslists",
+    "bulbapedia-xcheck",
+    "tcdb"
+   ]
+  },
+  {
+   "id": "topps-tv-series-2-112",
+   "number": "112",
+   "printedNumber": "112",
+   "name": "Rhydon",
+   "printedName": null,
+   "rarity": null,
+   "type": null,
+   "category": "pokemon",
+   "section": "main",
+   "secret": false,
+   "variants": [
+    "non-foil",
+    "silver-foil",
+    "rainbow-foil"
+   ],
+   "notes": null,
+   "image": null,
+   "sources": [
+    "nslists",
+    "bulbapedia-xcheck",
+    "tcdb"
+   ]
+  },
+  {
+   "id": "topps-tv-series-2-113",
+   "number": "113",
+   "printedNumber": "113",
+   "name": "Chansey",
+   "printedName": null,
+   "rarity": null,
+   "type": null,
+   "category": "pokemon",
+   "section": "main",
+   "secret": false,
+   "variants": [
+    "non-foil",
+    "silver-foil",
+    "rainbow-foil"
+   ],
+   "notes": null,
+   "image": null,
+   "sources": [
+    "nslists",
+    "bulbapedia-xcheck",
+    "tcdb"
+   ]
+  },
+  {
+   "id": "topps-tv-series-2-114",
+   "number": "114",
+   "printedNumber": "114",
+   "name": "Tangela",
+   "printedName": null,
+   "rarity": null,
+   "type": null,
+   "category": "pokemon",
+   "section": "main",
+   "secret": false,
+   "variants": [
+    "non-foil",
+    "silver-foil",
+    "rainbow-foil"
+   ],
+   "notes": null,
+   "image": null,
+   "sources": [
+    "nslists",
+    "bulbapedia-xcheck",
+    "tcdb"
+   ]
+  },
+  {
+   "id": "topps-tv-series-2-115",
+   "number": "115",
+   "printedNumber": "115",
+   "name": "Kangaskhan",
+   "printedName": null,
+   "rarity": null,
+   "type": null,
+   "category": "pokemon",
+   "section": "main",
+   "secret": false,
+   "variants": [
+    "non-foil",
+    "silver-foil",
+    "rainbow-foil"
+   ],
+   "notes": null,
+   "image": null,
+   "sources": [
+    "nslists",
+    "bulbapedia-xcheck",
+    "tcdb"
+   ]
+  },
+  {
+   "id": "topps-tv-series-2-116",
+   "number": "116",
+   "printedNumber": "116",
+   "name": "Horsea",
+   "printedName": null,
+   "rarity": null,
+   "type": null,
+   "category": "pokemon",
+   "section": "main",
+   "secret": false,
+   "variants": [
+    "non-foil",
+    "silver-foil",
+    "rainbow-foil"
+   ],
+   "notes": null,
+   "image": null,
+   "sources": [
+    "nslists",
+    "bulbapedia-xcheck",
+    "tcdb"
+   ]
+  },
+  {
+   "id": "topps-tv-series-2-117",
+   "number": "117",
+   "printedNumber": "117",
+   "name": "Seadra",
+   "printedName": null,
+   "rarity": null,
+   "type": null,
+   "category": "pokemon",
+   "section": "main",
+   "secret": false,
+   "variants": [
+    "non-foil",
+    "silver-foil",
+    "rainbow-foil"
+   ],
+   "notes": null,
+   "image": null,
+   "sources": [
+    "nslists",
+    "bulbapedia-xcheck",
+    "tcdb"
+   ]
+  },
+  {
+   "id": "topps-tv-series-2-hv1",
+   "number": "HV1",
+   "printedNumber": "HV1",
+   "name": "Ash Ketchum",
+   "printedName": null,
+   "rarity": null,
+   "type": null,
+   "category": "heroes-and-villains",
+   "section": "main",
+   "secret": false,
+   "variants": [
+    "non-foil",
+    "silver-foil",
+    "rainbow-foil"
+   ],
+   "notes": null,
+   "image": null,
+   "sources": [
+    "nslists",
+    "bulbapedia-xcheck",
+    "tcdb"
+   ]
+  },
+  {
+   "id": "topps-tv-series-2-hv2",
+   "number": "HV2",
+   "printedNumber": "HV2",
+   "name": "Team Rocket: Jesse",
+   "printedName": null,
+   "rarity": null,
+   "type": null,
+   "category": "heroes-and-villains",
+   "section": "main",
+   "secret": false,
+   "variants": [
+    "non-foil",
+    "silver-foil",
+    "rainbow-foil"
+   ],
+   "notes": null,
+   "image": null,
+   "sources": [
+    "nslists",
+    "bulbapedia-xcheck",
+    "tcdb"
+   ]
+  },
+  {
+   "id": "topps-tv-series-2-hv3",
+   "number": "HV3",
+   "printedNumber": "HV3",
+   "name": "Todd",
+   "printedName": null,
+   "rarity": null,
+   "type": null,
+   "category": "heroes-and-villains",
+   "section": "main",
+   "secret": false,
+   "variants": [
+    "non-foil",
+    "silver-foil",
+    "rainbow-foil"
+   ],
+   "notes": "Bulbapedia names this \"Todd the Photographer\".",
+   "image": null,
+   "sources": [
+    "nslists",
+    "bulbapedia-xcheck",
+    "tcdb"
+   ]
+  },
+  {
+   "id": "topps-tv-series-2-hv4",
+   "number": "HV4",
+   "printedNumber": "HV4",
+   "name": "Team Rocket: James",
+   "printedName": null,
+   "rarity": null,
+   "type": null,
+   "category": "heroes-and-villains",
+   "section": "main",
+   "secret": false,
+   "variants": [
+    "non-foil",
+    "silver-foil",
+    "rainbow-foil"
+   ],
+   "notes": null,
+   "image": null,
+   "sources": [
+    "nslists",
+    "bulbapedia-xcheck",
+    "tcdb"
+   ]
+  },
+  {
+   "id": "topps-tv-series-2-hv5",
+   "number": "HV5",
+   "printedNumber": "HV5",
+   "name": "Team Rocket: Cassidy",
+   "printedName": null,
+   "rarity": null,
+   "type": null,
+   "category": "heroes-and-villains",
+   "section": "main",
+   "secret": false,
+   "variants": [
+    "non-foil",
+    "silver-foil",
+    "rainbow-foil"
+   ],
+   "notes": null,
+   "image": null,
+   "sources": [
+    "nslists",
+    "bulbapedia-xcheck",
+    "tcdb"
+   ]
+  },
+  {
+   "id": "topps-tv-series-2-ep1",
+   "number": "EP1",
+   "printedNumber": "EP1",
+   "name": "Pokémon - I Choose You!",
+   "printedName": null,
+   "rarity": null,
+   "type": null,
+   "category": "episode",
+   "section": "main",
+   "secret": false,
+   "variants": [
+    "non-foil",
+    "silver-foil",
+    "rainbow-foil"
+   ],
+   "notes": null,
+   "image": null,
+   "sources": [
+    "nslists",
+    "bulbapedia-xcheck",
+    "tcdb"
+   ]
+  },
+  {
+   "id": "topps-tv-series-2-ep2",
+   "number": "EP2",
+   "printedNumber": "EP2",
+   "name": "Pokémon Emergency",
+   "printedName": null,
+   "rarity": null,
+   "type": null,
+   "category": "episode",
+   "section": "main",
+   "secret": false,
+   "variants": [
+    "non-foil",
+    "silver-foil",
+    "rainbow-foil"
+   ],
+   "notes": null,
+   "image": null,
+   "sources": [
+    "nslists",
+    "bulbapedia-xcheck",
+    "tcdb"
+   ]
+  },
+  {
+   "id": "topps-tv-series-2-ep3",
+   "number": "EP3",
+   "printedNumber": "EP3",
+   "name": "Ash Catches a Pokémon",
+   "printedName": null,
+   "rarity": null,
+   "type": null,
+   "category": "episode",
+   "section": "main",
+   "secret": false,
+   "variants": [
+    "non-foil",
+    "silver-foil",
+    "rainbow-foil"
+   ],
+   "notes": null,
+   "image": null,
+   "sources": [
+    "nslists",
+    "bulbapedia-xcheck",
+    "tcdb"
+   ]
+  },
+  {
+   "id": "topps-tv-series-2-ep4",
+   "number": "EP4",
+   "printedNumber": "EP4",
+   "name": "Challenge of the Samurai",
+   "printedName": null,
+   "rarity": null,
+   "type": null,
+   "category": "episode",
+   "section": "main",
+   "secret": false,
+   "variants": [
+    "non-foil",
+    "silver-foil",
+    "rainbow-foil"
+   ],
+   "notes": null,
+   "image": null,
+   "sources": [
+    "nslists",
+    "bulbapedia-xcheck",
+    "tcdb"
+   ]
+  },
+  {
+   "id": "topps-tv-series-2-ep5",
+   "number": "EP5",
+   "printedNumber": "EP5",
+   "name": "Showdown in Pewter City",
+   "printedName": null,
+   "rarity": null,
+   "type": null,
+   "category": "episode",
+   "section": "main",
+   "secret": false,
+   "variants": [
+    "non-foil",
+    "silver-foil",
+    "rainbow-foil"
+   ],
+   "notes": null,
+   "image": null,
+   "sources": [
+    "nslists",
+    "bulbapedia-xcheck",
+    "tcdb"
+   ]
+  },
+  {
+   "id": "topps-tv-series-2-ep6",
+   "number": "EP6",
+   "printedNumber": "EP6",
+   "name": "Clefairy and the Moon Stone",
+   "printedName": null,
+   "rarity": null,
+   "type": null,
+   "category": "episode",
+   "section": "main",
+   "secret": false,
+   "variants": [
+    "non-foil",
+    "silver-foil",
+    "rainbow-foil"
+   ],
+   "notes": null,
+   "image": null,
+   "sources": [
+    "nslists",
+    "bulbapedia-xcheck",
+    "tcdb"
+   ]
+  },
+  {
+   "id": "topps-tv-series-2-ep7",
+   "number": "EP7",
+   "printedNumber": "EP7",
+   "name": "The Water Flowers of Cerulean City",
+   "printedName": null,
+   "rarity": null,
+   "type": null,
+   "category": "episode",
+   "section": "main",
+   "secret": false,
+   "variants": [
+    "non-foil",
+    "silver-foil",
+    "rainbow-foil"
+   ],
+   "notes": null,
+   "image": null,
+   "sources": [
+    "nslists",
+    "bulbapedia-xcheck",
+    "tcdb"
+   ]
+  },
+  {
+   "id": "topps-tv-series-2-ep8",
+   "number": "EP8",
+   "printedNumber": "EP8",
+   "name": "The Path to the Pokémon League",
+   "printedName": null,
+   "rarity": null,
+   "type": null,
+   "category": "episode",
+   "section": "main",
+   "secret": false,
+   "variants": [
+    "non-foil",
+    "silver-foil",
+    "rainbow-foil"
+   ],
+   "notes": null,
+   "image": null,
+   "sources": [
+    "nslists",
+    "bulbapedia-xcheck",
+    "tcdb"
+   ]
+  },
+  {
+   "id": "topps-tv-series-2-ep9",
+   "number": "EP9",
+   "printedNumber": "EP9",
+   "name": "The School of Hard Knocks",
+   "printedName": null,
+   "rarity": null,
+   "type": null,
+   "category": "episode",
+   "section": "main",
+   "secret": false,
+   "variants": [
+    "non-foil",
+    "silver-foil",
+    "rainbow-foil"
+   ],
+   "notes": null,
+   "image": null,
+   "sources": [
+    "nslists",
+    "bulbapedia-xcheck",
+    "tcdb"
+   ]
+  },
+  {
+   "id": "topps-tv-series-2-ep10",
+   "number": "EP10",
+   "printedNumber": "EP10",
+   "name": "Bulbasaur and the Hidden Village",
+   "printedName": null,
+   "rarity": null,
+   "type": null,
+   "category": "episode",
+   "section": "main",
+   "secret": false,
+   "variants": [
+    "non-foil",
+    "silver-foil",
+    "rainbow-foil"
+   ],
+   "notes": null,
+   "image": null,
+   "sources": [
+    "nslists",
+    "bulbapedia-xcheck",
+    "tcdb"
+   ]
+  },
+  {
+   "id": "topps-tv-series-2-ep11",
+   "number": "EP11",
+   "printedNumber": "EP11",
+   "name": "Charmander - The Stray Pokémon",
+   "printedName": null,
+   "rarity": null,
+   "type": null,
+   "category": "episode",
+   "section": "main",
+   "secret": false,
+   "variants": [
+    "non-foil",
+    "silver-foil",
+    "rainbow-foil"
+   ],
+   "notes": null,
+   "image": null,
+   "sources": [
+    "nslists",
+    "bulbapedia-xcheck",
+    "tcdb"
+   ]
+  },
+  {
+   "id": "topps-tv-series-2-ep12",
+   "number": "EP12",
+   "printedNumber": "EP12",
+   "name": "Here Comes the Squirtle Squad",
+   "printedName": null,
+   "rarity": null,
+   "type": null,
+   "category": "episode",
+   "section": "main",
+   "secret": false,
+   "variants": [
+    "non-foil",
+    "silver-foil",
+    "rainbow-foil"
+   ],
+   "notes": null,
+   "image": null,
+   "sources": [
+    "nslists",
+    "bulbapedia-xcheck",
+    "tcdb"
+   ]
+  },
+  {
+   "id": "topps-tv-series-2-ep13",
+   "number": "EP13",
+   "printedNumber": "EP13",
+   "name": "Mystery at the Lighthouse",
+   "printedName": null,
+   "rarity": null,
+   "type": null,
+   "category": "episode",
+   "section": "main",
+   "secret": false,
+   "variants": [
+    "non-foil",
+    "silver-foil",
+    "rainbow-foil"
+   ],
+   "notes": null,
+   "image": null,
+   "sources": [
+    "nslists",
+    "bulbapedia-xcheck",
+    "tcdb"
+   ]
+  },
+  {
+   "id": "topps-tv-series-2-ep14",
+   "number": "EP14",
+   "printedNumber": "EP14",
+   "name": "Electric Shock Showdown",
+   "printedName": null,
+   "rarity": null,
+   "type": null,
+   "category": "episode",
+   "section": "main",
+   "secret": false,
+   "variants": [
+    "non-foil",
+    "silver-foil",
+    "rainbow-foil"
+   ],
+   "notes": null,
+   "image": null,
+   "sources": [
+    "nslists",
+    "bulbapedia-xcheck",
+    "tcdb"
+   ]
+  },
+  {
+   "id": "topps-tv-series-2-ep15",
+   "number": "EP15",
+   "printedNumber": "EP15",
+   "name": "Battle Aboard the St. Anne",
+   "printedName": null,
+   "rarity": null,
+   "type": null,
+   "category": "episode",
+   "section": "main",
+   "secret": false,
+   "variants": [
+    "non-foil",
+    "silver-foil",
+    "rainbow-foil"
+   ],
+   "notes": null,
+   "image": null,
+   "sources": [
+    "nslists",
+    "bulbapedia-xcheck",
+    "tcdb"
+   ]
+  },
+  {
+   "id": "topps-tv-series-2-ep16",
+   "number": "EP16",
+   "printedNumber": "EP16",
+   "name": "Pokémon Shipwreck",
+   "printedName": null,
+   "rarity": null,
+   "type": null,
+   "category": "episode",
+   "section": "main",
+   "secret": false,
+   "variants": [
+    "non-foil",
+    "silver-foil",
+    "rainbow-foil"
+   ],
+   "notes": null,
+   "image": null,
+   "sources": [
+    "nslists",
+    "bulbapedia-xcheck",
+    "tcdb"
+   ]
+  },
+  {
+   "id": "topps-tv-series-2-ep17",
+   "number": "EP17",
+   "printedNumber": "EP17",
+   "name": "Island of the Giant Pokémon",
+   "printedName": null,
+   "rarity": null,
+   "type": null,
+   "category": "episode",
+   "section": "main",
+   "secret": false,
+   "variants": [
+    "non-foil",
+    "silver-foil",
+    "rainbow-foil"
+   ],
+   "notes": null,
+   "image": null,
+   "sources": [
+    "nslists",
+    "bulbapedia-xcheck",
+    "tcdb"
+   ]
+  },
+  {
+   "id": "topps-tv-series-2-ep18",
+   "number": "EP18",
+   "printedNumber": "EP18",
+   "name": "Tentacool and Tentacruel",
+   "printedName": null,
+   "rarity": null,
+   "type": null,
+   "category": "episode",
+   "section": "main",
+   "secret": false,
+   "variants": [
+    "non-foil",
+    "silver-foil",
+    "rainbow-foil"
+   ],
+   "notes": null,
+   "image": null,
+   "sources": [
+    "nslists",
+    "bulbapedia-xcheck",
+    "tcdb"
+   ]
+  },
+  {
+   "id": "topps-tv-series-2-ep19",
+   "number": "EP19",
+   "printedNumber": "EP19",
+   "name": "The Ghost of Maiden Peak",
+   "printedName": null,
+   "rarity": null,
+   "type": null,
+   "category": "episode",
+   "section": "main",
+   "secret": false,
+   "variants": [
+    "non-foil",
+    "silver-foil",
+    "rainbow-foil"
+   ],
+   "notes": null,
+   "image": null,
+   "sources": [
+    "nslists",
+    "bulbapedia-xcheck",
+    "tcdb"
+   ]
+  },
+  {
+   "id": "topps-tv-series-2-ep20",
+   "number": "EP20",
+   "printedNumber": "EP20",
+   "name": "Bye, Bye Butterfree",
+   "printedName": null,
+   "rarity": null,
+   "type": null,
+   "category": "episode",
+   "section": "main",
+   "secret": false,
+   "variants": [
+    "non-foil",
+    "silver-foil",
+    "rainbow-foil"
+   ],
+   "notes": null,
+   "image": null,
+   "sources": [
+    "nslists",
+    "bulbapedia-xcheck",
+    "tcdb"
+   ]
+  },
+  {
+   "id": "topps-tv-series-2-ep21",
+   "number": "EP21",
+   "printedNumber": "EP21",
+   "name": "Abra and the Psychic Showdown",
+   "printedName": null,
+   "rarity": null,
+   "type": null,
+   "category": "episode",
+   "section": "main",
+   "secret": false,
+   "variants": [
+    "non-foil",
+    "silver-foil",
+    "rainbow-foil"
+   ],
+   "notes": null,
+   "image": null,
+   "sources": [
+    "nslists",
+    "bulbapedia-xcheck",
+    "tcdb"
+   ]
+  },
+  {
+   "id": "topps-tv-series-2-ep22",
+   "number": "EP22",
+   "printedNumber": "EP22",
+   "name": "The Tower of Terror",
+   "printedName": null,
+   "rarity": null,
+   "type": null,
+   "category": "episode",
+   "section": "main",
+   "secret": false,
+   "variants": [
+    "non-foil",
+    "silver-foil",
+    "rainbow-foil"
+   ],
+   "notes": null,
+   "image": null,
+   "sources": [
+    "nslists",
+    "bulbapedia-xcheck",
+    "tcdb"
+   ]
+  },
+  {
+   "id": "topps-tv-series-2-ep23",
+   "number": "EP23",
+   "printedNumber": "EP23",
+   "name": "Haunter vs. Kadabra",
+   "printedName": null,
+   "rarity": null,
+   "type": null,
+   "category": "episode",
+   "section": "main",
+   "secret": false,
+   "variants": [
+    "non-foil",
+    "silver-foil",
+    "rainbow-foil"
+   ],
+   "notes": null,
+   "image": null,
+   "sources": [
+    "nslists",
+    "bulbapedia-xcheck",
+    "tcdb"
+   ]
+  },
+  {
+   "id": "topps-tv-series-2-ep24",
+   "number": "EP24",
+   "printedNumber": "EP24",
+   "name": "Primeape Goes Bananas",
+   "printedName": null,
+   "rarity": null,
+   "type": null,
+   "category": "episode",
+   "section": "main",
+   "secret": false,
+   "variants": [
+    "non-foil",
+    "silver-foil",
+    "rainbow-foil"
+   ],
+   "notes": null,
+   "image": null,
+   "sources": [
+    "nslists",
+    "bulbapedia-xcheck",
+    "tcdb"
+   ]
+  },
+  {
+   "id": "topps-tv-series-2-ep25",
+   "number": "EP25",
+   "printedNumber": "EP25",
+   "name": "Pokémon Scent-Sation",
+   "printedName": null,
+   "rarity": null,
+   "type": null,
+   "category": "episode",
+   "section": "main",
+   "secret": false,
+   "variants": [
+    "non-foil",
+    "silver-foil",
+    "rainbow-foil"
+   ],
+   "notes": null,
+   "image": null,
+   "sources": [
+    "nslists",
+    "bulbapedia-xcheck",
+    "tcdb"
+   ]
+  },
+  {
+   "id": "topps-tv-series-2-cl",
+   "number": "CL",
+   "printedNumber": "unnumbered",
+   "name": "Checklist",
+   "printedName": null,
+   "rarity": null,
+   "type": null,
+   "category": "checklist",
+   "section": "main",
+   "secret": false,
+   "variants": [
+    "non-foil",
+    "silver-foil",
+    "rainbow-foil"
+   ],
+   "notes": "Unnumbered checklist card; TCDB files it as NNO.",
+   "image": null,
+   "sources": [
+    "nslists",
+    "bulbapedia-xcheck"
+   ]
+  },
+  {
+   "id": "topps-tv-series-2-s1",
+   "number": "S1",
+   "printedNumber": "1 of 10",
+   "name": "Wartortle",
+   "printedName": null,
+   "rarity": null,
+   "type": null,
+   "category": "insert-stick-on",
+   "section": "insert",
+   "secret": false,
+   "variants": [
+    "stick-on"
+   ],
+   "notes": "Pokédex #08.",
+   "image": null,
+   "sources": [
+    "nslists",
+    "bulbapedia-xcheck"
+   ]
+  },
+  {
+   "id": "topps-tv-series-2-s2",
+   "number": "S2",
+   "printedNumber": "2 of 10",
+   "name": "Nidoking",
+   "printedName": null,
+   "rarity": null,
+   "type": null,
+   "category": "insert-stick-on",
+   "section": "insert",
+   "secret": false,
+   "variants": [
+    "stick-on"
+   ],
+   "notes": "Pokédex #34.",
+   "image": null,
+   "sources": [
+    "nslists",
+    "bulbapedia-xcheck"
+   ]
+  },
+  {
+   "id": "topps-tv-series-2-s3",
+   "number": "S3",
+   "printedNumber": "3 of 10",
+   "name": "Poliwhirl",
+   "printedName": null,
+   "rarity": null,
+   "type": null,
+   "category": "insert-stick-on",
+   "section": "insert",
+   "secret": false,
+   "variants": [
+    "stick-on"
+   ],
+   "notes": "Pokédex #61.",
+   "image": null,
+   "sources": [
+    "nslists",
+    "bulbapedia-xcheck"
+   ]
+  },
+  {
+   "id": "topps-tv-series-2-s4",
+   "number": "S4",
+   "printedNumber": "4 of 10",
+   "name": "Arbok",
+   "printedName": null,
+   "rarity": null,
+   "type": null,
+   "category": "insert-stick-on",
+   "section": "insert",
+   "secret": false,
+   "variants": [
+    "stick-on"
+   ],
+   "notes": "Pokédex #24.",
+   "image": null,
+   "sources": [
+    "nslists",
+    "bulbapedia-xcheck"
+   ]
+  },
+  {
+   "id": "topps-tv-series-2-s5",
+   "number": "S5",
+   "printedNumber": "5 of 10",
+   "name": "Ditto",
+   "printedName": null,
+   "rarity": null,
+   "type": null,
+   "category": "insert-stick-on",
+   "section": "insert",
+   "secret": false,
+   "variants": [
+    "stick-on"
+   ],
+   "notes": "Pokédex #132.",
+   "image": null,
+   "sources": [
+    "nslists",
+    "bulbapedia-xcheck"
+   ]
+  },
+  {
+   "id": "topps-tv-series-2-s6",
+   "number": "S6",
+   "printedNumber": "6 of 10",
+   "name": "Jigglypuff",
+   "printedName": null,
+   "rarity": null,
+   "type": null,
+   "category": "insert-stick-on",
+   "section": "insert",
+   "secret": false,
+   "variants": [
+    "stick-on"
+   ],
+   "notes": "Pokédex #39.",
+   "image": null,
+   "sources": [
+    "nslists",
+    "bulbapedia-xcheck"
+   ]
+  },
+  {
+   "id": "topps-tv-series-2-s7",
+   "number": "S7",
+   "printedNumber": "7 of 10",
+   "name": "Geodude",
+   "printedName": null,
+   "rarity": null,
+   "type": null,
+   "category": "insert-stick-on",
+   "section": "insert",
+   "secret": false,
+   "variants": [
+    "stick-on"
+   ],
+   "notes": "Pokédex #74.",
+   "image": null,
+   "sources": [
+    "nslists",
+    "bulbapedia-xcheck"
+   ]
+  },
+  {
+   "id": "topps-tv-series-2-s8",
+   "number": "S8",
+   "printedNumber": "8 of 10",
+   "name": "Pikachu",
+   "printedName": null,
+   "rarity": null,
+   "type": null,
+   "category": "insert-stick-on",
+   "section": "insert",
+   "secret": false,
+   "variants": [
+    "stick-on"
+   ],
+   "notes": "Pokédex #25.",
+   "image": null,
+   "sources": [
+    "nslists",
+    "bulbapedia-xcheck"
+   ]
+  },
+  {
+   "id": "topps-tv-series-2-s9",
+   "number": "S9",
+   "printedNumber": "9 of 10",
+   "name": "Rattata",
+   "printedName": null,
+   "rarity": null,
+   "type": null,
+   "category": "insert-stick-on",
+   "section": "insert",
+   "secret": false,
+   "variants": [
+    "stick-on"
+   ],
+   "notes": "Pokédex #19.",
+   "image": null,
+   "sources": [
+    "nslists",
+    "bulbapedia-xcheck"
+   ]
+  },
+  {
+   "id": "topps-tv-series-2-s10",
+   "number": "S10",
+   "printedNumber": "10 of 10",
+   "name": "Charmander",
+   "printedName": null,
+   "rarity": null,
+   "type": null,
+   "category": "insert-stick-on",
+   "section": "insert",
+   "secret": false,
+   "variants": [
+    "stick-on"
+   ],
+   "notes": "Pokédex #04.",
+   "image": null,
+   "sources": [
+    "nslists",
+    "bulbapedia-xcheck"
+   ]
+  },
+  {
+   "id": "topps-tv-series-2-pc1",
+   "number": "PC1",
+   "printedNumber": "PC1",
+   "name": "Pikachu",
+   "printedName": null,
+   "rarity": null,
+   "type": null,
+   "category": "insert-clear",
+   "section": "insert",
+   "secret": false,
+   "variants": [
+    "clear"
+   ],
+   "notes": "Pokédex #25.",
+   "image": null,
+   "sources": [
+    "nslists",
+    "bulbapedia-xcheck"
+   ]
+  },
+  {
+   "id": "topps-tv-series-2-pc2",
+   "number": "PC2",
+   "printedNumber": "PC2",
+   "name": "Bulbasaur",
+   "printedName": null,
+   "rarity": null,
+   "type": null,
+   "category": "insert-clear",
+   "section": "insert",
+   "secret": false,
+   "variants": [
+    "clear"
+   ],
+   "notes": "Pokédex #01.",
+   "image": null,
+   "sources": [
+    "nslists",
+    "bulbapedia-xcheck"
+   ]
+  },
+  {
+   "id": "topps-tv-series-2-pc3",
+   "number": "PC3",
+   "printedNumber": "PC3",
+   "name": "Charizard",
+   "printedName": null,
+   "rarity": null,
+   "type": null,
+   "category": "insert-clear",
+   "section": "insert",
+   "secret": false,
+   "variants": [
+    "clear"
+   ],
+   "notes": "Pokédex #06.",
+   "image": null,
+   "sources": [
+    "nslists",
+    "bulbapedia-xcheck"
+   ]
+  },
+  {
+   "id": "topps-tv-series-2-pc4",
+   "number": "PC4",
+   "printedNumber": "PC4",
+   "name": "Squirtle",
+   "printedName": null,
+   "rarity": null,
+   "type": null,
+   "category": "insert-clear",
+   "section": "insert",
+   "secret": false,
+   "variants": [
+    "clear"
+   ],
+   "notes": "Pokédex #07.",
+   "image": null,
+   "sources": [
+    "nslists",
+    "bulbapedia-xcheck"
+   ]
+  },
+  {
+   "id": "topps-tv-series-2-pc5",
+   "number": "PC5",
+   "printedNumber": "PC5",
+   "name": "Mewtwo",
+   "printedName": null,
+   "rarity": null,
+   "type": null,
+   "category": "insert-clear",
+   "section": "insert",
+   "secret": false,
+   "variants": [
+    "clear"
+   ],
+   "notes": "Pokédex #150.",
+   "image": null,
+   "sources": [
+    "nslists",
+    "bulbapedia-xcheck"
+   ]
+  },
+  {
+   "id": "topps-tv-series-2-ev1",
+   "number": "EV1",
+   "printedNumber": "EV1 of 12",
+   "name": "Caterpie",
+   "printedName": null,
+   "rarity": null,
+   "type": null,
+   "category": "insert-die-cut",
+   "section": "insert",
+   "secret": false,
+   "variants": [
+    "die-cut"
+   ],
+   "notes": "Pokédex #10.",
+   "image": null,
+   "sources": [
+    "nslists",
+    "bulbapedia-xcheck"
+   ]
+  },
+  {
+   "id": "topps-tv-series-2-ev2",
+   "number": "EV2",
+   "printedNumber": "EV2 of 12",
+   "name": "Metapod",
+   "printedName": null,
+   "rarity": null,
+   "type": null,
+   "category": "insert-die-cut",
+   "section": "insert",
+   "secret": false,
+   "variants": [
+    "die-cut"
+   ],
+   "notes": "Pokédex #11.",
+   "image": null,
+   "sources": [
+    "nslists",
+    "bulbapedia-xcheck"
+   ]
+  },
+  {
+   "id": "topps-tv-series-2-ev3",
+   "number": "EV3",
+   "printedNumber": "EV3 of 12",
+   "name": "Butterfree",
+   "printedName": null,
+   "rarity": null,
+   "type": null,
+   "category": "insert-die-cut",
+   "section": "insert",
+   "secret": false,
+   "variants": [
+    "die-cut"
+   ],
+   "notes": "Pokédex #12.",
+   "image": null,
+   "sources": [
+    "nslists",
+    "bulbapedia-xcheck"
+   ]
+  },
+  {
+   "id": "topps-tv-series-2-ev4",
+   "number": "EV4",
+   "printedNumber": "EV4 of 12",
+   "name": "Oddish",
+   "printedName": null,
+   "rarity": null,
+   "type": null,
+   "category": "insert-die-cut",
+   "section": "insert",
+   "secret": false,
+   "variants": [
+    "die-cut"
+   ],
+   "notes": "Pokédex #43.",
+   "image": null,
+   "sources": [
+    "nslists",
+    "bulbapedia-xcheck"
+   ]
+  },
+  {
+   "id": "topps-tv-series-2-ev5",
+   "number": "EV5",
+   "printedNumber": "EV5 of 12",
+   "name": "Gloom",
+   "printedName": null,
+   "rarity": null,
+   "type": null,
+   "category": "insert-die-cut",
+   "section": "insert",
+   "secret": false,
+   "variants": [
+    "die-cut"
+   ],
+   "notes": "Pokédex #44.",
+   "image": null,
+   "sources": [
+    "nslists",
+    "bulbapedia-xcheck"
+   ]
+  },
+  {
+   "id": "topps-tv-series-2-ev6",
+   "number": "EV6",
+   "printedNumber": "EV6 of 12",
+   "name": "Vileplume",
+   "printedName": null,
+   "rarity": null,
+   "type": null,
+   "category": "insert-die-cut",
+   "section": "insert",
+   "secret": false,
+   "variants": [
+    "die-cut"
+   ],
+   "notes": "Pokédex #45.",
+   "image": null,
+   "sources": [
+    "nslists",
+    "bulbapedia-xcheck"
+   ]
+  },
+  {
+   "id": "topps-tv-series-2-ev7",
+   "number": "EV7",
+   "printedNumber": "EV7 of 12",
+   "name": "Abra",
+   "printedName": null,
+   "rarity": null,
+   "type": null,
+   "category": "insert-die-cut",
+   "section": "insert",
+   "secret": false,
+   "variants": [
+    "die-cut"
+   ],
+   "notes": "Pokédex #63.",
+   "image": null,
+   "sources": [
+    "nslists",
+    "bulbapedia-xcheck"
+   ]
+  },
+  {
+   "id": "topps-tv-series-2-ev8",
+   "number": "EV8",
+   "printedNumber": "EV8 of 12",
+   "name": "Kadabra",
+   "printedName": null,
+   "rarity": null,
+   "type": null,
+   "category": "insert-die-cut",
+   "section": "insert",
+   "secret": false,
+   "variants": [
+    "die-cut"
+   ],
+   "notes": "Pokédex #64.",
+   "image": null,
+   "sources": [
+    "nslists",
+    "bulbapedia-xcheck"
+   ]
+  },
+  {
+   "id": "topps-tv-series-2-ev9",
+   "number": "EV9",
+   "printedNumber": "EV9 of 12",
+   "name": "Alakazam",
+   "printedName": null,
+   "rarity": null,
+   "type": null,
+   "category": "insert-die-cut",
+   "section": "insert",
+   "secret": false,
+   "variants": [
+    "die-cut"
+   ],
+   "notes": "Pokédex #65.",
+   "image": null,
+   "sources": [
+    "nslists",
+    "bulbapedia-xcheck"
+   ]
+  },
+  {
+   "id": "topps-tv-series-2-ev10",
+   "number": "EV10",
+   "printedNumber": "EV10 of 12",
+   "name": "Pidgey",
+   "printedName": null,
+   "rarity": null,
+   "type": null,
+   "category": "insert-die-cut",
+   "section": "insert",
+   "secret": false,
+   "variants": [
+    "die-cut"
+   ],
+   "notes": "Pokédex #16.",
+   "image": null,
+   "sources": [
+    "nslists",
+    "bulbapedia-xcheck"
+   ]
+  },
+  {
+   "id": "topps-tv-series-2-ev11",
+   "number": "EV11",
+   "printedNumber": "EV11 of 12",
+   "name": "Pidgeotto",
+   "printedName": null,
+   "rarity": null,
+   "type": null,
+   "category": "insert-die-cut",
+   "section": "insert",
+   "secret": false,
+   "variants": [
+    "die-cut"
+   ],
+   "notes": "Pokédex #17.",
+   "image": null,
+   "sources": [
+    "nslists",
+    "bulbapedia-xcheck"
+   ]
+  },
+  {
+   "id": "topps-tv-series-2-ev12",
+   "number": "EV12",
+   "printedNumber": "EV12 of 12",
+   "name": "Pidgeot",
+   "printedName": null,
+   "rarity": null,
+   "type": null,
+   "category": "insert-die-cut",
+   "section": "insert",
+   "secret": false,
+   "variants": [
+    "die-cut"
+   ],
+   "notes": "Pokédex #18.",
+   "image": null,
+   "sources": [
+    "nslists",
+    "bulbapedia-xcheck"
+   ]
+  }
+ ],
+ "disagreements": [
+  {
+   "topic": "Series 2 start number",
+   "detail": "Pokellector starts Series 2 at #79 Slowpoke; nslists, Bulbapedia and Trader Cracks start at #77 Ponyta. Roster follows nslists/Bulbapedia (77-117 = 41 Pokémon cards)."
+  },
+  {
+   "topic": "HV3",
+   "detail": "nslists \"Todd\"; Bulbapedia \"Todd the Photographer\". Roster: Todd."
+  },
+  {
+   "topic": "Stick-on S5",
+   "detail": "Bulbapedia: \"Ditto and Pikachu\". nslists: Ditto (#132). Roster follows nslists."
+  },
+  {
+   "topic": "Insert numbering",
+   "detail": "nslists numbers stick-ons \"1 of 10\"; roster ids S1-S10 follow Bulbapedia's labels."
+  }
+ ],
+ "unverifiedLeads": [
+  {
+   "card": "tins",
+   "lead": "Bulbapedia lists five Series 2 tin toppers/jumbos (TT1-TT5). No second source; excluded."
+  }
+ ]
+}

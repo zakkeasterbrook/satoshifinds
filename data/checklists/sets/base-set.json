@@ -1,0 +1,3165 @@
+{
+ "schemaVersion": 1,
+ "status": "final",
+ "set": {
+  "id": "base-set",
+  "name": "Base Set",
+  "language": "en",
+  "publisher": "Wizards of the Coast",
+  "releaseDate": "1999-01-09",
+  "totalCards": 102,
+  "secretCards": 0,
+  "printVariants": [
+   {
+    "id": "1st-edition",
+    "name": "1st Edition",
+    "description": "Edition 1 stamp present; Shadowless layout (no drop shadow on the art frame, thinner HP/attack text). Every English Base Set card except Machamp (#8) that carries the stamp is Shadowless.",
+    "sources": [
+     "tcgdex",
+     "pokesaver",
+     "rorzcards",
+     "eacollectibles",
+     "tradematches"
+    ],
+    "confidence": "corroborated",
+    "fullName": "English 1st Edition"
+   },
+   {
+    "id": "shadowless",
+    "name": "Shadowless",
+    "description": "Second English print run: same layout as 1st Edition but without the Edition 1 stamp.",
+    "sources": [
+     "tcgdex",
+     "pokesaver",
+     "rorzcards",
+     "eacollectibles"
+    ],
+    "confidence": "corroborated",
+    "fullName": "English Shadowless (unstamped)"
+   },
+   {
+    "id": "unlimited",
+    "name": "Unlimited",
+    "description": "Third English print run: drop shadow on the art frame, bolder text.",
+    "sources": [
+     "tcgdex",
+     "pokesaver",
+     "rorzcards",
+     "eacollectibles"
+    ],
+    "confidence": "corroborated",
+    "fullName": "English Unlimited"
+   },
+   {
+    "id": "unlimited-1999-2000",
+    "name": "4th print (1999-2000)",
+    "description": "Last English print run: Unlimited layout with a 1999-2000 Wizards copyright line. Collectors call it the \"4th print\"; PokéSaver ties it to a later British print, but no source reviewed gives a print location with certainty. Name shortened for checkboxes. Full label: English Unlimited with a ©1999-2000 line (\"4th print\").",
+    "sources": [
+     "tcgdex",
+     "pokesaver",
+     "rorzcards",
+     "eacollectibles"
+    ],
+    "confidence": "corroborated (run exists); UK link is single-source",
+    "fullName": "English Unlimited, 1999-2000 copyright (\"4th print\")"
+   },
+   {
+    "id": "red-cheeks",
+    "name": "Red cheeks",
+    "description": "Pikachu #58 with red cheeks appears in the 1st Edition and Shadowless runs (a share of copies); Unlimited copies have yellow cheeks. Applies to #58 Pikachu only.",
+    "sources": [
+     "tcgdex",
+     "commontograil"
+    ],
+    "confidence": "corroborated",
+    "fullName": "Red-cheeks Pikachu (#58 only)"
+   },
+   {
+    "id": "1st-edition-with-shadow",
+    "name": "1st Ed. with shadow",
+    "description": "Machamp carries the Edition 1 stamp but, unlike every other 1st Edition card, can show the Unlimited-style shadowed layout. Applies to #8 Machamp only.",
+    "sources": [
+     "rorzcards",
+     "tradematches",
+     "pokesaver"
+    ],
+    "confidence": "corroborated",
+    "fullName": "1st Edition with drop shadow (Machamp #8 only)"
+   },
+   {
+    "id": "trainer-deck-a",
+    "name": "Trainer Deck A",
+    "description": "Unstamped Machamp from the Trainer Deck A prototype League decks. Applies to #8 Machamp only: unstamped, from the Trainer Deck A prototype League decks.",
+    "sources": [
+     "tradematches"
+    ],
+    "confidence": "single-source (CGC note via TradeMatches); Bulbapedia cross-check agrees",
+    "fullName": "Trainer Deck A Machamp, no stamp (Machamp #8 only)"
+   }
+  ],
+  "notes": "English Base Set, four documented print runs (1st Edition, Shadowless, Unlimited, Unlimited 1999-2000). Japanese Expansion Pack (\"No Rarity\" and later prints), other languages, promos, stamped promo Pikachus and 2020s reprints are out of scope. Shadowless exists only for English; other-language 1st Editions use the shadowed layout (Bulbapedia, cross-check; RORZ Cards repeats it). Variant coverage for basic Energy (#97-102) rests on TCGdex and a RORZ Cards remark that Energy cards carry the stamp; PSA-graded 1st Edition Energy sales are listed on Scrydex, but we did not otherwise verify print runs for Energy."
+ },
+ "sources": [
+  {
+   "id": "wotc-archive",
+   "title": "Wizards of the Coast official Base Set checklist (Internet Archive snapshot of wizards.com, 2003)",
+   "url": "https://web.archive.org/web/20030814055208/http://www.wizards.com/default.asp?x=pokemon/basesetchecklists",
+   "kind": "official-archive",
+   "accessed": "2026-12-02",
+   "note": "Primary roster: number, name, rarity."
+  },
+  {
+   "id": "tcgdex",
+   "title": "TCGdex open card database, set base1",
+   "url": "https://api.tcgdex.net/v2/en/sets/base1",
+   "kind": "community-db",
+   "accessed": "2026-12-02",
+   "note": "Second roster source; supplies card category, Pokémon type and print-variant flags."
+  },
+  {
+   "id": "bulbapedia-xcheck",
+   "title": "Bulbapedia, Base Set (TCG)",
+   "url": "https://bulbapedia.bulbagarden.net/wiki/Base_Set_(TCG)",
+   "kind": "cross-check-only",
+   "accessed": "2026-12-02",
+   "note": "CC BY-NC-SA. Cross-check only: numbers, names and rarity compared; no text or images copied."
+  },
+  {
+   "id": "pokesaver",
+   "title": "PokéSaver — First Edition, Shadowless or Unlimited? Base Set Explained",
+   "url": "https://pokesaver.com/guides/first-edition-shadowless-base-set",
+   "kind": "reference",
+   "accessed": "2026-12-02",
+   "note": ""
+  },
+  {
+   "id": "rorzcards",
+   "title": "RORZ Cards — 1st Edition vs Shadowless Pokémon Cards",
+   "url": "https://www.rorzcards.com/1st-edition-vs-shadowless-pokemon-cards/",
+   "kind": "reference",
+   "accessed": "2026-12-02",
+   "note": ""
+  },
+  {
+   "id": "eacollectibles",
+   "title": "EA Collectibles — First Edition vs Shadowless Pokémon Cards",
+   "url": "https://www.eacollectibles.com/blogs/news/first-edition-vs-shadowless-pokemon-cards",
+   "kind": "reference",
+   "accessed": "2026-12-02",
+   "note": ""
+  },
+  {
+   "id": "tradematches",
+   "title": "TradeMatches — Pokémon Base Set: 1st Edition, Shadowless and Unlimited (cites a CGC Machamp note, Aug 2025)",
+   "url": "https://tradematches.app/en/blog/pokemon-base-set-shadowless",
+   "kind": "reference",
+   "accessed": "2026-12-02",
+   "note": ""
+  },
+  {
+   "id": "commontograil",
+   "title": "Common to Grail — Red Cheeks Pikachu (Base Set 58)",
+   "url": "https://commontograil.com/guides/identify/red-cheeks-pikachu-base-set/",
+   "kind": "reference",
+   "accessed": "2026-12-02",
+   "note": ""
+  }
+ ],
+ "cards": [
+  {
+   "id": "base-set-001",
+   "number": "1",
+   "printedNumber": "1/102",
+   "name": "Alakazam",
+   "rarity": "Rare Holo",
+   "type": "Psychic",
+   "category": "pokemon",
+   "energyType": null,
+   "section": "main",
+   "secret": false,
+   "variants": [
+    "1st-edition",
+    "shadowless",
+    "unlimited",
+    "unlimited-1999-2000"
+   ],
+   "notes": null,
+   "image": null,
+   "sources": [
+    "wotc-archive",
+    "tcgdex",
+    "bulbapedia-xcheck",
+    "pokesaver",
+    "rorzcards",
+    "eacollectibles",
+    "tradematches"
+   ]
+  },
+  {
+   "id": "base-set-002",
+   "number": "2",
+   "printedNumber": "2/102",
+   "name": "Blastoise",
+   "rarity": "Rare Holo",
+   "type": "Water",
+   "category": "pokemon",
+   "energyType": null,
+   "section": "main",
+   "secret": false,
+   "variants": [
+    "1st-edition",
+    "shadowless",
+    "unlimited",
+    "unlimited-1999-2000"
+   ],
+   "notes": null,
+   "image": null,
+   "sources": [
+    "wotc-archive",
+    "tcgdex",
+    "bulbapedia-xcheck",
+    "pokesaver",
+    "rorzcards",
+    "eacollectibles",
+    "tradematches"
+   ]
+  },
+  {
+   "id": "base-set-003",
+   "number": "3",
+   "printedNumber": "3/102",
+   "name": "Chansey",
+   "rarity": "Rare Holo",
+   "type": "Colorless",
+   "category": "pokemon",
+   "energyType": null,
+   "section": "main",
+   "secret": false,
+   "variants": [
+    "1st-edition",
+    "shadowless",
+    "unlimited",
+    "unlimited-1999-2000"
+   ],
+   "notes": null,
+   "image": null,
+   "sources": [
+    "wotc-archive",
+    "tcgdex",
+    "bulbapedia-xcheck",
+    "pokesaver",
+    "rorzcards",
+    "eacollectibles",
+    "tradematches"
+   ]
+  },
+  {
+   "id": "base-set-004",
+   "number": "4",
+   "printedNumber": "4/102",
+   "name": "Charizard",
+   "rarity": "Rare Holo",
+   "type": "Fire",
+   "category": "pokemon",
+   "energyType": null,
+   "section": "main",
+   "secret": false,
+   "variants": [
+    "1st-edition",
+    "shadowless",
+    "unlimited",
+    "unlimited-1999-2000"
+   ],
+   "notes": null,
+   "image": null,
+   "sources": [
+    "wotc-archive",
+    "tcgdex",
+    "bulbapedia-xcheck",
+    "pokesaver",
+    "rorzcards",
+    "eacollectibles",
+    "tradematches"
+   ]
+  },
+  {
+   "id": "base-set-005",
+   "number": "5",
+   "printedNumber": "5/102",
+   "name": "Clefairy",
+   "rarity": "Rare Holo",
+   "type": "Colorless",
+   "category": "pokemon",
+   "energyType": null,
+   "section": "main",
+   "secret": false,
+   "variants": [
+    "1st-edition",
+    "shadowless",
+    "unlimited",
+    "unlimited-1999-2000"
+   ],
+   "notes": null,
+   "image": null,
+   "sources": [
+    "wotc-archive",
+    "tcgdex",
+    "bulbapedia-xcheck",
+    "pokesaver",
+    "rorzcards",
+    "eacollectibles",
+    "tradematches"
+   ]
+  },
+  {
+   "id": "base-set-006",
+   "number": "6",
+   "printedNumber": "6/102",
+   "name": "Gyarados",
+   "rarity": "Rare Holo",
+   "type": "Water",
+   "category": "pokemon",
+   "energyType": null,
+   "section": "main",
+   "secret": false,
+   "variants": [
+    "1st-edition",
+    "shadowless",
+    "unlimited",
+    "unlimited-1999-2000"
+   ],
+   "notes": null,
+   "image": null,
+   "sources": [
+    "wotc-archive",
+    "tcgdex",
+    "bulbapedia-xcheck",
+    "pokesaver",
+    "rorzcards",
+    "eacollectibles",
+    "tradematches"
+   ]
+  },
+  {
+   "id": "base-set-007",
+   "number": "7",
+   "printedNumber": "7/102",
+   "name": "Hitmonchan",
+   "rarity": "Rare Holo",
+   "type": "Fighting",
+   "category": "pokemon",
+   "energyType": null,
+   "section": "main",
+   "secret": false,
+   "variants": [
+    "1st-edition",
+    "shadowless",
+    "unlimited",
+    "unlimited-1999-2000"
+   ],
+   "notes": null,
+   "image": null,
+   "sources": [
+    "wotc-archive",
+    "tcgdex",
+    "bulbapedia-xcheck",
+    "pokesaver",
+    "rorzcards",
+    "eacollectibles",
+    "tradematches"
+   ]
+  },
+  {
+   "id": "base-set-008",
+   "number": "8",
+   "printedNumber": "8/102",
+   "name": "Machamp",
+   "rarity": "Rare Holo",
+   "type": "Fighting",
+   "category": "pokemon",
+   "energyType": null,
+   "section": "main",
+   "secret": false,
+   "variants": [
+    "1st-edition",
+    "1st-edition-with-shadow",
+    "trainer-deck-a"
+   ],
+   "notes": "Machamp was not in booster packs; it came in starter decks (per CGC note via TradeMatches). TCGdex lists shadowless, unlimited and 1999-2000 holo entries for #8; the other sources reviewed do not support unstamped booster-era Machamp, so those are not asserted here.",
+   "image": null,
+   "sources": [
+    "wotc-archive",
+    "tcgdex",
+    "bulbapedia-xcheck",
+    "pokesaver",
+    "rorzcards",
+    "eacollectibles",
+    "tradematches"
+   ]
+  },
+  {
+   "id": "base-set-009",
+   "number": "9",
+   "printedNumber": "9/102",
+   "name": "Magneton",
+   "rarity": "Rare Holo",
+   "type": "Lightning",
+   "category": "pokemon",
+   "energyType": null,
+   "section": "main",
+   "secret": false,
+   "variants": [
+    "1st-edition",
+    "shadowless",
+    "unlimited",
+    "unlimited-1999-2000"
+   ],
+   "notes": null,
+   "image": null,
+   "sources": [
+    "wotc-archive",
+    "tcgdex",
+    "bulbapedia-xcheck",
+    "pokesaver",
+    "rorzcards",
+    "eacollectibles",
+    "tradematches"
+   ]
+  },
+  {
+   "id": "base-set-010",
+   "number": "10",
+   "printedNumber": "10/102",
+   "name": "Mewtwo",
+   "rarity": "Rare Holo",
+   "type": "Psychic",
+   "category": "pokemon",
+   "energyType": null,
+   "section": "main",
+   "secret": false,
+   "variants": [
+    "1st-edition",
+    "shadowless",
+    "unlimited",
+    "unlimited-1999-2000"
+   ],
+   "notes": null,
+   "image": null,
+   "sources": [
+    "wotc-archive",
+    "tcgdex",
+    "bulbapedia-xcheck",
+    "pokesaver",
+    "rorzcards",
+    "eacollectibles",
+    "tradematches"
+   ]
+  },
+  {
+   "id": "base-set-011",
+   "number": "11",
+   "printedNumber": "11/102",
+   "name": "Nidoking",
+   "rarity": "Rare Holo",
+   "type": "Grass",
+   "category": "pokemon",
+   "energyType": null,
+   "section": "main",
+   "secret": false,
+   "variants": [
+    "1st-edition",
+    "shadowless",
+    "unlimited",
+    "unlimited-1999-2000"
+   ],
+   "notes": null,
+   "image": null,
+   "sources": [
+    "wotc-archive",
+    "tcgdex",
+    "bulbapedia-xcheck",
+    "pokesaver",
+    "rorzcards",
+    "eacollectibles",
+    "tradematches"
+   ]
+  },
+  {
+   "id": "base-set-012",
+   "number": "12",
+   "printedNumber": "12/102",
+   "name": "Ninetales",
+   "rarity": "Rare Holo",
+   "type": "Fire",
+   "category": "pokemon",
+   "energyType": null,
+   "section": "main",
+   "secret": false,
+   "variants": [
+    "1st-edition",
+    "shadowless",
+    "unlimited",
+    "unlimited-1999-2000"
+   ],
+   "notes": null,
+   "image": null,
+   "sources": [
+    "wotc-archive",
+    "tcgdex",
+    "bulbapedia-xcheck",
+    "pokesaver",
+    "rorzcards",
+    "eacollectibles",
+    "tradematches"
+   ]
+  },
+  {
+   "id": "base-set-013",
+   "number": "13",
+   "printedNumber": "13/102",
+   "name": "Poliwrath",
+   "rarity": "Rare Holo",
+   "type": "Water",
+   "category": "pokemon",
+   "energyType": null,
+   "section": "main",
+   "secret": false,
+   "variants": [
+    "1st-edition",
+    "shadowless",
+    "unlimited",
+    "unlimited-1999-2000"
+   ],
+   "notes": null,
+   "image": null,
+   "sources": [
+    "wotc-archive",
+    "tcgdex",
+    "bulbapedia-xcheck",
+    "pokesaver",
+    "rorzcards",
+    "eacollectibles",
+    "tradematches"
+   ]
+  },
+  {
+   "id": "base-set-014",
+   "number": "14",
+   "printedNumber": "14/102",
+   "name": "Raichu",
+   "rarity": "Rare Holo",
+   "type": "Lightning",
+   "category": "pokemon",
+   "energyType": null,
+   "section": "main",
+   "secret": false,
+   "variants": [
+    "1st-edition",
+    "shadowless",
+    "unlimited",
+    "unlimited-1999-2000"
+   ],
+   "notes": null,
+   "image": null,
+   "sources": [
+    "wotc-archive",
+    "tcgdex",
+    "bulbapedia-xcheck",
+    "pokesaver",
+    "rorzcards",
+    "eacollectibles",
+    "tradematches"
+   ]
+  },
+  {
+   "id": "base-set-015",
+   "number": "15",
+   "printedNumber": "15/102",
+   "name": "Venusaur",
+   "rarity": "Rare Holo",
+   "type": "Grass",
+   "category": "pokemon",
+   "energyType": null,
+   "section": "main",
+   "secret": false,
+   "variants": [
+    "1st-edition",
+    "shadowless",
+    "unlimited",
+    "unlimited-1999-2000"
+   ],
+   "notes": null,
+   "image": null,
+   "sources": [
+    "wotc-archive",
+    "tcgdex",
+    "bulbapedia-xcheck",
+    "pokesaver",
+    "rorzcards",
+    "eacollectibles",
+    "tradematches"
+   ]
+  },
+  {
+   "id": "base-set-016",
+   "number": "16",
+   "printedNumber": "16/102",
+   "name": "Zapdos",
+   "rarity": "Rare Holo",
+   "type": "Lightning",
+   "category": "pokemon",
+   "energyType": null,
+   "section": "main",
+   "secret": false,
+   "variants": [
+    "1st-edition",
+    "shadowless",
+    "unlimited",
+    "unlimited-1999-2000"
+   ],
+   "notes": null,
+   "image": null,
+   "sources": [
+    "wotc-archive",
+    "tcgdex",
+    "bulbapedia-xcheck",
+    "pokesaver",
+    "rorzcards",
+    "eacollectibles",
+    "tradematches"
+   ]
+  },
+  {
+   "id": "base-set-017",
+   "number": "17",
+   "printedNumber": "17/102",
+   "name": "Beedrill",
+   "rarity": "Rare",
+   "type": "Grass",
+   "category": "pokemon",
+   "energyType": null,
+   "section": "main",
+   "secret": false,
+   "variants": [
+    "1st-edition",
+    "shadowless",
+    "unlimited",
+    "unlimited-1999-2000"
+   ],
+   "notes": null,
+   "image": null,
+   "sources": [
+    "wotc-archive",
+    "tcgdex",
+    "bulbapedia-xcheck",
+    "pokesaver",
+    "rorzcards",
+    "eacollectibles",
+    "tradematches"
+   ]
+  },
+  {
+   "id": "base-set-018",
+   "number": "18",
+   "printedNumber": "18/102",
+   "name": "Dragonair",
+   "rarity": "Rare",
+   "type": "Colorless",
+   "category": "pokemon",
+   "energyType": null,
+   "section": "main",
+   "secret": false,
+   "variants": [
+    "1st-edition",
+    "shadowless",
+    "unlimited",
+    "unlimited-1999-2000"
+   ],
+   "notes": null,
+   "image": null,
+   "sources": [
+    "wotc-archive",
+    "tcgdex",
+    "bulbapedia-xcheck",
+    "pokesaver",
+    "rorzcards",
+    "eacollectibles",
+    "tradematches"
+   ]
+  },
+  {
+   "id": "base-set-019",
+   "number": "19",
+   "printedNumber": "19/102",
+   "name": "Dugtrio",
+   "rarity": "Rare",
+   "type": "Fighting",
+   "category": "pokemon",
+   "energyType": null,
+   "section": "main",
+   "secret": false,
+   "variants": [
+    "1st-edition",
+    "shadowless",
+    "unlimited",
+    "unlimited-1999-2000"
+   ],
+   "notes": null,
+   "image": null,
+   "sources": [
+    "wotc-archive",
+    "tcgdex",
+    "bulbapedia-xcheck",
+    "pokesaver",
+    "rorzcards",
+    "eacollectibles",
+    "tradematches"
+   ]
+  },
+  {
+   "id": "base-set-020",
+   "number": "20",
+   "printedNumber": "20/102",
+   "name": "Electabuzz",
+   "rarity": "Rare",
+   "type": "Lightning",
+   "category": "pokemon",
+   "energyType": null,
+   "section": "main",
+   "secret": false,
+   "variants": [
+    "1st-edition",
+    "shadowless",
+    "unlimited",
+    "unlimited-1999-2000"
+   ],
+   "notes": null,
+   "image": null,
+   "sources": [
+    "wotc-archive",
+    "tcgdex",
+    "bulbapedia-xcheck",
+    "pokesaver",
+    "rorzcards",
+    "eacollectibles",
+    "tradematches"
+   ]
+  },
+  {
+   "id": "base-set-021",
+   "number": "21",
+   "printedNumber": "21/102",
+   "name": "Electrode",
+   "rarity": "Rare",
+   "type": "Lightning",
+   "category": "pokemon",
+   "energyType": null,
+   "section": "main",
+   "secret": false,
+   "variants": [
+    "1st-edition",
+    "shadowless",
+    "unlimited",
+    "unlimited-1999-2000"
+   ],
+   "notes": null,
+   "image": null,
+   "sources": [
+    "wotc-archive",
+    "tcgdex",
+    "bulbapedia-xcheck",
+    "pokesaver",
+    "rorzcards",
+    "eacollectibles",
+    "tradematches"
+   ]
+  },
+  {
+   "id": "base-set-022",
+   "number": "22",
+   "printedNumber": "22/102",
+   "name": "Pidgeotto",
+   "rarity": "Rare",
+   "type": "Colorless",
+   "category": "pokemon",
+   "energyType": null,
+   "section": "main",
+   "secret": false,
+   "variants": [
+    "1st-edition",
+    "shadowless",
+    "unlimited",
+    "unlimited-1999-2000"
+   ],
+   "notes": null,
+   "image": null,
+   "sources": [
+    "wotc-archive",
+    "tcgdex",
+    "bulbapedia-xcheck",
+    "pokesaver",
+    "rorzcards",
+    "eacollectibles",
+    "tradematches"
+   ]
+  },
+  {
+   "id": "base-set-023",
+   "number": "23",
+   "printedNumber": "23/102",
+   "name": "Arcanine",
+   "rarity": "Uncommon",
+   "type": "Fire",
+   "category": "pokemon",
+   "energyType": null,
+   "section": "main",
+   "secret": false,
+   "variants": [
+    "1st-edition",
+    "shadowless",
+    "unlimited",
+    "unlimited-1999-2000"
+   ],
+   "notes": null,
+   "image": null,
+   "sources": [
+    "wotc-archive",
+    "tcgdex",
+    "bulbapedia-xcheck",
+    "pokesaver",
+    "rorzcards",
+    "eacollectibles",
+    "tradematches"
+   ]
+  },
+  {
+   "id": "base-set-024",
+   "number": "24",
+   "printedNumber": "24/102",
+   "name": "Charmeleon",
+   "rarity": "Uncommon",
+   "type": "Fire",
+   "category": "pokemon",
+   "energyType": null,
+   "section": "main",
+   "secret": false,
+   "variants": [
+    "1st-edition",
+    "shadowless",
+    "unlimited",
+    "unlimited-1999-2000"
+   ],
+   "notes": null,
+   "image": null,
+   "sources": [
+    "wotc-archive",
+    "tcgdex",
+    "bulbapedia-xcheck",
+    "pokesaver",
+    "rorzcards",
+    "eacollectibles",
+    "tradematches"
+   ]
+  },
+  {
+   "id": "base-set-025",
+   "number": "25",
+   "printedNumber": "25/102",
+   "name": "Dewgong",
+   "rarity": "Uncommon",
+   "type": "Water",
+   "category": "pokemon",
+   "energyType": null,
+   "section": "main",
+   "secret": false,
+   "variants": [
+    "1st-edition",
+    "shadowless",
+    "unlimited",
+    "unlimited-1999-2000"
+   ],
+   "notes": null,
+   "image": null,
+   "sources": [
+    "wotc-archive",
+    "tcgdex",
+    "bulbapedia-xcheck",
+    "pokesaver",
+    "rorzcards",
+    "eacollectibles",
+    "tradematches"
+   ]
+  },
+  {
+   "id": "base-set-026",
+   "number": "26",
+   "printedNumber": "26/102",
+   "name": "Dratini",
+   "rarity": "Uncommon",
+   "type": "Colorless",
+   "category": "pokemon",
+   "energyType": null,
+   "section": "main",
+   "secret": false,
+   "variants": [
+    "1st-edition",
+    "shadowless",
+    "unlimited",
+    "unlimited-1999-2000"
+   ],
+   "notes": null,
+   "image": null,
+   "sources": [
+    "wotc-archive",
+    "tcgdex",
+    "bulbapedia-xcheck",
+    "pokesaver",
+    "rorzcards",
+    "eacollectibles",
+    "tradematches"
+   ]
+  },
+  {
+   "id": "base-set-027",
+   "number": "27",
+   "printedNumber": "27/102",
+   "name": "Farfetch'd",
+   "rarity": "Uncommon",
+   "type": "Colorless",
+   "category": "pokemon",
+   "energyType": null,
+   "section": "main",
+   "secret": false,
+   "variants": [
+    "1st-edition",
+    "shadowless",
+    "unlimited",
+    "unlimited-1999-2000"
+   ],
+   "notes": null,
+   "image": null,
+   "sources": [
+    "wotc-archive",
+    "tcgdex",
+    "bulbapedia-xcheck",
+    "pokesaver",
+    "rorzcards",
+    "eacollectibles",
+    "tradematches"
+   ]
+  },
+  {
+   "id": "base-set-028",
+   "number": "28",
+   "printedNumber": "28/102",
+   "name": "Growlithe",
+   "rarity": "Uncommon",
+   "type": "Fire",
+   "category": "pokemon",
+   "energyType": null,
+   "section": "main",
+   "secret": false,
+   "variants": [
+    "1st-edition",
+    "shadowless",
+    "unlimited",
+    "unlimited-1999-2000"
+   ],
+   "notes": null,
+   "image": null,
+   "sources": [
+    "wotc-archive",
+    "tcgdex",
+    "bulbapedia-xcheck",
+    "pokesaver",
+    "rorzcards",
+    "eacollectibles",
+    "tradematches"
+   ]
+  },
+  {
+   "id": "base-set-029",
+   "number": "29",
+   "printedNumber": "29/102",
+   "name": "Haunter",
+   "rarity": "Uncommon",
+   "type": "Psychic",
+   "category": "pokemon",
+   "energyType": null,
+   "section": "main",
+   "secret": false,
+   "variants": [
+    "1st-edition",
+    "shadowless",
+    "unlimited",
+    "unlimited-1999-2000"
+   ],
+   "notes": null,
+   "image": null,
+   "sources": [
+    "wotc-archive",
+    "tcgdex",
+    "bulbapedia-xcheck",
+    "pokesaver",
+    "rorzcards",
+    "eacollectibles",
+    "tradematches"
+   ]
+  },
+  {
+   "id": "base-set-030",
+   "number": "30",
+   "printedNumber": "30/102",
+   "name": "Ivysaur",
+   "rarity": "Uncommon",
+   "type": "Grass",
+   "category": "pokemon",
+   "energyType": null,
+   "section": "main",
+   "secret": false,
+   "variants": [
+    "1st-edition",
+    "shadowless",
+    "unlimited",
+    "unlimited-1999-2000"
+   ],
+   "notes": null,
+   "image": null,
+   "sources": [
+    "wotc-archive",
+    "tcgdex",
+    "bulbapedia-xcheck",
+    "pokesaver",
+    "rorzcards",
+    "eacollectibles",
+    "tradematches"
+   ]
+  },
+  {
+   "id": "base-set-031",
+   "number": "31",
+   "printedNumber": "31/102",
+   "name": "Jynx",
+   "rarity": "Uncommon",
+   "type": "Psychic",
+   "category": "pokemon",
+   "energyType": null,
+   "section": "main",
+   "secret": false,
+   "variants": [
+    "1st-edition",
+    "shadowless",
+    "unlimited",
+    "unlimited-1999-2000"
+   ],
+   "notes": null,
+   "image": null,
+   "sources": [
+    "wotc-archive",
+    "tcgdex",
+    "bulbapedia-xcheck",
+    "pokesaver",
+    "rorzcards",
+    "eacollectibles",
+    "tradematches"
+   ]
+  },
+  {
+   "id": "base-set-032",
+   "number": "32",
+   "printedNumber": "32/102",
+   "name": "Kadabra",
+   "rarity": "Uncommon",
+   "type": "Psychic",
+   "category": "pokemon",
+   "energyType": null,
+   "section": "main",
+   "secret": false,
+   "variants": [
+    "1st-edition",
+    "shadowless",
+    "unlimited",
+    "unlimited-1999-2000"
+   ],
+   "notes": null,
+   "image": null,
+   "sources": [
+    "wotc-archive",
+    "tcgdex",
+    "bulbapedia-xcheck",
+    "pokesaver",
+    "rorzcards",
+    "eacollectibles",
+    "tradematches"
+   ]
+  },
+  {
+   "id": "base-set-033",
+   "number": "33",
+   "printedNumber": "33/102",
+   "name": "Kakuna",
+   "rarity": "Uncommon",
+   "type": "Grass",
+   "category": "pokemon",
+   "energyType": null,
+   "section": "main",
+   "secret": false,
+   "variants": [
+    "1st-edition",
+    "shadowless",
+    "unlimited",
+    "unlimited-1999-2000"
+   ],
+   "notes": null,
+   "image": null,
+   "sources": [
+    "wotc-archive",
+    "tcgdex",
+    "bulbapedia-xcheck",
+    "pokesaver",
+    "rorzcards",
+    "eacollectibles",
+    "tradematches"
+   ]
+  },
+  {
+   "id": "base-set-034",
+   "number": "34",
+   "printedNumber": "34/102",
+   "name": "Machoke",
+   "rarity": "Uncommon",
+   "type": "Fighting",
+   "category": "pokemon",
+   "energyType": null,
+   "section": "main",
+   "secret": false,
+   "variants": [
+    "1st-edition",
+    "shadowless",
+    "unlimited",
+    "unlimited-1999-2000"
+   ],
+   "notes": null,
+   "image": null,
+   "sources": [
+    "wotc-archive",
+    "tcgdex",
+    "bulbapedia-xcheck",
+    "pokesaver",
+    "rorzcards",
+    "eacollectibles",
+    "tradematches"
+   ]
+  },
+  {
+   "id": "base-set-035",
+   "number": "35",
+   "printedNumber": "35/102",
+   "name": "Magikarp",
+   "rarity": "Uncommon",
+   "type": "Water",
+   "category": "pokemon",
+   "energyType": null,
+   "section": "main",
+   "secret": false,
+   "variants": [
+    "1st-edition",
+    "shadowless",
+    "unlimited",
+    "unlimited-1999-2000"
+   ],
+   "notes": null,
+   "image": null,
+   "sources": [
+    "wotc-archive",
+    "tcgdex",
+    "bulbapedia-xcheck",
+    "pokesaver",
+    "rorzcards",
+    "eacollectibles",
+    "tradematches"
+   ]
+  },
+  {
+   "id": "base-set-036",
+   "number": "36",
+   "printedNumber": "36/102",
+   "name": "Magmar",
+   "rarity": "Uncommon",
+   "type": "Fire",
+   "category": "pokemon",
+   "energyType": null,
+   "section": "main",
+   "secret": false,
+   "variants": [
+    "1st-edition",
+    "shadowless",
+    "unlimited",
+    "unlimited-1999-2000"
+   ],
+   "notes": null,
+   "image": null,
+   "sources": [
+    "wotc-archive",
+    "tcgdex",
+    "bulbapedia-xcheck",
+    "pokesaver",
+    "rorzcards",
+    "eacollectibles",
+    "tradematches"
+   ]
+  },
+  {
+   "id": "base-set-037",
+   "number": "37",
+   "printedNumber": "37/102",
+   "name": "Nidorino",
+   "rarity": "Uncommon",
+   "type": "Grass",
+   "category": "pokemon",
+   "energyType": null,
+   "section": "main",
+   "secret": false,
+   "variants": [
+    "1st-edition",
+    "shadowless",
+    "unlimited",
+    "unlimited-1999-2000"
+   ],
+   "notes": null,
+   "image": null,
+   "sources": [
+    "wotc-archive",
+    "tcgdex",
+    "bulbapedia-xcheck",
+    "pokesaver",
+    "rorzcards",
+    "eacollectibles",
+    "tradematches"
+   ]
+  },
+  {
+   "id": "base-set-038",
+   "number": "38",
+   "printedNumber": "38/102",
+   "name": "Poliwhirl",
+   "rarity": "Uncommon",
+   "type": "Water",
+   "category": "pokemon",
+   "energyType": null,
+   "section": "main",
+   "secret": false,
+   "variants": [
+    "1st-edition",
+    "shadowless",
+    "unlimited",
+    "unlimited-1999-2000"
+   ],
+   "notes": null,
+   "image": null,
+   "sources": [
+    "wotc-archive",
+    "tcgdex",
+    "bulbapedia-xcheck",
+    "pokesaver",
+    "rorzcards",
+    "eacollectibles",
+    "tradematches"
+   ]
+  },
+  {
+   "id": "base-set-039",
+   "number": "39",
+   "printedNumber": "39/102",
+   "name": "Porygon",
+   "rarity": "Uncommon",
+   "type": "Colorless",
+   "category": "pokemon",
+   "energyType": null,
+   "section": "main",
+   "secret": false,
+   "variants": [
+    "1st-edition",
+    "shadowless",
+    "unlimited",
+    "unlimited-1999-2000"
+   ],
+   "notes": null,
+   "image": null,
+   "sources": [
+    "wotc-archive",
+    "tcgdex",
+    "bulbapedia-xcheck",
+    "pokesaver",
+    "rorzcards",
+    "eacollectibles",
+    "tradematches"
+   ]
+  },
+  {
+   "id": "base-set-040",
+   "number": "40",
+   "printedNumber": "40/102",
+   "name": "Raticate",
+   "rarity": "Uncommon",
+   "type": "Colorless",
+   "category": "pokemon",
+   "energyType": null,
+   "section": "main",
+   "secret": false,
+   "variants": [
+    "1st-edition",
+    "shadowless",
+    "unlimited",
+    "unlimited-1999-2000"
+   ],
+   "notes": null,
+   "image": null,
+   "sources": [
+    "wotc-archive",
+    "tcgdex",
+    "bulbapedia-xcheck",
+    "pokesaver",
+    "rorzcards",
+    "eacollectibles",
+    "tradematches"
+   ]
+  },
+  {
+   "id": "base-set-041",
+   "number": "41",
+   "printedNumber": "41/102",
+   "name": "Seel",
+   "rarity": "Uncommon",
+   "type": "Water",
+   "category": "pokemon",
+   "energyType": null,
+   "section": "main",
+   "secret": false,
+   "variants": [
+    "1st-edition",
+    "shadowless",
+    "unlimited",
+    "unlimited-1999-2000"
+   ],
+   "notes": null,
+   "image": null,
+   "sources": [
+    "wotc-archive",
+    "tcgdex",
+    "bulbapedia-xcheck",
+    "pokesaver",
+    "rorzcards",
+    "eacollectibles",
+    "tradematches"
+   ]
+  },
+  {
+   "id": "base-set-042",
+   "number": "42",
+   "printedNumber": "42/102",
+   "name": "Wartortle",
+   "rarity": "Uncommon",
+   "type": "Water",
+   "category": "pokemon",
+   "energyType": null,
+   "section": "main",
+   "secret": false,
+   "variants": [
+    "1st-edition",
+    "shadowless",
+    "unlimited",
+    "unlimited-1999-2000"
+   ],
+   "notes": null,
+   "image": null,
+   "sources": [
+    "wotc-archive",
+    "tcgdex",
+    "bulbapedia-xcheck",
+    "pokesaver",
+    "rorzcards",
+    "eacollectibles",
+    "tradematches"
+   ]
+  },
+  {
+   "id": "base-set-043",
+   "number": "43",
+   "printedNumber": "43/102",
+   "name": "Abra",
+   "rarity": "Common",
+   "type": "Psychic",
+   "category": "pokemon",
+   "energyType": null,
+   "section": "main",
+   "secret": false,
+   "variants": [
+    "1st-edition",
+    "shadowless",
+    "unlimited",
+    "unlimited-1999-2000"
+   ],
+   "notes": null,
+   "image": null,
+   "sources": [
+    "wotc-archive",
+    "tcgdex",
+    "bulbapedia-xcheck",
+    "pokesaver",
+    "rorzcards",
+    "eacollectibles",
+    "tradematches"
+   ]
+  },
+  {
+   "id": "base-set-044",
+   "number": "44",
+   "printedNumber": "44/102",
+   "name": "Bulbasaur",
+   "rarity": "Common",
+   "type": "Grass",
+   "category": "pokemon",
+   "energyType": null,
+   "section": "main",
+   "secret": false,
+   "variants": [
+    "1st-edition",
+    "shadowless",
+    "unlimited",
+    "unlimited-1999-2000"
+   ],
+   "notes": null,
+   "image": null,
+   "sources": [
+    "wotc-archive",
+    "tcgdex",
+    "bulbapedia-xcheck",
+    "pokesaver",
+    "rorzcards",
+    "eacollectibles",
+    "tradematches"
+   ]
+  },
+  {
+   "id": "base-set-045",
+   "number": "45",
+   "printedNumber": "45/102",
+   "name": "Caterpie",
+   "rarity": "Common",
+   "type": "Grass",
+   "category": "pokemon",
+   "energyType": null,
+   "section": "main",
+   "secret": false,
+   "variants": [
+    "1st-edition",
+    "shadowless",
+    "unlimited",
+    "unlimited-1999-2000"
+   ],
+   "notes": null,
+   "image": null,
+   "sources": [
+    "wotc-archive",
+    "tcgdex",
+    "bulbapedia-xcheck",
+    "pokesaver",
+    "rorzcards",
+    "eacollectibles",
+    "tradematches"
+   ]
+  },
+  {
+   "id": "base-set-046",
+   "number": "46",
+   "printedNumber": "46/102",
+   "name": "Charmander",
+   "rarity": "Common",
+   "type": "Fire",
+   "category": "pokemon",
+   "energyType": null,
+   "section": "main",
+   "secret": false,
+   "variants": [
+    "1st-edition",
+    "shadowless",
+    "unlimited",
+    "unlimited-1999-2000"
+   ],
+   "notes": null,
+   "image": null,
+   "sources": [
+    "wotc-archive",
+    "tcgdex",
+    "bulbapedia-xcheck",
+    "pokesaver",
+    "rorzcards",
+    "eacollectibles",
+    "tradematches"
+   ]
+  },
+  {
+   "id": "base-set-047",
+   "number": "47",
+   "printedNumber": "47/102",
+   "name": "Diglett",
+   "rarity": "Common",
+   "type": "Fighting",
+   "category": "pokemon",
+   "energyType": null,
+   "section": "main",
+   "secret": false,
+   "variants": [
+    "1st-edition",
+    "shadowless",
+    "unlimited",
+    "unlimited-1999-2000"
+   ],
+   "notes": null,
+   "image": null,
+   "sources": [
+    "wotc-archive",
+    "tcgdex",
+    "bulbapedia-xcheck",
+    "pokesaver",
+    "rorzcards",
+    "eacollectibles",
+    "tradematches"
+   ]
+  },
+  {
+   "id": "base-set-048",
+   "number": "48",
+   "printedNumber": "48/102",
+   "name": "Doduo",
+   "rarity": "Common",
+   "type": "Colorless",
+   "category": "pokemon",
+   "energyType": null,
+   "section": "main",
+   "secret": false,
+   "variants": [
+    "1st-edition",
+    "shadowless",
+    "unlimited",
+    "unlimited-1999-2000"
+   ],
+   "notes": null,
+   "image": null,
+   "sources": [
+    "wotc-archive",
+    "tcgdex",
+    "bulbapedia-xcheck",
+    "pokesaver",
+    "rorzcards",
+    "eacollectibles",
+    "tradematches"
+   ]
+  },
+  {
+   "id": "base-set-049",
+   "number": "49",
+   "printedNumber": "49/102",
+   "name": "Drowzee",
+   "rarity": "Common",
+   "type": "Psychic",
+   "category": "pokemon",
+   "energyType": null,
+   "section": "main",
+   "secret": false,
+   "variants": [
+    "1st-edition",
+    "shadowless",
+    "unlimited",
+    "unlimited-1999-2000"
+   ],
+   "notes": null,
+   "image": null,
+   "sources": [
+    "wotc-archive",
+    "tcgdex",
+    "bulbapedia-xcheck",
+    "pokesaver",
+    "rorzcards",
+    "eacollectibles",
+    "tradematches"
+   ]
+  },
+  {
+   "id": "base-set-050",
+   "number": "50",
+   "printedNumber": "50/102",
+   "name": "Gastly",
+   "rarity": "Common",
+   "type": "Psychic",
+   "category": "pokemon",
+   "energyType": null,
+   "section": "main",
+   "secret": false,
+   "variants": [
+    "1st-edition",
+    "shadowless",
+    "unlimited",
+    "unlimited-1999-2000"
+   ],
+   "notes": null,
+   "image": null,
+   "sources": [
+    "wotc-archive",
+    "tcgdex",
+    "bulbapedia-xcheck",
+    "pokesaver",
+    "rorzcards",
+    "eacollectibles",
+    "tradematches"
+   ]
+  },
+  {
+   "id": "base-set-051",
+   "number": "51",
+   "printedNumber": "51/102",
+   "name": "Koffing",
+   "rarity": "Common",
+   "type": "Grass",
+   "category": "pokemon",
+   "energyType": null,
+   "section": "main",
+   "secret": false,
+   "variants": [
+    "1st-edition",
+    "shadowless",
+    "unlimited",
+    "unlimited-1999-2000"
+   ],
+   "notes": null,
+   "image": null,
+   "sources": [
+    "wotc-archive",
+    "tcgdex",
+    "bulbapedia-xcheck",
+    "pokesaver",
+    "rorzcards",
+    "eacollectibles",
+    "tradematches"
+   ]
+  },
+  {
+   "id": "base-set-052",
+   "number": "52",
+   "printedNumber": "52/102",
+   "name": "Machop",
+   "rarity": "Common",
+   "type": "Fighting",
+   "category": "pokemon",
+   "energyType": null,
+   "section": "main",
+   "secret": false,
+   "variants": [
+    "1st-edition",
+    "shadowless",
+    "unlimited",
+    "unlimited-1999-2000"
+   ],
+   "notes": null,
+   "image": null,
+   "sources": [
+    "wotc-archive",
+    "tcgdex",
+    "bulbapedia-xcheck",
+    "pokesaver",
+    "rorzcards",
+    "eacollectibles",
+    "tradematches"
+   ]
+  },
+  {
+   "id": "base-set-053",
+   "number": "53",
+   "printedNumber": "53/102",
+   "name": "Magnemite",
+   "rarity": "Common",
+   "type": "Lightning",
+   "category": "pokemon",
+   "energyType": null,
+   "section": "main",
+   "secret": false,
+   "variants": [
+    "1st-edition",
+    "shadowless",
+    "unlimited",
+    "unlimited-1999-2000"
+   ],
+   "notes": null,
+   "image": null,
+   "sources": [
+    "wotc-archive",
+    "tcgdex",
+    "bulbapedia-xcheck",
+    "pokesaver",
+    "rorzcards",
+    "eacollectibles",
+    "tradematches"
+   ]
+  },
+  {
+   "id": "base-set-054",
+   "number": "54",
+   "printedNumber": "54/102",
+   "name": "Metapod",
+   "rarity": "Common",
+   "type": "Grass",
+   "category": "pokemon",
+   "energyType": null,
+   "section": "main",
+   "secret": false,
+   "variants": [
+    "1st-edition",
+    "shadowless",
+    "unlimited",
+    "unlimited-1999-2000"
+   ],
+   "notes": null,
+   "image": null,
+   "sources": [
+    "wotc-archive",
+    "tcgdex",
+    "bulbapedia-xcheck",
+    "pokesaver",
+    "rorzcards",
+    "eacollectibles",
+    "tradematches"
+   ]
+  },
+  {
+   "id": "base-set-055",
+   "number": "55",
+   "printedNumber": "55/102",
+   "name": "Nidoran ♂",
+   "rarity": "Common",
+   "type": "Grass",
+   "category": "pokemon",
+   "energyType": null,
+   "section": "main",
+   "secret": false,
+   "variants": [
+    "1st-edition",
+    "shadowless",
+    "unlimited",
+    "unlimited-1999-2000"
+   ],
+   "notes": null,
+   "image": null,
+   "sources": [
+    "wotc-archive",
+    "tcgdex",
+    "bulbapedia-xcheck",
+    "pokesaver",
+    "rorzcards",
+    "eacollectibles",
+    "tradematches"
+   ]
+  },
+  {
+   "id": "base-set-056",
+   "number": "56",
+   "printedNumber": "56/102",
+   "name": "Onix",
+   "rarity": "Common",
+   "type": "Fighting",
+   "category": "pokemon",
+   "energyType": null,
+   "section": "main",
+   "secret": false,
+   "variants": [
+    "1st-edition",
+    "shadowless",
+    "unlimited",
+    "unlimited-1999-2000"
+   ],
+   "notes": null,
+   "image": null,
+   "sources": [
+    "wotc-archive",
+    "tcgdex",
+    "bulbapedia-xcheck",
+    "pokesaver",
+    "rorzcards",
+    "eacollectibles",
+    "tradematches"
+   ]
+  },
+  {
+   "id": "base-set-057",
+   "number": "57",
+   "printedNumber": "57/102",
+   "name": "Pidgey",
+   "rarity": "Common",
+   "type": "Colorless",
+   "category": "pokemon",
+   "energyType": null,
+   "section": "main",
+   "secret": false,
+   "variants": [
+    "1st-edition",
+    "shadowless",
+    "unlimited",
+    "unlimited-1999-2000"
+   ],
+   "notes": null,
+   "image": null,
+   "sources": [
+    "wotc-archive",
+    "tcgdex",
+    "bulbapedia-xcheck",
+    "pokesaver",
+    "rorzcards",
+    "eacollectibles",
+    "tradematches"
+   ]
+  },
+  {
+   "id": "base-set-058",
+   "number": "58",
+   "printedNumber": "58/102",
+   "name": "Pikachu",
+   "rarity": "Common",
+   "type": "Lightning",
+   "category": "pokemon",
+   "energyType": null,
+   "section": "main",
+   "secret": false,
+   "variants": [
+    "1st-edition",
+    "shadowless",
+    "unlimited",
+    "unlimited-1999-2000",
+    "red-cheeks"
+   ],
+   "notes": "Red and yellow cheeks are both documented for 1st Edition and Shadowless copies.",
+   "image": null,
+   "sources": [
+    "wotc-archive",
+    "tcgdex",
+    "bulbapedia-xcheck",
+    "pokesaver",
+    "rorzcards",
+    "eacollectibles",
+    "tradematches",
+    "commontograil"
+   ]
+  },
+  {
+   "id": "base-set-059",
+   "number": "59",
+   "printedNumber": "59/102",
+   "name": "Poliwag",
+   "rarity": "Common",
+   "type": "Water",
+   "category": "pokemon",
+   "energyType": null,
+   "section": "main",
+   "secret": false,
+   "variants": [
+    "1st-edition",
+    "shadowless",
+    "unlimited",
+    "unlimited-1999-2000"
+   ],
+   "notes": null,
+   "image": null,
+   "sources": [
+    "wotc-archive",
+    "tcgdex",
+    "bulbapedia-xcheck",
+    "pokesaver",
+    "rorzcards",
+    "eacollectibles",
+    "tradematches"
+   ]
+  },
+  {
+   "id": "base-set-060",
+   "number": "60",
+   "printedNumber": "60/102",
+   "name": "Ponyta",
+   "rarity": "Common",
+   "type": "Fire",
+   "category": "pokemon",
+   "energyType": null,
+   "section": "main",
+   "secret": false,
+   "variants": [
+    "1st-edition",
+    "shadowless",
+    "unlimited",
+    "unlimited-1999-2000"
+   ],
+   "notes": null,
+   "image": null,
+   "sources": [
+    "wotc-archive",
+    "tcgdex",
+    "bulbapedia-xcheck",
+    "pokesaver",
+    "rorzcards",
+    "eacollectibles",
+    "tradematches"
+   ]
+  },
+  {
+   "id": "base-set-061",
+   "number": "61",
+   "printedNumber": "61/102",
+   "name": "Rattata",
+   "rarity": "Common",
+   "type": "Colorless",
+   "category": "pokemon",
+   "energyType": null,
+   "section": "main",
+   "secret": false,
+   "variants": [
+    "1st-edition",
+    "shadowless",
+    "unlimited",
+    "unlimited-1999-2000"
+   ],
+   "notes": null,
+   "image": null,
+   "sources": [
+    "wotc-archive",
+    "tcgdex",
+    "bulbapedia-xcheck",
+    "pokesaver",
+    "rorzcards",
+    "eacollectibles",
+    "tradematches"
+   ]
+  },
+  {
+   "id": "base-set-062",
+   "number": "62",
+   "printedNumber": "62/102",
+   "name": "Sandshrew",
+   "rarity": "Common",
+   "type": "Fighting",
+   "category": "pokemon",
+   "energyType": null,
+   "section": "main",
+   "secret": false,
+   "variants": [
+    "1st-edition",
+    "shadowless",
+    "unlimited",
+    "unlimited-1999-2000"
+   ],
+   "notes": null,
+   "image": null,
+   "sources": [
+    "wotc-archive",
+    "tcgdex",
+    "bulbapedia-xcheck",
+    "pokesaver",
+    "rorzcards",
+    "eacollectibles",
+    "tradematches"
+   ]
+  },
+  {
+   "id": "base-set-063",
+   "number": "63",
+   "printedNumber": "63/102",
+   "name": "Squirtle",
+   "rarity": "Common",
+   "type": "Water",
+   "category": "pokemon",
+   "energyType": null,
+   "section": "main",
+   "secret": false,
+   "variants": [
+    "1st-edition",
+    "shadowless",
+    "unlimited",
+    "unlimited-1999-2000"
+   ],
+   "notes": null,
+   "image": null,
+   "sources": [
+    "wotc-archive",
+    "tcgdex",
+    "bulbapedia-xcheck",
+    "pokesaver",
+    "rorzcards",
+    "eacollectibles",
+    "tradematches"
+   ]
+  },
+  {
+   "id": "base-set-064",
+   "number": "64",
+   "printedNumber": "64/102",
+   "name": "Starmie",
+   "rarity": "Common",
+   "type": "Water",
+   "category": "pokemon",
+   "energyType": null,
+   "section": "main",
+   "secret": false,
+   "variants": [
+    "1st-edition",
+    "shadowless",
+    "unlimited",
+    "unlimited-1999-2000"
+   ],
+   "notes": null,
+   "image": null,
+   "sources": [
+    "wotc-archive",
+    "tcgdex",
+    "bulbapedia-xcheck",
+    "pokesaver",
+    "rorzcards",
+    "eacollectibles",
+    "tradematches"
+   ]
+  },
+  {
+   "id": "base-set-065",
+   "number": "65",
+   "printedNumber": "65/102",
+   "name": "Staryu",
+   "rarity": "Common",
+   "type": "Water",
+   "category": "pokemon",
+   "energyType": null,
+   "section": "main",
+   "secret": false,
+   "variants": [
+    "1st-edition",
+    "shadowless",
+    "unlimited",
+    "unlimited-1999-2000"
+   ],
+   "notes": null,
+   "image": null,
+   "sources": [
+    "wotc-archive",
+    "tcgdex",
+    "bulbapedia-xcheck",
+    "pokesaver",
+    "rorzcards",
+    "eacollectibles",
+    "tradematches"
+   ]
+  },
+  {
+   "id": "base-set-066",
+   "number": "66",
+   "printedNumber": "66/102",
+   "name": "Tangela",
+   "rarity": "Common",
+   "type": "Grass",
+   "category": "pokemon",
+   "energyType": null,
+   "section": "main",
+   "secret": false,
+   "variants": [
+    "1st-edition",
+    "shadowless",
+    "unlimited",
+    "unlimited-1999-2000"
+   ],
+   "notes": null,
+   "image": null,
+   "sources": [
+    "wotc-archive",
+    "tcgdex",
+    "bulbapedia-xcheck",
+    "pokesaver",
+    "rorzcards",
+    "eacollectibles",
+    "tradematches"
+   ]
+  },
+  {
+   "id": "base-set-067",
+   "number": "67",
+   "printedNumber": "67/102",
+   "name": "Voltorb",
+   "rarity": "Common",
+   "type": "Lightning",
+   "category": "pokemon",
+   "energyType": null,
+   "section": "main",
+   "secret": false,
+   "variants": [
+    "1st-edition",
+    "shadowless",
+    "unlimited",
+    "unlimited-1999-2000"
+   ],
+   "notes": null,
+   "image": null,
+   "sources": [
+    "wotc-archive",
+    "tcgdex",
+    "bulbapedia-xcheck",
+    "pokesaver",
+    "rorzcards",
+    "eacollectibles",
+    "tradematches"
+   ]
+  },
+  {
+   "id": "base-set-068",
+   "number": "68",
+   "printedNumber": "68/102",
+   "name": "Vulpix",
+   "rarity": "Common",
+   "type": "Fire",
+   "category": "pokemon",
+   "energyType": null,
+   "section": "main",
+   "secret": false,
+   "variants": [
+    "1st-edition",
+    "shadowless",
+    "unlimited",
+    "unlimited-1999-2000"
+   ],
+   "notes": null,
+   "image": null,
+   "sources": [
+    "wotc-archive",
+    "tcgdex",
+    "bulbapedia-xcheck",
+    "pokesaver",
+    "rorzcards",
+    "eacollectibles",
+    "tradematches"
+   ]
+  },
+  {
+   "id": "base-set-069",
+   "number": "69",
+   "printedNumber": "69/102",
+   "name": "Weedle",
+   "rarity": "Common",
+   "type": "Grass",
+   "category": "pokemon",
+   "energyType": null,
+   "section": "main",
+   "secret": false,
+   "variants": [
+    "1st-edition",
+    "shadowless",
+    "unlimited",
+    "unlimited-1999-2000"
+   ],
+   "notes": null,
+   "image": null,
+   "sources": [
+    "wotc-archive",
+    "tcgdex",
+    "bulbapedia-xcheck",
+    "pokesaver",
+    "rorzcards",
+    "eacollectibles",
+    "tradematches"
+   ]
+  },
+  {
+   "id": "base-set-070",
+   "number": "70",
+   "printedNumber": "70/102",
+   "name": "Clefairy Doll",
+   "rarity": "Rare",
+   "type": "Trainer",
+   "category": "trainer",
+   "energyType": null,
+   "section": "main",
+   "secret": false,
+   "variants": [
+    "1st-edition",
+    "shadowless",
+    "unlimited",
+    "unlimited-1999-2000"
+   ],
+   "notes": null,
+   "image": null,
+   "sources": [
+    "wotc-archive",
+    "tcgdex",
+    "bulbapedia-xcheck",
+    "pokesaver",
+    "rorzcards",
+    "eacollectibles",
+    "tradematches"
+   ]
+  },
+  {
+   "id": "base-set-071",
+   "number": "71",
+   "printedNumber": "71/102",
+   "name": "Computer Search",
+   "rarity": "Rare",
+   "type": "Trainer",
+   "category": "trainer",
+   "energyType": null,
+   "section": "main",
+   "secret": false,
+   "variants": [
+    "1st-edition",
+    "shadowless",
+    "unlimited",
+    "unlimited-1999-2000"
+   ],
+   "notes": null,
+   "image": null,
+   "sources": [
+    "wotc-archive",
+    "tcgdex",
+    "bulbapedia-xcheck",
+    "pokesaver",
+    "rorzcards",
+    "eacollectibles",
+    "tradematches"
+   ]
+  },
+  {
+   "id": "base-set-072",
+   "number": "72",
+   "printedNumber": "72/102",
+   "name": "Devolution Spray",
+   "rarity": "Rare",
+   "type": "Trainer",
+   "category": "trainer",
+   "energyType": null,
+   "section": "main",
+   "secret": false,
+   "variants": [
+    "1st-edition",
+    "shadowless",
+    "unlimited",
+    "unlimited-1999-2000"
+   ],
+   "notes": null,
+   "image": null,
+   "sources": [
+    "wotc-archive",
+    "tcgdex",
+    "bulbapedia-xcheck",
+    "pokesaver",
+    "rorzcards",
+    "eacollectibles",
+    "tradematches"
+   ]
+  },
+  {
+   "id": "base-set-073",
+   "number": "73",
+   "printedNumber": "73/102",
+   "name": "Impostor Professor Oak",
+   "rarity": "Rare",
+   "type": "Trainer",
+   "category": "trainer",
+   "energyType": null,
+   "section": "main",
+   "secret": false,
+   "variants": [
+    "1st-edition",
+    "shadowless",
+    "unlimited",
+    "unlimited-1999-2000"
+   ],
+   "notes": "Printed and official spelling is \"Impostor\" (Bulbapedia spells it \"Imposter\").",
+   "image": null,
+   "sources": [
+    "wotc-archive",
+    "tcgdex",
+    "bulbapedia-xcheck",
+    "pokesaver",
+    "rorzcards",
+    "eacollectibles",
+    "tradematches"
+   ]
+  },
+  {
+   "id": "base-set-074",
+   "number": "74",
+   "printedNumber": "74/102",
+   "name": "Item Finder",
+   "rarity": "Rare",
+   "type": "Trainer",
+   "category": "trainer",
+   "energyType": null,
+   "section": "main",
+   "secret": false,
+   "variants": [
+    "1st-edition",
+    "shadowless",
+    "unlimited",
+    "unlimited-1999-2000"
+   ],
+   "notes": null,
+   "image": null,
+   "sources": [
+    "wotc-archive",
+    "tcgdex",
+    "bulbapedia-xcheck",
+    "pokesaver",
+    "rorzcards",
+    "eacollectibles",
+    "tradematches"
+   ]
+  },
+  {
+   "id": "base-set-075",
+   "number": "75",
+   "printedNumber": "75/102",
+   "name": "Lass",
+   "rarity": "Rare",
+   "type": "Trainer",
+   "category": "trainer",
+   "energyType": null,
+   "section": "main",
+   "secret": false,
+   "variants": [
+    "1st-edition",
+    "shadowless",
+    "unlimited",
+    "unlimited-1999-2000"
+   ],
+   "notes": null,
+   "image": null,
+   "sources": [
+    "wotc-archive",
+    "tcgdex",
+    "bulbapedia-xcheck",
+    "pokesaver",
+    "rorzcards",
+    "eacollectibles",
+    "tradematches"
+   ]
+  },
+  {
+   "id": "base-set-076",
+   "number": "76",
+   "printedNumber": "76/102",
+   "name": "Pokémon Breeder",
+   "rarity": "Rare",
+   "type": "Trainer",
+   "category": "trainer",
+   "energyType": null,
+   "section": "main",
+   "secret": false,
+   "variants": [
+    "1st-edition",
+    "shadowless",
+    "unlimited",
+    "unlimited-1999-2000"
+   ],
+   "notes": null,
+   "image": null,
+   "sources": [
+    "wotc-archive",
+    "tcgdex",
+    "bulbapedia-xcheck",
+    "pokesaver",
+    "rorzcards",
+    "eacollectibles",
+    "tradematches"
+   ]
+  },
+  {
+   "id": "base-set-077",
+   "number": "77",
+   "printedNumber": "77/102",
+   "name": "Pokémon Trader",
+   "rarity": "Rare",
+   "type": "Trainer",
+   "category": "trainer",
+   "energyType": null,
+   "section": "main",
+   "secret": false,
+   "variants": [
+    "1st-edition",
+    "shadowless",
+    "unlimited",
+    "unlimited-1999-2000"
+   ],
+   "notes": null,
+   "image": null,
+   "sources": [
+    "wotc-archive",
+    "tcgdex",
+    "bulbapedia-xcheck",
+    "pokesaver",
+    "rorzcards",
+    "eacollectibles",
+    "tradematches"
+   ]
+  },
+  {
+   "id": "base-set-078",
+   "number": "78",
+   "printedNumber": "78/102",
+   "name": "Scoop Up",
+   "rarity": "Rare",
+   "type": "Trainer",
+   "category": "trainer",
+   "energyType": null,
+   "section": "main",
+   "secret": false,
+   "variants": [
+    "1st-edition",
+    "shadowless",
+    "unlimited",
+    "unlimited-1999-2000"
+   ],
+   "notes": null,
+   "image": null,
+   "sources": [
+    "wotc-archive",
+    "tcgdex",
+    "bulbapedia-xcheck",
+    "pokesaver",
+    "rorzcards",
+    "eacollectibles",
+    "tradematches"
+   ]
+  },
+  {
+   "id": "base-set-079",
+   "number": "79",
+   "printedNumber": "79/102",
+   "name": "Super Energy Removal",
+   "rarity": "Rare",
+   "type": "Trainer",
+   "category": "trainer",
+   "energyType": null,
+   "section": "main",
+   "secret": false,
+   "variants": [
+    "1st-edition",
+    "shadowless",
+    "unlimited",
+    "unlimited-1999-2000"
+   ],
+   "notes": null,
+   "image": null,
+   "sources": [
+    "wotc-archive",
+    "tcgdex",
+    "bulbapedia-xcheck",
+    "pokesaver",
+    "rorzcards",
+    "eacollectibles",
+    "tradematches"
+   ]
+  },
+  {
+   "id": "base-set-080",
+   "number": "80",
+   "printedNumber": "80/102",
+   "name": "Defender",
+   "rarity": "Uncommon",
+   "type": "Trainer",
+   "category": "trainer",
+   "energyType": null,
+   "section": "main",
+   "secret": false,
+   "variants": [
+    "1st-edition",
+    "shadowless",
+    "unlimited",
+    "unlimited-1999-2000"
+   ],
+   "notes": null,
+   "image": null,
+   "sources": [
+    "wotc-archive",
+    "tcgdex",
+    "bulbapedia-xcheck",
+    "pokesaver",
+    "rorzcards",
+    "eacollectibles",
+    "tradematches"
+   ]
+  },
+  {
+   "id": "base-set-081",
+   "number": "81",
+   "printedNumber": "81/102",
+   "name": "Energy Retrieval",
+   "rarity": "Uncommon",
+   "type": "Trainer",
+   "category": "trainer",
+   "energyType": null,
+   "section": "main",
+   "secret": false,
+   "variants": [
+    "1st-edition",
+    "shadowless",
+    "unlimited",
+    "unlimited-1999-2000"
+   ],
+   "notes": null,
+   "image": null,
+   "sources": [
+    "wotc-archive",
+    "tcgdex",
+    "bulbapedia-xcheck",
+    "pokesaver",
+    "rorzcards",
+    "eacollectibles",
+    "tradematches"
+   ]
+  },
+  {
+   "id": "base-set-082",
+   "number": "82",
+   "printedNumber": "82/102",
+   "name": "Full Heal",
+   "rarity": "Uncommon",
+   "type": "Trainer",
+   "category": "trainer",
+   "energyType": null,
+   "section": "main",
+   "secret": false,
+   "variants": [
+    "1st-edition",
+    "shadowless",
+    "unlimited",
+    "unlimited-1999-2000"
+   ],
+   "notes": null,
+   "image": null,
+   "sources": [
+    "wotc-archive",
+    "tcgdex",
+    "bulbapedia-xcheck",
+    "pokesaver",
+    "rorzcards",
+    "eacollectibles",
+    "tradematches"
+   ]
+  },
+  {
+   "id": "base-set-083",
+   "number": "83",
+   "printedNumber": "83/102",
+   "name": "Maintenance",
+   "rarity": "Uncommon",
+   "type": "Trainer",
+   "category": "trainer",
+   "energyType": null,
+   "section": "main",
+   "secret": false,
+   "variants": [
+    "1st-edition",
+    "shadowless",
+    "unlimited",
+    "unlimited-1999-2000"
+   ],
+   "notes": null,
+   "image": null,
+   "sources": [
+    "wotc-archive",
+    "tcgdex",
+    "bulbapedia-xcheck",
+    "pokesaver",
+    "rorzcards",
+    "eacollectibles",
+    "tradematches"
+   ]
+  },
+  {
+   "id": "base-set-084",
+   "number": "84",
+   "printedNumber": "84/102",
+   "name": "PlusPower",
+   "rarity": "Uncommon",
+   "type": "Trainer",
+   "category": "trainer",
+   "energyType": null,
+   "section": "main",
+   "secret": false,
+   "variants": [
+    "1st-edition",
+    "shadowless",
+    "unlimited",
+    "unlimited-1999-2000"
+   ],
+   "notes": null,
+   "image": null,
+   "sources": [
+    "wotc-archive",
+    "tcgdex",
+    "bulbapedia-xcheck",
+    "pokesaver",
+    "rorzcards",
+    "eacollectibles",
+    "tradematches"
+   ]
+  },
+  {
+   "id": "base-set-085",
+   "number": "85",
+   "printedNumber": "85/102",
+   "name": "Pokémon Center",
+   "rarity": "Uncommon",
+   "type": "Trainer",
+   "category": "trainer",
+   "energyType": null,
+   "section": "main",
+   "secret": false,
+   "variants": [
+    "1st-edition",
+    "shadowless",
+    "unlimited",
+    "unlimited-1999-2000"
+   ],
+   "notes": null,
+   "image": null,
+   "sources": [
+    "wotc-archive",
+    "tcgdex",
+    "bulbapedia-xcheck",
+    "pokesaver",
+    "rorzcards",
+    "eacollectibles",
+    "tradematches"
+   ]
+  },
+  {
+   "id": "base-set-086",
+   "number": "86",
+   "printedNumber": "86/102",
+   "name": "Pokémon Flute",
+   "rarity": "Uncommon",
+   "type": "Trainer",
+   "category": "trainer",
+   "energyType": null,
+   "section": "main",
+   "secret": false,
+   "variants": [
+    "1st-edition",
+    "shadowless",
+    "unlimited",
+    "unlimited-1999-2000"
+   ],
+   "notes": null,
+   "image": null,
+   "sources": [
+    "wotc-archive",
+    "tcgdex",
+    "bulbapedia-xcheck",
+    "pokesaver",
+    "rorzcards",
+    "eacollectibles",
+    "tradematches"
+   ]
+  },
+  {
+   "id": "base-set-087",
+   "number": "87",
+   "printedNumber": "87/102",
+   "name": "Pokédex",
+   "rarity": "Uncommon",
+   "type": "Trainer",
+   "category": "trainer",
+   "energyType": null,
+   "section": "main",
+   "secret": false,
+   "variants": [
+    "1st-edition",
+    "shadowless",
+    "unlimited",
+    "unlimited-1999-2000"
+   ],
+   "notes": null,
+   "image": null,
+   "sources": [
+    "wotc-archive",
+    "tcgdex",
+    "bulbapedia-xcheck",
+    "pokesaver",
+    "rorzcards",
+    "eacollectibles",
+    "tradematches"
+   ]
+  },
+  {
+   "id": "base-set-088",
+   "number": "88",
+   "printedNumber": "88/102",
+   "name": "Professor Oak",
+   "rarity": "Uncommon",
+   "type": "Trainer",
+   "category": "trainer",
+   "energyType": null,
+   "section": "main",
+   "secret": false,
+   "variants": [
+    "1st-edition",
+    "shadowless",
+    "unlimited",
+    "unlimited-1999-2000"
+   ],
+   "notes": null,
+   "image": null,
+   "sources": [
+    "wotc-archive",
+    "tcgdex",
+    "bulbapedia-xcheck",
+    "pokesaver",
+    "rorzcards",
+    "eacollectibles",
+    "tradematches"
+   ]
+  },
+  {
+   "id": "base-set-089",
+   "number": "89",
+   "printedNumber": "89/102",
+   "name": "Revive",
+   "rarity": "Uncommon",
+   "type": "Trainer",
+   "category": "trainer",
+   "energyType": null,
+   "section": "main",
+   "secret": false,
+   "variants": [
+    "1st-edition",
+    "shadowless",
+    "unlimited",
+    "unlimited-1999-2000"
+   ],
+   "notes": null,
+   "image": null,
+   "sources": [
+    "wotc-archive",
+    "tcgdex",
+    "bulbapedia-xcheck",
+    "pokesaver",
+    "rorzcards",
+    "eacollectibles",
+    "tradematches"
+   ]
+  },
+  {
+   "id": "base-set-090",
+   "number": "90",
+   "printedNumber": "90/102",
+   "name": "Super Potion",
+   "rarity": "Uncommon",
+   "type": "Trainer",
+   "category": "trainer",
+   "energyType": null,
+   "section": "main",
+   "secret": false,
+   "variants": [
+    "1st-edition",
+    "shadowless",
+    "unlimited",
+    "unlimited-1999-2000"
+   ],
+   "notes": null,
+   "image": null,
+   "sources": [
+    "wotc-archive",
+    "tcgdex",
+    "bulbapedia-xcheck",
+    "pokesaver",
+    "rorzcards",
+    "eacollectibles",
+    "tradematches"
+   ]
+  },
+  {
+   "id": "base-set-091",
+   "number": "91",
+   "printedNumber": "91/102",
+   "name": "Bill",
+   "rarity": "Common",
+   "type": "Trainer",
+   "category": "trainer",
+   "energyType": null,
+   "section": "main",
+   "secret": false,
+   "variants": [
+    "1st-edition",
+    "shadowless",
+    "unlimited",
+    "unlimited-1999-2000"
+   ],
+   "notes": null,
+   "image": null,
+   "sources": [
+    "wotc-archive",
+    "tcgdex",
+    "bulbapedia-xcheck",
+    "pokesaver",
+    "rorzcards",
+    "eacollectibles",
+    "tradematches"
+   ]
+  },
+  {
+   "id": "base-set-092",
+   "number": "92",
+   "printedNumber": "92/102",
+   "name": "Energy Removal",
+   "rarity": "Common",
+   "type": "Trainer",
+   "category": "trainer",
+   "energyType": null,
+   "section": "main",
+   "secret": false,
+   "variants": [
+    "1st-edition",
+    "shadowless",
+    "unlimited",
+    "unlimited-1999-2000"
+   ],
+   "notes": null,
+   "image": null,
+   "sources": [
+    "wotc-archive",
+    "tcgdex",
+    "bulbapedia-xcheck",
+    "pokesaver",
+    "rorzcards",
+    "eacollectibles",
+    "tradematches"
+   ]
+  },
+  {
+   "id": "base-set-093",
+   "number": "93",
+   "printedNumber": "93/102",
+   "name": "Gust of Wind",
+   "rarity": "Common",
+   "type": "Trainer",
+   "category": "trainer",
+   "energyType": null,
+   "section": "main",
+   "secret": false,
+   "variants": [
+    "1st-edition",
+    "shadowless",
+    "unlimited",
+    "unlimited-1999-2000"
+   ],
+   "notes": null,
+   "image": null,
+   "sources": [
+    "wotc-archive",
+    "tcgdex",
+    "bulbapedia-xcheck",
+    "pokesaver",
+    "rorzcards",
+    "eacollectibles",
+    "tradematches"
+   ]
+  },
+  {
+   "id": "base-set-094",
+   "number": "94",
+   "printedNumber": "94/102",
+   "name": "Potion",
+   "rarity": "Common",
+   "type": "Trainer",
+   "category": "trainer",
+   "energyType": null,
+   "section": "main",
+   "secret": false,
+   "variants": [
+    "1st-edition",
+    "shadowless",
+    "unlimited",
+    "unlimited-1999-2000"
+   ],
+   "notes": null,
+   "image": null,
+   "sources": [
+    "wotc-archive",
+    "tcgdex",
+    "bulbapedia-xcheck",
+    "pokesaver",
+    "rorzcards",
+    "eacollectibles",
+    "tradematches"
+   ]
+  },
+  {
+   "id": "base-set-095",
+   "number": "95",
+   "printedNumber": "95/102",
+   "name": "Switch",
+   "rarity": "Common",
+   "type": "Trainer",
+   "category": "trainer",
+   "energyType": null,
+   "section": "main",
+   "secret": false,
+   "variants": [
+    "1st-edition",
+    "shadowless",
+    "unlimited",
+    "unlimited-1999-2000"
+   ],
+   "notes": null,
+   "image": null,
+   "sources": [
+    "wotc-archive",
+    "tcgdex",
+    "bulbapedia-xcheck",
+    "pokesaver",
+    "rorzcards",
+    "eacollectibles",
+    "tradematches"
+   ]
+  },
+  {
+   "id": "base-set-096",
+   "number": "96",
+   "printedNumber": "96/102",
+   "name": "Double Colorless Energy",
+   "rarity": "Uncommon",
+   "type": "Energy",
+   "category": "energy",
+   "energyType": "Special",
+   "section": "main",
+   "secret": false,
+   "variants": [
+    "1st-edition",
+    "shadowless",
+    "unlimited",
+    "unlimited-1999-2000"
+   ],
+   "notes": null,
+   "image": null,
+   "sources": [
+    "wotc-archive",
+    "tcgdex",
+    "bulbapedia-xcheck",
+    "pokesaver",
+    "rorzcards",
+    "eacollectibles",
+    "tradematches"
+   ]
+  },
+  {
+   "id": "base-set-097",
+   "number": "97",
+   "printedNumber": "97/102",
+   "name": "Fighting Energy",
+   "rarity": null,
+   "type": "Energy",
+   "category": "energy",
+   "energyType": "Fighting",
+   "section": "main",
+   "secret": false,
+   "variants": [
+    "1st-edition",
+    "shadowless",
+    "unlimited",
+    "unlimited-1999-2000"
+   ],
+   "notes": "The official checklist lists no rarity for basic Energy; TCGdex lists Common.",
+   "image": null,
+   "sources": [
+    "wotc-archive",
+    "tcgdex",
+    "bulbapedia-xcheck",
+    "pokesaver",
+    "rorzcards",
+    "eacollectibles",
+    "tradematches"
+   ]
+  },
+  {
+   "id": "base-set-098",
+   "number": "98",
+   "printedNumber": "98/102",
+   "name": "Fire Energy",
+   "rarity": null,
+   "type": "Energy",
+   "category": "energy",
+   "energyType": "Fire",
+   "section": "main",
+   "secret": false,
+   "variants": [
+    "1st-edition",
+    "shadowless",
+    "unlimited",
+    "unlimited-1999-2000"
+   ],
+   "notes": "The official checklist lists no rarity for basic Energy; TCGdex lists Common.",
+   "image": null,
+   "sources": [
+    "wotc-archive",
+    "tcgdex",
+    "bulbapedia-xcheck",
+    "pokesaver",
+    "rorzcards",
+    "eacollectibles",
+    "tradematches"
+   ]
+  },
+  {
+   "id": "base-set-099",
+   "number": "99",
+   "printedNumber": "99/102",
+   "name": "Grass Energy",
+   "rarity": null,
+   "type": "Energy",
+   "category": "energy",
+   "energyType": "Grass",
+   "section": "main",
+   "secret": false,
+   "variants": [
+    "1st-edition",
+    "shadowless",
+    "unlimited",
+    "unlimited-1999-2000"
+   ],
+   "notes": "The official checklist lists no rarity for basic Energy; TCGdex lists Common.",
+   "image": null,
+   "sources": [
+    "wotc-archive",
+    "tcgdex",
+    "bulbapedia-xcheck",
+    "pokesaver",
+    "rorzcards",
+    "eacollectibles",
+    "tradematches"
+   ]
+  },
+  {
+   "id": "base-set-100",
+   "number": "100",
+   "printedNumber": "100/102",
+   "name": "Lightning Energy",
+   "rarity": null,
+   "type": "Energy",
+   "category": "energy",
+   "energyType": "Lightning",
+   "section": "main",
+   "secret": false,
+   "variants": [
+    "1st-edition",
+    "shadowless",
+    "unlimited",
+    "unlimited-1999-2000"
+   ],
+   "notes": "The official checklist lists no rarity for basic Energy; TCGdex lists Common.",
+   "image": null,
+   "sources": [
+    "wotc-archive",
+    "tcgdex",
+    "bulbapedia-xcheck",
+    "pokesaver",
+    "rorzcards",
+    "eacollectibles",
+    "tradematches"
+   ]
+  },
+  {
+   "id": "base-set-101",
+   "number": "101",
+   "printedNumber": "101/102",
+   "name": "Psychic Energy",
+   "rarity": null,
+   "type": "Energy",
+   "category": "energy",
+   "energyType": "Psychic",
+   "section": "main",
+   "secret": false,
+   "variants": [
+    "1st-edition",
+    "shadowless",
+    "unlimited",
+    "unlimited-1999-2000"
+   ],
+   "notes": "The official checklist lists no rarity for basic Energy; TCGdex lists Common.",
+   "image": null,
+   "sources": [
+    "wotc-archive",
+    "tcgdex",
+    "bulbapedia-xcheck",
+    "pokesaver",
+    "rorzcards",
+    "eacollectibles",
+    "tradematches"
+   ]
+  },
+  {
+   "id": "base-set-102",
+   "number": "102",
+   "printedNumber": "102/102",
+   "name": "Water Energy",
+   "rarity": null,
+   "type": "Energy",
+   "category": "energy",
+   "energyType": "Water",
+   "section": "main",
+   "secret": false,
+   "variants": [
+    "1st-edition",
+    "shadowless",
+    "unlimited",
+    "unlimited-1999-2000"
+   ],
+   "notes": "The official checklist lists no rarity for basic Energy; TCGdex lists Common.",
+   "image": null,
+   "sources": [
+    "wotc-archive",
+    "tcgdex",
+    "bulbapedia-xcheck",
+    "pokesaver",
+    "rorzcards",
+    "eacollectibles",
+    "tradematches"
+   ]
+  }
+ ],
+ "disagreements": [
+  {
+   "topic": "Rarity of basic Energy #97-102",
+   "detail": "WotC checklist: blank. Bulbapedia: \"None\". TCGdex: Common. Roster uses null."
+  },
+  {
+   "topic": "#73 spelling",
+   "detail": "WotC and TCGdex: Impostor Professor Oak. Bulbapedia: Imposter. Roster uses Impostor."
+  },
+  {
+   "topic": "Machamp #8 print runs",
+   "detail": "Bulbapedia and CGC/TradeMatches: 1st Edition Machamp came from starter sets and an unstamped version only in Trainer Deck A; no booster Unlimited. TCGdex lists shadowless/unlimited/1999-2000 holo entries. RORZ Cards says Machamp exists with a 1999-2000 copyright. Unresolved; only the stamp-bearing runs and Trainer Deck A are asserted."
+  },
+  {
+   "topic": "Copyright-line wording per run",
+   "detail": "Sources contradict one another on which run carries \"99\" in the Nintendo year list (PokéSaver/Bulbapedia vs one other guide). EA Collectibles also declines to publish a string. Roster makes no claim on exact copyright text."
+  },
+  {
+   "topic": "Location of the 1999-2000 run",
+   "detail": "PokéSaver: \"later British print\". RORZ Cards: \"4th print, last, in 2000\". EA Collectibles/Bulbapedia: only that a 1999-2000 copyright run exists. UK attribution is single-source."
+  }
+ ],
+ "unverifiedLeads": [
+  {
+   "card": "1-16",
+   "lead": "Bulbapedia says English 1st Edition holos split into thin-stamp and thick-stamp variants. Single (non-commercial-licence) source; needs an independent source before use."
+  },
+  {
+   "card": "various",
+   "lead": "Bulbapedia lists corrected-error cards: #2 Blastoise without \"Stage\"; #12 Ninetales shadowless missing damage; #14 Raichu pre-release stamp; #17 Beedrill \"D.efending\" typo; #42 Wartortle in Evolution box; #47 Diglett rotated energy symbols; #58 Pikachu stamp missing \"1st\"/\"d\"; #102 Water Energy margin. Not included: no non-Bulbapedia source found yet."
+  },
+  {
+   "card": "8",
+   "lead": "Bulbapedia mentions a 1st Edition Cosmos-holo Machamp in the 2-Player CD-ROM Starter Set. Not included until independently sourced."
+  }
+ ]
+}

@@ -10,6 +10,7 @@ export {
   PROGRAMS,
   normalizeProgramKey,
   programId,
+  isProgramApproved,
   ebayLink,
   buildAffiliateLink,
   resolveAffiliatePlaceholders,

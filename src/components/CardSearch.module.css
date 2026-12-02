@@ -5,7 +5,9 @@
 .header{padding:16px 16px 0}
 .input{width:100%;padding:14px 16px;border:1px solid var(--line);border-radius:3px;background:var(--cream);color:var(--ink)}
 .hint,.empty,.status{margin:10px 16px 0;color:var(--muted);font-size:12px;line-height:1.6}
-.list{list-style:none;margin:12px 0 0;padding:8px;overflow:auto}
+.results{margin:8px 0 0;padding:0 0 8px;overflow:auto}
+.groupTitle{margin:12px 16px 0;font-size:10px;letter-spacing:.12em;text-transform:uppercase;font-weight:700;color:var(--muted)}
+.list{list-style:none;margin:8px 0 0;padding:0 8px}
 .list li+li{margin-top:4px}
 .hit{display:flex;flex-direction:column;gap:4px;padding:12px 14px;border-radius:3px;text-decoration:none;color:inherit}
 .hit:hover,.active{background:#e7ebdf}
@@ -31,7 +33,12 @@
 
   .hint,
   .empty,
-  .status {
+  .status,
+  .groupTitle {
     font-size: 14px;
+  }
+
+  .groupTitle {
+    letter-spacing: .08em;
   }
 }

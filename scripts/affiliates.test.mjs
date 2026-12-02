@@ -6,10 +6,12 @@ import { fileURLToPath } from "node:url";
 import matter from "gray-matter";
 
 import {
+  AFFILIATE_REL,
   PROGRAM_KEYS,
   PROGRAMS,
   buildAffiliateLink,
   ebayLink,
+  isProgramApproved,
   resolveAffiliatePlaceholders,
 } from "../src/lib/affiliates-core.mjs";
 import {
@@ -22,9 +24,11 @@ import {
 
 const emptyEnv = {};
 const filledEnv = {
+  NEXT_PUBLIC_AFFILIATE_APPROVED: "ebay,bcw,ultrapro,tcgplayer,buyee,amazon",
   NEXT_PUBLIC_EBAY_CAMPAIGN_ID: "test-camp-id",
-  NEXT_PUBLIC_BCW_AFFILIATE_ID: "test-bcw-acc",
-  NEXT_PUBLIC_ULTRAPRO_AFFILIATE_ID: "https://partners.example.test/ultrapro",
+  NEXT_PUBLIC_BCW_AFFILIATE_ID: "1549960",
+  NEXT_PUBLIC_BCW_SHAREASALE_MERCHANT_ID: "46483",
+  NEXT_PUBLIC_ULTRAPRO_AFFILIATE_ID: "123456.abc123",
   NEXT_PUBLIC_TCGPLAYER_IMPACT_ID: "https://tcgplayer.pxf.io/c/111/222/333",
   NEXT_PUBLIC_BUYEE_INDOLEADS_ID: "https://track.example.test/aff_c?offer_id=1&aff_id=99",
   NEXT_PUBLIC_AMAZON_ASSOCIATES_TAG: "test-tag-20",
@@ -44,8 +48,8 @@ test("each AFFILIATE:PROGRAM form falls back to the default landing page when ID
     const token = `{{AFFILIATE:${key.toUpperCase()}}}`;
     const result = resolveAffiliatePlaceholders(`[Shop](${token})`, { env: emptyEnv, source: "test" });
     assert.equal(result.content, `[Shop](${PROGRAMS[key].defaultUrl})`);
-    assert.equal(result.hasAffiliates, true);
-    assert.ok(result.urls.includes(PROGRAMS[key].defaultUrl));
+    assert.equal(result.hasAffiliates, false);
+    assert.equal(result.urls.length, 0);
     const built = buildAffiliateLink(key, undefined, emptyEnv);
     assert.equal(built.href, PROGRAMS[key].defaultUrl);
     assert.equal(built.affiliate, false);
@@ -79,7 +83,10 @@ test("each AFFILIATE:PROGRAM form is wrapped when IDs are set", () => {
     const built = buildAffiliateLink(key, undefined, filledEnv);
     assert.equal(result.content, `[Shop](${built.href})`);
     assert.equal(built.affiliate, true);
+    assert.equal(built.rel, AFFILIATE_REL);
     assert.notEqual(built.href, PROGRAMS[key].defaultUrl);
+    assert.ok(result.urls.includes(built.href));
+    assert.equal(result.hasAffiliates, true);
   }
 });
 
@@ -91,6 +98,7 @@ test("each AFFILIATE:PROGRAM:https form is wrapped when IDs are set", () => {
     const built = buildAffiliateLink(key, dest, filledEnv);
     assert.equal(result.content, `[Shop](${built.href})`);
     assert.equal(built.affiliate, true);
+    assert.equal(built.rel, AFFILIATE_REL);
     assert.notEqual(built.href, dest);
   }
 });
@@ -124,8 +132,8 @@ test("malformed placeholders fail with a clear error", () => {
 test("program keys are case-insensitive", () => {
   const lower = resolveAffiliatePlaceholders("{{AFFILIATE:bcw}}", { env: emptyEnv });
   const mixed = resolveAffiliatePlaceholders("{{AFFILIATE:UltraPro}}", { env: emptyEnv });
-  assert.equal(lower.urls[0], PROGRAMS.bcw.defaultUrl);
-  assert.equal(mixed.urls[0], PROGRAMS.ultrapro.defaultUrl);
+  assert.equal(lower.content, PROGRAMS.bcw.defaultUrl);
+  assert.equal(mixed.content, PROGRAMS.ultrapro.defaultUrl);
 });
 
 test("the example post uses every placeholder form and stays a draft", () => {
@@ -140,12 +148,108 @@ test("the example post uses every placeholder form and stays a draft", () => {
   }
   assert.match(content, /\{\{EBAY:[^}]+\}\}/);
   const resolved = resolveAffiliatePlaceholders(content, { env: emptyEnv, source: "example-affiliate-placeholders.mdx" });
-  assert.ok(resolved.hasAffiliates);
+  assert.equal(resolved.hasAffiliates, false);
   const withIds = resolveAffiliatePlaceholders(content, { env: filledEnv, source: "example-affiliate-placeholders.mdx" });
+  assert.equal(withIds.hasAffiliates, true);
   assert.notEqual(withIds.content, resolved.content);
 });
 
+
+test("BCW uses a ShareASale r.cfm deep link with u, m, and urllink", () => {
+  const dest = defaultDestinations.bcw;
+  const built = buildAffiliateLink("bcw", dest, filledEnv);
+  const url = new URL(built.href);
+  assert.equal(url.origin + url.pathname, "https://www.shareasale.com/r.cfm");
+  assert.equal(url.searchParams.get("u"), "1549960");
+  assert.equal(url.searchParams.get("m"), "46483");
+  assert.equal(url.searchParams.get("urllink"), dest.replace(/^https?:\/\//, ""));
+  assert.equal(url.searchParams.get("b"), null);
+  assert.equal(built.affiliate, true);
+
+  const withBanner = buildAffiliateLink("bcw", dest, {
+    ...filledEnv,
+    NEXT_PUBLIC_BCW_SHAREASALE_BANNER_ID: "467188",
+  });
+  assert.equal(new URL(withBanner.href).searchParams.get("b"), "467188");
+});
+
+test("BCW stays plain when the ShareASale merchant ID is missing", () => {
+  const dest = defaultDestinations.bcw;
+  const env = { ...filledEnv, NEXT_PUBLIC_BCW_SHAREASALE_MERCHANT_ID: "" };
+  const built = buildAffiliateLink("bcw", dest, env);
+  assert.equal(built.href, dest);
+  assert.equal(built.affiliate, false);
+});
+
+test("BCW can reuse a pasted ShareASale r.cfm URL and set urllink", () => {
+  const dest = defaultDestinations.bcw;
+  const env = {
+    ...filledEnv,
+    NEXT_PUBLIC_BCW_AFFILIATE_ID: "https://www.shareasale.com/r.cfm?u=1549960&m=46483",
+  };
+  const built = buildAffiliateLink("bcw", dest, env);
+  const url = new URL(built.href);
+  assert.equal(url.searchParams.get("u"), "1549960");
+  assert.equal(url.searchParams.get("m"), "46483");
+  assert.equal(url.searchParams.get("urllink"), dest.replace(/^https?:\/\//, ""));
+  assert.equal(built.affiliate, true);
+});
+
+test("Ultra PRO appends rfsn= on the destination (Refersion)", () => {
+  const dest = defaultDestinations.ultrapro;
+  const built = buildAffiliateLink("ultrapro", dest, filledEnv);
+  const url = new URL(built.href);
+  assert.equal(url.origin + url.pathname, "https://ultrapro.com/collections/deck-protectors");
+  assert.equal(url.searchParams.get("rfsn"), "123456.abc123");
+  assert.equal(built.affiliate, true);
+
+  const fromUrl = buildAffiliateLink("ultrapro", dest, {
+    ...filledEnv,
+    NEXT_PUBLIC_ULTRAPRO_AFFILIATE_ID: "https://ultrapro.com/?rfsn=999888.xyz789",
+  });
+  assert.equal(new URL(fromUrl.href).searchParams.get("rfsn"), "999888.xyz789");
+});
+
+test("eBay is approved by default and can be turned off", () => {
+  assert.equal(isProgramApproved("ebay", {}), true);
+  assert.equal(isProgramApproved("ebay", { NEXT_PUBLIC_AFFILIATE_APPROVED: "tcgplayer" }), true);
+  assert.equal(isProgramApproved("ebay", { NEXT_PUBLIC_EBAY_AFFILIATE_APPROVED: "false" }), false);
+  const off = ebayLink("charizard", {
+    NEXT_PUBLIC_EBAY_CAMPAIGN_ID: "test-camp-id",
+    NEXT_PUBLIC_EBAY_AFFILIATE_APPROVED: "false",
+  });
+  assert.equal(off.affiliate, false);
+  assert.equal(off.href.includes("campid="), false);
+  const on = ebayLink("charizard", { NEXT_PUBLIC_EBAY_CAMPAIGN_ID: "test-camp-id" });
+  assert.equal(on.affiliate, true);
+  assert.match(on.href, /campid=test-camp-id/);
+  assert.equal(on.rel, AFFILIATE_REL);
+});
+
+test("unapproved programs render a plain link even when an ID is set", () => {
+  const env = {
+    ...filledEnv,
+    NEXT_PUBLIC_AFFILIATE_APPROVED: "ebay",
+  };
+  const dest = defaultDestinations.bcw;
+  const built = buildAffiliateLink("bcw", dest, env);
+  assert.equal(built.href, dest);
+  assert.equal(built.affiliate, false);
+
+  const approvedByFlag = buildAffiliateLink("bcw", dest, {
+    ...filledEnv,
+    NEXT_PUBLIC_AFFILIATE_APPROVED: "ebay",
+    NEXT_PUBLIC_BCW_AFFILIATE_APPROVED: "true",
+  });
+  assert.equal(approvedByFlag.affiliate, true);
+  assert.match(approvedByFlag.href, /shareasale\.com\/r\.cfm/);
+
+  assert.equal(isProgramApproved("tcgplayer", { NEXT_PUBLIC_AFFILIATE_APPROVED: "TCGPLAYER, BCW" }), true);
+  assert.equal(isProgramApproved("amazon", {}), false);
+});
+
 test("date filter: past and today are visible, future is hidden in production only", () => {
+
   const now = new Date("2026-12-02T17:00:00-05:00"); // 5pm Eastern on Dec 2
   const past = { date: "2026-12-01", draft: false };
   const today = { date: "2026-12-02", draft: false };

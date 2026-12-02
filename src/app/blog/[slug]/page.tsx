@@ -4,9 +4,10 @@ import Link from "next/link";
 import { notFound } from "next/navigation";
 import BlogMarkdown from "../../../components/BlogMarkdown";
 import EmailSignup from "../../../components/EmailSignup";
+import RelatedPosts from "../../../components/RelatedPosts";
 import { Arrow } from "../../../components/Icons";
 import styles from "../../../components/Blog.module.css";
-import { getVisibleBlogPost, getVisibleBlogPosts, tagSlug } from "../../../lib/blog";
+import { getRelatedBlogPosts, getVisibleBlogPost, getVisibleBlogPosts, tagSlug } from "../../../lib/blog";
 import { displayDate } from "../../../lib/reports";
 import { site, siteOrigin } from "../../../lib/site";
 
@@ -56,6 +57,7 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
 export default async function BlogPostPage({ params }: { params: Promise<{ slug: string }> }) {
   const post = getVisibleBlogPost((await params).slug);
   if (!post) notFound();
+  const related = getRelatedBlogPosts(post);
 
   const origin = siteOrigin();
   const canonical = new URL(`/blog/${post.slug}`, origin).href;
@@ -122,17 +124,12 @@ export default async function BlogPostPage({ params }: { params: Promise<{ slug:
             />
           )}
         </header>
-        {post.hasAffiliates && (
-          <p className="affiliate-note">
-            This post contains affiliate links. Satoshi Finds may earn a commission when you buy through them, at no extra cost to you.{" "}
-            <Link href="/affiliate-disclosure">Affiliate disclosure</Link>.
-          </p>
-        )}
         <BlogMarkdown content={post.content} affiliateUrls={post.affiliateUrls} />
         <footer className="article-end">
           <p>Have a source, a correction, or another piece of the story?</p>
           <Link className="text-link" href="/about#contribute">Add to the research <Arrow /></Link>
         </footer>
+        <RelatedPosts posts={related} />
       </article>
       <EmailSignup heading="Get the next post" tag="blog" />
     </main>

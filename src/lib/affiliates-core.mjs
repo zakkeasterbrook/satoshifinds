@@ -21,14 +21,14 @@ export const PROGRAMS = {
   bcw: {
     key: "bcw",
     name: "BCW Supplies",
-    network: "BCW Affiliate Program",
+    network: "ShareASale",
     envVar: "NEXT_PUBLIC_BCW_AFFILIATE_ID",
     defaultUrl: "https://www.bcwsupplies.com/",
   },
   ultrapro: {
     key: "ultrapro",
     name: "Ultra PRO",
-    network: "Ultra PRO affiliate program",
+    network: "Refersion",
     envVar: "NEXT_PUBLIC_ULTRAPRO_AFFILIATE_ID",
     defaultUrl: "https://ultrapro.com/",
   },
@@ -66,6 +66,30 @@ export function programId(program, env = process.env) {
   const def = PROGRAMS[program];
   if (!def) return "";
   return clean(env[def.envVar]);
+}
+
+const TRUTHY = new Set(["true", "1", "yes", "on"]);
+const FALSY = new Set(["false", "0", "no", "off"]);
+
+/**
+ * Whether a program may render as an affiliate link.
+ * NEXT_PUBLIC_<PROGRAM>_AFFILIATE_APPROVED=true|false overrides everything.
+ * Otherwise the program is approved if it appears in
+ * NEXT_PUBLIC_AFFILIATE_APPROVED (comma-separated keys).
+ * eBay is approved by default unless explicitly turned off.
+ */
+export function isProgramApproved(program, env = process.env) {
+  const key = normalizeProgramKey(program);
+  if (!key) return false;
+  const per = clean(env[`NEXT_PUBLIC_${key.toUpperCase()}_AFFILIATE_APPROVED`]).toLowerCase();
+  if (FALSY.has(per)) return false;
+  if (TRUTHY.has(per)) return true;
+  const listed = clean(env.NEXT_PUBLIC_AFFILIATE_APPROVED)
+    .split(/[,\s]+/)
+    .map((item) => item.trim().toLowerCase())
+    .filter(Boolean);
+  if (listed.includes(key)) return true;
+  return key === "ebay";
 }
 
 function isHttpsUrl(value) {
@@ -119,7 +143,8 @@ function isAmazonHost(urlString) {
 export function ebayLink(query, env = process.env) {
   const params = new URLSearchParams({ _nkw: String(query || "").replace(/\s+/g, " ").trim() });
   const id = clean(env.NEXT_PUBLIC_EBAY_CAMPAIGN_ID);
-  if (id) {
+  const affiliate = Boolean(id) && isProgramApproved("ebay", env);
+  if (affiliate) {
     params.set("mkcid", "1");
     params.set("mkrid", "711-53200-19255-0");
     params.set("siteid", "0");
@@ -129,8 +154,9 @@ export function ebayLink(query, env = process.env) {
   }
   return {
     href: `https://www.ebay.com/sch/i.html?${params.toString()}`,
-    affiliate: Boolean(id),
+    affiliate,
     program: "ebay",
+    rel: affiliate ? AFFILIATE_REL : "noopener",
   };
 }
 
@@ -145,20 +171,44 @@ function wrapEbay(destination, id) {
   });
 }
 
-function wrapBcw(destination, id) {
-  if (isHttpsUrl(id)) {
-    const acc = new URL(id).searchParams.get("acc");
-    if (acc) return appendParams(destination, { acc });
-    return wrapTrackingBase(id, destination, trackingParamForBase(id));
-  }
-  return appendParams(destination, { acc: id });
+// ShareASale custom/deep links: https://www.shareasale.com/r.cfm?u=&m=&urllink=
+// Official Custom Link tool: https://help.shareasale.com/hc/en-us/articles/5375809991959-Best-Practices-for-Custom-Linking
+// Parameter anatomy (u, m, optional b) on r.cfm:
+// https://www.amnavigator.com/blog/2012/09/03/anatomy-of-shareasale-affiliate-links-and-how-to-set-one-up/
+function shareasaleUrlLink(destination) {
+  return String(destination).replace(/^https?:\/\//i, "");
 }
 
-function wrapUltrapro(destination, id) {
+function wrapBcw(destination, id, env = process.env) {
   if (isHttpsUrl(id)) {
-    return wrapTrackingBase(id, destination, trackingParamForBase(id));
+    const host = new URL(id).hostname.replace(/^www\./, "");
+    if (host === "shareasale.com" || host.endsWith(".shareasale.com")) {
+      return wrapTrackingBase(id, shareasaleUrlLink(destination), "urllink");
+    }
   }
-  return appendParams(destination, { ref: id });
+  const merchant = clean(env.NEXT_PUBLIC_BCW_SHAREASALE_MERCHANT_ID);
+  if (!merchant) return destination;
+  const params = new URLSearchParams({
+    u: id,
+    m: merchant,
+    urllink: shareasaleUrlLink(destination),
+  });
+  const banner = clean(env.NEXT_PUBLIC_BCW_SHAREASALE_BANNER_ID);
+  if (banner) params.set("b", banner);
+  return `https://www.shareasale.com/r.cfm?${params.toString()}`;
+}
+
+// Refersion deep links append rfsn= to the destination.
+// See https://support.refersion.com/en/articles/1064016-how-to-create-and-use-referral-links
+// (https://www.yourdomain.com?rfsn=123456.abc123) and
+// https://support.refersion.com/en/articles/64380-what-are-subids
+function wrapUltrapro(destination, id) {
+  let rfsn = id;
+  if (isHttpsUrl(id)) {
+    rfsn = new URL(id).searchParams.get("rfsn") || "";
+    if (!rfsn) return destination;
+  }
+  return appendParams(destination, { rfsn });
 }
 
 function wrapTcgplayer(destination, id) {
@@ -199,6 +249,7 @@ const WRAPPERS = {
 /**
  * Build a link for a program. When the program's env var is missing, returns
  * the plain destination (or the program's default landing page).
+ * An unapproved program also returns a plain link, even if its ID is set.
  */
 export function buildAffiliateLink(programKey, destination, env = process.env) {
   const key = normalizeProgramKey(programKey);
@@ -211,8 +262,9 @@ export function buildAffiliateLink(programKey, destination, env = process.env) {
     throw new Error(`Affiliate destination for ${key.toUpperCase()} must be an https URL. Received: ${dest}`);
   }
   const id = programId(key, env);
-  const href = id ? WRAPPERS[key](dest, id) : dest;
-  const affiliate = Boolean(id) && (key !== "amazon" || isAmazonHost(dest));
+  const approved = isProgramApproved(key, env);
+  const href = id && approved ? WRAPPERS[key](dest, id, env) : dest;
+  const affiliate = Boolean(id) && approved && href !== dest;
   return {
     href,
     affiliate,
@@ -228,7 +280,8 @@ const EBAY_TOKEN = /^EBAY:(.*)$/i;
 /**
  * Replace {{AFFILIATE:PROGRAM}}, {{AFFILIATE:PROGRAM:https://...}}, and
  * {{EBAY:search terms}} in Markdown. Returns the rewritten source and the
- * hrefs that came from placeholders. Unknown or malformed tokens throw.
+ * hrefs of placeholders that resolved to a real affiliate link (approved and
+ * ID present). Unknown or malformed tokens throw.
  */
 export function resolveAffiliatePlaceholders(markdown, options = {}) {
   const env = options.env ?? process.env;
@@ -252,7 +305,7 @@ export function resolveAffiliatePlaceholders(markdown, options = {}) {
       }
       try {
         const result = buildAffiliateLink(key, dest, env);
-        urls.push(result.href);
+        if (result.affiliate) urls.push(result.href);
         return result.href;
       } catch (error) {
         errors.push(`${source}: ${error.message} in ${full}`);
@@ -268,7 +321,7 @@ export function resolveAffiliatePlaceholders(markdown, options = {}) {
         return full;
       }
       const result = ebayLink(query, env);
-      urls.push(result.href);
+      if (result.affiliate) urls.push(result.href);
       return result.href;
     }
 

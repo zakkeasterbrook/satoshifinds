@@ -5,6 +5,9 @@ date: "2026-12-16"
 author: "Satoshi"
 tags: ["Pokémon", "Gift guide", "Parents", "Christmas", "Last minute"]
 keywords: ["last minute pokemon gifts", "pokemon gift card", "pokemon tcg live gift", "pokemon gifts for kids last minute", "pokemon christmas gift ideas"]
+category: "pokemon"
+giftAges: ["young-kids", "tweens", "teens", "all-ages"]
+giftBudgets: ["under-25", "under-50", "under-100"]
 ---
 **Short version.** If it is mid-December and nothing is wrapped, there are four reliable options: pick something up in a store, send a gift card by email, point your child to the free Pokémon TCG Live game, or wrap an IOU for something that will arrive after Christmas. Shipping cutoffs for packages are close or past: USPS Ground Advantage is **December 17**, Priority Mail **December 18** and Priority Mail Express **December 19**. This is the short companion to our full [Pokémon gifts for kids guide](/blog/pokemon-gifts-for-kids-2026). Facts and prices below were read on **2 December 2026**; stock and sale prices change daily, so confirm before you pay.
 

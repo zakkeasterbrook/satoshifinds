@@ -5,10 +5,15 @@ import { SpeedInsights } from "@vercel/speed-insights/next";
 
 import SiteHeader from "../components/SiteHeader";
 import SiteFooter from "../components/SiteFooter";
+import { hiddenHubNavHrefs } from "../lib/categories";
+import { isDecemberInNewYork } from "../lib/gifts.mjs";
 import { defaultTitle } from "../lib/page-metadata";
 import { site, siteOrigin } from "../lib/site";
 
 import "./globals.css";
+
+// Hourly ISR so the December Gift guide nav appears and hides without a deploy.
+export const revalidate = 3600;
 
 export const metadata: Metadata = {
   metadataBase: new URL(siteOrigin()),
@@ -80,7 +85,7 @@ export default function RootLayout({
           Skip to content
         </a>
 
-        <SiteHeader />
+        <SiteHeader hiddenHrefs={hiddenHubNavHrefs()} showGiftGuide={isDecemberInNewYork()} />
 
         {children}
 
