@@ -1,6 +1,8 @@
 ---
 title: "What size ONE-TOUCH for Pokémon cards? 23pt vs 35pt, sleeved cards and vintage sizes"
 description: "Which Ultra PRO ONE-TOUCH magnetic holder fits a Pokémon card, what the pt number means, when you need the sleeved ONE-TOUCH X, and how to measure, with every spec taken from the maker's pages."
+seoTitle: "What Size ONE-TOUCH for Pokémon Cards? 35pt vs 23pt"
+seoDescription: "Which Ultra PRO ONE-TOUCH fits a Pokémon card, what the pt number means, when you need the sleeved ONE-TOUCH X, and how to measure, from the maker's specs."
 date: "2026-12-02"
 author: "Satoshi"
 category: "pokemon"

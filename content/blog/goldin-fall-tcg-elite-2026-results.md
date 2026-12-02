@@ -1,6 +1,8 @@
 ---
 title: "Goldin Fall TCG Elite results: a $2.44M Squirtle, five $1M+ Pokémon lots and a sealed 1st Edition box record"
 description: "What sold at Goldin's Fall TCG Elite Auction (closed Nov 29, 2026): the five Pokémon lots over $1 million, the Gold Star results, bid growth since mid-November and what we could not verify."
+seoTitle: "Goldin Fall TCG Elite 2026 Results: $2.44M Squirtle"
+seoDescription: "Goldin's Fall TCG Elite Auction closed Nov 29, 2026: five Pokémon lots over $1 million, a $2.44M Snap Squirtle and a sealed 1st Edition box record."
 date: "2026-12-02"
 author: "Satoshi"
 category: "pokemon"

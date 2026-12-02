@@ -1,6 +1,8 @@
 ---
 title: "How to spot fake vintage Pokémon cards: a collector's authentication guide"
 description: "How to spot fake vintage Pokémon cards: the checks collectors and graders use, their limits, and which cards need extra care, with a source for every claim."
+seoTitle: "How to Spot Fake Pokémon Cards (Vintage Guide)"
+seoDescription: "How to spot fake vintage Pokémon cards: the checks collectors and graders use, their limits, and which cards need extra care, with sources for each."
 date: "2026-12-02"
 author: "Satoshi"
 tags: ["Pokémon", "Authentication", "Counterfeits", "Buying guide"]

@@ -1,6 +1,7 @@
 ---
 title: "No Rarity Japanese Base Set: The First Pokémon Cards, Explained"
 description: "What the 1996 Japanese No Rarity Base Set print is, how to identify a real one, the Quick Starter trap, and what No Rarity Charizards sold for."
+seoTitle: "No Rarity Japanese Base Set: How to Identify It"
 date: "2026-12-02"
 author: "Satoshi"
 tags: ["Pokémon", "Japanese", "Base Set", "No Rarity", "Collector's guide", "Price guide"]

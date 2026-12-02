@@ -1,6 +1,8 @@
 ---
 title: "How to buy Pokémon cards from Japan with Buyee: fees, shipping and storage explained"
 description: "A step-by-step look at buying Japanese Pokémon cards through the Buyee proxy: purchase and plan fees, shipping methods, storage limits and what to search for."
+seoTitle: "How to Buy Pokémon Cards From Japan With Buyee"
+seoDescription: "Buying Japanese Pokémon cards through Buyee, step by step: purchase and plan fees, shipping methods, storage limits and what to search for."
 date: "2026-12-02"
 author: "Satoshi"
 tags: ["Buyee", "Japan", "Buying guide", "Proxy services", "Pokémon"]

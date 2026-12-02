@@ -1,0 +1,14 @@
+type SeoPost = { title: string; description: string; seoTitle?: string; seoDescription?: string };
+export const BRAND_SUFFIX: string;
+export const TITLE_MAX: number;
+export const DESCRIPTION_MAX: number;
+export const TOC_MIN_SECTIONS: number;
+export function searchTitle(post: SeoPost): string;
+export function searchDescription(post: SeoPost): string;
+export function plainText(markdown: string): string;
+export function headingSlug(text: string): string;
+export function headingIdFactory(): (text: string) => string;
+export function extractHeadings(markdown: string): { level: number; text: string; id: string }[];
+export function tocHeadings(markdown: string): { level: number; text: string; id: string }[];
+export function faqFromMarkdown(markdown: string): { question: string; answer: string }[];
+export function wordCount(markdown: string): number;
