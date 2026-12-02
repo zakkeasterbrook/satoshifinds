@@ -1,0 +1,182 @@
+.page {
+  color: #254536;
+  padding-bottom: 40px;
+}
+
+.page :global(.breadcrumb) {
+  display: inline-block;
+  margin-bottom: 26px;
+}
+
+.page :global(.hero-deck) {
+  max-width: 740px;
+}
+
+.section {
+  padding-top: 10px;
+  padding-bottom: 40px;
+}
+
+.cards {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 24px;
+}
+
+.card {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 14px;
+  min-width: 0;
+  padding: 28px;
+  border: 1px solid #d1d9c8;
+  background: #faf8ef;
+}
+
+.card h3 {
+  font: 28px/1.15 Georgia, serif;
+  letter-spacing: -0.5px;
+  color: var(--ink);
+}
+
+.card h3 a:hover {
+  text-decoration: underline;
+  text-underline-offset: 5px;
+}
+
+.card p:not(:global(.kicker)) {
+  color: var(--muted);
+  font-size: 14px;
+  line-height: 1.8;
+}
+
+.card :global(.text-link) {
+  margin-top: auto;
+}
+
+.tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin: 0;
+}
+
+.badge {
+  display: inline-block;
+  margin-left: 10px;
+  padding: 2px 8px;
+  border: 1px solid #9e552e;
+  border-radius: 3px;
+  color: #9e552e;
+  font-size: 12px;
+  letter-spacing: 0.08em;
+  font-weight: 700;
+  text-transform: uppercase;
+  vertical-align: middle;
+}
+
+.bands {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 22px;
+}
+
+.band {
+  min-width: 0;
+  padding: 26px;
+  border: 1px solid #d1d9c8;
+  background: #faf8ef;
+}
+
+.band h3 {
+  font: 26px/1.2 Georgia, serif;
+  letter-spacing: -0.4px;
+  color: var(--ink);
+  margin-bottom: 16px;
+}
+
+.band .cards {
+  grid-template-columns: 1fr;
+  gap: 18px;
+}
+
+.band .card {
+  padding: 0;
+  border: 0;
+  background: transparent;
+}
+
+.empty {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 12px;
+}
+
+.empty p {
+  margin: 0;
+  color: var(--muted);
+  font-size: 14px;
+  line-height: 1.8;
+  max-width: 36em;
+}
+
+.coming {
+  display: inline-block;
+  border: 1px solid #6d7d66;
+  border-radius: 3px;
+  color: #254536;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  padding: 6px 10px;
+}
+
+.heroEmpty {
+  text-align: left;
+  padding: 48px 40px;
+}
+
+.heroEmpty h2 {
+  margin-top: 22px;
+}
+
+.heroEmpty p {
+  max-width: 640px;
+  margin: 18px 0 28px;
+  color: var(--muted);
+  font-size: 15px;
+  line-height: 1.85;
+}
+
+@media (max-width: 800px) {
+  .cards,
+  .bands {
+    grid-template-columns: 1fr;
+  }
+
+  .card,
+  .band,
+  .heroEmpty {
+    padding: 24px;
+  }
+
+  .card h3 {
+    font-size: 24px;
+  }
+
+  .card p:not(:global(.kicker)),
+  .empty p,
+  .heroEmpty p,
+  .card :global(.text-link) {
+    font-size: 14px;
+  }
+
+  .badge,
+  .coming,
+  .page :global(.small-tag) {
+    font-size: 12px;
+  }
+}

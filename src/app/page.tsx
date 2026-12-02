@@ -8,11 +8,15 @@ import ReportCards from "../components/ReportCards";
 import ProjectCards from "../components/ProjectCards";
 import StayConnected from "../components/StayConnected";
 import EmailSignup from "../components/EmailSignup";
+import GiftSeasonBanner from "../components/GiftSeasonBanner";
 
+import { isDecemberInNewYork } from "../lib/gifts.mjs";
 import { reportMetas } from "../lib/reports";
 import { cards, coverageLabel } from "../lib/pikachu";
 import { defaultTitle, pageMetadata } from "../lib/page-metadata";
 import { site } from "../lib/site";
+
+export const revalidate = 3600;
 
 export const metadata: Metadata = pageMetadata({
   title: defaultTitle,
@@ -34,6 +38,7 @@ export default function Home() {
   return (
     <main id="content" className="satoshi-home">
       <style>{HOME_STYLES}</style>
+      {isDecemberInNewYork() && <GiftSeasonBanner />}
 
       <section className="home-hero wrap sf-home-hero">
         <div className="home-hero-copy">

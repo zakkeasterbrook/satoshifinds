@@ -1,0 +1,2130 @@
+{
+ "schemaVersion": 1,
+ "status": "final",
+ "set": {
+  "id": "team-rocket",
+  "name": "Team Rocket",
+  "language": "en",
+  "publisher": "Wizards of the Coast",
+  "releaseDate": "2000-04-24",
+  "totalCards": 82,
+  "secretCards": 1,
+  "printVariants": [
+   {
+    "id": "1st-edition",
+    "name": "1st Edition",
+    "description": "Edition 1 stamp present; shadowed layout.",
+    "sources": [
+     "tcgdex",
+     "pokesaver"
+    ],
+    "confidence": "corroborated",
+    "fullName": "English 1st Edition"
+   },
+   {
+    "id": "unlimited",
+    "name": "Unlimited",
+    "description": "Standard Unlimited print run.",
+    "sources": [
+     "tcgdex"
+    ],
+    "confidence": "corroborated",
+    "fullName": "English Unlimited"
+   },
+   {
+    "id": "error-no-holofoil",
+    "name": "No holofoil (error)",
+    "description": "Dark Dragonite holo printed with no foil. Applies to #5 Dark Dragonite, in both 1st Edition and Unlimited prints.",
+    "sources": [
+     "tcgdex"
+    ],
+    "confidence": "single-source (TCGdex); Bulbapedia cross-check agrees",
+    "fullName": "1st Edition / Unlimited printed without holofoil (#5 Dark Dragonite, error)"
+   },
+   {
+    "id": "pre-release",
+    "name": "Pre-release",
+    "description": "Pre-release promo printing. Applies to #8 Dark Gyarados (Pokémon League pre-release promo).",
+    "sources": [
+     "tcgdex"
+    ],
+    "confidence": "single-source (TCGdex); Bulbapedia cross-check agrees",
+    "fullName": "Pokémon League pre-release promo (#8 Dark Gyarados)"
+   },
+   {
+    "id": "w-promo",
+    "name": "W promo",
+    "description": "Printings carrying a W promo stamp (TCGdex variants). Applies to #19 Dark Arbok and #32 Dark Charmeleon.",
+    "sources": [
+     "tcgdex"
+    ],
+    "confidence": "single-source (TCGdex); Bulbapedia cross-check agrees",
+    "fullName": "W promo stamp (#19 Dark Arbok; #32 Dark Charmeleon)"
+   },
+   {
+    "id": "error-ink-dot",
+    "name": "Ink dot error",
+    "description": "TCGdex lists a \"d-ink-dot-error\" variant. Applies to #50 Charmander.",
+    "sources": [
+     "tcgdex"
+    ],
+    "confidence": "single-source (TCGdex); not in Bulbapedia",
+    "fullName": "Ink dot error (#50 Charmander)"
+   }
+  ],
+  "notes": "English Team Rocket, 1st Edition and Unlimited runs. 82 numbered cards plus secret #83 Dark Raichu (83 listed). Japanese Rocket Gang, other languages and promos out of scope."
+ },
+ "sources": [
+  {
+   "id": "wotc-archive",
+   "title": "Wizards of the Coast official Team Rocket checklist (Internet Archive snapshot of wizards.com, 2003)",
+   "url": "https://web.archive.org/web/20030218060310/http://www.wizards.com/default.asp?x=pokemon/teamrocketchecklists",
+   "kind": "official-archive",
+   "accessed": "2026-12-02",
+   "note": "Primary roster: number, name, rarity."
+  },
+  {
+   "id": "tcgdex",
+   "title": "TCGdex open card database, set base5",
+   "url": "https://api.tcgdex.net/v2/en/sets/base5",
+   "kind": "community-db",
+   "accessed": "2026-12-02",
+   "note": "Second roster source; supplies card category, Pokémon type and print-variant flags."
+  },
+  {
+   "id": "bulbapedia-xcheck",
+   "title": "Bulbapedia, Team Rocket (TCG)",
+   "url": "https://bulbapedia.bulbagarden.net/wiki/Team_Rocket_(TCG)",
+   "kind": "cross-check-only",
+   "accessed": "2026-12-02",
+   "note": "CC BY-NC-SA. Cross-check only: numbers, names and rarity compared; no text or images copied."
+  },
+  {
+   "id": "pokesaver",
+   "title": "PokéSaver — First Edition, Shadowless or Unlimited? Base Set Explained",
+   "url": "https://pokesaver.com/guides/first-edition-shadowless-base-set",
+   "kind": "reference",
+   "accessed": "2026-12-02",
+   "note": ""
+  }
+ ],
+ "cards": [
+  {
+   "id": "team-rocket-001",
+   "number": "1",
+   "printedNumber": "1/82",
+   "name": "Dark Alakazam",
+   "rarity": "Rare Holo",
+   "type": "Psychic",
+   "category": "pokemon",
+   "energyType": null,
+   "section": "main",
+   "secret": false,
+   "variants": [
+    "1st-edition",
+    "unlimited"
+   ],
+   "notes": null,
+   "image": null,
+   "sources": [
+    "wotc-archive",
+    "tcgdex",
+    "bulbapedia-xcheck",
+    "pokesaver"
+   ]
+  },
+  {
+   "id": "team-rocket-002",
+   "number": "2",
+   "printedNumber": "2/82",
+   "name": "Dark Arbok",
+   "rarity": "Rare Holo",
+   "type": "Grass",
+   "category": "pokemon",
+   "energyType": null,
+   "section": "main",
+   "secret": false,
+   "variants": [
+    "1st-edition",
+    "unlimited"
+   ],
+   "notes": null,
+   "image": null,
+   "sources": [
+    "wotc-archive",
+    "tcgdex",
+    "bulbapedia-xcheck",
+    "pokesaver"
+   ]
+  },
+  {
+   "id": "team-rocket-003",
+   "number": "3",
+   "printedNumber": "3/82",
+   "name": "Dark Blastoise",
+   "rarity": "Rare Holo",
+   "type": "Water",
+   "category": "pokemon",
+   "energyType": null,
+   "section": "main",
+   "secret": false,
+   "variants": [
+    "1st-edition",
+    "unlimited"
+   ],
+   "notes": null,
+   "image": null,
+   "sources": [
+    "wotc-archive",
+    "tcgdex",
+    "bulbapedia-xcheck",
+    "pokesaver"
+   ]
+  },
+  {
+   "id": "team-rocket-004",
+   "number": "4",
+   "printedNumber": "4/82",
+   "name": "Dark Charizard",
+   "rarity": "Rare Holo",
+   "type": "Fire",
+   "category": "pokemon",
+   "energyType": null,
+   "section": "main",
+   "secret": false,
+   "variants": [
+    "1st-edition",
+    "unlimited"
+   ],
+   "notes": null,
+   "image": null,
+   "sources": [
+    "wotc-archive",
+    "tcgdex",
+    "bulbapedia-xcheck",
+    "pokesaver"
+   ]
+  },
+  {
+   "id": "team-rocket-005",
+   "number": "5",
+   "printedNumber": "5/82",
+   "name": "Dark Dragonite",
+   "rarity": "Rare Holo",
+   "type": "Colorless",
+   "category": "pokemon",
+   "energyType": null,
+   "section": "main",
+   "secret": false,
+   "variants": [
+    "1st-edition",
+    "unlimited",
+    "error-no-holofoil"
+   ],
+   "notes": null,
+   "image": null,
+   "sources": [
+    "wotc-archive",
+    "tcgdex",
+    "bulbapedia-xcheck",
+    "pokesaver"
+   ]
+  },
+  {
+   "id": "team-rocket-006",
+   "number": "6",
+   "printedNumber": "6/82",
+   "name": "Dark Dugtrio",
+   "rarity": "Rare Holo",
+   "type": "Fighting",
+   "category": "pokemon",
+   "energyType": null,
+   "section": "main",
+   "secret": false,
+   "variants": [
+    "1st-edition",
+    "unlimited"
+   ],
+   "notes": null,
+   "image": null,
+   "sources": [
+    "wotc-archive",
+    "tcgdex",
+    "bulbapedia-xcheck",
+    "pokesaver"
+   ]
+  },
+  {
+   "id": "team-rocket-007",
+   "number": "7",
+   "printedNumber": "7/82",
+   "name": "Dark Golbat",
+   "rarity": "Rare Holo",
+   "type": "Grass",
+   "category": "pokemon",
+   "energyType": null,
+   "section": "main",
+   "secret": false,
+   "variants": [
+    "1st-edition",
+    "unlimited"
+   ],
+   "notes": null,
+   "image": null,
+   "sources": [
+    "wotc-archive",
+    "tcgdex",
+    "bulbapedia-xcheck",
+    "pokesaver"
+   ]
+  },
+  {
+   "id": "team-rocket-008",
+   "number": "8",
+   "printedNumber": "8/82",
+   "name": "Dark Gyarados",
+   "rarity": "Rare Holo",
+   "type": "Water",
+   "category": "pokemon",
+   "energyType": null,
+   "section": "main",
+   "secret": false,
+   "variants": [
+    "1st-edition",
+    "unlimited",
+    "pre-release"
+   ],
+   "notes": null,
+   "image": null,
+   "sources": [
+    "wotc-archive",
+    "tcgdex",
+    "bulbapedia-xcheck",
+    "pokesaver"
+   ]
+  },
+  {
+   "id": "team-rocket-009",
+   "number": "9",
+   "printedNumber": "9/82",
+   "name": "Dark Hypno",
+   "rarity": "Rare Holo",
+   "type": "Psychic",
+   "category": "pokemon",
+   "energyType": null,
+   "section": "main",
+   "secret": false,
+   "variants": [
+    "1st-edition",
+    "unlimited"
+   ],
+   "notes": null,
+   "image": null,
+   "sources": [
+    "wotc-archive",
+    "tcgdex",
+    "bulbapedia-xcheck",
+    "pokesaver"
+   ]
+  },
+  {
+   "id": "team-rocket-010",
+   "number": "10",
+   "printedNumber": "10/82",
+   "name": "Dark Machamp",
+   "rarity": "Rare Holo",
+   "type": "Fighting",
+   "category": "pokemon",
+   "energyType": null,
+   "section": "main",
+   "secret": false,
+   "variants": [
+    "1st-edition",
+    "unlimited"
+   ],
+   "notes": null,
+   "image": null,
+   "sources": [
+    "wotc-archive",
+    "tcgdex",
+    "bulbapedia-xcheck",
+    "pokesaver"
+   ]
+  },
+  {
+   "id": "team-rocket-011",
+   "number": "11",
+   "printedNumber": "11/82",
+   "name": "Dark Magneton",
+   "rarity": "Rare Holo",
+   "type": "Lightning",
+   "category": "pokemon",
+   "energyType": null,
+   "section": "main",
+   "secret": false,
+   "variants": [
+    "1st-edition",
+    "unlimited"
+   ],
+   "notes": null,
+   "image": null,
+   "sources": [
+    "wotc-archive",
+    "tcgdex",
+    "bulbapedia-xcheck",
+    "pokesaver"
+   ]
+  },
+  {
+   "id": "team-rocket-012",
+   "number": "12",
+   "printedNumber": "12/82",
+   "name": "Dark Slowbro",
+   "rarity": "Rare Holo",
+   "type": "Psychic",
+   "category": "pokemon",
+   "energyType": null,
+   "section": "main",
+   "secret": false,
+   "variants": [
+    "1st-edition",
+    "unlimited"
+   ],
+   "notes": null,
+   "image": null,
+   "sources": [
+    "wotc-archive",
+    "tcgdex",
+    "bulbapedia-xcheck",
+    "pokesaver"
+   ]
+  },
+  {
+   "id": "team-rocket-013",
+   "number": "13",
+   "printedNumber": "13/82",
+   "name": "Dark Vileplume",
+   "rarity": "Rare Holo",
+   "type": "Grass",
+   "category": "pokemon",
+   "energyType": null,
+   "section": "main",
+   "secret": false,
+   "variants": [
+    "1st-edition",
+    "unlimited"
+   ],
+   "notes": null,
+   "image": null,
+   "sources": [
+    "wotc-archive",
+    "tcgdex",
+    "bulbapedia-xcheck",
+    "pokesaver"
+   ]
+  },
+  {
+   "id": "team-rocket-014",
+   "number": "14",
+   "printedNumber": "14/82",
+   "name": "Dark Weezing",
+   "rarity": "Rare Holo",
+   "type": "Grass",
+   "category": "pokemon",
+   "energyType": null,
+   "section": "main",
+   "secret": false,
+   "variants": [
+    "1st-edition",
+    "unlimited"
+   ],
+   "notes": null,
+   "image": null,
+   "sources": [
+    "wotc-archive",
+    "tcgdex",
+    "bulbapedia-xcheck",
+    "pokesaver"
+   ]
+  },
+  {
+   "id": "team-rocket-015",
+   "number": "15",
+   "printedNumber": "15/82",
+   "name": "Here Comes Team Rocket!",
+   "rarity": "Rare Holo",
+   "type": "Trainer",
+   "category": "trainer",
+   "energyType": null,
+   "section": "main",
+   "secret": false,
+   "variants": [
+    "1st-edition",
+    "unlimited"
+   ],
+   "notes": null,
+   "image": null,
+   "sources": [
+    "wotc-archive",
+    "tcgdex",
+    "bulbapedia-xcheck",
+    "pokesaver"
+   ]
+  },
+  {
+   "id": "team-rocket-016",
+   "number": "16",
+   "printedNumber": "16/82",
+   "name": "Rocket's Sneak Attack",
+   "rarity": "Rare Holo",
+   "type": "Trainer",
+   "category": "trainer",
+   "energyType": null,
+   "section": "main",
+   "secret": false,
+   "variants": [
+    "1st-edition",
+    "unlimited"
+   ],
+   "notes": null,
+   "image": null,
+   "sources": [
+    "wotc-archive",
+    "tcgdex",
+    "bulbapedia-xcheck",
+    "pokesaver"
+   ]
+  },
+  {
+   "id": "team-rocket-017",
+   "number": "17",
+   "printedNumber": "17/82",
+   "name": "Rainbow Energy",
+   "rarity": "Rare Holo",
+   "type": "Energy",
+   "category": "energy",
+   "energyType": "Special",
+   "section": "main",
+   "secret": false,
+   "variants": [
+    "1st-edition",
+    "unlimited"
+   ],
+   "notes": null,
+   "image": null,
+   "sources": [
+    "wotc-archive",
+    "tcgdex",
+    "bulbapedia-xcheck",
+    "pokesaver"
+   ]
+  },
+  {
+   "id": "team-rocket-018",
+   "number": "18",
+   "printedNumber": "18/82",
+   "name": "Dark Alakazam",
+   "rarity": "Rare",
+   "type": "Psychic",
+   "category": "pokemon",
+   "energyType": null,
+   "section": "main",
+   "secret": false,
+   "variants": [
+    "1st-edition",
+    "unlimited"
+   ],
+   "notes": null,
+   "image": null,
+   "sources": [
+    "wotc-archive",
+    "tcgdex",
+    "bulbapedia-xcheck",
+    "pokesaver"
+   ]
+  },
+  {
+   "id": "team-rocket-019",
+   "number": "19",
+   "printedNumber": "19/82",
+   "name": "Dark Arbok",
+   "rarity": "Rare",
+   "type": "Grass",
+   "category": "pokemon",
+   "energyType": null,
+   "section": "main",
+   "secret": false,
+   "variants": [
+    "1st-edition",
+    "unlimited",
+    "w-promo"
+   ],
+   "notes": null,
+   "image": null,
+   "sources": [
+    "wotc-archive",
+    "tcgdex",
+    "bulbapedia-xcheck",
+    "pokesaver"
+   ]
+  },
+  {
+   "id": "team-rocket-020",
+   "number": "20",
+   "printedNumber": "20/82",
+   "name": "Dark Blastoise",
+   "rarity": "Rare",
+   "type": "Water",
+   "category": "pokemon",
+   "energyType": null,
+   "section": "main",
+   "secret": false,
+   "variants": [
+    "1st-edition",
+    "unlimited"
+   ],
+   "notes": null,
+   "image": null,
+   "sources": [
+    "wotc-archive",
+    "tcgdex",
+    "bulbapedia-xcheck",
+    "pokesaver"
+   ]
+  },
+  {
+   "id": "team-rocket-021",
+   "number": "21",
+   "printedNumber": "21/82",
+   "name": "Dark Charizard",
+   "rarity": "Rare",
+   "type": "Fire",
+   "category": "pokemon",
+   "energyType": null,
+   "section": "main",
+   "secret": false,
+   "variants": [
+    "1st-edition",
+    "unlimited"
+   ],
+   "notes": null,
+   "image": null,
+   "sources": [
+    "wotc-archive",
+    "tcgdex",
+    "bulbapedia-xcheck",
+    "pokesaver"
+   ]
+  },
+  {
+   "id": "team-rocket-022",
+   "number": "22",
+   "printedNumber": "22/82",
+   "name": "Dark Dragonite",
+   "rarity": "Rare",
+   "type": "Colorless",
+   "category": "pokemon",
+   "energyType": null,
+   "section": "main",
+   "secret": false,
+   "variants": [
+    "1st-edition",
+    "unlimited"
+   ],
+   "notes": null,
+   "image": null,
+   "sources": [
+    "wotc-archive",
+    "tcgdex",
+    "bulbapedia-xcheck",
+    "pokesaver"
+   ]
+  },
+  {
+   "id": "team-rocket-023",
+   "number": "23",
+   "printedNumber": "23/82",
+   "name": "Dark Dugtrio",
+   "rarity": "Rare",
+   "type": "Fighting",
+   "category": "pokemon",
+   "energyType": null,
+   "section": "main",
+   "secret": false,
+   "variants": [
+    "1st-edition",
+    "unlimited"
+   ],
+   "notes": null,
+   "image": null,
+   "sources": [
+    "wotc-archive",
+    "tcgdex",
+    "bulbapedia-xcheck",
+    "pokesaver"
+   ]
+  },
+  {
+   "id": "team-rocket-024",
+   "number": "24",
+   "printedNumber": "24/82",
+   "name": "Dark Golbat",
+   "rarity": "Rare",
+   "type": "Grass",
+   "category": "pokemon",
+   "energyType": null,
+   "section": "main",
+   "secret": false,
+   "variants": [
+    "1st-edition",
+    "unlimited"
+   ],
+   "notes": null,
+   "image": null,
+   "sources": [
+    "wotc-archive",
+    "tcgdex",
+    "bulbapedia-xcheck",
+    "pokesaver"
+   ]
+  },
+  {
+   "id": "team-rocket-025",
+   "number": "25",
+   "printedNumber": "25/82",
+   "name": "Dark Gyarados",
+   "rarity": "Rare",
+   "type": "Water",
+   "category": "pokemon",
+   "energyType": null,
+   "section": "main",
+   "secret": false,
+   "variants": [
+    "1st-edition",
+    "unlimited"
+   ],
+   "notes": null,
+   "image": null,
+   "sources": [
+    "wotc-archive",
+    "tcgdex",
+    "bulbapedia-xcheck",
+    "pokesaver"
+   ]
+  },
+  {
+   "id": "team-rocket-026",
+   "number": "26",
+   "printedNumber": "26/82",
+   "name": "Dark Hypno",
+   "rarity": "Rare",
+   "type": "Psychic",
+   "category": "pokemon",
+   "energyType": null,
+   "section": "main",
+   "secret": false,
+   "variants": [
+    "1st-edition",
+    "unlimited"
+   ],
+   "notes": null,
+   "image": null,
+   "sources": [
+    "wotc-archive",
+    "tcgdex",
+    "bulbapedia-xcheck",
+    "pokesaver"
+   ]
+  },
+  {
+   "id": "team-rocket-027",
+   "number": "27",
+   "printedNumber": "27/82",
+   "name": "Dark Machamp",
+   "rarity": "Rare",
+   "type": "Fighting",
+   "category": "pokemon",
+   "energyType": null,
+   "section": "main",
+   "secret": false,
+   "variants": [
+    "1st-edition",
+    "unlimited"
+   ],
+   "notes": null,
+   "image": null,
+   "sources": [
+    "wotc-archive",
+    "tcgdex",
+    "bulbapedia-xcheck",
+    "pokesaver"
+   ]
+  },
+  {
+   "id": "team-rocket-028",
+   "number": "28",
+   "printedNumber": "28/82",
+   "name": "Dark Magneton",
+   "rarity": "Rare",
+   "type": "Lightning",
+   "category": "pokemon",
+   "energyType": null,
+   "section": "main",
+   "secret": false,
+   "variants": [
+    "1st-edition",
+    "unlimited"
+   ],
+   "notes": null,
+   "image": null,
+   "sources": [
+    "wotc-archive",
+    "tcgdex",
+    "bulbapedia-xcheck",
+    "pokesaver"
+   ]
+  },
+  {
+   "id": "team-rocket-029",
+   "number": "29",
+   "printedNumber": "29/82",
+   "name": "Dark Slowbro",
+   "rarity": "Rare",
+   "type": "Psychic",
+   "category": "pokemon",
+   "energyType": null,
+   "section": "main",
+   "secret": false,
+   "variants": [
+    "1st-edition",
+    "unlimited"
+   ],
+   "notes": null,
+   "image": null,
+   "sources": [
+    "wotc-archive",
+    "tcgdex",
+    "bulbapedia-xcheck",
+    "pokesaver"
+   ]
+  },
+  {
+   "id": "team-rocket-030",
+   "number": "30",
+   "printedNumber": "30/82",
+   "name": "Dark Vileplume",
+   "rarity": "Rare",
+   "type": "Grass",
+   "category": "pokemon",
+   "energyType": null,
+   "section": "main",
+   "secret": false,
+   "variants": [
+    "1st-edition",
+    "unlimited"
+   ],
+   "notes": null,
+   "image": null,
+   "sources": [
+    "wotc-archive",
+    "tcgdex",
+    "bulbapedia-xcheck",
+    "pokesaver"
+   ]
+  },
+  {
+   "id": "team-rocket-031",
+   "number": "31",
+   "printedNumber": "31/82",
+   "name": "Dark Weezing",
+   "rarity": "Rare",
+   "type": "Grass",
+   "category": "pokemon",
+   "energyType": null,
+   "section": "main",
+   "secret": false,
+   "variants": [
+    "1st-edition",
+    "unlimited"
+   ],
+   "notes": null,
+   "image": null,
+   "sources": [
+    "wotc-archive",
+    "tcgdex",
+    "bulbapedia-xcheck",
+    "pokesaver"
+   ]
+  },
+  {
+   "id": "team-rocket-032",
+   "number": "32",
+   "printedNumber": "32/82",
+   "name": "Dark Charmeleon",
+   "rarity": "Uncommon",
+   "type": "Fire",
+   "category": "pokemon",
+   "energyType": null,
+   "section": "main",
+   "secret": false,
+   "variants": [
+    "1st-edition",
+    "unlimited",
+    "w-promo"
+   ],
+   "notes": null,
+   "image": null,
+   "sources": [
+    "wotc-archive",
+    "tcgdex",
+    "bulbapedia-xcheck",
+    "pokesaver"
+   ]
+  },
+  {
+   "id": "team-rocket-033",
+   "number": "33",
+   "printedNumber": "33/82",
+   "name": "Dark Dragonair",
+   "rarity": "Uncommon",
+   "type": "Colorless",
+   "category": "pokemon",
+   "energyType": null,
+   "section": "main",
+   "secret": false,
+   "variants": [
+    "1st-edition",
+    "unlimited"
+   ],
+   "notes": null,
+   "image": null,
+   "sources": [
+    "wotc-archive",
+    "tcgdex",
+    "bulbapedia-xcheck",
+    "pokesaver"
+   ]
+  },
+  {
+   "id": "team-rocket-034",
+   "number": "34",
+   "printedNumber": "34/82",
+   "name": "Dark Electrode",
+   "rarity": "Uncommon",
+   "type": "Lightning",
+   "category": "pokemon",
+   "energyType": null,
+   "section": "main",
+   "secret": false,
+   "variants": [
+    "1st-edition",
+    "unlimited"
+   ],
+   "notes": null,
+   "image": null,
+   "sources": [
+    "wotc-archive",
+    "tcgdex",
+    "bulbapedia-xcheck",
+    "pokesaver"
+   ]
+  },
+  {
+   "id": "team-rocket-035",
+   "number": "35",
+   "printedNumber": "35/82",
+   "name": "Dark Flareon",
+   "rarity": "Uncommon",
+   "type": "Fire",
+   "category": "pokemon",
+   "energyType": null,
+   "section": "main",
+   "secret": false,
+   "variants": [
+    "1st-edition",
+    "unlimited"
+   ],
+   "notes": null,
+   "image": null,
+   "sources": [
+    "wotc-archive",
+    "tcgdex",
+    "bulbapedia-xcheck",
+    "pokesaver"
+   ]
+  },
+  {
+   "id": "team-rocket-036",
+   "number": "36",
+   "printedNumber": "36/82",
+   "name": "Dark Gloom",
+   "rarity": "Uncommon",
+   "type": "Grass",
+   "category": "pokemon",
+   "energyType": null,
+   "section": "main",
+   "secret": false,
+   "variants": [
+    "1st-edition",
+    "unlimited"
+   ],
+   "notes": null,
+   "image": null,
+   "sources": [
+    "wotc-archive",
+    "tcgdex",
+    "bulbapedia-xcheck",
+    "pokesaver"
+   ]
+  },
+  {
+   "id": "team-rocket-037",
+   "number": "37",
+   "printedNumber": "37/82",
+   "name": "Dark Golduck",
+   "rarity": "Uncommon",
+   "type": "Water",
+   "category": "pokemon",
+   "energyType": null,
+   "section": "main",
+   "secret": false,
+   "variants": [
+    "1st-edition",
+    "unlimited"
+   ],
+   "notes": null,
+   "image": null,
+   "sources": [
+    "wotc-archive",
+    "tcgdex",
+    "bulbapedia-xcheck",
+    "pokesaver"
+   ]
+  },
+  {
+   "id": "team-rocket-038",
+   "number": "38",
+   "printedNumber": "38/82",
+   "name": "Dark Jolteon",
+   "rarity": "Uncommon",
+   "type": "Lightning",
+   "category": "pokemon",
+   "energyType": null,
+   "section": "main",
+   "secret": false,
+   "variants": [
+    "1st-edition",
+    "unlimited"
+   ],
+   "notes": null,
+   "image": null,
+   "sources": [
+    "wotc-archive",
+    "tcgdex",
+    "bulbapedia-xcheck",
+    "pokesaver"
+   ]
+  },
+  {
+   "id": "team-rocket-039",
+   "number": "39",
+   "printedNumber": "39/82",
+   "name": "Dark Kadabra",
+   "rarity": "Uncommon",
+   "type": "Psychic",
+   "category": "pokemon",
+   "energyType": null,
+   "section": "main",
+   "secret": false,
+   "variants": [
+    "1st-edition",
+    "unlimited"
+   ],
+   "notes": null,
+   "image": null,
+   "sources": [
+    "wotc-archive",
+    "tcgdex",
+    "bulbapedia-xcheck",
+    "pokesaver"
+   ]
+  },
+  {
+   "id": "team-rocket-040",
+   "number": "40",
+   "printedNumber": "40/82",
+   "name": "Dark Machoke",
+   "rarity": "Uncommon",
+   "type": "Fighting",
+   "category": "pokemon",
+   "energyType": null,
+   "section": "main",
+   "secret": false,
+   "variants": [
+    "1st-edition",
+    "unlimited"
+   ],
+   "notes": null,
+   "image": null,
+   "sources": [
+    "wotc-archive",
+    "tcgdex",
+    "bulbapedia-xcheck",
+    "pokesaver"
+   ]
+  },
+  {
+   "id": "team-rocket-041",
+   "number": "41",
+   "printedNumber": "41/82",
+   "name": "Dark Muk",
+   "rarity": "Uncommon",
+   "type": "Grass",
+   "category": "pokemon",
+   "energyType": null,
+   "section": "main",
+   "secret": false,
+   "variants": [
+    "1st-edition",
+    "unlimited"
+   ],
+   "notes": null,
+   "image": null,
+   "sources": [
+    "wotc-archive",
+    "tcgdex",
+    "bulbapedia-xcheck",
+    "pokesaver"
+   ]
+  },
+  {
+   "id": "team-rocket-042",
+   "number": "42",
+   "printedNumber": "42/82",
+   "name": "Dark Persian",
+   "rarity": "Uncommon",
+   "type": "Colorless",
+   "category": "pokemon",
+   "energyType": null,
+   "section": "main",
+   "secret": false,
+   "variants": [
+    "1st-edition",
+    "unlimited"
+   ],
+   "notes": null,
+   "image": null,
+   "sources": [
+    "wotc-archive",
+    "tcgdex",
+    "bulbapedia-xcheck",
+    "pokesaver"
+   ]
+  },
+  {
+   "id": "team-rocket-043",
+   "number": "43",
+   "printedNumber": "43/82",
+   "name": "Dark Primeape",
+   "rarity": "Uncommon",
+   "type": "Fighting",
+   "category": "pokemon",
+   "energyType": null,
+   "section": "main",
+   "secret": false,
+   "variants": [
+    "1st-edition",
+    "unlimited"
+   ],
+   "notes": null,
+   "image": null,
+   "sources": [
+    "wotc-archive",
+    "tcgdex",
+    "bulbapedia-xcheck",
+    "pokesaver"
+   ]
+  },
+  {
+   "id": "team-rocket-044",
+   "number": "44",
+   "printedNumber": "44/82",
+   "name": "Dark Rapidash",
+   "rarity": "Uncommon",
+   "type": "Fire",
+   "category": "pokemon",
+   "energyType": null,
+   "section": "main",
+   "secret": false,
+   "variants": [
+    "1st-edition",
+    "unlimited"
+   ],
+   "notes": null,
+   "image": null,
+   "sources": [
+    "wotc-archive",
+    "tcgdex",
+    "bulbapedia-xcheck",
+    "pokesaver"
+   ]
+  },
+  {
+   "id": "team-rocket-045",
+   "number": "45",
+   "printedNumber": "45/82",
+   "name": "Dark Vaporeon",
+   "rarity": "Uncommon",
+   "type": "Water",
+   "category": "pokemon",
+   "energyType": null,
+   "section": "main",
+   "secret": false,
+   "variants": [
+    "1st-edition",
+    "unlimited"
+   ],
+   "notes": null,
+   "image": null,
+   "sources": [
+    "wotc-archive",
+    "tcgdex",
+    "bulbapedia-xcheck",
+    "pokesaver"
+   ]
+  },
+  {
+   "id": "team-rocket-046",
+   "number": "46",
+   "printedNumber": "46/82",
+   "name": "Dark Wartortle",
+   "rarity": "Uncommon",
+   "type": "Water",
+   "category": "pokemon",
+   "energyType": null,
+   "section": "main",
+   "secret": false,
+   "variants": [
+    "1st-edition",
+    "unlimited"
+   ],
+   "notes": null,
+   "image": null,
+   "sources": [
+    "wotc-archive",
+    "tcgdex",
+    "bulbapedia-xcheck",
+    "pokesaver"
+   ]
+  },
+  {
+   "id": "team-rocket-047",
+   "number": "47",
+   "printedNumber": "47/82",
+   "name": "Magikarp",
+   "rarity": "Uncommon",
+   "type": "Water",
+   "category": "pokemon",
+   "energyType": null,
+   "section": "main",
+   "secret": false,
+   "variants": [
+    "1st-edition",
+    "unlimited"
+   ],
+   "notes": null,
+   "image": null,
+   "sources": [
+    "wotc-archive",
+    "tcgdex",
+    "bulbapedia-xcheck",
+    "pokesaver"
+   ]
+  },
+  {
+   "id": "team-rocket-048",
+   "number": "48",
+   "printedNumber": "48/82",
+   "name": "Porygon",
+   "rarity": "Uncommon",
+   "type": "Colorless",
+   "category": "pokemon",
+   "energyType": null,
+   "section": "main",
+   "secret": false,
+   "variants": [
+    "1st-edition",
+    "unlimited"
+   ],
+   "notes": null,
+   "image": null,
+   "sources": [
+    "wotc-archive",
+    "tcgdex",
+    "bulbapedia-xcheck",
+    "pokesaver"
+   ]
+  },
+  {
+   "id": "team-rocket-049",
+   "number": "49",
+   "printedNumber": "49/82",
+   "name": "Abra",
+   "rarity": "Common",
+   "type": "Psychic",
+   "category": "pokemon",
+   "energyType": null,
+   "section": "main",
+   "secret": false,
+   "variants": [
+    "1st-edition",
+    "unlimited"
+   ],
+   "notes": null,
+   "image": null,
+   "sources": [
+    "wotc-archive",
+    "tcgdex",
+    "bulbapedia-xcheck",
+    "pokesaver"
+   ]
+  },
+  {
+   "id": "team-rocket-050",
+   "number": "50",
+   "printedNumber": "50/82",
+   "name": "Charmander",
+   "rarity": "Common",
+   "type": "Fire",
+   "category": "pokemon",
+   "energyType": null,
+   "section": "main",
+   "secret": false,
+   "variants": [
+    "1st-edition",
+    "unlimited",
+    "error-ink-dot"
+   ],
+   "notes": null,
+   "image": null,
+   "sources": [
+    "wotc-archive",
+    "tcgdex",
+    "bulbapedia-xcheck",
+    "pokesaver"
+   ]
+  },
+  {
+   "id": "team-rocket-051",
+   "number": "51",
+   "printedNumber": "51/82",
+   "name": "Dark Raticate",
+   "rarity": "Common",
+   "type": "Colorless",
+   "category": "pokemon",
+   "energyType": null,
+   "section": "main",
+   "secret": false,
+   "variants": [
+    "1st-edition",
+    "unlimited"
+   ],
+   "notes": null,
+   "image": null,
+   "sources": [
+    "wotc-archive",
+    "tcgdex",
+    "bulbapedia-xcheck",
+    "pokesaver"
+   ]
+  },
+  {
+   "id": "team-rocket-052",
+   "number": "52",
+   "printedNumber": "52/82",
+   "name": "Diglett",
+   "rarity": "Common",
+   "type": "Fighting",
+   "category": "pokemon",
+   "energyType": null,
+   "section": "main",
+   "secret": false,
+   "variants": [
+    "1st-edition",
+    "unlimited"
+   ],
+   "notes": null,
+   "image": null,
+   "sources": [
+    "wotc-archive",
+    "tcgdex",
+    "bulbapedia-xcheck",
+    "pokesaver"
+   ]
+  },
+  {
+   "id": "team-rocket-053",
+   "number": "53",
+   "printedNumber": "53/82",
+   "name": "Dratini",
+   "rarity": "Common",
+   "type": "Colorless",
+   "category": "pokemon",
+   "energyType": null,
+   "section": "main",
+   "secret": false,
+   "variants": [
+    "1st-edition",
+    "unlimited"
+   ],
+   "notes": null,
+   "image": null,
+   "sources": [
+    "wotc-archive",
+    "tcgdex",
+    "bulbapedia-xcheck",
+    "pokesaver"
+   ]
+  },
+  {
+   "id": "team-rocket-054",
+   "number": "54",
+   "printedNumber": "54/82",
+   "name": "Drowzee",
+   "rarity": "Common",
+   "type": "Psychic",
+   "category": "pokemon",
+   "energyType": null,
+   "section": "main",
+   "secret": false,
+   "variants": [
+    "1st-edition",
+    "unlimited"
+   ],
+   "notes": null,
+   "image": null,
+   "sources": [
+    "wotc-archive",
+    "tcgdex",
+    "bulbapedia-xcheck",
+    "pokesaver"
+   ]
+  },
+  {
+   "id": "team-rocket-055",
+   "number": "55",
+   "printedNumber": "55/82",
+   "name": "Eevee",
+   "rarity": "Common",
+   "type": "Colorless",
+   "category": "pokemon",
+   "energyType": null,
+   "section": "main",
+   "secret": false,
+   "variants": [
+    "1st-edition",
+    "unlimited"
+   ],
+   "notes": null,
+   "image": null,
+   "sources": [
+    "wotc-archive",
+    "tcgdex",
+    "bulbapedia-xcheck",
+    "pokesaver"
+   ]
+  },
+  {
+   "id": "team-rocket-056",
+   "number": "56",
+   "printedNumber": "56/82",
+   "name": "Ekans",
+   "rarity": "Common",
+   "type": "Grass",
+   "category": "pokemon",
+   "energyType": null,
+   "section": "main",
+   "secret": false,
+   "variants": [
+    "1st-edition",
+    "unlimited"
+   ],
+   "notes": null,
+   "image": null,
+   "sources": [
+    "wotc-archive",
+    "tcgdex",
+    "bulbapedia-xcheck",
+    "pokesaver"
+   ]
+  },
+  {
+   "id": "team-rocket-057",
+   "number": "57",
+   "printedNumber": "57/82",
+   "name": "Grimer",
+   "rarity": "Common",
+   "type": "Grass",
+   "category": "pokemon",
+   "energyType": null,
+   "section": "main",
+   "secret": false,
+   "variants": [
+    "1st-edition",
+    "unlimited"
+   ],
+   "notes": null,
+   "image": null,
+   "sources": [
+    "wotc-archive",
+    "tcgdex",
+    "bulbapedia-xcheck",
+    "pokesaver"
+   ]
+  },
+  {
+   "id": "team-rocket-058",
+   "number": "58",
+   "printedNumber": "58/82",
+   "name": "Koffing",
+   "rarity": "Common",
+   "type": "Grass",
+   "category": "pokemon",
+   "energyType": null,
+   "section": "main",
+   "secret": false,
+   "variants": [
+    "1st-edition",
+    "unlimited"
+   ],
+   "notes": null,
+   "image": null,
+   "sources": [
+    "wotc-archive",
+    "tcgdex",
+    "bulbapedia-xcheck",
+    "pokesaver"
+   ]
+  },
+  {
+   "id": "team-rocket-059",
+   "number": "59",
+   "printedNumber": "59/82",
+   "name": "Machop",
+   "rarity": "Common",
+   "type": "Fighting",
+   "category": "pokemon",
+   "energyType": null,
+   "section": "main",
+   "secret": false,
+   "variants": [
+    "1st-edition",
+    "unlimited"
+   ],
+   "notes": null,
+   "image": null,
+   "sources": [
+    "wotc-archive",
+    "tcgdex",
+    "bulbapedia-xcheck",
+    "pokesaver"
+   ]
+  },
+  {
+   "id": "team-rocket-060",
+   "number": "60",
+   "printedNumber": "60/82",
+   "name": "Magnemite",
+   "rarity": "Common",
+   "type": "Lightning",
+   "category": "pokemon",
+   "energyType": null,
+   "section": "main",
+   "secret": false,
+   "variants": [
+    "1st-edition",
+    "unlimited"
+   ],
+   "notes": null,
+   "image": null,
+   "sources": [
+    "wotc-archive",
+    "tcgdex",
+    "bulbapedia-xcheck",
+    "pokesaver"
+   ]
+  },
+  {
+   "id": "team-rocket-061",
+   "number": "61",
+   "printedNumber": "61/82",
+   "name": "Mankey",
+   "rarity": "Common",
+   "type": "Fighting",
+   "category": "pokemon",
+   "energyType": null,
+   "section": "main",
+   "secret": false,
+   "variants": [
+    "1st-edition",
+    "unlimited"
+   ],
+   "notes": null,
+   "image": null,
+   "sources": [
+    "wotc-archive",
+    "tcgdex",
+    "bulbapedia-xcheck",
+    "pokesaver"
+   ]
+  },
+  {
+   "id": "team-rocket-062",
+   "number": "62",
+   "printedNumber": "62/82",
+   "name": "Meowth",
+   "rarity": "Common",
+   "type": "Colorless",
+   "category": "pokemon",
+   "energyType": null,
+   "section": "main",
+   "secret": false,
+   "variants": [
+    "1st-edition",
+    "unlimited"
+   ],
+   "notes": null,
+   "image": null,
+   "sources": [
+    "wotc-archive",
+    "tcgdex",
+    "bulbapedia-xcheck",
+    "pokesaver"
+   ]
+  },
+  {
+   "id": "team-rocket-063",
+   "number": "63",
+   "printedNumber": "63/82",
+   "name": "Oddish",
+   "rarity": "Common",
+   "type": "Grass",
+   "category": "pokemon",
+   "energyType": null,
+   "section": "main",
+   "secret": false,
+   "variants": [
+    "1st-edition",
+    "unlimited"
+   ],
+   "notes": null,
+   "image": null,
+   "sources": [
+    "wotc-archive",
+    "tcgdex",
+    "bulbapedia-xcheck",
+    "pokesaver"
+   ]
+  },
+  {
+   "id": "team-rocket-064",
+   "number": "64",
+   "printedNumber": "64/82",
+   "name": "Ponyta",
+   "rarity": "Common",
+   "type": "Fire",
+   "category": "pokemon",
+   "energyType": null,
+   "section": "main",
+   "secret": false,
+   "variants": [
+    "1st-edition",
+    "unlimited"
+   ],
+   "notes": null,
+   "image": null,
+   "sources": [
+    "wotc-archive",
+    "tcgdex",
+    "bulbapedia-xcheck",
+    "pokesaver"
+   ]
+  },
+  {
+   "id": "team-rocket-065",
+   "number": "65",
+   "printedNumber": "65/82",
+   "name": "Psyduck",
+   "rarity": "Common",
+   "type": "Water",
+   "category": "pokemon",
+   "energyType": null,
+   "section": "main",
+   "secret": false,
+   "variants": [
+    "1st-edition",
+    "unlimited"
+   ],
+   "notes": null,
+   "image": null,
+   "sources": [
+    "wotc-archive",
+    "tcgdex",
+    "bulbapedia-xcheck",
+    "pokesaver"
+   ]
+  },
+  {
+   "id": "team-rocket-066",
+   "number": "66",
+   "printedNumber": "66/82",
+   "name": "Rattata",
+   "rarity": "Common",
+   "type": "Colorless",
+   "category": "pokemon",
+   "energyType": null,
+   "section": "main",
+   "secret": false,
+   "variants": [
+    "1st-edition",
+    "unlimited"
+   ],
+   "notes": null,
+   "image": null,
+   "sources": [
+    "wotc-archive",
+    "tcgdex",
+    "bulbapedia-xcheck",
+    "pokesaver"
+   ]
+  },
+  {
+   "id": "team-rocket-067",
+   "number": "67",
+   "printedNumber": "67/82",
+   "name": "Slowpoke",
+   "rarity": "Common",
+   "type": "Psychic",
+   "category": "pokemon",
+   "energyType": null,
+   "section": "main",
+   "secret": false,
+   "variants": [
+    "1st-edition",
+    "unlimited"
+   ],
+   "notes": null,
+   "image": null,
+   "sources": [
+    "wotc-archive",
+    "tcgdex",
+    "bulbapedia-xcheck",
+    "pokesaver"
+   ]
+  },
+  {
+   "id": "team-rocket-068",
+   "number": "68",
+   "printedNumber": "68/82",
+   "name": "Squirtle",
+   "rarity": "Common",
+   "type": "Water",
+   "category": "pokemon",
+   "energyType": null,
+   "section": "main",
+   "secret": false,
+   "variants": [
+    "1st-edition",
+    "unlimited"
+   ],
+   "notes": null,
+   "image": null,
+   "sources": [
+    "wotc-archive",
+    "tcgdex",
+    "bulbapedia-xcheck",
+    "pokesaver"
+   ]
+  },
+  {
+   "id": "team-rocket-069",
+   "number": "69",
+   "printedNumber": "69/82",
+   "name": "Voltorb",
+   "rarity": "Common",
+   "type": "Lightning",
+   "category": "pokemon",
+   "energyType": null,
+   "section": "main",
+   "secret": false,
+   "variants": [
+    "1st-edition",
+    "unlimited"
+   ],
+   "notes": null,
+   "image": null,
+   "sources": [
+    "wotc-archive",
+    "tcgdex",
+    "bulbapedia-xcheck",
+    "pokesaver"
+   ]
+  },
+  {
+   "id": "team-rocket-070",
+   "number": "70",
+   "printedNumber": "70/82",
+   "name": "Zubat",
+   "rarity": "Common",
+   "type": "Grass",
+   "category": "pokemon",
+   "energyType": null,
+   "section": "main",
+   "secret": false,
+   "variants": [
+    "1st-edition",
+    "unlimited"
+   ],
+   "notes": null,
+   "image": null,
+   "sources": [
+    "wotc-archive",
+    "tcgdex",
+    "bulbapedia-xcheck",
+    "pokesaver"
+   ]
+  },
+  {
+   "id": "team-rocket-071",
+   "number": "71",
+   "printedNumber": "71/82",
+   "name": "Here Comes Team Rocket!",
+   "rarity": "Rare",
+   "type": "Trainer",
+   "category": "trainer",
+   "energyType": null,
+   "section": "main",
+   "secret": false,
+   "variants": [
+    "1st-edition",
+    "unlimited"
+   ],
+   "notes": null,
+   "image": null,
+   "sources": [
+    "wotc-archive",
+    "tcgdex",
+    "bulbapedia-xcheck",
+    "pokesaver"
+   ]
+  },
+  {
+   "id": "team-rocket-072",
+   "number": "72",
+   "printedNumber": "72/82",
+   "name": "Rocket's Sneak Attack",
+   "rarity": "Rare",
+   "type": "Trainer",
+   "category": "trainer",
+   "energyType": null,
+   "section": "main",
+   "secret": false,
+   "variants": [
+    "1st-edition",
+    "unlimited"
+   ],
+   "notes": null,
+   "image": null,
+   "sources": [
+    "wotc-archive",
+    "tcgdex",
+    "bulbapedia-xcheck",
+    "pokesaver"
+   ]
+  },
+  {
+   "id": "team-rocket-073",
+   "number": "73",
+   "printedNumber": "73/82",
+   "name": "The Boss's Way",
+   "rarity": "Uncommon",
+   "type": "Trainer",
+   "category": "trainer",
+   "energyType": null,
+   "section": "main",
+   "secret": false,
+   "variants": [
+    "1st-edition",
+    "unlimited"
+   ],
+   "notes": null,
+   "image": null,
+   "sources": [
+    "wotc-archive",
+    "tcgdex",
+    "bulbapedia-xcheck",
+    "pokesaver"
+   ]
+  },
+  {
+   "id": "team-rocket-074",
+   "number": "74",
+   "printedNumber": "74/82",
+   "name": "Challenge!",
+   "rarity": "Uncommon",
+   "type": "Trainer",
+   "category": "trainer",
+   "energyType": null,
+   "section": "main",
+   "secret": false,
+   "variants": [
+    "1st-edition",
+    "unlimited"
+   ],
+   "notes": null,
+   "image": null,
+   "sources": [
+    "wotc-archive",
+    "tcgdex",
+    "bulbapedia-xcheck",
+    "pokesaver"
+   ]
+  },
+  {
+   "id": "team-rocket-075",
+   "number": "75",
+   "printedNumber": "75/82",
+   "name": "Digger",
+   "rarity": "Uncommon",
+   "type": "Trainer",
+   "category": "trainer",
+   "energyType": null,
+   "section": "main",
+   "secret": false,
+   "variants": [
+    "1st-edition",
+    "unlimited"
+   ],
+   "notes": null,
+   "image": null,
+   "sources": [
+    "wotc-archive",
+    "tcgdex",
+    "bulbapedia-xcheck",
+    "pokesaver"
+   ]
+  },
+  {
+   "id": "team-rocket-076",
+   "number": "76",
+   "printedNumber": "76/82",
+   "name": "Imposter Oak's Revenge",
+   "rarity": "Uncommon",
+   "type": "Trainer",
+   "category": "trainer",
+   "energyType": null,
+   "section": "main",
+   "secret": false,
+   "variants": [
+    "1st-edition",
+    "unlimited"
+   ],
+   "notes": null,
+   "image": null,
+   "sources": [
+    "wotc-archive",
+    "tcgdex",
+    "bulbapedia-xcheck",
+    "pokesaver"
+   ]
+  },
+  {
+   "id": "team-rocket-077",
+   "number": "77",
+   "printedNumber": "77/82",
+   "name": "Nightly Garbage Run",
+   "rarity": "Uncommon",
+   "type": "Trainer",
+   "category": "trainer",
+   "energyType": null,
+   "section": "main",
+   "secret": false,
+   "variants": [
+    "1st-edition",
+    "unlimited"
+   ],
+   "notes": null,
+   "image": null,
+   "sources": [
+    "wotc-archive",
+    "tcgdex",
+    "bulbapedia-xcheck",
+    "pokesaver"
+   ]
+  },
+  {
+   "id": "team-rocket-078",
+   "number": "78",
+   "printedNumber": "78/82",
+   "name": "Goop Gas Attack",
+   "rarity": "Common",
+   "type": "Trainer",
+   "category": "trainer",
+   "energyType": null,
+   "section": "main",
+   "secret": false,
+   "variants": [
+    "1st-edition",
+    "unlimited"
+   ],
+   "notes": "Official checklist abbreviates the title to \"Gas Attack\"; TCGdex and Bulbapedia give \"Goop Gas Attack\", which is used here.",
+   "image": null,
+   "sources": [
+    "wotc-archive",
+    "tcgdex",
+    "bulbapedia-xcheck",
+    "pokesaver"
+   ]
+  },
+  {
+   "id": "team-rocket-079",
+   "number": "79",
+   "printedNumber": "79/82",
+   "name": "Sleep!",
+   "rarity": "Common",
+   "type": "Trainer",
+   "category": "trainer",
+   "energyType": null,
+   "section": "main",
+   "secret": false,
+   "variants": [
+    "1st-edition",
+    "unlimited"
+   ],
+   "notes": null,
+   "image": null,
+   "sources": [
+    "wotc-archive",
+    "tcgdex",
+    "bulbapedia-xcheck",
+    "pokesaver"
+   ]
+  },
+  {
+   "id": "team-rocket-080",
+   "number": "80",
+   "printedNumber": "80/82",
+   "name": "Rainbow Energy",
+   "rarity": "Rare",
+   "type": "Energy",
+   "category": "energy",
+   "energyType": "Special",
+   "section": "main",
+   "secret": false,
+   "variants": [
+    "1st-edition",
+    "unlimited"
+   ],
+   "notes": null,
+   "image": null,
+   "sources": [
+    "wotc-archive",
+    "tcgdex",
+    "bulbapedia-xcheck",
+    "pokesaver"
+   ]
+  },
+  {
+   "id": "team-rocket-081",
+   "number": "81",
+   "printedNumber": "81/82",
+   "name": "Full Heal Energy",
+   "rarity": "Uncommon",
+   "type": "Energy",
+   "category": "energy",
+   "energyType": "Special",
+   "section": "main",
+   "secret": false,
+   "variants": [
+    "1st-edition",
+    "unlimited"
+   ],
+   "notes": null,
+   "image": null,
+   "sources": [
+    "wotc-archive",
+    "tcgdex",
+    "bulbapedia-xcheck",
+    "pokesaver"
+   ]
+  },
+  {
+   "id": "team-rocket-082",
+   "number": "82",
+   "printedNumber": "82/82",
+   "name": "Potion Energy",
+   "rarity": "Uncommon",
+   "type": "Energy",
+   "category": "energy",
+   "energyType": "Special",
+   "section": "main",
+   "secret": false,
+   "variants": [
+    "1st-edition",
+    "unlimited"
+   ],
+   "notes": null,
+   "image": null,
+   "sources": [
+    "wotc-archive",
+    "tcgdex",
+    "bulbapedia-xcheck",
+    "pokesaver"
+   ]
+  },
+  {
+   "id": "team-rocket-083",
+   "number": "83",
+   "printedNumber": "83/82",
+   "name": "Dark Raichu",
+   "rarity": "Rare Holo",
+   "type": "Lightning",
+   "category": "pokemon",
+   "energyType": null,
+   "section": "main",
+   "secret": true,
+   "variants": [
+    "1st-edition",
+    "unlimited"
+   ],
+   "notes": "Dark Raichu is the set's secret card: its number (83) exceeds the printed 82-card total. Holo; exists in 1st Edition and Unlimited.",
+   "image": null,
+   "sources": [
+    "wotc-archive",
+    "tcgdex",
+    "bulbapedia-xcheck",
+    "pokesaver"
+   ]
+  }
+ ],
+ "disagreements": [
+  {
+   "topic": "#78 title",
+   "detail": "WotC checklist: \"Gas Attack\". TCGdex and Bulbapedia: \"Goop Gas Attack\". Roster uses Goop Gas Attack."
+  },
+  {
+   "topic": "#15 Here Comes Team Rocket!",
+   "detail": "WotC lists Rare Holo. TCGdex lists a 1st Edition holo and a non-holo; unresolved, so roster follows WotC (Rare Holo) and asserts no non-holo variant."
+  },
+  {
+   "topic": "Secret card total",
+   "detail": "TCGdex counts 82 official / 83 total, matching the printed 82 plus the secret."
+  }
+ ],
+ "unverifiedLeads": [
+  {
+   "card": "various",
+   "lead": "Bulbapedia notes Celebrations-era Classic Collection reprints of #8 and #15; modern reprints out of scope."
+  }
+ ]
+}
