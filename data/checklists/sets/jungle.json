@@ -1,0 +1,1699 @@
+{
+ "schemaVersion": 1,
+ "status": "final",
+ "set": {
+  "id": "jungle",
+  "name": "Jungle",
+  "language": "en",
+  "publisher": "Wizards of the Coast",
+  "releaseDate": "1999-06-16",
+  "totalCards": 64,
+  "secretCards": 0,
+  "printVariants": [
+   {
+    "id": "1st-edition",
+    "name": "1st Edition",
+    "description": "Edition 1 stamp present; Unlimited-style shadowed layout (Shadowless exists for Base Set only).",
+    "sources": [
+     "tcgdex",
+     "pokesaver"
+    ],
+    "confidence": "corroborated",
+    "fullName": "English 1st Edition"
+   },
+   {
+    "id": "unlimited",
+    "name": "Unlimited",
+    "description": "Standard Unlimited print run.",
+    "sources": [
+     "tcgdex"
+    ],
+    "confidence": "corroborated",
+    "fullName": "English Unlimited"
+   },
+   {
+    "id": "unlimited-no-set-symbol",
+    "name": "No set symbol",
+    "description": "Holographic Jungle cards printed without the set symbol; TCGdex lists this variant for all 16 holos (#1-16). Applies to the 16 holo cards (#1-16).",
+    "sources": [
+     "tcgdex"
+    ],
+    "confidence": "single-source (TCGdex); Bulbapedia cross-check agrees",
+    "fullName": "Unlimited holo with missing set symbol (error)"
+   },
+   {
+    "id": "pre-release",
+    "name": "Pre-release",
+    "description": "Pre-release promo printing of Clefable holo. Applies to #1 Clefable (Pokémon League pre-release promo).",
+    "sources": [
+     "tcgdex"
+    ],
+    "confidence": "single-source (TCGdex); Bulbapedia cross-check agrees",
+    "fullName": "Pokémon League pre-release promo (#1 Clefable)"
+   },
+   {
+    "id": "error-edition-d",
+    "name": "\"Edition d\" error",
+    "description": "1st Edition stamp error on Butterfree. Applies to #33 Butterfree: 1st Edition stamp printed as \"Edition d\".",
+    "sources": [
+     "tcgdex"
+    ],
+    "confidence": "single-source (TCGdex); Bulbapedia cross-check agrees",
+    "fullName": "1st Edition printed \"Edition d\" (error, #33)"
+   },
+   {
+    "id": "gold-border-promo",
+    "name": "Gold border",
+    "description": "Gold-bordered Meowth printing (TCGdex variant; Bulbapedia ties it to a food promotion). Applies to #56 Meowth (gold border, Pokémon Rolls exclusive).",
+    "sources": [
+     "tcgdex"
+    ],
+    "confidence": "single-source (TCGdex); Bulbapedia cross-check agrees",
+    "fullName": "Gold border Pokémon Rolls exclusive (#56 Meowth)"
+   },
+   {
+    "id": "w-promo",
+    "name": "W promo",
+    "description": "Pikachu printing carrying a W promo stamp (TCGdex variant). Applies to #60 Pikachu.",
+    "sources": [
+     "tcgdex"
+    ],
+    "confidence": "single-source (TCGdex); Bulbapedia cross-check agrees",
+    "fullName": "W promo stamp (#60 Pikachu)"
+   }
+  ],
+  "notes": "English Jungle. 1st Edition and Unlimited print runs. The 64-card English set includes both a holo (1-16) and a non-holo (17-32) version of each Rare; they are separate numbers. Japanese Pokémon Jungle (48 cards), other languages and promos out of scope."
+ },
+ "sources": [
+  {
+   "id": "wotc-archive",
+   "title": "Wizards of the Coast official Jungle checklist (Internet Archive snapshot of wizards.com, 2003)",
+   "url": "https://web.archive.org/web/20030726012754/http://www.wizards.com/default.asp?x=pokemon/junglechecklists",
+   "kind": "official-archive",
+   "accessed": "2026-12-02",
+   "note": "Primary roster: number, name, rarity."
+  },
+  {
+   "id": "tcgdex",
+   "title": "TCGdex open card database, set base2",
+   "url": "https://api.tcgdex.net/v2/en/sets/base2",
+   "kind": "community-db",
+   "accessed": "2026-12-02",
+   "note": "Second roster source; supplies card category, Pokémon type and print-variant flags."
+  },
+  {
+   "id": "bulbapedia-xcheck",
+   "title": "Bulbapedia, Jungle (TCG)",
+   "url": "https://bulbapedia.bulbagarden.net/wiki/Jungle_(TCG)",
+   "kind": "cross-check-only",
+   "accessed": "2026-12-02",
+   "note": "CC BY-NC-SA. Cross-check only: numbers, names and rarity compared; no text or images copied."
+  },
+  {
+   "id": "pokesaver",
+   "title": "PokéSaver — First Edition, Shadowless or Unlimited? Base Set Explained",
+   "url": "https://pokesaver.com/guides/first-edition-shadowless-base-set",
+   "kind": "reference",
+   "accessed": "2026-12-02",
+   "note": ""
+  }
+ ],
+ "cards": [
+  {
+   "id": "jungle-001",
+   "number": "1",
+   "printedNumber": "1/64",
+   "name": "Clefable",
+   "rarity": "Rare Holo",
+   "type": "Colorless",
+   "category": "pokemon",
+   "energyType": null,
+   "section": "main",
+   "secret": false,
+   "variants": [
+    "1st-edition",
+    "unlimited",
+    "unlimited-no-set-symbol",
+    "pre-release"
+   ],
+   "notes": null,
+   "image": null,
+   "sources": [
+    "wotc-archive",
+    "tcgdex",
+    "bulbapedia-xcheck",
+    "pokesaver"
+   ]
+  },
+  {
+   "id": "jungle-002",
+   "number": "2",
+   "printedNumber": "2/64",
+   "name": "Electrode",
+   "rarity": "Rare Holo",
+   "type": "Lightning",
+   "category": "pokemon",
+   "energyType": null,
+   "section": "main",
+   "secret": false,
+   "variants": [
+    "1st-edition",
+    "unlimited",
+    "unlimited-no-set-symbol"
+   ],
+   "notes": null,
+   "image": null,
+   "sources": [
+    "wotc-archive",
+    "tcgdex",
+    "bulbapedia-xcheck",
+    "pokesaver"
+   ]
+  },
+  {
+   "id": "jungle-003",
+   "number": "3",
+   "printedNumber": "3/64",
+   "name": "Flareon",
+   "rarity": "Rare Holo",
+   "type": "Fire",
+   "category": "pokemon",
+   "energyType": null,
+   "section": "main",
+   "secret": false,
+   "variants": [
+    "1st-edition",
+    "unlimited",
+    "unlimited-no-set-symbol"
+   ],
+   "notes": null,
+   "image": null,
+   "sources": [
+    "wotc-archive",
+    "tcgdex",
+    "bulbapedia-xcheck",
+    "pokesaver"
+   ]
+  },
+  {
+   "id": "jungle-004",
+   "number": "4",
+   "printedNumber": "4/64",
+   "name": "Jolteon",
+   "rarity": "Rare Holo",
+   "type": "Lightning",
+   "category": "pokemon",
+   "energyType": null,
+   "section": "main",
+   "secret": false,
+   "variants": [
+    "1st-edition",
+    "unlimited",
+    "unlimited-no-set-symbol"
+   ],
+   "notes": null,
+   "image": null,
+   "sources": [
+    "wotc-archive",
+    "tcgdex",
+    "bulbapedia-xcheck",
+    "pokesaver"
+   ]
+  },
+  {
+   "id": "jungle-005",
+   "number": "5",
+   "printedNumber": "5/64",
+   "name": "Kangaskhan",
+   "rarity": "Rare Holo",
+   "type": "Colorless",
+   "category": "pokemon",
+   "energyType": null,
+   "section": "main",
+   "secret": false,
+   "variants": [
+    "1st-edition",
+    "unlimited",
+    "unlimited-no-set-symbol"
+   ],
+   "notes": null,
+   "image": null,
+   "sources": [
+    "wotc-archive",
+    "tcgdex",
+    "bulbapedia-xcheck",
+    "pokesaver"
+   ]
+  },
+  {
+   "id": "jungle-006",
+   "number": "6",
+   "printedNumber": "6/64",
+   "name": "Mr. Mime",
+   "rarity": "Rare Holo",
+   "type": "Psychic",
+   "category": "pokemon",
+   "energyType": null,
+   "section": "main",
+   "secret": false,
+   "variants": [
+    "1st-edition",
+    "unlimited",
+    "unlimited-no-set-symbol"
+   ],
+   "notes": null,
+   "image": null,
+   "sources": [
+    "wotc-archive",
+    "tcgdex",
+    "bulbapedia-xcheck",
+    "pokesaver"
+   ]
+  },
+  {
+   "id": "jungle-007",
+   "number": "7",
+   "printedNumber": "7/64",
+   "name": "Nidoqueen",
+   "rarity": "Rare Holo",
+   "type": "Grass",
+   "category": "pokemon",
+   "energyType": null,
+   "section": "main",
+   "secret": false,
+   "variants": [
+    "1st-edition",
+    "unlimited",
+    "unlimited-no-set-symbol"
+   ],
+   "notes": null,
+   "image": null,
+   "sources": [
+    "wotc-archive",
+    "tcgdex",
+    "bulbapedia-xcheck",
+    "pokesaver"
+   ]
+  },
+  {
+   "id": "jungle-008",
+   "number": "8",
+   "printedNumber": "8/64",
+   "name": "Pidgeot",
+   "rarity": "Rare Holo",
+   "type": "Colorless",
+   "category": "pokemon",
+   "energyType": null,
+   "section": "main",
+   "secret": false,
+   "variants": [
+    "1st-edition",
+    "unlimited",
+    "unlimited-no-set-symbol"
+   ],
+   "notes": null,
+   "image": null,
+   "sources": [
+    "wotc-archive",
+    "tcgdex",
+    "bulbapedia-xcheck",
+    "pokesaver"
+   ]
+  },
+  {
+   "id": "jungle-009",
+   "number": "9",
+   "printedNumber": "9/64",
+   "name": "Pinsir",
+   "rarity": "Rare Holo",
+   "type": "Grass",
+   "category": "pokemon",
+   "energyType": null,
+   "section": "main",
+   "secret": false,
+   "variants": [
+    "1st-edition",
+    "unlimited",
+    "unlimited-no-set-symbol"
+   ],
+   "notes": null,
+   "image": null,
+   "sources": [
+    "wotc-archive",
+    "tcgdex",
+    "bulbapedia-xcheck",
+    "pokesaver"
+   ]
+  },
+  {
+   "id": "jungle-010",
+   "number": "10",
+   "printedNumber": "10/64",
+   "name": "Scyther",
+   "rarity": "Rare Holo",
+   "type": "Grass",
+   "category": "pokemon",
+   "energyType": null,
+   "section": "main",
+   "secret": false,
+   "variants": [
+    "1st-edition",
+    "unlimited",
+    "unlimited-no-set-symbol"
+   ],
+   "notes": null,
+   "image": null,
+   "sources": [
+    "wotc-archive",
+    "tcgdex",
+    "bulbapedia-xcheck",
+    "pokesaver"
+   ]
+  },
+  {
+   "id": "jungle-011",
+   "number": "11",
+   "printedNumber": "11/64",
+   "name": "Snorlax",
+   "rarity": "Rare Holo",
+   "type": "Colorless",
+   "category": "pokemon",
+   "energyType": null,
+   "section": "main",
+   "secret": false,
+   "variants": [
+    "1st-edition",
+    "unlimited",
+    "unlimited-no-set-symbol"
+   ],
+   "notes": null,
+   "image": null,
+   "sources": [
+    "wotc-archive",
+    "tcgdex",
+    "bulbapedia-xcheck",
+    "pokesaver"
+   ]
+  },
+  {
+   "id": "jungle-012",
+   "number": "12",
+   "printedNumber": "12/64",
+   "name": "Vaporeon",
+   "rarity": "Rare Holo",
+   "type": "Water",
+   "category": "pokemon",
+   "energyType": null,
+   "section": "main",
+   "secret": false,
+   "variants": [
+    "1st-edition",
+    "unlimited",
+    "unlimited-no-set-symbol"
+   ],
+   "notes": null,
+   "image": null,
+   "sources": [
+    "wotc-archive",
+    "tcgdex",
+    "bulbapedia-xcheck",
+    "pokesaver"
+   ]
+  },
+  {
+   "id": "jungle-013",
+   "number": "13",
+   "printedNumber": "13/64",
+   "name": "Venomoth",
+   "rarity": "Rare Holo",
+   "type": "Grass",
+   "category": "pokemon",
+   "energyType": null,
+   "section": "main",
+   "secret": false,
+   "variants": [
+    "1st-edition",
+    "unlimited",
+    "unlimited-no-set-symbol"
+   ],
+   "notes": null,
+   "image": null,
+   "sources": [
+    "wotc-archive",
+    "tcgdex",
+    "bulbapedia-xcheck",
+    "pokesaver"
+   ]
+  },
+  {
+   "id": "jungle-014",
+   "number": "14",
+   "printedNumber": "14/64",
+   "name": "Victreebel",
+   "rarity": "Rare Holo",
+   "type": "Grass",
+   "category": "pokemon",
+   "energyType": null,
+   "section": "main",
+   "secret": false,
+   "variants": [
+    "1st-edition",
+    "unlimited",
+    "unlimited-no-set-symbol"
+   ],
+   "notes": null,
+   "image": null,
+   "sources": [
+    "wotc-archive",
+    "tcgdex",
+    "bulbapedia-xcheck",
+    "pokesaver"
+   ]
+  },
+  {
+   "id": "jungle-015",
+   "number": "15",
+   "printedNumber": "15/64",
+   "name": "Vileplume",
+   "rarity": "Rare Holo",
+   "type": "Grass",
+   "category": "pokemon",
+   "energyType": null,
+   "section": "main",
+   "secret": false,
+   "variants": [
+    "1st-edition",
+    "unlimited",
+    "unlimited-no-set-symbol"
+   ],
+   "notes": null,
+   "image": null,
+   "sources": [
+    "wotc-archive",
+    "tcgdex",
+    "bulbapedia-xcheck",
+    "pokesaver"
+   ]
+  },
+  {
+   "id": "jungle-016",
+   "number": "16",
+   "printedNumber": "16/64",
+   "name": "Wigglytuff",
+   "rarity": "Rare Holo",
+   "type": "Colorless",
+   "category": "pokemon",
+   "energyType": null,
+   "section": "main",
+   "secret": false,
+   "variants": [
+    "1st-edition",
+    "unlimited",
+    "unlimited-no-set-symbol"
+   ],
+   "notes": null,
+   "image": null,
+   "sources": [
+    "wotc-archive",
+    "tcgdex",
+    "bulbapedia-xcheck",
+    "pokesaver"
+   ]
+  },
+  {
+   "id": "jungle-017",
+   "number": "17",
+   "printedNumber": "17/64",
+   "name": "Clefable",
+   "rarity": "Rare",
+   "type": "Colorless",
+   "category": "pokemon",
+   "energyType": null,
+   "section": "main",
+   "secret": false,
+   "variants": [
+    "1st-edition",
+    "unlimited"
+   ],
+   "notes": null,
+   "image": null,
+   "sources": [
+    "wotc-archive",
+    "tcgdex",
+    "bulbapedia-xcheck",
+    "pokesaver"
+   ]
+  },
+  {
+   "id": "jungle-018",
+   "number": "18",
+   "printedNumber": "18/64",
+   "name": "Electrode",
+   "rarity": "Rare",
+   "type": "Lightning",
+   "category": "pokemon",
+   "energyType": null,
+   "section": "main",
+   "secret": false,
+   "variants": [
+    "1st-edition",
+    "unlimited"
+   ],
+   "notes": null,
+   "image": null,
+   "sources": [
+    "wotc-archive",
+    "tcgdex",
+    "bulbapedia-xcheck",
+    "pokesaver"
+   ]
+  },
+  {
+   "id": "jungle-019",
+   "number": "19",
+   "printedNumber": "19/64",
+   "name": "Flareon",
+   "rarity": "Rare",
+   "type": "Fire",
+   "category": "pokemon",
+   "energyType": null,
+   "section": "main",
+   "secret": false,
+   "variants": [
+    "1st-edition",
+    "unlimited"
+   ],
+   "notes": null,
+   "image": null,
+   "sources": [
+    "wotc-archive",
+    "tcgdex",
+    "bulbapedia-xcheck",
+    "pokesaver"
+   ]
+  },
+  {
+   "id": "jungle-020",
+   "number": "20",
+   "printedNumber": "20/64",
+   "name": "Jolteon",
+   "rarity": "Rare",
+   "type": "Lightning",
+   "category": "pokemon",
+   "energyType": null,
+   "section": "main",
+   "secret": false,
+   "variants": [
+    "1st-edition",
+    "unlimited"
+   ],
+   "notes": null,
+   "image": null,
+   "sources": [
+    "wotc-archive",
+    "tcgdex",
+    "bulbapedia-xcheck",
+    "pokesaver"
+   ]
+  },
+  {
+   "id": "jungle-021",
+   "number": "21",
+   "printedNumber": "21/64",
+   "name": "Kangaskhan",
+   "rarity": "Rare",
+   "type": "Colorless",
+   "category": "pokemon",
+   "energyType": null,
+   "section": "main",
+   "secret": false,
+   "variants": [
+    "1st-edition",
+    "unlimited"
+   ],
+   "notes": null,
+   "image": null,
+   "sources": [
+    "wotc-archive",
+    "tcgdex",
+    "bulbapedia-xcheck",
+    "pokesaver"
+   ]
+  },
+  {
+   "id": "jungle-022",
+   "number": "22",
+   "printedNumber": "22/64",
+   "name": "Mr. Mime",
+   "rarity": "Rare",
+   "type": "Psychic",
+   "category": "pokemon",
+   "energyType": null,
+   "section": "main",
+   "secret": false,
+   "variants": [
+    "1st-edition",
+    "unlimited"
+   ],
+   "notes": null,
+   "image": null,
+   "sources": [
+    "wotc-archive",
+    "tcgdex",
+    "bulbapedia-xcheck",
+    "pokesaver"
+   ]
+  },
+  {
+   "id": "jungle-023",
+   "number": "23",
+   "printedNumber": "23/64",
+   "name": "Nidoqueen",
+   "rarity": "Rare",
+   "type": "Grass",
+   "category": "pokemon",
+   "energyType": null,
+   "section": "main",
+   "secret": false,
+   "variants": [
+    "1st-edition",
+    "unlimited"
+   ],
+   "notes": null,
+   "image": null,
+   "sources": [
+    "wotc-archive",
+    "tcgdex",
+    "bulbapedia-xcheck",
+    "pokesaver"
+   ]
+  },
+  {
+   "id": "jungle-024",
+   "number": "24",
+   "printedNumber": "24/64",
+   "name": "Pidgeot",
+   "rarity": "Rare",
+   "type": "Colorless",
+   "category": "pokemon",
+   "energyType": null,
+   "section": "main",
+   "secret": false,
+   "variants": [
+    "1st-edition",
+    "unlimited"
+   ],
+   "notes": null,
+   "image": null,
+   "sources": [
+    "wotc-archive",
+    "tcgdex",
+    "bulbapedia-xcheck",
+    "pokesaver"
+   ]
+  },
+  {
+   "id": "jungle-025",
+   "number": "25",
+   "printedNumber": "25/64",
+   "name": "Pinsir",
+   "rarity": "Rare",
+   "type": "Grass",
+   "category": "pokemon",
+   "energyType": null,
+   "section": "main",
+   "secret": false,
+   "variants": [
+    "1st-edition",
+    "unlimited"
+   ],
+   "notes": null,
+   "image": null,
+   "sources": [
+    "wotc-archive",
+    "tcgdex",
+    "bulbapedia-xcheck",
+    "pokesaver"
+   ]
+  },
+  {
+   "id": "jungle-026",
+   "number": "26",
+   "printedNumber": "26/64",
+   "name": "Scyther",
+   "rarity": "Rare",
+   "type": "Grass",
+   "category": "pokemon",
+   "energyType": null,
+   "section": "main",
+   "secret": false,
+   "variants": [
+    "1st-edition",
+    "unlimited"
+   ],
+   "notes": null,
+   "image": null,
+   "sources": [
+    "wotc-archive",
+    "tcgdex",
+    "bulbapedia-xcheck",
+    "pokesaver"
+   ]
+  },
+  {
+   "id": "jungle-027",
+   "number": "27",
+   "printedNumber": "27/64",
+   "name": "Snorlax",
+   "rarity": "Rare",
+   "type": "Colorless",
+   "category": "pokemon",
+   "energyType": null,
+   "section": "main",
+   "secret": false,
+   "variants": [
+    "1st-edition",
+    "unlimited"
+   ],
+   "notes": null,
+   "image": null,
+   "sources": [
+    "wotc-archive",
+    "tcgdex",
+    "bulbapedia-xcheck",
+    "pokesaver"
+   ]
+  },
+  {
+   "id": "jungle-028",
+   "number": "28",
+   "printedNumber": "28/64",
+   "name": "Vaporeon",
+   "rarity": "Rare",
+   "type": "Water",
+   "category": "pokemon",
+   "energyType": null,
+   "section": "main",
+   "secret": false,
+   "variants": [
+    "1st-edition",
+    "unlimited"
+   ],
+   "notes": null,
+   "image": null,
+   "sources": [
+    "wotc-archive",
+    "tcgdex",
+    "bulbapedia-xcheck",
+    "pokesaver"
+   ]
+  },
+  {
+   "id": "jungle-029",
+   "number": "29",
+   "printedNumber": "29/64",
+   "name": "Venomoth",
+   "rarity": "Rare",
+   "type": "Grass",
+   "category": "pokemon",
+   "energyType": null,
+   "section": "main",
+   "secret": false,
+   "variants": [
+    "1st-edition",
+    "unlimited"
+   ],
+   "notes": null,
+   "image": null,
+   "sources": [
+    "wotc-archive",
+    "tcgdex",
+    "bulbapedia-xcheck",
+    "pokesaver"
+   ]
+  },
+  {
+   "id": "jungle-030",
+   "number": "30",
+   "printedNumber": "30/64",
+   "name": "Victreebel",
+   "rarity": "Rare",
+   "type": "Grass",
+   "category": "pokemon",
+   "energyType": null,
+   "section": "main",
+   "secret": false,
+   "variants": [
+    "1st-edition",
+    "unlimited"
+   ],
+   "notes": null,
+   "image": null,
+   "sources": [
+    "wotc-archive",
+    "tcgdex",
+    "bulbapedia-xcheck",
+    "pokesaver"
+   ]
+  },
+  {
+   "id": "jungle-031",
+   "number": "31",
+   "printedNumber": "31/64",
+   "name": "Vileplume",
+   "rarity": "Rare",
+   "type": "Grass",
+   "category": "pokemon",
+   "energyType": null,
+   "section": "main",
+   "secret": false,
+   "variants": [
+    "1st-edition",
+    "unlimited"
+   ],
+   "notes": null,
+   "image": null,
+   "sources": [
+    "wotc-archive",
+    "tcgdex",
+    "bulbapedia-xcheck",
+    "pokesaver"
+   ]
+  },
+  {
+   "id": "jungle-032",
+   "number": "32",
+   "printedNumber": "32/64",
+   "name": "Wigglytuff",
+   "rarity": "Rare",
+   "type": "Colorless",
+   "category": "pokemon",
+   "energyType": null,
+   "section": "main",
+   "secret": false,
+   "variants": [
+    "1st-edition",
+    "unlimited"
+   ],
+   "notes": null,
+   "image": null,
+   "sources": [
+    "wotc-archive",
+    "tcgdex",
+    "bulbapedia-xcheck",
+    "pokesaver"
+   ]
+  },
+  {
+   "id": "jungle-033",
+   "number": "33",
+   "printedNumber": "33/64",
+   "name": "Butterfree",
+   "rarity": "Uncommon",
+   "type": "Grass",
+   "category": "pokemon",
+   "energyType": null,
+   "section": "main",
+   "secret": false,
+   "variants": [
+    "1st-edition",
+    "unlimited",
+    "error-edition-d"
+   ],
+   "notes": null,
+   "image": null,
+   "sources": [
+    "wotc-archive",
+    "tcgdex",
+    "bulbapedia-xcheck",
+    "pokesaver"
+   ]
+  },
+  {
+   "id": "jungle-034",
+   "number": "34",
+   "printedNumber": "34/64",
+   "name": "Dodrio",
+   "rarity": "Uncommon",
+   "type": "Colorless",
+   "category": "pokemon",
+   "energyType": null,
+   "section": "main",
+   "secret": false,
+   "variants": [
+    "1st-edition",
+    "unlimited"
+   ],
+   "notes": null,
+   "image": null,
+   "sources": [
+    "wotc-archive",
+    "tcgdex",
+    "bulbapedia-xcheck",
+    "pokesaver"
+   ]
+  },
+  {
+   "id": "jungle-035",
+   "number": "35",
+   "printedNumber": "35/64",
+   "name": "Exeggutor",
+   "rarity": "Uncommon",
+   "type": "Grass",
+   "category": "pokemon",
+   "energyType": null,
+   "section": "main",
+   "secret": false,
+   "variants": [
+    "1st-edition",
+    "unlimited"
+   ],
+   "notes": null,
+   "image": null,
+   "sources": [
+    "wotc-archive",
+    "tcgdex",
+    "bulbapedia-xcheck",
+    "pokesaver"
+   ]
+  },
+  {
+   "id": "jungle-036",
+   "number": "36",
+   "printedNumber": "36/64",
+   "name": "Fearow",
+   "rarity": "Uncommon",
+   "type": "Colorless",
+   "category": "pokemon",
+   "energyType": null,
+   "section": "main",
+   "secret": false,
+   "variants": [
+    "1st-edition",
+    "unlimited"
+   ],
+   "notes": null,
+   "image": null,
+   "sources": [
+    "wotc-archive",
+    "tcgdex",
+    "bulbapedia-xcheck",
+    "pokesaver"
+   ]
+  },
+  {
+   "id": "jungle-037",
+   "number": "37",
+   "printedNumber": "37/64",
+   "name": "Gloom",
+   "rarity": "Uncommon",
+   "type": "Grass",
+   "category": "pokemon",
+   "energyType": null,
+   "section": "main",
+   "secret": false,
+   "variants": [
+    "1st-edition",
+    "unlimited"
+   ],
+   "notes": null,
+   "image": null,
+   "sources": [
+    "wotc-archive",
+    "tcgdex",
+    "bulbapedia-xcheck",
+    "pokesaver"
+   ]
+  },
+  {
+   "id": "jungle-038",
+   "number": "38",
+   "printedNumber": "38/64",
+   "name": "Lickitung",
+   "rarity": "Uncommon",
+   "type": "Colorless",
+   "category": "pokemon",
+   "energyType": null,
+   "section": "main",
+   "secret": false,
+   "variants": [
+    "1st-edition",
+    "unlimited"
+   ],
+   "notes": null,
+   "image": null,
+   "sources": [
+    "wotc-archive",
+    "tcgdex",
+    "bulbapedia-xcheck",
+    "pokesaver"
+   ]
+  },
+  {
+   "id": "jungle-039",
+   "number": "39",
+   "printedNumber": "39/64",
+   "name": "Marowak",
+   "rarity": "Uncommon",
+   "type": "Fighting",
+   "category": "pokemon",
+   "energyType": null,
+   "section": "main",
+   "secret": false,
+   "variants": [
+    "1st-edition",
+    "unlimited"
+   ],
+   "notes": null,
+   "image": null,
+   "sources": [
+    "wotc-archive",
+    "tcgdex",
+    "bulbapedia-xcheck",
+    "pokesaver"
+   ]
+  },
+  {
+   "id": "jungle-040",
+   "number": "40",
+   "printedNumber": "40/64",
+   "name": "Nidorina",
+   "rarity": "Uncommon",
+   "type": "Grass",
+   "category": "pokemon",
+   "energyType": null,
+   "section": "main",
+   "secret": false,
+   "variants": [
+    "1st-edition",
+    "unlimited"
+   ],
+   "notes": null,
+   "image": null,
+   "sources": [
+    "wotc-archive",
+    "tcgdex",
+    "bulbapedia-xcheck",
+    "pokesaver"
+   ]
+  },
+  {
+   "id": "jungle-041",
+   "number": "41",
+   "printedNumber": "41/64",
+   "name": "Parasect",
+   "rarity": "Uncommon",
+   "type": "Grass",
+   "category": "pokemon",
+   "energyType": null,
+   "section": "main",
+   "secret": false,
+   "variants": [
+    "1st-edition",
+    "unlimited"
+   ],
+   "notes": null,
+   "image": null,
+   "sources": [
+    "wotc-archive",
+    "tcgdex",
+    "bulbapedia-xcheck",
+    "pokesaver"
+   ]
+  },
+  {
+   "id": "jungle-042",
+   "number": "42",
+   "printedNumber": "42/64",
+   "name": "Persian",
+   "rarity": "Uncommon",
+   "type": "Colorless",
+   "category": "pokemon",
+   "energyType": null,
+   "section": "main",
+   "secret": false,
+   "variants": [
+    "1st-edition",
+    "unlimited"
+   ],
+   "notes": null,
+   "image": null,
+   "sources": [
+    "wotc-archive",
+    "tcgdex",
+    "bulbapedia-xcheck",
+    "pokesaver"
+   ]
+  },
+  {
+   "id": "jungle-043",
+   "number": "43",
+   "printedNumber": "43/64",
+   "name": "Primeape",
+   "rarity": "Uncommon",
+   "type": "Fighting",
+   "category": "pokemon",
+   "energyType": null,
+   "section": "main",
+   "secret": false,
+   "variants": [
+    "1st-edition",
+    "unlimited"
+   ],
+   "notes": null,
+   "image": null,
+   "sources": [
+    "wotc-archive",
+    "tcgdex",
+    "bulbapedia-xcheck",
+    "pokesaver"
+   ]
+  },
+  {
+   "id": "jungle-044",
+   "number": "44",
+   "printedNumber": "44/64",
+   "name": "Rapidash",
+   "rarity": "Uncommon",
+   "type": "Fire",
+   "category": "pokemon",
+   "energyType": null,
+   "section": "main",
+   "secret": false,
+   "variants": [
+    "1st-edition",
+    "unlimited"
+   ],
+   "notes": null,
+   "image": null,
+   "sources": [
+    "wotc-archive",
+    "tcgdex",
+    "bulbapedia-xcheck",
+    "pokesaver"
+   ]
+  },
+  {
+   "id": "jungle-045",
+   "number": "45",
+   "printedNumber": "45/64",
+   "name": "Rhydon",
+   "rarity": "Uncommon",
+   "type": "Fighting",
+   "category": "pokemon",
+   "energyType": null,
+   "section": "main",
+   "secret": false,
+   "variants": [
+    "1st-edition",
+    "unlimited"
+   ],
+   "notes": null,
+   "image": null,
+   "sources": [
+    "wotc-archive",
+    "tcgdex",
+    "bulbapedia-xcheck",
+    "pokesaver"
+   ]
+  },
+  {
+   "id": "jungle-046",
+   "number": "46",
+   "printedNumber": "46/64",
+   "name": "Seaking",
+   "rarity": "Uncommon",
+   "type": "Water",
+   "category": "pokemon",
+   "energyType": null,
+   "section": "main",
+   "secret": false,
+   "variants": [
+    "1st-edition",
+    "unlimited"
+   ],
+   "notes": null,
+   "image": null,
+   "sources": [
+    "wotc-archive",
+    "tcgdex",
+    "bulbapedia-xcheck",
+    "pokesaver"
+   ]
+  },
+  {
+   "id": "jungle-047",
+   "number": "47",
+   "printedNumber": "47/64",
+   "name": "Tauros",
+   "rarity": "Uncommon",
+   "type": "Colorless",
+   "category": "pokemon",
+   "energyType": null,
+   "section": "main",
+   "secret": false,
+   "variants": [
+    "1st-edition",
+    "unlimited"
+   ],
+   "notes": null,
+   "image": null,
+   "sources": [
+    "wotc-archive",
+    "tcgdex",
+    "bulbapedia-xcheck",
+    "pokesaver"
+   ]
+  },
+  {
+   "id": "jungle-048",
+   "number": "48",
+   "printedNumber": "48/64",
+   "name": "Weepinbell",
+   "rarity": "Uncommon",
+   "type": "Grass",
+   "category": "pokemon",
+   "energyType": null,
+   "section": "main",
+   "secret": false,
+   "variants": [
+    "1st-edition",
+    "unlimited"
+   ],
+   "notes": null,
+   "image": null,
+   "sources": [
+    "wotc-archive",
+    "tcgdex",
+    "bulbapedia-xcheck",
+    "pokesaver"
+   ]
+  },
+  {
+   "id": "jungle-049",
+   "number": "49",
+   "printedNumber": "49/64",
+   "name": "Bellsprout",
+   "rarity": "Common",
+   "type": "Grass",
+   "category": "pokemon",
+   "energyType": null,
+   "section": "main",
+   "secret": false,
+   "variants": [
+    "1st-edition",
+    "unlimited"
+   ],
+   "notes": null,
+   "image": null,
+   "sources": [
+    "wotc-archive",
+    "tcgdex",
+    "bulbapedia-xcheck",
+    "pokesaver"
+   ]
+  },
+  {
+   "id": "jungle-050",
+   "number": "50",
+   "printedNumber": "50/64",
+   "name": "Cubone",
+   "rarity": "Common",
+   "type": "Fighting",
+   "category": "pokemon",
+   "energyType": null,
+   "section": "main",
+   "secret": false,
+   "variants": [
+    "1st-edition",
+    "unlimited"
+   ],
+   "notes": null,
+   "image": null,
+   "sources": [
+    "wotc-archive",
+    "tcgdex",
+    "bulbapedia-xcheck",
+    "pokesaver"
+   ]
+  },
+  {
+   "id": "jungle-051",
+   "number": "51",
+   "printedNumber": "51/64",
+   "name": "Eevee",
+   "rarity": "Common",
+   "type": "Colorless",
+   "category": "pokemon",
+   "energyType": null,
+   "section": "main",
+   "secret": false,
+   "variants": [
+    "1st-edition",
+    "unlimited"
+   ],
+   "notes": null,
+   "image": null,
+   "sources": [
+    "wotc-archive",
+    "tcgdex",
+    "bulbapedia-xcheck",
+    "pokesaver"
+   ]
+  },
+  {
+   "id": "jungle-052",
+   "number": "52",
+   "printedNumber": "52/64",
+   "name": "Exeggcute",
+   "rarity": "Common",
+   "type": "Grass",
+   "category": "pokemon",
+   "energyType": null,
+   "section": "main",
+   "secret": false,
+   "variants": [
+    "1st-edition",
+    "unlimited"
+   ],
+   "notes": null,
+   "image": null,
+   "sources": [
+    "wotc-archive",
+    "tcgdex",
+    "bulbapedia-xcheck",
+    "pokesaver"
+   ]
+  },
+  {
+   "id": "jungle-053",
+   "number": "53",
+   "printedNumber": "53/64",
+   "name": "Goldeen",
+   "rarity": "Common",
+   "type": "Water",
+   "category": "pokemon",
+   "energyType": null,
+   "section": "main",
+   "secret": false,
+   "variants": [
+    "1st-edition",
+    "unlimited"
+   ],
+   "notes": null,
+   "image": null,
+   "sources": [
+    "wotc-archive",
+    "tcgdex",
+    "bulbapedia-xcheck",
+    "pokesaver"
+   ]
+  },
+  {
+   "id": "jungle-054",
+   "number": "54",
+   "printedNumber": "54/64",
+   "name": "Jigglypuff",
+   "rarity": "Common",
+   "type": "Colorless",
+   "category": "pokemon",
+   "energyType": null,
+   "section": "main",
+   "secret": false,
+   "variants": [
+    "1st-edition",
+    "unlimited"
+   ],
+   "notes": null,
+   "image": null,
+   "sources": [
+    "wotc-archive",
+    "tcgdex",
+    "bulbapedia-xcheck",
+    "pokesaver"
+   ]
+  },
+  {
+   "id": "jungle-055",
+   "number": "55",
+   "printedNumber": "55/64",
+   "name": "Mankey",
+   "rarity": "Common",
+   "type": "Fighting",
+   "category": "pokemon",
+   "energyType": null,
+   "section": "main",
+   "secret": false,
+   "variants": [
+    "1st-edition",
+    "unlimited"
+   ],
+   "notes": null,
+   "image": null,
+   "sources": [
+    "wotc-archive",
+    "tcgdex",
+    "bulbapedia-xcheck",
+    "pokesaver"
+   ]
+  },
+  {
+   "id": "jungle-056",
+   "number": "56",
+   "printedNumber": "56/64",
+   "name": "Meowth",
+   "rarity": "Common",
+   "type": "Colorless",
+   "category": "pokemon",
+   "energyType": null,
+   "section": "main",
+   "secret": false,
+   "variants": [
+    "1st-edition",
+    "unlimited",
+    "gold-border-promo"
+   ],
+   "notes": null,
+   "image": null,
+   "sources": [
+    "wotc-archive",
+    "tcgdex",
+    "bulbapedia-xcheck",
+    "pokesaver"
+   ]
+  },
+  {
+   "id": "jungle-057",
+   "number": "57",
+   "printedNumber": "57/64",
+   "name": "Nidoran ♀",
+   "rarity": "Common",
+   "type": "Grass",
+   "category": "pokemon",
+   "energyType": null,
+   "section": "main",
+   "secret": false,
+   "variants": [
+    "1st-edition",
+    "unlimited"
+   ],
+   "notes": null,
+   "image": null,
+   "sources": [
+    "wotc-archive",
+    "tcgdex",
+    "bulbapedia-xcheck",
+    "pokesaver"
+   ]
+  },
+  {
+   "id": "jungle-058",
+   "number": "58",
+   "printedNumber": "58/64",
+   "name": "Oddish",
+   "rarity": "Common",
+   "type": "Grass",
+   "category": "pokemon",
+   "energyType": null,
+   "section": "main",
+   "secret": false,
+   "variants": [
+    "1st-edition",
+    "unlimited"
+   ],
+   "notes": null,
+   "image": null,
+   "sources": [
+    "wotc-archive",
+    "tcgdex",
+    "bulbapedia-xcheck",
+    "pokesaver"
+   ]
+  },
+  {
+   "id": "jungle-059",
+   "number": "59",
+   "printedNumber": "59/64",
+   "name": "Paras",
+   "rarity": "Common",
+   "type": "Grass",
+   "category": "pokemon",
+   "energyType": null,
+   "section": "main",
+   "secret": false,
+   "variants": [
+    "1st-edition",
+    "unlimited"
+   ],
+   "notes": null,
+   "image": null,
+   "sources": [
+    "wotc-archive",
+    "tcgdex",
+    "bulbapedia-xcheck",
+    "pokesaver"
+   ]
+  },
+  {
+   "id": "jungle-060",
+   "number": "60",
+   "printedNumber": "60/64",
+   "name": "Pikachu",
+   "rarity": "Common",
+   "type": "Lightning",
+   "category": "pokemon",
+   "energyType": null,
+   "section": "main",
+   "secret": false,
+   "variants": [
+    "1st-edition",
+    "unlimited",
+    "w-promo"
+   ],
+   "notes": null,
+   "image": null,
+   "sources": [
+    "wotc-archive",
+    "tcgdex",
+    "bulbapedia-xcheck",
+    "pokesaver"
+   ]
+  },
+  {
+   "id": "jungle-061",
+   "number": "61",
+   "printedNumber": "61/64",
+   "name": "Rhyhorn",
+   "rarity": "Common",
+   "type": "Fighting",
+   "category": "pokemon",
+   "energyType": null,
+   "section": "main",
+   "secret": false,
+   "variants": [
+    "1st-edition",
+    "unlimited"
+   ],
+   "notes": null,
+   "image": null,
+   "sources": [
+    "wotc-archive",
+    "tcgdex",
+    "bulbapedia-xcheck",
+    "pokesaver"
+   ]
+  },
+  {
+   "id": "jungle-062",
+   "number": "62",
+   "printedNumber": "62/64",
+   "name": "Spearow",
+   "rarity": "Common",
+   "type": "Colorless",
+   "category": "pokemon",
+   "energyType": null,
+   "section": "main",
+   "secret": false,
+   "variants": [
+    "1st-edition",
+    "unlimited"
+   ],
+   "notes": null,
+   "image": null,
+   "sources": [
+    "wotc-archive",
+    "tcgdex",
+    "bulbapedia-xcheck",
+    "pokesaver"
+   ]
+  },
+  {
+   "id": "jungle-063",
+   "number": "63",
+   "printedNumber": "63/64",
+   "name": "Venonat",
+   "rarity": "Common",
+   "type": "Grass",
+   "category": "pokemon",
+   "energyType": null,
+   "section": "main",
+   "secret": false,
+   "variants": [
+    "1st-edition",
+    "unlimited"
+   ],
+   "notes": null,
+   "image": null,
+   "sources": [
+    "wotc-archive",
+    "tcgdex",
+    "bulbapedia-xcheck",
+    "pokesaver"
+   ]
+  },
+  {
+   "id": "jungle-064",
+   "number": "64",
+   "printedNumber": "64/64",
+   "name": "Poké Ball",
+   "rarity": "Common",
+   "type": "Trainer",
+   "category": "trainer",
+   "energyType": null,
+   "section": "main",
+   "secret": false,
+   "variants": [
+    "1st-edition",
+    "unlimited"
+   ],
+   "notes": null,
+   "image": null,
+   "sources": [
+    "wotc-archive",
+    "tcgdex",
+    "bulbapedia-xcheck",
+    "pokesaver"
+   ]
+  }
+ ],
+ "disagreements": [
+  {
+   "topic": "TCGdex \"reverse\" entries",
+   "detail": "TCGdex lists a reverse variant on #45 and #61 and no unlimited entry; no other source supports this, so it is not asserted."
+  },
+  {
+   "topic": "TCGdex #9 / #60 extras",
+   "detail": "TCGdex lists a \"1st-edition-scratch-error\" on #9 and \"pikachu-tail\" on #60; unexplained and single-source, so omitted."
+  }
+ ],
+ "unverifiedLeads": [
+  {
+   "card": "63",
+   "lead": "Bulbapedia notes a Venonat error: dark line in top-left border. Not included until independently sourced."
+  },
+  {
+   "card": "various",
+   "lead": "Bulbapedia says the Australian Unlimited print used red \"Pokémon\" lettering on packaging; packaging only, not a card variant."
+  }
+ ]
+}

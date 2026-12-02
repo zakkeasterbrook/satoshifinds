@@ -21,6 +21,7 @@ date: "2026-12-14"
 updated: "2026-12-20"          # optional
 author: "Satoshi Finds"        # optional; defaults to "Satoshi Finds"
 tags: ["Pokémon", "Price guide"]
+category: "pokemon"            # optional; see Category hubs below
 keywords: ["japanese promo cards", "pikachu illustrator price"]
 heroImage: "/blog/my-post/cover.jpg"   # optional; path under public/ or an https URL
 heroAlt: "Describe the cover image."   # optional
@@ -30,9 +31,31 @@ draft: false                   # optional; true keeps the post off the public si
 
 Required: `title`, `description`, `date` (a real `YYYY-MM-DD` day).
 
-Optional: `updated` (also `YYYY-MM-DD`), `author`, `tags`, `category`, `keywords`, `heroImage`, `heroAlt`, `draft`.
+Optional: `updated` (also `YYYY-MM-DD`), `author`, `tags`, `category`, `keywords`, `heroImage`, `heroAlt`, `draft`, `giftAges`, `giftBudgets` (see Category hubs and Gift guide posts below).
 
-`tags` and `keywords` are YAML lists of strings. `category` is an optional short label used only to rank related posts when two posts share the same number of tags. Tags become `/blog/tag/...` pages (accents and apostrophes are folded, so `Pokémon` is `/blog/tag/pokemon` and `Collector's guide` is `/blog/tag/collectors-guide`). `keywords` are used in the page `<meta>` tags and in BlogPosting JSON-LD. Extra frontmatter keys are ignored.
+`tags` and `keywords` are YAML lists of strings. Tags become `/blog/tag/...` pages (accents and apostrophes are folded, so `Pokémon` is `/blog/tag/pokemon` and `Collector's guide` is `/blog/tag/collectors-guide`). `keywords` are used in the page `<meta>` tags and in BlogPosting JSON-LD. `category` also ranks related posts when two posts share the same number of tags. `giftAges` and `giftBudgets` are optional ID lists for the `/gifts` landing page (see below). Other frontmatter keys are ignored.
+
+## Category hubs
+
+Published posts also appear on the matching category hub: `/pokemon`, `/one-piece`, `/spongebob`, `/sports-cards`, or `/other`.
+
+There are two ways to assign a post, in this order:
+
+1. **`category` frontmatter (authoritative).** Set it to a hub id or display name:
+
+   - `pokemon` or `Pokémon` (aliases: `Pocket Monsters`)
+   - `one-piece` or `One Piece`
+   - `spongebob` or `SpongeBob`
+   - `sports-cards` or `Sports cards`
+   - `other` or `Other Finds`
+
+   When `category` is set, the post appears only on that hub, even if its tags mention another collection. An unrecognized value fails `npm run check` / `npm run build` so typos are caught before deploy.
+
+2. **Tags, when `category` is omitted.** A post is listed on every named hub whose aliases appear in `tags`. Examples: `tags: ["Pokémon"]` → `/pokemon`; `tags: ["One Piece"]` → `/one-piece`; `tags: ["Sports cards"]` → `/sports-cards`. A crossover post can use more than one of those tags and will appear on each matching hub.
+
+`/other` is the residual hub. A post lands there when its `category` is `other` / `Other Finds`, or when it has no `category` and none of its tags match a named hub (including a post with no tags).
+
+Drafts and future-dated posts stay off the hubs on the live site until they are publicly visible, same as the blog index. An empty hub is hidden from the main navigation, omitted from the sitemap, and marked `noindex` until it has at least one published story, research project, card, or blog post.
 
 Leave `draft` off, or set `draft: false`, for a real post. `draft: true` hides the post from the index, tag pages, RSS, sitemap, and the post URL in production (the URL 404s). In preview and local dev the post is listed with a **Draft** badge so you can review it.
 
@@ -73,6 +96,36 @@ If the post body contains at least one placeholder, a short affiliate disclosure
 
 Ordinary Markdown links (`[text](https://example.com)`) are unchanged.
 
+## Gift guide posts
+
+The `/gifts` landing page features published posts tagged **`Gift guide`**. The shorter tag `gifts` is also accepted. Content's Christmas guides should use `Gift guide` (already used in the kids' gift guide and last-minute gifts drafts).
+
+Optional frontmatter places a gift-guide post into one or more age or budget sections on `/gifts`. Use only the IDs below; a typo fails `npm run check` and the build. Omit either key, or both, if the post should appear in the featured list only.
+
+```yaml
+tags: ["Gift guide", "Pokémon", "Parents"]
+giftAges: ["young-kids", "tweens", "teens"]
+giftBudgets: ["under-25", "under-50", "under-100"]
+```
+
+`giftAges` IDs:
+
+- `young-kids` — Young kids (about 6+)
+- `tweens` — Tweens
+- `teens` — Teens
+- `adults` — Adults
+- `all-ages` — Any age
+
+`giftBudgets` IDs:
+
+- `under-25` — Under $25
+- `under-50` — Under $50
+- `under-100` — Under $100
+- `100-plus` — $100 and up
+
+A post can list more than one age or budget when the guide covers several. The landing page does not invent products or prices; those belong in the post, using affiliate placeholders.
+
+During December in America/New_York, a Gift guide link appears in the header and a banner appears on the home page. Both hide automatically after December 31. You do not need a deploy.
 
 ## Links to other posts
 
@@ -91,9 +144,11 @@ The RSS feed at `/blog/rss.xml` uses each post's `description` only, not the bod
 
 ## Checklist for a new post
 
+
 1. Add `content/blog/your-slug.md` with the frontmatter above.
 2. Use placeholders for eBay searches and any affiliate destinations; do not hardcode tracking URLs.
 3. Set `date` to the intended New York publish morning. Use `draft: true` only while the post is not ready to schedule.
-4. Run `npm run check` (and `npm run build` before opening a PR). Both must pass.
+4. For a gift guide, add the `Gift guide` tag. If it should also appear under an age or budget heading on `/gifts`, add `giftAges` and/or `giftBudgets` using only the IDs listed above.
+5. Run `npm run check` (and `npm run build` before opening a PR). Both must pass.
 
 The public index is newest `date` first. The RSS feed is at `/blog/rss.xml`. Each post ends with up to three related posts, ranked by shared tags, then the same `category`, then recency. If nothing shares a tag, the most recent other posts are shown instead.

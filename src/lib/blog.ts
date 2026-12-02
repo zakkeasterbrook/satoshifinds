@@ -5,6 +5,10 @@ import matter from "gray-matter";
 import { resolveAffiliatePlaceholders } from "./affiliates";
 import { isPubliclyVisible, postVisibilityBadge, tagSlug } from "./blog-publish.mjs";
 import { getRelatedBlogPosts as selectRelatedBlogPosts } from "./blog-related.mjs";
+import { parseBlogCategory } from "./categories-core.mjs";
+import { parseGiftAges, parseGiftBudgets } from "./gifts.mjs";
+
+export type BlogCategory = "pokemon" | "one-piece" | "spongebob" | "sports-cards" | "other";
 
 const BLOG_DIR = path.join(process.cwd(), "content", "blog");
 const DATE = /^\d{4}-\d{2}-\d{2}$/;
@@ -18,11 +22,14 @@ export type BlogPost = {
   date: string;
   updated?: string;
   author: string;
+  category?: BlogCategory;
   tags: string[];
   category?: string;
   keywords: string[];
   heroImage?: string;
   heroAlt?: string;
+  giftAges: string[];
+  giftBudgets: string[];
   draft: boolean;
   scheduled: boolean;
   badge: "Draft" | "Scheduled" | null;
@@ -96,11 +103,14 @@ function readPostFile(file: string): BlogPost {
   const updatedRaw = optionalString(record, "updated", name);
   const updated = updatedRaw ? requireDate(updatedRaw, name, "updated") : undefined;
   const author = optionalString(record, "author", name) || "Satoshi Finds";
+  const category = parseBlogCategory(record.category, name);
   const tags = stringList(record.tags, name, "tags");
   const category = optionalString(record, "category", name);
   const keywords = stringList(record.keywords, name, "keywords");
   const heroImage = localHeroPath(optionalString(record, "heroImage", name) || "", name);
   const heroAlt = optionalString(record, "heroAlt", name);
+  const giftAges = parseGiftAges(record.giftAges, name);
+  const giftBudgets = parseGiftBudgets(record.giftBudgets, name);
   const draft = record.draft === true;
 
   const slug = name.replace(/\.(md|mdx)$/i, "");
@@ -121,11 +131,14 @@ function readPostFile(file: string): BlogPost {
     date,
     updated,
     author,
+    category,
     tags,
     category,
     keywords,
     heroImage,
     heroAlt,
+    giftAges,
+    giftBudgets,
     draft,
     scheduled: badge === "Scheduled",
     badge,
