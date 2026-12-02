@@ -2,14 +2,15 @@ import type { Metadata } from "next";
 import Image from "next/image";
 import Link from "next/link";
 import { site } from "../../lib/site";
+import { pageMetadata } from "../../lib/page-metadata";
 import { Arrow } from "../../components/Icons";
 
-export const metadata: Metadata = {
-  title: "About Satoshi Finds",
+export const metadata: Metadata = pageMetadata({
+  title: "About",
   description:
     "Meet satoshi, the collector behind Satoshi Finds. Independent research, original sources, and the stories behind cards, games, toys, and unexpected discoveries.",
-  alternates: { canonical: "/about" },
-};
+  path: "/about",
+});
 
 const principles = [
   {

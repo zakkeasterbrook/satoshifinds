@@ -79,6 +79,11 @@ piece stays off. The same names are in .env.local.example.
   NEXT_PUBLIC_EBAY_CAMPAIGN_ID      eBay Partner Network campaign ID (campid).
                                     Blank = "Find this on eBay" is a plain
                                     search that earns nothing.
+  NEXT_PUBLIC_BCW_AFFILIATE_ID       BCW acc= code (optional).
+  NEXT_PUBLIC_ULTRAPRO_AFFILIATE_ID  Ultra PRO tracking URL or ref (optional).
+  NEXT_PUBLIC_TCGPLAYER_IMPACT_ID    Impact tracking URL prefix (optional).
+  NEXT_PUBLIC_BUYEE_INDOLEADS_ID     Indoleads tracking URL (optional).
+  NEXT_PUBLIC_AMAZON_ASSOCIATES_TAG  Amazon Associates tag (optional).
   NEXT_PUBLIC_ADSENSE_CLIENT_ID     Google AdSense id (ca-pub-...). Blank = no
                                     ad markup and no ad script.
   NEXT_PUBLIC_ADSENSE_SLOT          Optional ad unit id.

@@ -1,7 +1,8 @@
 import type { Metadata } from "next";
 import CollectionHub from "../../components/CollectionHub";
 import { cards, coverageLabel } from "../../lib/pikachu";
-export const metadata: Metadata = { title: "Pokémon Research & Archives", description: "Explore Satoshi Finds Pokémon research: the Pikachu timeline, 1996 Pocket Monsters Carddass, Before the Booster, and the 1998 KFC promotion.", alternates: { canonical: "/pokemon" } };
+import { pageMetadata } from "../../lib/page-metadata";
+export const metadata: Metadata = pageMetadata({ title: "Pokémon Research & Archives", description: "Explore Satoshi Finds Pokémon research: the Pikachu timeline, 1996 Pocket Monsters Carddass, Before the Booster, and the 1998 KFC promotion.", path: "/pokemon" });
 export default function PokemonPage() {
   return <CollectionHub category="pokemon" name="Pokémon" subtitle="A closer look." description="Cards, promotions, forgotten details, and the evidence behind them. Choose an archive, follow a timeline, or open a report on the history of a particular find." upcoming="New Pokémon reports will appear here as they are published." features={[
     { href: "/pikachu", title: "The Pikachu archive", label: "A TIMELINE THAT KEEPS GROWING", description: "Japanese and English cards, variants, distributions, and marketing context. Flip the images and open an individual record for its history and sources.", meta: `${coverageLabel} · ${cards.length} cataloged entries`, image: "/archive/pikachu/thumbs/P006.webp", alt: "Japanese No Rarity Pikachu", width: 898, height: 1253 },

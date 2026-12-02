@@ -11,18 +11,15 @@ import EmailSignup from "../components/EmailSignup";
 
 import { reportMetas } from "../lib/reports";
 import { cards, coverageLabel } from "../lib/pikachu";
+import { defaultTitle, pageMetadata } from "../lib/page-metadata";
 import { site } from "../lib/site";
 
-export const metadata: Metadata = {
-  title: {
-    absolute: "Satoshi Finds | Rare Finds. Real History.",
-  },
+export const metadata: Metadata = pageMetadata({
+  title: defaultTitle,
   description:
     "Follow the curiosity with Satoshi Finds. Independent research into trading cards, games, toys, rare collectibles, and the history behind them. Explore illustrated archives, original sources, and detailed reports.",
-  alternates: {
-    canonical: "/",
-  },
-};
+  path: "/",
+});
 
 export default function Home() {
   const latestReports = reportMetas().slice(0, 3);

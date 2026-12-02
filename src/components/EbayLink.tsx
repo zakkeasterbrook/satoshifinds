@@ -1,5 +1,5 @@
 import Link from "next/link";
-import { ebayLink } from "../lib/monetization";
+import { ebayLink } from "../lib/affiliates";
 
 // "Find this on eBay" search link. With NEXT_PUBLIC_EBAY_CAMPAIGN_ID set it
 // becomes an eBay Partner Network affiliate link (rel="sponsored nofollow")

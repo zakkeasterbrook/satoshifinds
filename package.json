@@ -7,12 +7,12 @@
     "build": "npm run check && next build",
     "start": "next start",
     "new-report": "node scripts/new-report.mjs",
-    "check": "npm run prepare-content && node scripts/check-project.mjs",
+    "check": "npm run prepare-content && node scripts/check-project.mjs && node scripts/check-blog.mjs",
     "typecheck": "tsc --noEmit",
     "new-story": "node scripts/new-report.mjs",
     "prepare-content": "node scripts/prepare-content.mjs",
     "new-project": "node scripts/new-project.mjs",
-    "test:content": "node --test scripts/project-content.test.mjs"
+    "test:content": "node --test scripts/project-content.test.mjs scripts/affiliates.test.mjs"
   },
   "dependencies": {
     "@vercel/analytics": "2.0.1",
