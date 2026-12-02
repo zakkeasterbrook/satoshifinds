@@ -12,6 +12,8 @@ import { displayDate } from "../../../lib/reports";
 import JsonLd from "../../../components/JsonLd";
 import { articleJsonLd, breadcrumbJsonLd } from "../../../lib/structured-data";
 import imageRights from "../../../../data/image-rights.json";
+import { site } from "../../../lib/site";
+import { blogShareUrl, loadLedger, postShareSpec } from "../../../lib/share-card.mjs";
 
 // Hero images come from the licence ledger; their credit is printed under the image, like inline images.
 const heroLedger = new Map((imageRights.images as { file: string; caption: string }[]).map((e) => [e.file, e.caption]));
@@ -28,9 +30,11 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
   const post = getVisibleBlogPost((await params).slug);
   if (!post) return { title: "Post not found" };
   const path = `/blog/${post.slug}`;
-  const images = post.heroImage
-    ? [{ url: post.heroImage, alt: post.heroAlt || post.title }]
-    : undefined;
+  // Social preview: the branded 1200x630 share card (src/lib/share-card.mjs), pre-rendered at build.
+  const spec = postShareSpec(post, loadLedger());
+  const images = "problem" in spec
+    ? [{ url: "/opengraph-image", width: 1200, height: 630, alt: post.title }]
+    : [{ url: blogShareUrl(post.slug, spec), width: 1200, height: 630, alt: spec.alt, type: "image/jpeg" }];
   return {
     title: post.title,
     description: post.description,
@@ -42,6 +46,8 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
     },
     openGraph: {
       type: "article",
+      siteName: site.name,
+      locale: "en_US",
       title: post.title,
       description: post.description,
       url: path,
@@ -53,9 +59,11 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
     },
     twitter: {
       card: "summary_large_image",
+      site: "@satoshifinds",
+      creator: "@satoshifinds",
       title: post.title,
       description: post.description,
-      images: post.heroImage ? [post.heroImage] : undefined,
+      images: images.map(({ url, alt }) => ({ url, alt })),
     },
   };
 }

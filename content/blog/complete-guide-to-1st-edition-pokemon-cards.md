@@ -5,6 +5,8 @@ date: "2026-12-02"
 author: "Satoshi"
 tags: ["Pokémon", "1st Edition", "Base Set", "Collector's guide", "Price guide"]
 keywords: ["1st edition pokemon cards", "1st edition base set", "shadowless vs unlimited", "shadowless pokemon cards how to tell", "1st edition charizard price", "base set charizard 1st edition"]
+shareStat: "$518,500"
+shareStatLabel: "1st Edition Base Set Charizard, PSA 10, Goldin, March 2026"
 heroImage: "/images/blog/complete-guide-to-1st-edition-pokemon-cards/first-edition-2026-top-sales.png"
 heroAlt: "Bar chart of 2026 Goldin sales: sealed 1st Edition Base Set booster box $1,171,200; 1st Edition Charizard Logan Paul Break PSA 10 $954,800; 1st Edition Charizard PSA 10 $518,500; 1st Edition Blastoise PSA 10 $79,307; 1st Edition Charizard PSA 9 $53,680; 1st Edition Venusaur PSA 10 $39,040; Unlimited Charizard PSA 10 $34,770."
 ---

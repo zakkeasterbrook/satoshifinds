@@ -6,6 +6,8 @@ author: "Satoshi"
 category: "pokemon"
 tags: ["Pokémon", "Market news", "30th Celebration", "Grading"]
 keywords: ["rgb mew psa 10 population", "30th celebration rgb mew price", "r/rgb mew price", "30th celebration mew psa 10", "is rgb mew worth grading"]
+shareStat: "970 PSA 10s"
+shareStatLabel: "Combined across the three 30th Celebration RGB Mews (Collectr, Nov 30)"
 heroImage: "/images/blog/rgb-mew-psa-10-population-december-2026/rgb-mew-psa10-population.png"
 heroAlt: "Bar chart of PSA 10 population for the three 30th Celebration RGB Mew cards as quoted by Collectr on November 30, 2026: red 389, blue 302, green 279."
 ---

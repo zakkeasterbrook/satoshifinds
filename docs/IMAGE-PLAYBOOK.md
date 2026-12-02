@@ -70,3 +70,7 @@ One entry per file under `public/images/blog/`. Required: `file`, `kind` (`third
 
 ## Older images already on the site
 An internal audit of the older archive images (likely source and proposed action per file) lives outside the public repo at `/workspace/satoshi-company/image-audit/`; regenerate it with `npm run images:audit`. Nothing has been removed yet; the owner approves the plan first.
+
+## Share cards
+
+A ledgered JPEG hero is also what the social share card is built from (cropped to the right half of a dark 1200x630 card, with `Photo: author · licence` printed on it). So the hero must be a photo you may crop and darken at one edge: CC BY and CC BY-SA qualify (the card says "cropped"), and CC BY-SA means the card itself is shared alike. Pages whose hero is a chart use `shareStat` instead; see "Share cards" in `docs/NEWS-ARTICLES.md`.
