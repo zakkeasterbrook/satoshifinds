@@ -19,8 +19,8 @@ export default function AffiliateDisclosure() {
       <p>Programs we may use:</p>
       <ul>
         <li><strong>eBay Partner Network.</strong> &ldquo;Find this on eBay&rdquo; buttons and some in-article eBay searches go to eBay search results or item pages. If you buy after clicking, we may earn a commission from eBay.</li>
-        <li><strong>BCW Supplies.</strong> Links to BCW card supplies (sleeves, top loaders, and similar products) may use BCW&rsquo;s affiliate program.</li>
-        <li><strong>Ultra PRO.</strong> Links to Ultra PRO supplies may use Ultra PRO&rsquo;s affiliate program.</li>
+        <li><strong>BCW Supplies (ShareASale).</strong> Links to BCW card supplies (sleeves, top loaders, and similar products) may be tracked through ShareASale.</li>
+        <li><strong>Ultra PRO (Refersion).</strong> Links to Ultra PRO supplies may be tracked through Refersion.</li>
         <li><strong>TCGplayer (Impact).</strong> Links to TCGplayer may be tracked through the Impact network.</li>
         <li><strong>Buyee (Indoleads).</strong> Links to Buyee, the proxy service for buying from Japanese marketplaces, may be tracked through Indoleads.</li>
         <li><strong>Amazon Associates.</strong> Links to Amazon may use our Amazon Associates tag. As an Amazon Associate I earn from qualifying purchases.</li>

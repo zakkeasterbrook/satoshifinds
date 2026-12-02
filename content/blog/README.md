@@ -84,15 +84,26 @@ Resolve at build time anywhere in the body, typically as a Markdown link href:
 
 Forms:
 
-- `{{AFFILIATE:PROGRAM}}` — the program's default landing page, affiliate-wrapped if that program's ID env var is set, otherwise a plain link.
+- `{{AFFILIATE:PROGRAM}}` — the program's default landing page, affiliate-wrapped if that program is approved and its ID env var is set, otherwise a plain link.
 - `{{AFFILIATE:PROGRAM:https://destination-url}}` — that specific `https` URL, wrapped or plain the same way. The destination must start with `https://`.
-- `{{EBAY:search terms}}` — an eBay search for those terms, with the existing eBay Partner Network campaign ID when `NEXT_PUBLIC_EBAY_CAMPAIGN_ID` is set.
+- `{{EBAY:search terms}}` — an eBay search for those terms, with the existing eBay Partner Network campaign ID when `NEXT_PUBLIC_EBAY_CAMPAIGN_ID` is set and eBay is approved (it is approved by default).
 
 Program keys are case-insensitive: `EBAY`, `BCW`, `ULTRAPRO`, `TCGPLAYER`, `BUYEE`, `AMAZON`. An unknown key (or a malformed token) fails `npm run check` / `npm run build` with a clear error so typos are caught before deploy.
 
-Any link whose href came from a placeholder is rendered with `rel="sponsored nofollow noopener"` and `target="_blank"`.
+Networks and wrap formats (IDs come from env vars; never hardcoded):
 
-If the post body contains at least one placeholder, a short affiliate disclosure that links to `/affiliate-disclosure` is inserted at the top of the post automatically. Authors should not add that paragraph by hand.
+- eBay — eBay Partner Network rover params (`campid`, plus `mkcid`, `mkrid`, `siteid`, `toolid`, `mkevt`) on the search or item URL.
+- BCW — ShareASale deep link `https://www.shareasale.com/r.cfm?u={affiliateId}&m={merchantId}&urllink={destinationWithoutProtocol}`. Optional `b=` banner ID. Needs both `NEXT_PUBLIC_BCW_AFFILIATE_ID` (`u`) and `NEXT_PUBLIC_BCW_SHAREASALE_MERCHANT_ID` (`m`).
+- Ultra PRO — Refersion deep link: the destination gets `rfsn=` from `NEXT_PUBLIC_ULTRAPRO_AFFILIATE_ID` (for example `https://ultrapro.com/...?rfsn=123456.abc123`).
+- TCGplayer — Impact (`https://tcgplayer.pxf.io/c/...` with `u=`).
+- Buyee — Indoleads (unchanged).
+- Amazon — Amazon Associates `tag=` (unchanged).
+
+A program is approved if `NEXT_PUBLIC_<PROGRAM>_AFFILIATE_APPROVED` is `true` (or `false` to force it off). Otherwise it is approved if its key appears in the comma-separated `NEXT_PUBLIC_AFFILIATE_APPROVED` list. eBay is approved by default. An unapproved program renders a plain link even if an ID is set.
+
+Every affiliate link is rendered with `rel="sponsored nofollow noopener"` and `target="_blank"`. Plain fallbacks use `rel="noopener"`.
+
+If a post has at least one real affiliate link, a short inline disclosure that links to `/affiliate-disclosure` is inserted immediately before the first of those links in the body — not at the top of the post. There is exactly one disclosure per post. Authors should not add that paragraph by hand.
 
 Ordinary Markdown links (`[text](https://example.com)`) are unchanged.
 

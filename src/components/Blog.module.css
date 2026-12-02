@@ -89,6 +89,14 @@
   white-space: nowrap;
 }
 
+.disclosure {
+  display: block;
+  color: var(--muted);
+  font-size: 13px;
+  line-height: 1.6;
+  margin: 0 0 8px;
+}
+
 .related {
   margin-top: 48px;
   padding-top: 36px;

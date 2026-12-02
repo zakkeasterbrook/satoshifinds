@@ -124,12 +124,6 @@ export default async function BlogPostPage({ params }: { params: Promise<{ slug:
             />
           )}
         </header>
-        {post.hasAffiliates && (
-          <p className="affiliate-note">
-            This post contains affiliate links. Satoshi Finds may earn a commission when you buy through them, at no extra cost to you.{" "}
-            <Link href="/affiliate-disclosure">Affiliate disclosure</Link>.
-          </p>
-        )}
         <BlogMarkdown content={post.content} affiliateUrls={post.affiliateUrls} />
         <footer className="article-end">
           <p>Have a source, a correction, or another piece of the story?</p>
