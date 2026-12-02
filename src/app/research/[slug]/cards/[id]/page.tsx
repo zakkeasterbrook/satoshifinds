@@ -8,6 +8,7 @@ import EbayLink from "../../../../../components/EbayLink";
 import ProjectSources from "../../../../../components/ProjectSources";
 import RelatedCards from "../../../../../components/RelatedCards";
 import JsonLd from "../../../../../components/JsonLd";
+import { pageMetadata } from "../../../../../lib/page-metadata";
 import { productJsonLd } from "../../../../../lib/structured-data";
 
 export function generateStaticParams() {
@@ -18,11 +19,13 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
   const { slug, id } = await params;
   const project = getProject(slug);
   const card = project?.cards.find((item) => item.id === id);
-  return {
-    title: card && project ? `${card.title} · ${project.title}` : "Object not found",
-    description: card?.note,
-    alternates: { canonical: `/research/${slug}/cards/${id}` },
-  };
+  if (!project || !card) return pageMetadata({ title: "Object not found" });
+  return pageMetadata({
+    title: `${card.title} · ${project.title}`,
+    description: card.note || project.excerpt,
+    path: `/research/${slug}/cards/${id}`,
+    image: "route",
+  });
 }
 
 export default async function ObjectPage({ params }: { params: Promise<{ slug: string; id: string }> }) {
