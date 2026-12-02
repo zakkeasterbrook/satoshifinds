@@ -14,6 +14,7 @@ import { parseContentDate, sourceLastModified } from "../lib/source-dates";
 import imageRights from "../../data/image-rights.json";
 import videoLedger from "../../data/videos.json";
 import { findEmbeds } from "../lib/blog-embeds.mjs";
+import { liveTopics } from "../lib/blog-topics.mjs";
 import carddass from "../data/carddass/catalog.json";
 import specials from "../data/carddass/specials.json";
 
@@ -166,6 +167,10 @@ export default function sitemap(): MetadataRoute.Sitemap {
   // Single-post tag pages duplicate their one post, so they are noindex and stay out of the sitemap.
   for (const tag of getVisibleTags().filter((item) => isIndexableTag(item.count))) {
     entries.push(entry(origin, `/blog/tag/${encodeURIComponent(tag.slug)}`, latestPostDate(posts.filter((post) => post.tags.some((name) => name === tag.tag)))));
+  }
+
+  for (const topic of liveTopics(posts)) {
+    entries.push(entry(origin, `/blog/tag/${topic.slug}`, latestPostDate(topic.posts)));
   }
 
   return Array.from(new Map(entries.map((item) => [item.url, item])).values());
