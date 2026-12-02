@@ -203,7 +203,7 @@ export default function CollectionHub({
           </div>
           {remainingCards > 0 && category === "pokemon" && (
             <p className={styles.more}>
-              See the rest in the <Link href="/pikachu">Pikachu archive</Link>, the <Link href="/carddass">Carddass catalog</Link>, or the <Link href="/kfc">1998 KFC set</Link>.
+              See the rest in the <Link href="/pikachu">Pikachu archive</Link>, the <Link href="/carddass">Carddass catalog</Link>, or the <Link href="/research/1998-kfc-pokemon">1998 KFC set</Link>.
             </p>
           )}
         </section>

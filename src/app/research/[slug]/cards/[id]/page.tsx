@@ -9,6 +9,7 @@ import ProjectSources from "../../../../../components/ProjectSources";
 import RelatedCards from "../../../../../components/RelatedCards";
 import JsonLd from "../../../../../components/JsonLd";
 import { pageMetadata } from "../../../../../lib/page-metadata";
+import { researchCardDescription, researchCardHeading } from "../../../../../lib/record-seo.mjs";
 import { productJsonLd } from "../../../../../lib/structured-data";
 
 export function generateStaticParams() {
@@ -20,11 +21,13 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
   const project = getProject(slug);
   const card = project?.cards.find((item) => item.id === id);
   if (!project || !card) return pageMetadata({ title: "Object not found" });
+  const heading = researchCardHeading(card, project);
   return pageMetadata({
-    title: `${card.title} · ${project.title}`,
-    description: card.note || project.excerpt,
+    title: heading,
+    description: researchCardDescription(card, project),
     path: `/research/${slug}/cards/${id}`,
     image: "route",
+    maxDocumentTitle: 60,
   });
 }
 
@@ -49,8 +52,8 @@ export default async function ObjectPage({ params }: { params: Promise<{ slug: s
     <main id="content" className="wrap object-page">
       <JsonLd
         data={productJsonLd({
-          name: `${card.title} · ${project.title}`,
-          description: card.note || undefined,
+          name: researchCardHeading(card, project),
+          description: researchCardDescription(card, project),
           image: images,
           url: `/research/${slug}/cards/${id}`,
           category: project.category,

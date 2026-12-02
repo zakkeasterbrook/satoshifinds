@@ -12,6 +12,7 @@ import {
   groupPostsByGiftBand,
 } from "../../lib/gifts.mjs";
 import { pageMetadata } from "../../lib/page-metadata";
+import { isIndexableCount } from "../../lib/record-seo.mjs";
 import { displayDate } from "../../lib/reports";
 import { collectionPageJsonLd } from "../../lib/structured-data";
 
@@ -19,13 +20,17 @@ export const revalidate = 3600;
 
 const title = "Pokémon gift guides for parents";
 const description =
-  "Pokémon gift ideas for parents, organized by age and budget. Guides appear here as they are published — we don't list products or prices until a guide is ready.";
+  "Pokémon gift ideas for parents, organized by age and budget. Guides appear as they are published; products and prices are listed only when a guide is ready.";
 
-export const metadata: Metadata = pageMetadata({
-  title,
-  description,
-  path: "/gifts",
-});
+export function generateMetadata(): Metadata {
+  const guides = getGiftGuidePosts(getVisibleBlogPosts());
+  return pageMetadata({
+    title,
+    description,
+    path: "/gifts",
+    robots: isIndexableCount(guides.length) ? undefined : { index: false, follow: true },
+  });
+}
 
 function GuideCard({ post }: { post: BlogPost }) {
   return (

@@ -3,18 +3,22 @@ import Link from "next/link";
 import { Arrow } from "../../components/Icons";
 import styles from "../../components/Blog.module.css";
 import { getVisibleBlogPosts, getVisibleTags, tagSlug } from "../../lib/blog";
+import { pageMetadata } from "../../lib/page-metadata";
+import { isIndexableCount } from "../../lib/record-seo.mjs";
 import { displayDate } from "../../lib/reports";
 
 export const revalidate = 3600;
 
-export const metadata: Metadata = {
-  title: "Blog",
-  description: "Guides, price notes, and collecting advice from Satoshi Finds.",
-  alternates: {
-    canonical: "/blog",
-    types: { "application/rss+xml": "/blog/rss.xml" },
-  },
-};
+export function generateMetadata(): Metadata {
+  const posts = getVisibleBlogPosts();
+  return pageMetadata({
+    title: "Blog",
+    description: "Guides, price notes, and collecting advice from Satoshi Finds. New posts are published as they are ready.",
+    path: "/blog",
+    robots: isIndexableCount(posts.length) ? undefined : { index: false, follow: true },
+    alternates: { types: { "application/rss+xml": "/blog/rss.xml" } },
+  });
+}
 
 export default function BlogIndexPage() {
   const posts = getVisibleBlogPosts();

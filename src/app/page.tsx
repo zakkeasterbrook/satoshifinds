@@ -21,7 +21,7 @@ export const revalidate = 3600;
 export const metadata: Metadata = pageMetadata({
   title: defaultTitle,
   description:
-    "Follow the curiosity with Satoshi Finds. Independent research into trading cards, games, toys, rare collectibles, and the history behind them. Explore illustrated archives, original sources, and detailed reports.",
+    "Independent research into trading cards, games, toys, and rare collectibles. Illustrated archives, original sources, and detailed reports from Satoshi Finds.",
   path: "/",
 });
 
@@ -305,7 +305,7 @@ export default function Home() {
 
         <ProjectCards limit={6} />
 
-        <Link className="home-kfc-link" href="/kfc">
+        <Link className="home-kfc-link" href="/research/1998-kfc-pokemon">
           <div>
             <span className="kicker">FROM THE ARCHIVE / 1998 KFC</span>
             <h3>A different kind of Pokémon meal.</h3>

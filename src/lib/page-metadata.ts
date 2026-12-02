@@ -1,14 +1,15 @@
 import type { Metadata } from "next";
 
+import { alreadyHasTitleSuffix, fitSiteTitle, TITLE_SUFFIX } from "./record-seo.mjs";
 import { site } from "./site";
 
 export const defaultTitle = "Satoshi Finds | Rare Finds. Real History.";
-const titleSuffix = " | Satoshi Finds";
+const titleSuffix = TITLE_SUFFIX;
 
 /** Document titles include the site name once. The root layout no longer uses a "%s | Satoshi Finds" template, which doubled the suffix on titles that already had it. */
 export function siteTitle(title: string): string {
   const trimmed = title.trim();
-  if (!trimmed || trimmed === site.name || trimmed === defaultTitle || trimmed.endsWith(titleSuffix)) {
+  if (!trimmed || trimmed === site.name || trimmed === defaultTitle || alreadyHasTitleSuffix(trimmed)) {
     return trimmed || defaultTitle;
   }
   return `${trimmed}${titleSuffix}`;
@@ -31,6 +32,14 @@ type PageMetadataInput = {
   robots?: Metadata["robots"];
   /** Use "route" on detail pages so social previews use /path/opengraph-image (rewritten to /share-image). */
   image?: "default" | "route";
+  /**
+   * When set, the document <title> is shortened to this many characters
+   * (including the site suffix). Open Graph and Twitter titles keep the
+   * unsuffixed page title.
+   */
+  maxDocumentTitle?: number;
+  /** Merged into alternates; `path` still sets the canonical unless one is provided here. */
+  alternates?: Metadata["alternates"];
 };
 
 export function pageMetadata({
@@ -42,19 +51,30 @@ export function pageMetadata({
   modifiedTime,
   robots,
   image = "default",
+  maxDocumentTitle,
+  alternates,
 }: PageMetadataInput): Metadata {
-  const documentTitle = siteTitle(title);
+  const documentTitle =
+    maxDocumentTitle != null ? fitSiteTitle(title, maxDocumentTitle) : siteTitle(title);
   const socialImage =
     image === "route" && path
       ? { url: `${path}/opengraph-image`, width: 1200, height: 630, alt: title }
       : image === "default"
         ? fallbackImage
         : undefined;
+  const canonical = alternates && "canonical" in alternates && alternates.canonical != null
+    ? alternates.canonical
+    : path;
   return {
     title: { absolute: documentTitle },
     description,
     robots,
-    alternates: path ? { canonical: path } : undefined,
+    alternates: path || alternates
+      ? {
+          ...(canonical ? { canonical } : {}),
+          ...alternates,
+        }
+      : undefined,
     openGraph: {
       type,
       siteName: site.name,
@@ -72,7 +92,7 @@ export function pageMetadata({
       site: "@satoshifinds",
       title,
       description,
-      ...(socialImage ? { images: [socialImage.url] } : {}),
+      ...(socialImage ? { images: [{ url: socialImage.url, alt: socialImage.alt }] } : {}),
     },
   };
 }

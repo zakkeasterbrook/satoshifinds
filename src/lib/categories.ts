@@ -6,6 +6,7 @@ import { blogBelongsToHub, labelsBelongToHub } from "./categories-core.mjs";
 import { getVisibleBlogPosts, type BlogPost } from "./blog";
 import { getProjects, projectAssetUrl, type ResearchProject } from "./projects";
 import { pageMetadata } from "./page-metadata";
+import { isIndexableCount } from "./record-seo.mjs";
 import { cards as pikachuCards, marketing } from "./pikachu";
 import { getReports, reportMetas, type Report, type ReportMeta } from "./reports";
 
@@ -102,7 +103,7 @@ export const EXISTING_ARCHIVES = [
   { href: "/pokemon", title: "Pokémon research" },
   { href: "/pikachu", title: "The Pikachu archive" },
   { href: "/carddass", title: "1996 Carddass & Before the Booster" },
-  { href: "/kfc", title: "The 1998 KFC promotion" },
+  { href: "/research/1998-kfc-pokemon", title: "The 1998 KFC promotion" },
   { href: "/stories", title: "Stories & reports" },
   { href: "/blog", title: "The blog" },
   { href: "/collections", title: "All research collections" },
@@ -231,10 +232,17 @@ export function hubHasPublishedContent(
   return hubItemCount(getHubContent(category, options)) > 0;
 }
 
-/** Hub paths that should appear in the sitemap (hubs with at least one published item). */
+export function hubIsIndexable(
+  category: CollectionCategory,
+  options?: { now?: Date; env?: Record<string, string | undefined> },
+): boolean {
+  return isIndexableCount(hubItemCount(getHubContent(category, options)));
+}
+
+/** Hub paths that should appear in the sitemap (hubs with at least INDEXABLE_ITEM_MINIMUM published items). */
 export function indexableHubPaths(options?: { now?: Date; env?: Record<string, string | undefined> }): string[] {
   return Object.values(HUBS)
-    .filter((hub) => hubHasPublishedContent(hub.id, options))
+    .filter((hub) => hubIsIndexable(hub.id, options))
     .map((hub) => hub.path);
 }
 
@@ -250,11 +258,11 @@ export function collectionHubMetadata(
   options?: { now?: Date; env?: Record<string, string | undefined> },
 ): Metadata {
   const hub = HUBS[category];
-  const published = hubHasPublishedContent(category, options);
+  const indexable = hubIsIndexable(category, options);
   return pageMetadata({
     title: hub.metaTitle,
     description: hub.metaDescription,
     path: hub.path,
-    robots: published ? undefined : { index: false, follow: true },
+    robots: indexable ? undefined : { index: false, follow: true },
   });
 }
