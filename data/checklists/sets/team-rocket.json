@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "status": "proposal-pending-web-dev",
+ "status": "final",
  "set": {
   "id": "team-rocket",
   "name": "Team Rocket",
@@ -12,58 +12,64 @@
   "printVariants": [
    {
     "id": "1st-edition",
-    "name": "English 1st Edition",
+    "name": "1st Edition",
     "description": "Edition 1 stamp present; shadowed layout.",
     "sources": [
      "tcgdex",
      "pokesaver"
     ],
-    "confidence": "corroborated"
+    "confidence": "corroborated",
+    "fullName": "English 1st Edition"
    },
    {
     "id": "unlimited",
-    "name": "English Unlimited",
+    "name": "Unlimited",
     "description": "Standard Unlimited print run.",
     "sources": [
      "tcgdex"
     ],
-    "confidence": "corroborated"
+    "confidence": "corroborated",
+    "fullName": "English Unlimited"
    },
    {
     "id": "error-no-holofoil",
-    "name": "1st Edition / Unlimited printed without holofoil (#5 Dark Dragonite, error)",
-    "description": "Dark Dragonite holo printed with no foil.",
+    "name": "No holofoil (error)",
+    "description": "Dark Dragonite holo printed with no foil. Applies to #5 Dark Dragonite, in both 1st Edition and Unlimited prints.",
     "sources": [
      "tcgdex"
     ],
-    "confidence": "single-source (TCGdex); Bulbapedia cross-check agrees"
+    "confidence": "single-source (TCGdex); Bulbapedia cross-check agrees",
+    "fullName": "1st Edition / Unlimited printed without holofoil (#5 Dark Dragonite, error)"
    },
    {
     "id": "pre-release",
-    "name": "Pokémon League pre-release promo (#8 Dark Gyarados)",
-    "description": "Pre-release promo printing.",
+    "name": "Pre-release",
+    "description": "Pre-release promo printing. Applies to #8 Dark Gyarados (Pokémon League pre-release promo).",
     "sources": [
      "tcgdex"
     ],
-    "confidence": "single-source (TCGdex); Bulbapedia cross-check agrees"
+    "confidence": "single-source (TCGdex); Bulbapedia cross-check agrees",
+    "fullName": "Pokémon League pre-release promo (#8 Dark Gyarados)"
    },
    {
     "id": "w-promo",
-    "name": "W promo stamp (#19 Dark Arbok; #32 Dark Charmeleon)",
-    "description": "Printings carrying a W promo stamp (TCGdex variants).",
+    "name": "W promo",
+    "description": "Printings carrying a W promo stamp (TCGdex variants). Applies to #19 Dark Arbok and #32 Dark Charmeleon.",
     "sources": [
      "tcgdex"
     ],
-    "confidence": "single-source (TCGdex); Bulbapedia cross-check agrees"
+    "confidence": "single-source (TCGdex); Bulbapedia cross-check agrees",
+    "fullName": "W promo stamp (#19 Dark Arbok; #32 Dark Charmeleon)"
    },
    {
     "id": "error-ink-dot",
-    "name": "Ink dot error (#50 Charmander)",
-    "description": "TCGdex lists a \"d-ink-dot-error\" variant.",
+    "name": "Ink dot error",
+    "description": "TCGdex lists a \"d-ink-dot-error\" variant. Applies to #50 Charmander.",
     "sources": [
      "tcgdex"
     ],
-    "confidence": "single-source (TCGdex); not in Bulbapedia"
+    "confidence": "single-source (TCGdex); not in Bulbapedia",
+    "fullName": "Ink dot error (#50 Charmander)"
    }
   ],
   "notes": "English Team Rocket, 1st Edition and Unlimited runs. 82 numbered cards plus secret #83 Dark Raichu (83 listed). Japanese Rocket Gang, other languages and promos out of scope."
@@ -2079,7 +2085,7 @@
   {
    "id": "team-rocket-083",
    "number": "83",
-   "printedNumber": "83 (secret card; printed total is 82)",
+   "printedNumber": "83/82",
    "name": "Dark Raichu",
    "rarity": "Rare Holo",
    "type": "Lightning",

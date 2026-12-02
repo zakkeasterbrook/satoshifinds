@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "status": "proposal-pending-web-dev",
+ "status": "final",
  "set": {
   "id": "fossil",
   "name": "Fossil",
@@ -12,67 +12,74 @@
   "printVariants": [
    {
     "id": "1st-edition",
-    "name": "English 1st Edition",
+    "name": "1st Edition",
     "description": "Edition 1 stamp present; shadowed layout.",
     "sources": [
      "tcgdex",
      "pokesaver"
     ],
-    "confidence": "corroborated"
+    "confidence": "corroborated",
+    "fullName": "English 1st Edition"
    },
    {
     "id": "unlimited",
-    "name": "English Unlimited",
+    "name": "Unlimited",
     "description": "Standard Unlimited print run.",
     "sources": [
      "tcgdex"
     ],
-    "confidence": "corroborated"
+    "confidence": "corroborated",
+    "fullName": "English Unlimited"
    },
    {
     "id": "unlimited-1999-2000",
-    "name": "Unlimited, 1999-2000 copyright",
+    "name": "Unlimited ©1999-2000",
     "description": "Non-holo Unlimited printing with a 1999-2000 copyright line; TCGdex lists it for all non-holo cards (#16-62). Bulbapedia (cross-check) ties it to Australian red-logo products.",
     "sources": [
      "tcgdex"
     ],
-    "confidence": "single-source (TCGdex); Bulbapedia cross-check agrees"
+    "confidence": "single-source (TCGdex); Bulbapedia cross-check agrees",
+    "fullName": "Unlimited, 1999-2000 copyright"
    },
    {
     "id": "pre-release",
-    "name": "Pokémon League pre-release promo (#1 Aerodactyl)",
-    "description": "TCGdex lists pre-release printings for #1.",
+    "name": "Pre-release",
+    "description": "TCGdex lists pre-release printings for #1. Applies to #1 Aerodactyl (Pokémon League pre-release promo).",
     "sources": [
      "tcgdex"
     ],
-    "confidence": "single-source (TCGdex); Bulbapedia cross-check agrees (gold and brown versions)"
+    "confidence": "single-source (TCGdex); Bulbapedia cross-check agrees (gold and brown versions)",
+    "fullName": "Pokémon League pre-release promo (#1 Aerodactyl)"
    },
    {
     "id": "evolution-box-error",
-    "name": "Evolution box cut out of the holofoil (#15 Zapdos, error)",
-    "description": "Zapdos holo with the Evolution box missing from the foil.",
+    "name": "Evolution box error",
+    "description": "Zapdos holo with the Evolution box missing from the foil. Applies to #15 Zapdos: Evolution box cut out of the holofoil.",
     "sources": [
      "tcgdex"
     ],
-    "confidence": "single-source (TCGdex); Bulbapedia cross-check agrees"
+    "confidence": "single-source (TCGdex); Bulbapedia cross-check agrees",
+    "fullName": "Evolution box cut out of the holofoil (#15 Zapdos, error)"
    },
    {
     "id": "copyright-1999-2000-holo",
-    "name": "Zapdos holo with 1999-2000 copyright (#15)",
-    "description": "TCGdex lists a 1999-2000-copyright holo for #15 alongside the 1999 version.",
+    "name": "Holo ©1999-2000",
+    "description": "TCGdex lists a 1999-2000-copyright holo for #15 alongside the 1999 version. Applies to #15 Zapdos.",
     "sources": [
      "tcgdex"
     ],
-    "confidence": "single-source (TCGdex); Bulbapedia ties it to a gift box"
+    "confidence": "single-source (TCGdex); Bulbapedia ties it to a gift box",
+    "fullName": "Zapdos holo with 1999-2000 copyright (#15)"
    },
    {
     "id": "w-promo",
-    "name": "W promo stamp (#50 Kabuto)",
-    "description": "Kabuto printing carrying a W promo stamp (TCGdex variant).",
+    "name": "W promo",
+    "description": "Kabuto printing carrying a W promo stamp (TCGdex variant). Applies to #50 Kabuto.",
     "sources": [
      "tcgdex"
     ],
-    "confidence": "single-source (TCGdex); Bulbapedia cross-check agrees"
+    "confidence": "single-source (TCGdex); Bulbapedia cross-check agrees",
+    "fullName": "W promo stamp (#50 Kabuto)"
    }
   ],
   "notes": "English Fossil, 1st Edition and Unlimited runs. Rare slots appear as a holo (#1-15) and a non-holo (#16-30) version. Japanese Mystery of the Fossils, other languages and promos out of scope."

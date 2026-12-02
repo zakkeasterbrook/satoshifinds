@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "status": "proposal-pending-web-dev",
+ "status": "final",
  "set": {
   "id": "topps-tv-series-3",
   "name": "Pokémon TV Animation Edition Series 3",
@@ -12,63 +12,69 @@
   "printVariants": [
    {
     "id": "non-foil",
-    "name": "Non-foil base card",
+    "name": "Non-foil",
     "description": "Regular printing.",
     "sources": [
      "nslists",
      "bulbapedia-xcheck"
     ],
-    "confidence": "corroborated"
+    "confidence": "corroborated",
+    "fullName": "Non-foil base card"
    },
    {
     "id": "silver-foil",
-    "name": "Silver foil parallel",
+    "name": "Silver foil",
     "description": "One parallel foil per pack in US packs.",
     "sources": [
      "nslists",
      "bulbapedia-xcheck"
     ],
-    "confidence": "corroborated"
+    "confidence": "corroborated",
+    "fullName": "Silver foil parallel"
    },
    {
     "id": "rainbow-foil",
-    "name": "Rainbow foil parallel",
+    "name": "Rainbow foil",
     "description": "Rainbow holofoil parallel in \"Special Collector's Edition\" packs (US).",
     "sources": [
      "nslists",
      "bulbapedia-xcheck"
     ],
-    "confidence": "corroborated"
+    "confidence": "corroborated",
+    "fullName": "Rainbow foil parallel"
    },
    {
     "id": "pop-up",
-    "name": "Pop-up chase insert",
+    "name": "Pop-up insert",
     "description": "1 in 6 packs (nslists).",
     "sources": [
      "nslists",
      "bulbapedia-xcheck"
     ],
-    "confidence": "corroborated"
+    "confidence": "corroborated",
+    "fullName": "Pop-up chase insert"
    },
    {
     "id": "clear",
-    "name": "Clear chase insert",
+    "name": "Clear insert",
     "description": "1 in 9 packs (nslists).",
     "sources": [
      "nslists",
      "bulbapedia-xcheck"
     ],
-    "confidence": "corroborated"
+    "confidence": "corroborated",
+    "fullName": "Clear chase insert"
    },
    {
     "id": "die-cut",
-    "name": "Die-cut chase insert",
+    "name": "Die-cut insert",
     "description": "1 in 12 packs (nslists).",
     "sources": [
      "nslists",
      "bulbapedia-xcheck"
     ],
-    "confidence": "corroborated"
+    "confidence": "corroborated",
+    "fullName": "Die-cut chase insert"
    }
   ],
   "notes": "Topps non-sport animation set. Main roster = numbered, TV/HV/EP/OR/puzzle and checklist cards counted in the set total; chase inserts (section \"insert\") are not part of the total."

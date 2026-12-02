@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "status": "proposal-pending-web-dev",
+ "status": "final",
  "set": {
   "id": "base-set",
   "name": "Base Set",
@@ -12,7 +12,7 @@
   "printVariants": [
    {
     "id": "1st-edition",
-    "name": "English 1st Edition",
+    "name": "1st Edition",
     "description": "Edition 1 stamp present; Shadowless layout (no drop shadow on the art frame, thinner HP/attack text). Every English Base Set card except Machamp (#8) that carries the stamp is Shadowless.",
     "sources": [
      "tcgdex",
@@ -21,11 +21,12 @@
      "eacollectibles",
      "tradematches"
     ],
-    "confidence": "corroborated"
+    "confidence": "corroborated",
+    "fullName": "English 1st Edition"
    },
    {
     "id": "shadowless",
-    "name": "English Shadowless (unstamped)",
+    "name": "Shadowless",
     "description": "Second English print run: same layout as 1st Edition but without the Edition 1 stamp.",
     "sources": [
      "tcgdex",
@@ -33,11 +34,12 @@
      "rorzcards",
      "eacollectibles"
     ],
-    "confidence": "corroborated"
+    "confidence": "corroborated",
+    "fullName": "English Shadowless (unstamped)"
    },
    {
     "id": "unlimited",
-    "name": "English Unlimited",
+    "name": "Unlimited",
     "description": "Third English print run: drop shadow on the art frame, bolder text.",
     "sources": [
      "tcgdex",
@@ -45,49 +47,54 @@
      "rorzcards",
      "eacollectibles"
     ],
-    "confidence": "corroborated"
+    "confidence": "corroborated",
+    "fullName": "English Unlimited"
    },
    {
     "id": "unlimited-1999-2000",
-    "name": "English Unlimited, 1999-2000 copyright (\"4th print\")",
-    "description": "Last English print run: Unlimited layout with a 1999-2000 Wizards copyright line. Collectors call it the \"4th print\"; PokéSaver ties it to a later British print, but no source reviewed gives a print location with certainty.",
+    "name": "4th print (1999-2000)",
+    "description": "Last English print run: Unlimited layout with a 1999-2000 Wizards copyright line. Collectors call it the \"4th print\"; PokéSaver ties it to a later British print, but no source reviewed gives a print location with certainty. Name shortened for checkboxes. Full label: English Unlimited with a ©1999-2000 line (\"4th print\").",
     "sources": [
      "tcgdex",
      "pokesaver",
      "rorzcards",
      "eacollectibles"
     ],
-    "confidence": "corroborated (run exists); UK link is single-source"
+    "confidence": "corroborated (run exists); UK link is single-source",
+    "fullName": "English Unlimited, 1999-2000 copyright (\"4th print\")"
    },
    {
     "id": "red-cheeks",
-    "name": "Red-cheeks Pikachu (#58 only)",
-    "description": "Pikachu #58 with red cheeks appears in the 1st Edition and Shadowless runs (a share of copies); Unlimited copies have yellow cheeks.",
+    "name": "Red cheeks",
+    "description": "Pikachu #58 with red cheeks appears in the 1st Edition and Shadowless runs (a share of copies); Unlimited copies have yellow cheeks. Applies to #58 Pikachu only.",
     "sources": [
      "tcgdex",
      "commontograil"
     ],
-    "confidence": "corroborated"
+    "confidence": "corroborated",
+    "fullName": "Red-cheeks Pikachu (#58 only)"
    },
    {
     "id": "1st-edition-with-shadow",
-    "name": "1st Edition with drop shadow (Machamp #8 only)",
-    "description": "Machamp carries the Edition 1 stamp but, unlike every other 1st Edition card, can show the Unlimited-style shadowed layout.",
+    "name": "1st Ed. with shadow",
+    "description": "Machamp carries the Edition 1 stamp but, unlike every other 1st Edition card, can show the Unlimited-style shadowed layout. Applies to #8 Machamp only.",
     "sources": [
      "rorzcards",
      "tradematches",
      "pokesaver"
     ],
-    "confidence": "corroborated"
+    "confidence": "corroborated",
+    "fullName": "1st Edition with drop shadow (Machamp #8 only)"
    },
    {
     "id": "trainer-deck-a",
-    "name": "Trainer Deck A Machamp, no stamp (Machamp #8 only)",
-    "description": "Unstamped Machamp from the Trainer Deck A prototype League decks.",
+    "name": "Trainer Deck A",
+    "description": "Unstamped Machamp from the Trainer Deck A prototype League decks. Applies to #8 Machamp only: unstamped, from the Trainer Deck A prototype League decks.",
     "sources": [
      "tradematches"
     ],
-    "confidence": "single-source (CGC note via TradeMatches); Bulbapedia cross-check agrees"
+    "confidence": "single-source (CGC note via TradeMatches); Bulbapedia cross-check agrees",
+    "fullName": "Trainer Deck A Machamp, no stamp (Machamp #8 only)"
    }
   ],
   "notes": "English Base Set, four documented print runs (1st Edition, Shadowless, Unlimited, Unlimited 1999-2000). Japanese Expansion Pack (\"No Rarity\" and later prints), other languages, promos, stamped promo Pikachus and 2020s reprints are out of scope. Shadowless exists only for English; other-language 1st Editions use the shadowed layout (Bulbapedia, cross-check; RORZ Cards repeats it). Variant coverage for basic Energy (#97-102) rests on TCGdex and a RORZ Cards remark that Energy cards carry the stamp; PSA-graded 1st Edition Energy sales are listed on Scrydex, but we did not otherwise verify print runs for Energy."

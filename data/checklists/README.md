@@ -2,10 +2,10 @@
 
 Sourced full-set rosters for vintage sets, meant to feed the printable `/checklists` pages.
 
-**Status: schema is a PROPOSAL pending Web Dev.** The checklist PR (#6) builds pages from
-`content/projects/<slug>/cards.json`. That format requires a front image per card and has no
-rarity, type or variant fields, so it cannot hold an imageless full-set roster. These files use
-a separate schema. A small adapter (see "Mapping") can bridge the two once Web Dev decides.
+**Status: final (`"status": "final"` in every file).** The checklist PR (#6) reads these files directly from
+`data/checklists/sets/` (`src/lib/checklists.ts`). Its loader only requires `schemaVersion: 1`, `set.id`, `set.name`
+and a non-empty `cards` array; it ignores `status`. **PR #6 must merge before or together with this data PR.**
+The older project `cards.json` format (front image required, no rarity/type/variants) is not used for these rosters.
 
 ## Files
 
@@ -30,18 +30,18 @@ unknown source/variant ids, images must be null).
 ```jsonc
 {
   "schemaVersion": 1,
-  "status": "proposal-pending-web-dev",
+  "status": "final",
   "set": {
     "id": "base-set", "name": "Base Set", "language": "en", "publisher": "Wizards of the Coast",
     "releaseDate": "1999-01-09",
     "totalCards": 102,          // official printed total; null when the set has none
     "secretCards": 0,           // cards numbered above the printed total
-    "printVariants": [{ "id": "1st-edition", "name": "...", "description": "...", "sources": ["tcgdex"], "confidence": "corroborated" }],
+    "printVariants": [{ "id": "1st-edition", "name": "1st Edition", "fullName": "English 1st Edition", "description": "...", "sources": ["tcgdex"], "confidence": "corroborated" }],  // name = short checkbox label (24 chars max)
     "notes": "scope and assumptions"
   },
   "sources": [{ "id": "wotc-archive", "title": "...", "url": "https://...", "kind": "official-archive", "accessed": "2026-12-02" }],
   "cards": [{
-    "id": "base-set-004", "number": "4", "printedNumber": "4/102",
+    "id": "base-set-004", "number": "4", "printedNumber": "4/102",   // compact, 16 chars max (the loader falls back to "number" when longer); Team Rocket secret #83 is "83/82"
     "name": "Charizard", "rarity": "Rare Holo", "type": "Fire",
     "category": "pokemon",       // pokemon | trainer | energy (WotC sets); see Topps categories below
     "energyType": null,          // basic type or "Special" for Energy cards
@@ -61,11 +61,11 @@ Topps `category` values: `pokemon`, `tv-character`, `heroes-and-villains`, `epis
 `puzzle`, `checklist`, and `insert-*` for chase cards. Topps cards have no rarity (`null`); foil
 parallels are variants (`non-foil`, `silver-foil`, `rainbow-foil`).
 
-### Mapping to the existing project `cards.json`
+### How PR #6 uses the fields
 
-`id`→`id` (already slug-safe), `name`→`title`, `number`→`number`, `variants`→`tags`, `notes`→`note`,
-`sources`→`sources[]`. The project loader currently *requires* `front`, so imageless rosters need either
-a loader change (optional `front`) or a separate roster loader.
+`printedNumber` (else `number`) is the number column; `name`, `rarity`, `type` fill their columns; each id in `variants`
+becomes a checkbox labelled with the variant's `name`; `section` groups rows; `secret` flags the secret card; `image` is
+used only when set (all null today). `set.notes` is shown as the set note. Explanations for secret cards stay in each card's `notes`.
 
 ## Source policy
 
@@ -92,4 +92,4 @@ a loader change (optional `front`) or a separate roster loader.
 
 ## Dependency
 
-Depends on the set-checklists PR (#6) or a Web Dev decision on a roster loader. This data PR changes no site code.
+PR #6 (set checklists, which contains the roster loader) merges before or together with this PR. This data PR changes no site code.

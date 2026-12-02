@@ -28,6 +28,7 @@ for (const file of files) {
   let d;
   try { d = JSON.parse(fs.readFileSync(path.join(dir, file), 'utf8')); } catch (e) { fail(id, `invalid JSON (${e.message})`); continue; }
   if (d.schemaVersion !== 1) fail(id, 'schemaVersion must be 1');
+  if (d.status !== 'final') fail(id, `status must be "final", got ${d.status}`);
   const s = d.set || {};
   if (s.id !== id) fail(id, `set.id "${s.id}" must match file name`);
   for (const k of ['name', 'language', 'publisher', 'releaseDate']) if (!s[k]) fail(id, `set.${k} missing`);
@@ -40,6 +41,12 @@ for (const file of files) {
     if (!src.accessed) fail(id, `source ${src.id} needs an accessed date`);
   }
   const varIds = new Set((s.printVariants || []).map((v) => v.id));
+  const varNames = new Set();
+  for (const v of s.printVariants || []) {
+    if (!v.name || v.name.length > 24) fail(id, `variant ${v.id} name must be 1-24 chars (checkbox label)`);
+    if (varNames.has(v.name)) fail(id, `duplicate variant name ${v.name}`);
+    varNames.add(v.name);
+  }
   for (const v of s.printVariants || []) for (const sx of v.sources || []) if (!srcIds.has(sx)) fail(id, `variant ${v.id} cites unknown source ${sx}`);
   const ids = new Set();
   const mainNums = new Set();
@@ -49,6 +56,7 @@ for (const file of files) {
     ids.add(c.id);
     if (!/^[a-z0-9]+(?:-[a-z0-9]+)*$/.test(c.id)) fail(id, `card id not slug-safe: ${c.id}`);
     for (const k of ['number', 'name', 'section']) if (!c[k]) fail(id, `card ${c.id} missing ${k}`);
+    if (c.printedNumber && c.printedNumber.length > 16) fail(id, `card ${c.id}: printedNumber longer than 16 chars`);
     if (c.image !== null) fail(id, `card ${c.id}: image must be null (media-rights policy)`);
     if (!Array.isArray(c.sources) || c.sources.length < 2) fail(id, `card ${c.id} needs at least two sources`);
     for (const sx of c.sources || []) if (!srcIds.has(sx)) fail(id, `card ${c.id} cites unknown source ${sx}`);

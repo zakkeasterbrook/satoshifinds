@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "status": "proposal-pending-web-dev",
+ "status": "final",
  "set": {
   "id": "world-challenge-summer-2000",
   "name": "Pokémon Card Game World Challenge Summer 2000 (Japan) promo cards",
@@ -13,49 +13,54 @@
   "printVariants": [
    {
     "id": "regional-print",
-    "name": "Region-specific Lucky Stadium print",
+    "name": "Regional print",
     "description": "Each of eight Japanese regionals handed out its own art.",
     "sources": [
      "pokumon-wc",
      "pokeboon-wc"
     ],
-    "confidence": "corroborated"
+    "confidence": "corroborated",
+    "fullName": "Region-specific Lucky Stadium print"
    },
    {
     "id": "bilingual",
-    "name": "Bilingual Tropical Mega Battle print",
+    "name": "Bilingual print",
     "description": "Hawaii event print.",
     "sources": [
      "pokumon-tmb"
     ],
-    "confidence": "corroborated"
+    "confidence": "corroborated",
+    "fullName": "Bilingual Tropical Mega Battle print"
    },
    {
     "id": "boy-template",
-    "name": "Boy trainer template",
+    "name": "Boy template",
     "description": "Trophy art for boy winners.",
     "sources": [
      "pokumon-wc"
     ],
-    "confidence": "corroborated"
+    "confidence": "corroborated",
+    "fullName": "Boy trainer template"
    },
    {
     "id": "girl-template",
-    "name": "Girl trainer template",
+    "name": "Girl template",
     "description": "Trophy art for girl winners; scarcer because fewer girls won.",
     "sources": [
      "pokumon-wc"
     ],
-    "confidence": "corroborated"
+    "confidence": "corroborated",
+    "fullName": "Girl trainer template"
    },
    {
     "id": "personalized-regional-text",
-    "name": "Winner name and region printed",
+    "name": "Name and region",
     "description": "Intended to be stamped with name and region; blank copies are also reported.",
     "sources": [
      "pokumon-wc"
     ],
-    "confidence": "single-source"
+    "confidence": "single-source",
+    "fullName": "Winner name and region printed"
    }
   ],
   "notes": "IDENTITY OF \"WORLD CHALLENGE\": the site's Pikachu archive uses \"World Challenge\" for the Japanese Pokémon Card Game tournament series of 2000 (World Challenge Spring, then Summer, July-August 2000). It is NOT a 1999-2000 \"World Championship decks\" product; no source reviewed documents such a product. This roster covers Summer 2000 participation and trophy cards only. Spring 2000 prizes and the personalized Best-in-Japan finals trophies (photo/name awards) are not enumerated."

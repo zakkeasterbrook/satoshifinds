@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "status": "proposal-pending-web-dev",
+ "status": "final",
  "set": {
   "id": "topps-tv-series-1",
   "name": "Pokémon TV Animation Edition Series 1",
@@ -12,83 +12,91 @@
   "printVariants": [
    {
     "id": "non-foil",
-    "name": "Non-foil base card",
+    "name": "Non-foil",
     "description": "Regular printing.",
     "sources": [
      "nslists",
      "bulbapedia-xcheck"
     ],
-    "confidence": "corroborated"
+    "confidence": "corroborated",
+    "fullName": "Non-foil base card"
    },
    {
     "id": "silver-foil",
-    "name": "Silver foil parallel",
+    "name": "Silver foil",
     "description": "One parallel foil per pack in US packs.",
     "sources": [
      "nslists",
      "bulbapedia-xcheck"
     ],
-    "confidence": "corroborated"
+    "confidence": "corroborated",
+    "fullName": "Silver foil parallel"
    },
    {
     "id": "rainbow-foil",
-    "name": "Rainbow foil parallel",
+    "name": "Rainbow foil",
     "description": "Rainbow holofoil parallel in \"Special Collector's Edition\" packs (US).",
     "sources": [
      "nslists",
      "bulbapedia-xcheck"
     ],
-    "confidence": "corroborated"
+    "confidence": "corroborated",
+    "fullName": "Rainbow foil parallel"
    },
    {
     "id": "print-1-blue-logo",
-    "name": "US 1st printing (blue Topps logo)",
+    "name": "US 1st (blue logo)",
     "description": "Smooth foil texture; oval Nintendo seal.",
     "sources": [
      "nslists",
      "bulbapedia-xcheck"
     ],
-    "confidence": "corroborated"
+    "confidence": "corroborated",
+    "fullName": "US 1st printing (blue Topps logo)"
    },
    {
     "id": "print-2-black-logo",
-    "name": "US 2nd printing (black Topps logo)",
+    "name": "US 2nd (black logo)",
     "description": "Back text updated from the 1st printing.",
     "sources": [
      "nslists",
      "bulbapedia-xcheck"
     ],
-    "confidence": "corroborated"
+    "confidence": "corroborated",
+    "fullName": "US 2nd printing (black Topps logo)"
    },
    {
     "id": "print-3-green-logo",
-    "name": "US 3rd printing (green Topps logo)",
+    "name": "US 3rd (green logo)",
     "description": "Green logo on non-foil cards.",
     "sources": [
      "nslists",
      "bulbapedia-xcheck"
     ],
-    "confidence": "corroborated"
+    "confidence": "corroborated",
+    "fullName": "US 3rd printing (green Topps logo)"
    },
    {
     "id": "print-4-red-logo",
-    "name": "US 4th printing (red Topps logo)",
+    "name": "US 4th (red logo)",
     "description": "Red logo on non-foil cards.",
     "sources": [
      "nslists",
      "bulbapedia-xcheck"
     ],
-    "confidence": "corroborated"
+    "confidence": "corroborated",
+    "fullName": "US 4th printing (red Topps logo)"
    },
    {
     "id": "uk-print-blue-logo-round-seal",
-    "name": "UK printing (blue logo, round Nintendo seal)",
+    "name": "UK (round seal)",
     "description": "nslists records a first UK printing with a round Nintendo seal.",
     "sources": [
      "nslists",
      "bulbapedia-xcheck"
     ],
-    "confidence": "corroborated"
+    "confidence": "corroborated",
+    "fullName": "UK printing (blue logo, round Nintendo seal)"
    }
   ],
   "notes": "Topps non-sport animation set. Main roster = numbered, TV/HV/EP/OR/puzzle and checklist cards counted in the set total; chase inserts (section \"insert\") are not part of the total."
