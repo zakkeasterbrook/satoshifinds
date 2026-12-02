@@ -73,11 +73,12 @@ export default function sitemap(): MetadataRoute.Sitemap {
     { path: "/checklists", lastModified: sourceLastModified("src/lib/checklists.ts", "data/checklists/sets", ...CARDDASS_SOURCES, ...PROJECT_SOURCES) },
   ];
 
-  // /blog and /gifts are listed only once they have INDEXABLE_ITEM_MINIMUM published items.
+  // /blog uses the default INDEXABLE_ITEM_MINIMUM (3). /gifts is a curated
+  // landing page and becomes indexable at 2 published guides.
   if (isIndexableCount(posts.length)) {
     pages.push({ path: "/blog", lastModified: latestPostDate(posts) });
   }
-  if (isIndexableCount(guides.length)) {
+  if (isIndexableCount(guides.length, "/gifts")) {
     pages.push({ path: "/gifts", lastModified: latestPostDate(guides) });
   }
 

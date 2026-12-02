@@ -9,7 +9,9 @@ import {
   DESCRIPTION_MAX,
   DESCRIPTION_MIN,
   INDEXABLE_ITEM_MINIMUM,
+  INDEXABLE_ITEM_MINIMUM_BY_ROUTE,
   TITLE_MAX,
+  indexableItemMinimum,
   carddassRecordDescription,
   carddassRecordHeading,
   checklistDescription,
@@ -73,6 +75,17 @@ test("INDEXABLE_ITEM_MINIMUM is 3 and lifts at that count", () => {
   assert.equal(isIndexableCount(2), false);
   assert.equal(isIndexableCount(3), true);
   assert.equal(isIndexableCount(12), true);
+});
+
+test("indexable minimum is per-route, with /gifts at 2 and others at 3", () => {
+  assert.equal(INDEXABLE_ITEM_MINIMUM_BY_ROUTE["/gifts"], 2);
+  assert.equal(indexableItemMinimum(), 3);
+  assert.equal(indexableItemMinimum("/blog"), 3);
+  assert.equal(indexableItemMinimum("/gifts"), 2);
+  assert.equal(isIndexableCount(1, "/gifts"), false);
+  assert.equal(isIndexableCount(2, "/gifts"), true);
+  assert.equal(isIndexableCount(2, "/blog"), false);
+  assert.equal(isIndexableCount(3, "/blog"), true);
 });
 
 test("fitSiteTitle keeps the suffix when it fits and shortens the label first", () => {

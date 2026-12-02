@@ -58,7 +58,7 @@ Add records to `src/data/pikachu/cards.json`, using the same fields as an existi
 
 ## Publishing
 
-The blog index, gift guide landing page, and collection hubs (`/one-piece`, `/spongebob`, and the others) stay out of search results and the sitemap until each has three published items. That threshold lives in `src/lib/record-seo.mjs` as `INDEXABLE_ITEM_MINIMUM` and is checked at render time, so it lifts on its own once enough posts or documented items are public.
+The blog index and collection hubs (`/one-piece`, `/spongebob`, and the others) stay out of search results and the sitemap until each has three published items. `/gifts` is a curated landing page and becomes indexable at two published gift guides. Those thresholds live in `src/lib/record-seo.mjs` as `INDEXABLE_ITEM_MINIMUM` and `INDEXABLE_ITEM_MINIMUM_BY_ROUTE`, and are checked at render time, so they lift on their own once enough posts or documented items are public.
 
 Run `npm run build` to validate content and image paths, then deploy the updated project on Vercel. No website deployment has been performed for you. Configure `NEXT_PUBLIC_SITE_URL` and donation settings from `.env.local.example` in Vercel's environment settings before launch. BTC and SOL buttons appear only when your addresses are configured.
 

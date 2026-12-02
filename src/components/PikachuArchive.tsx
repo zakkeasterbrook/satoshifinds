@@ -50,7 +50,7 @@ function Specimen({card, onOpen}: {card: ArchiveCard; onOpen: (card: ArchiveCard
   const timing = timelineDate(card);
   return <article className="pa-specimen" data-card-id={card.id}>
     <div className="pa-record-scan"><span className="pa-specimen-id">{card.id}</span><PikachuCardViewer card={card} small/></div>
-    <button className="pa-specimen-details" type="button" onClick={() => onOpen(card)} aria-label={`Inspect ${card.title}, ${card.date}`}>
+    <button className="pa-specimen-details" type="button" onClick={() => onOpen(card)}>
       <span className="pa-specimen-meta"><span>{card.language === "EN in JP" ? "EN · JP DISTRIBUTION" : card.language}</span><span>{card.kind}</span></span>
       <strong className="pa-specimen-title">{card.title}</strong>
       <span className="pa-specimen-date">{card.date}</span>

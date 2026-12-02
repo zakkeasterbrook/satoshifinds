@@ -3,11 +3,13 @@ export const TITLE_MAX: 60;
 export const DESCRIPTION_MIN: 70;
 export const DESCRIPTION_MAX: 160;
 export const INDEXABLE_ITEM_MINIMUM: 3;
+export const INDEXABLE_ITEM_MINIMUM_BY_ROUTE: { "/gifts": 2 };
 
 export const PROJECT_SEO_TITLES: Record<string, string>;
 export const CHECKLIST_SEO_TITLES: Record<string, string>;
 
-export function isIndexableCount(count: number): boolean;
+export function indexableItemMinimum(path?: string): number;
+export function isIndexableCount(count: number, path?: string): boolean;
 export function alreadyHasTitleSuffix(title: string): boolean;
 export function fitSiteTitle(title: string, max?: number): string;
 export function clampDescription(text: string, min?: number, max?: number): string;
@@ -58,5 +60,4 @@ export function checklistDescription(checklist: {
 export function notFoundMetadataInput(): {
   title: string;
   description: string;
-  robots: { index: false; follow: true };
 };

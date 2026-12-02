@@ -10,6 +10,14 @@ const config: NextConfig = {
   // Per-page opengraph-image.ts routes each become a Hobby-plan serverless
   // function and pushed the project over the 12-function limit. Serve those
   // URLs through the existing /share-image function instead.
+  async redirects() {
+    return [
+      // Slashless /archive/pikachu resolves relative links against /archive/.
+      { source: "/archive/downloads/:path*", destination: "/archive/pikachu/downloads/:path*", permanent: true },
+      { source: "/archive/timelines/:path*", destination: "/archive/pikachu/timelines/:path*", permanent: true },
+      { source: "/archive/records.json", destination: "/archive/pikachu/records.json", permanent: true },
+    ];
+  },
   async rewrites() {
     return [
       { source: "/carddass/:id/opengraph-image", destination: "/share-image?page=/carddass/:id" },
