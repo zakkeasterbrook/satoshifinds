@@ -46,3 +46,12 @@
 .legal-page ul{padding-left:22px}
 .legal-page .fine-print{color:var(--muted);font-size:13px}
 @media(max-width:800px){.email-signup{grid-template-columns:1fr;gap:20px;padding:40px 0}}
+
+.related-cards{margin:48px 0 20px;padding-top:36px;border-top:1px solid var(--line)}
+.related-cards h2{margin-top:12px}
+.related-cards ul{list-style:none;margin:24px 0 0;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(200px,1fr));gap:16px}
+.related-cards a{display:flex;flex-direction:column;gap:10px;min-height:100%;padding:22px;border:1px solid var(--line);background:#f9f7ee}
+.related-cards a:hover{background:#e7ebdf}
+.related-cards span{font-size:10px;letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
+.related-cards strong{font:22px/1.25 Georgia,serif}
+@media(max-width:600px){.related-cards ul{grid-template-columns:1fr 1fr;gap:12px}.related-cards a{padding:16px}.related-cards strong{font-size:18px}}

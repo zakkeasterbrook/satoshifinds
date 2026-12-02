@@ -1,11 +1,89 @@
-import type {Metadata} from "next";
+import type { Metadata } from "next";
 import Link from "next/link";
-import {notFound} from "next/navigation";
-import {getProject,getProjects} from "../../../../../lib/projects";
+import { notFound } from "next/navigation";
+import { getProject, getProjects } from "../../../../../lib/projects";
 import FlipCard from "../../../../../components/FlipCard";
 import ProjectMarkdown from "../../../../../components/ProjectMarkdown";
 import EbayLink from "../../../../../components/EbayLink";
 import ProjectSources from "../../../../../components/ProjectSources";
-export function generateStaticParams(){return getProjects().flatMap(p=>p.cards.map(c=>({slug:p.slug,id:c.id})))}
-export async function generateMetadata({params}:{params:Promise<{slug:string;id:string}>}):Promise<Metadata>{const {slug,id}=await params,p=getProject(slug),c=p?.cards.find(c=>c.id===id);return {title:c&&p?`${c.title} · ${p.title}`:"Object not found",description:c?.note,alternates:{canonical:`/research/${slug}/cards/${id}`}}}
-export default async function ObjectPage({params}:{params:Promise<{slug:string;id:string}>}){const {slug,id}=await params,p=getProject(slug),c=p?.cards.find(c=>c.id===id);if(!p||!c)notFound();const index=p.cards.indexOf(c),previous=p.cards[index-1],next=p.cards[index+1];return <main id="content" className="wrap object-page"><Link className="breadcrumb" href={`/research/${slug}#catalog`}>← {p.title}</Link><div className="single-object"><FlipCard title={c.title} front={c.front} back={c.back||undefined} note={c.back?"Tap to compare the front and reverse.":undefined} frontRotation={c.frontRotation} backRotation={c.backRotation} eager/><div><p className="kicker">{p.category}{c.part?` / ${p.parts.find(part=>part.id===c.part)?.title}`:""}</p><h1>{c.title}</h1>{c.number&&<p className="detail-date">No. {c.number}</p>}{c.note&&<p>{c.note}</p>}{c.tags.length>0&&<div className="object-tags">{c.tags.map(tag=><span className="small-tag" key={tag}>{tag}</span>)}</div>}<Link className="button primary" href={`/research/${slug}`}>Read the full report ↗</Link><EbayLink query={`${c.title} ${p.title}`}/></div></div>{c.content&&<div className="project-object-prose"><ProjectMarkdown content={c.content} slug={slug}/></div>}<ProjectSources sources={c.sources}/><nav className="object-neighbors" aria-label="Adjacent objects">{previous?<Link href={`/research/${slug}/cards/${previous.id}`}>← {previous.title}</Link>:<span/>}{next&&<Link href={`/research/${slug}/cards/${next.id}`}>{next.title} →</Link>}</nav></main>}
+import RelatedCards from "../../../../../components/RelatedCards";
+import JsonLd from "../../../../../components/JsonLd";
+import { productJsonLd } from "../../../../../lib/structured-data";
+
+export function generateStaticParams() {
+  return getProjects().flatMap((project) => project.cards.map((card) => ({ slug: project.slug, id: card.id })));
+}
+
+export async function generateMetadata({ params }: { params: Promise<{ slug: string; id: string }> }): Promise<Metadata> {
+  const { slug, id } = await params;
+  const project = getProject(slug);
+  const card = project?.cards.find((item) => item.id === id);
+  return {
+    title: card && project ? `${card.title} · ${project.title}` : "Object not found",
+    description: card?.note,
+    alternates: { canonical: `/research/${slug}/cards/${id}` },
+  };
+}
+
+export default async function ObjectPage({ params }: { params: Promise<{ slug: string; id: string }> }) {
+  const { slug, id } = await params;
+  const project = getProject(slug);
+  const card = project?.cards.find((item) => item.id === id);
+  if (!project || !card) notFound();
+  const index = project.cards.indexOf(card);
+  const previous = project.cards[index - 1];
+  const next = project.cards[index + 1];
+  const related = project.cards
+    .filter((item) => item.id !== card.id)
+    .map((item) => ({
+      href: `/research/${slug}/cards/${item.id}`,
+      title: item.title,
+      meta: [item.number && `No. ${item.number}`, item.tags[0]].filter(Boolean).join(" · ") || project.category,
+    }));
+  const images = [card.front, card.back].filter(Boolean);
+
+  return (
+    <main id="content" className="wrap object-page">
+      <JsonLd
+        data={productJsonLd({
+          name: `${card.title} · ${project.title}`,
+          description: card.note || undefined,
+          image: images,
+          url: `/research/${slug}/cards/${id}`,
+          category: project.category,
+          sku: card.number || card.id,
+        })}
+      />
+      <Link className="breadcrumb" href={`/research/${slug}#catalog`}>← {project.title}</Link>
+      <div className="single-object">
+        <FlipCard
+          title={card.title}
+          front={card.front}
+          back={card.back || undefined}
+          note={card.back ? "Tap to compare the front and reverse." : undefined}
+          frontRotation={card.frontRotation}
+          backRotation={card.backRotation}
+          eager
+        />
+        <div>
+          <p className="kicker">{project.category}{card.part ? ` / ${project.parts.find((part) => part.id === card.part)?.title}` : ""}</p>
+          <h1>{card.title}</h1>
+          {card.number && <p className="detail-date">No. {card.number}</p>}
+          {card.note && <p>{card.note}</p>}
+          {card.tags.length > 0 && (
+            <div className="object-tags">{card.tags.map((tag) => <span className="small-tag" key={tag}>{tag}</span>)}</div>
+          )}
+          <Link className="button primary" href={`/research/${slug}`}>Read the full report ↗</Link>
+          <EbayLink query={`${card.title} ${project.title}`} />
+        </div>
+      </div>
+      {card.content && <div className="project-object-prose"><ProjectMarkdown content={card.content} slug={slug} /></div>}
+      <ProjectSources sources={card.sources} />
+      <RelatedCards cards={related} heading="Other cards in this set" kicker={project.category.toUpperCase()} />
+      <nav className="object-neighbors" aria-label="Adjacent objects">
+        {previous ? <Link href={`/research/${slug}/cards/${previous.id}`}>← {previous.title}</Link> : <span />}
+        {next && <Link href={`/research/${slug}/cards/${next.id}`}>{next.title} →</Link>}
+      </nav>
+    </main>
+  );
+}
