@@ -1,0 +1,212 @@
+{
+  "checked": "2026-12-02",
+  "products": [
+    {
+      "id": "battle-academy-2024",
+      "name": "Pokémon Trading Card Game Battle Academy (2024)",
+      "shortName": "Battle Academy (2024)",
+      "kind": "starter",
+      "bestFor": "Learning to play together",
+      "summary": "Three complete decks and guided first games make this a practical starting point for two new players.",
+      "contents": [
+        "Three 60-card decks led by Armarouge ex, Pikachu ex and Darkrai ex",
+        "Two-player board, setup sheet, tutorial guides and rulebook",
+        "Deck boxes, coin and damage counters",
+        "Pokémon TCG Live code"
+      ],
+      "packCount": 0,
+      "readyToPlay": true,
+      "releaseDate": "2024-06-21",
+      "releaseRegion": "US",
+      "releaseSource": "https://www.pokemon.com/us/pokemon-tcg/product-gallery/pokemon-trading-card-game-battle-academy-2024",
+      "officialUrl": "https://www.pokemon.com/us/pokemon-tcg/product-gallery/pokemon-trading-card-game-battle-academy-2024",
+      "sourceUrls": [
+        "https://www.pokemon.com/us/pokemon-tcg/product-gallery/pokemon-trading-card-game-battle-academy-2024",
+        "https://parents.pokemon.com/en-us/trading-card-game/"
+      ],
+      "ebayQuery": "Pokemon \"Battle Academy\" 2024 Armarouge Pikachu Darkrai English sealed",
+      "watchFor": "Choose the 2024 edition pictured with Armarouge, Pikachu and Darkrai. This contains complete decks, not booster packs.",
+      "image": null
+    },
+    {
+      "id": "30th-mini-tin",
+      "name": "Pokémon TCG: 30th Celebration Mini Tin",
+      "shortName": "30th Celebration Mini Tin",
+      "kind": "packs",
+      "bestFor": "A small gift for a pack opener",
+      "summary": "Two packs and a collectible tin make a compact present. Check whether you can choose the artwork or receive an assorted design.",
+      "contents": [
+        "Two 30th Celebration booster packs",
+        "One sticker sheet",
+        "An art card matching the tin design",
+        "Pokémon TCG Live code"
+      ],
+      "packCount": 2,
+      "readyToPlay": false,
+      "releaseDate": "2026-10-02",
+      "releaseRegion": "US",
+      "releaseSource": "https://www.pokemon.com/us/pokemon-tcg/product-gallery/30th-celebration-mini-tin",
+      "officialUrl": "https://www.pokemon.com/us/pokemon-tcg/product-gallery/30th-celebration-mini-tin",
+      "sourceUrls": [
+        "https://www.pokemon.com/us/pokemon-tcg/product-gallery/30th-celebration-mini-tin"
+      ],
+      "ebayQuery": "Pokemon \"30th Celebration\" \"Mini Tin\" sealed English -empty",
+      "watchFor": "Check for one sealed tin, its language and the promised artwork. A photo of several tins does not establish the quantity you will receive.",
+      "image": null
+    },
+    {
+      "id": "30th-booster-bundle",
+      "name": "Pokémon TCG: 30th Celebration Booster Bundle",
+      "shortName": "30th Celebration Booster Bundle",
+      "kind": "packs",
+      "bestFor": "Someone who mainly wants packs",
+      "summary": "Six packs in a compact box suit a collector who already has sleeves and storage. Compare the total delivered price per pack.",
+      "contents": [
+        "Six 30th Celebration booster packs"
+      ],
+      "packCount": 6,
+      "readyToPlay": false,
+      "releaseDate": "2026-10-02",
+      "releaseRegion": "US",
+      "releaseSource": "https://www.pokemon.com/us/pokemon-tcg/product-gallery/30th-celebration-booster-bundle",
+      "officialUrl": "https://www.pokemon.com/us/pokemon-tcg/product-gallery/30th-celebration-booster-bundle",
+      "sourceUrls": [
+        "https://www.pokemon.com/us/pokemon-tcg/product-gallery/30th-celebration-booster-bundle"
+      ],
+      "ebayQuery": "Pokemon \"30th Celebration\" \"Booster Bundle\" sealed English -empty",
+      "watchFor": "Confirm a sealed six-pack bundle. A display case, an empty box and loose packs are different purchases.",
+      "image": null
+    },
+    {
+      "id": "30th-sylveon-box",
+      "name": "Pokémon TCG: 30th Celebration Sylveon ex Box",
+      "shortName": "30th Celebration Sylveon ex Box",
+      "kind": "character",
+      "bestFor": "A Sylveon fan",
+      "summary": "The included Sylveon promo makes the favorite character part of the gift, alongside four packs with random contents.",
+      "contents": [
+        "Four 30th Celebration booster packs",
+        "One foil Sylveon ex promo card",
+        "One oversize foil Sylveon ex card"
+      ],
+      "packCount": 4,
+      "readyToPlay": false,
+      "releaseDate": "2026-09-16",
+      "releaseRegion": "US",
+      "releaseSource": "https://press.pokemon.com/en/MEDIA-ALERT-Pokemon-Trading-Card-Game-30th-Celebration-Expansion-Launc",
+      "officialUrl": "https://www.pokemon.com/us/pokemon-tcg/product-gallery/30th-celebration-sylveon-ex-box-and-greninja-ex-box",
+      "sourceUrls": [
+        "https://press.pokemon.com/en/MEDIA-ALERT-Pokemon-Trading-Card-Game-30th-Celebration-Expansion-Launc",
+        "https://www.pokemon.com/uk/pokemon-tcg/product-gallery/30th-celebration-sylveon-ex-box-and-greninja-ex-box"
+      ],
+      "ebayQuery": "Pokemon \"30th Celebration\" \"Sylveon ex Box\" sealed English -tin -empty",
+      "watchFor": "Choose the box with the oversize card. The separately sold Sylveon ex tin and individual promo cards are different products.",
+      "image": null
+    },
+    {
+      "id": "30th-greninja-box",
+      "name": "Pokémon TCG: 30th Celebration Greninja ex Box",
+      "shortName": "30th Celebration Greninja ex Box",
+      "kind": "character",
+      "bestFor": "A Greninja fan",
+      "summary": "A guaranteed Greninja promo and matching oversize card give a character-focused gift alongside four random packs.",
+      "contents": [
+        "Four 30th Celebration booster packs",
+        "One foil Greninja ex promo card",
+        "One oversize foil Greninja ex card"
+      ],
+      "packCount": 4,
+      "readyToPlay": false,
+      "releaseDate": "2026-09-16",
+      "releaseRegion": "US",
+      "releaseSource": "https://press.pokemon.com/en/MEDIA-ALERT-Pokemon-Trading-Card-Game-30th-Celebration-Expansion-Launc",
+      "officialUrl": "https://www.pokemon.com/us/pokemon-tcg/product-gallery/30th-celebration-sylveon-ex-box-and-greninja-ex-box",
+      "sourceUrls": [
+        "https://press.pokemon.com/en/MEDIA-ALERT-Pokemon-Trading-Card-Game-30th-Celebration-Expansion-Launc",
+        "https://www.pokemon.com/uk/pokemon-tcg/product-gallery/30th-celebration-sylveon-ex-box-and-greninja-ex-box"
+      ],
+      "ebayQuery": "Pokemon \"30th Celebration\" \"Greninja ex Box\" sealed English -tin -empty",
+      "watchFor": "Check the complete box. The Greninja ex tin, Mega Greninja ex League Battle Deck and individual cards are separate purchases.",
+      "image": null
+    },
+    {
+      "id": "30th-elite-trainer-box",
+      "name": "Pokémon TCG: 30th Celebration Elite Trainer Box",
+      "shortName": "30th Celebration Elite Trainer Box",
+      "kind": "packs",
+      "bestFor": "Packs plus sleeves and storage",
+      "summary": "The standard nine-pack box adds a Nidorina promo and gameplay accessories. Check whether the recipient will use those extras.",
+      "contents": [
+        "Nine 30th Celebration booster packs",
+        "One Nidorina promo card",
+        "65 sleeves and 16 foil Basic Energy cards",
+        "Player's guide, dice, coin and collector's box with dividers"
+      ],
+      "packCount": 9,
+      "readyToPlay": false,
+      "releaseDate": "2026-09-16",
+      "releaseRegion": "US",
+      "releaseSource": "https://press.pokemon.com/en/MEDIA-ALERT-Pokemon-Trading-Card-Game-30th-Celebration-Expansion-Launc",
+      "officialUrl": "https://www.pokemon.com/us/pokemon-tcg/product-gallery/30th-celebration-elite-trainer-box",
+      "sourceUrls": [
+        "https://press.pokemon.com/en/MEDIA-ALERT-Pokemon-Trading-Card-Game-30th-Celebration-Expansion-Launc",
+        "https://www.pokemon.com/uk/news/pokemon-tcg-30th-celebration-product-showcase"
+      ],
+      "ebayQuery": "Pokemon \"30th Celebration\" \"Elite Trainer Box\" sealed English -\"Pokemon Center\" -empty -case",
+      "watchFor": "This is the standard nine-pack edition. The Pokémon Center version has eleven packs and an additional stamped promo. Neither is a complete deck.",
+      "image": null
+    },
+    {
+      "id": "30th-binder-collection",
+      "name": "Pokémon TCG: 30th Celebration Binder Collection",
+      "shortName": "30th Celebration Binder Collection",
+      "kind": "storage",
+      "bestFor": "A collector who needs a binder",
+      "summary": "A themed binder plus five packs combines opening and organizing. Its listed US street date is December 4; check preorder and shipping terms.",
+      "contents": [
+        "One themed nine-pocket binder",
+        "Five 30th Celebration booster packs"
+      ],
+      "packCount": 5,
+      "readyToPlay": false,
+      "releaseDate": "2026-12-04",
+      "releaseRegion": "US",
+      "releaseSource": "https://www.target.com/p/-/A-1010892074",
+      "officialUrl": "https://www.pokemon.com/us/pokemon-tcg/product-gallery/30th-celebration-binder-collection",
+      "sourceUrls": [
+        "https://www.pokemon.com/uk/pokemon-tcg/product-gallery/30th-celebration-binder-collection",
+        "https://www.target.com/p/-/A-1010892074"
+      ],
+      "ebayQuery": "Pokemon \"30th Celebration\" \"Binder Collection\" sealed English",
+      "watchFor": "As checked December 2, the US street date is still ahead. Confirm whether the offer is a preorder and whether it includes both the binder and five packs.",
+      "image": null
+    },
+    {
+      "id": "mega-greninja-league-deck",
+      "name": "Pokémon TCG: Mega Greninja ex League Battle Deck",
+      "shortName": "Mega Greninja ex League Battle Deck",
+      "kind": "starter",
+      "bestFor": "A player who already knows the rules",
+      "summary": "A complete deck with a strategy sheet gives an experienced player a ready-to-play gift. It is a different product from the 30th Celebration boxes.",
+      "contents": [
+        "One ready-to-play 60-card deck",
+        "Six damage-counter dice, one coin-flip die and two condition markers",
+        "Deck box and strategy sheet",
+        "Code to play the deck in Pokémon TCG Live"
+      ],
+      "packCount": 0,
+      "readyToPlay": true,
+      "releaseDate": "2026-11-13",
+      "releaseRegion": "US",
+      "releaseSource": "https://www.pokemon.com/us/pokemon-tcg/product-gallery/mega-greninja-ex-league-battle-deck",
+      "officialUrl": "https://www.pokemon.com/us/pokemon-tcg/product-gallery/mega-greninja-ex-league-battle-deck",
+      "sourceUrls": [
+        "https://www.pokemon.com/us/pokemon-tcg/product-gallery/mega-greninja-ex-league-battle-deck",
+        "https://www.pokemon.com/us/news/check-out-every-pokemon-tcg-product-release-in-november-2026"
+      ],
+      "ebayQuery": "Pokemon \"Mega Greninja ex\" \"League Battle Deck\" sealed English -code",
+      "watchFor": "Choose the complete sealed deck, not a single card or a code-only offer. This is aimed at players who already understand the game.",
+      "image": null
+    }
+  ]
+}

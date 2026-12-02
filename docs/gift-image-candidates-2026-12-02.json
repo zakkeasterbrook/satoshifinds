@@ -1,0 +1,69 @@
+{
+  "checked": "2026-12-02",
+  "purpose": "Real product photos for commercial editorial Christmas gift guides and adjacent affiliate shopping links",
+  "approved_images": [],
+  "status": "No newly researched exact-product photo is cleared for publication yet. Do not treat candidate URLs as image permission.",
+  "requested_products": [
+    "Pokemon TCG: 30th Celebration Elite Trainer Box",
+    "Pokemon TCG: 30th Celebration Mini Tin",
+    "Pokemon TCG: 30th Celebration Binder Collection",
+    "Pokemon TCG: 30th Celebration Sylveon ex Box",
+    "Pokemon TCG: 30th Celebration Greninja ex Box",
+    "Pokemon TCG: Battle Academy"
+  ],
+  "research": [
+    {
+      "source_url": "https://pokemon.gamespress.com/Media-Usage-Guidelines",
+      "decision": "Do not publish under this license for the proposed affiliate product-card use",
+      "reason": "TPCi's press guidelines allow informational/editorial use but expressly limit their license to non-commercial uses. They also prohibit modifying the supplied content, and their own guidelines override conflicting generic Games Press terms. No separate commercial permission was found."
+    },
+    {
+      "source_url": "https://www.gamespress.com/en-US/Site/TermsAndConditions",
+      "decision": "Insufficient for Pokemon press assets",
+      "reason": "Generic Games Press terms allow commercial use of supplied material without derivatives, but Pokemon's more specific guidelines override conflicts. The generic grant cannot be used to disregard the brand-specific restriction."
+    },
+    {
+      "source_url": "https://www.gamespress.com/FAQ---Use-of-Assets",
+      "decision": "Not a blanket rights clearance",
+      "reason": "Games Press says publishers retain copyright, gives no guarantee of reproduction rights, and advises checking with the publisher when clearance is needed."
+    },
+    {
+      "source_url": "https://partnernetwork.ebay.com/page/network-agreement",
+      "decision": "Use provider-authorized creatives only within an accepted EPN program and its terms",
+      "reason": "The agreement requires application acceptance before displaying promotional content. It provides a license for supplied promotional content, requires third-party rights compliance, and prohibits editing EPN promotional content without prior written approval. A tracked eBay search link is not blanket permission to rehost seller or manufacturer photos."
+    },
+    {
+      "source_url": "https://partnerhelp.ebay.com/helpcenter/s/article/All-about-EPN-Tools?language=en_US",
+      "decision": "Best supported route for exact product photos once the user's portal provides a placement",
+      "reason": "EPN's official tools documentation describes Smart Placements as customizable banners that display items matching chosen preferences or page content. The user should generate the placement in their approved EPN account, then use its supplied code. Do not invent a placement ID or copy another publisher's ID."
+    },
+    {
+      "source_url": "https://partnerhelp.ebay.com/helpcenter/s/article/Smart-Links-Quick-Start-Guide?language=en_US",
+      "decision": "Secondary official provider-rendered image option",
+      "reason": "EPN describes optional mobile product popovers containing name, photo, price and seller information. It also states that Smart Links does not affect existing affiliate links; therefore it should not be assumed to add product images to this site's existing tagged search URLs. It does not by itself meet a desktop product-card requirement."
+    },
+    {
+      "source_url": "https://partnernetwork.ebay.com/solutions/creative-gallery",
+      "decision": "Available promotional category art does not match the requested exact-product use",
+      "reason": "The public gallery contains downloadable eBay branded category banners. The trading-card banner inspected depicts a sports card, not a Pokemon 30th Celebration product. It must not be used as if it were a photograph of a recommended Pokemon product."
+    }
+  ],
+  "free_photo_search": {
+    "sources": ["Openverse", "Wikimedia Commons"],
+    "queries": ["Pokemon 30th Celebration", "Pokemon Battle Academy"],
+    "command": "node scripts/find-images.mjs search 'Pokemon 30th Celebration' 'Pokemon Battle Academy' --limit 8 --out .image-staging-gifts",
+    "result_count": 0,
+    "note": "Additional web searches found licensed data and unrelated stock photographs, but no verified commercially licensed photographs of these exact products. A data license was not treated as an artwork license."
+  },
+  "acceptable_next_routes": [
+    "Get exact-product placement/creative code from the approved EPN account and preserve provider rendering and required disclosures.",
+    "Use original owner-shot product photos after confirming ownership/permission and removing private EXIF data.",
+    "Obtain explicit written permission covering commercial affiliate editorial use of specified product photos, with the required attribution and permitted resizing recorded."
+  ],
+  "not_done": [
+    "No retailer, seller, or Pokemon product photo was downloaded or rehosted.",
+    "No image was generated to impersonate a real product photograph.",
+    "No EPN account was accessed, no placement was created, and no terms were accepted.",
+    "No permission request was sent."
+  ]
+}

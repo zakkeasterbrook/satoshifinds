@@ -1,6 +1,7 @@
 import { parseBlock } from "../lib/blog-embeds.mjs";
 import videoLedger from "../../data/videos.json";
 import styles from "./Blog.module.css";
+import GiftProductCard from "./GiftProductCard";
 
 type Video = { id: string; title: string; channel: string; channel_url: string };
 const videos = new Map((videoLedger.videos as Video[]).map((v) => [v.id, v]));
@@ -50,10 +51,14 @@ export function XPost({ url, author, handle, date, text }: Record<string, string
 // react-markdown `pre` override: turns ```youtube and ```x-post fences into embeds; leaves other code alone.
 type HastNode = { type: string; tagName?: string; value?: string; properties?: { className?: unknown }; children?: HastNode[] };
 const textOf = (n?: HastNode): string => (!n ? "" : n.type === "text" ? n.value || "" : (n.children || []).map(textOf).join(""));
-export function embedFromPre(node?: HastNode) {
+export function embedFromPre(node?: HastNode, placement = "blog") {
   const code = node?.children?.find((c) => c.tagName === "code");
   const cls = code?.properties?.className;
   const lang = Array.isArray(cls) ? String(cls.find((c) => String(c).startsWith("language-")) || "") : "";
+  if (lang === "language-gift-product") {
+    const d = parseBlock(textOf(code)) as Record<string, string>;
+    return <GiftProductCard id={d.id} placement={placement} compact />;
+  }
   if (lang === "language-youtube") {
     const d = parseBlock(textOf(code)) as Record<string, string>;
     return <YouTube id={d.id} caption={d.caption} />;

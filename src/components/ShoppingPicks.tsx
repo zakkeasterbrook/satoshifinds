@@ -57,6 +57,13 @@ export default function ShoppingPicks({
         {entries.map(({ pick, amazon, ebay }) => {
           const cardHeadingId = `${sectionId}-${pick.id}`;
           const action = pick.amazonLinkType === "product" ? "View on Amazon" : "Search Amazon";
+          const affiliateLinks = amazon.affiliate && ebay?.affiliate
+            ? "these Amazon or eBay links"
+            : amazon.affiliate
+              ? "this Amazon link"
+              : ebay?.affiliate
+                ? "this eBay link"
+                : null;
 
           return (
             <article
@@ -103,6 +110,11 @@ export default function ShoppingPicks({
                   {pick.consideration}
                 </p>
                 <div className={styles.actions}>
+                  {affiliateLinks ? (
+                    <p className={styles.cardDisclosure}>
+                      We may earn a commission if you buy through {affiliateLinks}.
+                    </p>
+                  ) : null}
                   <div className={styles.merchantLinks} data-merchant-count={ebay ? 2 : 1}>
                     <a
                       className={`${styles.merchantLink} ${styles.amazonLink}`}
