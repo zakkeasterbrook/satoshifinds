@@ -3,7 +3,8 @@ import Link from "next/link";
 import { notFound } from "next/navigation";
 import EbayLink from "../../../components/EbayLink";
 import JsonLd from "../../../components/JsonLd";
-import { getChecklist, getChecklistSets, type ChecklistCard } from "../../../lib/checklists";
+import { getChecklist, getChecklistSets, groupLabel, type ChecklistCard } from "../../../lib/checklists";
+import { pageMetadata } from "../../../lib/page-metadata";
 import { itemListJsonLd } from "../../../lib/structured-data";
 import PrintChecklistButton from "../PrintChecklistButton";
 import styles from "../checklists.module.css";
@@ -14,12 +15,12 @@ export function generateStaticParams() {
 
 export async function generateMetadata({ params }: { params: Promise<{ set: string }> }): Promise<Metadata> {
   const checklist = getChecklist((await params).set);
-  if (!checklist) return { title: "Checklist not found" };
-  return {
+  if (!checklist) return pageMetadata({ title: "Checklist not found" });
+  return pageMetadata({
     title: `${checklist.title} checklist`,
     description: checklist.description,
-    alternates: { canonical: `/checklists/${checklist.slug}` },
-  };
+    path: `/checklists/${checklist.slug}`,
+  });
 }
 
 function Marks({ card }: { card: ChecklistCard }) {
@@ -39,31 +40,41 @@ function Marks({ card }: { card: ChecklistCard }) {
   );
 }
 
-function CardTable({ cards, caption }: { cards: ChecklistCard[]; caption: string }) {
+function CardName({ card }: { card: ChecklistCard }) {
+  const name = card.secret ? `${card.name} (secret)` : card.name;
+  if (card.href) return <Link href={card.href}>{name}</Link>;
+  return name;
+}
+
+function CardTable({ cards, caption, showRarity, showType }: { cards: ChecklistCard[]; caption: string; showRarity: boolean; showType: boolean }) {
   if (cards.length === 0) return null;
   return (
     <div className={styles.tableWrap}>
-    <table className={styles.list}>
-      <caption className="sr-only">{caption}</caption>
-      <thead>
-        <tr>
-          <th scope="col">Check</th>
-          <th scope="col">No.</th>
-          <th scope="col">Name</th>
-          <th scope="col">Variant</th>
-        </tr>
-      </thead>
-      <tbody>
-        {cards.map((card) => (
-          <tr key={card.id}>
-            <td><Marks card={card} /></td>
-            <td className={styles.number}>{card.number}</td>
-            <td><Link href={card.href}>{card.name}</Link></td>
-            <td className={styles.variant}>{card.variant}</td>
+      <table className={styles.list}>
+        <caption className="sr-only">{caption}</caption>
+        <thead>
+          <tr>
+            <th scope="col">Check</th>
+            <th scope="col">No.</th>
+            <th scope="col">Name</th>
+            {showRarity && <th scope="col">Rarity</th>}
+            {showType && <th scope="col">Type</th>}
+            <th scope="col">Variant</th>
           </tr>
-        ))}
-      </tbody>
-    </table>
+        </thead>
+        <tbody>
+          {cards.map((card) => (
+            <tr key={card.id}>
+              <td><Marks card={card} /></td>
+              <td className={styles.number}>{card.number}</td>
+              <td><CardName card={card} /></td>
+              {showRarity && <td className={styles.meta}>{card.rarity || "—"}</td>}
+              {showType && <td className={styles.meta}>{card.type || "—"}</td>}
+              <td className={styles.variant}>{card.variant}</td>
+            </tr>
+          ))}
+        </tbody>
+      </table>
     </div>
   );
 }
@@ -72,9 +83,10 @@ export default async function ChecklistPage({ params }: { params: Promise<{ set:
   const checklist = getChecklist((await params).set);
   if (!checklist) notFound();
 
-  const subjects = checklist.cards.filter((card) => card.group === "subjects");
-  const specials = checklist.cards.filter((card) => card.group === "specials");
-  const siblings = getChecklistSets().filter((set) => set.sourceHref === checklist.sourceHref && set.slug !== checklist.slug);
+  const groups = [...new Set(checklist.cards.map((card) => card.group))];
+  const showRarity = checklist.cards.some((card) => card.rarity);
+  const showType = checklist.cards.some((card) => card.type);
+  const siblings = getChecklistSets().filter((set) => set.sourceHref === checklist.sourceHref && set.slug !== checklist.slug && set.sourceHref !== "/checklists");
 
   return (
     <main id="content" className={`wrap page-intro ${styles.page}`}>
@@ -108,13 +120,20 @@ export default async function ChecklistPage({ params }: { params: Promise<{ set:
       </div>
       <EbayLink query={checklist.ebayQuery} />
       <p className={styles.note}>{checklist.note}</p>
-      <CardTable cards={subjects} caption={`${checklist.title} cards`} />
-      {specials.length > 0 && (
-        <section className={styles.group}>
-          <h2>Specials</h2>
-          <CardTable cards={specials} caption={`${checklist.title} specials`} />
-        </section>
-      )}
+      {groups.map((group) => {
+        const cards = checklist.cards.filter((card) => card.group === group);
+        return (
+          <section key={group} className={styles.group}>
+            {groups.length > 1 && <h2>{groupLabel(group)}</h2>}
+            <CardTable
+              cards={cards}
+              caption={`${checklist.title} ${groupLabel(group).toLowerCase()}`}
+              showRarity={showRarity}
+              showType={showType}
+            />
+          </section>
+        );
+      })}
       <p className={styles.printFoot}>
         Satoshi Finds · www.satoshifinds.org/checklists/{checklist.slug} · {checklist.cards.length} listed cards. Printed from the documented catalog; this is not a sales list.
       </p>

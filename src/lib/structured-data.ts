@@ -77,7 +77,7 @@ export function collectionPageJsonLd(input: {
         "@type": "ListItem",
         position: index + 1,
         name: item.name,
-        url: absolute(item.url),
+        url: item.url ? absolute(item.url) : undefined,
         image: item.image ? absolute(item.image) : undefined,
       })),
     },
@@ -88,7 +88,7 @@ export function itemListJsonLd(input: {
   name: string;
   description?: string;
   url: string;
-  items: { name: string; url: string }[];
+  items: { name: string; url?: string }[];
 }) {
   return compact({
     "@context": "https://schema.org",
@@ -102,7 +102,7 @@ export function itemListJsonLd(input: {
         "@type": "ListItem",
         position: index + 1,
         name: item.name,
-        url: absolute(item.url),
+        url: item.url ? absolute(item.url) : undefined,
       }),
     ),
   });

@@ -103,7 +103,7 @@
 .list {
   width: 100%;
   border-collapse: collapse;
-  min-width: 520px;
+  min-width: 640px;
 }
 
 .list th,
@@ -137,6 +137,12 @@
   width: 4.5rem;
 }
 
+.meta {
+  color: var(--muted);
+  font-size: 13px;
+  white-space: nowrap;
+}
+
 .variant {
   color: var(--muted);
   font-size: 13px;
@@ -145,8 +151,9 @@
 .marks {
   display: flex;
   flex-wrap: wrap;
-  gap: 10px 14px;
-  width: 9.5rem;
+  gap: 8px 12px;
+  min-width: 11rem;
+  max-width: 28rem;
 }
 
 .mark {
@@ -155,9 +162,9 @@
   gap: 6px;
   font-size: 11px;
   font-weight: 600;
-  letter-spacing: 0.04em;
-  text-transform: uppercase;
+  letter-spacing: 0.02em;
   color: var(--muted);
+  max-width: 14rem;
 }
 
 .mark input {
@@ -177,6 +184,10 @@
 }
 
 .group {
+  margin-top: 28px;
+}
+
+.group + .group {
   margin-top: 48px;
 }
 
@@ -272,12 +283,26 @@
     color: inherit;
   }
 
-  .variant {
+  .variant,
+  .meta {
     color: #333;
-    font-size: 9pt;
+    font-size: 8pt;
+  }
+
+  .marks {
+    max-width: none;
+    min-width: 0;
+    gap: 4px 8px;
+  }
+
+  .mark {
+    font-size: 7pt;
+    max-width: none;
   }
 
   .mark input {
+    width: 11px;
+    height: 11px;
     border-color: #111;
     background: #fff;
     print-color-adjust: exact;
