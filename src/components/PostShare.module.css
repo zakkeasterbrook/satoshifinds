@@ -1,0 +1,14 @@
+.share{margin:22px 0 6px}
+.end{margin:44px 0 10px;padding:26px 24px;border:1px solid var(--line);background:#fbf8ef;border-radius:3px}
+.row{display:flex;flex-wrap:wrap;align-items:center;gap:8px}
+.label{font-size:10px;letter-spacing:1.8px;font-weight:700;margin-right:6px}
+.btn{display:inline-flex;align-items:center;min-height:40px;padding:8px 13px;border:1px solid #b7c5ac;border-radius:3px;background:#f8f6ed;color:#284632;font-size:12px;font-weight:600;line-height:1.2;cursor:pointer}
+.btn:hover{background:#e4eadb}
+.follow{background:var(--green);border-color:var(--green);color:#fff}
+.follow:hover{background:#153b29}
+.status{font-size:12px;color:var(--muted)}
+.status:empty{display:none}
+.cta{margin-bottom:14px}
+.ctaLine{font:22px/1.35 Georgia,serif;margin-top:6px}
+.ctaLine a{text-decoration:underline;text-underline-offset:4px}
+@media(max-width:580px){.btn{min-height:44px;font-size:13px}.ctaLine{font-size:19px}}
