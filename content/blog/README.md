@@ -30,9 +30,9 @@ draft: false                   # optional; true keeps the post off the public si
 
 Required: `title`, `description`, `date` (a real `YYYY-MM-DD` day).
 
-Optional: `updated` (also `YYYY-MM-DD`), `author`, `tags`, `keywords`, `heroImage`, `heroAlt`, `draft`.
+Optional: `updated` (also `YYYY-MM-DD`), `author`, `tags`, `category`, `keywords`, `heroImage`, `heroAlt`, `draft`.
 
-`tags` and `keywords` are YAML lists of strings. Tags become `/blog/tag/...` pages (accents and apostrophes are folded, so `Pokémon` is `/blog/tag/pokemon` and `Collector's guide` is `/blog/tag/collectors-guide`). `keywords` are used in the page `<meta>` tags and in BlogPosting JSON-LD. Extra frontmatter keys are ignored.
+`tags` and `keywords` are YAML lists of strings. `category` is an optional short label used only to rank related posts when two posts share the same number of tags. Tags become `/blog/tag/...` pages (accents and apostrophes are folded, so `Pokémon` is `/blog/tag/pokemon` and `Collector's guide` is `/blog/tag/collectors-guide`). `keywords` are used in the page `<meta>` tags and in BlogPosting JSON-LD. Extra frontmatter keys are ignored.
 
 Leave `draft` off, or set `draft: false`, for a real post. `draft: true` hides the post from the index, tag pages, RSS, sitemap, and the post URL in production (the URL 404s). In preview and local dev the post is listed with a **Draft** badge so you can review it.
 
@@ -96,4 +96,4 @@ The RSS feed at `/blog/rss.xml` uses each post's `description` only, not the bod
 3. Set `date` to the intended New York publish morning. Use `draft: true` only while the post is not ready to schedule.
 4. Run `npm run check` (and `npm run build` before opening a PR). Both must pass.
 
-The public index is newest `date` first. The RSS feed is at `/blog/rss.xml`.
+The public index is newest `date` first. The RSS feed is at `/blog/rss.xml`. Each post ends with up to three related posts, ranked by shared tags, then the same `category`, then recency. If nothing shares a tag, the most recent other posts are shown instead.
