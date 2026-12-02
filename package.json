@@ -4,10 +4,10 @@
   "private": true,
   "scripts": {
     "dev": "node scripts/dev.mjs",
-    "build": "npm run check && next build",
+    "build": "npm run check && next build && node scripts/check-seo-html.mjs",
     "start": "next start",
     "new-report": "node scripts/new-report.mjs",
-    "check": "npm run prepare-content && node scripts/check-project.mjs && node scripts/check-blog.mjs && node scripts/check-share-cards.mjs && node scripts/check-image-rights.mjs && node --test scripts/record-seo.test.mjs",
+    "check": "npm run prepare-content && node scripts/check-project.mjs && node scripts/check-blog.mjs && node scripts/check-share-cards.mjs && node scripts/check-image-rights.mjs && node --test scripts/record-seo.test.mjs && node scripts/check-seo.mjs",
     "typecheck": "tsc --noEmit",
     "new-story": "node scripts/new-report.mjs",
     "prepare-content": "node scripts/prepare-content.mjs",
@@ -17,7 +17,9 @@
     "images:charts": "node scripts/make-charts.mjs && node scripts/make-diagrams.mjs",
     "images:audit": "node scripts/audit-images.mjs",
     "images:check": "node scripts/check-image-rights.mjs",
-    "share:verify": "node scripts/verify-share-cards.mjs"
+    "share:verify": "node scripts/verify-share-cards.mjs",
+    "seo:check": "node scripts/check-seo.mjs && node scripts/check-seo-html.mjs",
+    "seo:indexnow": "node scripts/indexnow.mjs"
   },
   "dependencies": {
     "@vercel/analytics": "2.0.1",

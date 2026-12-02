@@ -12,3 +12,5 @@ export function extractHeadings(markdown: string): { level: number; text: string
 export function tocHeadings(markdown: string): { level: number; text: string; id: string }[];
 export function faqFromMarkdown(markdown: string): { question: string; answer: string }[];
 export function wordCount(markdown: string): number;
+export function shortTitle(title: string, max?: number): string;
+export function shortDescription(text: string, max?: number): string;
