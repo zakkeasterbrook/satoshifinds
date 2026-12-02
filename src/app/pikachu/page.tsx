@@ -55,7 +55,7 @@ export default function PikachuPage() {
           <div className="pa-exhibit-label"><span>FROM THE ARCHIVE</span><span>{coverageLabel}</span></div>
           <div className="pa-exhibit-cards">
             {featured.map((card, index) => (
-              <Link className={`pa-hero-card pa-hero-card-${index}`} href={`/pikachu/${card.id}`} key={card.id} aria-label={`Open ${card.title}`}>
+              <Link className={`pa-hero-card pa-hero-card-${index}`} href={`/pikachu/${card.id}`} key={card.id}>
                 <Image src={card.thumbnail} alt={card.title} width={card.width} height={card.height} sizes="(max-width: 800px) 30vw, 14vw" loading="eager" style={{rotate: card.imageRotation ? `${card.imageRotation}deg` : undefined}} />
                 <span>{card.year} / {card.id}</span>
               </Link>

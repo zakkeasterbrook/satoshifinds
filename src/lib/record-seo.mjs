@@ -8,10 +8,13 @@
  * Meta descriptions are built from record data, kept unique, and clamped to
  * DESCRIPTION_MIN–DESCRIPTION_MAX characters.
  *
- * INDEXABLE_ITEM_MINIMUM is the number of published items a thin landing page
- * (/blog, /gifts, and empty collection hubs) must have before it is indexed
- * and listed in the sitemap. The count is computed at render time so noindex
- * lifts automatically once enough posts, guides, or documented items exist.
+ * INDEXABLE_ITEM_MINIMUM is the default number of published items a thin
+ * landing page (/blog and empty collection hubs) must have before it is
+ * indexed and listed in the sitemap. INDEXABLE_ITEM_MINIMUM_BY_ROUTE
+ * overrides that default for specific paths: /gifts is a curated landing
+ * page, so it becomes indexable at 2 published gift guides. Every other
+ * route stays at 3. Counts are computed at render time so noindex lifts
+ * automatically once a route reaches its minimum.
  */
 
 export const TITLE_SUFFIX = " | Satoshi Finds";
@@ -19,11 +22,28 @@ export const TITLE_MAX = 60;
 export const DESCRIPTION_MIN = 70;
 export const DESCRIPTION_MAX = 160;
 
-/** Thin landing pages stay noindex,follow until they reach this many published items. */
+/** Default minimum published items before a thin landing page is indexed. */
 export const INDEXABLE_ITEM_MINIMUM = 3;
 
-export function isIndexableCount(count) {
-  return Number(count) >= INDEXABLE_ITEM_MINIMUM;
+/**
+ * Per-route overrides of INDEXABLE_ITEM_MINIMUM.
+ * /gifts is a curated seasonal landing page, so a lower threshold is enough.
+ * Unlisted routes, including /blog and collection hubs, stay at the default of 3.
+ */
+export const INDEXABLE_ITEM_MINIMUM_BY_ROUTE = {
+  "/gifts": 2,
+};
+
+/** Indexable minimum for a path, falling back to INDEXABLE_ITEM_MINIMUM. */
+export function indexableItemMinimum(path) {
+  if (path && Object.prototype.hasOwnProperty.call(INDEXABLE_ITEM_MINIMUM_BY_ROUTE, path)) {
+    return INDEXABLE_ITEM_MINIMUM_BY_ROUTE[path];
+  }
+  return INDEXABLE_ITEM_MINIMUM;
+}
+
+export function isIndexableCount(count, path) {
+  return Number(count) >= indexableItemMinimum(path);
 }
 
 export function alreadyHasTitleSuffix(title) {
@@ -222,10 +242,10 @@ export function checklistDescription(checklist) {
   );
 }
 
+/** 404 metadata. Robots are omitted so Next.js emits a single `noindex` tag. */
 export function notFoundMetadataInput() {
   return {
     title: "Page not found",
     description: "This page is not in the Satoshi Finds catalog. The URL may be mistyped, or the record may have moved.",
-    robots: { index: false, follow: true },
   };
 }

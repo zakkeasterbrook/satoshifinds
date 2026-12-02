@@ -36,7 +36,7 @@ export default function SiteHeader({ hiddenHrefs = [], showGiftGuide = false }: 
     <header className={`masthead wrap ${styles.header}`} onKeyDown={event => {
       if (event.key === "Escape" && open) { close(); toggle.current?.focus(); }
     }}>
-      <Link href="/" className="brand" onClick={close} aria-label="Satoshi Finds home">
+      <Link href="/" className="brand" onClick={close}>
         <span className="brand-seal">s.</span>
         <span>satoshi finds<span className="brand-caption">RARE FINDS. REAL HISTORY.</span></span>
       </Link>

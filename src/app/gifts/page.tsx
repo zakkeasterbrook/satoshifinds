@@ -28,7 +28,7 @@ export function generateMetadata(): Metadata {
     title,
     description,
     path: "/gifts",
-    robots: isIndexableCount(guides.length) ? undefined : { index: false, follow: true },
+    robots: isIndexableCount(guides.length, "/gifts") ? undefined : { index: false, follow: true },
   });
 }
 
