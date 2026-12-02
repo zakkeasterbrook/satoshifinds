@@ -79,6 +79,8 @@ Valid placeholder keys remain `EBAY`, `BCW`, `ULTRAPRO`, `TCGPLAYER`, `BUYEE`, `
 
 ## What is already scheduled (do not collide)
 
+**Update, 2 December 2026 (PR #31):** every post in the table below that has a slug was published early on 2 December 2026 at the owner's request. The unslugged Growth rows were never written and remain open.
+
 | Date | Stream | Piece | Target keyword |
 | --- | --- | --- | --- |
 | Thu Dec 3 | Batch 1 | Best card sleeves and top loaders for Pokémon cards (`best-card-sleeves-and-top-loaders-for-pokemon-cards`) | best card sleeves for pokemon cards |
@@ -161,6 +163,7 @@ Mon 28 is Growth’s KFC slot, Tue 29 is the No Rarity series post, Thu 31 is Il
 - Moved one day from Tue Dec 29 to clear the No Rarity post. **Distinct companion** to the 17 December Buyee guide, not a second Buyee how-to. Cover search terms, category paths, auction vs buy-it-now, and closing times. Link `how-to-buy-pokemon-cards-from-japan-with-buyee` for account setup, fees and shipping, and do not recap those fees.
 
 **Sat Jan 2 — What size ONE-TOUCH for Pokémon cards**
+- **Written and published early, 2 December 2026 (PR #32).** Slot is free for another post.
 - Category: `pokemon`. Proposed slug: `what-size-one-touch-for-pokemon-cards`.
 - Target keyword: `what size one touch for pokemon cards`.
 - Size and spec post, not a generic “best holders” roundup: 35 pt vs 55 pt vs 75 pt, inner sleeve, vintage holos vs modern, when a magnetic holder is the wrong size. Link the 3 December sleeves guide and the 20 December storage-box post.
