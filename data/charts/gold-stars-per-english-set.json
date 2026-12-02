@@ -1,0 +1,28 @@
+{
+ "post": "gold-star-pokemon-market-after-296k-charizard-sale",
+ "name": "gold-stars-per-english-set",
+ "type": "bar",
+ "title": "27 English Gold Stars, by set",
+ "subtitle": "Original English printings, November 2004 to March 2007.",
+ "unit": "count",
+ "bars": [
+  { "label": "EX Team Rocket Returns (Nov 2004)", "value": 3 },
+  { "label": "EX Deoxys (Feb 2005)", "value": 3 },
+  { "label": "EX Unseen Forces (Aug 2005)", "value": 3 },
+  { "label": "EX Delta Species (Oct 2005)", "value": 3 },
+  { "label": "EX Legend Maker (Feb 2006)", "value": 3 },
+  { "label": "EX Holon Phantoms (May 2006)", "value": 3 },
+  { "label": "EX Crystal Guardians (Aug 2006)", "value": 2 },
+  { "label": "EX Dragon Frontiers (Nov 2006)", "value": 2, "highlight": true },
+  { "label": "EX Power Keepers (Feb 2007)", "value": 3 },
+  { "label": "POP Series 5 (Mar 2007)", "value": 2 }
+ ],
+ "source": "Source: set lists from Pooka (updated Sep 27, 2026) and Pokemon Pricing (Aug 11, 2026), tallied by us; read Dec 2, 2026.",
+ "note": "3+3+3+3+3+3+2+2+3+2 = 27. Japanese Gold Stars are not counted.",
+ "alt": "Bar chart of English Gold Star cards per set: Team Rocket Returns 3, Deoxys 3, Unseen Forces 3, Delta Species 3, Legend Maker 3, Holon Phantoms 3, Crystal Guardians 2, Dragon Frontiers 2, Power Keepers 3, POP Series 5 2; total 27.",
+ "caption": "Original chart by Satoshi Finds, drawn from the figures and sources in this article.",
+ "data_sources": [
+  "https://pooka.app/card-spotlights/gold-star-phenomenon",
+  "https://pokemonpricing.com/how-many-english-pokemon-gold-star-cards-exist-the-27-card-checklist/"
+ ]
+}

@@ -1,0 +1,32 @@
+{
+ "post": "gold-star-pokemon-market-after-296k-charizard-sale",
+ "name": "gold-star-charizard-psa10-2026-sales",
+ "type": "bar",
+ "title": "Gold Star Charizard PSA 10: eight reported sales in 2026",
+ "subtitle": "2006 EX Dragon Frontiers #100, oldest to newest. Prices include buyer's premium.",
+ "unit": "usd",
+ "png": true,
+ "bars": [
+  { "label": "May 2026, Goldin", "sublabel": "reported by CardWire", "value": 195200 },
+  { "label": "Aug 9, Goldin", "sublabel": "Goldin post, Aug 10 UTC", "value": 295850 },
+  { "label": "Sep 6, Fanatics Collect", "sublabel": "reported by CardWire", "value": 384000 },
+  { "label": "Sep 10, Alt", "sublabel": "reported by Dork, The Pack Report", "value": 393000 },
+  { "label": "Oct 25, Fanatics Collect", "sublabel": "reported by Polkastarter", "value": 504000 },
+  { "label": "Oct 25, Goldin", "sublabel": "Goldin post, Oct 26 UTC", "value": 430660 },
+  { "label": "Nov 1, Fanatics Collect", "sublabel": "Sports Illustrated, Polkastarter", "value": 408000 },
+  { "label": "Nov 29, Goldin", "sublabel": "Goldin lot page, 26 bids", "value": 296188, "highlight": true }
+ ],
+ "source": "Sources: Goldin lot page and Goldin posts on X; CardWire, Dork, Polkastarter, Sports Illustrated (linked in this article), read Dec 2, 2026.",
+ "note": "Different copies, different auction houses. Not a price index.",
+ "alt": "Bar chart of eight reported PSA 10 Gold Star Charizard sales in 2026: May Goldin 195,200 dollars; Aug 9 Goldin 295,850; Sep 6 Fanatics 384,000; Sep 10 Alt 393,000; Oct 25 Fanatics 504,000; Oct 25 Goldin 430,660; Nov 1 Fanatics 408,000; Nov 29 Goldin 296,188.",
+ "caption": "Original chart by Satoshi Finds, drawn from the figures and sources in this article.",
+ "data_sources": [
+  "https://goldin.co/item/2006-pokemon-ex-dragon-frontiers-gold-star-holo-100-charizard-psa-gem7jyze",
+  "https://x.com/GoldinCo/status/2086652530323247556",
+  "https://x.com/GoldinCo/status/2114562322261827945",
+  "https://cardwire.com/wire/2026-10-08-psa-10-gold-star-charizard-sales-nearly",
+  "https://readdork.com/gaming/torchic-gold-star-pokemon-card-auction-2-7-million-c788adbd71",
+  "https://polkastarter.com/blog/pokemon-card-sales-november-2026",
+  "https://www.si.com/collectibles/mew-leads-weekly-tcg-sales-as-naruto-cracks-top-five"
+ ]
+}

@@ -1,0 +1,24 @@
+{
+ "post": "gold-star-pokemon-market-after-296k-charizard-sale",
+ "name": "goldin-gold-star-oct-vs-nov-2026",
+ "type": "bar",
+ "title": "Two Gold Stars at Goldin, five weeks apart",
+ "subtitle": "PSA 10, Goldin, price with premium. Different copies of each card.",
+ "unit": "usd",
+ "bars": [
+  { "label": "Mudkip, Oct 25", "sublabel": "29 bids", "value": 610000 },
+  { "label": "Mudkip, Nov 29", "sublabel": "32 bids", "value": 436488, "highlight": true },
+  { "label": "Charizard, Oct 25", "sublabel": "Goldin post", "value": 430660 },
+  { "label": "Charizard, Nov 29", "sublabel": "26 bids", "value": 296188, "highlight": true }
+ ],
+ "source": "Source: Goldin lot pages, auction results page and GoldinCo post on X, linked in this article, read Dec 2, 2026.",
+ "note": "Mudkip is 28.4% lower and Charizard 31.2% lower. Two cards, two dates: a comparison, not a trend.",
+ "alt": "Bar chart: Gold Star Mudkip PSA 10 at Goldin sold for 610,000 dollars on Oct 25 and 436,488 on Nov 29; Gold Star Charizard PSA 10 sold for 430,660 on Oct 25 and 296,188 on Nov 29.",
+ "caption": "Original chart by Satoshi Finds, drawn from the figures and sources in this article.",
+ "data_sources": [
+  "https://goldin.co/item/2004-pokemon-ex-team-rocket-returns-gold-star-holo-107-mudkip-psa-gemaproi",
+  "https://goldin.co/buy/auction?page=1&sort=Highest_Bids&number_of_lots=24&lot_view=grid&show_only=Sold%20Items&Auctions=202610-3017-4307-582ceee6-4951-41c8-8b84-c5decc1e97d3",
+  "https://x.com/GoldinCo/status/2114562322261827945",
+  "https://goldin.co/item/2006-pokemon-ex-dragon-frontiers-gold-star-holo-100-charizard-psa-gem7jyze"
+ ]
+}

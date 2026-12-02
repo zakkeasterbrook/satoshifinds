@@ -1,0 +1,25 @@
+{
+ "post": "gold-star-pokemon-market-after-296k-charizard-sale",
+ "name": "goldin-fall-elite-gold-star-psa10-lots",
+ "type": "bar",
+ "title": "Gold Star PSA 10 lots at Goldin's Fall TCG Elite",
+ "subtitle": "Closed Nov 29, 2026. Price with 22% buyer's premium.",
+ "unit": "usd",
+ "bars": [
+  { "label": "Rayquaza, EX Deoxys #107", "sublabel": "EU print, 53 bids", "value": 1689700 },
+  { "label": "Mudkip, Team Rocket Returns #107", "sublabel": "32 bids", "value": 436488 },
+  { "label": "Umbreon, POP Series 5 #17", "sublabel": "18 bids", "value": 341600 },
+  { "label": "Charizard, Dragon Frontiers #100", "sublabel": "26 bids", "value": 296188, "highlight": true },
+  { "label": "Mewtwo, Holon Phantoms #103", "sublabel": "24 bids", "value": 152500 }
+ ],
+ "source": "Source: Goldin auction results pages and lot pages linked in this article, read Dec 2, 2026.",
+ "note": "Selected lots from Goldin's results pages, not a complete list of the auction's Gold Stars.",
+ "alt": "Bar chart of Gold Star PSA 10 lots at Goldin's Fall TCG Elite: Rayquaza 1,689,700 dollars; Mudkip 436,488; Umbreon 341,600; Charizard 296,188; Mewtwo 152,500.",
+ "caption": "Original chart by Satoshi Finds, drawn from the figures and sources in this article.",
+ "data_sources": [
+  "https://goldin.co/buy/auction?page=1&sort=Highest_Bids&number_of_lots=24&lot_view=grid&show_only=Sold%20Items&Auctions=202610-3017-4307-582ceee6-4951-41c8-8b84-c5decc1e97d3",
+  "https://goldin.co/buy/auction?page=2&sort=Highest_Bids&number_of_lots=24&lot_view=grid&show_only=Sold%20Items&Auctions=202610-3017-4307-582ceee6-4951-41c8-8b84-c5decc1e97d3",
+  "https://goldin.co/item/2007-pokemon-pop-series-5-gold-star-17-umbreon-psa-gem-mt-101pb4o",
+  "https://goldin.co/item/2006-pokemon-ex-dragon-frontiers-gold-star-holo-100-charizard-psa-gem7jyze"
+ ]
+}
