@@ -39,8 +39,8 @@ export default function Home() {
       {isDecemberInNewYork() && (
         <aside className={styles.seasonal} aria-label="Seasonal gift guide">
           <div className={styles.container}>
-            <span>GIVING TO A COLLECTOR?</span>
-            <Link href="/gifts">Find a Pokémon gift by age and budget</Link>
+            <span>CHRISTMAS GIFT GUIDE</span>
+            <Link href="/gifts">Compare Pokémon gifts, 30th Celebration boxes and last-minute options</Link>
           </div>
         </aside>
       )}

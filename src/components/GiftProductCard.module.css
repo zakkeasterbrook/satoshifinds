@@ -1,0 +1,253 @@
+.card {
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+  height: 100%;
+  padding: clamp(20px, 2.4vw, 30px);
+  border: 1px solid #cbd3c3;
+  border-top: 4px solid #28513f;
+  border-radius: 6px;
+  background: #fcfaf3;
+  color: #203c2f;
+  font-size: 1rem;
+  line-height: 1.65;
+  overflow-wrap: anywhere;
+}
+
+.card .header,
+.card .body,
+.card .footer {
+  min-width: 0;
+}
+
+.card .bestFor {
+  margin: 0 0 12px;
+  color: #365343;
+  font-size: 0.875rem;
+  font-weight: 700;
+  line-height: 1.5;
+}
+
+.card .title {
+  margin: 0 0 15px;
+  color: #193c2e;
+  font: 1.75rem/1.17 Georgia, "Times New Roman", serif;
+  letter-spacing: -0.025em;
+  text-wrap: balance;
+}
+
+.card .summary {
+  margin: 0;
+  color: #435548;
+  font-size: 1rem;
+  line-height: 1.65;
+}
+
+.card .disclosure {
+  margin: 18px 0 0;
+  padding: 12px 14px;
+  border-left: 3px solid #7c906e;
+  background: #edf0e5;
+  color: #334b3d;
+  font-size: 0.875rem;
+  line-height: 1.6;
+}
+
+.card a {
+  color: #234e3c;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+.card a:hover {
+  text-decoration-thickness: 2px;
+}
+
+.card a:focus-visible,
+.card summary:focus-visible {
+  outline: 3px solid #9b512d;
+  outline-offset: 4px;
+}
+
+.card .figure {
+  margin: 20px 0 0;
+}
+
+.card .photoLink {
+  display: block;
+  border: 1px solid #d4dacd;
+  border-radius: 4px;
+  background: #ffffff;
+  overflow: hidden;
+}
+
+.card .photoLink img {
+  display: block;
+  width: 100%;
+  height: auto;
+  max-height: 300px;
+  aspect-ratio: 4 / 3;
+  object-fit: contain;
+  padding: 16px;
+}
+
+.card .photoDestination {
+  display: block;
+  padding: 9px 14px;
+  border-top: 1px solid #e1e5db;
+  font-size: 0.875rem;
+  line-height: 1.5;
+  text-align: center;
+}
+
+.card .credit {
+  margin-top: 9px;
+  color: #566153;
+  font-size: 0.875rem;
+  line-height: 1.6;
+}
+
+.card .facts {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin: 20px 0 17px;
+  font-size: 0.875rem;
+  line-height: 1.5;
+}
+
+.card .facts span {
+  padding: 5px 10px;
+  border: 1px solid #ccd6c4;
+  border-radius: 3px;
+  background: #f0f3e8;
+  color: #2a4a37;
+}
+
+.card .contents {
+  padding: 13px 0;
+  border-top: 1px solid #d8dece;
+  border-bottom: 1px solid #d8dece;
+  font-size: 1rem;
+}
+
+.card .contents summary {
+  cursor: pointer;
+  font-weight: 700;
+  color: #254b39;
+}
+
+.card .contents ul {
+  margin: 12px 0 2px;
+  padding-left: 21px;
+  color: #435548;
+  font-size: 1rem;
+  line-height: 1.6;
+}
+
+.card .contents li + li {
+  margin-top: 7px;
+}
+
+.card .watchFor {
+  margin: 17px 0;
+  color: #435548;
+  font-size: 1rem;
+  line-height: 1.65;
+}
+
+.card .watchFor strong {
+  color: #294633;
+}
+
+.card .dates {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+  margin: 0 0 20px;
+  color: #566153;
+  font-size: 0.875rem;
+  line-height: 1.6;
+}
+
+.card .footer {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  margin-top: auto;
+}
+
+.card .footer .disclosure {
+  width: 100%;
+  margin: 0 0 12px;
+}
+
+.card .shopButton {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 48px;
+  max-width: 100%;
+  width: 100%;
+  padding: 12px 18px;
+  border: 1px solid #234e3c;
+  border-radius: 4px;
+  background: #234e3c;
+  color: #fffef5;
+  font-size: 1rem;
+  font-weight: 700;
+  line-height: 1.4;
+  text-align: center;
+  text-decoration: none;
+}
+
+.card .shopButton:hover {
+  background: #153c2c;
+  color: #fffef5;
+}
+
+.card .searchNote {
+  margin: 10px 0 14px;
+  color: #566153;
+  font-size: 0.875rem;
+  line-height: 1.6;
+}
+
+.card .officialLink {
+  display: inline-block;
+  padding: 7px 0;
+  font-size: 0.875rem;
+  font-weight: 600;
+  line-height: 1.5;
+}
+
+.card.compact {
+  height: auto;
+  margin: 26px 0;
+}
+
+@media (min-width: 700px) {
+  .compact .shopButton {
+    width: auto;
+    min-width: 230px;
+  }
+
+  .compact .photoLink img {
+    max-height: 340px;
+  }
+}
+
+@media (max-width: 380px) {
+  .card {
+    padding: 18px;
+  }
+
+  .card .title {
+    font-size: 1.5rem;
+  }
+
+  .card .facts {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+}

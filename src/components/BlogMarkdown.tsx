@@ -18,7 +18,7 @@ const nodeText = (node?: HastNode): string =>
 type LedgerImage = { file: string; alt?: string; caption: string };
 const ledger = new Map((imageRights.images as LedgerImage[]).map((entry) => [entry.file, entry]));
 
-export default function BlogMarkdown({ content, affiliateUrls }: { content: string; affiliateUrls: string[] }) {
+export default function BlogMarkdown({ content, affiliateUrls, placement = "blog" }: { content: string; affiliateUrls: string[]; placement?: string }) {
   const sponsored = new Set(affiliateUrls);
   const hasAmazonLinks = affiliateUrls.some((href) => {
     const hostname = new URL(href).hostname;
@@ -114,7 +114,7 @@ export default function BlogMarkdown({ content, affiliateUrls }: { content: stri
             );
           },
           // ```youtube and ```x-post fences become embeds (see src/lib/blog-embeds.mjs).
-          pre: ({ node, children }) => embedFromPre(node as never) ?? <pre>{children}</pre>,
+          pre: ({ node, children }) => embedFromPre(node as never, placement) ?? <pre>{children}</pre>,
           table: ({ children }) => <div className="table-scroll"><table>{children}</table></div>,
         }}
       >

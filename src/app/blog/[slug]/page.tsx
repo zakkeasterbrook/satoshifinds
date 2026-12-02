@@ -183,7 +183,7 @@ export default async function BlogPostPage({ params }: { params: Promise<{ slug:
             </ol>
           </nav>
         )}
-        <BlogMarkdown content={post.content} affiliateUrls={post.affiliateUrls} />
+        <BlogMarkdown content={post.content} affiliateUrls={post.affiliateUrls} placement={`blog-${post.slug}`} />
         <CollectorNextStep tags={post.tags} />
         <PostShare url={shareUrl} title={post.title} image={pinImage} variant="end" />
         <footer className="article-end">

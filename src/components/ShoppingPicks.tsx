@@ -61,6 +61,9 @@ export default function ShoppingPicks({
                 {pick.consideration}
               </p>
               <div className={styles.actions}>
+                {link.affiliate ? <p className={styles.cardDisclosure}>
+                  We may earn a commission if you buy through this Amazon link.
+                </p> : null}
                 <a
                   className={styles.amazonLink}
                   href={link.href}

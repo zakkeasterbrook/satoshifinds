@@ -1,8 +1,8 @@
 ---
-title: "Last-minute Pokémon gifts: pickup, gift cards, digital options and IOUs (2026)"
-description: "Last-minute Pokémon gifts for Christmas 2026: in-store pickup, real gift card options, free Pokémon TCG Live, printable IOU ideas and the final shipping cutoffs."
+title: "Last-minute Pokémon Christmas gifts: pickup, eGift cards and useful backup plans"
+description: "Need a Pokémon gift quickly? Compare confirmed pickup, eGift-card restrictions, free TCG Live and printable gift notes for Christmas 2026."
 seoTitle: "Last-Minute Pokémon Gifts for Christmas 2026"
-seoDescription: "Last-minute Pokémon gifts for Christmas 2026: in-store pickup, gift card options, free Pokémon TCG Live, printable IOUs and final shipping cutoffs."
+seoDescription: "Find last-minute Pokémon gifts: confirmed store pickup, eGift-card rules, free TCG Live, printable gift notes and 2026 Christmas shipping dates."
 date: "2026-12-02"
 updated: "2026-12-02"
 author: "Satoshi"
@@ -14,91 +14,153 @@ giftBudgets: ["under-25", "under-50", "under-100"]
 heroImage: "/images/blog/last-minute-pokemon-gifts-2026/poke-mon-center-shibuya-52506444605.jpg"
 heroAlt: "The interior of the Pokémon Center Shibuya store, lit in blue, with shoppers browsing"
 ---
-**Short version.** If it is mid-December and nothing is wrapped, there are four reliable options: pick something up in a store, send a gift card by email, point your child to the free Pokémon TCG Live game, or wrap an IOU for something that will arrive after Christmas. Shipping cutoffs for packages are close or past: USPS Ground Advantage is **December 17**, Priority Mail **December 18** and Priority Mail Express **December 19**. This is the short companion to our full [Pokémon gifts for kids guide](/blog/pokemon-gifts-for-kids-2026). Facts and prices below were read on **2 December 2026**; stock and sale prices change daily, so confirm before you pay.
+**When the gift needs to be ready soon, start with the delivery method.** A product that looks perfect online is useful only if you can receive it in time. Your practical options are a confirmed local pickup, an emailed gift card for the correct store, time together playing the free Pokémon TCG Live game, or a clearly written promise to choose something later.
 
-## In-store pickup
+This guide was checked on **December 2, 2026**. Check current stock, dispatch and delivery estimates when you buy. For product contents and recipient recommendations, start with our [Pokémon Christmas gifts for kids guide](/blog/pokemon-gifts-for-kids-2026).
 
-Pokémon Center's own gift card page says its gift cards [cannot be used at pop-up stores or physical retailers](https://support.pokemoncenter.com/hc/en-us/articles/20921593144852-Pok%C3%A9mon-Center-Gift-Card-FAQ), and its standard shipping to the continental US is listed at [5 to 7 business days](https://www.pokemoncenter.com/shipping), so counting from December 16 it is too tight to rely on. For something physical, a store that offers pickup is the safer route: use the retailer's own site to check your local store's stock and the pickup option before you leave, and remember that local game stores may stock sets that big retailers have sold out of. Call before you drive.
+## Pick the right last-minute route
+
+| What you need | Best starting point | Check before committing |
+| --- | --- | --- |
+| A physical gift to hand over today | Local store pickup | Wait for the ready-for-pickup message, and confirm the location and collection deadline. |
+| A flexible gift sent by email | TCGplayer gift card; Pokémon Center only after checking payment service has resumed | Correct store, recipient email and redemption timing. Pokémon Center reported gift-card payments unavailable on December 2. |
+| Something you can do together | Pokémon TCG Live and its tutorial | Compatible device, download time and appropriate account setup. |
+| One exact product that cannot arrive in time | A printed gift note with a budget | State that the item will be chosen or delivered later; avoid promising an unconfirmed date. |
+
+These are editorial suggestions. Availability is specific to the store, seller and delivery address.
+
+## Physical gifts: confirm pickup before you travel
+
+Start with nearby established retailers or a local card shop. Search for the exact product, select the correct store and check whether **pickup** is offered for that item. An “in stock” result somewhere in a retailer's network is not a pickup confirmation for your local branch.
+
+1. Choose the exact product, language and edition.
+2. Check who actually sells it; marketplace listings on a retailer's website may follow different fulfilment rules.
+3. Read the pickup estimate and any collection requirements.
+4. Wait until the order is ready, then check the store's holiday hours.
+5. Keep the receipt and review the product's return terms.
 
 ![Shoppers walking into the Pokémon Center store in Singapore](/images/blog/last-minute-pokemon-gifts-2026/pokemon-center-singapore.jpg)
 
-Pickup from an established retailer gives you a seller and a receipt to check; it does not automatically authenticate the product. Pokémon Support flags [packs priced dramatically below the suggested retail price](https://support.pokemon.com/hc/en-us/articles/360002068953-Did-I-purchase-fake-or-counterfeit-cards) as a counterfeit warning. Check who is selling the item, including marketplace sellers on retail websites, and keep the receipt.
+The photograph is a contextual view of a Pokémon store in Singapore; it does not indicate US pickup availability. Pokémon Center's [gift-card FAQ](https://support.pokemoncenter.com/hc/en-us/articles/20921593144852-Pok%C3%A9mon-Center-Gift-Card-FAQ) says its eGift cards are for online purchases, so do not assume they can pay for a physical shop visit.
 
-What to look for: the newest Delta Reign Elite Trainer Box was selling around $82.67 on TCGplayer on December 2 against a $49.99 distributor list price ([Pitt Poke Research](https://www.pittpokeresearch.com/pokemon-set/Delta-Reign); [Printed Price](https://printedprice.com/releases/delta-reign)), so compare older 2026 sets, a Mini Tin or a ready-to-play deck as well. The [30th Celebration Binder Collection](https://www.pokemon.com/us/pokemon-tcg/product-gallery/30th-celebration-binder-collection) is listed for a December 4 US release, after this guide's December 2 research date. It includes a 9-pocket binder and 5 booster packs. Confirm that your store has released stock ready for pickup; a release date is not a stock promise.
+### What to look for on the shelf
 
-If you are comparing online delivery with pickup, [Search Amazon for a Delta Reign Elite Trainer Box]({{AFFILIATE:AMAZON:https://www.amazon.com/s?k=Pokemon+TCG+Delta+Reign+Elite+Trainer+Box}}) or [Search Amazon for the 30th Celebration Binder Collection]({{AFFILIATE:AMAZON:https://www.amazon.com/s?k=Pokemon+TCG+30th+Celebration+Binder+Collection}}). These links open search results, which can include other products or preorders. Match the language, edition and sealed condition, check the seller, and use the delivery estimate for your address at checkout; this guide does not promise Christmas arrival.
+For a new player, ask about **Battle Academy** or **My First Battle**. For someone who enjoys opening packs, compare a **Mini Tin**, a **Booster Bundle**, or the correct **Sylveon ex/Greninja ex Box**. For a child with loose cards, a compatible binder and sleeves can be a useful present. The [full gift guide](/blog/pokemon-gifts-for-kids-2026) explains the differences.
 
-## Gift cards: what actually exists
+The **30th Celebration Binder Collection** combines a 9-pocket binder with five packs. [Target's US listing](https://www.target.com/p/-/A-1010892074) gives a **December 4, 2026 release date**, two days after this guide's research date. Before release, watch for preorder wording; afterward, still confirm that the seller has stock ready to fulfil. A release date is not a delivery commitment.
 
-- **Pokémon Center eGift card.** Per [Pokémon Center Support](https://support.pokemoncenter.com/hc/en-us/articles/20921593144852-Pok%C3%A9mon-Center-Gift-Card-FAQ) (accessed 2026-12-02), it arrives by email with a "claim" button, works only on pokemoncenter.com for online purchases, cannot be used for preorders, cannot be reloaded, and only one card can be used per order. It does not expire, though a code may need reactivating through customer service after five years unused. Cards are sold for the US, Canada and the UK and must be used on the matching regional site.
-- **TCGplayer gift card.** [TCGplayer's help page](https://help.tcgplayer.com/hc/en-us/articles/225681128-Buying-and-Redeeming-Gift-Cards) says the card is emailed, either immediately or on a date you choose up to a year ahead, and the recipient redeems it into store credit, which may take up to 24 hours to post. Cards cannot be reloaded or redeemed for cash, per its [terms](https://help.tcgplayer.com/hc/en-us/articles/213705027-How-Do-Store-Credit-Gift-Cards-Work). It suits an older kid or teen who wants to pick single cards on [TCGplayer]({{AFFILIATE:TCGPLAYER}}).
-- **eBay gift cards.** eBay's [gift card page](https://www.ebay.com/giftcards) says eBay stopped selling them online from August 3, so look elsewhere. Existing cards still work and do not expire. If you or a relative already holds one, it can be used toward [Pokémon cards on eBay]({{EBAY:Pokemon cards}}).
+If you are comparing online delivery with pickup, [Search Amazon for a Delta Reign Elite Trainer Box]({{AFFILIATE:AMAZON:https://www.amazon.com/s?k=Pokemon+TCG+Delta+Reign+Elite+Trainer+Box}}) or [Search Amazon for the 30th Celebration Binder Collection]({{AFFILIATE:AMAZON:https://www.amazon.com/s?k=Pokemon+TCG+30th+Celebration+Binder+Collection}}). These links open searches that may include other products or preorders. Match the full product name, language and sealed contents, then check the seller and checkout delivery estimate for your address.
 
-A gift card needs a short note and a small physical item. A pack of sleeves or a toploader set tucked into the card works well. Ultra PRO's [100 penny sleeves]({{AFFILIATE:ULTRAPRO:https://ultrapro.com/products/100ct-penny-sleeves-2-5-x-3-5-soft-trading-card-protectors}}) were $3.19 on sale ($3.99 regular) on December 2, and its [25 toploaders]({{AFFILIATE:ULTRAPRO:https://ultrapro.com/products/3-inch-x-4-inch-clear-regular-toploaders-25ct-for-standard-size-cards}}) were $5.99.
+If you are comparing online alternatives, use the [product cards in our Christmas gift finder](/gifts) and verify the listing's arrival estimate for your address. Holiday urgency is not a reason to skip the seller and contents checks.
 
-[Search Amazon for Ultra PRO 100-count penny sleeves]({{AFFILIATE:AMAZON:https://www.amazon.com/s?k=Ultra+Pro+Penny+Sleeves+100+standard+cards}}) or [Search Amazon for Ultra PRO 3 × 4-inch 35pt top loaders]({{AFFILIATE:AMAZON:https://www.amazon.com/s?k=Ultra+Pro+3x4+35pt+Toploaders+25}}) to compare the same types of supplies. Check pack counts and the current total; the prices above are from Ultra PRO's own store.
+## Pokémon gift cards: the rules that change the choice
 
-## Digital: Pokémon TCG Live
+### Pokémon Center eGift cards
 
-[Pokémon TCG Live](https://www.pokemon.com/uk/pokemon-video-games/pokemon-trading-card-game-live) is described by Pokémon as a free-to-download, free-to-play online version of the Pokémon Trading Card Game for Windows, Mac, iPad, Android tablets and mobile devices, played with a free Pokémon Trainer Central account. It has an interactive tutorial, which Pokémon's [parents' page](https://parents.pokemon.com/en-us/trading-card-game/) recommends as a way to learn the basics, and the game enforces the rules for you. That makes it a legitimate last-minute gift: nothing to buy, but a good way to try the game before a child gets cards.
+**December 2 service notice:** [Pokémon Center says gift-card payments are temporarily unavailable](https://support.pokemoncenter.com/hc/en-us/articles/56021603623444-Notice). Check that this payment option has resumed before choosing a card for someone who needs to use it immediately. The notice concerns payment; it does not say that purchasing or emailing gift cards has stopped.
+
+[Pokémon Center's official FAQ](https://support.pokemoncenter.com/hc/en-us/articles/20921593144852-Pok%C3%A9mon-Center-Gift-Card-FAQ) describes the usual rules: email delivery with a claim link, use on the same US, Canadian or UK regional store where purchased, and online purchases only. Cards **cannot pay for preorders**, and only one gift card can be used per order.
+
+Once gift-card payments are available, this can suit someone who wants to choose their own Pokémon merchandise. Check the recipient's region and email address, and verify the delivery email arrived. The gift card does not reserve any product or guarantee stock. Check the official [Pokémon Center store](https://www.pokemoncenter.com/) and its service notice before making this your last-minute plan.
+
+### TCGplayer gift cards
+
+[TCGplayer's instructions](https://help.tcgplayer.com/hc/en-us/articles/225681128-Buying-and-Redeeming-Gift-Cards) allow email delivery immediately or on a selected date up to a year ahead. The recipient redeems the code into their TCGplayer account, and the store-credit balance can take **up to 24 hours** to appear. Its [terms](https://help.tcgplayer.com/hc/en-us/articles/213705027-How-Do-Store-Credit-Gift-Cards-Work) explain eligible uses and restrictions.
+
+It is a useful choice for someone who wants to select individual cards on [TCGplayer]({{AFFILIATE:TCGPLAYER}}). For a younger child, have the parent handle the account and purchase. Do not promise that an emailed code will be ready to spend the instant it arrives.
+
+### eBay gift cards: use existing balances, check the phaseout
+
+[eBay's current guidance](https://www.ebay.com/help/buying/paying-items/ebay-gift-cards?id=4640) says its gift-card availability began phasing out on **August 3, 2026**, and that digital eBay gift cards could no longer be purchased as of **September 24, 2026**. Existing cards remain valid under their terms; some retailers may have remaining inventory.
+
+For a new digital gift, check TCGplayer's delivery and redemption timing above; consider Pokémon Center only after confirming gift-card payments have resumed. If the recipient already has eBay gift-card credit, they can compare eligible [Pokémon cards on eBay]({{EBAY:Pokemon cards English}}) and check redemption at checkout.
+
+**Email delivery avoids parcel transit, but it is not risk-free.** Address mistakes, filtering, payment review and redemption delays can still intervene. Buy through the official merchant, keep the confirmation and check that the recipient can access the gift.
+
+For a small physical extra, [Search Amazon for Ultra PRO 100-count penny sleeves]({{AFFILIATE:AMAZON:https://www.amazon.com/s?k=Ultra+Pro+Penny+Sleeves+100+standard+cards}}) or [Search Amazon for Ultra PRO 3 × 4-inch 35pt top loaders]({{AFFILIATE:AMAZON:https://www.amazon.com/s?k=Ultra+Pro+3x4+35pt+Toploaders+25}}). Check pack counts, dimensions, compatibility with the recipient's storage and the current checkout total. These search links do not establish delivery by your deadline.
+
+## A free option: make the gift time together playing
+
+[Pokémon TCG Live](https://www.pokemon.com/uk/pokemon-video-games/pokemon-trading-card-game-live) is Pokémon's free-to-play digital card game. The [official parents' guide](https://parents.pokemon.com/en-us/trading-card-game/) points new players toward its interactive tutorial. The meaningful gift can be an afternoon learning together, with a written invitation and a device ready to use.
 
 ```youtube
 id: 4Fau6-dsnyc
 caption: The official trailer for Pokémon Trading Card Game Live.
 ```
 
-If you do buy a physical product, code cards inside specially marked products can be redeemed for digital items. [Pokémon Support](https://support.pokemon.com/hc/en-us/articles/6488400519444-Code-Card-Redemption-FAQ) explains the steps: in the app go to Shop and choose Redeem (on Android or desktop), or redeem on the Pokémon TCG Live website with the same account. A booster pack code gives a digital pack from the same expansion, not necessarily the same cards, and only specially marked products contain a code. Pokémon's [Elite Trainer Box page](https://www.pokemon.com/us/pokemon-tcg/product-gallery/mega-evolution-pitch-black-elite-trainer-box) lists a code card for the game.
+Check the current device and account requirements, and let the parent handle setup for a child. You can personalise the invitation with a time to play together and a favourite Pokémon to learn about.
 
-## Printable "IOU" ideas
+Specially marked physical products may also include code cards. Pokémon's [Code Card Redemption FAQ](https://support.pokemon.com/hc/en-us/articles/6488400519444-Code-Card-Redemption-FAQ) explains that a booster code unlocks a digital pack from the same expansion, **not necessarily the same cards** as the physical pack. It also explains how to redeem on the official website or in the supported app versions. Do not buy a code-only listing when you mean to give physical cards.
 
-When the gift cannot arrive by December 25, put the promise on a card. Print or hand-write one of these:
+## Three gift notes you can print or write by hand
+
+Choose a budget you are comfortable with and make the plan specific. These are personal promises, not store-issued vouchers.
+
+### A binder and an organising afternoon
+
+“Let's give your cards a proper home. We'll choose a binder together, with a budget of $____, and spend an afternoon organising your favourite Pokémon.”
+
+Compare a complete [ECLIPSE 9-Pocket PRO-BINDER]({{AFFILIATE:ULTRAPRO:https://ultrapro.com/products/eclipse-9-pocket-pro-binder-jet-black}}) with other suitable binders. Its pockets are built in; separate ring-binder pages are a different system. Our [binder guide](/blog/best-binders-for-vintage-pokemon-cards) helps you check compatibility.
+
+[Search Amazon for the Ultra PRO ECLIPSE 9-Pocket PRO-BINDER]({{AFFILIATE:AMAZON:https://www.amazon.com/s?k=Ultra+Pro+Eclipse+9+Pocket+Pro+Binder}}). Match the complete album rather than loose pages, and choose the colour and delivery plan with the recipient.
+
+### One exact card they choose
+
+“This is your invitation to pick one Pokémon card together, up to $____ including delivery. Bring me the card name, number or a picture, and we'll find the version you mean.”
+
+Use the [sold-listing guide](/blog/how-to-value-pokemon-cards-ebay-sold-listings) to compare prices and the [PSA verification checklist](/blog/how-to-verify-psa-graded-pokemon-cards-before-buying) for a graded card. A shared choice avoids buying the wrong print of a favourite Pokémon.
+
+### A pack-opening day after Christmas
+
+“We'll choose a sealed Pokémon product together after Christmas, with a total budget of $____. Then we'll open it and sort the cards together.”
+
+If the recipient wants Japanese products, read our [Buyee guide](/blog/how-to-buy-pokemon-cards-from-japan-with-buyee) before ordering. A proxy purchase adds a seller-to-warehouse stage, processing and international delivery; use the actual estimate rather than promising a January arrival date you cannot confirm.
 
 ```youtube
 id: eKC5PlYoboE
-caption: The Pokémon Company's own getting-started video: a good thing to send with an IOU.
+caption: The Pokémon Company's getting-started video to share with a new player.
 ```
 
-- **IOU: One Binder.** "This card is good for one Pokémon binder and an afternoon organising your collection." The [ECLIPSE 9-Pocket PRO-BINDER]({{AFFILIATE:ULTRAPRO:https://ultrapro.com/products/eclipse-9-pocket-pro-binder}}) includes its own pockets and was $16.19 on sale ($26.99 regular) on December 2. For a separate 3-ring album, [25 Platinum Series pages]({{AFFILIATE:ULTRAPRO:https://ultrapro.com/products/platinum-series-9-pocket-pages-25ct-for-standard-size-cards}}) were $7.69 on sale ($10.99 regular). These are different binder systems, not a bundle. Ultra PRO lists Ground Advantage at 5 to 7 days, Standard at 3 to 5 and Expedited at 1 to 3, excluding processing.
-- **IOU: Six Packs.** "Good for one Booster Bundle of your choice." A bundle holds [6 booster packs](https://www.pokemon.com/us/pokemon-tcg/product-gallery/mega-evolution-chaos-rising-booster-bundle).
-- **IOU: A Card from Japan.** "We pick one together, and it arrives in January." Buyee's [shipping page](https://www.buyee.jp/helpcenter/guide/shipping-method?lang=en) (accessed 2026-12-02) lists typical EMS delivery of 4 to 8 days after shipping, on top of the time for the seller to reach Buyee's warehouse. Buyee's [notices](https://buyee.jp/information/public/list?lang=en) show a site maintenance window on December 16 (JST). Start at [Buyee]({{AFFILIATE:BUYEE}}) and check its fees first.
+## Christmas 2026 shipping dates
 
-For the binder IOU, [Search Amazon for the Ultra PRO ECLIPSE 9-Pocket PRO-BINDER]({{AFFILIATE:AMAZON:https://www.amazon.com/s?k=Ultra+Pro+Eclipse+9+Pocket+Pro+Binder}}). Match the complete album rather than loose pages, and choose the colour and delivery date with the recipient.
+These are carrier guidance for the stated services, checked **December 2, 2026**. They describe when a parcel is handed to a carrier, not when an online order is placed. Processing time comes first, and destination-specific conditions matter.
 
-## Final shipping cutoffs (read 2026-12-02)
-
-| Carrier | Date or rule |
+| Carrier | Published send-by guidance |
 | --- | --- |
-| [USPS](https://www.usps.com/holiday/holiday-shipping-dates.htm) (lower 48, arrival before Dec 25) | Ground Advantage and First-Class Mail Dec 17; Priority Mail Dec 18; Priority Mail Express Dec 19 |
-| [FedEx](https://www.fedex.com/content/dam/fedex/us-united-states/services/2026_Peak_Last_Day_to_ship.pdf) (arrival by Dec 24) | Express Saver Dec 21; 2Day Dec 22; Priority and Standard Overnight Dec 23; Ground and Home Delivery run to Dec 23 for 1-day transit |
-| [UPS](https://www.ups.com/us/en/support/shipping-support/shipping-services/holiday-shipping-schedule) | Closed Dec 25; Air pickup on Dec 24 only if prearranged by Dec 18; check transit at ups.com/ctc |
-| [Pokémon Center](https://www.pokemoncenter.com/shipping) | Standard 5 to 7 business days; no 2026 holiday order-by list found on Dec 2 |
+| [USPS](https://www.usps.com/holidayshippingdates/) | For expected delivery before December 25 in the lower 48: Ground Advantage and First-Class Mail **December 17**; Priority Mail **December 18**; Priority Mail Express **December 19**. |
+| [FedEx](https://www.fedex.com/content/dam/fedex/us-united-states/services/2026_Peak_Last_Day_to_ship.pdf) | For scheduled December 24 delivery: Express Saver **December 21**; 2Day **December 22**; specified Overnight services **December 23**. Ground/Home Delivery deadlines vary with route length. |
+| [UPS](https://www.ups.com/us/en/support/shipping-support/shipping-services/holiday-shipping-schedule) | The year-end schedule lists 3 Day Select **December 21**, 2nd Day Air **December 22**, and Next Day Air **December 23** for December 24 delivery; check the live transit estimate and service modifications. Ground has no single nationwide cutoff. |
 
 ![Timeline of 2026 holiday shipping cutoffs: USPS Ground Advantage and First-Class Dec 17, Priority Mail Dec 18, Priority Mail Express Dec 19; FedEx Express Saver Dec 21, 2Day Dec 22, Priority and Standard Overnight Dec 23; UPS closed Dec 25.](/images/blog/last-minute-pokemon-gifts-2026/holiday-shipping-cutoffs-2026.svg)
 
-Those dates are recommendations, and they are for packages you send. If you are ordering from a store, a gift card is the only option with no delivery risk. For anything else, pickup beats shipping this late.
+Before paying, confirm the seller's dispatch date and estimated arrival for your address. If those do not leave enough time, switch to confirmed pickup, an appropriate eGift card or a gift note. Carrier guidance cannot guarantee an individual order.
 
-## Last-minute checklist
+## Frequently asked questions
 
-1. Decide: pickup, gift card, free game or IOU.
-2. Buy from a store, not a bargain seller.
-3. Add something small to hold: sleeves or toploaders.
-4. If it has to ship, check the cutoff dates above first.
-5. Write the IOU, and set a January date.
+### Can I get a Pokémon gift the same day?
 
-## Sources
+Possibly, through local pickup if a store confirms the item is ready, or through an emailed gift card if purchase and delivery complete successfully. Check the actual status rather than relying on an availability badge or expected email timing.
 
-All pages were read on 2026-12-02. Prices and stock change; confirm before buying.
+### Can Pokémon Center gift cards buy preorders?
 
-1. Pokémon Center Support, Gift Card FAQ: https://support.pokemoncenter.com/hc/en-us/articles/20921593144852-Pok%C3%A9mon-Center-Gift-Card-FAQ (accessed 2026-12-02)
-2. TCGplayer Help, Buying and Redeeming Gift Cards and Gift Card terms: https://help.tcgplayer.com/hc/en-us/articles/225681128-Buying-and-Redeeming-Gift-Cards and https://help.tcgplayer.com/hc/en-us/articles/213705027-How-Do-Store-Credit-Gift-Cards-Work (accessed 2026-12-02)
-3. eBay, Gift Cards: https://www.ebay.com/giftcards (accessed 2026-12-02)
-4. Pokémon, Pokémon Trading Card Game Live: https://www.pokemon.com/uk/pokemon-video-games/pokemon-trading-card-game-live (accessed 2026-12-02)
-5. Pokémon Support, Code Card Redemption FAQ: https://support.pokemon.com/hc/en-us/articles/6488400519444-Code-Card-Redemption-FAQ (accessed 2026-12-02)
-6. Pokémon Support, Did I purchase fake or counterfeit cards?: https://support.pokemon.com/hc/en-us/articles/360002068953-Did-I-purchase-fake-or-counterfeit-cards (accessed 2026-12-02)
-7. Pokémon Parents: https://parents.pokemon.com/en-us/trading-card-game/ (accessed 2026-12-02)
-8. Pokemon.com product pages (Binder Collection, Booster Bundle, Pitch Black Elite Trainer Box): https://www.pokemon.com/us/pokemon-tcg/product-gallery (accessed 2026-12-02)
-9. Ultra PRO product pages: https://ultrapro.com/ (accessed 2026-12-02)
-10. Pitt Poke Research, Delta Reign prices: https://www.pittpokeresearch.com/pokemon-set/Delta-Reign (updated 2026-12-02)
-11. Printed Price, Delta Reign distributor MSRP as listed on the page: https://printedprice.com/releases/delta-reign (accessed 2026-12-02)
-12. Buyee, Shipping Methods and Notices: https://www.buyee.jp/helpcenter/guide/shipping-method?lang=en and https://buyee.jp/information/public/list?lang=en (accessed 2026-12-02)
-13. USPS: https://www.usps.com/holiday/holiday-shipping-dates.htm; FedEx: https://www.fedex.com/content/dam/fedex/us-united-states/services/2026_Peak_Last_Day_to_ship.pdf; UPS: https://www.ups.com/us/en/support/shipping-support/shipping-services/holiday-shipping-schedule; Pokémon Center: https://www.pokemoncenter.com/shipping (all accessed 2026-12-02)
+No. Pokémon Center's FAQ excludes preorders. Its December 2 notice also says gift-card payments are temporarily unavailable. Once that payment option resumes, the usual rules allow eligible in-stock purchases; check the current notice before planning to spend a balance.
+
+### Is Pokémon TCG Live a paid gift?
+
+The game is free to play. You can give time together learning it, but do not describe a free download as a paid product.
+
+### Should I pay extra for a rushed marketplace listing?
+
+Compare the full product, seller, dispatch time and delivery estimate first. Paying more does not itself establish authenticity, stock or arrival. A specific, thoughtful gift note can be a better plan than a rushed purchase that misses the date.
+
+## Sources and review notes
+
+Reviewed **December 2, 2026**. Product availability, digital delivery and seller estimates need checking at purchase.
+
+- [Pokémon Center Gift Card FAQ](https://support.pokemoncenter.com/hc/en-us/articles/20921593144852-Pok%C3%A9mon-Center-Gift-Card-FAQ).
+- [Pokémon Center's December 2 notice about unavailable gift-card payments](https://support.pokemoncenter.com/hc/en-us/articles/56021603623444-Notice).
+- [TCGplayer gift-card purchase and redemption instructions](https://help.tcgplayer.com/hc/en-us/articles/225681128-Buying-and-Redeeming-Gift-Cards) and [store-credit terms](https://help.tcgplayer.com/hc/en-us/articles/213705027-How-Do-Store-Credit-Gift-Cards-Work).
+- [eBay's gift-card phaseout and redemption guidance](https://www.ebay.com/help/buying/paying-items/ebay-gift-cards?id=4640).
+- [Pokémon TCG Live](https://www.pokemon.com/uk/pokemon-video-games/pokemon-trading-card-game-live), [Pokémon Parents](https://parents.pokemon.com/en-us/trading-card-game/) and [code-card FAQ](https://support.pokemon.com/hc/en-us/articles/6488400519444-Code-Card-Redemption-FAQ).
+- [Target's US Binder Collection listing](https://www.target.com/p/-/A-1010892074) and [Ultra PRO's ECLIPSE binder](https://ultrapro.com/products/eclipse-9-pocket-pro-binder-jet-black).
+- [USPS 2026 deadlines](https://www.usps.com/holidayshippingdates/), [FedEx's 2026 deadline PDF](https://www.fedex.com/content/dam/fedex/us-united-states/services/2026_Peak_Last_Day_to_ship.pdf) and [UPS holiday schedule](https://www.ups.com/us/en/support/shipping-support/shipping-services/holiday-shipping-schedule).

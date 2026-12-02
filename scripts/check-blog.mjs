@@ -6,6 +6,7 @@ import { parseBlogCategory } from "../src/lib/categories-core.mjs";
 import { parseGiftAges, parseGiftBudgets } from "../src/lib/gifts.mjs";
 import { findBrokenInternalBlogLinks } from "../src/lib/blog-links.mjs";
 import { embedProblems, findEmbeds } from "../src/lib/blog-embeds.mjs";
+import { giftCatalogueProblems, giftProductProblems } from "../src/lib/gift-products.mjs";
 
 const directory = path.join(process.cwd(), "content", "blog");
 if (!fs.existsSync(directory)) {
@@ -17,6 +18,9 @@ const DATE = /^\d{4}-\d{2}-\d{2}$/;
 const SLUG = /^[a-z0-9]+(?:-[a-z0-9]+)*$/;
 const reserved = new Set(["tag", "rss", "feed", "readme"]);
 const failures = [];
+const giftCatalogue = JSON.parse(fs.readFileSync(path.join(process.cwd(), "data", "gift-products.json"), "utf8"));
+const imageLedger = JSON.parse(fs.readFileSync(path.join(process.cwd(), "data", "image-rights.json"), "utf8"));
+failures.push(...giftCatalogueProblems(giftCatalogue, imageLedger.images));
 const warnings = [];
 const videoLedgerPath = path.join(process.cwd(), "data", "videos.json");
 const videoLedger = fs.existsSync(videoLedgerPath) ? JSON.parse(fs.readFileSync(videoLedgerPath, "utf8")) : { videos: [] };
@@ -68,6 +72,7 @@ for (const name of fs.readdirSync(directory)) {
   }
   // Media: every post should carry a hero, inline images and at least one video (docs/NEWS-ARTICLES.md).
   failures.push(...embedProblems(content, videoLedger, name));
+  failures.push(...giftProductProblems(content, giftCatalogue.products, name));
   if (!data.draft) {
     const inline = (content.match(/!\[[^\]]*\]\(/g) || []).length;
     const vids = findEmbeds(content).filter((e) => e.kind === "youtube").length;
