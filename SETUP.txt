@@ -69,3 +69,27 @@ This platform update does not independently re-audit all prior history.
 Original resolution and dating uncertainties remain visible. Reference backs
 may not be paired photographs of the pictured front specimen. The corrected
 Carddass roster follows the latest book. KFC is the 1998 promotion, not 1995.
+
+
+MAKING MONEY: EBAY LINKS, ADS, EMAIL
+Set these in Vercel: Project > Settings > Environment Variables (Production, and
+Preview if you want them on previews), then redeploy. Leave one blank and that
+piece stays off. The same names are in .env.local.example.
+
+  NEXT_PUBLIC_EBAY_CAMPAIGN_ID      eBay Partner Network campaign ID (campid).
+                                    Blank = "Find this on eBay" is a plain
+                                    search that earns nothing.
+  NEXT_PUBLIC_ADSENSE_CLIENT_ID     Google AdSense id (ca-pub-...). Blank = no
+                                    ad markup and no ad script.
+  NEXT_PUBLIC_ADSENSE_SLOT          Optional ad unit id.
+  NEXT_PUBLIC_EMAIL_PROVIDER        buttondown | kit | mailchimp | custom.
+                                    Blank = disabled placeholder form.
+    buttondown -> NEXT_PUBLIC_BUTTONDOWN_USERNAME
+    kit        -> NEXT_PUBLIC_KIT_FORM_ID
+    mailchimp  -> NEXT_PUBLIC_MAILCHIMP_ACTION (embedded form's action URL)
+    custom     -> NEXT_PUBLIC_EMAIL_ACTION, optional NEXT_PUBLIC_EMAIL_FIELD
+                  (default email) and NEXT_PUBLIC_EMAIL_METHOD (post or get)
+
+Canonical URLs use https://www.satoshifinds.org. Set NEXT_PUBLIC_SITE_URL only
+if the public origin should be something else.
+Disclosure and privacy pages: /affiliate-disclosure and /privacy (in the footer).
