@@ -48,10 +48,10 @@ https://satoshifinds.org/blog/pokemon-gifts-for-kids-2026
 2/ New players about 6 and up: My First Battle (2 mini decks of 17 cards) or Battle Academy (three 60-card decks). Both are listed by Pokémon's parents' site as starting points.
 ```
 
-### Post 3 (181 characters)
+### Post 3 (203 characters)
 
 ```
-3/ Prices: Pokémon's own pages don't list them. A Delta Reign Elite Trainer Box lists at $49.99 per a distributor but was around $82.67 on TCGplayer on Dec 2. Check the shelf price.
+3/ Prices: Pokémon's own pages don't list them. A Delta Reign Elite Trainer Box lists at $49.99 as a distributor MSRP on Printed Price, and was around $82.67 on TCGplayer on Dec 2. Check the shelf price.
 ```
 
 ### Post 4 (189 characters)
