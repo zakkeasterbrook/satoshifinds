@@ -53,6 +53,10 @@ export const metadata: Metadata = {
       "application/rss+xml": "/feed.xml",
     },
   },
+
+  other: {
+    "impact-site-verification": "eb2daa02-752a-4c67-9310-927495f41433",
+  },
 };
 
 export const viewport: Viewport = {
@@ -68,6 +72,9 @@ export default function RootLayout({
 }>) {
   return (
     <html lang="en">
+      <head>
+        <meta name="impact-site-verification" {...{value: "eb2daa02-752a-4c67-9310-927495f41433"}} />
+      </head>
       <body>
         <a className="skip-to-content" href="#content">
           Skip to content
