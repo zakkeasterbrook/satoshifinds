@@ -7,6 +7,18 @@ const config: NextConfig = {
     // remotePatterns is omitted because no next/image src is a remote URL.
     formats: ["image/avif", "image/webp"],
   },
+  // Per-page opengraph-image.ts routes each become a Hobby-plan serverless
+  // function and pushed the project over the 12-function limit. Serve those
+  // URLs through the existing /share-image function instead.
+  async rewrites() {
+    return [
+      { source: "/carddass/:id/opengraph-image", destination: "/share-image?page=/carddass/:id" },
+      { source: "/pikachu/:id/opengraph-image", destination: "/share-image?page=/pikachu/:id" },
+      { source: "/research/:slug/cards/:id/opengraph-image", destination: "/share-image?page=/research/:slug/cards/:id" },
+      { source: "/research/:slug/opengraph-image", destination: "/share-image?page=/research/:slug" },
+      { source: "/stories/:slug/opengraph-image", destination: "/share-image?page=/stories/:slug" },
+    ];
+  },
 };
 
 export default config;

@@ -29,7 +29,7 @@ type PageMetadataInput = {
   publishedTime?: string;
   modifiedTime?: string;
   robots?: Metadata["robots"];
-  /** Use "route" on pages that define their own opengraph-image file so the fallback does not take precedence. */
+  /** Use "route" on detail pages so social previews use /path/opengraph-image (rewritten to /share-image). */
   image?: "default" | "route";
 };
 
@@ -44,7 +44,12 @@ export function pageMetadata({
   image = "default",
 }: PageMetadataInput): Metadata {
   const documentTitle = siteTitle(title);
-  const useFallbackImage = image === "default";
+  const socialImage =
+    image === "route" && path
+      ? { url: `${path}/opengraph-image`, width: 1200, height: 630, alt: title }
+      : image === "default"
+        ? fallbackImage
+        : undefined;
   return {
     title: { absolute: documentTitle },
     description,
@@ -59,7 +64,7 @@ export function pageMetadata({
       locale: "en_US",
       ...(publishedTime ? { publishedTime } : {}),
       ...(modifiedTime ? { modifiedTime } : {}),
-      ...(useFallbackImage ? { images: [fallbackImage] } : {}),
+      ...(socialImage ? { images: [socialImage] } : {}),
     },
     twitter: {
       card: "summary_large_image",
@@ -67,7 +72,7 @@ export function pageMetadata({
       site: "@satoshifinds",
       title,
       description,
-      ...(useFallbackImage ? { images: [fallbackImage.url] } : {}),
+      ...(socialImage ? { images: [socialImage.url] } : {}),
     },
   };
 }
