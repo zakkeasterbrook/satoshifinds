@@ -10,7 +10,7 @@ import imageRights from "../../../data/image-rights.json";
 import styles from "../../components/Collecting.module.css";
 const imageCredits=new Map(imageRights.images.map(image=>[image.file,image]));
 export const revalidate=3600;
-export const metadata=pageMetadata({title:"Pokémon Card Buying Guides: Choose With Evidence",description:"Find the right sleeves, binder, display or gift. Source-based Pokémon card buying guides, sold-result comparisons, and tools to check your full purchase cost.",path:"/buying-guides"});
+export const metadata=pageMetadata({title:"Pokémon Card Buying Guides & Collector Tools",description:"Source-based Pokémon card buying guides for sleeves, binders, displays and gifts. Compare sold results and calculate the full purchase cost.",path:"/buying-guides"});
 const groups=[
  {title:"Protect what you already own.",description:"Start with the card’s dimensions, how you handle it, and where it will live. The guide explains the tradeoffs before the shopping link.",slugs:["best-card-sleeves-and-top-loaders-for-pokemon-cards","best-binders-for-vintage-pokemon-cards","what-size-one-touch-for-pokemon-cards","best-display-cases-for-graded-pokemon-cards"]},
  {title:"Know what you are buying.",description:"Identify the exact issue and compare evidence before paying a premium for a stamp, a slab, or a seller’s rarity claim.",slugs:["how-to-read-psa-population-reports","how-to-spot-fake-vintage-pokemon-cards","1996-bandai-carddass-pokemon-collectors-guide","how-to-buy-pokemon-cards-from-japan-with-buyee"]},

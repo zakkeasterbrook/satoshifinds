@@ -10,7 +10,7 @@ import { breadcrumbJsonLd } from "../../../lib/structured-data";
 export const revalidate = 3600;
 export const metadata: Metadata = pageMetadata({
   title: "PSA Population Report Calculator & Worksheet",
-  description: "Calculate PSA census shares, compare dated population snapshots and export research notes. A free worksheet with transparent formulas and no invented live data.",
+  description: "Read PSA census figures in context. Calculate grade shares, compare dated snapshots and export your source-linked observations.",
   path: "/tools/population",
   maxDocumentTitle: 60,
 });

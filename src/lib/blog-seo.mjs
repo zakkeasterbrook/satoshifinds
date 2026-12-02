@@ -5,14 +5,37 @@ export const BRAND_SUFFIX = " | Satoshi Finds";
 export const TITLE_MAX = 60;
 export const DESCRIPTION_MAX = 155;
 
-/** The <title> for a post: seoTitle (or title) plus the brand when it still fits in 60 chars. */
+/** Shortens a headline to fit: cut at ":", "—", "(" or "?" first, then at a word boundary. */
+export function shortTitle(title, max = TITLE_MAX) {
+  if (title.length <= max) return title;
+  for (const sep of [":", " — ", " – ", " (", "?"]) {
+    const i = title.indexOf(sep);
+    if (i >= 20 && i + (sep === "?" ? 1 : 0) <= max) return title.slice(0, i + (sep === "?" ? 1 : 0)).trim();
+  }
+  return `${title.slice(0, max - 1).replace(/\s+\S*$/, "")}…`;
+}
+
+/** Shortens a description to fit: whole sentences first, then a word boundary. */
+export function shortDescription(text, max = DESCRIPTION_MAX) {
+  if (text.length <= max) return text;
+  const sentences = text.match(/[^.!?]+[.!?]+(\s|$)/g) || [];
+  let out = "";
+  for (const sentence of sentences) {
+    if ((out + sentence).trim().length > max) break;
+    out += sentence;
+  }
+  if (out.trim().length >= 70) return out.trim();
+  return `${text.slice(0, max - 1).replace(/\s+\S*$/, "").replace(/[,;:]$/, "")}…`;
+}
+
+/** The <title> for a post: seoTitle (or a shortened title) plus the brand when it still fits in 60 chars. */
 export function searchTitle(post) {
-  const base = post.seoTitle || post.title;
+  const base = post.seoTitle || shortTitle(post.title);
   return base.length + BRAND_SUFFIX.length <= TITLE_MAX ? `${base}${BRAND_SUFFIX}` : base;
 }
 
 export function searchDescription(post) {
-  return post.seoDescription || post.description;
+  return post.seoDescription || shortDescription(post.description);
 }
 
 /** Plain text of a Markdown inline string (links, emphasis, code removed). */
