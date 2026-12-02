@@ -74,6 +74,6 @@ All pages were read on 2026-12-02. Prices and stock change; confirm before buyin
 8. Pokemon.com product pages (Binder Collection, Booster Bundle, Pitch Black Elite Trainer Box): https://www.pokemon.com/us/pokemon-tcg/product-gallery (accessed 2026-12-02)
 9. Ultra PRO product pages: https://ultrapro.com/ (accessed 2026-12-02)
 10. Pitt Poke Research, Delta Reign prices: https://www.pittpokeresearch.com/pokemon-set/Delta-Reign (updated 2026-12-02)
-11. Printed Price, Delta Reign MSRP: https://printedprice.com/releases/delta-reign (accessed 2026-12-02)
+11. Printed Price, Delta Reign distributor MSRP as listed on the page: https://printedprice.com/releases/delta-reign (accessed 2026-12-02)
 12. Buyee, Shipping Methods and Notices: https://www.buyee.jp/helpcenter/guide/shipping-method?lang=en and https://buyee.jp/information/public/list?lang=en (accessed 2026-12-02)
 13. USPS: https://www.usps.com/holiday/holiday-shipping-dates.htm; FedEx: https://www.fedex.com/content/dam/fedex/us-united-states/services/2026_Peak_Last_Day_to_ship.pdf; UPS: https://www.ups.com/us/en/support/shipping-support/shipping-services/holiday-shipping-schedule; Pokémon Center: https://www.pokemoncenter.com/shipping (all accessed 2026-12-02)
