@@ -133,6 +133,6 @@ The 1996 set is complete on its own. Our book's timeline of what came next ([pag
 All pages observed December 2, 2026.
 
 1. Bulbapedia, [Pokémon Carddass Part 1 & 2](https://bulbapedia.bulbagarden.net/wiki/Pokémon_Carddass_Part_1_%26_2). Secondary. Release dates, card counts, dimensions, prisms, box-break report. It cites the October 1996 CoroCoro Comic, p. 154, as the most specific primary source for the release windows.
-2. *Before the Booster* by satoshi, 237 pages: [read it online](/carddass/read). Satoshi Finds' own research; page numbers are cited inline.
+2. *Before the Booster* by Satoshi, 237 pages: [read it online](/carddass/read). Satoshi Finds' own research; page numbers are cited inline.
 3. Carddass Census, [Carddass Charizard prism PSA 10 sells for $100,100 (Oct 7, 2026)](https://www.bandaicarddassvending.com/blog/carddass-charizard-prism-psa-10-record-sale). Third-party tracker; figures are the tracker's, dated October 7, 2026, and were not independently confirmed on the original venue pages.
 4. Carddass Census, [Bandai Carddass PSA 10 prices (Oct 14, 2026)](https://www.bandaicarddassvending.com/blog/bandai-carddass-psa-10-prices). Third-party tracker; figures are the tracker's, dated October 14, 2026, and were not independently confirmed on the original venue pages.

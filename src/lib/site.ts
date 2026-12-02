@@ -1,7 +1,7 @@
 export const site = {
   name: "Satoshi Finds",
   handle: "satoshifinds",
-  author: "satoshi",
+  author: "Satoshi",
   description: "Independent research into collectibles, rare finds, and the history worth preserving. Cards, games, toys, pop culture, and whatever the next discovery brings.",
   x: "https://x.com/satoshifinds",
   // Leave optional destinations empty until you have real accounts/URLs.

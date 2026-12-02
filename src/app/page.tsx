@@ -49,7 +49,7 @@ export default function Home() {
           </h1>
 
           <p className="hero-deck">
-            I’m satoshi. I collect the things that make me stop and ask:
+            I’m Satoshi. I collect the things that make me stop and ask:
             what’s the story behind that?
           </p>
 

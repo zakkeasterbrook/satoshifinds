@@ -7,7 +7,7 @@ topics: ["Carddass", "Books", "Research"]
 kind: "Project guide"
 draft: false
 image: "/before-the-booster/cover.webp"
-imageAlt: "Before the Booster by satoshi"
+imageAlt: "Before the Booster by Satoshi"
 pdf: "/before-the-booster/Before_the_Booster_satoshi.pdf"
 scans: []
 visuals: []
