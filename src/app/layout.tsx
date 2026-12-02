@@ -61,8 +61,17 @@ export const metadata: Metadata = {
     },
   },
 
+  // Search Console / Bing Webmaster verification tokens are set as Vercel env
+  // vars (see docs/SEO-PLAYBOOK.md). Unset values render nothing.
+  verification: {
+    google: process.env.NEXT_PUBLIC_GOOGLE_SITE_VERIFICATION || undefined,
+  },
+
   other: {
     "impact-site-verification": "eb2daa02-752a-4c67-9310-927495f41433",
+    ...(process.env.NEXT_PUBLIC_BING_SITE_VERIFICATION
+      ? { "msvalidate.01": process.env.NEXT_PUBLIC_BING_SITE_VERIFICATION }
+      : {}),
   },
 };
 

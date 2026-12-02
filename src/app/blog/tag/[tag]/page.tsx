@@ -3,7 +3,7 @@ import Link from "next/link";
 import { notFound } from "next/navigation";
 import { Arrow } from "../../../../components/Icons";
 import styles from "../../../../components/Blog.module.css";
-import { getVisiblePostsByTag, getVisibleTags } from "../../../../lib/blog";
+import { getVisiblePostsByTag, getVisibleTags, isIndexableTag } from "../../../../lib/blog";
 import { displayDate } from "../../../../lib/reports";
 
 export const revalidate = 3600;
@@ -18,9 +18,10 @@ export async function generateMetadata({ params }: { params: Promise<{ tag: stri
   const found = getVisiblePostsByTag(tag);
   if (!found) return { title: "Tag not found" };
   return {
-    title: `${found.tag} — Blog`,
-    description: `Blog posts tagged ${found.tag} on Satoshi Finds.`,
+    title: `${found.tag} guides and articles`,
+    description: `${found.posts.length} Satoshi Finds ${found.posts.length === 1 ? "article" : "articles"} on ${found.tag}: ${found.posts.slice(0, 3).map((post) => post.title.split(/[:?]/)[0]).join("; ")}.`.replace(/^(.{0,150})\s.*$/, (all, head) => (all.length > 155 ? `${head}…` : all)),
     alternates: { canonical: `/blog/tag/${found.slug}` },
+    robots: isIndexableTag(found.posts.length) ? undefined : { index: false, follow: true },
   };
 }
 
