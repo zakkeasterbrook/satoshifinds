@@ -28,7 +28,7 @@ Fake Pokémon cards are not new. [Bulbapedia](https://bulbapedia.bulbagarden.net
 
 Many "fakes" are really genuine cards from a different print, and some fakes imitate a more valuable print. Work out which one you have first.
 
-For English Base Set, [Bulbapedia](https://bulbapedia.bulbagarden.net/wiki/1st_Edition_(TCG)) describes three prints:
+For [English Base Set](/blog/complete-guide-to-1st-edition-pokemon-cards), [Bulbapedia](https://bulbapedia.bulbagarden.net/wiki/1st_Edition_(TCG)) describes three prints:
 
 - **1st Edition** cards carry an "Edition 1" symbol.
 - **Shadowless** is the second English print. It has the same layout and typography as 1st Edition but no 1st Edition stamp, and it lacks the drop shadow around the illustration window.
@@ -75,7 +75,7 @@ Buying a graded card is safer than buying a raw one, but the slab itself needs c
 
 ![A vintage baseball card sealed in a clear plastic grading slab with a label at the top](/images/blog/best-display-cases-for-graded-pokemon-cards/john-malangone-graded-baseball-card-new-york-yankees-minor-l.jpg)
 
-- **Verify the certificate yourself.** PSA publishes a [public certification lookup](https://www.psacard.com/cert/148047110/psa) for each cert number (the link is a sample record). Type the number from the slab into PSA's lookup rather than trusting a seller's screenshot, and confirm the card and grade match what you are holding or being shown. Auction houses such as Goldin print the cert number and population in the lot text, as in the [Pikachu Illustrator lot](https://bit.ly/4pMYi48) (cert 23000982).
+- **[Verify the certificate yourself](/blog/how-to-verify-psa-graded-pokemon-cards-before-buying).** PSA publishes a [public certification lookup](https://www.psacard.com/cert/148047110/psa) for each cert number (the link is a sample record). Type the number from the slab into PSA's lookup rather than trusting a seller's screenshot, and confirm the card and grade match what you are holding or being shown. Auction houses such as Goldin print the cert number and population in the lot text, as in the [Pikachu Illustrator lot](https://bit.ly/4pMYi48) (cert 23000982).
 - **Tampered and counterfeit holders exist.** PSA's [Buyer's Guide](https://www.psacard.com/services/psasecurityabuyersguide) says people attempt to counterfeit or tamper with PSA holders, and that the holders are tamper-evident rather than tamper-proof: a broken sonic weld can show as "frosting" or cracks along the edges, the plastic can become flexible again, and some people try to glue a holder back together. The same page describes forgers adding a fake front to a real PSA label. Inspect the holder itself, not only the cert number.
 - **Trimmed and altered cards are separate from counterfeits.** PSA's 2025 Fraud Report defines altered cards as authentic cards that have been manipulated, including by trimming, and says, of dimensional measurement: "Even fractions of a millimeter matter."
 

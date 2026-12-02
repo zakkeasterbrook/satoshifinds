@@ -17,7 +17,7 @@ export const revalidate = 3600;
 
 const title = "Pokémon gift guides for parents";
 const description =
-  "Pokémon gift ideas for parents, organized by age and budget. Guides appear as they are published; products and prices are listed only when a guide is ready.";
+  "Pokémon gift ideas for playing, collecting and keeping cards safe. Find age and budget advice, product picks and practical guides for parents.";
 
 const imageCredits = new Map(imageRights.images.map((image) => [image.file, image]));
 const parentGuideSlug = "pokemon-gifts-for-kids-2026";

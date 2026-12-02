@@ -1,12 +1,12 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { Arrow } from "../../components/Icons";
+import BlogPostPreview from "../../components/BlogPostPreview";
 import styles from "../../components/Blog.module.css";
-import { getVisibleBlogPosts, getVisibleTags, tagSlug } from "../../lib/blog";
+import { getVisibleBlogPosts, getVisibleTags } from "../../lib/blog";
 import JsonLd from "../../components/JsonLd";
 import { pageMetadata } from "../../lib/page-metadata";
 import { isIndexableCount } from "../../lib/record-seo.mjs";
-import { displayDate } from "../../lib/reports";
 import { breadcrumbJsonLd } from "../../lib/structured-data";
 import { liveTopics } from "../../lib/blog-topics.mjs";
 
@@ -40,18 +40,12 @@ export default function BlogIndexPage() {
         <p className="kicker">GUIDES / NOTES / THE HOBBY</p>
         <h1>The blog.</h1>
         <p className="hero-deck">Practical collecting guides and research notes, published as they are ready. Follow the evidence, compare the details, and make informed decisions about the cards you collect.</p>
-        <p className={styles.metaRow}>
-          <a className={styles.rss} href="/blog/rss.xml">RSS feed</a>
-          {tags.length > 0 && (
-            <span className={styles.tags}>
-              {tags.map((item) => (
-                <Link className="small-tag" key={item.slug} href={`/blog/tag/${item.slug}`}>
-                  {item.tag}
-                </Link>
-              ))}
-            </span>
-          )}
-        </p>
+        <nav className={styles.browseLinks} aria-label="Help with your next purchase">
+          <span>Ready to choose?</span>
+          <Link href="/gifts">Find a Pokémon gift</Link>
+          <Link href="/buying-guides">Browse buying guides</Link>
+          <Link href="/tools/buying-cost">Work out the full cost</Link>
+        </nav>
         {topics.length > 0 && (
           <nav aria-label="Browse by topic">
             <div className={styles.topicGrid}>
@@ -64,6 +58,19 @@ export default function BlogIndexPage() {
             </div>
           </nav>
         )}
+        <div className={styles.metaRow}>
+          <a className={styles.rss} href="/blog/rss.xml">RSS feed</a>
+          {tags.length > 0 && (
+            <details className={styles.tagBrowser}>
+              <summary>All tags</summary>
+              <div className={styles.tags}>
+                {tags.map((item) => (
+                  <Link key={item.slug} href={`/blog/tag/${item.slug}`}>{item.tag}</Link>
+                ))}
+              </div>
+            </details>
+          )}
+        </div>
       </section>
       <section className="wrap journal-section">
         {posts.length === 0 ? (
@@ -76,24 +83,7 @@ export default function BlogIndexPage() {
           <>
             <p className="result-count" role="status">{posts.length} {posts.length === 1 ? "post" : "posts"}</p>
             <div className={styles.indexList}>
-              {posts.map((post) => (
-                <article className={styles.indexItem} key={post.slug}>
-                  <p className="kicker">
-                    {displayDate(post.date)} / {post.minutes} min read
-                    {post.badge && <span className={styles.badge}>{post.badge}</span>}
-                  </p>
-                  <h2><Link href={`/blog/${post.slug}`}>{post.title}</Link></h2>
-                  <p>{post.description}</p>
-                  {post.tags.length > 0 && (
-                    <p className={styles.tags}>
-                      {post.tags.map((tag) => (
-                        <Link className="small-tag" key={tag} href={`/blog/tag/${tagSlug(tag)}`}>{tag}</Link>
-                      ))}
-                    </p>
-                  )}
-                  <Link className="text-link" href={`/blog/${post.slug}`}>Read the post <Arrow /></Link>
-                </article>
-              ))}
+              {posts.map((post) => <BlogPostPreview key={post.slug} post={post} showTags />)}
             </div>
           </>
         )}

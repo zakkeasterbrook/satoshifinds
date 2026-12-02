@@ -36,7 +36,7 @@ Compare retailer listings: [Search Amazon for BCW Standard Card Sleeves 100ct]({
 
 **A caution on the words "archival" and "acid-free."** The Northeast Document Conservation Center (NEDCC) says there are [no standards governing the use of these terms](https://www.nedcc.org/preservation101/session-3/3storage-enclosures), that they are sometimes misused, and that pH does not apply to plastics at all. It also says polyester, polypropylene and polyethylene are generally safe for storing paper and photographs. So the practical test for a sleeve is simple: it should be polypropylene (or polyester or polyethylene), with no PVC and no coating. Both the BCW and Ultra PRO sleeves above are listed as polypropylene.
 
-**A fit note.** Ultra PRO warns on its product page that its PENNY SLEEVES [will not fit in 9-pocket binder pages](https://ultrapro.com/products/100ct-penny-sleeves-2-5-x-3-5-soft-trading-card-protectors). If you plan to put sleeved cards in a binder, buy sleeves that fit the binder pages rather than penny sleeves.
+**A fit note.** Ultra PRO warns on its product page that its PENNY SLEEVES [will not fit in 9-pocket binder pages](https://ultrapro.com/products/100ct-penny-sleeves-2-5-x-3-5-soft-trading-card-protectors). If you plan to [put sleeved cards in a binder](/blog/best-binders-for-vintage-pokemon-cards), buy sleeves that fit the binder pages rather than penny sleeves.
 
 ## Layer two: top loaders
 
@@ -56,11 +56,13 @@ caption: Two minutes on common top loader mistakes.
 
 For thicker items, Ultra PRO's [3" x 4" Super Thick 130PT TOPLOADER (10ct)](https://ultrapro.com/products/3-inch-x-4-inch-super-thick-130pt-toploaders-10ct) lists an interior of 2.75 × 3.88 × 0.138 in (about 69.9 × 98.6 × 3.5 mm) at $7.99 per pack, and its catalogue also lists [120pt](https://ultrapro.com/products/3-inch-x-4-inch-clear-super-thick-120pt-toploaders-10ct) and [180pt](https://ultrapro.com/products/3-inch-x-4-inch-clear-super-thick-180pt-toploaders-10ct) versions. Match the holder's rating to the card's thickness, not the other way round.
 
+If you are considering a magnetic holder, our [ONE-TOUCH size guide](/blog/what-size-one-touch-for-pokemon-cards) compares the options for bare and sleeved cards.
+
 ### The PVC question, answered
 
 Both toploaders above are rigid PVC, and both makers say so plainly. Is that a problem? The Society for the Preservation of Natural History Collections' [chapter on plastic storage products](https://spnhc.org/storage-materials-plastics/) says rigid PVC contains no plasticizer, so it lacks PVC's biggest hazard (plasticizer transfer). It also says that when PVC is exposed to UV or high temperatures it degrades and produces hydrochloric acid.
 
-Our reading: a rigid PVC toploader is a sensible tool for carrying a card to a show, mailing it, or keeping it on a shelf out of direct light. For storage you intend to leave untouched for years, a soft polypropylene sleeve inside a cardboard or polypropylene box is the safer default.
+Our reading: a rigid PVC toploader is a sensible tool for carrying a card to a show, mailing it, or keeping it on a shelf out of direct light. For [storage you intend to leave untouched for years](/blog/how-to-store-vintage-pokemon-cards), a soft polypropylene sleeve inside a cardboard or polypropylene box is the safer default.
 
 ## Layer two, alternative: semi-rigid holders
 
