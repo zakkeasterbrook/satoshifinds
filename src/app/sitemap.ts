@@ -1,5 +1,6 @@
 import type { MetadataRoute } from "next";
 
+import { getVisibleBlogPosts, getVisibleTags } from "../lib/blog";
 import { getReports } from "../lib/reports";
 import { getProjects } from "../lib/projects";
 import { cards, marketing } from "../lib/pikachu";
@@ -7,6 +8,8 @@ import { siteOrigin } from "../lib/site";
 
 import carddass from "../data/carddass/catalog.json";
 import specials from "../data/carddass/specials.json";
+
+export const revalidate = 3600;
 
 export default function sitemap(): MetadataRoute.Sitemap {
   const origin = siteOrigin();
@@ -16,6 +19,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
   const pages = [
     "/",
     "/stories",
+    "/blog",
     "/collections",
     "/pokemon",
     "/one-piece",
@@ -73,6 +77,20 @@ export default function sitemap(): MetadataRoute.Sitemap {
         url: url(`${projectPath}/read`),
       });
     }
+  }
+
+
+  for (const post of getVisibleBlogPosts()) {
+    entries.push({
+      url: url(`/blog/${encodeURIComponent(post.slug)}`),
+      lastModified: post.updated || post.date,
+    });
+  }
+
+  for (const tag of getVisibleTags()) {
+    entries.push({
+      url: url(`/blog/tag/${encodeURIComponent(tag.slug)}`),
+    });
   }
 
   return Array.from(

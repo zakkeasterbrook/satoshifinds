@@ -14,6 +14,7 @@ const links = [
   { href: "/spongebob", label: "SpongeBob", sections: ["/spongebob"] },
   { href: "/other", label: "Other Finds", sections: ["/other"] },
   { href: "/stories", label: "Reports", sections: ["/stories"] },
+  { href: "/blog", label: "Blog", sections: ["/blog"] },
   { href: "/about", label: "About", sections: ["/about"] },
 ];
 

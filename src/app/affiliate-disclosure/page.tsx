@@ -14,19 +14,28 @@ export default function AffiliateDisclosure() {
       <h1>Affiliate disclosure.</h1>
       <p>Satoshi Finds is an independent research project. Some links on this site are affiliate links, and the site may show ads. This page explains what that means.</p>
       <h2>Affiliate links</h2>
-      <p>Links marked &ldquo;Find this on eBay&rdquo; (and some links inside reports) go to eBay search results. We take part in the eBay Partner Network. If you click one of these links and then buy something, we may earn a commission from eBay. It does not cost you anything extra, and the price you pay is the same.</p>
-      <p>These links are tagged as sponsored, so search engines know they are paid links.</p>
+      <p>Some links go to retailers or marketplaces we may earn a commission from if you click and then buy something. It does not cost you anything extra, and the price you pay is the same. These links are tagged as sponsored, so search engines know they are paid links. When a program is not configured, the same destination is shown as a plain, non-affiliate link.</p>
+      <p>Programs we may use:</p>
+      <ul>
+        <li><strong>eBay Partner Network.</strong> &ldquo;Find this on eBay&rdquo; buttons and some in-article eBay searches go to eBay search results or item pages. If you buy after clicking, we may earn a commission from eBay.</li>
+        <li><strong>BCW Supplies.</strong> Links to BCW card supplies (sleeves, top loaders, and similar products) may use BCW&rsquo;s affiliate program.</li>
+        <li><strong>Ultra PRO.</strong> Links to Ultra PRO supplies may use Ultra PRO&rsquo;s affiliate program.</li>
+        <li><strong>TCGplayer (Impact).</strong> Links to TCGplayer may be tracked through the Impact network.</li>
+        <li><strong>Buyee (Indoleads).</strong> Links to Buyee, the proxy service for buying from Japanese marketplaces, may be tracked through Indoleads.</li>
+        <li><strong>Amazon Associates.</strong> Links to Amazon may use our Amazon Associates tag. As an Amazon Associate I earn from qualifying purchases.</li>
+      </ul>
+      <p>An eBay, Amazon, or other store link is a convenience, not a recommendation to buy a specific listing. Check a seller&rsquo;s ratings, the item photos, and the return policy before you buy.</p>
       <h2>Advertising</h2>
       <p>The site may display ads served by Google AdSense. Ads are labelled and kept away from the research text. See the <Link href="/privacy">privacy policy</Link> for how ads use cookies.</p>
       <h2>What this does not change</h2>
       <ul>
-        <li>Reports are written from original sources, whether or not an affiliate link appears next to them.</li>
+        <li>Reports and blog posts are written from original sources, whether or not an affiliate link appears next to them.</li>
         <li>We do not accept payment to say a card or object is rare, valuable, or authentic.</li>
-        <li>An eBay link is a convenience, not a recommendation to buy a specific listing. Check a seller&rsquo;s ratings and the item photos before you buy.</li>
+        <li>Affiliate relationships do not decide what we publish or how we describe a card.</li>
       </ul>
       <h2>Questions</h2>
       <p>Questions or corrections? Reach out on <a href="https://x.com/satoshifinds" target="_blank" rel="noopener noreferrer">X (@satoshifinds)</a>.</p>
-      <p className="fine-print">As an eBay Partner Network affiliate, we earn from qualifying purchases.</p>
+      <p className="fine-print">As an eBay Partner Network affiliate and as an Amazon Associate, we earn from qualifying purchases. Other programs on this page work the same way when they are configured.</p>
     </main>
   );
 }
