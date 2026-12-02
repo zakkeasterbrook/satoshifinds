@@ -64,4 +64,5 @@ for (const file of walk(root)) {
 
 if (warnings.length) console.warn(`SEO HTML warnings (${warnings.length}):\n  ${warnings.slice(0, 25).join("\n  ")}${warnings.length > 25 ? "\n  …" : ""}`);
 if (failures.length) { console.error(`SEO HTML check failed (${failures.length}):\n  ${failures.join("\n  ")}`); process.exit(1); }
+if (!checked) { console.log("SEO HTML: no prerendered HTML found in this build output (Vercel stores it elsewhere); the local build is the gate."); process.exit(0); }
 console.log(`SEO HTML: ${checked} indexable prerendered pages pass (title, description, canonical, H1, JSON-LD).`);

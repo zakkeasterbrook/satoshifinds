@@ -22,6 +22,11 @@ jobs:
           node-version: 22
       - name: Wait for production deploy
         if: github.event_name == 'push'
-        run: sleep 360
-      - name: Submit to IndexNow
-        run: node scripts/indexnow.mjs ${{ inputs.all && '--all' || '' }}
+        run: sleep 480
+      - name: Submit to IndexNow (retries while the deploy finishes)
+        run: |
+          for attempt in 1 2 3; do
+            node scripts/indexnow.mjs ${{ inputs.all && '--all' || '' }} && exit 0
+            echo "Attempt $attempt failed; retrying in 4 minutes"; sleep 240
+          done
+          exit 1
