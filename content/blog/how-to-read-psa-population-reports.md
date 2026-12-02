@@ -4,7 +4,7 @@ description: "What PSA population reports actually count, why newly recognized v
 seoTitle: "PSA Population Reports: What Pop 1 Really Means"
 seoDescription: "Read PSA population reports accurately: grade shares, late variety recognition, dated snapshots and cert checks. Includes a free population worksheet."
 shareTitle: "What a PSA population report actually tells you"
-shareStat: "Pop ≠ print run"
+shareStat: "Pop is not print run"
 shareStatLabel: "Date the count. Check the variety. Read the evidence."
 date: "2026-12-02"
 author: "Satoshi Finds"
