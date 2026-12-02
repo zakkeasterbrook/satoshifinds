@@ -5,7 +5,11 @@ import { AFFILIATE_REL } from "../lib/affiliates";
 import { getAllBlogPosts } from "../lib/blog";
 import { internalBlogLinkState } from "../lib/blog-links.mjs";
 import { siteOrigin } from "../lib/site";
+import imageRights from "../../data/image-rights.json";
 import styles from "./Blog.module.css";
+
+type LedgerImage = { file: string; alt?: string; caption: string };
+const ledger = new Map((imageRights.images as LedgerImage[]).map((entry) => [entry.file, entry]));
 
 export default function BlogMarkdown({ content, affiliateUrls }: { content: string; affiliateUrls: string[] }) {
   const sponsored = new Set(affiliateUrls);
@@ -58,6 +62,19 @@ export default function BlogMarkdown({ content, affiliateUrls }: { content: stri
               );
             }
             return <Link href={href}>{children}</Link>;
+          },
+          // Images come only from data/image-rights.json (enforced at build by scripts/check-image-rights.mjs).
+          // The credit/caption text is rendered from the ledger so attribution can never be left out.
+          img: ({ src, alt }) => {
+            const entry = typeof src === "string" ? ledger.get(src) : undefined;
+            if (!entry) return null;
+            return (
+              <span className={styles.figure}>
+                {/* eslint-disable-next-line @next/next/no-img-element */}
+                <img src={entry.file} alt={alt || entry.alt || ""} loading="lazy" decoding="async" />
+                <span className={styles.credit}>{entry.caption}</span>
+              </span>
+            );
           },
           table: ({ children }) => <div className="table-scroll"><table>{children}</table></div>,
         }}

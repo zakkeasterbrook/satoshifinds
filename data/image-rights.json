@@ -1,0 +1,105 @@
+{
+  "version": 1,
+  "images": [
+    {
+      "file": "/images/blog/pokemon-gifts-for-kids-2026/pokemon-cards-and-sets.jpg",
+      "kind": "third-party",
+      "post": "pokemon-gifts-for-kids-2026",
+      "title": "Pokemon cards and sets",
+      "author": "Fernando Martello",
+      "author_url": "https://commons.wikimedia.org/wiki/User:Fma12",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Pokemon_cards_and_sets.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "checked": "2026-12-02",
+      "sha256": "134625395e1b75c5f35dac17d5e4cee9945c919c9177b002c4761642c3c2c623",
+      "changes": "none",
+      "caption": "Sealed Pokémon TCG boosters, build-and-battle boxes and displays on a shop shelf. Photo \"Pokemon cards and sets\" by Fernando Martello, CC BY-SA 4.0, via Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Pokemon_cards_and_sets.jpg). The photo licence covers the photograph only; product art is © its rights holders and shown for editorial identification.",
+      "subject_note": "Photo licence covers the photograph only. Any card or packaging artwork shown remains © its rights holders and is shown small, for editorial identification.",
+      "alt": "Shelf display of sealed Pokémon TCG booster packs and boxes"
+    },
+    {
+      "file": "/images/blog/how-to-buy-pokemon-cards-from-japan-with-buyee/nagoya-pokemon-card-vending-machine.jpg",
+      "kind": "third-party",
+      "post": "how-to-buy-pokemon-cards-from-japan-with-buyee",
+      "title": "Pokémon Trading Card Vending machine",
+      "author": "KKPCW (Kyu3)",
+      "author_url": "",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Pok%C3%A9mon_Trading_Card_Vending_machine.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "checked": "2026-12-02",
+      "sha256": "d0b0d4fcf987fdcb5445c351ef3bc055510aaa00d0c297fd326c8ae7caebf9d3",
+      "changes": "none",
+      "caption": "A Pokémon card vending machine at a Don Quijote store in Nagoya, Japan. Photo \"Pokémon Trading Card Vending machine\" by KKPCW (Kyu3), CC BY-SA 4.0, via Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Pok%C3%A9mon_Trading_Card_Vending_machine.jpg). The photo licence covers the photograph only; product art is © its rights holders and shown for editorial identification.",
+      "subject_note": "Photo licence covers the photograph only. Any card or packaging artwork shown remains © its rights holders and is shown small, for editorial identification.",
+      "alt": "A Pokémon card vending machine in a Japanese store"
+    },
+    {
+      "file": "/images/blog/complete-guide-to-1st-edition-pokemon-cards/charizard-4-sale-ledger.svg",
+      "kind": "original",
+      "post": "complete-guide-to-1st-edition-pokemon-cards",
+      "title": "Base Set Charizard #4: what 2026 Goldin sales brought",
+      "author": "Satoshi Finds",
+      "author_url": "https://satoshifinds.org",
+      "source_url": "",
+      "license": "Original work by Satoshi Finds",
+      "license_url": "",
+      "checked": "2026-12-02",
+      "sha256": "3406c8e22587836f57dfc3cbcd2176013faad364fa7ab8a0981973aa521fcab0",
+      "changes": "none",
+      "alt": "Horizontal bar chart of 2026 Goldin sale prices for Base Set Charizard #4. A 1st Edition PSA 10 sold for $518,500, a PSA 9 for $53,680, an Unlimited PSA 10 for $34,770, a thin-stamp BGS 8.5 for $24,400, a BGS 5 for $13,420 and a PSA 1 for $7,991.",
+      "caption": "Original chart by Satoshi Finds, drawn from the Goldin results in this article's sales ledger (section 10).",
+      "subject_note": "Original diagram or chart drawn from scratch by Satoshi Finds. Contains no card art, logos or third-party images.",
+      "data_sources": [
+        "https://goldin.co/item/1999-pokemon-base-set-1st-edition-holo-4-charizard-psa-gem-mt-1078q4a",
+        "https://goldin.co/item/1999-pokemon-base-set-holo-4-charizard-psa-gem-mt-10m147h",
+        "https://goldin.co/item/1999-pokemon-base-set-1st-edition-holo-4-charizard-psa-mint-9sfl8q",
+        "https://goldin.co/item/1999-pokemon-base-set-1st-edition-holo-4-charizard-thin-stamp-bgs-nm-mf76w9",
+        "https://goldin.co/item/1999-pokemon-base-set-1st-edition-holo-4-charizard-thick-stamp-bgs-exczhley",
+        "https://goldin.co/item/1999-pokemon-base-set-1st-edition-holo-4-charizard-psa-pr-1ka5wu"
+      ]
+    },
+    {
+      "file": "/images/blog/complete-guide-to-1st-edition-pokemon-cards/four-english-base-set-prints.svg",
+      "kind": "original",
+      "post": "complete-guide-to-1st-edition-pokemon-cards",
+      "title": "Four English Base Set prints, side by side (schematic)",
+      "author": "Satoshi Finds",
+      "author_url": "https://satoshifinds.org",
+      "source_url": "",
+      "license": "Original work by Satoshi Finds",
+      "license_url": "",
+      "checked": "2026-12-02",
+      "sha256": "235781dbd226515de22eb92bfd335bff0b80d0037a523a9eea8901ef7066086c",
+      "changes": "none",
+      "alt": "Schematic of four Base Set card layouts. Only the 1st Edition print has the Edition 1 stamp. 1st Edition and Shadowless have no drop shadow beside the artwork box; both Unlimited prints do. Unlimited prints have bolder HP text, and the last one carries a 1999 to 2000 copyright line.",
+      "caption": "Original diagram by Satoshi Finds. Facts follow the table in section 3 and its sources (CGC, CardLens, Pokemon Card Price, Cardboard Terminal). Schematic, not real card art.",
+      "subject_note": "Original diagram or chart drawn from scratch by Satoshi Finds. Contains no card art, logos or third-party images.",
+      "data_sources": [
+        "https://www.cgccards.com/news/article/10262/pokemon-first-editions/",
+        "https://cardlens.app/learn/first-edition-shadowless-pokemon-cards"
+      ]
+    },
+    {
+      "file": "/images/blog/no-rarity-japanese-base-set-pokemon-cards/no-rarity-corner.svg",
+      "kind": "original",
+      "post": "no-rarity-japanese-base-set-pokemon-cards",
+      "title": "No Rarity vs regular Japanese Base Set: bottom-right corner (schematic)",
+      "author": "Satoshi Finds",
+      "author_url": "https://satoshifinds.org",
+      "source_url": "",
+      "license": "Original work by Satoshi Finds",
+      "license_url": "",
+      "checked": "2026-12-02",
+      "sha256": "b78c0a4575b93eea52831f8bd31baed121be058f10288fa9271ca31de93d487d",
+      "changes": "none",
+      "alt": "Two schematic card corners side by side. The regular Japanese Base Set print shows a rarity symbol beside the Pokédex number at bottom right; the No Rarity print has an empty space there.",
+      "caption": "Original diagram by Satoshi Finds. Schematic, not real card art. Based on the identification checklist in this article.",
+      "subject_note": "Original diagram or chart drawn from scratch by Satoshi Finds. Contains no card art, logos or third-party images.",
+      "data_sources": [
+        "https://goldin.co/item/1996-pokemon-japanese-base-set-no-rarity-symbol-holo-6-charizard-cgc-nv4nxb"
+      ]
+    }
+  ]
+}

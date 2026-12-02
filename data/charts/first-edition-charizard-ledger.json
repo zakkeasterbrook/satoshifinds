@@ -1,0 +1,21 @@
+{
+  "post": "complete-guide-to-1st-edition-pokemon-cards",
+  "name": "charizard-4-sale-ledger",
+  "type": "bar",
+  "title": "Base Set Charizard #4: what 2026 Goldin sales brought",
+  "subtitle": "Final price with buyer's premium. Same card number, different print, grade and grader.",
+  "unit": "usd",
+  "bars": [
+    { "label": "1st Edition", "sublabel": "PSA 10, Mar 8, 2026", "value": 518500, "highlight": true },
+    { "label": "1st Edition", "sublabel": "PSA 9, Jun 17, 2026", "value": 53680, "highlight": true },
+    { "label": "Unlimited", "sublabel": "PSA 10, Mar 8, 2026", "value": 34770 },
+    { "label": "1st Edition, thin stamp", "sublabel": "BGS 8.5, May 17, 2026", "value": 24400, "highlight": true },
+    { "label": "1st Edition", "sublabel": "BGS 5, Feb 22, 2026", "value": 13420, "highlight": true },
+    { "label": "1st Edition", "sublabel": "PSA 1, Mar 8, 2026", "value": 7991, "highlight": true }
+  ],
+  "source": "Source: Goldin completed-lot pages, read December 2, 2026 (lot links in the article's section 10).",
+  "note": "Orange = 1st Edition. Green = Unlimited. Individual sales, not a price index.",
+  "alt": "Horizontal bar chart of 2026 Goldin sale prices for Base Set Charizard #4. A 1st Edition PSA 10 sold for $518,500, a PSA 9 for $53,680, an Unlimited PSA 10 for $34,770, a thin-stamp BGS 8.5 for $24,400, a BGS 5 for $13,420 and a PSA 1 for $7,991.",
+  "caption": "Original chart by Satoshi Finds, drawn from the Goldin results in this article's sales ledger (section 10).",
+  "data_sources": ["https://goldin.co/item/1999-pokemon-base-set-1st-edition-holo-4-charizard-psa-gem-mt-1078q4a", "https://goldin.co/item/1999-pokemon-base-set-holo-4-charizard-psa-gem-mt-10m147h", "https://goldin.co/item/1999-pokemon-base-set-1st-edition-holo-4-charizard-psa-mint-9sfl8q", "https://goldin.co/item/1999-pokemon-base-set-1st-edition-holo-4-charizard-thin-stamp-bgs-nm-mf76w9", "https://goldin.co/item/1999-pokemon-base-set-1st-edition-holo-4-charizard-thick-stamp-bgs-exczhley", "https://goldin.co/item/1999-pokemon-base-set-1st-edition-holo-4-charizard-psa-pr-1ka5wu"]
+}

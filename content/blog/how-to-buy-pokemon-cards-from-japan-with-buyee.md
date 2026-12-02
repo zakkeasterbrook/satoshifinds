@@ -8,6 +8,8 @@ keywords: ["how to buy pokemon cards from japan", "buyee pokemon cards", "buyee 
 ---
 **Short version.** Buyee is a Japanese proxy service: it buys the item from a Japanese marketplace or shop on your behalf, holds it in a warehouse in Japan, and ships it abroad. The headline fee is a flat ¥500 per order, but a real total also includes the Japanese marketplace's price, domestic shipping inside Japan, an optional protection plan, and international shipping, and the fees apply per order or per successful bid or purchase, not per card. This guide walks through each fee as Buyee currently publishes it (read 2 December 2026), then covers storage deadlines, shipping speeds and what to search for. Fees are in yen because Buyee settles at a market rate that changes daily.
 
+![A Pokémon card vending machine in a Japanese store](/images/blog/how-to-buy-pokemon-cards-from-japan-with-buyee/nagoya-pokemon-card-vending-machine.jpg)
+
 ## What Buyee is, and what it buys from
 
 Buyee's help pages list the sites it can buy from, including JDirectItems Auction, JDirectItems Fleamarket, JDirectItems Shopping, Mercari, Rakuten, Rakuten Rakuma and Amazon ([Buyee guide](https://www.buyee.jp/helpcenter/guide/how-to-buy?lang=en)). You can place a bid or purchase request from within Buyee, or by giving it the URL of the item you want. Buyee says items first go to its warehouse, where you can choose package consolidation and protective packaging before it ships them on ([Buyee fees page](https://www.buyee.jp/helpcenter/guide/fees?lang=en)).

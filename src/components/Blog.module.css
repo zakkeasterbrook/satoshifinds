@@ -88,3 +88,7 @@
   letter-spacing: 0.03em;
   white-space: nowrap;
 }
+
+.figure{display:block;margin:28px 0}
+.figure img{width:100%;height:auto;max-height:560px;object-fit:contain;background:#e5e8d9;border:1px solid var(--line,#d5d9cb)}
+.credit{display:block;margin-top:8px;font-size:12px;line-height:1.6;color:var(--muted,#545f51)}
