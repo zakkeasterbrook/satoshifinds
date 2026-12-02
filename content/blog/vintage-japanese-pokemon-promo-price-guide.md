@@ -12,7 +12,7 @@ Japanese promo cards are the part of the Pokémon hobby where a single sale can 
 
 ## How to read the numbers
 
-- **"Price"** means the winning bid **plus** the auction house's buyer's premium, which is the figure Goldin shows as the final price. On these lot pages the premium works out to 22% on most lots and 24% on the February 2026 Illustrator (our own arithmetic from each lot's two figures).
+- **"Price"** means the published final price, including the auction house's buyer's premium. On Goldin lot pages that is the winning bid plus premium; the premium works out to 22% on most of these lots and 24% on the February 2026 Illustrator (our own arithmetic from each lot's two figures). Heritage figures are the house's published realized prices, taken from its [Hall of Fame of prices realized](https://comics.ha.com/heritage-auctions-hall-of-fame-best-prices-realized.s?slug=trading-card-games) and its press releases; those published totals include the premium. Heritage lot pages themselves hide the realized price behind a login, which is why we cite the Hall of Fame and the press releases for the dollar amounts.
 - **Grade and grader both matter.** A PSA 8, a TAG 8 and a CGC 9 are three different products. Do not read one grader's price as another's.
 - **Population counts age quickly.** Goldin notes on every lot that census figures in its descriptions were accurate when the lot was posted and can change.
 - **Auction results are not eBay prices.** Nearly everything in the top table will never appear as an ordinary eBay listing. The lower table shows the cards a collector can realistically shop for.
@@ -22,19 +22,19 @@ Japanese promo cards are the part of the Pokémon hobby where a single sale can 
 | Card | Grade | Price (with premium) | Sold | Where | Source |
 | --- | --- | --- | --- | --- | --- |
 | Pikachu Illustrator (1998 CoroCoro contest prize) | PSA 10 | $16,492,000 | Feb 16, 2026 | Goldin | [Goldin lot](https://bit.ly/4pMYi48), [Guinness](https://www.guinnessworldrecords.com/world-records/452634-most-expensive-pokemon-trading-card-sold-at-auction) |
+| Pikachu Illustrator | PSA 9, MBA Gold Diamond | $5,000,000 | Sept 19, 2026 | Heritage | [Heritage Hall of Fame](https://comics.ha.com/heritage-auctions-hall-of-fame-best-prices-realized.s?slug=trading-card-games) |
 | Gold 1st Place Trophy Pikachu (1997 first official tournament) | PSA 8 | $3,080,500 | Oct 25, 2026 | Goldin | [Goldin lot](https://goldin.co/item/1997-pokemon-japanese-promo-gold-1st-1st-tournament-1-trophy-pikachu-pcqv81) |
 | 64 Mario Stadium Best Photo Contest Squirtle (1999) | CGC 9 | $2,440,000 | Nov 30, 2026 | Goldin | [Goldin lot](https://goldin.co/item/1999-pokemon-japanese-64-mario-stadium-best-photo-contest-unnumbered-p6gm64) |
 | Pikachu Illustrator | TAG 8 | $1,830,012 | Nov 30, 2026 | Goldin | [Goldin lot](https://goldin.co/item/1998-pokemon-japanese-corocoro-comics-prize-promo-holo-pokemon-illustrg0gi6) |
 | Bronze 3rd Place Trophy Pikachu (1998 third tournament) | PSA 10, MBA Gold Diamond | $1,769,000 | May 17, 2026 | Goldin | [Goldin lot](https://goldin.co/item/1998-pokemon-japanese-promo-bronze-3rd-place-3rd-tournament-trophy-pik771lx) |
 | Secret Super Battle No. 2 Trainer (1999) | PSA 10 | $1,586,000 | Nov 30, 2026 | Goldin | [Goldin lot](https://goldin.co/item/1999-pokemon-japanese-promo-secret-super-battle-no-2-trainer-psa-gem-mf7m0g) |
+| Pikachu Illustrator | PSA 9 | $1,406,250 | Mar 27, 2026 | Heritage | [Heritage lot](https://comics.ha.com/itm/memorabilia/trading-cards/pokemon-pikachu-illustrator-unnumbered-promo-corocoro-comics-psa-trading-card-game-mint-9-the-pokemon-company-1998-/a/7457-36050.s), [Hall of Fame](https://comics.ha.com/heritage-auctions-hall-of-fame-best-prices-realized.s?slug=trading-card-games) |
 | Pikachu Illustrator | PSA 8.5, MBA Gold Diamond 9 | $727,120 | Mar 8, 2026 | Goldin | [Goldin lot](https://goldin.co/item/1998-pokemon-japanese-promo-holo-illustrator-pikachu-psa-nm-mt-8-5-mbayffkr) |
 | CoroCoro glossy Pikachu (1996, credits Sugimori in error) | CGC 9 | $46,055 | Oct 4, 2026 | Goldin | [Goldin lot](https://goldin.co/item/1996-pokemon-corocoro-comic-promo-glossy-incorrect-illustrator-sugimor4fme9) |
 | White Star Anniversary "Birthday" Pikachu #25 (1998) | PSA 10, MBA Silver Diamond | $13,420 | Nov 30, 2026 | Goldin | [Goldin lot](https://goldin.co/item/1998-pokemon-japanese-white-star-anniversary-promo-25-pikachu-birthday9225j) |
 | CoroCoro glossy Pikachu (1996) | PSA 7 | $7,930 | Oct 25, 2026 | Goldin | [Goldin lot](https://goldin.co/item/1996-pokemon-japanese-promo-corocoro-comics-25-ivy-pikachu-glossy-psavpouy) |
 
-*Prices observed December 2, 2026 on the linked Goldin lot pages (the Guinness page confirms the top row). Sorted by price, highest first.*
-
-Two further Illustrator results are widely reported but we could not open the auction house's own page: a PSA 9 sold at Heritage on March 27, 2026 for $1,406,250, and a PSA 9 with an extra MBA Gold Diamond designation sold at Heritage on September 18, 2026 for $5,000,000, both as reported by [JK Index](https://jkindex.io/articles/pokemon/how-much-is-pikachu-illustrator-card-worth-2026) (secondary, published August 12, 2026; the September date is as that page lists it). [NEEDS SOURCE: Heritage lot pages for both PSA 9 results, which block automated retrieval.]
+*Prices observed December 2, 2026 on the linked Goldin lot pages, Heritage's Hall of Fame and Heritage press releases (the Guinness page confirms the top row). Sorted by price, highest first.*
 
 ## Card by card
 
@@ -45,7 +45,9 @@ The Illustrator is the reference point for the whole category. [CGC's counterfei
 The grade ladder shows how much condition and grader matter:
 
 - **PSA 10, $16,492,000 (Feb 16, 2026).** The [Goldin lot page](https://bit.ly/4pMYi48) calls it the lone PSA 10 among 53 recorded in PSA's census when the lot was posted. [Guinness World Records](https://www.guinnessworldrecords.com/world-records/452634-most-expensive-pokemon-trading-card-sold-at-auction) lists it as the most expensive trading card sold at auction, and notes that the seller had bought it privately in 2021 for $5,275,000. The lot also included a custom diamond necklace whose jewelry appraisal, per the lot description, listed a value of $75,000, so the price is for a package and not a bare card.
+- **PSA 9 with an MBA Gold Diamond designation, $5,000,000 (Sept 19, 2026), at Heritage.** Heritage's [Hall of Fame of prices realized](https://comics.ha.com/heritage-auctions-hall-of-fame-best-prices-realized.s?slug=trading-card-games) lists this result as Auction 7459, Lot 36028, September 19, 2026. It was offered in Heritage's September 18–19 Trading Card Games Signature Auction. Heritage's September 21, 2026 press release, as carried on [ArtDaily](https://artdaily.cc/news/200571/PSA-Mint-9-Pikachu-Illustrator-card-sells-for--5-million-in-record--12-1-million-TCG-auction) and listed on [Heritage's press-release index](https://comics.ha.com/heritage-auctions-press-releases-and-news.s), calls it the highest amount paid for a PSA 9 Illustrator and notes that this is the only Mint 9 copy to earn the MBA Gold Diamond.
 - **TAG 8, $1,830,012 (Nov 30, 2026).** A different grader and a different auction.
+- **PSA 9, $1,406,250 (Mar 27, 2026), at Heritage.** The [Heritage lot page](https://comics.ha.com/itm/memorabilia/trading-cards/pokemon-pikachu-illustrator-unnumbered-promo-corocoro-comics-psa-trading-card-game-mint-9-the-pokemon-company-1998-/a/7457-36050.s) (Auction 7457, Lot 36050) records the card as sold on March 27, 2026. The realized price is published on the same Hall of Fame page, and in Heritage's March 31, 2026 [press release](https://comics.ha.com/heritage-auctions-press-releases-and-news/as-pokemon-celebrates-30-years-psa-mint-9-pikachu-illustrator-draws-record-1.4-million-to-lead-heritage-s-7.6-million-record-setting-trading-card-games-auction.s?releaseId=5418), which *Intelligent Collector*, Heritage's magazine, [quotes](https://intelligentcollector.com/pikachu-illustrator-psa-9-record-1406250-heritage-tcg-auction-762-million/) as realizing $1,406,250 on the first day of the March 27–28 sale.
 - **PSA 8.5 with an MBA Gold Diamond 9 designation, $727,120 (Mar 8, 2026).**
 
 Do not subtract one row from another and call the result a "grade premium". The three results come from different graders, different dates and, in the first case, a bundled necklace. In October 2026, Goldin's trophy-card lot description said PSA had validated 56 Illustrators, up from 53 on the February lot. We cannot tell from either page how many of those are resubmissions.
@@ -59,7 +61,7 @@ Goldin's lot descriptions say these were prizes for top-three finishers at early
 
 ### Pokémon Snap contest promos (1999)
 
-The CGC 9 Squirtle at **$2,440,000 (Nov 30, 2026)** is the third-highest result in this guide, behind the Illustrator PSA 10 and the Gold Trophy Pikachu. The [lot description](https://goldin.co/item/1999-pokemon-japanese-64-mario-stadium-best-photo-contest-unnumbered-p6gm64) explains where it comes from: Pokémon Snap players mailed in their best in-game photo, and winners of the 64 Mario Stadium TV segment received 15 copies of each winning card, against 20 for CoroCoro winners. Goldin says CGC had recorded this as the only copy in its census, that PSA and BGS had graded 10 copies between them with none above an 8, and that CGC had validated 12 across the five winning cards.
+The CGC 9 Squirtle at **$2,440,000 (Nov 30, 2026)** is the fourth-highest result in this guide, behind the Illustrator PSA 10, the Heritage PSA 9 with MBA Gold Diamond, and the Gold Trophy Pikachu. The [lot description](https://goldin.co/item/1999-pokemon-japanese-64-mario-stadium-best-photo-contest-unnumbered-p6gm64) explains where it comes from: Pokémon Snap players mailed in their best in-game photo, and winners of the 64 Mario Stadium TV segment received 15 copies of each winning card, against 20 for CoroCoro winners. Goldin says CGC had recorded this as the only copy in its census, that PSA and BGS had graded 10 copies between them with none above an 8, and that CGC had validated 12 across the five winning cards.
 
 ### Secret Super Battle No. 2 Trainer (1999)
 
@@ -91,10 +93,9 @@ These links open eBay search results for the cards you can realistically look fo
 - [Search 1996 Bandai Carddass Pikachu]({{EBAY:1996 Bandai Carddass Pokemon Pikachu PSA}})
 - [Search graded Japanese CoroCoro promo cards]({{EBAY:Pokemon Japanese promo card PSA 10 CoroCoro}})
 
-## Where we could not verify
+## What this guide does not include
 
-- **eBay sold prices.** We did not include sold-listing ranges for raw or lower-grade promos because eBay's sold data was not reachable for this guide. [NEEDS SOURCE: eBay sold-listing ranges, dated.]
-- **Heritage results.** See the note above on the two Heritage PSA 9 Illustrator sales.
+- **eBay sold-listing ranges.** We did not publish sold-price ranges for raw or lower-grade promos. We could not independently retrieve eBay's sold listings, or a complete, dated extract from PSA's Auction Prices Realized pages, for those cards.
 - **Private sales.** Private deals are excluded unless a record body such as Guinness documents them.
 
 ## Sources
@@ -113,4 +114,9 @@ All pages observed December 2, 2026.
 10. [Goldin lot: 1996 CoroCoro glossy Pikachu, PSA 7 (sold Oct 25, 2026)](https://goldin.co/item/1996-pokemon-japanese-promo-corocoro-comics-25-ivy-pikachu-glossy-psavpouy). $7,930 with premium, $6,500 winning bid, 4 bids; says PSA had graded more than 2,545 and none were a 10. Observed Dec 2, 2026.
 11. [Goldin lot: 1998 White Star Anniversary Promo #25 Pikachu (Birthday Pikachu), PSA 10 (sold Nov 30, 2026)](https://goldin.co/item/1998-pokemon-japanese-white-star-anniversary-promo-25-pikachu-birthday9225j). $13,420 with premium, $11,000 winning bid, 36 bids. Observed Dec 2, 2026.
 12. [CGC Cards: Counterfeit Card Alert, Pokémon Illustrator (Oct 8, 2023)](https://www.cgccards.uk/news/article/11934/). Source for the 39 contest copies plus 2 later copies, 41 in total. Observed Dec 2, 2026.
-13. [JK Index: Pikachu Illustrator prices (published Aug 12, 2026), secondary](https://jkindex.io/articles/pokemon/how-much-is-pikachu-illustrator-card-worth-2026). Secondary source for two Heritage PSA 9 results (Mar 27 and Sep 18, 2026). Heritage lot pages block automated retrieval, so those two prices are not independently confirmed here.
+13. [Heritage Auctions: lot #36050, Pikachu Illustrator PSA Mint 9](https://comics.ha.com/itm/memorabilia/trading-cards/pokemon-pikachu-illustrator-unnumbered-promo-corocoro-comics-psa-trading-card-game-mint-9-the-pokemon-company-1998-/a/7457-36050.s). Auction 7457. Records the card as sold on March 27, 2026. The realized price is hidden behind a login on this page. Observed Dec 2, 2026 via the public lot-page text.
+14. [Heritage Auctions: Hall of Fame, Trading Card Games prices realized](https://comics.ha.com/heritage-auctions-hall-of-fame-best-prices-realized.s?slug=trading-card-games). Official prices-realized list. Auction 7457, Lot 36050, $1,406,250; Auction 7459, Lot 36028 (PSA Mint 9, MBA Gold Diamond), $5,000,000, dated September 19, 2026. Observed Dec 2, 2026.
+15. [Heritage Auctions press release, March 31, 2026: PSA Mint 9 Pikachu Illustrator draws record $1.4 million](https://comics.ha.com/heritage-auctions-press-releases-and-news/as-pokemon-celebrates-30-years-psa-mint-9-pikachu-illustrator-draws-record-1.4-million-to-lead-heritage-s-7.6-million-record-setting-trading-card-games-auction.s?releaseId=5418). Official release for the March sale.
+16. [*Intelligent Collector*, March 31, 2026](https://intelligentcollector.com/pikachu-illustrator-psa-9-record-1406250-heritage-tcg-auction-762-million/). Heritage's magazine, citing the March 31 press release: the PSA Mint 9 "realized $1,406,250 on the first day of the sale." Observed Dec 2, 2026.
+17. [Heritage Auctions press-release index](https://comics.ha.com/heritage-auctions-press-releases-and-news.s). Lists the September 21, 2026 release "Gold Diamond PSA Mint 9 Pikachu Illustrator Achieves Record $5 Million at Heritage’s Biggest Trading Card Games Auction Yet," describing the $12.18 million Sept. 18–19 auction. Observed Dec 2, 2026.
+18. [ArtDaily: PSA Mint 9 Pikachu Illustrator card sells for $5 million](https://artdaily.cc/news/200571/PSA-Mint-9-Pikachu-Illustrator-card-sells-for--5-million-in-record--12-1-million-TCG-auction). Reprint of the Heritage September press release: sold for $5 million at the Sept. 18–19 auction; the only Mint 9 copy with the MBA Gold Diamond. Observed Dec 2, 2026.

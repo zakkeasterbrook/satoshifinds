@@ -71,7 +71,7 @@ Our book describes the stock as thin coated cardboard that creases easily, and r
 
 ## What PSA 10 copies have sold for (observed December 2, 2026)
 
-The best public record we found for recent Carddass prices is a set of market reports by **Carddass Census**, an independent tracker that says it holds 5,841 sales of PSA 7–10 copies from January 2024 to October 13, 2026, drawn from Fanatics Collect, eBay and Goldin, plus PSA's own sale records. We read two of its reports, published October 7 and October 14, 2026. **We could not independently confirm the underlying sales, so treat the figures below as one tracker's reading, dated mid-October 2026, and check any card on the current sold listings before you pay.** [NEEDS SOURCE: primary confirmation of the individual sales cited, for example the eBay listing and PSA cert pages.]
+The best public record we found for recent Carddass prices is a set of market reports by **Carddass Census**, an independent tracker that says it holds 5,841 sales of PSA 7–10 copies from January 2024 to October 13, 2026, drawn from Fanatics Collect, eBay and Goldin, plus PSA's own sale records. We read two of its reports, published October 7 and October 14, 2026. **We could not independently confirm the underlying sales on the original venue pages (PSA cert and Auction Prices Realized pages returned errors from this research pass; the cited eBay listing was no longer retrievable). The figures below are therefore Carddass Census's figures, as of mid-October 2026, not a primary auction-house record.** Check any card on the current sold listings before you pay.
 
 **The set as a whole.** Per [Carddass Census (Oct 14, 2026)](https://www.bandaicarddassvending.com/blog/bandai-carddass-psa-10-prices):
 
@@ -110,7 +110,7 @@ Read the spread, not the headline. In the same report, the Charizard prism's PSA
 - **Ask for the reverse.** The back confirms the card against the catalogue and shows the maker line.
 - **For prisms, confirm the sticker.** Ask whether the prism face is attached, and for edge photos.
 - **Date any price you rely on.** Our book's advice is the same: "an offer is not a completed sale," and populations change ([page 64](/carddass/read?page=64)).
-- **Authenticate before you pay.** Carddass is not covered by the usual Base Set tells. See [how to spot fake vintage Pokémon cards](/blog/how-to-spot-fake-vintage-pokemon-cards) for the general checks. We have not found a published list of Carddass counterfeits or reprints. [NEEDS SOURCE: documented Carddass reprints or counterfeits and their tells.]
+- **Authenticate before you pay.** Carddass is not covered by the usual Base Set tells. See [how to spot fake vintage Pokémon cards](/blog/how-to-spot-fake-vintage-pokemon-cards) for the general checks. We have not found a published, documented list of Carddass counterfeits or reprints and the tells that distinguish them.
 
 Browse current listings on eBay (these show asking prices and recent offers, not the dated results above):
 
@@ -134,5 +134,5 @@ All pages observed December 2, 2026.
 
 1. Bulbapedia, [Pokémon Carddass Part 1 & 2](https://bulbapedia.bulbagarden.net/wiki/Pokémon_Carddass_Part_1_%26_2). Secondary. Release dates, card counts, dimensions, prisms, box-break report. It cites the October 1996 CoroCoro Comic, p. 154, as the most specific primary source for the release windows.
 2. *Before the Booster* by satoshi, 237 pages: [read it online](/carddass/read). Satoshi Finds' own research; page numbers are cited inline.
-3. Carddass Census, [Carddass Charizard prism PSA 10 sells for $100,100 (Oct 7, 2026)](https://www.bandaicarddassvending.com/blog/carddass-charizard-prism-psa-10-record-sale). Third-party tracker; not independently verified.
-4. Carddass Census, [Bandai Carddass PSA 10 prices (Oct 14, 2026)](https://www.bandaicarddassvending.com/blog/bandai-carddass-psa-10-prices). Third-party tracker; not independently verified.
+3. Carddass Census, [Carddass Charizard prism PSA 10 sells for $100,100 (Oct 7, 2026)](https://www.bandaicarddassvending.com/blog/carddass-charizard-prism-psa-10-record-sale). Third-party tracker; figures are the tracker's, dated October 7, 2026, and were not independently confirmed on the original venue pages.
+4. Carddass Census, [Bandai Carddass PSA 10 prices (Oct 14, 2026)](https://www.bandaicarddassvending.com/blog/bandai-carddass-psa-10-prices). Third-party tracker; figures are the tracker's, dated October 14, 2026, and were not independently confirmed on the original venue pages.

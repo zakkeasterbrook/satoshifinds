@@ -1,8 +1,10 @@
-# Cornerstone guides: sources, overlaps and open gaps
+# Cornerstone guides: sources, overlaps and resolved gaps
 
-Written December 2, 2026 (all sources observed that day unless stated).
+Written December 2, 2026 (America/New_York). Sources observed that day unless stated.
 
 **Depends on Web Dev's `/blog` PR.** The three guides are in `content/blog/<slug>.md` and use `{{EBAY:...}}` placeholders and automatic disclosure, which only exist once that PR is merged.
+
+**Scheduling.** Future-dated posts stay hidden until their date. The planned dates below are unchanged: December 14, 15 and 18, 2026.
 
 ## Guides
 
@@ -12,35 +14,38 @@ Written December 2, 2026 (all sources observed that day unless stated).
 | Vintage Japanese Pokémon promo price guide | `content/blog/vintage-japanese-pokemon-promo-price-guide.md` | 2026-12-15 | Not a separate slot; hub that links to the Snap Squirtle (Dec 21) and Illustrator (Dec 31) slots |
 | 1996 Bandai Carddass Pokémon: a collector's guide | `content/blog/1996-bandai-carddass-pokemon-collectors-guide.md` | 2026-12-18 | Matches the Dec 18 Carddass guide |
 
-Dates are proposals. If the /blog system publishes future-dated posts on merge, set or hold them to match the schedule.
-
 ## Overlaps to resolve with Growth
 
 - The Snap Squirtle (Dec 21) and Pikachu Illustrator (Dec 31) pieces would repeat the promo guide's ledger rows. Suggest those pieces link to the hub and add their own history, rather than restate prices.
-- Carddass prism prices in the Carddass guide come from a single third-party tracker (flagged unverified in the guide). Any later Carddass price post should reuse those dated figures or replace them with primary-source sales.
+- Carddass prism prices in the Carddass guide are attributed to Carddass Census, dated mid-October 2026. Any later Carddass price post should reuse those dated figures or replace them with primary-source sales.
 - Buyer's-guide topics (sleeves, storage, binders, grading comparison, display cases, Buyee) are deliberately not covered, per the separate worker's remit.
 
-## [NEEDS SOURCE] gaps
+## Marker dispositions (all former open gaps, now closed)
 
 Promo price guide:
-- Heritage PSA 9 Illustrator results (two sales): reported only by the JK Index secondary source; Heritage's own lot pages returned 403.
-- eBay sold-listing ranges for raw and lower-grade promos (sold data not reachable).
+
+- Heritage PSA 9 Illustrator, March 27, 2026, $1,406,250 — **verified.** Heritage lot #36050 (Auction 7457) records the sold date; Heritage Hall of Fame and the March 31, 2026 press release (quoted by *Intelligent Collector*) publish the realized price.
+- Heritage PSA 9 Illustrator with MBA Gold Diamond, $5,000,000 — **verified**, with the sale date taken from Heritage's Hall of Fame as **September 19, 2026** (the card was in the September 18–19 auction). Heritage Hall of Fame lists Auction 7459, Lot 36028. The September 21, 2026 press release is listed on Heritage's press-release index and reprinted by ArtDaily.
+- eBay sold-listing ranges for raw and lower-grade promos — **cut.** We could not independently retrieve eBay sold data or a complete PSA APR extract. The guide now states that omission, without unsourced ranges.
 
 Carddass guide:
-- Carddass Census figures (sale counts, medians, highs, PSA 9 medians) are from a third-party tracker and are marked unverified; no primary sales records were opened for them, except the individually linked eBay and Fanatics results cited in the text.
-- PSA's own population page for the Carddass set was blocked (500); population numbers are therefore the tracker's.
+
+- Primary confirmation of Carddass Census sales figures — **attributed.** Figures are presented as Carddass Census's, dated mid-October 2026, after PSA cert/APR pages and the cited eBay listing could not be retrieved independently.
+- Documented Carddass reprints or counterfeits — **cut** as an unsourced claim. The guide states that no published list was found.
 
 Fake-cards guide:
-- PSA 2025 Fraud Report full text (top-10 list and altered-card figures); currently cited second-hand via All Vintage Cards.
-- Documented cases of 1st Edition stamps added to Shadowless cards.
-- Documented reprints or counterfeits of the 1996 Carddass set, and their tells.
-- Grader or manufacturer weight and thickness specifications (deliberately omitted from the guide).
-- PSA's cert lookup example was cited from a search-result snippet; re-verify if possible.
 
-**Publishing note:** the inline `[NEEDS SOURCE: ...]` markers are visible in the post text on purpose. Resolve or remove each one before the post goes live.
+- PSA 2025 Fraud Report full text (top-10 list and altered-card figures) — **verified** against PSA's official PDF: 1999 Charizard #4, holo, 1st Edition, is fourth by volume; altered Pokémon cards up 407.2% year over year. The $200 million headline, the 125% rise in counterfeit Pokémon cards, and the Hendler quote are also in the same PDF.
+- PSA 2025 Fraud Report section on slab fraud — **cut** as a report citation (the PDF does not discuss slab swaps). **Rewritten and verified** against PSA's Buyer's Guide on tampered and counterfeit holders.
+- Documented cases of 1st Edition stamps added to Shadowless cards — **cut.** No primary case documentation was found. The guide still advises looking carefully at the stamp.
+- Result of CGC's uncut-sheet investigation — **cut** as an unsourced outcome. The guide keeps the January 2025 PokéBeach report and notes that, as of December 2, 2026, no later CGC statement was found.
+- Documented 1996 Carddass reprints or counterfeits — **cut** as an unsourced claim. The guide states that no published list was found.
+- Grader or manufacturer weight and thickness specifications — **cut.** No such specification was found; the claims stay omitted.
 
 ## Method notes
 
-- Prices: Goldin lot pages are primary. "Price" always means winning bid plus buyer's premium, with the date sold.
+- Goldin prices: winning bid plus buyer's premium, with the date sold, from the lot page.
+- Heritage prices: the house's published realized prices (Hall of Fame and press releases), which include the buyer's premium.
 - 41 Illustrator copies: the CGC counterfeit alert says 39 contest copies plus 2 later; Goldin says 41.
 - eBay Authenticity Guarantee: eBay's own program page says $200 or more, blue badge, no sets/boxes/packs.
+- Newsletter provider is Buttondown. Issue one remains a draft. The footer mailing address stays a placeholder for the owner to supply.

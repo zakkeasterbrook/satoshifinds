@@ -49,17 +49,17 @@ These apply to every issue and to any post drawn from it.
 4. **Date everything.** Prices and population counts carry the date they were observed. Population counts are quoted as "at the time the lot was posted" when that is what the source says.
 5. **No cross-grader arithmetic.** Do not subtract a PSA price from a CGC or TAG price and call it a grade premium.
 6. **Third-party aggregators are labelled** and are not treated as primary sources.
-7. **Unverified means omitted** or marked [NEEDS SOURCE] in the draft, and resolved before sending.
+7. **Unverified means omitted.** If a fact cannot be verified against a primary source, leave it out of the issue, or clearly attribute and date it to a named secondary source with a link. Resolve any open question before sending.
 8. **No invented quotes.** Quotes come from a linked source and are reproduced exactly.
 9. **Corrections.** If an issue contains an error, correct it in the next issue and on the archive page, and say what changed.
 10. **Affiliate separation.** eBay search links are labelled "Search ..." and sit in a clearly marked links block, never inside the "What sold" section. Each issue carries the disclosure line.
 
 ## Setup the owner needs to decide or provide
 
-- **Email provider.** The site already supports `buttondown`, `kit`, `mailchimp` or a `custom` form action through `NEXT_PUBLIC_EMAIL_PROVIDER` (see `.env.local.example` and `src/lib/monetization.ts`). Until one is set, the signup box shows "The mailing list is not open yet." Choice of provider is the owner's.
+- **Email provider: Buttondown.** The owner has chosen Buttondown. The site already supports it through `NEXT_PUBLIC_EMAIL_PROVIDER=buttondown` (see `.env.local.example` and `src/lib/monetization.ts`). Until that env var is set in production, the signup box still shows "The mailing list is not open yet."
 - **Mailing address.** Commercial email normally needs a valid physical mailing address in the footer. That is the owner's to supply. [NEEDS: owner's mailing address or a mail-handling service address.]
 - **Opt-in.** Recommend double opt-in and one-click unsubscribe (the signup form copy already promises one-click unsubscribe).
-- **eBay links in email.** The issue draft uses `{{EBAY:search terms}}` placeholders, the same convention as the blog posts. They must be turned into real eBay Partner Network search links (same format as the site's `ebayLink` helper) before sending; the email tool will not do that by itself.
+- **eBay links in email.** The issue draft uses `{{EBAY:search terms}}` placeholders, the same convention as the blog posts. **Those placeholders must be converted to real eBay Partner Network affiliate URLs before the email is sent.** Buttondown will not resolve them, and the `/blog` renderer does not run on newsletter drafts. Use the same query-string format as the site's `ebayLink` helper (`campid` 5339268282).
 - **Measurement.** Opens, clicks and signups come from the provider; affiliate clicks need EPN reporting access. The growth plan flagged both as not yet in place.
 
 ## Open items
