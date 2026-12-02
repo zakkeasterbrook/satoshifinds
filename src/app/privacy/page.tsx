@@ -4,7 +4,7 @@ import { pageMetadata } from "../../lib/page-metadata";
 
 export const metadata: Metadata = pageMetadata({
   title: "Privacy Policy",
-  description: "What Satoshi Finds collects, which third parties are involved (eBay, Google AdSense, an email provider), and your choices.",
+  description: "What Satoshi Finds collects, which third parties are involved (eBay, Google AdSense, Buttondown), and your choices.",
   path: "/privacy",
 });
 
@@ -17,7 +17,7 @@ export default function Privacy() {
       <h2>What we collect</h2>
       <p>We do not run accounts or logins. The website host (Vercel) keeps standard server logs such as IP address, browser, and pages requested, for security and reliability.</p>
       <h2>Email signup</h2>
-      <p>If you subscribe to the mailing list, the address you enter is sent to our email provider (Buttondown, Kit, or Mailchimp, whichever is in use) and used only to send you Satoshi Finds updates. You can unsubscribe from any email. We do not sell your address.</p>
+      <p>If you subscribe to the mailing list, your email address is handled by Buttondown and used only to send you Satoshi Finds updates. You can unsubscribe at any time. We do not sell your address.</p>
       <h2>Affiliate links</h2>
       <p>Links to eBay may carry an affiliate tracking code. When you click one, eBay may set cookies to record that the visit came from us, so a commission can be credited if you buy. See the <Link href="/affiliate-disclosure">affiliate disclosure</Link>.</p>
       <h2>Advertising</h2>
