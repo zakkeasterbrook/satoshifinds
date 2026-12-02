@@ -1,6 +1,6 @@
 import type { MetadataRoute } from "next";
 
-import { getVisibleBlogPosts, getVisibleTags } from "../lib/blog";
+import { getVisibleBlogPosts, getVisibleTags, isIndexableTag } from "../lib/blog";
 import { indexableHubPaths } from "../lib/categories";
 import { getChecklistSets } from "../lib/checklists";
 import { getGiftGuidePosts } from "../lib/gifts.mjs";
@@ -11,6 +11,9 @@ import { getReports } from "../lib/reports";
 import { siteOrigin } from "../lib/site";
 import { parseContentDate, sourceLastModified } from "../lib/source-dates";
 
+import imageRights from "../../data/image-rights.json";
+import videoLedger from "../../data/videos.json";
+import { findEmbeds } from "../lib/blog-embeds.mjs";
 import carddass from "../data/carddass/catalog.json";
 import specials from "../data/carddass/specials.json";
 
@@ -33,6 +36,39 @@ function entry(origin: string, pathname: string, lastModified?: Date | string) {
   const date = lastModified instanceof Date ? lastModified : parseContentDate(lastModified);
   if (date) item.lastModified = date;
   return item;
+}
+
+// Next writes sitemap image/video fields without escaping, so escape them here.
+function xml(value: string) {
+  return value.replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;").replace(/'/g, "&apos;");
+}
+
+// Only images recorded in the licence ledger (original charts/photos or
+// licensed third-party files) are listed in the image sitemap.
+const ledgerFiles = new Set((imageRights.images as { file: string }[]).map((image) => image.file));
+const videoTitles = new Map((videoLedger.videos as { id: string; title: string }[]).map((video) => [video.id, video.title]));
+
+function postImages(origin: string, post: { heroImage?: string; content: string }) {
+  const files = new Set<string>();
+  if (post.heroImage) files.add(post.heroImage);
+  for (const match of post.content.matchAll(/\]\((\/images\/[^)\s]+)/g)) files.add(match[1]);
+  return [...files].filter((file) => ledgerFiles.has(file)).map((file) => xml(new URL(file, origin).href));
+}
+
+function postVideos(post: { content: string; title: string }) {
+  const seen = new Set<string>();
+  const videos: NonNullable<MetadataRoute.Sitemap[number]["videos"]> = [];
+  for (const { kind, data } of findEmbeds(post.content) as { kind: string; data: Record<string, string> }[]) {
+    if (kind !== "youtube" || !data.id || seen.has(data.id) || !videoTitles.has(data.id)) continue;
+    seen.add(data.id);
+    videos.push({
+      title: xml(videoTitles.get(data.id) || post.title),
+      description: xml(data.caption || post.title),
+      thumbnail_loc: `https://i.ytimg.com/vi/${data.id}/hqdefault.jpg`,
+      player_loc: `https://www.youtube-nocookie.com/embed/${data.id}`,
+    });
+  }
+  return videos;
 }
 
 function latestPostDate(posts: { updated?: string; date?: string }[]) {
@@ -119,10 +155,16 @@ export default function sitemap(): MetadataRoute.Sitemap {
   }
 
   for (const post of posts) {
-    entries.push(entry(origin, `/blog/${encodeURIComponent(post.slug)}`, post.updated || post.date));
+    const item = entry(origin, `/blog/${encodeURIComponent(post.slug)}`, post.updated || post.date);
+    const images = postImages(origin, post);
+    const videos = postVideos(post);
+    if (images.length) item.images = images;
+    if (videos.length) item.videos = videos;
+    entries.push(item);
   }
 
-  for (const tag of getVisibleTags()) {
+  // Single-post tag pages duplicate their one post, so they are noindex and stay out of the sitemap.
+  for (const tag of getVisibleTags().filter((item) => isIndexableTag(item.count))) {
     entries.push(entry(origin, `/blog/tag/${encodeURIComponent(tag.slug)}`, latestPostDate(posts.filter((post) => post.tags.some((name) => name === tag.tag)))));
   }
 

@@ -206,6 +206,12 @@ export function getBlogPostBySlug(slug: string): BlogPost | undefined {
   return getAllBlogPosts().find((post) => post.slug === slug);
 }
 
+/** Tag pages need this many posts before they are indexed and listed in the sitemap. */
+export const TAG_INDEX_MINIMUM = 2;
+export function isIndexableTag(count: number) {
+  return count >= TAG_INDEX_MINIMUM;
+}
+
 export function getVisibleTags(options?: { now?: Date; env?: Record<string, string | undefined> }): { tag: string; slug: string; count: number }[] {
   const counts = new Map<string, { tag: string; count: number }>();
   for (const post of getVisibleBlogPosts(options)) {
