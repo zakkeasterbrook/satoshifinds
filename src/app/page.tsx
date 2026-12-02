@@ -97,8 +97,8 @@ export default function Home() {
               width={1100}
               height={1556}
               alt="Before the Booster, the Satoshi Finds research book about 1996 Pocket Monsters Carddass"
-              unoptimized
-              loading="eager"
+              priority
+              sizes="(max-width: 800px) 70vw, 380px"
             />
 
             <Image
@@ -107,7 +107,7 @@ export default function Home() {
               width={898}
               height={1253}
               alt="Japanese No Rarity Pikachu specimen from the archive"
-              unoptimized
+              sizes="(max-width: 800px) 50vw, 270px"
               loading="eager"
             />
           </div>
@@ -188,7 +188,7 @@ export default function Home() {
                 alt="Japanese No Rarity Pikachu"
                 width={898}
                 height={1253}
-                unoptimized
+                sizes="(max-width: 800px) 40vw, 220px"
               />
             </div>
           </Link>
@@ -235,7 +235,7 @@ export default function Home() {
                 alt="Before the Booster book cover"
                 width={1100}
                 height={1556}
-                unoptimized
+                sizes="(max-width: 800px) 40vw, 220px"
               />
             </div>
           </Link>

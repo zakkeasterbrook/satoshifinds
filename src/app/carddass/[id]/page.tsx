@@ -78,7 +78,7 @@ export default async function CardPage({ params }: { params: Promise<{ id: strin
       <div className="object-scans">
         {regular ? (
           <>
-            {(["green", "red"] as const).map((color) => (
+            {(["green", "red"] as const).map((color, index) => (
               <div key={color}>
                 <p className="kicker">{color.toUpperCase()} FRONT</p>
                 <FlipCard
@@ -86,12 +86,13 @@ export default async function CardPage({ params }: { params: Promise<{ id: strin
                   front={`/archive/carddass/fronts/${card.id}-${color}.png`}
                   back={color === "green" ? (card.greenBack || card.back) : card.back}
                   eager
+                  priority={index === 0}
                 />
               </div>
             ))}
           </>
         ) : (
-          <FlipCard title={card.title} front={card.front} back={card.back} eager />
+          <FlipCard title={card.title} front={card.front} back={card.back} eager priority />
         )}
       </div>
       <section className="object-notes">

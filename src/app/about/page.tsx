@@ -165,8 +165,8 @@ export default function AboutPage() {
         </div>
         <div className="about-exhibit">
           <div className="about-exhibit-images">
-            <Image className="about-book" src="/before-the-booster/cover.webp" alt="Before the Booster reference book by satoshi" width={1100} height={1556} sizes="(max-width: 700px) 45vw, 220px" unoptimized />
-            <Image className="about-card" src="/archive/pikachu/thumbs/P006.webp" alt="Japanese No Rarity Pikachu reference scan from the archive" width={898} height={1253} sizes="(max-width: 700px) 32vw, 170px" unoptimized />
+            <Image className="about-book" src="/before-the-booster/cover.webp" alt="Before the Booster reference book by satoshi" width={1100} height={1556} sizes="(max-width: 700px) 45vw, 220px" />
+            <Image className="about-card" src="/archive/pikachu/thumbs/P006.webp" alt="Japanese No Rarity Pikachu reference scan from the archive" width={898} height={1253} sizes="(max-width: 700px) 32vw, 170px" />
           </div>
           <div className="about-exhibit-copy">
             <p className="kicker">THE OBJECT AND ITS CONTEXT</p>

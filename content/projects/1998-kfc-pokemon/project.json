@@ -12,7 +12,7 @@
     "Trading cards"
   ],
   "kind": "Collection study",
-  "cover": "assets/Pikachu_card_KFC_1998.png",
+  "cover": "assets/Pikachu_card_KFC_1998.webp",
   "coverAlt": "Original 1998 KFC Pikachu mini-card scan",
   "report": "report.md",
   "cards": "cards.json",
@@ -30,7 +30,7 @@
   "sources": [
     {
       "title": "KFC promotional booklet — original scan",
-      "url": "assets/1998KFCBooklet.png",
+      "url": "assets/originals/1998KFCBooklet.png",
       "note": "Primary object evidence for the card game and the six Kids’ Meal toy designs."
     },
     {
