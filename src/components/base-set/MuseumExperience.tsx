@@ -86,7 +86,7 @@ export default function MuseumExperience({ objects }: { objects: MuseumObject[] 
     <div className={styles.displayControls} role="group" aria-label="Choose objects to view">
       {views.map((item) => <button key={item.id} type="button" aria-pressed={view === item.id} aria-controls="museum-display-objects" onClick={() => setView(item.id)}>{item.label}</button>)}
     </div>
-    <p className={styles.sourceNote}>Source photographs. Select an object to inspect its listing. The box is offered as sealed; a photograph does not authenticate its contents. <a href="/affiliate-disclosure">Affiliate disclosure</a>.</p>
+    <p className={styles.sourceNote}>Source photographs. Select an object to inspect its eBay source. The box is offered as sealed; a photograph does not authenticate its contents. <a href="/affiliate-disclosure">Affiliate disclosure</a>.</p>
     <details className={styles.credits}>
       <summary>Photograph credits &amp; source details</summary>
       <ul>{objects.map((object) => <li key={object.id}><strong>{object.name}.</strong> {object.caption} <a href={object.link.href} rel={object.link.rel} target="_blank">{object.sourceLabel}</a></li>)}</ul>

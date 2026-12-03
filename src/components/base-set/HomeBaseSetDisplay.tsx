@@ -20,7 +20,7 @@ export default function HomeBaseSetDisplay() {
           if (!photo) return null;
           const source = productPhotoLink(photo, "home-base-set-display");
           return <figure key={object.id} className={styles.object} data-kind={object.kind} data-product-photo={photo.id}>
-            <a href={source.href} rel={source.rel} target="_blank" aria-label={`Inspect the source photograph and offer: ${object.name} (opens in a new tab)`}>
+            <a href={source.href} rel={source.rel} target="_blank" aria-label={`Inspect the eBay source photograph: ${object.name} (opens in a new tab)`}>
               <Image src={photo.src} alt={photo.alt} width={photo.width} height={photo.height} unoptimized loading="lazy" />
             </a>
             <figcaption><span>{object.name}</span><strong>{object.label}</strong></figcaption>
