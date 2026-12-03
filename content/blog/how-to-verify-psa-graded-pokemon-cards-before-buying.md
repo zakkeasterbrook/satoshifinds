@@ -72,6 +72,10 @@ caption: PSA's 2017 Lighthouse-label introduction provides historical context fo
 
 A description can be wrong even when a holder is genuine. That creates a separate buying problem: you may be paying for a variety the card does not actually represent.
 
+![Three Shohei Ohtani baseball-card slabs with different printed grade and variety wording on their labels.](/images/blog/psa-vs-cgc-vs-tag-grading-pokemon-cards/shohei-ohtani-2018-topps-future-stars-fs-5-black-parallel-mi.jpg)
+
+*Cross-hobby label example: the baseball-card labels show why the printed grade and variety need separate attention. A photograph alone does not resolve a disputed attribution.*
+
 PSA provides a Label Correction Request process for suspected mislabels. Its FAQ asks for photographs and describes review by its research team ([PSA FAQ, mislabeled items](https://www.psacard.com/support/faq)). That is a reason to resolve a disputed attribution, not a reason to accept any explanation a seller gives.
 
 For a hypothetical example, suppose a listing and label name a scarce variant, but the photographs do not show its identifying feature. Record the variant as unresolved. Ask the seller to obtain clarification before you base your price on the scarce identity. Our [vintage identification guide](/blog/how-to-spot-fake-vintage-pokemon-cards) covers the underlying card checks, while the [Carddass catalog](/carddass/catalog) helps identify those distinct issues.

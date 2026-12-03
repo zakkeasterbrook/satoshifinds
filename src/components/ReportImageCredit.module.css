@@ -1,0 +1,12 @@
+.credit {
+  margin-top: .65rem;
+  color: var(--muted);
+  font-size: .8125rem;
+  line-height: 1.6;
+  overflow-wrap: anywhere;
+}
+
+.credit a {
+  text-decoration: underline;
+  text-underline-offset: .18em;
+}

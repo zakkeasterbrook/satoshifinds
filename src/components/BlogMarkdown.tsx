@@ -15,7 +15,7 @@ type HastNode = { type?: string; value?: string; children?: HastNode[] };
 const nodeText = (node?: HastNode): string =>
   !node ? "" : node.type === "text" ? node.value || "" : (node.children || []).map(nodeText).join("");
 
-type LedgerImage = { file: string; alt?: string; caption: string };
+type LedgerImage = { file: string; alt?: string; caption: string; width?: number; height?: number; source_url?: string; license_url?: string; kind: string };
 const ledger = new Map((imageRights.images as LedgerImage[]).map((entry) => [entry.file, entry]));
 
 export default function BlogMarkdown({ content, affiliateUrls, placement = "blog" }: { content: string; affiliateUrls: string[]; placement?: string }) {
@@ -107,9 +107,16 @@ export default function BlogMarkdown({ content, affiliateUrls, placement = "blog
             if (!entry) return null;
             return (
               <span className={styles.figure}>
-                {/* eslint-disable-next-line @next/next/no-img-element */}
-                <img src={entry.file} alt={alt || entry.alt || ""} loading="lazy" decoding="async" />
+                <a className={styles.figureLink} href={entry.file} target="_blank" rel="noopener noreferrer" aria-label={`Open full-size image: ${alt || entry.alt || "article illustration"}`}>
+                  {/* eslint-disable-next-line @next/next/no-img-element */}
+                  <img src={entry.file} alt={alt || entry.alt || ""} width={entry.width} height={entry.height} loading="lazy" decoding="async" />
+                </a>
                 <span className={styles.credit}>{entry.caption}</span>
+                <span className={styles.imageActions}>
+                  <a href={entry.file} target="_blank" rel="noopener noreferrer">View full-size image</a>
+                  {entry.kind === "third-party" && entry.source_url && <a href={entry.source_url} target="_blank" rel="noopener noreferrer">Photo source</a>}
+                  {entry.kind === "third-party" && entry.license_url && <a href={entry.license_url} target="_blank" rel="noopener noreferrer">Image license</a>}
+                </span>
               </span>
             );
           },

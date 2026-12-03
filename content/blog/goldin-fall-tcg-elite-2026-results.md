@@ -119,6 +119,10 @@ caption: Ken Goldin on the February sale of the PSA 10 Pikachu Illustrator, the 
 - **Compare grading companies by what they print.** This auction sold a TAG 8, a CGC 9 and PSA 10s side by side; our [PSA vs CGC vs TAG comparison](/blog/psa-vs-cgc-vs-tag-grading-pokemon-cards) covers how their labels and fees differ.
 - **If you own a graded card worth displaying,** see our [display case guide](/blog/best-display-cases-for-graded-pokemon-cards).
 
+![A 1952 John Malangone baseball card in a clear plastic grading slab with a label and certification number at the top.](/images/blog/best-display-cases-for-graded-pokemon-cards/john-malangone-graded-baseball-card-new-york-yankees-minor-l.jpg)
+
+*Cross-hobby holder example: a baseball card in a graded slab. This illustrates the object and label checks above, not a lot from the auction.*
+
 To compare marketplace results, browse [sold Pokémon Gold Star listings on eBay]({{EBAY_SOLD:Pokemon Gold Star PSA 10}}) or [sold Pokémon Snap promo listings]({{EBAY_SOLD:Pokemon Snap promo card PSA}}). These links select sold listings, but a displayed price is not always the accepted offer. [eBay's Product Research](https://www.ebay.com/help/selling/selling-tools/terapeak?id=4853) can show the actual accepted Best Offer price. Match the card, grade, currency, shipping and sale date before treating a result as a comparable sale.
 
 ## What we could not verify

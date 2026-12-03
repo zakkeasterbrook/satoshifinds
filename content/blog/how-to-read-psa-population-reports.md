@@ -104,6 +104,10 @@ Look up the certification on the grader’s own website, then compare its detail
 
 PSA warns that counterfeiters can copy genuine certification numbers from public sources. A database match therefore does not establish that the holder in a seller’s photograph is genuine ([PSA certification verification](https://www.psacard.com/cert)).
 
+![A 1952 John Malangone baseball card in a clear grading slab, with its identifying label and certification number above the card.](/images/blog/best-display-cases-for-graded-pokemon-cards/john-malangone-graded-baseball-card-new-york-yankees-minor-l.jpg)
+
+*Cross-hobby holder example: this baseball-card slab shows the label fields to connect with a grading record. It does not establish any Pokémon population count.*
+
 Our practical checklist:
 
 - Match the subject, number, set, variety and grade.

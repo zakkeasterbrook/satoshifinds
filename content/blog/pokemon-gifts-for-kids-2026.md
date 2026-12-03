@@ -11,8 +11,8 @@ keywords: ["pokemon gifts for kids", "pokemon christmas gifts", "pokemon cards g
 category: "pokemon"
 giftAges: ["young-kids", "tweens", "teens", "all-ages"]
 giftBudgets: ["under-25", "under-50", "under-100"]
-heroImage: "/images/blog/pokemon-gifts-for-kids-2026/pyrkon-2022-pokemon-trading-card-game.jpg"
-heroAlt: "Rows of people playing the Pokémon Trading Card Game at tables in a convention hall, with a large Pokémon banner behind them"
+heroImage: "/images/blog/visual-collecting/gifts.jpg"
+heroAlt: "Red and silver wrapped presents with white and red ribbons arranged on shelves."
 ---
 **A good Pokémon gift starts with one question: does this child want to play, open packs, or collect a favourite character?** Choose a beginner game for learning, a sealed box for opening, or a specific card for someone who already knows exactly what they want. A binder is useful when the collection is growing.
 

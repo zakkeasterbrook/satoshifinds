@@ -4,6 +4,7 @@ import Image from "next/image";
 import { Arrow } from "./Icons";
 import ReportCards from "./ReportCards";
 import JsonLd from "./JsonLd";
+import DiscoveryPostImage from "./DiscoveryPostImage";
 import { site } from "../lib/site";
 import {
   EXISTING_ARCHIVES,
@@ -226,10 +227,17 @@ export default function CollectionHub({
           <div className={styles.postList}>
             {content.posts.map((post) => (
               <article className={styles.postItem} key={post.slug}>
-                <p className="kicker">{displayDate(post.date)} / {post.minutes} min read</p>
-                <h3><Link href={`/blog/${post.slug}`}>{post.title}</Link></h3>
-                <p>{post.description}</p>
-                <Link className="text-link" href={`/blog/${post.slug}`}>Read the post <Arrow /></Link>
+                <DiscoveryPostImage
+                  post={post}
+                  href={`/blog/${post.slug}`}
+                  sizes="(max-width: 580px) calc(100vw - 40px), (max-width: 950px) 45vw, 390px"
+                />
+                <div className={styles.postCopy}>
+                  <p className="kicker">{displayDate(post.date)} / {post.minutes} min read</p>
+                  <h3><Link href={`/blog/${post.slug}`}>{post.title}</Link></h3>
+                  <p>{post.description}</p>
+                  <Link className="text-link" href={`/blog/${post.slug}`}>Read the post <Arrow /></Link>
+                </div>
               </article>
             ))}
           </div>

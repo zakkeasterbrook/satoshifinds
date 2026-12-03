@@ -50,6 +50,10 @@ Choose the binder construction first. The ECLIPSE is a complete album with its o
 
 BCW's page lineup also includes 6-pocket tall pages, 8-pocket "vintage card" pages and 20-pocket tobacco-card pages ([BCW](https://www.bcwsupplies.com/laserweld-pages-9-pocket-50-pack)). The product pages we read do not state each format's pocket dimensions, so check them before buying pages for oversized or odd-sized vintage items. This matters most for odd-sized items.
 
+![A two of clubs playing card in a clear sleeve, with the sleeve extending beyond the card’s edges.](/images/blog/best-card-sleeves-and-top-loaders-for-pokemon-cards/sleeved-playing-card.jpg)
+
+*This playing-card photograph shows the extra outer layer of a sleeve. Check the specific combination of sleeve and pocket before filling an album.*
+
 ## Slabs in a binder?
 
 If you hold graded cards, Ultra PRO sells a [4-pocket page for graded Beckett slabs](https://ultrapro.com/products/4-pocket-page-1ct-for-graded-beckett-slabs) ($3.99 on 2026-12-02) with lock-in tabs and finger notches, designed for 3-ring albums, and states that four of these pages fit in a 3 in binder. The page lists Beckett slabs specifically, so check fit before buying for another grader's slabs. For slab boxes, see our [storage guide](/blog/how-to-store-vintage-pokemon-cards).

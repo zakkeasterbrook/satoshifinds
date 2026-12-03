@@ -89,6 +89,10 @@ Two practical points for anyone buying one of these:
 - **Verify the seller, card and holder.** For a slab, look up the number on the grader's own site and compare the offered item with any available certificate photographs. [PSA warns](https://www.psacard.com/cert) that counterfeit labels can reuse valid numbers, so a lookup is one check rather than proof of the item being sold. For raw cards, ask for clear front, back and edge photographs and use the checks in our [authentication guide](/blog/how-to-spot-fake-vintage-pokemon-cards).
 - **Read "market price" with its sample size.** Nine reported sales in 30 days is a small sample. A single additional sale can meaningfully change a simple average; each tracker may use a different method.
 
+![A vintage John Malangone baseball card sealed in a clear grading slab, with a printed label above it.](/images/blog/best-display-cases-for-graded-pokemon-cards/john-malangone-graded-baseball-card-new-york-yankees-minor-l.jpg)
+
+*Cross-hobby holder example for the checks above: a baseball card in a graded slab. It is not an RGB Mew or a specimen behind the quoted prices.*
+
 For a look at what graded Pokémon cards brought at a major auction, see our [Goldin Fall TCG Elite recap](/blog/goldin-fall-tcg-elite-2026-results). You can also [browse sold RGB Mew listings on eBay]({{EBAY_SOLD:Pokemon 30th Celebration Mew RGB PSA 10}}). Compare the exact colour and grade; public sold results may conceal accepted Best Offer prices. [eBay Product Research](https://www.ebay.com/help/selling/selling-tools/terapeak?id=4853) provides actual accepted-offer amounts when available.
 
 ## What we could not verify

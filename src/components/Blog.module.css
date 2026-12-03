@@ -12,6 +12,27 @@
   vertical-align: middle;
 }
 
+.figureLink {
+  display: block;
+  cursor: zoom-in;
+}
+
+.imageActions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px 18px;
+  margin-top: 6px;
+  font-size: .8125rem;
+  line-height: 1.6;
+}
+
+.imageActions a {
+  display: inline-block;
+  padding-block: 5px;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
 .tags {
   display: flex;
   flex-wrap: wrap;

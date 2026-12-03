@@ -23,7 +23,7 @@ export const metadata: Metadata = pageMetadata({ title, description, path: "/gif
 
 const anniversaryIds = ["30th-mini-tin", "30th-booster-bundle", "30th-sylveon-box", "30th-greninja-box", "30th-elite-trainer-box", "30th-binder-collection"];
 const playerIds = ["battle-academy-2024", "mega-greninja-league-deck"];
-const hero = imageRights.images.find((image) => image.file === "/images/blog/pokemon-gifts-for-kids-2026/mega-tokyo-poke-mon-center-1.jpg")!;
+const hero = imageRights.images.find((image) => image.file === "/images/blog/visual-collecting/gifts.jpg")!;
 const guideOrder = ["pokemon-30th-celebration-gift-guide-2026", "pokemon-gifts-for-kids-2026", "last-minute-pokemon-gifts-2026"];
 const faqs = [
   { question: "What is a good Pokémon gift for a beginner?", answer: "For someone who wants to learn to play, start by comparing Battle Academy. The 2024 edition includes three complete decks, a board and tutorials. Booster packs and Elite Trainer Boxes do not provide a complete ready-to-play deck." },

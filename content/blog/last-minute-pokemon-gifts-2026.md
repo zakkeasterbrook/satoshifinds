@@ -11,8 +11,8 @@ keywords: ["last minute pokemon gifts", "pokemon gift card", "pokemon tcg live g
 category: "pokemon"
 giftAges: ["young-kids", "tweens", "teens", "all-ages"]
 giftBudgets: ["under-25", "under-50", "under-100"]
-heroImage: "/images/blog/last-minute-pokemon-gifts-2026/poke-mon-center-shibuya-52506444605.jpg"
-heroAlt: "The interior of the Pokémon Center Shibuya store, lit in blue, with shoppers browsing"
+heroImage: "/images/blog/visual-collecting/gift-wrapping-with-long-white-silk-ribbon.jpg"
+heroAlt: "A small dark wrapped gift tied with a long white ribbon that curls across a pale surface."
 ---
 **When the gift needs to be ready soon, start with the delivery method.** A product that looks perfect online is useful only if you can receive it in time. Your practical options are a confirmed local pickup, an emailed gift card for the correct store, time together playing the free Pokémon TCG Live game, or a clearly written promise to choose something later.
 
@@ -103,6 +103,10 @@ Choose a budget you are comfortable with and make the plan specific. These are p
 Compare a complete [ECLIPSE 9-Pocket PRO-BINDER]({{AFFILIATE:ULTRAPRO:https://ultrapro.com/products/eclipse-9-pocket-pro-binder-jet-black}}) with other suitable binders. Its pockets are built in; separate ring-binder pages are a different system. Our [binder guide](/blog/best-binders-for-vintage-pokemon-cards) helps you check compatibility.
 
 [Search Amazon for the Ultra PRO ECLIPSE 9-Pocket PRO-BINDER]({{AFFILIATE:AMAZON:https://www.amazon.com/s?k=Ultra+Pro+Eclipse+9+Pocket+Pro+Binder}}). Match the complete album rather than loose pages, and choose the colour and delivery plan with the recipient.
+
+![An open black carry case holding Pokémon cards, with colourful deck boxes beside it on a folding table.](/images/blog/best-binders-for-vintage-pokemon-cards/pokemon-cards.jpg)
+
+*A collection organised into a carry case and deck boxes, shown as inspiration for a sorting afternoon. This is not the ECLIPSE album linked above.*
 
 ### One exact card they choose
 

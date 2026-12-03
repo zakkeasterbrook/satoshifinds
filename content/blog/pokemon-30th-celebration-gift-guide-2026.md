@@ -96,6 +96,10 @@ The standard box can suit someone who will use the sleeves, accessories and stor
 
 You cannot buy one and a half sealed bundles, so use that last figure only to understand the premium. Compare actual purchasable baskets against your total budget. Include shipping and tax consistently, and give the extras only the value they have to the recipient.
 
+![A small dark wrapped gift tied with a long white ribbon that curls across a pale surface.](/images/blog/visual-collecting/gift-wrapping-with-long-white-silk-ribbon.jpg)
+
+*Keep the present personal: decide which contents the recipient will use before paying for a larger package.*
+
 ## Binder Collection: useful storage, with a later US date
 
 ```gift-product

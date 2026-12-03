@@ -119,6 +119,10 @@ Keep unusually high or low results if they meet the same inclusion rules. Invest
 
 A different listing ID does not guarantee a different physical card. eBay documents that relisting creates a new item ID ([relisting documentation](https://pages.ebay.com/sh/reports/help/uploadable-file-feeds/)). For slabs, record the visible certification and compare the photographs when a familiar specimen reappears.
 
+![Three Shohei Ohtani baseball cards in grading slabs, with separate certification numbers and different printed grade and variety text.](/images/blog/psa-vs-cgc-vs-tag-grading-pokemon-cards/shohei-ohtani-2018-topps-future-stars-fs-5-black-parallel-mi.jpg)
+
+*Cross-hobby label example: each baseball-card slab carries its own certification number. Keep specimen identifiers alongside transaction records when comparing Pokémon sales.*
+
 Repeated appearances deserve a note, not an automatic accusation of misconduct. Preserve separate transaction records while identifying apparent specimen matches. If the payment or resale history is unknown, leave that question open.
 
 [PSA Auction Prices Realized](https://www.psacard.com/auctionprices) can provide another route to sale records for PSA-graded items. When you find the same transaction through PSA and eBay, count it once. Two websites reporting one sale are not two independent sales.

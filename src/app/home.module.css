@@ -61,13 +61,14 @@
 .sectionHeading > p { max-width:290px; font-size:1rem; color:var(--muted); }
 .sectionHeading > a { flex-shrink:0; }
 .pathGrid { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); border:1px solid #cbd3bf; background:#fbf9f1; }
-.pathCard { display:flex; flex-direction:column; padding:27px 30px 30px; border-right:1px solid #cbd3bf; transition:background-color .18s; min-width:0; }
+.pathCard { display:flex; flex-direction:column; border-right:1px solid #cbd3bf; transition:background-color .18s; min-width:0; }
 .pathCard:last-child { border-right:0; }
 .pathCard:hover { background:#edf0e3; }
-.pathIcon { display:flex; align-items:center; height:35px; font-size:1.7rem; color:#5b713e; line-height:1; }
-.pathCard h3 { font:1.65rem/1.23 Georgia,serif; letter-spacing:-.035em; margin-top:18px; }
-.pathCard p { color:var(--muted); font-size:1rem; margin-top:12px; margin-bottom:24px; }
-.pathCard .inlineLink { margin-top:auto; align-self:start; }
+.pathCopy { display:flex; flex:1; flex-direction:column; padding:20px 30px 30px; }
+.pathCopy h3 { font:1.65rem/1.23 Georgia,serif; letter-spacing:-.035em; }
+.pathCopy h3 a:hover { text-decoration:underline; }
+.pathCopy p { color:var(--muted); font-size:1rem; margin-top:12px; margin-bottom:24px; }
+.pathCopy .inlineLink { margin-top:auto; align-self:start; }
 .archiveSection { padding-top:0; }
 .archiveGrid { display:grid; grid-template-columns:1.2fr 1fr; gap:22px; }
 .bookFeature { background:var(--deep); color:#f4f3e7; display:flex; align-items:center; overflow:hidden; padding:36px; position:relative; min-height:395px; }
@@ -146,11 +147,14 @@
 .featuredArticle h3 a:hover,.recentArticle h3 a:hover { text-decoration:underline; }
 .featuredArticleCopy > p:not(.articleMeta) { margin-top:16px; color:var(--muted); font-size:1rem; }
 .featuredArticleCopy > .inlineLink { margin-top:20px; }
-.recentArticle { border-top:1px solid #c3ccb6; padding-block:23px; }
+.recentArticle { display:grid; grid-template-columns:minmax(0,.8fr) minmax(0,1.3fr); gap:20px; border-top:1px solid #c3ccb6; padding-block:23px; align-items:start; }
+.recentImage { min-width:0; background:#f0f1e6; }
+.recentArticle .recentImage figcaption { padding:10px 12px; font-size:.75rem; }
+.recentCopy { min-width:0; }
 .recentArticle:first-child { border-top:2px solid var(--green); }
 .recentArticle:last-child { padding-bottom:0; }
 .recentArticle h3 { font:1.55rem/1.25 Georgia,serif; letter-spacing:-.03em; margin-top:10px; }
-.recentArticle > p:not(.articleMeta) { font-size:1rem; color:var(--muted); margin-top:12px; }
+.recentCopy > p:not(.articleMeta) { font-size:1rem; color:var(--muted); margin-top:12px; }
 .recentArticle .inlineLink { margin-top:13px; }
 .standard { border-top:1px solid #cad3bd; padding-block:45px 60px; display:grid; grid-template-columns:.95fr 1fr; gap:75px; }
 .standard h2 { font:2.5rem/1.14 Georgia,serif; letter-spacing:-.04em; margin-top:15px; }
@@ -191,9 +195,9 @@
   .specimenDesk > figcaption { padding:13px 15px; }
   .section { padding-block:55px; }
   .archiveSection { padding-top:0; }
-  .pathCard { padding:22px; }
+  .pathCopy { padding:18px 22px 22px; }
   .pathCard h3 { font-size:1.45rem; }
-  .pathCard p { font-size:1rem; }
+  .pathCopy p { font-size:1rem; }
   .archiveGrid { grid-template-columns:1fr 1fr; gap:18px; }
   .bookFeature { min-height:440px; padding:25px; align-items:start; }
   .bookCopy { width:100%; }
@@ -211,6 +215,7 @@
   .populationPreview { font-size:1.1rem; gap:13px; }
   .toolCard h3 { font-size:1.5rem; }
   .readingGrid { gap:28px; }
+  .recentArticle { grid-template-columns:1fr; gap:16px; }
   .featuredArticleCopy { padding:22px; }
   .featuredArticle h3 { font-size:1.6rem; }
   .recentArticle h3 { font-size:1.4rem; }
@@ -249,11 +254,11 @@
   .sectionHeading h2 { font-size:2.2rem; }
   .sectionHeading > p { max-width:450px; }
   .pathGrid { grid-template-columns:1fr; }
-  .pathCard { padding:23px 25px; border-right:0; border-bottom:1px solid #cbd3bf; position:relative; }
+  .pathCard { border-right:0; border-bottom:1px solid #cbd3bf; }
+  .pathCopy { padding:18px 25px 25px; }
   .pathCard:last-child { border-bottom:0; }
-  .pathIcon { position:absolute; top:20px; right:24px; font-size:1.5rem; }
-  .pathCard h3 { margin-top:0; padding-right:35px; font-size:1.6rem; }
-  .pathCard p { margin-bottom:14px; margin-top:9px; font-size:1rem; }
+  .pathCopy h3 { font-size:1.6rem; }
+  .pathCopy p { margin-bottom:14px; margin-top:9px; font-size:1rem; }
   .archiveSection { padding-top:0; }
   .archiveGrid { grid-template-columns:1fr; }
   .bookFeature { min-height:390px; padding:29px; }
@@ -286,12 +291,15 @@
   .readingGrid { grid-template-columns:1fr; gap:27px; }
   .featuredImage { height:240px; }
   .featuredArticle h3 { font-size:1.7rem; }
-  .recentArticle { padding-block:22px; }
+  .recentArticle { grid-template-columns:minmax(0,.8fr) minmax(0,1.3fr); padding-block:22px; }
   .recentArticle h3 { font-size:1.5rem; }
-  .recentArticle > p:not(.articleMeta) { font-size:1rem; }
+  .recentCopy > p:not(.articleMeta) { font-size:1rem; }
   .standard { grid-template-columns:1fr; gap:24px; padding-block:35px 42px; }
   .standard h2 { font-size:2.3rem; }
   .home :global(.email-signup h2) { font-size:2rem; }
+}
+@media (max-width:430px) {
+  .recentArticle { grid-template-columns:1fr; }
 }
 @media (max-width:380px) {
   .container { width:calc(100% - 32px); }

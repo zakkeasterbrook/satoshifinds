@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import Image from "next/image";
 import EmailSignup from "../components/EmailSignup";
+import DiscoveryPostImage from "../components/DiscoveryPostImage";
 import { getVisibleBlogPosts } from "../lib/blog";
 import { cards, coverageLabel } from "../lib/pikachu";
 import { defaultTitle, pageMetadata } from "../lib/page-metadata";
@@ -11,7 +12,6 @@ import { isDecemberInNewYork } from "../lib/gifts.mjs";
 import book from "../data/carddass/book.json";
 import carddass from "../data/carddass/catalog.json";
 import specials from "../data/carddass/specials.json";
-import imageRights from "../../data/image-rights.json";
 import styles from "./home.module.css";
 
 export const revalidate = 3600;
@@ -23,10 +23,36 @@ export const metadata: Metadata = pageMetadata({
 
 export default function Home() {
   const posts = getVisibleBlogPosts();
-  const featuredPost = posts.find((post) => post.slug === "how-to-read-psa-population-reports") || posts[0];
-  const featuredImageCredit = (imageRights.images as { file: string; kind: string; author?: string; title?: string; source_url?: string; license?: string; license_url?: string }[])
-    .find((entry) => entry.file === featuredPost?.heroImage && entry.kind === "third-party");
-  const recentPosts = posts.filter((post) => post.slug !== featuredPost?.slug).slice(0, 3);
+  const seasonalGifts = isDecemberInNewYork();
+  const featuredPost = posts.find((post) => post.slug === (seasonalGifts ? "pokemon-gifts-for-kids-2026" : "best-binders-for-vintage-pokemon-cards")) || posts[0];
+  const readingSlugs = ["tcg-release-news-december-2026", "best-binders-for-vintage-pokemon-cards", "how-to-buy-pokemon-cards-from-japan-with-buyee"];
+  const recentPosts = [...readingSlugs.flatMap((slug) => {
+    const post = posts.find((item) => item.slug === slug && item.slug !== featuredPost?.slug);
+    return post ? [post] : [];
+  }), ...posts.filter((post) => post.slug !== featuredPost?.slug && !readingSlugs.includes(post.slug))].slice(0, 3);
+  const collectorPaths = [
+    {
+      href: "/collections", title: "Identify the find.",
+      description: "Compare scans, print variants, card backs, and the evidence behind the date.",
+      action: "Browse research archives",
+      heroImage: "/images/blog/how-to-buy-pokemon-cards-from-japan-with-buyee/nagoya-pokemon-card-vending-machine.jpg",
+      heroAlt: "A Pokémon trading-card vending machine in Japan, showing one way cards reach collectors.",
+    },
+    {
+      href: "/tools", title: "Work out the numbers.",
+      description: "Understand a population report and calculate what a purchase will really cost.",
+      action: "Open free collector tools",
+      heroImage: "/images/blog/sold-comparables/normalize-costs.svg",
+      heroAlt: "An original diagram showing how shipping changes the median cost in a hypothetical sale sample.",
+    },
+    {
+      href: "/buying-guides", title: "Choose with context.",
+      description: "Read practical guides to buying, grading, storing, and protecting your collection.",
+      action: "Explore buying guides",
+      heroImage: "/images/blog/best-card-sleeves-and-top-loaders-for-pokemon-cards/sleeved-playing-card.jpg",
+      heroAlt: "A standard playing card inside a clear protective sleeve, illustrating basic card protection.",
+    },
+  ];
   const kfc = getProjects().find((project) => project.slug === "1998-kfc-pokemon");
   const timelineYears = [...new Set(cards.map((card) => card.year))]
     .sort((a, b) => a - b)
@@ -36,7 +62,7 @@ export default function Home() {
 
   return (
     <main id="content" className={styles.home}>
-      {isDecemberInNewYork() && (
+      {seasonalGifts && (
         <aside className={styles.seasonal} aria-label="Seasonal gift guide">
           <div className={styles.container}>
             <span>CHRISTMAS GIFT GUIDE</span>
@@ -82,9 +108,12 @@ export default function Home() {
       <section className={`${styles.container} ${styles.section}`} aria-labelledby="start-title">
         <div className={styles.sectionHeading}><div><p className={styles.eyebrow}>THE COLLECTOR’S DESK</p><h2 id="start-title">A better place to start.</h2></div><p>Find the context before you commit to the card.</p></div>
         <div className={styles.pathGrid}>
-          <Link href="/collections" className={styles.pathCard}><span className={styles.pathIcon} aria-hidden="true">✳</span><h3>Identify the find.</h3><p>Compare scans, print variants, card backs, and the evidence behind the date.</p><span className={styles.inlineLink}>Browse research archives</span></Link>
-          <Link href="/tools" className={styles.pathCard}><span className={styles.pathIcon} aria-hidden="true">＋</span><h3>Work out the numbers.</h3><p>Understand a population report and calculate what a purchase will really cost.</p><span className={styles.inlineLink}>Open free collector tools</span></Link>
-          <Link href="/buying-guides" className={styles.pathCard}><span className={styles.pathIcon} aria-hidden="true">▤</span><h3>Choose with context.</h3><p>Read practical guides to buying, grading, storing, and protecting your collection.</p><span className={styles.inlineLink}>Explore buying guides</span></Link>
+          {collectorPaths.map((path) => (
+            <article className={styles.pathCard} key={path.href}>
+              <DiscoveryPostImage post={path} href={path.href} label={path.action} sizes="(max-width: 700px) calc(100vw - 40px), (max-width: 960px) 30vw, 400px" />
+              <div className={styles.pathCopy}><h3><Link href={path.href}>{path.title}</Link></h3><p>{path.description}</p><Link href={path.href} className={styles.inlineLink}>{path.action}</Link></div>
+            </article>
+          ))}
         </div>
       </section>
       <section className={`${styles.container} ${styles.section} ${styles.archiveSection}`} id="research" aria-labelledby="archives-title">
@@ -127,11 +156,10 @@ export default function Home() {
           <div className={styles.sectionHeading}><div><p className={styles.eyebrow}>FROM THE RESEARCH DESK</p><h2 id="reading-title">Worth a closer read.</h2></div><Link className={styles.inlineLink} href="/blog">Browse all {posts.length} posts</Link></div>
           <div className={styles.readingGrid}>
             <article className={styles.featuredArticle}>
-              <Link href={`/blog/${featuredPost.slug}`} className={styles.featuredImage} tabIndex={-1} aria-hidden="true">{featuredPost.heroImage && !featuredPost.heroImage.startsWith("https://") ? <Image src={featuredPost.heroImage} alt="" fill sizes="(max-width: 800px) 90vw, 600px" /> : <span className={styles.articleWordmark}>Look<br /><em>closer.</em></span>}<span className={styles.articleBadge}>THE READING LIST</span></Link>
-              {featuredImageCredit && <p className={styles.imageCredit}><a href={featuredImageCredit.source_url} target="_blank" rel="noopener noreferrer">{featuredImageCredit.title || "Photograph"}</a> by {featuredImageCredit.author}. <a href={featuredImageCredit.license_url} target="_blank" rel="noopener noreferrer">{featuredImageCredit.license}</a>. Resized and cropped for this preview.</p>}
+              <DiscoveryPostImage post={featuredPost} href={`/blog/${featuredPost.slug}`} sizes="(max-width: 700px) calc(100vw - 40px), 600px" />
               <div className={styles.featuredArticleCopy}><p className={styles.articleMeta}><time dateTime={featuredPost.date}>{displayDate(featuredPost.date)}</time><span>{featuredPost.minutes} min read</span></p><h3><Link href={`/blog/${featuredPost.slug}`}>{featuredPost.title}</Link></h3><p>{featuredPost.description}</p><Link className={styles.inlineLink} href={`/blog/${featuredPost.slug}`}>Read the full guide</Link></div>
             </article>
-            <div className={styles.recentList}>{recentPosts.map((post) => <article className={styles.recentArticle} key={post.slug}><p className={styles.articleMeta}><time dateTime={post.date}>{displayDate(post.date)}</time><span>{post.minutes} min read</span></p><h3><Link href={`/blog/${post.slug}`}>{post.title}</Link></h3><p>{post.description}</p><Link className={styles.inlineLink} href={`/blog/${post.slug}`}>Read the guide</Link></article>)}</div>
+            <div className={styles.recentList}>{recentPosts.map((post) => <article className={styles.recentArticle} key={post.slug}><DiscoveryPostImage post={post} href={`/blog/${post.slug}`} className={styles.recentImage} sizes="(max-width: 430px) calc(100vw - 40px), (max-width: 700px) 32vw, 180px" /><div className={styles.recentCopy}><p className={styles.articleMeta}><time dateTime={post.date}>{displayDate(post.date)}</time><span>{post.minutes} min read</span></p><h3><Link href={`/blog/${post.slug}`}>{post.title}</Link></h3><p>{post.description}</p><Link className={styles.inlineLink} href={`/blog/${post.slug}`}>Read the guide</Link></div></article>)}</div>
           </div>
         </section>
       )}

@@ -226,6 +226,10 @@ Why so few high grades? CGC's explanation is that the earliest buyers were often
 
 ## 12. How to buy a 1st Edition card
 
+![The red-framed storefront of What’s on Second, with trading-card displays in the window and an open entrance.](/images/blog/visual-collecting/what-s-on-second-cards-and-collectibles-store.jpg)
+
+*At a shop counter or in an online listing, the purchase still turns on the individual card’s identity and condition.*
+
 1. **Decide the print before you look at price.** Stamp, then shadow, then type, then copyright line. A seller who cannot show you the art box and the copyright line clearly is asking you to take their word for the most valuable fact about the card.
 2. **Match grader and grade.** A BGS 8.5, a PSA 9 and a CGC 9 are three different products, and a PSA 10 is not a PSA 9 with a small premium on top: on the ledger above, a PSA 9 1st Edition Charizard brought $53,680 and a PSA 10 brought $518,500 within about three months at the same house.
 3. **Expect fakes of exactly this card.** PSA's [2025 Fraud Report](https://psacard.com/info/fraud-report) ([PDF](https://downloads.ctfassets.net/l40e281thfxr/72ZJooe31lk9KGBklfQFOu/4a3bf368f91a364fad3ccc2eca077a17/PSA_Fraud-Report_2025.pdf), read December 2, 2026) says PSA intercepted more than $200 million in projected fraudulent collectibles in 2025. Its list of the 10 cards counterfeited most by volume puts the 1999 Pokémon Charizard #4, holo, 1st Edition, in fourth place.

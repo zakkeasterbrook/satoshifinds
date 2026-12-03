@@ -6,6 +6,8 @@ category: "Collector’s notebook"
 topics: ["Collecting", "Research"]
 kind: "Field note"
 draft: false
+image: "/images/blog/visual-collecting/what-s-on-second-cards-and-collectibles-store.jpg"
+imageAlt: "The red-framed storefront of What’s on Second, photographed in May 2022, with trading-card displays in the window."
 scans: []
 visuals: []
 sources: []

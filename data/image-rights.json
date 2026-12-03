@@ -16,7 +16,9 @@
       "changes": "none",
       "caption": "Sealed Pokémon TCG boosters, build-and-battle boxes and displays on a shop shelf. Photo \"Pokemon cards and sets\" by Fernando Martello, CC BY-SA 4.0, via Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Pokemon_cards_and_sets.jpg). The photo licence covers the photograph only; product art is © its rights holders and shown for editorial identification.",
       "subject_note": "Photo licence covers the photograph only. Any card or packaging artwork shown remains © its rights holders and is shown small, for editorial identification.",
-      "alt": "Shelf display of sealed Pokémon TCG booster packs and boxes"
+      "alt": "Shelf display of sealed Pokémon TCG booster packs and boxes",
+      "width": 1482,
+      "height": 838
     },
     {
       "file": "/images/blog/how-to-buy-pokemon-cards-from-japan-with-buyee/nagoya-pokemon-card-vending-machine.jpg",
@@ -33,7 +35,9 @@
       "changes": "none",
       "caption": "A Pokémon card vending machine at a Don Quijote store in Nagoya, Japan. Photo \"Pokémon Trading Card Vending machine\" by KKPCW (Kyu3), CC BY-SA 4.0, via Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Pok%C3%A9mon_Trading_Card_Vending_machine.jpg). The photo licence covers the photograph only; product art is © its rights holders and shown for editorial identification.",
       "subject_note": "Photo licence covers the photograph only. Any card or packaging artwork shown remains © its rights holders and is shown small, for editorial identification.",
-      "alt": "A Pokémon card vending machine in a Japanese store"
+      "alt": "A Pokémon card vending machine in a Japanese store",
+      "width": 1920,
+      "height": 2681
     },
     {
       "file": "/images/blog/complete-guide-to-1st-edition-pokemon-cards/charizard-4-sale-ledger.svg",
@@ -223,7 +227,9 @@
         "https://www.psacard.com/services/tradingcardgrading",
         "https://www.cgccards.com/submit/services-fees/cgc-grading/",
         "https://taggrading.com/pages/pricing"
-      ]
+      ],
+      "width": 1600,
+      "height": 605
     },
     {
       "file": "/images/blog/psa-vs-cgc-vs-tag-grading-pokemon-cards/grading-standard-tier-fee-per-card.svg",
@@ -313,7 +319,9 @@
       "alt": "Bar chart of Goldin sales: No Rarity Charizard in an Arita-signed PSA 10 holder $1,232,200; No Rarity PSA 10 $641,721; No Rarity CGC 7.5 $13,420; No Rarity PSA 4 $8,550; regular Japanese Base Set Charizard BGS 9.5 $6,232.",
       "caption": "Original chart by Satoshi Finds, drawn from the figures and sources in this article.",
       "subject_note": "Original diagram or chart drawn from scratch by Satoshi Finds. Contains no card art, logos or third-party images.",
-      "data_sources": []
+      "data_sources": [],
+      "width": 1600,
+      "height": 784
     },
     {
       "file": "/images/blog/what-size-one-touch-for-pokemon-cards/pokemon-card-vs-one-touch-thickness.svg",
@@ -392,7 +400,9 @@
       "subject_note": "Original diagram or chart drawn from scratch by Satoshi Finds. Contains no card art, logos or third-party images.",
       "data_sources": [
         "https://x.com/getcollectrapp/status/2127432807727157693"
-      ]
+      ],
+      "width": 1600,
+      "height": 605
     },
     {
       "file": "/images/blog/rgb-mew-psa-10-population-december-2026/rgb-mew-raw-october-vs-december.svg",
@@ -593,7 +603,9 @@
       "alt": "Checklist graphic of seven red flags: a price far below sold prices; stock or cropped photos; no photos of the back or edge; a missing or mismatched cert number; a raw find of a normally slabbed card; packs under retail or from flea markets; a claim that one flashlight test proves a card real.",
       "caption": "Original graphic by Satoshi Finds, summarising the red-flags checklist in this article.",
       "subject_note": "Original diagram or chart drawn from scratch by Satoshi Finds. Contains no card art, logos or third-party images.",
-      "data_sources": []
+      "data_sources": [],
+      "width": 1600,
+      "height": 960
     },
     {
       "file": "/images/blog/complete-guide-to-1st-edition-pokemon-cards/first-edition-2026-top-sales.svg",
@@ -629,7 +641,9 @@
       "alt": "Bar chart of 2026 Goldin sales: sealed 1st Edition Base Set booster box $1,171,200; 1st Edition Charizard Logan Paul Break PSA 10 $954,800; 1st Edition Charizard PSA 10 $518,500; 1st Edition Blastoise PSA 10 $79,307; 1st Edition Charizard PSA 9 $53,680; 1st Edition Venusaur PSA 10 $39,040; Unlimited Charizard PSA 10 $34,770.",
       "caption": "Original chart by Satoshi Finds, drawn from the Goldin results in this article's sales ledger (section 10).",
       "subject_note": "Original diagram or chart drawn from scratch by Satoshi Finds. Contains no card art, logos or third-party images.",
-      "data_sources": []
+      "data_sources": [],
+      "width": 1600,
+      "height": 963
     },
     {
       "file": "/images/blog/pokemon-gifts-for-kids-2026/pyrkon-2022-pokemon-trading-card-game.jpg",
@@ -646,7 +660,9 @@
       "changes": "resized from 2861px wide to 1400×984px and re-encoded as JPEG; metadata removed",
       "caption": "Players at the Pokémon Trading Card Game area of the Pyrkon 2022 convention. Photo \"Pyrkon 2022 Pokemon Trading Card Game\" by Klapi, CC BY-SA 4.0, via https://commons.wikimedia.org/w/index.php?curid=119486616. Shared under the same licence. Resized.",
       "subject_note": "Photo licence covers the photograph only. Any card or packaging artwork shown remains © its rights holders and is shown small, for editorial identification.",
-      "alt": "Rows of people playing the Pokémon Trading Card Game at tables in a convention hall, with a large Pokémon banner behind them"
+      "alt": "Rows of people playing the Pokémon Trading Card Game at tables in a convention hall, with a large Pokémon banner behind them",
+      "width": 1400,
+      "height": 984
     },
     {
       "file": "/images/blog/how-to-store-vintage-pokemon-cards/pokemon-collection.jpg",
@@ -663,7 +679,9 @@
       "changes": "re-encoded as JPEG; metadata removed",
       "caption": "A loose pile of Pokémon cards: no sleeves, no box, every card touching another. Photo \"Pokemon collection\" by Jarek Tuszyński, CC BY-SA 4.0, via https://commons.wikimedia.org/wiki/File:Pokemon_collection.jpg. Shared under the same licence.",
       "subject_note": "Photo licence covers the photograph only. Any card or packaging artwork shown remains © its rights holders and is shown small, for editorial identification.",
-      "alt": "A large loose pile of Pokémon cards spread across a surface"
+      "alt": "A large loose pile of Pokémon cards spread across a surface",
+      "width": 640,
+      "height": 425
     },
     {
       "file": "/images/blog/no-rarity-japanese-base-set-pokemon-cards/poke-mon-trading-card-vending-machine.jpg",
@@ -680,7 +698,9 @@
       "changes": "resized from 1920px wide to 788×1100px and re-encoded as JPEG; metadata removed",
       "caption": "A Pokémon card vending machine in a Japanese store. Photo \"Pokémon Trading Card Vending machine\" by KKPCW（Kyu3）, CC BY-SA 4.0, via https://commons.wikimedia.org/wiki/File:Pok%C3%A9mon_Trading_Card_Vending_machine.jpg. Shared under the same licence. Resized.",
       "subject_note": "Photo licence covers the photograph only. Any card or packaging artwork shown remains © its rights holders and is shown small, for editorial identification.",
-      "alt": "A tall Pokémon Trading Card Game vending machine inside a shop in Japan"
+      "alt": "A tall Pokémon Trading Card Game vending machine inside a shop in Japan",
+      "width": 788,
+      "height": 1100
     },
     {
       "file": "/images/blog/best-binders-for-vintage-pokemon-cards/pokemon-cards.jpg",
@@ -697,7 +717,9 @@
       "changes": "re-encoded as JPEG; metadata removed",
       "caption": "A zip carry case with sleeved cards, beside deck boxes and a card organiser at a table. Photo \"Pokemon Cards\" by StevenGroves, CC BY 2.0, via https://www.flickr.com/photos/8271947@N05/4902461620.",
       "subject_note": "Photo licence covers the photograph only. Any card or packaging artwork shown remains © its rights holders and is shown small, for editorial identification.",
-      "alt": "An open black zip case holding sleeved Pokémon cards, next to colourful deck boxes on a folding table"
+      "alt": "An open black zip case holding sleeved Pokémon cards, next to colourful deck boxes on a folding table",
+      "width": 1024,
+      "height": 768
     },
     {
       "file": "/images/blog/how-to-store-vintage-pokemon-cards/pokemon-cards-box-outside.jpg",
@@ -714,7 +736,9 @@
       "changes": "re-encoded as JPEG; metadata removed",
       "caption": "A handmade wooden box for a deck of cards, closed. Photo \"Pokemon cards box - outside\" by eileenmak, CC BY 2.0, via https://www.flickr.com/photos/22807534@N02/51941088323.",
       "subject_note": "Photo licence covers the photograph only. Any card or packaging artwork shown remains © its rights holders and is shown small, for editorial identification.",
-      "alt": "A small handmade wooden box with a dark wooden lid inlay, closed"
+      "alt": "A small handmade wooden box with a dark wooden lid inlay, closed",
+      "width": 768,
+      "height": 1024
     },
     {
       "file": "/images/blog/how-to-store-vintage-pokemon-cards/pokemon-cards-box-inside.jpg",
@@ -731,7 +755,9 @@
       "changes": "re-encoded as JPEG; metadata removed",
       "caption": "The same wooden box open, with a deck of cards inside. Photo \"Pokemon cards box - inside\" by eileenmak, CC BY 2.0, via https://www.flickr.com/photos/22807534@N02/51941619940.",
       "subject_note": "Photo licence covers the photograph only. Any card or packaging artwork shown remains © its rights holders and is shown small, for editorial identification.",
-      "alt": "The handmade wooden box open, showing a stack of Pokémon cards inside"
+      "alt": "The handmade wooden box open, showing a stack of Pokémon cards inside",
+      "width": 768,
+      "height": 1024
     },
     {
       "file": "/images/blog/1996-bandai-carddass-pokemon-collectors-guide/trading-cards-vending-machine.jpg",
@@ -748,7 +774,9 @@
       "changes": "resized from 1920px wide to 825×1100px and re-encoded as JPEG; metadata removed",
       "caption": "A modern trading card vending machine. Carddass was Bandai’s vending-machine card line, so the 1996 cards were also bought from a machine. Photo \"Trading cards vending machine\" by OhanaUnited, CC BY-SA 4.0, via https://commons.wikimedia.org/wiki/File:Trading_cards_vending_machine.jpg. Shared under the same licence. Resized.",
       "subject_note": "Photo licence covers the photograph only. Any card or packaging artwork shown remains © its rights holders and is shown small, for editorial identification.",
-      "alt": "A yellow trading card vending machine standing in a shopping mall"
+      "alt": "A yellow trading card vending machine standing in a shopping mall",
+      "width": 825,
+      "height": 1100
     },
     {
       "file": "/images/blog/how-to-spot-fake-vintage-pokemon-cards/window-of-a-trading-card-shop-in-hsinchu-city.jpg",
@@ -765,7 +793,9 @@
       "changes": "resized from 3694px wide to 1400×1050px and re-encoded as JPEG; metadata removed",
       "caption": "The window of a trading card shop in Hsinchu City, Taiwan. Photo \"Window of a Trading Card Shop in Hsinchu City\" by Tbatb, CC BY-SA 4.0, via https://commons.wikimedia.org/w/index.php?curid=89536898. Shared under the same licence. Resized.",
       "subject_note": "Photo licence covers the photograph only. Any card or packaging artwork shown remains © its rights holders and is shown small, for editorial identification.",
-      "alt": "A trading card shop window with posters and boxed products on display"
+      "alt": "A trading card shop window with posters and boxed products on display",
+      "width": 1400,
+      "height": 1050
     },
     {
       "file": "/images/blog/last-minute-pokemon-gifts-2026/pokemon-center-singapore.jpg",
@@ -782,7 +812,9 @@
       "changes": "re-encoded as JPEG; metadata removed",
       "caption": "The Pokémon Center store in Singapore. Photo \"Pokemon Center Singapore\" by A339, CC BY-SA 4.0, via https://commons.wikimedia.org/w/index.php?curid=79887374. Shared under the same licence.",
       "subject_note": "Photo licence covers the photograph only. Any card or packaging artwork shown remains © its rights holders and is shown small, for editorial identification.",
-      "alt": "Shoppers walking into the Pokémon Center store in Singapore"
+      "alt": "Shoppers walking into the Pokémon Center store in Singapore",
+      "width": 1080,
+      "height": 810
     },
     {
       "file": "/images/blog/tcg-release-news-december-2026/pokemon-center-tohoku.jpg",
@@ -799,7 +831,9 @@
       "changes": "resized from 1920px to 1600px wide and re-encoded as JPEG; metadata removed",
       "caption": "The Pokémon Center Tohoku store in Japan. Photo \"Pokemon Center Tohoku\" by 広瀬川, CC0 1.0, via https://commons.wikimedia.org/wiki/File:Pokemon_Center_Tohoku.JPG. Resized.",
       "subject_note": "Photo licence covers the photograph only. Any card or packaging artwork shown remains © its rights holders and is shown small, for editorial identification.",
-      "alt": "The entrance of the Pokémon Center Tohoku store with shoppers outside"
+      "alt": "The entrance of the Pokémon Center Tohoku store with shoppers outside",
+      "width": 1600,
+      "height": 900
     },
     {
       "file": "/images/blog/pokemon-gifts-for-kids-2026/mega-tokyo-poke-mon-center-1.jpg",
@@ -816,7 +850,9 @@
       "changes": "resized from 1920px to 1600px wide and re-encoded as JPEG; metadata removed",
       "caption": "The entrance of the Pokémon Center Mega Tokyo store. Photo \"Mega Tokyo Pokémon Center 1\" by Maplestrip, CC BY 3.0, via https://commons.wikimedia.org/wiki/File:Mega_Tokyo_Pok%C3%A9mon_Center_1.jpg. Resized.",
       "subject_note": "Photo licence covers the photograph only. Any card or packaging artwork shown remains © its rights holders and is shown small, for editorial identification.",
-      "alt": "The brightly lit entrance of the Pokémon Center Mega Tokyo shop"
+      "alt": "The brightly lit entrance of the Pokémon Center Mega Tokyo shop",
+      "width": 1600,
+      "height": 1200
     },
     {
       "file": "/images/blog/tcg-release-news-december-2026/mega-tokyo-poke-mon-center-wares-2.jpg",
@@ -833,7 +869,9 @@
       "changes": "resized from 1920px wide to 1400×1050px and re-encoded as JPEG; metadata removed",
       "caption": "Shelves of merchandise inside the Pokémon Center Mega Tokyo store. Photo \"Mega Tokyo Pokémon Center wares 2\" by Maplestrip, CC BY 3.0, via https://commons.wikimedia.org/wiki/File:Mega_Tokyo_Pok%C3%A9mon_Center_wares_2.jpg. Resized.",
       "subject_note": "Photo licence covers the photograph only. Any card or packaging artwork shown remains © its rights holders and is shown small, for editorial identification.",
-      "alt": "Store shelves stocked with Pokémon plush toys and products inside the Pokémon Center Mega Tokyo"
+      "alt": "Store shelves stocked with Pokémon plush toys and products inside the Pokémon Center Mega Tokyo",
+      "width": 1400,
+      "height": 1050
     },
     {
       "file": "/images/blog/last-minute-pokemon-gifts-2026/poke-mon-center-shibuya-52506444605.jpg",
@@ -850,7 +888,9 @@
       "changes": "resized from 1920px wide to 1400×934px and re-encoded as JPEG; metadata removed",
       "caption": "Inside the Pokémon Center Shibuya store in Tokyo. Photo \"Pokémon Center Shibuya (52506444605)\" by Dick Thomas Johnson from Tokyo, Japan, CC BY 2.0, via https://commons.wikimedia.org/wiki/File:Pok%C3%A9mon_Center_Shibuya_(52506444605).jpg. Resized.",
       "subject_note": "Photo licence covers the photograph only. Any card or packaging artwork shown remains © its rights holders and is shown small, for editorial identification.",
-      "alt": "The interior of the Pokémon Center Shibuya store, lit in blue, with shoppers browsing"
+      "alt": "The interior of the Pokémon Center Shibuya store, lit in blue, with shoppers browsing",
+      "width": 1400,
+      "height": 934
     },
     {
       "file": "/images/blog/best-card-sleeves-and-top-loaders-for-pokemon-cards/sleeved-playing-card.jpg",
@@ -867,7 +907,9 @@
       "changes": "resized from 1920px to 1600px wide and re-encoded as JPEG; metadata removed",
       "caption": "A playing card in a clear protective sleeve. The same idea, sized for a trading card, is the first layer of protection. Photo \"Sleeved playing card\" by Lord Belbury, CC BY-SA 4.0, via https://commons.wikimedia.org/wiki/File:Sleeved_playing_card.jpg. Shared under the same licence. Resized.",
       "subject_note": "Photo licence covers the photograph only. Any card or packaging artwork shown remains © its rights holders and is shown small, for editorial identification.",
-      "alt": "A single playing card inside a clear plastic sleeve on a wooden table"
+      "alt": "A single playing card inside a clear plastic sleeve on a wooden table",
+      "width": 1600,
+      "height": 1803
     },
     {
       "file": "/images/blog/vintage-japanese-pokemon-promo-price-guide/line-to-buy-merchandise-at-pokemon-world-championships-54277.jpg",
@@ -884,7 +926,9 @@
       "changes": "resized from 4032px wide to 1400×1050px and re-encoded as JPEG; metadata removed",
       "caption": "The line to buy merchandise at a Pokémon World Championships. Photo \"Line to buy merchandise at Pokemon World Championships (54277323262)\" by Daniel Ramirez from Honolulu, USA, CC BY 2.0, via https://commons.wikimedia.org/w/index.php?curid=158454226. Resized.",
       "subject_note": "Photo licence covers the photograph only. Any card or packaging artwork shown remains © its rights holders and is shown small, for editorial identification.",
-      "alt": "A long line of people under trees waiting to buy merchandise at the Pokémon World Championships"
+      "alt": "A long line of people under trees waiting to buy merchandise at the Pokémon World Championships",
+      "width": 1400,
+      "height": 1050
     },
     {
       "file": "/images/blog/vintage-japanese-pokemon-promo-price-guide/poke-mon-world-championships-2014.jpg",
@@ -901,7 +945,9 @@
       "changes": "resized from 1920px to 1600px wide and re-encoded as JPEG; metadata removed",
       "caption": "The Pokémon World Championships 2014 in Washington, DC. Many of the rarest Japanese promos began as event and tournament prizes. Photo \"Pokémon World Championships 2014\" by David from Washington, DC, CC BY 2.0, via https://commons.wikimedia.org/wiki/File:Pok%C3%A9mon_World_Championships_2014.jpg. Resized.",
       "subject_note": "Photo licence covers the photograph only. Any card or packaging artwork shown remains © its rights holders and is shown small, for editorial identification.",
-      "alt": "A convention centre concourse at the Pokémon World Championships 2014 with banners and attendees"
+      "alt": "A convention centre concourse at the Pokémon World Championships 2014 with banners and attendees",
+      "width": 1600,
+      "height": 1128
     },
     {
       "file": "/images/blog/vintage-japanese-pokemon-promo-price-guide/entrance-of-the-2022-london-poke-mon-world-championships-aug.jpg",
@@ -918,7 +964,9 @@
       "changes": "resized from 1920px to 1600px wide and re-encoded as JPEG; metadata removed",
       "caption": "The entrance of the 2022 Pokémon World Championships in London. Photo \"Entrance of the 2022 London Pokémon World Championships - August 2022\" by Captain Galaxy, CC BY 4.0, via https://commons.wikimedia.org/wiki/File:Entrance_of_the_2022_London_Pok%C3%A9mon_World_Championships_-_August_2022.jpg. Resized.",
       "subject_note": "Photo licence covers the photograph only. Any card or packaging artwork shown remains © its rights holders and is shown small, for editorial identification.",
-      "alt": "Crowds at the entrance of the 2022 Pokémon World Championships in London, with a Pokémon Center stand behind them"
+      "alt": "Crowds at the entrance of the 2022 Pokémon World Championships in London, with a Pokémon Center stand behind them",
+      "width": 1600,
+      "height": 1067
     },
     {
       "file": "/images/blog/1996-bandai-carddass-pokemon-collectors-guide/miracle-battle-carddass.jpg",
@@ -935,7 +983,9 @@
       "changes": "re-encoded as JPEG; metadata removed",
       "caption": "Packs from Miracle Battle Carddass, a later Bandai Carddass line (not the 1996 Pokémon set), showing that the Carddass name lived on. Photo \"Miracle battle carddass\" by pawwaa, CC BY 2.0, via https://www.flickr.com/photos/76189789@N04/8270465358.",
       "subject_note": "Photo licence covers the photograph only. Any card or packaging artwork shown remains © its rights holders and is shown small, for editorial identification.",
-      "alt": "Two Miracle Battle Carddass card packs and a box on a table"
+      "alt": "Two Miracle Battle Carddass card packs and a box on a table",
+      "width": 1024,
+      "height": 768
     },
     {
       "file": "/images/blog/1996-bandai-carddass-pokemon-collectors-guide/bandai-data-carddass-initial-type-20121013.jpg",
@@ -952,7 +1002,9 @@
       "changes": "resized from 5184px wide to 1400×934px and re-encoded as JPEG; metadata removed",
       "caption": "Bandai Data Carddass arcade machines in Japan (photographed in 2012), a later branch of the Carddass name. Photo \"Bandai data carddass initial type 20121013\" by Cfktj1596, CC BY-SA 4.0, via https://commons.wikimedia.org/w/index.php?curid=63243448. Shared under the same licence. Resized.",
       "subject_note": "Photo licence covers the photograph only. Any card or packaging artwork shown remains © its rights holders and is shown small, for editorial identification.",
-      "alt": "A row of colourful Bandai Data Carddass arcade machines with stools in front of them"
+      "alt": "A row of colourful Bandai Data Carddass arcade machines with stools in front of them",
+      "width": 1400,
+      "height": 934
     },
     {
       "file": "/images/blog/best-display-cases-for-graded-pokemon-cards/john-malangone-graded-baseball-card-new-york-yankees-minor-l.jpg",
@@ -969,7 +1021,9 @@
       "changes": "resized to 619×1100px and re-encoded as JPEG; metadata removed",
       "caption": "A graded card in its sealed plastic slab: a 1952 baseball card, shown here to illustrate the holder, not the card. Photo \"John Malangone Graded baseball card, New York Yankees minor league affiliate team, Three Rivers Quebec Canada\" by Malangone77g, CC BY-SA 4.0, via https://commons.wikimedia.org/w/index.php?curid=114712502. Shared under the same licence. Resized.",
       "subject_note": "Photo licence covers the photograph only. Any card or packaging artwork shown remains © its rights holders and is shown small, for editorial identification.",
-      "alt": "A vintage baseball card sealed in a clear plastic grading slab with a label at the top"
+      "alt": "A vintage baseball card sealed in a clear plastic grading slab with a label at the top",
+      "width": 619,
+      "height": 1100
     },
     {
       "file": "/images/blog/psa-vs-cgc-vs-tag-grading-pokemon-cards/shohei-ohtani-2018-topps-future-stars-fs-5-black-parallel-mi.jpg",
@@ -986,7 +1040,9 @@
       "changes": "resized from 1389px to 1389px wide and re-encoded as JPEG; metadata removed",
       "caption": "Three graded cards side by side, each in a slab with its own label. Shown for the holders and labels, not for the cards. Photo \"Shohei Ohtani 2018 Topps Future Stars FS-5 Black parallel misidentification comparison\" by StewieJo, CC BY-SA 4.0, via https://commons.wikimedia.org/wiki/File:Shohei_Ohtani_2018_Topps_Future_Stars_FS-5_Black_parallel_misidentification_comparison.png. Shared under the same licence. Resized.",
       "subject_note": "Photo licence covers the photograph only. Any card or packaging artwork shown remains © its rights holders and is shown small, for editorial identification.",
-      "alt": "Three graded baseball cards in clear slabs side by side, each with a printed label"
+      "alt": "Three graded baseball cards in clear slabs side by side, each with a printed label",
+      "width": 1389,
+      "height": 642
     },
     {
       "file": "/images/blog/what-size-one-touch-for-pokemon-cards/5-ultra-pro-one-touch-magnetic-card-holders-81909uv-fits-up-.jpg",
@@ -1003,7 +1059,9 @@
       "changes": "re-encoded as JPEG; metadata removed",
       "caption": "Five Ultra PRO ONE-TOUCH magnetic card holders (item 81909UV) in their retail packaging. Photo \"(5) Ultra Pro One Touch Magnetic Card Holders # 81909UV (Fits up to 55pt Card). Holds Standard Size Baseball, Football, Basketball, Sports Cards, Gaming & Trading Cards Collecting Supplies! WOWZZER!\" by shop8447, CC0 1.0, via https://www.flickr.com/photos/185514373@N06/49062632027.",
       "subject_note": "Photo licence covers the photograph only. Any card or packaging artwork shown remains © its rights holders and is shown small, for editorial identification.",
-      "alt": "Five Ultra PRO ONE-TOUCH magnetic card holders in retail packaging, stacked"
+      "alt": "Five Ultra PRO ONE-TOUCH magnetic card holders in retail packaging, stacked",
+      "width": 500,
+      "height": 498
     },
     {
       "file": "/images/blog/goldin-fall-tcg-elite-2026-results/3d-illustration-image-of-a-gavel-auction-hammer-free-to-use-.jpg",
@@ -1020,7 +1078,9 @@
       "changes": "resized from 1920px to 1600px wide and re-encoded as JPEG; metadata removed",
       "caption": "An auction gavel. Illustration. Photo \"3D illustration image of a gavel - auction hammer - free to use in your projects 06\" by Quince Media, CC BY-SA 4.0, via https://commons.wikimedia.org/wiki/File:3D_illustration_image_of_a_gavel_-_auction_hammer_-_free_to_use_in_your_projects_06.jpg. Shared under the same licence. Resized.",
       "subject_note": "Photo licence covers the photograph only. Any card or packaging artwork shown remains © its rights holders and is shown small, for editorial identification.",
-      "alt": "A 3D illustration of a wooden auction gavel and sound block"
+      "alt": "A 3D illustration of a wooden auction gavel and sound block",
+      "width": 1600,
+      "height": 880
     },
     {
       "file": "/images/blog/how-to-buy-pokemon-cards-from-japan-with-buyee/osaka-central-postal-office-japan-post-bank-osaka-branch.jpg",
@@ -1037,7 +1097,9 @@
       "changes": "resized from 1920px to 1600px wide and re-encoded as JPEG; metadata removed",
       "caption": "Osaka Central Post Office, Japan Post. Japan Post runs the EMS, AIR, SAL and Seamail options Buyee offers. Photo \"Osaka Central Postal Office & Japan Post Bank Osaka Branch\" by Mr.ちゅらさん, CC0 1.0, via https://commons.wikimedia.org/wiki/File:Osaka_Central_Postal_Office_%26_Japan_Post_Bank_Osaka_Branch.jpg. Resized.",
       "subject_note": "Photo licence covers the photograph only. Any card or packaging artwork shown remains © its rights holders and is shown small, for editorial identification.",
-      "alt": "The glass entrance of the Osaka Central Post Office with Japan Post signage"
+      "alt": "The glass entrance of the Osaka Central Post Office with Japan Post signage",
+      "width": 1600,
+      "height": 1200
     },
     {
       "file": "/images/blog/how-to-buy-pokemon-cards-from-japan-with-buyee/japan-post-box-in-kamakura-city-tokyo-area-japan.jpg",
@@ -1054,7 +1116,9 @@
       "changes": "re-encoded as JPEG; metadata removed",
       "caption": "A Japan Post mailbox in Kamakura, Japan. Photo \"Japan Post box in Kamakura City, Tokyo area, Japan\" by kitmasterbloke, CC BY 2.0, via https://www.flickr.com/photos/58415659@N00/48132409143.",
       "subject_note": "Photo licence covers the photograph only. Any card or packaging artwork shown remains © its rights holders and is shown small, for editorial identification.",
-      "alt": "A red cylindrical Japan Post mailbox on a street in Kamakura"
+      "alt": "A red cylindrical Japan Post mailbox on a street in Kamakura",
+      "width": 720,
+      "height": 1024
     },
     {
       "file": "/images/blog/gold-star-pokemon-market-after-296k-charizard-sale/gold-star-charizard-psa10-2026-sales.svg",
@@ -1173,7 +1237,9 @@
         "https://readdork.com/gaming/torchic-gold-star-pokemon-card-auction-2-7-million-c788adbd71",
         "https://polkastarter.com/blog/pokemon-card-sales-november-2026",
         "https://www.si.com/collectibles/mew-leads-weekly-tcg-sales-as-naruto-cracks-top-five"
-      ]
+      ],
+      "width": 1600,
+      "height": 1053
     },
     {
       "file": "/images/blog/population/same-pop-three.svg",
@@ -1215,7 +1281,9 @@
       "data_sources": [
         "https://www.psacard.com/articles/articleview/3631/market-report-population-perspective",
         "https://www.psacard.com/Pop/Search"
-      ]
+      ],
+      "width": 1600,
+      "height": 900
     },
     {
       "file": "/images/blog/population/four-counts.svg",
@@ -1278,7 +1346,9 @@
       "data_sources": [
         "https://www.psacard.com/cert",
         "https://www.psacard.com/services/psasecurityabuyersguide"
-      ]
+      ],
+      "width": 1600,
+      "height": 840
     },
     {
       "file": "/images/blog/psa-verification/record-vs-object.svg",
@@ -1352,7 +1422,9 @@
       "alt": "A four-part comparison workflow: identify the exact card, filter for comparable completed sales, record price and shipping separately, and summarize the retained sample with its limits.",
       "caption": "Original diagram by Satoshi Finds. A four-part comparison workflow: identify the exact card, filter for comparable completed sales, record price and shipping separately, and summarize the retained sample with its limits.",
       "subject_note": "Original diagram or chart drawn from scratch by Satoshi Finds. Contains no card art, logos or third-party images.",
-      "data_sources": []
+      "data_sources": [],
+      "width": 1600,
+      "height": 840
     },
     {
       "file": "/images/blog/sold-comparables/search-vs-sale.svg",
@@ -1426,7 +1498,9 @@
       "alt": "Hypothetical example: raw sale nets 85 dollars. A graded sale must cover a 65-dollar grading budget, 5-dollar selling postage and a fictional 10-percent selling fee. The break-even item price is 172.23 dollars, rounded up.",
       "caption": "Original diagram by Satoshi Finds. Hypothetical example: raw sale nets 85 dollars. A graded sale must cover a 65-dollar grading budget, 5-dollar selling postage and a fictional 10-percent selling fee. The break-even item price is 172.23 dollars, rounded up.",
       "subject_note": "Original diagram or chart drawn from scratch by Satoshi Finds. Contains no card art, logos or third-party images.",
-      "data_sources": []
+      "data_sources": [],
+      "width": 1600,
+      "height": 840
     },
     {
       "file": "/images/blog/grading-cost/true-cost.svg",
@@ -1515,6 +1589,82 @@
         "https://www.pokemon.com/uk/pokemon-tcg/product-gallery/30th-celebration-pokemon-center-elite-trainer-box",
         "https://www.pokemon.com/us/pokemon-tcg/product-gallery/30th-celebration-sylveon-ex-box-and-greninja-ex-box"
       ]
+    },
+    {
+      "file": "/images/blog/visual-collecting/gifts.jpg",
+      "kind": "third-party",
+      "post": "visual-collecting",
+      "title": "Gifts",
+      "author": "ProjectManhattan",
+      "author_url": "https://commons.wikimedia.org/wiki/User:ProjectManhattan",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Gifts.jpg",
+      "license": "CC0 1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "checked": "2026-12-02",
+      "sha256": "0849b06d191b123a8b530f84d4bb79d87f2fec87e2e46793340f3bfb4e6b87e4",
+      "changes": "resized from 3920×2204px to 1400×787px and re-encoded as JPEG; EXIF, XMP and other metadata removed",
+      "caption": "Red and silver wrapped presents arranged on shelves. Photo \"Gifts\" by ProjectManhattan, CC0 1.0, via Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Gifts.jpg). Resized and cropped in cover previews.",
+      "subject_note": "Photograph of wrapped gifts with no identifiable people. General gift-shopping context, not a photograph of a specific Pokémon product.",
+      "alt": "Red and silver wrapped presents with white and red ribbons arranged on shelves.",
+      "width": 1400,
+      "height": 787
+    },
+    {
+      "file": "/images/blog/visual-collecting/gift-wrapping-with-long-white-silk-ribbon.jpg",
+      "kind": "third-party",
+      "post": "visual-collecting",
+      "title": "Gift wrapping with long white silk ribbon",
+      "author": "W.carter",
+      "author_url": "https://commons.wikimedia.org/wiki/User:W.carter",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Gift_wrapping_with_long_white_silk_ribbon.jpg",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "checked": "2026-12-02",
+      "sha256": "8c7d5a775d63dd30eab1cbd8f3d62514b84d0929e18e79493e71e984677d3867",
+      "changes": "resized from 3663×2748px to 1400×1050px and re-encoded as JPEG; EXIF, XMP and other metadata removed",
+      "caption": "A dark wrapped gift with a long white ribbon. Photo \"Gift wrapping with long white silk ribbon\" by W.carter, CC BY 4.0, via Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Gift_wrapping_with_long_white_silk_ribbon.jpg). Resized and cropped in cover previews.",
+      "subject_note": "Object photograph of a wrapped gift; no identifiable people, card artwork or product identity claims.",
+      "alt": "A small dark wrapped gift tied with a long white ribbon that curls across a pale surface.",
+      "width": 1400,
+      "height": 1050
+    },
+    {
+      "file": "/images/blog/visual-collecting/what-s-on-second-cards-and-collectibles-store.jpg",
+      "kind": "third-party",
+      "post": "visual-collecting",
+      "title": "What's on Second cards and collectibles store",
+      "author": "Suiren2022",
+      "author_url": "https://commons.wikimedia.org/wiki/User:Suiren2022",
+      "source_url": "https://commons.wikimedia.org/wiki/File:What%27s_on_Second_cards_and_collectibles_store.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "checked": "2026-12-02",
+      "sha256": "5c5c967b1c131423d717ca837a809e82b6d4a039544d6e15e241ebd7a4ec405a",
+      "changes": "resized from 4032×3024px to 1400×1050px and re-encoded as JPEG; EXIF, XMP and other metadata removed",
+      "caption": "What’s on Second, a cards and collectibles shop in San Mateo, California, photographed in May 2022. Photo \"What's on Second cards and collectibles store\" by Suiren2022, CC BY-SA 4.0, via Wikimedia Commons (https://commons.wikimedia.org/wiki/File:What%27s_on_Second_cards_and_collectibles_store.jpg). Resized; shared under the same licence.",
+      "subject_note": "Contextual storefront photograph taken in San Mateo, California, in May 2022, with no identifiable people. Shop signs, card art and packaging remain the property of their rights holders and appear incidentally for editorial identification. Not evidence of current stock, opening status or affiliation.",
+      "alt": "The red-framed storefront of What’s on Second, with trading-card displays in the window and an open entrance.",
+      "width": 1400,
+      "height": 1050
+    },
+    {
+      "file": "/images/blog/visual-collecting/gaming-dice-6743831443.jpg",
+      "kind": "third-party",
+      "post": "visual-collecting",
+      "title": "Gaming Dice (6743831443)",
+      "author": "Scott Akerman",
+      "author_url": "https://www.flickr.com/people/27482959@N08",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Gaming_Dice_(6743831443).jpg",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0/",
+      "checked": "2026-12-02",
+      "sha256": "17c2251774d75aba8941f80b6527b21074d170714f1c3ecad291dbbf294e7995",
+      "changes": "resized from the Commons cropped version at 2112×1664px to 1400×1103px and re-encoded as JPEG; EXIF, XMP and other metadata removed",
+      "caption": "Polyhedral tabletop gaming dice photographed in 2012. Photo \"Gaming Dice (6743831443)\" by Scott Akerman, CC BY 2.0, via Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Gaming_Dice_(6743831443).jpg). Commons crop by Ras67; resized.",
+      "subject_note": "Photograph of real tabletop gaming dice with no identifiable people. Contextual gaming image, not a photograph of any particular linked retail listing.",
+      "alt": "Seven blue-gray polyhedral gaming dice casting shadows on a white surface.",
+      "width": 1400,
+      "height": 1103
     }
   ]
 }

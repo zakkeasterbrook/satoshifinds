@@ -2,19 +2,31 @@ import Image from "next/image";
 import Link from "next/link";
 import { Arrow } from "./Icons";
 import JsonLd from "./JsonLd";
+import DiscoveryPostImage from "./DiscoveryPostImage";
+import { getVisibleBlogPost } from "../lib/blog";
 import { cards, coverageLabel } from "../lib/pikachu";
 import { site } from "../lib/site";
 import { breadcrumbJsonLd } from "../lib/structured-data";
 import book from "../data/carddass/book.json";
 import styles from "./SocialStart.module.css";
 
-const reading = [
+type ReadingItem = {
+  label: string;
+  title: string;
+  text: string;
+  href: string;
+  action: string;
+  postSlug?: string;
+};
+
+const reading: ReadingItem[] = [
   {
     label: "READ THE EVIDENCE",
     title: "What does “Pop 1” really mean?",
     text: "Understand what a grading census counts before paying a premium for a rarity claim.",
     href: "/blog/how-to-read-psa-population-reports",
     action: "Read the population guide",
+    postSlug: "how-to-read-psa-population-reports",
   },
   {
     label: "THE 1998 KFC POKÉMON PROMOTION",
@@ -36,8 +48,32 @@ const reading = [
     text: "Start with the guides to identification, sleeves, binders, and displays. Check the sources and current offers before you buy.",
     href: "/buying-guides",
     action: "Browse the buying guides",
+    postSlug: "best-card-sleeves-and-top-loaders-for-pokemon-cards",
   },
 ];
+
+function ReadingEntry({ item }: { item: ReadingItem }) {
+  const post = item.postSlug ? getVisibleBlogPost(item.postSlug) : undefined;
+
+  return (
+    <article className={styles.entry}>
+      {post && (
+        <DiscoveryPostImage
+          post={post}
+          href={item.href}
+          label={item.action}
+          sizes="(max-width: 640px) calc(100vw - 44px), 370px"
+        />
+      )}
+      <div className={styles.entryCopy}>
+        <p className={styles.eyebrow}>{item.label}</p>
+        <h3><Link href={item.href}>{item.title}</Link></h3>
+        <p className={styles.entryText}>{item.text}</p>
+        <Link className={styles.entryAction} href={item.href}>{item.action} <Arrow /></Link>
+      </div>
+    </article>
+  );
+}
 
 /** Shared server-rendered hub. Channel entry routes retain their path for aggregate page analytics. */
 export default function SocialStart() {
@@ -70,16 +106,12 @@ export default function SocialStart() {
           <h2 id="start-reading-title">Follow your curiosity.</h2>
           <Link href="/blog">All guides <Arrow /></Link>
         </div>
-        {reading.map((item) => (
-          <Link className={styles.entry} href={item.href} key={item.href}>
-            <div>
-              <p className={styles.eyebrow}>{item.label}</p>
-              <h3>{item.title}</h3>
-              <p className={styles.entryText}>{item.text}</p>
-              <span className={styles.entryAction}>{item.action} <Arrow /></span>
-            </div>
-          </Link>
-        ))}
+        <div className={styles.readingGrid}>
+          {reading.filter((item) => item.postSlug).map((item) => <ReadingEntry item={item} key={item.href} />)}
+        </div>
+        <div className={styles.archiveGrid}>
+          {reading.filter((item) => !item.postSlug).map((item) => <ReadingEntry item={item} key={item.href} />)}
+        </div>
         <div className={styles.toolNote}>
           <span>Working through a purchase or a population claim?</span>
           <Link href="/tools">Open the free collector tools <Arrow /></Link>

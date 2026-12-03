@@ -20,13 +20,16 @@
 .sectionHeading { display:flex; align-items:center; justify-content:space-between; flex-wrap:wrap; gap:12px; padding-bottom:19px; }
 .sectionHeading h2 { font:1.9rem/1.2 Georgia,serif; letter-spacing:-.03em; }
 .sectionHeading > a { display:inline-flex; align-items:center; gap:8px; font-size:.8125rem; text-decoration:underline; }
-.entry { display:block; border-top:1px solid #cbd3bf; padding:24px 22px; background:#fbf9f1; }
-.entry:last-of-type { border-bottom:1px solid #cbd3bf; }
-.entry:hover { background:#e9eddf; }
+.readingGrid, .archiveGrid { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:20px; }
+.archiveGrid { margin-top:20px; }
+.entry { display:flex; flex-direction:column; min-width:0; border:1px solid #cbd3bf; background:#fbf9f1; }
+.entryCopy { display:flex; flex-direction:column; align-items:flex-start; flex:1; padding:24px 22px; }
 .entry .eyebrow { color:#53634a; }
 .entry h3 { margin-top:8px; font:1.65rem/1.2 Georgia,serif; letter-spacing:-.025em; text-wrap:balance; }
+.entry h3 a:hover { text-decoration:underline; }
+.entry a:focus-visible { outline:3px solid #a65d36; outline-offset:4px; }
 .entryText { color:var(--muted); font-size:1rem; line-height:1.7; margin-top:10px; max-width:620px; }
-.entryAction { display:inline-flex; align-items:center; gap:10px; margin-top:14px; font-size:.875rem; font-weight:700; }
+.entryAction { display:inline-flex; align-items:center; gap:10px; margin-top:auto; padding-top:18px; font-size:.875rem; font-weight:700; text-decoration:underline; line-height:1.5; }
 .toolNote { display:flex; flex-wrap:wrap; gap:8px 16px; padding-top:19px; color:var(--muted); font-size:1rem; line-height:1.7; }
 .toolNote > a { display:inline-flex; align-items:center; gap:8px; font-weight:700; color:var(--ink); text-decoration:underline; }
 .support { margin-top:34px; padding:28px; background:#e6e9d7; border:1px solid #cbd3bf; }
@@ -47,12 +50,15 @@
   .feature h2 { font-size:2rem; }
   .feature .eyebrow { font-size:.75rem; letter-spacing:.08em; }
   .detail { font-size:.75rem; }
-  .entry { padding:22px 18px; }
+.entryCopy { padding:22px 18px; }
   .entry h3 { font-size:1.6rem; }
   .sectionHeading h2 { font-size:1.7rem; }
   .support { padding:24px 20px; }
   .social { column-gap:20px; }
   .social > span { flex-basis:100%; }
+}
+@media(max-width:640px) {
+  .readingGrid, .archiveGrid { grid-template-columns:1fr; }
 }
 @media(max-width:360px) {
   .feature { grid-template-columns:90px 1fr; gap:15px; padding:18px 14px; }

@@ -138,6 +138,10 @@ Use the [slab verification checklist](/blog/how-to-verify-psa-graded-pokemon-car
 
 Confirm the exact issue is eligible, save its condition photographs, complete the cost worksheet and read the grader's current packing instructions. PSA's [shipping guide](https://www.psacard.com/info/shipguide) specifies clear penny sleeves and semi-rigid holders, with cards arranged in submission order. Use the current guide and your own submission paperwork for the complete requirements.
 
+![A two of clubs playing card inside a clear protective sleeve on a wooden table.](/images/blog/best-card-sleeves-and-top-loaders-for-pokemon-cards/sleeved-playing-card.jpg)
+
+*A playing card in a clear sleeve illustrates the first protection layer. A submission also needs the holder and packing specified by the grader.*
+
 ```youtube
 id: WlnN7kmxJtk
 caption: PSA's packaging walkthrough. Follow the linked current shipping guide and the instructions on your own submission.

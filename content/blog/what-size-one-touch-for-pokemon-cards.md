@@ -8,8 +8,8 @@ author: "Satoshi"
 category: "pokemon"
 tags: ["Supplies", "Card protection", "Pokémon", "Buying guide"]
 keywords: ["what size one touch for pokemon cards", "one touch size for pokemon cards", "35pt one touch pokemon", "23pt vs 35pt one touch", "one touch x sleeved cards", "magnetic card holder pokemon"]
-heroImage: "/images/blog/what-size-one-touch-for-pokemon-cards/5-ultra-pro-one-touch-magnetic-card-holders-81909uv-fits-up-.jpg"
-heroAlt: "Five Ultra PRO ONE-TOUCH magnetic card holders in retail packaging, stacked"
+heroImage: "/images/blog/what-size-one-touch-for-pokemon-cards/pokemon-card-vs-one-touch-thickness.svg"
+heroAlt: "Bar chart: a Pokémon card is about 12 points thick; Ultra PRO’s 23PT ONE-TOUCH holds cards up to 23 points and the 35PT model up to 35 points."
 ---
 **Short version.** A bare, regular Pokémon card fits Ultra PRO's **35pt ONE-TOUCH**, the holder Ultra PRO describes as fitting "standard cards (2-1/2" X 3-1/2") up to 35pt in thickness." Collector measurements put a Pokémon card at roughly 0.3 mm, about 12pt, so it is also inside the **23pt** holder's rating. If you want the card to stay in its sleeve, the regular holders are the wrong product: buy the **ONE-TOUCH X**, which Ultra PRO cut for a 35pt card inside a sleeve. Graded slabs do not go in a ONE-TOUCH at all. Every spec below comes from Ultra PRO's own product pages, read on December 2, 2026, unless another source is named.
 

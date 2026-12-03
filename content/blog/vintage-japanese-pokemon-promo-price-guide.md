@@ -7,8 +7,8 @@ date: "2026-12-02"
 author: "Satoshi"
 tags: ["Pokémon", "Price guide", "Japanese promos", "Pikachu"]
 keywords: ["japanese pokemon promo cards price", "pikachu illustrator price", "trophy pikachu price", "pokemon snap squirtle promo", "corocoro glossy pikachu value"]
-heroImage: "/images/blog/vintage-japanese-pokemon-promo-price-guide/poke-mon-world-championships-2014.jpg"
-heroAlt: "A convention centre concourse at the Pokémon World Championships 2014 with banners and attendees"
+heroImage: "/images/blog/how-to-buy-pokemon-cards-from-japan-with-buyee/nagoya-pokemon-card-vending-machine.jpg"
+heroAlt: "A Pokémon card vending machine at a Don Quijote store in Nagoya, Japan."
 ---
 **Pricing note.** Every figure below is a completed public-auction result, not an appraisal or an asking price. Each one links to the lot page or record where we read it, and each carries the date we observed it (**December 2, 2026**). Prices change; use these as dated reference points, not a quote.
 

@@ -1,0 +1,113 @@
+.grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 24px;
+}
+
+.card {
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+  border: 1px solid var(--line);
+  background: #faf8ef;
+}
+
+.preview {
+  margin: 0;
+}
+
+.previewLink {
+  display: block;
+  aspect-ratio: 8 / 5;
+  background: #e6eadc;
+  border-bottom: 1px solid var(--line);
+}
+
+.diagram {
+  display: block;
+  width: 100%;
+  height: 100%;
+  fill: var(--ink);
+  font: 24px Arial, sans-serif;
+}
+
+.diagramNote {
+  font-size: 22px;
+}
+
+.diagramLight {
+  fill: #fffaf0;
+}
+
+.preview figcaption {
+  padding: 14px 18px;
+  color: var(--muted);
+  font-size: 14px;
+  line-height: 1.6;
+}
+
+.copy {
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+  align-items: flex-start;
+  padding: 16px 24px 26px;
+}
+
+.copy h2 {
+  margin-top: 12px;
+  font: 30px/1.15 Georgia, serif;
+  letter-spacing: -0.04em;
+  text-wrap: balance;
+}
+
+.copy h2 a:hover {
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
+
+.copy > p:not(:first-child) {
+  margin-top: 16px;
+  color: var(--muted);
+  font-size: 16px;
+  line-height: 1.75;
+}
+
+.copy small {
+  display: block;
+  margin-top: 16px;
+  color: var(--muted);
+  font-size: 14px;
+  line-height: 1.6;
+}
+
+.cardLink {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  margin-top: auto;
+  padding-top: 24px;
+  font-size: 14px;
+  font-weight: 700;
+  line-height: 1.6;
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
+
+.cardLink svg {
+  flex-shrink: 0;
+}
+
+.card a:focus-visible {
+  outline: 3px solid #a65d36;
+  outline-offset: 4px;
+}
+
+@media (max-width: 1000px) {
+  .grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+
+@media (max-width: 640px) {
+  .grid { grid-template-columns: 1fr; gap: 22px; }
+  .copy { padding: 14px 22px 24px; }
+}

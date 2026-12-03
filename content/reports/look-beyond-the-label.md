@@ -6,6 +6,8 @@ category: "Research methods"
 topics: ["Collecting", "Research"]
 kind: "Research guide"
 draft: false
+image: "/images/blog/visual-collecting/gaming-dice-6743831443.jpg"
+imageAlt: "Seven blue-gray polyhedral gaming dice casting shadows on a white surface; an example of a physical object to examine."
 scans: []
 visuals: []
 sources: []

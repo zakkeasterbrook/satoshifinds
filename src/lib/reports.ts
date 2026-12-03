@@ -2,10 +2,12 @@ import fs from "node:fs";
 import path from "node:path";
 import matter from "gray-matter";
 import {getProjects} from "./projects";
+import imageRights from "../../data/image-rights.json";
 
 export type ReportMeta = {
   slug: string; href?: string; searchText?: string; title: string; excerpt: string; date: string; category: string;
   topics: string[]; kind: string; minutes: number; image?: string; imageAlt?: string;
+  imageCredit?: { title: string; author: string; source_url: string; license: string; license_url: string; caption: string };
   pdf?: string; affiliate: boolean; collection?: string; objects: string[];
   scans: {title: string; front: string; back?: string; note?: string}[];
   visuals: {src: string; alt: string; caption?: string}[];
@@ -30,13 +32,20 @@ export function getReports(): Report[] {
     return [{ slug, title: data.title, excerpt: data.excerpt, date: data.date, category: data.category,
       topics: (data.topics || [data.category]) as string[], kind: typeof data.kind === "string" ? data.kind : "Report",
       minutes: Math.max(1, Math.ceil(content.split(/\s+/).length / 220)), image: typeof data.image === "string" ? data.image : undefined,
-      imageAlt: typeof data.imageAlt === "string" ? data.imageAlt : undefined, pdf: typeof data.pdf === "string" ? data.pdf : undefined,
+      imageAlt: typeof data.imageAlt === "string" ? data.imageAlt : undefined,
+      imageCredit: reportImageCredit(data.image), pdf: typeof data.pdf === "string" ? data.pdf : undefined,
       affiliate: data.affiliate === true, collection: typeof data.collection === "string" ? data.collection : undefined,
       objects: stringList(data.objects, name, "objects"), scans: mediaList(data.scans, name, "scans", ["title", "front"]),
       visuals: mediaList(data.visuals, name, "visuals", ["src", "alt"]), sources: mediaList(data.sources, name, "sources", ["title", "url"]), content } satisfies Report];
   });
   if (new Set(reports.map((report) => report.slug)).size !== reports.length) throw new Error("Report slugs must be unique.");
   return reports.sort((a, b) => b.date.localeCompare(a.date) || a.title.localeCompare(b.title));
+}
+
+function reportImageCredit(image: unknown): ReportMeta["imageCredit"] {
+  if (typeof image !== "string") return undefined;
+  const entry = imageRights.images.find((item) => item.file === image && item.kind === "third-party");
+  return entry ? { title: entry.title, author: entry.author, source_url: entry.source_url, license: entry.license, license_url: entry.license_url, caption: entry.caption.replace(` (${entry.source_url})`, "") } : undefined;
 }
 
 export function getReport(slug: string) { return getReports().find((report) => report.slug === slug); }
