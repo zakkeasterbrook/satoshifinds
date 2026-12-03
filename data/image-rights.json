@@ -1665,6 +1665,93 @@
       "alt": "Seven blue-gray polyhedral gaming dice casting shadows on a white surface.",
       "width": 1400,
       "height": 1103
+    },
+    {
+      "file": "/images/blog/pikachu-illustrator-card-history-and-forgeries/illustrator-41-copies-breakdown.svg",
+      "kind": "original",
+      "post": "pikachu-illustrator-card-history-and-forgeries",
+      "title": "Where the \"41 copies\" count comes from",
+      "author": "Satoshi Finds",
+      "author_url": "https://satoshifinds.org",
+      "source_url": "",
+      "license": "Original work by Satoshi Finds",
+      "license_url": "",
+      "checked": "2026-12-03",
+      "sha256": "965db92b7b088f2b8ae58c863a5d324ce4d1cf86180088815983d3e209d2b37d",
+      "changes": "none",
+      "alt": "Bar chart of where the 41-copy count comes from: 23 cards from the first CoroCoro contest, 8 from the Mewtwo Strikes Back contest, 8 from the Pikachu's Summer Vacation contest, and 2 extra copies later sold by Yuichi Konno.",
+      "caption": "Original chart by Satoshi Finds, drawn from the figures and sources in this article.",
+      "subject_note": "Original diagram or chart drawn from scratch by Satoshi Finds. Contains no card art, logos or third-party images.",
+      "data_sources": [
+        "https://pokumon.com/article/early-pokemon-illustration-contests/",
+        "https://www.cgccards.uk/news/article/11934/"
+      ]
+    },
+    {
+      "file": "/images/blog/pikachu-illustrator-card-history-and-forgeries/illustrator-41-copies-breakdown.png",
+      "kind": "original",
+      "post": "pikachu-illustrator-card-history-and-forgeries",
+      "title": "Where the \"41 copies\" count comes from",
+      "author": "Satoshi Finds",
+      "author_url": "https://satoshifinds.org",
+      "source_url": "",
+      "license": "Original work by Satoshi Finds",
+      "license_url": "",
+      "checked": "2026-12-03",
+      "sha256": "a1350fc70c3ea0cb866acfb19bdf2d0cf6ad6ef74d663a4c529d735aea0c864a",
+      "changes": "none",
+      "alt": "Bar chart of where the 41-copy count comes from: 23 cards from the first CoroCoro contest, 8 from the Mewtwo Strikes Back contest, 8 from the Pikachu's Summer Vacation contest, and 2 extra copies later sold by Yuichi Konno.",
+      "caption": "Original chart by Satoshi Finds, drawn from the figures and sources in this article.",
+      "subject_note": "Original diagram or chart drawn from scratch by Satoshi Finds. Contains no card art, logos or third-party images.",
+      "data_sources": [
+        "https://pokumon.com/article/early-pokemon-illustration-contests/",
+        "https://www.cgccards.uk/news/article/11934/"
+      ]
+    },
+    {
+      "file": "/images/blog/pikachu-illustrator-card-history-and-forgeries/illustrator-copies-vs-psa-census.svg",
+      "kind": "original",
+      "post": "pikachu-illustrator-card-history-and-forgeries",
+      "title": "Copies said to exist vs. PSA's census count",
+      "author": "Satoshi Finds",
+      "author_url": "https://satoshifinds.org",
+      "source_url": "",
+      "license": "Original work by Satoshi Finds",
+      "license_url": "",
+      "checked": "2026-12-03",
+      "sha256": "5de12efcea6d3f92574b7f959b5c73bcbb0dc239c31076e9beb98acb2c20240d",
+      "changes": "none",
+      "alt": "Bar chart comparing counts: 39 contest awards and 41 known copies, per collector research, CGC and Goldin, against PSA census figures of 53 in February 2026 and 56 in October 2026 as quoted by Goldin.",
+      "caption": "Original chart by Satoshi Finds, drawn from the figures and sources in this article.",
+      "subject_note": "Original diagram or chart drawn from scratch by Satoshi Finds. Contains no card art, logos or third-party images.",
+      "data_sources": [
+        "https://pokumon.com/article/early-pokemon-illustration-contests/",
+        "https://www.cgccards.uk/news/article/11934/",
+        "https://goldin.co/item/logan-paul-personally-owned-1998-pokemon-japanese-corocoro-promo-raretua0w",
+        "https://goldin.co/item/1997-pokemon-japanese-promo-gold-1st-1st-tournament-1-trophy-pikachu-pcqv81"
+      ]
+    },
+    {
+      "file": "/images/blog/pikachu-illustrator-card-history-and-forgeries/illustrator-goldin-2026-results.svg",
+      "kind": "original",
+      "post": "pikachu-illustrator-card-history-and-forgeries",
+      "title": "Pikachu Illustrator results at Goldin, 2026",
+      "author": "Satoshi Finds",
+      "author_url": "https://satoshifinds.org",
+      "source_url": "",
+      "license": "Original work by Satoshi Finds",
+      "license_url": "",
+      "checked": "2026-12-03",
+      "sha256": "8ef5a35b6e45a0cd31feabf0bf2545ca6221ecfc263dfc2175fee6ddbfd4893f",
+      "changes": "none",
+      "alt": "Bar chart of three 2026 Pikachu Illustrator results at Goldin, price with premium: PSA 10 $16,492,000 on February 16; TAG 8 $1,830,012 on November 30; PSA 8.5 with MBA Gold Diamond 9 $727,120 on March 8.",
+      "caption": "Original chart by Satoshi Finds, drawn from the figures and sources in this article.",
+      "subject_note": "Original diagram or chart drawn from scratch by Satoshi Finds. Contains no card art, logos or third-party images.",
+      "data_sources": [
+        "https://goldin.co/item/logan-paul-personally-owned-1998-pokemon-japanese-corocoro-promo-raretua0w",
+        "https://goldin.co/item/1998-pokemon-japanese-corocoro-comics-prize-promo-holo-pokemon-illustrg0gi6",
+        "https://goldin.co/item/1998-pokemon-japanese-promo-holo-illustrator-pikachu-psa-nm-mt-8-5-mbayffkr"
+      ]
     }
   ]
 }

@@ -1,0 +1,35 @@
+{
+ "post": "pikachu-illustrator-card-history-and-forgeries",
+ "name": "illustrator-goldin-2026-results",
+ "type": "bar",
+ "title": "Pikachu Illustrator results at Goldin, 2026",
+ "subtitle": "Price including buyer's premium, from Goldin's lot pages.",
+ "unit": "usd",
+ "bars": [
+  {
+   "label": "PSA 10, with necklace",
+   "sublabel": "Feb 16, 2026",
+   "value": 16492000,
+   "highlight": true
+  },
+  {
+   "label": "TAG 8",
+   "sublabel": "Nov 30, 2026",
+   "value": 1830012
+  },
+  {
+   "label": "PSA 8.5, MBA Gold Diamond 9",
+   "sublabel": "Mar 8, 2026",
+   "value": 727120
+  }
+ ],
+ "source": "Source: Goldin lot pages, read Dec 3, 2026.",
+ "note": "Different graders and extras; not a like-for-like comparison.",
+ "alt": "Bar chart of three 2026 Pikachu Illustrator results at Goldin, price with premium: PSA 10 $16,492,000 on February 16; TAG 8 $1,830,012 on November 30; PSA 8.5 with MBA Gold Diamond 9 $727,120 on March 8.",
+ "caption": "Original chart by Satoshi Finds, drawn from the figures and sources in this article.",
+ "data_sources": [
+  "https://goldin.co/item/logan-paul-personally-owned-1998-pokemon-japanese-corocoro-promo-raretua0w",
+  "https://goldin.co/item/1998-pokemon-japanese-corocoro-comics-prize-promo-holo-pokemon-illustrg0gi6",
+  "https://goldin.co/item/1998-pokemon-japanese-promo-holo-illustrator-pikachu-psa-nm-mt-8-5-mbayffkr"
+ ]
+}

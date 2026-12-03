@@ -18,6 +18,12 @@ Owner scans are credited in Media's format: `Owner scan: "<item>" — scan/photo
 | 8 | no-rarity-japanese-base-set-pokemon-cards | Charizard's height/weight and type line, No Rarity vs corrected | Owner scans, or Goldin lot photos: https://goldin.co/item/1996-pokemon-japanese-basic-no-rarity-symbol-holofoil-6-charizard-psav2jez | Scraped auction photos are barred by Media's policy; card art copyrighted | Owner (scan); Goldin photos only with owner approval and Goldin's written permission |
 | 9 | no-rarity-japanese-base-set-pokemon-cards | Quick Starter Gift Set Trainer vs No Rarity Base Set Trainer (text layout) | Elite Fourum article images: https://www.elitefourum.com/t/the-no-rarity-cards-that-werent-and-the-lying-pop-report/33531 | Forum user's photos; Media's policy bars forum images | The author (Elite Fourum user "hayo"), or owner scans |
 
-**Hero images:** none set. A hero image should be an owner scan or an owned photo (for example a slab on a plain background), credited as above.
+| 10 | pikachu-illustrator-card-history-and-forgeries | CGC's counterfeit-vs-genuine Illustrator photos (normal light, magnified holo, UV, infrared) | CGC alert (Oct 8, 2023): https://www.cgccards.uk/news/article/11934/ | Third-party photos of copyrighted card art; no permission | Owner approval plus CGC's written permission |
+| 11 | pikachu-illustrator-card-history-and-forgeries | A genuine Illustrator front, cropped to the "Illustrator" label, the pen symbol and the "Illus Atsuko" credit | Goldin lot photos (Feb 16, Mar 8, Nov 30, 2026 lots linked in the post) | Scraped auction photos are barred by Media's policy; card art copyrighted | Goldin's written permission plus owner approval; no owner copy exists to scan |
+| 12 | pikachu-illustrator-card-history-and-forgeries | CoroCoro Comic winner pages (Jan, Jul, Aug 1998) | Magazine scans (Pokumon article) | Copyrighted magazine pages; fan-site scans | Owner photo of owned issues, cropped to the award counts, with owner approval |
+
+**Series #2 (Pikachu Illustrator, written Dec 3, 2026):** ships with three original charts only (hero: the 41-copy breakdown PNG). No photos.
+
+**Hero images (batch 1):** none set. A hero image should be an owner scan or an owned photo (for example a slab on a plain background), credited as above.
 
 **Before adding any of these:** get owner approval, log the asset in the rights log, download the file into `public/images/blog/<slug>/` (no hotlinking); put the credit line directly under the image in the post.

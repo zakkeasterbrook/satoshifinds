@@ -46,7 +46,7 @@ Japanese promo cards are the part of the Pokémon hobby where a single sale can 
 
 ### Pikachu Illustrator (1998)
 
-The Illustrator is the reference point for the whole category. [CGC's counterfeit alert](https://www.cgccards.uk/news/article/11934/) says 39 contestants each received a copy as a prize in art contests hosted by CoroCoro Comics in 1997 and 1998, and that two more were later released by a private seller involved in creating the Pokémon TCG, for 41 known in total. Goldin's lot descriptions use the same estimate of 41 officially issued copies.
+The Illustrator is the reference point for the whole category. [CGC's counterfeit alert](https://www.cgccards.uk/news/article/11934/) says 39 contestants each received a copy as a prize in art contests hosted by CoroCoro Comics in 1997 and 1998, and that two more were later released by a private seller involved in creating the Pokémon TCG, for 41 known in total. Goldin's lot descriptions use the same estimate of 41 officially issued copies. Our [Pikachu Illustrator history and forgery guide](/blog/pikachu-illustrator-card-history-and-forgeries) traces where that count comes from, which grades exist and how CGC caught a fake.
 
 ```youtube
 id: gWpJ2gJ_cgQ

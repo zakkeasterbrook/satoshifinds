@@ -1,0 +1,40 @@
+{
+ "post": "pikachu-illustrator-card-history-and-forgeries",
+ "name": "illustrator-41-copies-breakdown",
+ "type": "bar",
+ "png": true,
+ "title": "Where the \"41 copies\" count comes from",
+ "subtitle": "Pikachu Illustrators by source, per collector research. Not an official count.",
+ "unit": "copies",
+ "bars": [
+  {
+   "label": "First CoroCoro contest",
+   "sublabel": "winners in Jan 1998 issue",
+   "value": 23
+  },
+  {
+   "label": "Mewtwo Strikes Back contest",
+   "sublabel": "winners in Jul 1998 issue",
+   "value": 8
+  },
+  {
+   "label": "Pikachu's Summer Vacation contest",
+   "sublabel": "winners in Aug 1998 issue",
+   "value": 8
+  },
+  {
+   "label": "Extras sold by Yuichi Konno",
+   "sublabel": "later sales, PSA-authenticated",
+   "value": 2,
+   "highlight": true
+  }
+ ],
+ "source": "Sources: Pokumon, citing CoroCoro Comic Jan, Jul and Aug 1998; CGC counterfeit alert (Oct 8, 2023).",
+ "note": "39 contest awards + 2 extras = 41. No Pokémon Company or Shogakukan count found.",
+ "alt": "Bar chart of where the 41-copy count comes from: 23 cards from the first CoroCoro contest, 8 from the Mewtwo Strikes Back contest, 8 from the Pikachu's Summer Vacation contest, and 2 extra copies later sold by Yuichi Konno.",
+ "caption": "Original chart by Satoshi Finds, drawn from the figures and sources in this article.",
+ "data_sources": [
+  "https://pokumon.com/article/early-pokemon-illustration-contests/",
+  "https://www.cgccards.uk/news/article/11934/"
+ ]
+}
