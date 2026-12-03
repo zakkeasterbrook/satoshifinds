@@ -1,0 +1,159 @@
+{
+  "reviewedAt": "2026-12-03",
+  "scope": "English 1999 Base Set first edition, with clearly separated related artifacts and buying methods.",
+  "sidebar": {
+    "id": "one-number-two-pikachus",
+    "chapterId": "the-complete-102-card-collection",
+    "title": "102 numbers. A 103-card collecting choice.",
+    "evidence": "Documented auction example",
+    "body": [
+      "A numbered set has one card for each number from 1 to 102. Add both red-cheek and yellow-cheek Pikachu at number 58 and the collecting target becomes 103 physical cards. The extra version does not create a new checklist number.",
+      "Heritage lot 7457-36070 illustrates that choice: a collection described as 103 first-edition cards, all PSA Mint 9, including both Pikachu versions. The individual lot records March 27, 2026; Heritage's archive reports $137,500, including the published buyer's premium. This is one documented collection sale, not a current value for every complete set."
+    ],
+    "questions": [
+      "Does complete mean 102 numbered cards or 103 with both Pikachus?",
+      "Is Machamp the early shadowless version?",
+      "Does the seller provide a card-by-card inventory and the grade of every card?"
+    ],
+    "sale": {
+      "venue": "Heritage Auctions",
+      "lot": "7457-36070",
+      "date": "2026-03-27",
+      "amountUsd": 137500,
+      "premiumIncluded": true,
+      "premiumPercent": 25,
+      "grade": "PSA Mint 9 throughout, per auction description",
+      "cardCount": 103,
+      "dateNote": "The individual lot displays March 27; the archive search labels the March 27–28 auction by its March 28 end date.",
+      "sourceVisibility": "The main lot currently gates the price behind sign-in. Heritage's own public archive search displays $137,500 for the same auction and lot."
+    },
+    "sources": [
+      {"label": "Heritage lot: identity, contents, individual sale date and 25% premium", "url": "https://comics.ha.com/itm/memorabilia/trading-cards/pokemon-1st-edition-base-set-complete-set-of-103-psa-trading-card-game-mint-9-wizards-of-the-coast-1999-/a/7457-36070.s"},
+      {"label": "Heritage archive: published $137,500 result for lot 7457-36070", "url": "https://www.ha.com/c/search/results.zx?archive_state=5327&mode=archive&page=25~2&si=2&sold_status=1526&term=pokemon"}
+    ]
+  },
+  "sections": [
+    {
+      "id": "training-decks-beyond-the-retail-checklist",
+      "chapterId": "the-products-that-carried-the-story",
+      "title": "The training decks belong beside the retail story",
+      "evidence": "Catalogued related issue",
+      "body": [
+        "Trainer Deck A and Trainer Deck B are separate collecting subjects. The earlier Machamp discussion identifies Deck A's non-holo example. Heritage's Deck B catalogue describes a 60-card Misty deck with red-bordered backs, red Trainer Deck B lettering and a non-holographic Blastoise.",
+        "Those details matter when a familiar Base Set front turns up with an unfamiliar back. A training-deck card can be a legitimate historical object without replacing the ordinary first-edition card of the same name in a 102-card checklist. Ask for the back photograph and the exact issue."
+      ],
+      "questions": ["Is this a retail first-edition card or a training-deck issue?", "Does the reverse show the deck-specific border and wording?"],
+      "sources": [
+        {"label": "Heritage's Trainer Deck B catalogue", "url": "https://comics.ha.com/itm/memorabilia/trading-cards/pokemon-trainer-deck-b-misty-s-deck-sealed-box-wizards-of-the-coast-1999-/a/7442-36163.s"},
+        {"label": "CGC on the Trainer Deck A Machamp exception", "url": "https://www.cgcgrading.com/news/articles/counterfeit-card-alert-disco-holo-test-print-charizard-2IUiUY3yhsnBAENd5h3Hs3/"}
+      ]
+    },
+    {
+      "id": "disco-test-prints",
+      "chapterId": "the-variants-and-errors-that-belong-here",
+      "title": "A test print is not automatically a prelaunch card",
+      "evidence": "CGC examination; chronology partly inferred",
+      "body": [
+        "CGC authenticated a Charizard test print in June 2022 with an unusual foil it calls Disco, missing design elements and square corners. Its study interprets a sheet annotation as January 21, 1999 and notes a later sheet layout. CGC therefore places the likely test after Base Set's launch, while leaving its exact purpose unresolved.",
+        "That is a related production artifact, not an additional regular first-edition checklist card. CGC later examined counterfeit Disco cards in 2025. Neither an unusual foil nor a seller's prototype description establishes authenticity, chronology or factory-cut status."
+      ],
+      "questions": ["What examination supports the test-print attribution?", "Is the stated production date a record, an inference or a seller's claim?"],
+      "sources": [
+        {"label": "CGC's June 16, 2022 test-print examination", "url": "https://www.cgcgrading.com/news/articles/test-print-charizard-55hCqJbN5ENPWOsLkbLB4N/"},
+        {"label": "CGC's August 7, 2025 counterfeit comparison", "url": "https://www.cgcgrading.com/news/articles/counterfeit-card-alert-disco-holo-test-print-charizard-2IUiUY3yhsnBAENd5h3Hs3/"}
+      ]
+    },
+    {
+      "id": "prerelease-raichu-evidence",
+      "chapterId": "the-variants-and-errors-that-belong-here",
+      "title": "Prerelease Raichu: evidence beyond the old rumor",
+      "evidence": "Two examined examples; original quantity unproved",
+      "body": [
+        "On November 1, 2023, CGC announced that it had authenticated two Prerelease Raichu cards after physical analysis and provenance research. The company explicitly could not prove the often-repeated claim that only eleven were made.",
+        "The special Prerelease mark is a different attribution from the first-edition symbol. This belongs in the wider Base Set history, with its own evidence and uncertainties, rather than being silently counted as another regular English first-edition card."
+      ],
+      "questions": ["Does the claim concern a Prerelease mark or the first-edition symbol?", "Which examined object and provenance support it?"],
+      "sources": [
+        {"label": "CGC's November 1, 2023 Prerelease Raichu investigation", "url": "https://www.cgcgrading.com/news/articles/cgc-prerelease-raichu-5iKgrr9kSWNUzHKBBm6Xm9/"}
+      ]
+    },
+    {
+      "id": "population-records-and-physical-cards",
+      "chapterId": "read-the-population-not-a-rarity-myth",
+      "title": "One physical card can have more than one grading history",
+      "evidence": "Documented services; counting conclusion is an inference",
+      "body": [
+        "PSA documents a crossover service that can move a card from another company's holder into a PSA holder. That makes grading history different from physical identity. Adding PSA, CGC and other reports together does not, by itself, produce a deduplicated count of surviving cards.",
+        "Likewise, a change in a population row is not proof that the same number of previously unknown cards has just been discovered. Compare exact varieties and dates, preserve source corrections, and avoid estimating duplicate entries without records that identify the affected objects."
+      ],
+      "questions": ["Are these grading records or individually matched physical cards?", "Could a crossover, variety correction or changed source snapshot explain the difference?"],
+      "sources": [
+        {"label": "PSA's definition of crossover", "url": "https://www.psacard.com/resources/lingo"},
+        {"label": "PSA's population limits and submission bias", "url": "https://www.psacard.com/articles/articleview/3631/market-report-population-perspective"},
+        {"label": "PSA's notes on later variety recognition", "url": "https://www.psacard.com/Pop/Search"}
+      ]
+    },
+    {
+      "id": "ebay-authenticity-guarantee-scope",
+      "chapterId": "build-a-collection-on-your-terms",
+      "title": "Check what the marketplace actually authenticates",
+      "evidence": "eBay U.S. policy checked December 3, 2026",
+      "body": [
+        "At this review, eBay's U.S. trading-card page lists eligible individual raw and graded cards at $200 and above, subject to its category, location and other conditions. Look for the Authenticity Guarantee badge on the actual listing and read the current terms.",
+        "The program excludes sets, lots, decks, boxes and packs. A costly sealed Base Set box does not become eligible simply because of its price. For graded singles, the inspection checks the case and label; it does not regrade the card. Authentication eligibility, the seller's return policy and affiliate commission are separate questions."
+      ],
+      "questions": ["Does this exact listing display the badge?", "Is it an eligible single card rather than a pack, box or collection?", "What return terms apply to this transaction?"],
+      "sources": [
+        {"label": "eBay trading-card Authenticity Guarantee and eligibility", "url": "https://www.ebay.com/authenticity-guarantee/tradingcards"},
+        {"label": "eBay's selling eligibility help", "url": "https://www.ebay.com/help/selling/listings/selling-authenticity-guarantee?id=4644"}
+      ]
+    }
+  ],
+  "buyingPaths": [
+    {
+      "id": "raw-card",
+      "title": "A raw card",
+      "body": "Start with the numbered design and the exact printing. Condition descriptions need photographs of the actual card.",
+      "questions": ["Which card number, cheek color or stamp variety is required?", "Is this the actual pictured card?"],
+      "checklist": ["Confirm English, Base Set, card number and first-edition layout.", "Request front, back, stamp, edges and angled surface views.", "Separate a factory feature from damage or an added mark.", "Compare completed sales for similar condition and calculate the full delivered cost."],
+      "searchQuery": "1999 Pokemon Base Set 1st Edition English raw",
+      "sourceUrls": ["https://www.cgcgrading.com/news/articles/pokemon-first-editions-3RuIuDcH5mM8koeRHgmzrx/", "https://www.psacard.com/gradingstandards"]
+    },
+    {
+      "id": "graded-card",
+      "title": "A graded card",
+      "body": "Match the card, label and official record. A valid certification number alone does not authenticate a seller's holder.",
+      "questions": ["Does the record describe the exact edition and variant?", "Do identifying features match the offered object?"],
+      "checklist": ["Read the full grade and variety, including any qualifier or altered designation.", "Use the grader's official lookup and compare the physical card and holder.", "Inspect centering and visible defects instead of relying only on the grade number.", "Check any marketplace authentication badge and the applicable return terms."],
+      "searchQuery": "1999 Pokemon Base Set 1st Edition English PSA",
+      "sourceUrls": ["https://www.psacard.com/cert", "https://www.psacard.com/services/psasecurityabuyersguide/", "https://www.ebay.com/authenticity-guarantee/tradingcards"]
+    },
+    {
+      "id": "sealed-pack",
+      "title": "A sealed pack",
+      "body": "Identify the wrapper before considering its weight. First-edition, Unlimited stamp-error and black-triangle wrappers have different collecting identities.",
+      "questions": ["Is the offer an unopened pack or empty packaging?", "What supports the seal and weighing-history claims?"],
+      "checklist": ["Compare banner placement and edition-mark area.", "Inspect both sides, seams and crimps; preserve available provenance.", "Clarify what heavy, light or unweighed means in this particular listing.", "A pack grade does not grade the unseen cards; do not assume eBay's single-card authentication applies."],
+      "searchQuery": "Pokemon Base Set 1st Edition sealed booster pack 1999 English",
+      "sourceUrls": ["https://www.psacard.com/info/tcg-pack-guide/pokemon", "https://www.psacard.com/services/unopenedpackgrading", "https://www.ebay.com/authenticity-guarantee/tradingcards"]
+    },
+    {
+      "id": "sealed-box",
+      "title": "A sealed booster box",
+      "body": "The object is the original sealed display and its documented history. An empty display, replica or box break is a different offer.",
+      "questions": ["Is this the entire original sealed 36-pack box?", "What independent inspection and chain of custody are available?"],
+      "checklist": ["Inspect all faces, folds, seals and wrapping with clear actual-item photographs.", "Distinguish original sealed contents from an empty display or individually assembled packs.", "Ask for the evidence behind ownership, storage and seal-integrity claims.", "Arrange appropriate specialist examination and understand payment, transport and dispute terms before committing."],
+      "searchQuery": "Pokemon Base Set 1st Edition sealed booster box 36 packs 1999 English",
+      "sourceUrls": ["https://comics.ha.com/itm/memorabilia/trading-cards/pokemon-1st-edition-base-set-sealed-booster-box-wizards-of-the-coast-1999-/a/7459-36071.s", "https://www.ebay.com/authenticity-guarantee/tradingcards"]
+    },
+    {
+      "id": "complete-set",
+      "title": "A complete collection",
+      "body": "Request the inventory that makes complete a checkable claim. Compare the whole collection with the whole sale record.",
+      "questions": ["Does the target have 102 cards or both Pikachus for 103?", "Are grades, printing and condition consistent with the description?"],
+      "checklist": ["Reconcile every number from 1 through 102, including all Trainers and Energy.", "Identify both Pikachu cheek versions if the offer claims 103 cards.", "Confirm the Machamp printing and list every individual grade or condition exception.", "Compare inventories and premium-inclusive results; do not multiply one showcase sale into a universal set valuation."],
+      "searchQuery": "Pokemon 1999 Base Set 1st Edition complete set 103 English",
+      "sourceUrls": ["https://comics.ha.com/itm/memorabilia/trading-cards/pokemon-1st-edition-base-set-complete-set-of-103-psa-trading-card-game-mint-9-wizards-of-the-coast-1999-/a/7457-36070.s"]
+    }
+  ]
+}

@@ -23,6 +23,7 @@ import { faqFromMarkdown, searchDescription, searchTitle, tocHeadings, wordCount
 import imageRights from "../../../../data/image-rights.json";
 import { site } from "../../../lib/site";
 import { blogShareUrl, loadLedger, postShareSpec } from "../../../lib/share-card.mjs";
+import { BASE_SET_SLUG, BASE_SET_REFERENCE_PATH, BASE_SET_REFERENCE_MARKDOWN_PATH, baseSetArticleExtensions, baseSetReferenceJsonLd } from "../../../lib/base-set-reference";
 
 // Hero images come from the licence ledger; their credit is printed under the image, like inline images.
 const heroLedger = new Map((imageRights.images as { file: string; caption: string }[]).map((e) => [e.file, e.caption]));
@@ -63,7 +64,13 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
     keywords: post.keywords,
     alternates: {
       canonical: path,
-      types: { "application/rss+xml": "/blog/rss.xml" },
+      types: {
+        "application/rss+xml": "/blog/rss.xml",
+        ...(post.slug === BASE_SET_SLUG ? {
+          "application/json": BASE_SET_REFERENCE_PATH,
+          "text/markdown": BASE_SET_REFERENCE_MARKDOWN_PATH,
+        } : {}),
+      },
     },
     openGraph: {
       type: "article",
@@ -104,7 +111,7 @@ export default async function BlogPostPage({ params }: { params: Promise<{ slug:
   const structuredData = (
     <>
       <JsonLd
-        data={articleJsonLd({
+        data={{ ...articleJsonLd({
           type: "BlogPosting",
           headline: post.title,
           description: post.description,
@@ -116,8 +123,9 @@ export default async function BlogPostPage({ params }: { params: Promise<{ slug:
           authorName: post.author,
           wordCount: wordCount(post.content),
           articleSection: post.tags[0],
-        })}
+        }), ...(post.slug === BASE_SET_SLUG ? baseSetArticleExtensions(post.content) : {}) }}
       />
+      {post.slug === BASE_SET_SLUG && <JsonLd data={baseSetReferenceJsonLd()} />}
       {faqs.length > 0 && <JsonLd data={faqPageJsonLd({ url: `/blog/${post.slug}`, faqs })} />}
       <JsonLd
         data={breadcrumbJsonLd([

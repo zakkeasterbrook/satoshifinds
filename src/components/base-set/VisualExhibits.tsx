@@ -148,7 +148,6 @@ export function HeroCardStage() {
       specimen={specimen}
       placement={`${PLACEMENT}-hero-${specimen.photoId}`}
       hero
-      priority={specimen.photoId === "base1-first-004"}
     />)}</div>
     <p className={styles.stageFootnote}>Original catalog photographs · English first-edition designs · Each image opens its matching source</p>
   </div>;
