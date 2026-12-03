@@ -1,0 +1,1140 @@
+[
+  {
+    "id": "the-pokemon-the-energy-the-trainer",
+    "chapterId": "before-it-was-a-price-chart",
+    "anchor": {
+      "kind": "after-paragraph",
+      "match": "Charizard can hold your attention by itself."
+    },
+    "eyebrow": "THREE PARTS OF THE SAME MEMORY",
+    "title": "A Pokémon. Its Energy. Your next move.",
+    "intro": "The story becomes easier to see when the supporting cards stand beside the Pokémon.",
+    "layout": "trio",
+    "photos": [
+      {
+        "photoId": "base1-first-046",
+        "title": "Charmander",
+        "label": "046 / 102",
+        "observation": "Begin with the small Fire Pokémon. Its name, HP, attacks and evolution stage all contribute to its identity."
+      },
+      {
+        "photoId": "base1-first-098",
+        "title": "Fire Energy",
+        "label": "098 / 102",
+        "observation": "The Fire symbol makes the resource visible. Notice that the edition mark sits near the upper right."
+      },
+      {
+        "photoId": "base1-first-088",
+        "title": "Professor Oak",
+        "label": "088 / 102",
+        "observation": "A Trainer belongs to the same numbered collection. Its rule changes the player's hand rather than dealing attack damage."
+      }
+    ]
+  },
+  {
+    "id": "the-launch-in-three-products",
+    "chapterId": "january-1999-with-the-details-left-in",
+    "anchor": {
+      "kind": "after-paragraph",
+      "match": "On January 5, Wizards announced a North American launch"
+    },
+    "eyebrow": "THE GAME REACHES THE SHOP",
+    "title": "Three ways into the same world.",
+    "intro": "The contemporary announcement introduced the starter first, with boosters and constructed decks to follow. These examples show the product formats.",
+    "layout": "trio",
+    "tone": "green",
+    "photos": [
+      {
+        "photoId": "base1-package-starter-set",
+        "title": "Learn together",
+        "label": "STARTER SET",
+        "observation": "A two-player teaching product gave new players a way to begin.",
+        "scopeNote": "The pictured offer is box only; its photograph does not establish a particular printing of the contents."
+      },
+      {
+        "photoId": "base1-package-pack-blastoise",
+        "title": "Open a booster",
+        "label": "BOOSTER PACK",
+        "observation": "The eleven-card wrapper represents a different way of building a collection."
+      },
+      {
+        "photoId": "base1-package-deck-zap",
+        "title": "Choose a deck",
+        "label": "ZAP! THEME DECK",
+        "observation": "A constructed deck supplied a planned mix of Pokémon, Trainers and Energy.",
+        "scopeNote": "Packaging context, not evidence of first-edition card contents."
+      }
+    ],
+    "note": "These are surviving product examples, not a photograph of the January launch or a record of any retailer's first-edition allocation."
+  },
+  {
+    "id": "find-the-stamp-on-three-card-types",
+    "chapterId": "how-to-identify-an-english-first-edition",
+    "anchor": {
+      "kind": "after-paragraph",
+      "match": "The stamp changes location with card type."
+    },
+    "eyebrow": "FIND THE EDITION MARK",
+    "title": "One mark. Three places to look.",
+    "intro": "Start by identifying the card type. The edition symbol does not occupy the same corner on every design.",
+    "layout": "trio",
+    "photos": [
+      {
+        "photoId": "base1-first-004",
+        "title": "On a Pokémon",
+        "label": "CHARIZARD · 004 / 102",
+        "observation": "Look just below the artwork, on the left. Then examine the early artwork frame as a separate detail."
+      },
+      {
+        "photoId": "base1-first-071",
+        "title": "On a Trainer",
+        "label": "COMPUTER SEARCH · 071 / 102",
+        "observation": "Look near the lower left of the card. A Trainer does not have the same picture frame as a Pokémon."
+      },
+      {
+        "photoId": "base1-first-098",
+        "title": "On an Energy card",
+        "label": "FIRE ENERGY · 098 / 102",
+        "observation": "Look near the upper right. Read the card's complete identity before using the stamp to compare offers."
+      }
+    ],
+    "note": "A matching layout is an identification clue. It does not authenticate the individual card or its edition stamp."
+  },
+  {
+    "id": "read-beyond-the-edition-symbol",
+    "chapterId": "how-to-identify-an-english-first-edition",
+    "anchor": {
+      "kind": "after-paragraph",
+      "match": "The art-frame comparison is useful for Pokémon."
+    },
+    "eyebrow": "READ THE WHOLE OBJECT",
+    "title": "The small print belongs in the picture.",
+    "intro": "Use the card's language, number, frame and copyright sequence together. The larger catalog photograph makes the whole design available for inspection.",
+    "layout": "single",
+    "tone": "light",
+    "photos": [
+      {
+        "photoId": "base1-first-002",
+        "title": "Blastoise, from name to number",
+        "label": "002 / 102",
+        "observation": "Follow the design from the name and HP at the top to the illustrator credit, copyright line and 2/102 number along the bottom."
+      }
+    ]
+  },
+  {
+    "id": "machamp-and-its-starter",
+    "chapterId": "how-to-identify-an-english-first-edition",
+    "anchor": {
+      "kind": "after-paragraph",
+      "match": "Machamp 8/102 deserves a pause."
+    },
+    "eyebrow": "THE EXCEPTION HAS A BACKSTORY",
+    "title": "Meet Machamp. Then meet its box.",
+    "layout": "pair",
+    "photos": [
+      {
+        "photoId": "base1-first-008",
+        "title": "The early Machamp target",
+        "label": "008 / 102",
+        "observation": "The pictured first-edition Shadowless design is the target used in this collection. Later stamped Machamps require their own printing description."
+      },
+      {
+        "photoId": "base1-package-starter-set",
+        "title": "The starter-product connection",
+        "label": "BOX-ONLY EXAMPLE",
+        "observation": "The original starter advertised a holographic first-edition Machamp. Its distribution history differs from the booster chase.",
+        "scopeNote": "The pictured box does not prove the edition of any contents."
+      }
+    ]
+  },
+  {
+    "id": "the-checklist-keeps-going",
+    "chapterId": "the-complete-102-card-collection",
+    "anchor": {
+      "kind": "before-heading",
+      "match": "A map of the numbers"
+    },
+    "eyebrow": "BEYOND THE POKÉMON",
+    "title": "The collection carries on past number 69.",
+    "layout": "pair",
+    "tone": "light",
+    "photos": [
+      {
+        "photoId": "base1-first-070",
+        "title": "The Trainer run begins",
+        "label": "070 / 102",
+        "observation": "Clefairy Doll occupies 70/102. Its position belongs to the Trainer section of the checklist, despite the familiar Pokémon name."
+      },
+      {
+        "photoId": "base1-first-102",
+        "title": "The final numbered position",
+        "label": "102 / 102",
+        "observation": "Water Energy closes the set at 102/102. The six Basic Energy designs have no printed rarity symbol."
+      }
+    ]
+  },
+  {
+    "id": "four-artists-four-objects",
+    "chapterId": "four-artists-one-visual-world",
+    "anchor": {
+      "kind": "after-paragraph",
+      "match": "The artist credits offer another route."
+    },
+    "eyebrow": "FOLLOW THE PRINTED CREDIT",
+    "title": "Four artists you can see on the cards.",
+    "intro": "The counts describe the illustrator credits across the 102 numbered designs. Each photograph gives that count a face.",
+    "layout": "four",
+    "photos": [
+      {
+        "photoId": "base1-first-002",
+        "title": "Ken Sugimori",
+        "label": "44 PRINTED CREDITS",
+        "observation": "Blastoise is one of the 44 designs credited to Sugimori in this set."
+      },
+      {
+        "photoId": "base1-first-004",
+        "title": "Mitsuhiro Arita",
+        "label": "19 PRINTED CREDITS",
+        "observation": "Charizard is one of Arita's 19 credited designs. Follow the same name to Charmander and Pikachu."
+      },
+      {
+        "photoId": "base1-first-009",
+        "title": "Keiji Kinebuchi",
+        "label": "38 PRINTED CREDITS",
+        "observation": "Magneton connects the holo collection to an artist also credited on Trainers and Energy designs."
+      },
+      {
+        "photoId": "base1-first-039",
+        "title": "Tomoaki Imakuni",
+        "label": "1 PRINTED CREDIT",
+        "observation": "Porygon is the single numbered design credited to Tomoaki Imakuni."
+      }
+    ]
+  },
+  {
+    "id": "art-beyond-the-holos",
+    "chapterId": "four-artists-one-visual-world",
+    "anchor": {
+      "kind": "after-paragraph",
+      "match": "There is a quiet pleasure in turning the usual hierarchy around."
+    },
+    "eyebrow": "ANOTHER ROUTE THROUGH THE ART",
+    "title": "An object. An Energy design. The same credit.",
+    "layout": "pair",
+    "tone": "light",
+    "photos": [
+      {
+        "photoId": "base1-first-071",
+        "title": "Computer Search",
+        "label": "071 / 102",
+        "observation": "Keiji Kinebuchi's credit also appears on this Trainer. Its illustrated object is part of the set's visual vocabulary."
+      },
+      {
+        "photoId": "base1-first-096",
+        "title": "Double Colorless Energy",
+        "label": "096 / 102",
+        "observation": "Follow Kinebuchi's credit here too. An Energy design can be part of an artist collection."
+      }
+    ]
+  },
+  {
+    "id": "nonholo-game-pieces",
+    "chapterId": "the-sixteen-holos-beyond-a-price-ranking",
+    "anchor": {
+      "kind": "after-paragraph",
+      "match": "Start with Electabuzz 20/102"
+    },
+    "eyebrow": "LOOK PAST THE FOIL",
+    "title": "Two cards that ask different questions.",
+    "layout": "pair",
+    "photos": [
+      {
+        "photoId": "base1-first-020",
+        "title": "Electabuzz",
+        "label": "020 / 102",
+        "observation": "A non-holo rare Basic with Thundershock and Thunderpunch. Holography is only one part of a card's identity."
+      },
+      {
+        "photoId": "base1-first-039",
+        "title": "Porygon",
+        "label": "039 / 102",
+        "observation": "Its Conversion attacks interact with Weakness and Resistance. The smaller uncommon invites a different reading of the game."
+      }
+    ]
+  },
+  {
+    "id": "two-energy-one-card",
+    "chapterId": "the-sixteen-holos-beyond-a-price-ranking",
+    "anchor": {
+      "kind": "after-paragraph",
+      "match": "Finally, look at number 96."
+    },
+    "eyebrow": "READ THE UNIT, NOT JUST THE SYMBOL",
+    "title": "One card can supply two Energy.",
+    "layout": "pair",
+    "tone": "light",
+    "photos": [
+      {
+        "photoId": "base1-first-096",
+        "title": "Double Colorless Energy",
+        "label": "096 / 102",
+        "observation": "The card supplies two Colorless Energy and is not a Basic Energy card. A discard instruction still needs careful reading."
+      },
+      {
+        "photoId": "base1-first-098",
+        "title": "Basic Fire Energy",
+        "label": "098 / 102",
+        "observation": "A Basic Energy design sits beside Double Colorless in the numbered checklist, while belonging to a different rules category."
+      }
+    ]
+  },
+  {
+    "id": "three-booster-artworks",
+    "chapterId": "the-products-that-carried-the-story",
+    "anchor": {
+      "kind": "after-paragraph",
+      "match": "Wizards described the booster as an eleven-card product"
+    },
+    "eyebrow": "THE WRAPPER BEFORE THE REVEAL",
+    "title": "Three artworks. Eleven cards inside.",
+    "intro": "The familiar final evolutions gave the wrappers their faces. Wrapper artwork does not identify the cards inside a particular pack.",
+    "layout": "trio",
+    "tone": "green",
+    "photos": [
+      {
+        "photoId": "base1-package-pack-charizard",
+        "title": "Charizard artwork",
+        "label": "FIRST-EDITION WRAPPER",
+        "observation": "Follow the wrapper from its artwork to the edition symbol and Trading Card Game banner.",
+        "scopeNote": "The source photograph includes a scale. Its reading does not establish the contents or authenticity."
+      },
+      {
+        "photoId": "base1-package-pack-blastoise",
+        "title": "Blastoise artwork",
+        "label": "FIRST-EDITION WRAPPER",
+        "observation": "The eleven-card product mixes Pokémon, Trainers and Energy. A wrapper is not a contents checklist."
+      },
+      {
+        "photoId": "base1-package-pack-venusaur",
+        "title": "Venusaur artwork",
+        "label": "PACK IN A HOLDER",
+        "observation": "This wrapper is pictured in a grading holder. The holder concerns the pack as an object.",
+        "scopeNote": "A pack grade does not describe the grades of the cards inside."
+      }
+    ]
+  },
+  {
+    "id": "read-the-banner-and-the-triangle",
+    "chapterId": "the-products-that-carried-the-story",
+    "anchor": {
+      "kind": "after-paragraph",
+      "match": "The wrapper's edition details demand their own attention."
+    },
+    "eyebrow": "A WRAPPER NEEDS ITS OWN IDENTIFICATION",
+    "title": "Read the banner. Then read the mark.",
+    "intro": "The artwork is not enough to identify a wrapper. Compare the banner position and the edition-mark area together.",
+    "layout": "pair",
+    "photos": [
+      {
+        "photoId": "base1-package-pack-blastoise",
+        "title": "First-edition wrapper design",
+        "label": "BANNER NEAR THE BOTTOM",
+        "observation": "The standard first-edition layout places the Trading Card Game banner low on the wrapper, with the edition symbol near the lower right."
+      },
+      {
+        "photoId": "base1-package-black-triangle",
+        "title": "Unlimited black-triangle wrapper",
+        "label": "A DIFFERENT WRAPPER VARIETY",
+        "observation": "The Trading Card Game banner sits below the Pokémon logo near the top. A black triangle covers the edition-mark area at the lower right.",
+        "scopeNote": "This belongs to the Unlimited-wrapper story. The photograph does not authenticate the pack, its seal or its contents."
+      }
+    ],
+    "note": "These are wrapper-identification examples. A design comparison does not establish the originality or seal integrity of the individual offers.",
+    "references": [
+      {
+        "label": "PSA: first edition, stamp error and black triangle",
+        "href": "https://www.psacard.com/info/tcg-pack-guide/pokemon"
+      }
+    ]
+  },
+  {
+    "id": "from-one-pack-to-a-display",
+    "chapterId": "the-products-that-carried-the-story",
+    "anchor": {
+      "kind": "after-paragraph",
+      "match": "A first-edition booster display contains"
+    },
+    "eyebrow": "THE RETAIL FORMAT",
+    "title": "36 packs × 11 cards = 396 cards.",
+    "intro": "That multiplication describes the original display format. Repeated cards mean it does not promise a complete set.",
+    "layout": "pair",
+    "photos": [
+      {
+        "photoId": "base1-package-booster-box",
+        "title": "The display box",
+        "label": "EMPTY BOX EXAMPLE",
+        "observation": "A surviving box preserves the product's retail presentation.",
+        "scopeNote": "This pictured offer is an empty display in an acrylic case, not a sealed box of packs."
+      },
+      {
+        "photoId": "base1-package-pack-blastoise",
+        "title": "The individual pack",
+        "label": "BOOSTER WRAPPER",
+        "observation": "One of the eleven-card units sold in that format. It remains a separate collectible with its own condition and evidence."
+      }
+    ]
+  },
+  {
+    "id": "starter-product-and-featured-machamp",
+    "chapterId": "the-products-that-carried-the-story",
+    "anchor": {
+      "kind": "after-paragraph",
+      "match": "Wizards' starter page expressly advertises"
+    },
+    "eyebrow": "A DIFFERENT ROUTE INTO THE BINDER",
+    "title": "Machamp came with a lesson.",
+    "layout": "pair",
+    "photos": [
+      {
+        "photoId": "base1-package-starter-set",
+        "title": "The two-player starter",
+        "label": "BOX-ONLY EXAMPLE",
+        "observation": "The original product paired its teaching material with a holographic Machamp.",
+        "scopeNote": "The photographed packaging is not proof of the original edition of any contents."
+      },
+      {
+        "photoId": "base1-first-008",
+        "title": "Machamp 8/102",
+        "label": "008 / 102",
+        "observation": "The collection's Shadowless target. Later stamped versions are why a buying description needs more than the words first edition."
+      }
+    ]
+  },
+  {
+    "id": "four-deck-boxes",
+    "chapterId": "the-products-that-carried-the-story",
+    "anchor": {
+      "kind": "after-paragraph",
+      "match": "Wizards positioned Blackout, Brushfire, Overgrowth and Zap!"
+    },
+    "eyebrow": "CHOOSE A WAY TO PLAY",
+    "title": "Four boxes, four starting points.",
+    "layout": "four",
+    "tone": "light",
+    "photos": [
+      {
+        "photoId": "base1-package-deck-blackout",
+        "title": "Blackout",
+        "label": "FIGHTING + WATER",
+        "observation": "Fighting and Water, with a strong Energy-removal theme.",
+        "scopeNote": "The photographed offer is box only."
+      },
+      {
+        "photoId": "base1-package-deck-brushfire",
+        "title": "Brushfire",
+        "label": "FIRE + GRASS",
+        "observation": "Fire and Grass, including Ninetales and the Charmander line."
+      },
+      {
+        "photoId": "base1-package-deck-overgrowth",
+        "title": "Overgrowth",
+        "label": "GRASS + WATER",
+        "observation": "Grass and Water, with Gyarados and several evolution lines."
+      },
+      {
+        "photoId": "base1-package-deck-zap",
+        "title": "Zap!",
+        "label": "PSYCHIC + LIGHTNING",
+        "observation": "Psychic and Lightning, with Mewtwo and supporting Trainers."
+      }
+    ],
+    "note": "These are related Base Set products. The packaging alone does not establish first-edition or Shadowless card contents."
+  },
+  {
+    "id": "blackout-box-and-hitmonchan",
+    "chapterId": "the-products-that-carried-the-story",
+    "anchor": {
+      "kind": "after-paragraph",
+      "match": "Featured holo: Hitmonchan 7/102."
+    },
+    "eyebrow": "INSIDE THE DECK LIST · BLACKOUT",
+    "title": "Hitmonchan and a plan to remove Energy.",
+    "layout": "pair",
+    "photos": [
+      {
+        "photoId": "base1-package-deck-blackout",
+        "title": "Blackout packaging",
+        "label": "BOX-ONLY EXAMPLE",
+        "observation": "Read the complete quantities immediately below to see how the deck's strategy takes shape."
+      },
+      {
+        "photoId": "base1-first-007",
+        "title": "Featured design: Hitmonchan",
+        "label": "007 / 102",
+        "observation": "Jab and Special Punch accompany a deck list containing four Energy Removal and a Super Energy Removal."
+      }
+    ],
+    "note": "The pictured card illustrates the Base Set design. Its edition is not a claim about the contents of the pictured box."
+  },
+  {
+    "id": "brushfire-box-and-ninetales",
+    "chapterId": "the-products-that-carried-the-story",
+    "anchor": {
+      "kind": "after-paragraph",
+      "match": "Featured holo: Ninetales 12/102."
+    },
+    "eyebrow": "INSIDE THE DECK LIST · BRUSHFIRE",
+    "title": "Ninetales leads the Fire side.",
+    "layout": "pair",
+    "photos": [
+      {
+        "photoId": "base1-package-deck-brushfire",
+        "title": "Brushfire packaging",
+        "label": "THEME-DECK BOX",
+        "observation": "The original list combines eighteen Fire and ten Grass Energy cards."
+      },
+      {
+        "photoId": "base1-first-012",
+        "title": "Featured design: Ninetales",
+        "label": "012 / 102",
+        "observation": "Look for Lure and Fire Blast. The deck also includes the Charmander line, Growlithe and Arcanine."
+      }
+    ],
+    "note": "The pictured card illustrates the Base Set design. Packaging is not evidence that the deck contained this stamped printing."
+  },
+  {
+    "id": "overgrowth-box-and-gyarados",
+    "chapterId": "the-products-that-carried-the-story",
+    "anchor": {
+      "kind": "after-paragraph",
+      "match": "Featured holo: Gyarados 6/102."
+    },
+    "eyebrow": "INSIDE THE DECK LIST · OVERGROWTH",
+    "title": "Magikarp's evolution joins the Grass lines.",
+    "layout": "pair",
+    "photos": [
+      {
+        "photoId": "base1-package-deck-overgrowth",
+        "title": "Overgrowth packaging",
+        "label": "THEME-DECK BOX",
+        "observation": "The Grass-and-Water list makes evolution a central part of its identity."
+      },
+      {
+        "photoId": "base1-first-006",
+        "title": "Featured design: Gyarados",
+        "label": "006 / 102",
+        "observation": "The original deck pairs Gyarados with Magikarp, alongside Bulbasaur, Ivysaur and the Weedle evolution line."
+      }
+    ],
+    "note": "This is a design-to-deck connection. The pictured box does not establish the printing of its card contents."
+  },
+  {
+    "id": "zap-box-and-mewtwo",
+    "chapterId": "the-products-that-carried-the-story",
+    "anchor": {
+      "kind": "after-paragraph",
+      "match": "Featured holo: Mewtwo 10/102."
+    },
+    "eyebrow": "INSIDE THE DECK LIST · ZAP!",
+    "title": "Mewtwo sets a different rhythm.",
+    "layout": "pair",
+    "photos": [
+      {
+        "photoId": "base1-package-deck-zap",
+        "title": "Zap! packaging",
+        "label": "THEME-DECK BOX",
+        "observation": "Read the Psychic and Lightning quantities in the complete original list below."
+      },
+      {
+        "photoId": "base1-first-010",
+        "title": "Featured design: Mewtwo",
+        "label": "010 / 102",
+        "observation": "Psychic and Barrier accompany Pikachu, Magnemite and several Psychic evolution lines."
+      }
+    ],
+    "note": "The photographed first-edition card illustrates the featured design. It does not establish the edition of cards in the pictured box."
+  },
+  {
+    "id": "pikachu-cheeks-in-context",
+    "chapterId": "the-variants-and-errors-that-belong-here",
+    "anchor": {
+      "kind": "after-paragraph",
+      "match": "Pikachu 58/102 appears with both red and yellow cheeks"
+    },
+    "eyebrow": "THE VARIANT DESK · 058 / 102",
+    "title": "Two cheeks. One checklist number.",
+    "intro": "Compare the cheek color, then check the number at the bottom. Choosing both versions changes your collecting scope, not the numbered checklist.",
+    "layout": "pair",
+    "tone": "green",
+    "photos": [
+      {
+        "photoId": "base1-first-058",
+        "title": "Red cheeks",
+        "label": "058 / 102",
+        "observation": "The red cheek color is the visible distinction in this first-edition example."
+      },
+      {
+        "photoId": "base1-first-058-yellow",
+        "title": "Yellow cheeks",
+        "label": "058 / 102",
+        "observation": "This first-edition example uses yellow cheeks and retains 58/102."
+      }
+    ]
+  },
+  {
+    "id": "stamp-impressions-and-their-limits",
+    "chapterId": "the-variants-and-errors-that-belong-here",
+    "anchor": {
+      "kind": "after-paragraph",
+      "match": "A gray stamp is a lighter impression."
+    },
+    "eyebrow": "READ THE IMPRESSION CAREFULLY",
+    "title": "A light stamp needs more than a label.",
+    "layout": "pair",
+    "photos": [
+      {
+        "photoId": "base1-first-013",
+        "title": "A pictured gray-stamp example",
+        "label": "POLIWRATH · 013 / 102",
+        "observation": "The approved listing photograph shows Poliwrath with a light edition impression in a CGC-labelled holder.",
+        "scopeNote": "The lower card edge is outside the supplied photograph. Its appearance is not independent authentication."
+      },
+      {
+        "photoId": "base1-first-004",
+        "title": "The familiar stamp location",
+        "label": "CHARIZARD · 004 / 102",
+        "observation": "Use this larger Charizard design reference to locate the numeral and lettering beneath the artwork.",
+        "scopeNote": "These photographs use different lighting and scales. They are not a controlled thick-versus-thin stamp comparison."
+      }
+    ],
+    "references": [
+      {
+        "label": "Collector study: thick, thin and unusual stamp impressions",
+        "href": "https://www.elitefourum.com/t/1st-edition-stamp-variations-lets-iron-it-out/17624"
+      }
+    ]
+  },
+  {
+    "id": "small-print-six-card-desk",
+    "chapterId": "the-variants-and-errors-that-belong-here",
+    "anchor": {
+      "kind": "after-heading",
+      "match": "A small cabinet of first-edition details"
+    },
+    "eyebrow": "THE DETAILS DESK",
+    "title": "Six cards. Three places to read.",
+    "intro": "The photographs identify the designs discussed below. Follow the linked scan references in the table when a tiny printed detail needs a larger view.",
+    "layout": "six",
+    "tone": "light",
+    "photos": [
+      {
+        "photoId": "base1-first-044",
+        "title": "Bulbasaur",
+        "label": "044 / 102",
+        "observation": "Read the species-and-measurement line: the early template repeats the Length label."
+      },
+      {
+        "photoId": "base1-first-033",
+        "title": "Kakuna",
+        "label": "033 / 102",
+        "observation": "Inspect the measurement line for the same repeated label."
+      },
+      {
+        "photoId": "base1-first-045",
+        "title": "Caterpie",
+        "label": "045 / 102",
+        "observation": "Look at the health display: the early format puts HP before the number."
+      },
+      {
+        "photoId": "base1-first-054",
+        "title": "Metapod",
+        "label": "054 / 102",
+        "observation": "Compare the order of HP and the number with the other early designs."
+      },
+      {
+        "photoId": "base1-first-068",
+        "title": "Vulpix",
+        "label": "068 / 102",
+        "observation": "Read the HP order. A normal Vulpix photo does not establish a Blue Dot attribution.",
+        "scopeNote": "This is a design reference, not an identified Blue Dot specimen."
+      },
+      {
+        "photoId": "base1-first-067",
+        "title": "Voltorb",
+        "label": "067 / 102",
+        "observation": "The descriptive text uses Monster Ball, a small piece of the period's wording."
+      }
+    ],
+    "references": [
+      {
+        "label": "PSA: Vulpix Blue Dot and other named errors",
+        "href": "https://www.psacard.com/info/tcg/pokemon-error-guide"
+      }
+    ]
+  },
+  {
+    "id": "give-the-error-its-right-set",
+    "chapterId": "the-variants-and-errors-that-belong-here",
+    "anchor": {
+      "kind": "before-heading",
+      "match": "Famous errors that need a different label"
+    },
+    "eyebrow": "GET THE PRINTING RIGHT FIRST",
+    "title": "A familiar Pokémon can belong to another story.",
+    "layout": "pair",
+    "photos": [
+      {
+        "photoId": "base1-first-012",
+        "title": "First-edition Ninetales",
+        "label": "012 / 102",
+        "observation": "This is the ordinary early design. The famous No Damage error discussed below belongs to unstamped Shadowless material.",
+        "scopeNote": "The photograph is not a No Damage error example."
+      },
+      {
+        "photoId": "base1-first-016",
+        "title": "Base Set Zapdos",
+        "label": "016 / 102",
+        "observation": "This card is Base Set 16/102. The missing-or-corrected foil issue in the next table belongs to Fossil.",
+        "scopeNote": "The photograph is not the Fossil foil-error card."
+      }
+    ],
+    "references": [
+      {
+        "label": "PSA: photographed Pokémon error guide",
+        "href": "https://www.psacard.com/info/tcg/pokemon-error-guide"
+      }
+    ]
+  },
+  {
+    "id": "the-ghost-stamp-product-context",
+    "chapterId": "the-variants-and-errors-that-belong-here",
+    "anchor": {
+      "kind": "after-paragraph",
+      "match": "CGC's 2022 Ghost Stamp investigation links"
+    },
+    "eyebrow": "FOLLOW THE PRODUCT CONNECTION",
+    "title": "Why Zap! enters the Ghost Stamp story.",
+    "layout": "single",
+    "tone": "light",
+    "photos": [
+      {
+        "photoId": "base1-package-deck-zap",
+        "title": "Zap! theme-deck context",
+        "label": "RELATED PRODUCT",
+        "observation": "CGC's investigation connects the unusual Pikachu to Shadowless Zap! material. The source-linked account supplies the specific evidence.",
+        "scopeNote": "This packaging photograph is not a Ghost Stamp specimen or a promise about this box's contents."
+      }
+    ],
+    "references": [
+      {
+        "label": "CGC: genuine and altered Ghost Stamp closeups",
+        "href": "https://www.cgcgrading.com/news/articles/ghost-stamp-pikachu-C6MYuzqB6I2ZGNtmtvwiw/"
+      }
+    ]
+  },
+  {
+    "id": "the-designs-behind-the-auction-records",
+    "chapterId": "what-the-headline-cards-actually-sold-for",
+    "anchor": {
+      "kind": "after-paragraph",
+      "match": "A first edition Charizard can stop you in your tracks"
+    },
+    "eyebrow": "NAME THE OBJECT BEFORE THE PRICE",
+    "title": "The cards behind the headlines.",
+    "intro": "These photographs identify three of the card designs in the sales ledger. The transaction evidence belongs to the individually linked auction lots.",
+    "layout": "trio",
+    "photos": [
+      {
+        "photoId": "base1-first-004",
+        "title": "Charizard 4/102",
+        "label": "004 / 102",
+        "observation": "The name alone does not identify a comparable sale. Printing, grader, grade, date and the actual specimen matter."
+      },
+      {
+        "photoId": "base1-first-002",
+        "title": "Blastoise 2/102",
+        "label": "002 / 102",
+        "observation": "Read the full auction description and price convention before comparing one result with another."
+      },
+      {
+        "photoId": "base1-first-003",
+        "title": "Chansey 3/102",
+        "label": "003 / 102",
+        "observation": "A different card with its own condition history and demand. Its report belongs to its own exact variety."
+      }
+    ],
+    "note": "Card-design reference photographs, not photographs of the auction lots or offers at the reported sale prices."
+  },
+  {
+    "id": "read-the-slab-identity",
+    "chapterId": "read-the-population-not-a-rarity-myth",
+    "anchor": {
+      "kind": "after-paragraph",
+      "match": "That distinction makes population data more useful."
+    },
+    "eyebrow": "THE LABEL DEFINES THE QUESTION",
+    "title": "First identify what was graded.",
+    "intro": "These photographs show PSA-labelled examples. Read the card name, number and printing before comparing a grade or population row.",
+    "layout": "trio",
+    "tone": "green",
+    "photos": [
+      {
+        "photoId": "base1-first-005",
+        "title": "Clefairy in a holder",
+        "label": "005 / 102",
+        "observation": "The printed card and the label describe related evidence. Compare both rather than reading only the grade."
+      },
+      {
+        "photoId": "base1-first-007",
+        "title": "Hitmonchan in a holder",
+        "label": "007 / 102",
+        "observation": "The exact issue and edition belong beside the Pokémon name in a population search."
+      },
+      {
+        "photoId": "base1-first-099",
+        "title": "Grass Energy in a holder",
+        "label": "099 / 102",
+        "observation": "Population records also concern supporting cards. A holder does not turn an Energy design into a different checklist category."
+      }
+    ],
+    "note": "The photographed labels and grades are not independently authenticated. These are holder examples, not the source of the numerical snapshot below."
+  },
+  {
+    "id": "inspect-more-than-the-stamp",
+    "chapterId": "counterfeits-altered-stamps-and-resealed-packs",
+    "anchor": {
+      "kind": "after-paragraph",
+      "match": "Start with images of the actual item."
+    },
+    "eyebrow": "ASK TO SEE THE WHOLE CARD",
+    "title": "The front is only the beginning.",
+    "intro": "Use a reference to identify the design. Ask the seller for the actual object's back, corners, edges, stamp and foil under different angles.",
+    "layout": "single",
+    "photos": [
+      {
+        "photoId": "base1-first-004",
+        "title": "Charizard design reference",
+        "label": "DESIGN REFERENCE",
+        "observation": "Locate the name, layout, stamp, number and foil area. Those are separate things to examine in photographs of the actual offer.",
+        "scopeNote": "This is not a photograph of the counterfeit examined in the linked CGC case."
+      }
+    ],
+    "references": [
+      {
+        "label": "CGC: genuine and added Italian edition stamps",
+        "href": "https://www.cgcgrading.com/news/articles/altered-card-alert-1st-edition-italian-pok-mon-cards-3wcBY5aXr47YY7C1BLjXAn/"
+      },
+      {
+        "label": "CGC: counterfeit Charizard made with vintage foil",
+        "href": "https://www.cgcgrading.com/news/articles/fake-pokemon-charizard-2Fm6gM1vmujW04XDRidcs0/"
+      }
+    ]
+  },
+  {
+    "id": "check-the-record-and-the-holder",
+    "chapterId": "counterfeits-altered-stamps-and-resealed-packs",
+    "anchor": {
+      "kind": "after-paragraph",
+      "match": "Type the number into the grader's official lookup."
+    },
+    "eyebrow": "MATCH THE RECORD TO THE OBJECT",
+    "title": "A label is a starting point.",
+    "layout": "pair",
+    "tone": "light",
+    "photos": [
+      {
+        "photoId": "base1-first-005",
+        "title": "Read the printed identity",
+        "label": "005 / 102",
+        "observation": "Compare the card name, issue, edition and grade against the official record and the seller's actual photographs."
+      },
+      {
+        "photoId": "base1-first-007",
+        "title": "Inspect the holder too",
+        "label": "007 / 102",
+        "observation": "Study the appropriate holder generation and any unexplained differences. A real certificate number can be copied."
+      }
+    ],
+    "note": "These are photographs of PSA-labelled examples. They are not independently authenticated holders or security-feature comparison standards.",
+    "references": [
+      {
+        "label": "PSA: holder and label security photographs",
+        "href": "https://www.psacard.com/Security"
+      }
+    ]
+  },
+  {
+    "id": "sealed-objects-need-their-own-evidence",
+    "chapterId": "counterfeits-altered-stamps-and-resealed-packs",
+    "anchor": {
+      "kind": "after-paragraph",
+      "match": "For a pack or box, ask for every side"
+    },
+    "eyebrow": "INSPECT THE SEALED OBJECT",
+    "title": "The wrapper and the holder tell different things.",
+    "layout": "pair",
+    "photos": [
+      {
+        "photoId": "base1-package-pack-blastoise",
+        "title": "A wrapper to examine",
+        "label": "BOOSTER EXAMPLE",
+        "observation": "Request the back, crimps, seams, folds and damage as well as the attractive front photograph."
+      },
+      {
+        "photoId": "base1-package-pack-venusaur",
+        "title": "A pack in a holder",
+        "label": "HOLDER EXAMPLE",
+        "observation": "The pack is the graded object. Its label does not establish the grades of hidden cards."
+      }
+    ],
+    "note": "Neither photograph is presented as a resealed-pack example. Authentication and chain of custody require evidence about the individual object.",
+    "references": [
+      {
+        "label": "PSA: photographed wrapper variations",
+        "href": "https://www.psacard.com/info/tcg-pack-guide/pokemon"
+      }
+    ]
+  },
+  {
+    "id": "follow-an-evolution-line",
+    "chapterId": "build-a-collection-on-your-terms",
+    "anchor": {
+      "kind": "after-paragraph",
+      "match": "A numbered set aims for one example of each of the 102 numbers."
+    },
+    "eyebrow": "A COLLECTION CAN START WITH A CONNECTION",
+    "title": "Follow one Pokémon all the way through.",
+    "layout": "trio",
+    "tone": "green",
+    "photos": [
+      {
+        "photoId": "base1-first-046",
+        "title": "Charmander",
+        "label": "046 / 102",
+        "observation": "The Basic begins an evolution line and a manageable personal collecting route."
+      },
+      {
+        "photoId": "base1-first-024",
+        "title": "Charmeleon",
+        "label": "024 / 102",
+        "observation": "The Stage 1 connects the familiar beginning to the final holo. Check its evolution box as well as its own name."
+      },
+      {
+        "photoId": "base1-first-004",
+        "title": "Charizard",
+        "label": "004 / 102",
+        "observation": "Energy Burn and Fire Spin give the final evolution its own game identity. Three connected cards make a purposeful small collection."
+      }
+    ]
+  },
+  {
+    "id": "card-and-holder-collecting",
+    "chapterId": "build-a-collection-on-your-terms",
+    "anchor": {
+      "kind": "after-heading",
+      "match": "Raw cards and graded cards solve different problems"
+    },
+    "eyebrow": "CHOOSE THE FORM THAT SUITS THE GOAL",
+    "title": "The card and its presentation.",
+    "layout": "pair",
+    "tone": "light",
+    "photos": [
+      {
+        "photoId": "base1-first-046",
+        "title": "A full card-design reference",
+        "label": "CHARMANDER · 046 / 102",
+        "observation": "The front allows the illustration and printed rules to take the whole frame."
+      },
+      {
+        "photoId": "base1-first-017",
+        "title": "A card in a graded holder",
+        "label": "BEEDRILL · 017 / 102",
+        "observation": "The pictured Beedrill adds a label and enclosure. Its precise printing and the underlying card still need checking."
+      }
+    ],
+    "note": "Different card examples, not a before-and-after pair or a price comparison. The pictured holder is not independently authenticated."
+  },
+  {
+    "id": "start-with-compatible-protection",
+    "chapterId": "preserve-the-card-before-you-grade-it",
+    "anchor": {
+      "kind": "after-paragraph",
+      "match": "The next sensible step after finding an old card"
+    },
+    "eyebrow": "GIVE THE CARD A SAFE NEXT HOME",
+    "title": "A sleeve. Support. A place to keep it.",
+    "layout": "trio",
+    "photos": [
+      {
+        "photoId": "ultra-pro-penny",
+        "title": "A soft sleeve",
+        "label": "SOFT-SLEEVE EXAMPLE",
+        "observation": "Choose a compatible opening and dimensions. Do not force the card into a tight fit."
+      },
+      {
+        "photoId": "bcw-toploaders-standard",
+        "title": "A supportive holder",
+        "label": "TOP-LOADER EXAMPLE",
+        "observation": "Check the holder's dimensions, thickness and pack quantity before choosing it for a sleeved card."
+      },
+      {
+        "photoId": "eclipse-binder",
+        "title": "An organized binder",
+        "label": "BINDER EXAMPLE",
+        "observation": "Choose a system that supports the cards without pressure. The album's capacity does not decide how tightly it should be filled."
+      }
+    ],
+    "note": "Product examples, not a guarantee that every listing option fits a particular card. Check manufacturer specifications and the exact offer."
+  },
+  {
+    "id": "condition-is-visible-evidence",
+    "chapterId": "preserve-the-card-before-you-grade-it",
+    "anchor": {
+      "kind": "after-paragraph",
+      "match": "Grading addresses the condition of a particular object."
+    },
+    "eyebrow": "THE INDIVIDUAL COPY MATTERS",
+    "title": "The design survives. So does the wear.",
+    "intro": "A catalog image can show a worn specimen. Use its visible condition as a reason to inspect the seller's actual copy carefully.",
+    "layout": "single",
+    "tone": "light",
+    "photos": [
+      {
+        "photoId": "base1-first-001",
+        "title": "Alakazam with visible wear",
+        "label": "CONDITION EXAMPLE · 001 / 102",
+        "observation": "Study the surface and edges in this photograph. A correctly identified first-edition design is not a promise of pristine condition.",
+        "scopeNote": "No numerical grade or diagnosis of the physical card is inferred from this photograph."
+      }
+    ]
+  },
+  {
+    "id": "protect-the-holder-and-organize-the-record",
+    "chapterId": "preserve-the-card-before-you-grade-it",
+    "anchor": {
+      "kind": "after-paragraph",
+      "match": "For raw cards, choose a compatible soft sleeve"
+    },
+    "eyebrow": "CARE DOES NOT STOP AT THE SLAB",
+    "title": "Protect the holder. Keep the collection supported.",
+    "layout": "pair",
+    "photos": [
+      {
+        "photoId": "ultra-pro-graded-sleeves-100",
+        "title": "Sleeves for graded holders",
+        "label": "GRADED-HOLDER SLEEVES",
+        "observation": "Check the slab's dimensions against the sleeve. The sleeve protects the enclosure from handling marks."
+      },
+      {
+        "photoId": "ultra-pro-graded-box",
+        "title": "Storage for graded cards",
+        "label": "GRADED-CARD BOX",
+        "observation": "Check holder fit and keep the box in a stable, dry location away from heat and direct sunlight."
+      }
+    ]
+  },
+  {
+    "id": "prepare-a-submission-with-the-instructions",
+    "chapterId": "preserve-the-card-before-you-grade-it",
+    "anchor": {
+      "kind": "after-paragraph",
+      "match": "Before submitting a card, read the grader's current packing instructions"
+    },
+    "eyebrow": "PREPARE THE OBJECT, THEN THE PAPERWORK",
+    "title": "Submission supplies have a specific job.",
+    "layout": "pair",
+    "tone": "light",
+    "photos": [
+      {
+        "photoId": "ultra-pro-easy-grade-sleeves",
+        "title": "A submission-sleeve example",
+        "label": "SLEEVE FORMAT",
+        "observation": "The package illustrates the angled opening. Check the manufacturer's dimensions and the grader's current requirements."
+      },
+      {
+        "photoId": "ultra-pro-grading-combo",
+        "title": "A sleeve-and-holder combination",
+        "label": "SEMI-RIGID FORMAT",
+        "observation": "The pictured combo pairs sleeves with semi-rigid holders. Check the exact contents and packing instructions before ordering."
+      }
+    ]
+  },
+  {
+    "id": "faq-printing-reminders",
+    "chapterId": "frequently-asked-questions-about-the-printings",
+    "anchor": {
+      "kind": "before-heading",
+      "match": "Is every Shadowless card first edition?"
+    },
+    "eyebrow": "KEEP THE OBJECT IN VIEW",
+    "title": "Two useful reminders before the quick answers.",
+    "layout": "pair",
+    "photos": [
+      {
+        "photoId": "base1-first-008",
+        "title": "Machamp needs its full description",
+        "label": "008 / 102",
+        "observation": "This is the Shadowless target. Other legitimate stamped Machamps require a different printing label."
+      },
+      {
+        "photoId": "base1-first-068",
+        "title": "Vulpix rewards careful reading",
+        "label": "068 / 102",
+        "observation": "The HP order is a template detail. Its presence alone does not establish exceptional rarity."
+      }
+    ]
+  },
+  {
+    "id": "faq-two-pikachus-one-number",
+    "chapterId": "frequently-asked-questions-about-the-printings",
+    "anchor": {
+      "kind": "before-heading",
+      "match": "Is the set 102 cards or 103?"
+    },
+    "eyebrow": "THE CHECKLIST AND THE COLLECTING TARGET",
+    "title": "This is where the extra card comes from.",
+    "layout": "pair",
+    "tone": "light",
+    "photos": [
+      {
+        "photoId": "base1-first-058",
+        "title": "Pikachu, red cheeks",
+        "label": "058 / 102",
+        "observation": "One of the two familiar versions at number 58."
+      },
+      {
+        "photoId": "base1-first-058-yellow",
+        "title": "Pikachu, yellow cheeks",
+        "label": "058 / 102",
+        "observation": "The same printed number. Adding both creates a 103-card collecting target."
+      }
+    ]
+  },
+  {
+    "id": "understand-the-photo-source",
+    "chapterId": "sources-method-and-the-questions-still-open",
+    "anchor": {
+      "kind": "after-paragraph",
+      "match": "Card records."
+    },
+    "eyebrow": "ABOUT THE PHOTOGRAPHS",
+    "title": "A catalog reference and an individual offer.",
+    "intro": "The source caption travels with every photograph. Its link opens the exact approved catalog or listing destination associated with that image.",
+    "layout": "pair",
+    "photos": [
+      {
+        "photoId": "base1-first-004",
+        "title": "An eBay catalog photograph",
+        "label": "CATALOG SOURCE",
+        "observation": "Useful for recognizing a design. A seller's actual card can differ in condition and presentation."
+      },
+      {
+        "photoId": "base1-first-058",
+        "title": "An eBay listing photograph",
+        "label": "LISTING SOURCE",
+        "observation": "A photograph paired with a particular offer. Read that offer's complete description and request any missing views."
+      }
+    ],
+    "note": "The photographs are shown without cropping, recoloring or enlargement beyond their supplied dimensions. A source link is not an authentication of an offer."
+  }
+]

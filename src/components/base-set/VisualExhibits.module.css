@@ -1,0 +1,261 @@
+.exhibit {
+  --v-ink: #203e2d;
+  --v-muted: #5a6758;
+  --v-line: #cdd2bf;
+  --v-gold: #a78037;
+  margin: 39px auto 42px;
+  padding: clamp(23px, 3.5vw, 43px);
+  border: 1px solid var(--v-line);
+  border-radius: 3px;
+  background: #eeecdf;
+  color: var(--v-ink);
+  scroll-margin-top: 100px;
+}
+
+.exhibit[data-tone="light"] { background: #faf8f0; }
+
+.exhibit[data-tone="green"] {
+  --v-ink: #f5f2e4;
+  --v-muted: #c9d4bd;
+  --v-line: #61745a;
+  --v-gold: #e0bd72;
+  background: #203e2e;
+  border-color: #324c38;
+}
+
+.exhibitHeading {
+  display: grid;
+  grid-template-columns: 1.15fr .85fr;
+  align-items: end;
+  gap: 26px;
+  margin-bottom: 18px;
+}
+
+.exhibitHeading > div:only-child { grid-column: 1 / -1; }
+.eyebrow { margin: 0 0 12px; color: var(--v-gold, #8a702e); font-size: 14px; line-height: 1.5; font-weight: 700; letter-spacing: .12em; }
+.exhibitHeading h3 { max-width: 27ch; margin: 0; color: var(--v-ink); font: 400 clamp(27px, 2.6vw, 39px)/1.12 Georgia, "Times New Roman", serif; letter-spacing: -.035em; text-wrap: balance; }
+.exhibitIntro { margin: 0; color: var(--v-muted); font-size: 16px; line-height: 1.75; }
+.disclosure { max-width: 88ch; margin: 0 0 23px; color: #626d5a; font-size: 13px; line-height: 1.75; }
+.disclosure a { color: inherit; text-decoration: underline; text-underline-offset: .18em; }
+.darkDisclosure { color: #c5d0b9; }
+
+.photoGrid { display: grid; gap: 29px 25px; align-items: start; }
+.exhibit[data-layout="single"] .photoGrid { grid-template-columns: minmax(0, 1fr); max-width: 475px; margin-inline: auto; }
+.exhibit[data-layout="pair"] .photoGrid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+.exhibit[data-layout="trio"] .photoGrid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+.exhibit[data-layout="four"] .photoGrid { grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 25px 19px; }
+.exhibit[data-layout="six"] .photoGrid { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 32px 25px; }
+.specimen { min-width: 0; }
+.specimenHeading { margin-bottom: 12px; }
+.specimenLabel { margin: 0 0 5px; color: var(--v-muted); font: 14px/1.6 ui-monospace, SFMono-Regular, Consolas, monospace; letter-spacing: .035em; }
+.specimenHeading h4 { margin: 0; color: var(--v-ink); font: 400 25px/1.15 Georgia, "Times New Roman", serif; letter-spacing: -.025em; text-wrap: balance; }
+
+/* Keep the ProductPhoto image, credit and exact source link together. The
+   source-sized ceilings are inherited from the approved registry record. */
+.photo { min-width: 0; }
+.photo > a { border-color: #d4d6c6; border-radius: 3px; }
+.photo > a > span:first-child { height: 305px; padding: 20px 17px; background: #fff; }
+.photo img[width] { width: auto; height: auto; max-width: min(100%, var(--source-width)); max-height: min(100%, var(--source-height)); object-fit: contain; }
+.photo > a > span:last-child { min-height: 41px; padding: 10px 12px; background: #e5e9d9; color: #2c4a31; font-size: 14px; line-height: 1.5; }
+.photo > figcaption { margin-top: 11px; padding: 0; color: var(--v-muted, #5a6758); font-size: 13px; line-height: 1.75; }
+.photo > figcaption a { color: inherit; text-decoration-color: #9aa98c; }
+.photo > a:hover > span:last-child { background: #d7e0c9; }
+.photo a:focus-visible { outline: 3px solid #bf943f; outline-offset: 4px; }
+.exhibit[data-layout="single"] .photo > a > span:first-child { height: 445px; padding: 23px; }
+.exhibit[data-layout="pair"] .photo > a > span:first-child { height: 340px; }
+.exhibit[data-layout="four"] .photo > a > span:first-child { height: 270px; padding: 16px 11px; }
+.exhibit[data-layout="six"] .photo > a > span:first-child { height: 265px; }
+.exhibit[data-tone="green"] .photo > a { border-color: #aebc9f; }
+.exhibit[data-tone="green"] .photo > figcaption { color: var(--v-muted); }
+
+.observation { margin: 15px 0 0; color: var(--v-ink); font-size: 16px; line-height: 1.8; }
+.observation > span { display: block; margin-bottom: 4px; color: var(--v-gold); font-size: 14px; font-weight: 750; line-height: 1.6; text-transform: uppercase; letter-spacing: .11em; }
+.scopeNote { margin: 10px 0 0; padding-left: 10px; border-left: 2px solid #b39d65; color: var(--v-muted, #5a6758); font-size: 13px; line-height: 1.75; }
+.exhibitNote { margin: 25px 0 0; padding-top: 18px; border-top: 1px solid var(--v-line); color: var(--v-muted); font-size: 13px; line-height: 1.85; }
+.expertComparisons { display: flex; flex-wrap: wrap; align-items: center; gap: 12px 22px; margin-top: 24px; padding-top: 18px; border-top: 1px solid var(--v-line); font-size: 14px; line-height: 1.6; }
+.expertComparisons > p { flex-basis: 100%; color: var(--v-ink); font-weight: 700; }
+.expertComparisons a { color: var(--v-ink); text-decoration: underline; text-underline-offset: .2em; }
+
+.heroStage {
+  --v-ink: #f5f2e4;
+  --v-muted: #c5d0ba;
+  --v-gold: #e0bd72;
+  position: relative;
+  min-width: 0;
+  padding: 23px 20px 18px;
+  border: 1px solid #6c7d5a;
+  border-radius: 4px;
+  background: #213d2c;
+  color: var(--v-ink);
+}
+
+.stageTopline { display: flex; justify-content: space-between; flex-wrap: wrap; gap: 8px 15px; margin-bottom: 17px; color: #c0caa9; font-size: 14px; line-height: 1.6; letter-spacing: .085em; }
+.stageTitle { margin: 0 0 14px; color: #f5f2e4; font: 400 clamp(27px, 2.55vw, 37px)/1.12 Georgia, "Times New Roman", serif; letter-spacing: -.035em; }
+.stageTitle em { color: #e6c988; font-weight: 400; }
+.heroStage .disclosure { margin-bottom: 20px; font-size: 13px; line-height: 1.7; }
+.heroPhotoGrid { display: grid; grid-template-columns: .86fr 1.08fr .86fr; gap: 11px; align-items: start; }
+.heroSpecimen .specimenHeading { margin-bottom: 9px; }
+.heroSpecimen .specimenLabel { font-size: 14px; line-height: 1.6; }
+.heroSpecimen .specimenHeading h4 { font-size: 22px; }
+.heroSpecimen .photo > a > span:first-child { height: 245px; padding: 10px 7px; }
+.heroSpecimen:nth-child(2) .photo > a > span:first-child { height: 286px; }
+.heroSpecimen .photo > a > span:last-child { min-height: 44px; padding: 8px 6px; font-size: 14px; }
+.heroSpecimen .photo > figcaption { margin-top: 9px; color: #c5d0ba; font-size: 13px; line-height: 1.7; }
+.heroSpecimen .observation { margin-top: 12px; font-size: 16px; line-height: 1.75; }
+.heroSpecimen .observation > span { font-size: 14px; }
+.stageFootnote { margin: 20px 0 0; padding-top: 14px; border-top: 1px solid #58704e; color: #bdc9af; font-size: 13px; line-height: 1.8; }
+
+.holoExhibit { --v-ink: #203e2d; --v-muted: #5a6758; margin: 36px 0 38px; }
+.holoHeading { display: grid; grid-template-columns: 1.1fr .9fr; align-items: end; gap: 28px; margin-bottom: 17px; }
+.holoHeading h3 { margin: 0; color: #203e2d; font: 400 clamp(30px, 3vw, 43px)/1.1 Georgia, "Times New Roman", serif; letter-spacing: -.04em; }
+.holoHeading > p { margin: 0; color: #5a6758; font-size: 16px; line-height: 1.8; }
+.holoIndex { display: flex; flex-wrap: wrap; gap: 8px; margin: 22px 0 28px; }
+.holoIndex a { display: flex; align-items: center; gap: 7px; min-height: 36px; padding: 7px 11px; border: 1px solid #c8cfb8; border-radius: 2px; background: #f0eee2; color: #25442e; font-size: 14px; line-height: 1.5; text-decoration: none; }
+.holoIndex a span { color: #7f702f; font-family: ui-monospace, SFMono-Regular, Consolas, monospace; font-size: 14px; }
+.holoIndex a:hover { background: #e2e6d3; border-color: #889d71; }
+.holoIndex a:focus-visible { outline: 3px solid #a78037; outline-offset: 3px; }
+.holoGrid { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 24px 20px; align-items: stretch; }
+.holoProfile { min-width: 0; padding: 19px 15px 20px; border: 1px solid #cdd2bf; border-top: 3px solid #af934d; border-radius: 3px; background: #f8f6ec; scroll-margin-top: 100px; }
+.holoProfileHeading { position: relative; min-height: 65px; padding-left: 36px; margin-bottom: 14px; }
+.holoProfileHeading > span { position: absolute; top: 1px; left: 0; display: grid; place-items: center; width: 26px; height: 26px; border: 1px solid #b6b894; color: #827034; font: 14px/1 ui-monospace, SFMono-Regular, Consolas, monospace; }
+.holoProfileHeading h4 { margin: 0; color: #203e2d; font: 400 26px/1.15 Georgia, "Times New Roman", serif; letter-spacing: -.03em; }
+.holoProfileHeading h4 a { color: inherit; text-decoration: none; }
+.holoProfileHeading h4 a:hover { text-decoration: underline; text-underline-offset: .15em; }
+.holoProfileHeading > p { margin: 8px 0 0; color: #6b735c; font: 14px/1.6 ui-monospace, SFMono-Regular, Consolas, monospace; letter-spacing: .035em; }
+.holoPhoto > a > span:first-child { height: 270px; padding: 18px 11px; }
+.holoDescription { margin: 17px 0 0; color: #304a33; font-size: 16px; line-height: 1.85; }
+.referenceLink { display: inline-flex; align-items: center; gap: 7px; margin-top: 16px; color: #385e3d; font-size: 14px; line-height: 1.6; font-weight: 700; text-decoration: underline; text-underline-offset: .22em; }
+.referenceLink > span { display: inline-flex; width: 15px; height: 15px; }
+.referenceLink svg { width: 100%; height: 100%; }
+
+.trainerExhibit { --v-ink: #203e2d; --v-muted: #5a6758; margin: 35px 0 39px; }
+.trainerGrid { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 24px 20px; }
+.trainerProfile { min-width: 0; padding: 23px 16px; border: 1px solid #cdd2bf; border-top: 3px solid #728e60; border-radius: 3px; background: #edf0e2; scroll-margin-top: 100px; }
+.trainerProfileHeading { min-height: 95px; margin-bottom: 17px; }
+.trainerProfileHeading > p { margin: 0 0 8px; color: #61704e; font: 14px/1.6 ui-monospace, SFMono-Regular, Consolas, monospace; }
+.trainerProfileHeading h4 { margin: 0; color: #203e2d; font: 400 26px/1.15 Georgia, "Times New Roman", serif; letter-spacing: -.03em; }
+.trainerProfileHeading h4 a { color: inherit; text-decoration: none; }
+.trainerProfileHeading h4 a:hover { text-decoration: underline; text-underline-offset: .15em; }
+.trainerPhoto > a > span:first-child { height: 270px; padding: 18px 11px; }
+.trainerReading { margin-top: 19px; }
+.trainerReading h5 { margin: 18px 0 8px; color: #4a653d; font-size: 14px; line-height: 1.6; font-weight: 700; }
+.trainerReading p { margin: 0; color: #304a33; font-size: 16px; line-height: 1.85; }
+
+@media (max-width: 1150px) {
+  .exhibit[data-layout="four"] .photoGrid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 29px 24px; }
+  .exhibit[data-layout="four"] .photo > a > span:first-child { height: 295px; }
+  .holoGrid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 24px; }
+  .holoProfile { padding: 23px 21px; }
+  .holoPhoto > a > span:first-child { height: 320px; }
+  .holoDescription { font-size: 16px; }
+  .trainerGrid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 24px; }
+  .trainerProfile { padding: 23px 21px; }
+  .trainerProfileHeading { min-height: 80px; }
+  .trainerPhoto > a > span:first-child { height: 300px; }
+}
+
+@media (min-width: 761px) and (max-width: 1150px) {
+  .heroStage { padding: 19px 14px 16px; }
+  .heroPhotoGrid { gap: 8px; }
+  .heroSpecimen .specimenHeading h4 { font-size: 17px; }
+  .heroSpecimen .specimenLabel { font-size: 14px; }
+  .heroSpecimen .photo > a > span:first-child { height: 180px; padding: 7px 5px; }
+  .heroSpecimen:nth-child(2) .photo > a > span:first-child { height: 212px; }
+  .heroSpecimen .photo > a > span:last-child { font-size: 14px; }
+}
+
+@media (max-width: 760px) {
+  .exhibit { margin-block: 29px 34px; padding: 25px 23px; }
+  .exhibitHeading, .holoHeading { grid-template-columns: 1fr; gap: 15px; }
+  .exhibitHeading h3 { max-width: 31ch; font-size: 31px; }
+  .exhibitIntro, .holoHeading > p { font-size: 16px; line-height: 1.8; }
+  .disclosure { font-size: 13px; margin-bottom: 23px; }
+  .photoGrid { gap: 26px 19px; }
+  .exhibit[data-layout="trio"] .photoGrid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .exhibit[data-layout="trio"] .specimen:last-child { grid-column: 1 / -1; width: min(100%, 360px); justify-self: center; }
+  .exhibit[data-layout="six"] .photoGrid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 27px 19px; }
+  .photo > a > span:first-child, .exhibit[data-layout="pair"] .photo > a > span:first-child, .exhibit[data-layout="four"] .photo > a > span:first-child { height: 278px; padding: 18px 12px; }
+  .specimenHeading h4 { font-size: 23px; }
+  .observation { font-size: 16px; }
+  .photo > figcaption { font-size: 13px; }
+  .heroStage { padding: 25px 20px 20px; }
+  .heroPhotoGrid { gap: 13px; }
+  .heroSpecimen .photo > a > span:first-child { height: 255px; padding: 10px 7px; }
+  .heroSpecimen:nth-child(2) .photo > a > span:first-child { height: 292px; }
+  .heroSpecimen .specimenHeading h4 { font-size: 23px; }
+  .heroSpecimen .photo > a > span:last-child { font-size: 14px; }
+  .heroSpecimen .photo > figcaption { font-size: 13px; }
+  .heroSpecimen .observation { font-size: 16px; }
+  .holoHeading h3 { font-size: 34px; }
+  .holoGrid { gap: 20px 16px; }
+  .holoProfile { padding: 18px 14px; }
+  .holoPhoto > a > span:first-child { height: 278px; }
+  .holoProfileHeading h4 { font-size: 25px; }
+  .holoDescription { font-size: 16px; }
+  .trainerGrid { gap: 20px 16px; }
+  .trainerProfile { padding: 20px 15px; }
+  .trainerProfileHeading h4 { font-size: 25px; }
+  .trainerPhoto > a > span:first-child { height: 278px; }
+}
+
+@media (max-width: 520px) {
+  .exhibit { margin-inline: -3px; padding: 23px 19px; }
+  .eyebrow { font-size: 14px; }
+  .exhibitHeading h3 { font-size: 29px; }
+  .exhibit[data-layout="pair"] .photoGrid,
+  .exhibit[data-layout="trio"] .photoGrid,
+  .exhibit[data-layout="four"] .photoGrid,
+  .exhibit[data-layout="six"] .photoGrid { grid-template-columns: minmax(0, 1fr); }
+  .exhibit[data-layout="trio"] .specimen:last-child { width: 100%; }
+  .specimenHeading h4 { font-size: 27px; }
+  .photo > a > span:first-child,
+  .exhibit[data-layout="pair"] .photo > a > span:first-child,
+  .exhibit[data-layout="four"] .photo > a > span:first-child,
+  .exhibit[data-layout="six"] .photo > a > span:first-child { height: 310px; padding: 20px 17px; }
+  .exhibit[data-layout="single"] .photo > a > span:first-child { height: 370px; padding: 20px 16px; }
+  .photo > a > span:last-child { font-size: 14px; }
+  .photo > figcaption { font-size: 13px; }
+  .observation { font-size: 16px; }
+  .scopeNote { font-size: 13px; }
+  .heroStage { padding: 23px 17px 19px; }
+  .stageTopline { font-size: 14px; }
+  .stageTitle { font-size: 31px; }
+  .heroPhotoGrid { grid-template-columns: 1fr 1fr; gap: 23px 13px; }
+  .heroSpecimen:nth-child(2) { grid-column: 1 / -1; grid-row: 1; width: min(100%, 320px); justify-self: center; }
+  .heroSpecimen:nth-child(2) .photo > a > span:first-child { height: 350px; padding: 16px; }
+  .heroSpecimen .specimenHeading h4 { font-size: 24px; }
+  .heroSpecimen .specimenLabel { font-size: 14px; }
+  .heroSpecimen .photo > a > span:first-child { height: 215px; padding: 9px; }
+  .heroSpecimen .photo > a > span:last-child { font-size: 14px; }
+  .heroSpecimen .photo > figcaption { font-size: 13px; }
+  .heroSpecimen .observation { font-size: 16px; }
+  .stageFootnote { font-size: 13px; }
+  .holoIndex { gap: 7px; }
+  .holoIndex a { padding-inline: 9px; font-size: 14px; }
+  .holoGrid { grid-template-columns: minmax(0, 1fr); gap: 22px; }
+  .holoProfile { padding: 23px 20px; }
+  .holoProfileHeading { min-height: 55px; padding-left: 40px; }
+  .holoProfileHeading h4 { font-size: 31px; }
+  .holoPhoto > a > span:first-child { height: 340px; padding: 20px; }
+  .holoDescription { font-size: 16px; line-height: 1.9; }
+  .trainerGrid { grid-template-columns: minmax(0, 1fr); gap: 22px; }
+  .trainerProfile { padding: 23px 20px; }
+  .trainerProfileHeading { min-height: auto; }
+  .trainerProfileHeading h4 { font-size: 30px; }
+  .trainerPhoto > a > span:first-child { height: 310px; padding: 20px; }
+}
+
+@media print {
+  .exhibit { margin-block: 22px; padding: 20px; break-inside: avoid; }
+  .exhibit[data-tone="green"] { --v-ink: #203e2d; --v-muted: #5a6758; --v-line: #cdd2bf; --v-gold: #8a702e; background: #fff; color: #203e2d; }
+  .exhibit[data-tone="green"] .darkDisclosure { color: #5a6758; }
+  .exhibit[data-layout="trio"] .photoGrid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+  .exhibit[data-layout="four"] .photoGrid { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+  .exhibit[data-layout="six"] .photoGrid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+  .photo > a > span:first-child { height: 215px !important; padding: 10px !important; }
+  .holoIndex { display: none; }
+  .holoGrid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .holoProfile { break-inside: avoid; }
+  .trainerGrid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .trainerProfile { break-inside: avoid; }
+}

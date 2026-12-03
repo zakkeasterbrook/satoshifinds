@@ -2,5 +2,7 @@
   "checked": "2026-12-03",
   "records": 103,
   "exactSourcePairIssues": [],
-  "method": "Every EPN record matches number/listingId/imageURL in its original captured tool JSON. Every catalog image matches the original saved HTML image explicitly labeled Stock photo."
+  "method": "Every EPN record matches number/listingId/imageURL in its original captured tool JSON. Every catalog image matches the original saved HTML image explicitly labeled Stock photo.",
+  "comparisonRecords": 4,
+  "correction": "Charmeleon24 was reclassified after direct inspection. The checklist now uses an exact pair in epn-visual-comparisons.json; the former catalog photograph appears only as unstamped Shadowless."
 }

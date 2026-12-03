@@ -10,6 +10,7 @@ type ProductPhotoProps = {
   compact?: boolean;
   showDisclosure?: boolean;
   className?: string;
+  priority?: boolean;
 };
 
 /** The image and its shopping destination always come from the same approved record. */
@@ -20,6 +21,7 @@ export default function ProductPhoto({
   compact = false,
   showDisclosure = true,
   className,
+  priority = false,
 }: ProductPhotoProps) {
   const photo = getProductPhoto(id);
   if (!photo) return null;
@@ -55,7 +57,8 @@ export default function ProductPhoto({
             alt={photo.alt}
             width={photo.width}
             height={photo.height}
-            loading="lazy"
+            loading={priority ? "eager" : "lazy"}
+            fetchPriority={priority ? "high" : undefined}
             decoding="async"
             unoptimized
           />

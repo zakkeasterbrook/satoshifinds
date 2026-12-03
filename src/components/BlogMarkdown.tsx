@@ -1,4 +1,5 @@
 import type React from "react";
+import { cache } from "react";
 import Link from "next/link";
 import Markdown from "react-markdown";
 import remarkGfm from "remark-gfm";
@@ -17,6 +18,8 @@ const nodeText = (node?: HastNode): string =>
 
 type LedgerImage = { file: string; alt?: string; caption: string; width?: number; height?: number; source_url?: string; license_url?: string; kind: string };
 const ledger = new Map((imageRights.images as LedgerImage[]).map((entry) => [entry.file, entry]));
+// An illustrated long read can render many prose segments in one request.
+const getMarkdownCatalog = cache(getAllBlogPosts);
 
 export default function BlogMarkdown({ content, affiliateUrls, placement = "blog", showAffiliateDisclosure = true }: { content: string; affiliateUrls: string[]; placement?: string; showAffiliateDisclosure?: boolean }) {
   const sponsored = new Set(affiliateUrls);
@@ -24,7 +27,7 @@ export default function BlogMarkdown({ content, affiliateUrls, placement = "blog
     const hostname = new URL(href).hostname;
     return hostname === "amazon.com" || hostname.endsWith(".amazon.com");
   });
-  const catalog = getAllBlogPosts();
+  const catalog = getMarkdownCatalog();
   const origin = siteOrigin();
 
   let disclosed = false;

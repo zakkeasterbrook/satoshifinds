@@ -1,7 +1,7 @@
 {
   "checked": "2026-12-03",
-  "catalogPhotos": 11,
-  "epnPhotos": 92,
+  "catalogPhotos": 10,
+  "epnPhotos": 93,
   "totalPhotos": 103,
   "distinctNumberedCards": 102,
   "missingNumbers": [],
@@ -9,5 +9,6 @@
     "base1-first-058-yellow"
   ],
   "uniquenessAndOriginalBytesIssues": [],
-  "qualityNote": "Poliwrath13 uses a correct English graded gray-stamp listing image with the lower card edge cropped by its source; its caption explicitly discloses this. Other primary card faces are complete. All images remain exact authorized partner sources, not authentication."
+  "qualityNote": "Charmeleon24 corrected after reinspection to an explicitly stamped EPN source. The previous catalog photograph is now labelled unstamped Shadowless and used only in the printing comparison. Poliwrath13 retains its source-cropped lower-edge disclosure. All photographs are unmodified source images, not authentication.",
+  "comparisonPhotos": 4
 }

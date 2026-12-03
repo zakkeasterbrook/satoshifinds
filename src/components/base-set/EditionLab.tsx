@@ -1,14 +1,16 @@
 "use client";
 
 import { useId, useRef, useState } from "react";
-import type { KeyboardEvent } from "react";
+import type { KeyboardEvent, ReactNode } from "react";
 import ArrowUpRight from "./ArrowUpRight";
 import styles from "./Museum.module.css";
+import photoStyles from "./EditionLabPhotos.module.css";
 
 const printings = [
   {
     id: "first",
     label: "1st Edition",
+    card: "Charmeleon · 24/102",
     title: "The original combination.",
     subtitle: "Stamped + shadowless",
     stamp: true,
@@ -20,6 +22,7 @@ const printings = [
   {
     id: "shadowless",
     label: "Shadowless",
+    card: "Charmeleon · 24/102",
     title: "A familiar frame. No stamp.",
     subtitle: "Unstamped + shadowless",
     stamp: false,
@@ -31,6 +34,7 @@ const printings = [
   {
     id: "unlimited",
     label: "Unlimited",
+    card: "Charmeleon · 24/102",
     title: "The shadow changes the picture.",
     subtitle: "Unstamped + shadowed",
     stamp: false,
@@ -42,6 +46,7 @@ const printings = [
   {
     id: "machamp",
     label: "The Machamp exception",
+    card: "Machamp · 8/102",
     title: "One stamp. More than one printing.",
     subtitle: "Later retail Machamp: stamped + shadowed",
     stamp: true,
@@ -52,7 +57,13 @@ const printings = [
   },
 ] as const;
 
-export default function EditionLab() {
+type PrintingId = (typeof printings)[number]["id"];
+
+type EditionLabProps = {
+  photos: Record<PrintingId, ReactNode>;
+};
+
+export default function EditionLab({ photos }: EditionLabProps) {
   const [selected, setSelected] = useState(0);
   const id = useId();
   const tabs = useRef<(HTMLButtonElement | null)[]>([]);
@@ -77,7 +88,7 @@ export default function EditionLab() {
           <p className={styles.eyebrow}>THE IDENTIFICATION LAB</p>
           <h3>Small details.<br /><em>Different histories.</em></h3>
         </div>
-        <p>Change the printing to see which two clues change with it.</p>
+        <p>Compare three photographs of Charmeleon, then see why Machamp needs its own check.</p>
       </div>
 
       <div className={styles.editionTabs} role="tablist" aria-label="Compare English Base Set Pokémon printings">
@@ -99,28 +110,25 @@ export default function EditionLab() {
         ))}
       </div>
 
-      <div className={styles.editionPanel} role="tabpanel" id={`${id}-panel`} aria-labelledby={`${id}-tab-${printing.id}`} tabIndex={0}>
-        <figure className={styles.editionFigure}>
-          <div className={styles.editionDrawing} aria-hidden="true" data-shadow={printing.shadow} data-stamp={printing.stamp}>
-            <div className={styles.diagramRuler}><span>FRAME STUDY</span><span>ENGLISH · BASE SET</span></div>
-            <div className={styles.diagramSpecimen}>
-              <div className={styles.diagramName}><span /><span /></div>
-              <div className={styles.diagramArtwork}>
-                <span className={styles.diagramOrbit} />
-                <span className={styles.diagramCross}>+</span>
-                <span>ARTWORK AREA</span>
-                <b className={styles.shadowPin}>2</b>
-              </div>
-              <div className={styles.diagramLower}>
-                <div className={styles.diagramStamp}>{printing.stamp ? <><strong>1</strong><span>EDITION</span></> : <span>—</span>}</div>
-                <span className={styles.stampPin}>1</span>
-                <div className={styles.diagramLines}><span /><span /><span /></div>
-              </div>
-            </div>
-            <div className={styles.diagramStatus}><span>STAMP {printing.stamp ? "PRESENT" : "ABSENT"}</span><span>SHADOW {printing.shadow ? "PRESENT" : "ABSENT"}</span></div>
+      <div className={`${styles.editionPanel} ${photoStyles.panel}`} role="tabpanel" id={`${id}-panel`} aria-labelledby={`${id}-tab-${printing.id}`} tabIndex={0}>
+        <div className={photoStyles.photograph}>
+          <div className={photoStyles.photoHeading}>
+            <span>PHOTOGRAPH {String(selected + 1).padStart(2, "0")}</span>
+            <strong>{printing.card}</strong>
           </div>
-          <figcaption>Original identification diagram by Satoshi Finds. A simplified Pokémon frame, with no card artwork.</figcaption>
-        </figure>
+          <div className={photoStyles.photoDock}>
+            {photos[printing.id]}
+          </div>
+          <div className={photoStyles.observations} aria-label="Printing clues in this photograph">
+            <div><span><b>1</b> Edition stamp</span><strong>{printing.stamp ? "Present" : "Absent"}</strong></div>
+            <div><span><b>2</b> Frame shadow</span><strong>{printing.shadow ? "Present" : "Absent"}</strong></div>
+          </div>
+          <p className={photoStyles.comparisonNote}>
+            {printing.id === "machamp"
+              ? "A different card, and the important exception: the stamp survives on this shadowed Machamp printing."
+              : "The first three tabs show the same Charmeleon illustration. Compare the stamp area and the artwork frame."}
+          </p>
+        </div>
 
         <div className={styles.editionFindings}>
           <p className={styles.eyebrow}>{printing.subtitle}</p>
@@ -133,7 +141,7 @@ export default function EditionLab() {
         </div>
       </div>
 
-      <p className={styles.editionScope}><strong>Use the right test for the right card.</strong> This frame comparison applies to Pokémon cards. Trainers and Energy have different layouts and stamp positions. These visual clues identify a printing; they cannot, on their own, authenticate a card.</p>
+      <p className={styles.editionScope}><strong>Use the right test for the right card.</strong> This frame comparison applies to Pokémon cards. Trainers and Energy have different layouts and stamp positions. The whole-card photographs illustrate printing clues; inspect complete, detailed seller photographs when checking a specific copy. These clues cannot, on their own, authenticate a card.</p>
       <div className={styles.exhibitSources}>
         <span>Follow the evidence</span>
         <a href="https://www.cgcgrading.com/news/articles/pokemon-first-editions-3RuIuDcH5mM8koeRHgmzrx/" target="_blank" rel="noopener noreferrer">CGC: first-edition identification <ArrowUpRight /></a>

@@ -1,0 +1,129 @@
+.panel {
+  align-items: start;
+}
+
+.photograph {
+  min-width: 0;
+  padding: 17px;
+  border: 1px solid #bcc5a9;
+  background: #f5f3e8;
+}
+
+.photoHeading {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 7px 14px;
+  padding-bottom: 13px;
+  border-bottom: 1px solid #cbd0ba;
+}
+
+.photoHeading > span {
+  color: #6d7659;
+  font: 12px/1.6 monospace;
+  letter-spacing: 0.08em;
+}
+
+.photoHeading > strong {
+  color: #344b32;
+  font-size: 14px;
+  line-height: 1.6;
+}
+
+.photoDock {
+  min-width: 0;
+  margin-top: 14px;
+}
+
+.photoDock [data-product-photo] {
+  margin: 0;
+}
+
+/* Display the complete originals at a common scale. The three listing
+   photographs are 225px tall; keep their display within those native pixels. */
+.photoDock [data-product-photo] > a > span:first-child {
+  height: 265px;
+  padding: 20px;
+}
+
+.photoDock [data-product-photo] img {
+  display: block;
+  width: auto;
+  height: auto;
+  max-width: min(100%, 225px);
+  max-height: 225px;
+  margin-inline: auto;
+  object-fit: contain;
+}
+
+.photoDock [data-product-photo] > figcaption {
+  margin-top: 11px;
+  color: #5d684f;
+  font-size: 13px;
+  line-height: 1.75;
+}
+
+.observations {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 12px;
+  margin-top: 17px;
+  padding-top: 15px;
+  border-top: 1px solid #cbd0ba;
+}
+
+.observations > div {
+  display: grid;
+  gap: 7px;
+}
+
+.observations > div > span {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  color: #607052;
+  font-size: 14px;
+  line-height: 1.5;
+}
+
+.observations b {
+  display: grid;
+  place-items: center;
+  width: 22px;
+  height: 22px;
+  flex: 0 0 22px;
+  border: 1px solid #97a17f;
+  border-radius: 50%;
+  font: 12px/1 monospace;
+}
+
+.observations strong {
+  color: #304a30;
+  font: 400 22px/1.2 Georgia, serif;
+}
+
+.comparisonNote {
+  margin-top: 14px !important;
+  color: #5c6a4f;
+  font-size: 13px;
+  line-height: 1.75;
+}
+
+@media (max-width: 760px) {
+  .photograph {
+    width: 100%;
+    max-width: 430px;
+    margin-inline: auto;
+  }
+}
+
+@media (max-width: 420px) {
+  .photograph {
+    padding: 13px;
+  }
+
+  .observations {
+    gap: 8px;
+  }
+}

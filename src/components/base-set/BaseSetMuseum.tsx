@@ -1,9 +1,9 @@
 import Link from "next/link";
 import cardData from "../../../data/base-set/cards.json";
 import marketData from "../../../data/base-set/market.json";
-import imageRights from "../../../data/image-rights.json";
 import type { BlogPost } from "../../lib/blog";
 import { extractHeadings } from "../../lib/blog-seo.mjs";
+import { anchorOffset, articleBlocks, cardProfiles, interleaveArticle } from "../../lib/base-set-story.mjs";
 import { ebayLink, ebaySoldLink, withEbayPlacement } from "../../lib/affiliates";
 import { getProductPhoto, productPhotoLink } from "../../lib/product-photos";
 import BlogMarkdown from "../BlogMarkdown";
@@ -14,26 +14,15 @@ import EditionLab from "./EditionLab";
 import PopulationExplorer from "./PopulationExplorer";
 import ReadingRail from "./ReadingRail";
 import ArrowUpRight from "./ArrowUpRight";
+import { getVisualExhibits, HeroCardStage, HoloProfiles, InlinePhotoExhibit, TrainerProfiles } from "./VisualExhibits";
 import type { MuseumCard, MuseumChapter } from "./types";
 import styles from "./Museum.module.css";
 
 const COLLECTION_ID = "the-complete-102-card-collection";
 const EDITION_ID = "how-to-identify-an-english-first-edition";
 const POPULATION_ID = "read-the-population-not-a-rarity-myth";
-const VARIANTS_ID = "the-variants-and-errors-that-belong-here";
 const PACKAGING_ID = "the-products-that-carried-the-story";
 const PLACEMENT = "base-set-museum";
-const packageProducts = [
-  { id: "base1-package-pack-charizard", title: "Charizard artwork", label: "BOOSTER WRAPPER" },
-  { id: "base1-package-pack-blastoise", title: "Blastoise artwork", label: "BOOSTER WRAPPER" },
-  { id: "base1-package-pack-venusaur", title: "Venusaur artwork", label: "BOOSTER WRAPPER" },
-  { id: "base1-package-booster-box", title: "The booster display", label: "DISPLAY BOX" },
-  { id: "base1-package-starter-set", title: "The 2-Player Starter Set", label: "STARTER PRODUCT" },
-  { id: "base1-package-deck-blackout", title: "Blackout", label: "THEME DECK" },
-  { id: "base1-package-deck-brushfire", title: "Brushfire", label: "THEME DECK" },
-  { id: "base1-package-deck-overgrowth", title: "Overgrowth", label: "THEME DECK" },
-  { id: "base1-package-deck-zap", title: "Zap!", label: "THEME DECK" },
-] as const;
 
 type ArticleSection = { id: string; title: string; body: string };
 
@@ -143,12 +132,58 @@ function buildCards(): MuseumCard[] {
   });
 }
 
+function ChapterContent({ section, post, cards }: { section: ArticleSection; post: BlogPost; cards: MuseumCard[] }) {
+  const blocks = articleBlocks(section.body);
+  const exhibits = getVisualExhibits(section.id);
+  const inserts = exhibits.map((exhibit) => ({
+    id: exhibit.id,
+    kind: "photo",
+    start: anchorOffset(blocks, exhibit.anchor, exhibit.id),
+  }));
+  const addInteractive = (kind: string, paragraph: string) => inserts.push({
+    id: `${section.id}-${kind}`,
+    kind,
+    start: anchorOffset(blocks, { kind: "after-paragraph", match: paragraph }, kind),
+  });
+  if (section.id === EDITION_ID) addInteractive("edition", "Before you look at a price, look at the card.");
+  if (section.id === COLLECTION_ID) addInteractive("catalog", "The 102-card checklist has a structure");
+  if (section.id === POPULATION_ID) addInteractive("population", "That distinction makes population data more useful.");
+
+  const holos = section.id === "the-sixteen-holos-beyond-a-price-ranking" ? cardProfiles(blocks, "holo") : undefined;
+  const trainers = section.id === "the-sixteen-holos-beyond-a-price-ranking" ? cardProfiles(blocks, "trainer") : undefined;
+  const replacements = [
+    ...(holos ? [{ id: "sixteen-holo-profiles", kind: "holos", start: holos.start, end: holos.end }] : []),
+    ...(trainers ? [{ id: "eight-trainer-profiles", kind: "trainers", start: trainers.start, end: trainers.end }] : []),
+  ];
+  const segments = interleaveArticle(section.body, inserts, replacements);
+
+  return <div className={styles.narrative}>
+    {segments.map((segment, index) => {
+      if (segment.kind === "prose") return segment.content.trim() ? <MuseumProse key={`prose-${index}`} content={segment.content} affiliateUrls={post.affiliateUrls} placement={`${PLACEMENT}-${section.id}`} /> : null;
+      if (segment.kind === "photo") {
+        const exhibit = exhibits.find((item) => item.id === segment.id);
+        return exhibit ? <InlinePhotoExhibit key={segment.id} exhibit={exhibit} /> : null;
+      }
+      if (segment.kind === "holos" && holos) return <HoloProfiles key={segment.id} rows={holos.rows} />;
+      if (segment.kind === "trainers" && trainers) return <TrainerProfiles key={segment.id} rows={trainers.rows} />;
+      if (segment.kind === "edition") return <div className={styles.inlineInteractive} key={segment.id}><EditionLab photos={{
+        first: <ProductPhoto id="base1-first-024" placement={`${PLACEMENT}-printing-first`} />,
+        shadowless: <ProductPhoto id="base1-printing-charmeleon-shadowless" placement={`${PLACEMENT}-printing-shadowless`} />,
+        unlimited: <ProductPhoto id="base1-printing-charmeleon-unlimited" placement={`${PLACEMENT}-printing-unlimited`} />,
+        machamp: <ProductPhoto id="base1-printing-machamp-shadowed" placement={`${PLACEMENT}-printing-machamp`} />,
+      }} /></div>;
+      if (segment.kind === "catalog") return <div className={styles.inlineInteractive} key={segment.id}><div className={styles.downloadShelf}><a href="/downloads/base-set/complete-102-checklist.csv" download><span>CSV · ALL 102 NUMBERED POSITIONS</span><strong>Keep the complete checklist</strong><span aria-hidden="true">↓</span></a></div><CardCatalog cards={cards} /></div>;
+      if (segment.kind === "population") return <div className={styles.inlineInteractive} key={segment.id}><PopulationExplorer records={marketData.population} researchedAt={marketData.researchedAt} reportUrl={marketData.officialFullReport} /></div>;
+      throw new Error(`Unrecognized museum visual: ${segment.kind}`);
+    })}
+    {section.id === PACKAGING_ID ? <div className={styles.downloadShelf}><a href="/downloads/base-set/original-theme-decks.json" download><span>JSON · BLACKOUT, BRUSHFIRE, OVERGROWTH &amp; ZAP!</span><strong>Download the four original deck lists</strong><span aria-hidden="true">↓</span></a></div> : null}
+  </div>;
+}
+
 export default function BaseSetMuseum({ post, shareUrl, shareImage }: { post: BlogPost; shareUrl?: string; shareImage?: string }) {
   const { introduction, sections } = splitArticle(post.content);
   const cards = buildCards();
-  const approvedPackages = packageProducts.filter((product) => getProductPhoto(product.id));
   const chapters: MuseumChapter[] = sections.map((section) => ({ id: section.id, label: chapterLabel(section) }));
-  const hero = imageRights.images.find((entry) => entry.file === post.heroImage);
   const titleBreak = post.title.indexOf(": ");
   const title = titleBreak >= 0 ? post.title.slice(0, titleBreak) : post.title;
   const subtitle = titleBreak >= 0 ? post.title.slice(titleBreak + 2) : "";
@@ -176,20 +211,7 @@ export default function BaseSetMuseum({ post, shareUrl, shareImage }: { post: Bl
               <div className={styles.heroActions}><a className={styles.goldButton} href={`#${firstChapter}`}>Enter the story <span aria-hidden="true"><ArrowUpRight /></span></a><a className={styles.heroTextLink} href={`#${COLLECTION_ID}`}>Explore all 102 cards <span aria-hidden="true">↓</span></a></div>
               <p className={styles.heroByline}>By {post.author}<span aria-hidden="true">·</span>{post.minutes} min read<span aria-hidden="true">·</span><time dateTime={date}>Reviewed {reviewed}</time></p>
             </div>
-            <div className={styles.heroVisual}>
-              <div className={styles.coverTopline}><span>ONE SMALL STAMP</span><span>A WHOLE WORLD OF STORIES</span></div>
-              {hero ? <figure className={styles.heroPlate}>
-                {/* Ledgered original artwork. Partner card photos stay in the catalog. */}
-                {/* eslint-disable-next-line @next/next/no-img-element */}
-                <img src={hero.file} alt={post.heroAlt || hero.alt || "Original diagram of the 102-card English first-edition Base Set collection"} width={1200} height={630} fetchPriority="high" decoding="async" />
-                <figcaption>{hero.caption}</figcaption>
-              </figure> : <div className={styles.constellation} role="img" aria-label="Original diagram: 102 numbered positions, including 16 holo Pokémon">
-                <div className={styles.constellationTitle}><span>THE ORIGINAL</span><strong>102</strong><span>NUMBERED POSITIONS</span></div>
-                <div className={styles.constellationGrid} aria-hidden="true">{cards.map((card) => <span key={card.number} data-holo={card.rarity === "Rare Holo"}>{String(card.number).padStart(3, "0")}</span>)}</div>
-                <p>Sixteen foils. One extraordinary beginning.</p>
-              </div>}
-              <p className={styles.coverFootnote}>English language · Wizards of the Coast · First-edition printing</p>
-            </div>
+            <HeroCardStage />
           </div>
           <dl className={styles.heroStats}><div><dt>Numbered cards</dt><dd>{cards.length}</dd></div><div><dt>Holo Pokémon</dt><dd>{holoCount}</dd></div><div><dt>Trainer cards</dt><dd>{trainerCount}</dd></div><div><dt>Energy cards</dt><dd>{String(energyCount).padStart(2, "0")}</dd></div></dl>
         </div>
@@ -207,24 +229,7 @@ export default function BaseSetMuseum({ post, shareUrl, shareImage }: { post: Bl
         {sections.map((section, index) => (
           <section className={styles.chapter} key={section.id} aria-labelledby={section.id}>
             <header className={styles.chapterHeading}><p className={styles.eyebrow}><span>{String(index + 1).padStart(2, "0")}</span> THE BASE SET ARCHIVE</p><h2 id={section.id}>{section.title}</h2></header>
-            {section.body ? <MuseumProse content={section.body} affiliateUrls={post.affiliateUrls} placement={`${PLACEMENT}-${section.id}`} /> : null}
-            {section.id === EDITION_ID ? <div className={styles.exhibit}><EditionLab /></div> : null}
-            {section.id === COLLECTION_ID ? <div className={styles.exhibit}><div className={styles.downloadShelf}><a href="/downloads/base-set/complete-102-checklist.csv" download><span>CSV · ALL 102 NUMBERED POSITIONS</span><strong>Keep the complete checklist</strong><span aria-hidden="true">↓</span></a></div><CardCatalog cards={cards} /></div> : null}
-            {section.id === POPULATION_ID ? <div className={styles.exhibit}><PopulationExplorer records={marketData.population} researchedAt={marketData.researchedAt} reportUrl={marketData.officialFullReport} /></div> : null}
-            {section.id === PACKAGING_ID ? <div className={styles.exhibit}>
-              {approvedPackages.length ? <div className={styles.productCabinet}>
-                <div className={styles.exhibitHeading}><div><p className={styles.eyebrow}>THE PRODUCT CABINET</p><h3>Before the binder,<br /><em>there was the box.</em></h3></div><p>The wrappers, displays and constructed products that carried Base Set into collections.</p></div>
-                <p className={styles.cabinetScope}>The starter and theme-deck boxes shown here are related Base Set products. Their packaging is not proof of first-edition or Shadowless contents. Read each pictured offer’s caption and description for its printing, quantity, condition and contents.</p>
-                <p className={styles.variantDisclosure}>These unmodified partner photos link directly to their matching eBay listings or catalog pages. We may earn a commission from qualifying purchases. <Link href="/affiliate-disclosure">Affiliate details</Link>.</p>
-                <div className={styles.packageGrid}>{approvedPackages.map((product) => <article className={styles.packageItem} key={product.id}><p className={styles.eyebrow}>{product.label}</p><h4>{product.title}</h4><ProductPhoto id={product.id} name={product.title} placement={`${PLACEMENT}-${product.id}`} showDisclosure={false} className={styles.packagePhoto} /></article>)}</div>
-              </div> : null}
-              <div className={styles.downloadShelf}><a href="/downloads/base-set/original-theme-decks.json" download><span>JSON · BLACKOUT, BRUSHFIRE, OVERGROWTH &amp; ZAP!</span><strong>Download the four original deck lists</strong><span aria-hidden="true">↓</span></a></div>
-            </div> : null}
-            {section.id === VARIANTS_ID && getProductPhoto("base1-first-058") && getProductPhoto("base1-first-058-yellow") ? <div className={styles.pikachuComparison}>
-              <div className={styles.exhibitHeading}><div><p className={styles.eyebrow}>THE VARIANT DESK · 058 / 102</p><h3>Two cheeks.<br /><em>One checklist number.</em></h3></div><p>Inspect the two first-edition Pikachu variants side by side. The card number stays 58/102.</p></div>
-              <p className={styles.variantDisclosure}>Each unmodified partner photo links to its own matching eBay destination. We may earn a commission from qualifying purchases. <Link href="/affiliate-disclosure">Affiliate details</Link>.</p>
-              <div className={styles.pikachuPhotoGrid}><div><h4>Red cheeks</h4><ProductPhoto id="base1-first-058" placement={`${PLACEMENT}-red-cheeks`} showDisclosure={false} className={styles.variantPhoto} /></div><div><h4>Yellow cheeks</h4><ProductPhoto id="base1-first-058-yellow" placement={`${PLACEMENT}-yellow-cheeks`} showDisclosure={false} className={styles.variantPhoto} /></div></div>
-            </div> : null}
+            <ChapterContent section={section} post={post} cards={cards} />
           </section>
         ))}
       </article>
