@@ -24,6 +24,7 @@ export const metadata: Metadata = pageMetadata({
 
 export default function Home() {
   const posts = getVisibleBlogPosts();
+  const museumPost = posts.find((post) => post.slug === "english-1st-edition-base-set");
   const seasonalGifts = isDecemberInNewYork();
   const featuredPost = posts.find((post) => post.slug === (seasonalGifts ? "pokemon-gifts-for-kids-2026" : "best-binders-for-vintage-pokemon-cards")) || posts[0];
   const readingSlugs = ["tcg-release-news-december-2026", "best-binders-for-vintage-pokemon-cards", "how-to-buy-pokemon-cards-from-japan-with-buyee"];
@@ -98,6 +99,18 @@ export default function Home() {
           <figcaption><span>Explore the images, sources, and qualifications in each record.</span><b aria-hidden="true">s.</b></figcaption>
         </figure>
       </section>
+      {museumPost && <section className={styles.museumFeature} aria-labelledby="base-set-museum-title">
+        <div className={`${styles.container} ${styles.museumFeatureInner}`}>
+          <div className={styles.museumFeatureCopy}>
+            <p className={styles.eyebrow}>THE COLLECTOR’S MUSEUM · ENGLISH · 1999</p>
+            <h2 id="base-set-museum-title">One small stamp.<br /><em>An entire world.</em></h2>
+            <p>Enter the English first-edition Base Set. Explore every numbered card, trace the history, compare the printings, and follow the evidence behind the auction headlines.</p>
+            <ul className={styles.museumFeatureFacts}><li><strong>102</strong> numbered cards</li><li><strong>16</strong> holo Pokémon</li><li>Interactive edition &amp; PSA exhibits</li></ul>
+            <div className={styles.actions}><Link className={styles.lightButton} href={`/blog/${museumPost.slug}`}>Enter the Base Set museum <span aria-hidden="true">↗</span></Link><Link className={styles.inlineLink} href={`/blog/${museumPost.slug}#the-complete-102-card-collection`}>Browse the cards</Link></div>
+          </div>
+          <DiscoveryPostImage post={museumPost} href={`/blog/${museumPost.slug}`} label="Enter the English first-edition Base Set museum" className={styles.museumFeatureArt} sizes="(max-width: 760px) calc(100vw - 40px), 580px" />
+        </div>
+      </section>}
       <HomeShoppingPicks />
       <section className={styles.proofBand} aria-label="Current publication coverage">
         <div className={`${styles.container} ${styles.proofGrid}`}>

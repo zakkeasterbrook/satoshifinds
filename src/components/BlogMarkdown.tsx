@@ -18,7 +18,7 @@ const nodeText = (node?: HastNode): string =>
 type LedgerImage = { file: string; alt?: string; caption: string; width?: number; height?: number; source_url?: string; license_url?: string; kind: string };
 const ledger = new Map((imageRights.images as LedgerImage[]).map((entry) => [entry.file, entry]));
 
-export default function BlogMarkdown({ content, affiliateUrls, placement = "blog" }: { content: string; affiliateUrls: string[]; placement?: string }) {
+export default function BlogMarkdown({ content, affiliateUrls, placement = "blog", showAffiliateDisclosure = true }: { content: string; affiliateUrls: string[]; placement?: string; showAffiliateDisclosure?: boolean }) {
   const sponsored = new Set(affiliateUrls);
   const hasAmazonLinks = affiliateUrls.some((href) => {
     const hostname = new URL(href).hostname;
@@ -78,7 +78,7 @@ export default function BlogMarkdown({ content, affiliateUrls, placement = "blog
                   {children}
                 </a>
               );
-              if (disclosed) return link;
+              if (disclosed || !showAffiliateDisclosure) return link;
               disclosed = true;
               return (
                 <>

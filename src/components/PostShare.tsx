@@ -10,7 +10,6 @@ export default function PostShare({ url, title, image, variant = "top" }: Props)
   const xText = `${title}\n\nvia @${site.handle}`;
   const links = [
     { name: "X", href: `https://x.com/intent/post?text=${enc(xText)}&url=${enc(url)}` },
-    { name: "Facebook", href: `https://www.facebook.com/sharer/sharer.php?u=${enc(url)}` },
     { name: "Reddit", href: `https://www.reddit.com/submit?url=${enc(url)}&title=${enc(title)}` },
     { name: "Pinterest", href: `https://www.pinterest.com/pin/create/button/?url=${enc(url)}&description=${enc(title)}${image ? `&media=${enc(image)}` : ""}` },
   ];

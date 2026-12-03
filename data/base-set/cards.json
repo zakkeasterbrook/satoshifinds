@@ -1,0 +1,4345 @@
+[
+  {
+    "number": 1,
+    "name": "Alakazam",
+    "rarity": "Rare Holo",
+    "type": "Psychic",
+    "category": "pokemon",
+    "photoId": "base1-first-001",
+    "note": "Damage Swap turns Alakazam into a damage-management engine. Its place at #1 comes from the alphabetical holo checklist, not from an official rarity ranking.",
+    "illustrator": "Ken Sugimori",
+    "hp": 80,
+    "stage": "Stage 2",
+    "attacks": [
+      {
+        "name": "Confuse Ray",
+        "cost": [
+          "Psychic",
+          "Psychic",
+          "Psychic"
+        ],
+        "energyCost": 3,
+        "damage": "30"
+      }
+    ],
+    "abilities": [
+      "Damage Swap"
+    ],
+    "nationalPokedexNumbers": [
+      65
+    ],
+    "level": "42",
+    "evolvesFrom": "Kadabra",
+    "powers": [
+      {
+        "name": "Damage Swap",
+        "type": "Pokémon Power"
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Psychic",
+        "value": "×2"
+      }
+    ],
+    "resistances": [],
+    "retreatCost": [
+      "Colorless",
+      "Colorless",
+      "Colorless"
+    ],
+    "convertedRetreatCost": 3,
+    "mechanicsSourceUrl": "https://github.com/PokemonTCG/pokemon-tcg-data/blob/master/cards/en/base1.json",
+    "mechanicsNote": "Historic printed mechanics; not a statement of current competitive legality. Attack damage can depend on effects and coin flips; no full card text or flavor text reproduced."
+  },
+  {
+    "number": 2,
+    "name": "Blastoise",
+    "rarity": "Rare Holo",
+    "type": "Water",
+    "category": "pokemon",
+    "photoId": "base1-first-002",
+    "note": "Rain Dance is the signature Pokémon Power. Inspect a stamped shadowless copy; the familiar “No Stage” Blastoise error belongs to an Unlimited printing.",
+    "illustrator": "Ken Sugimori",
+    "hp": 100,
+    "stage": "Stage 2",
+    "attacks": [
+      {
+        "name": "Hydro Pump",
+        "cost": [
+          "Water",
+          "Water",
+          "Water"
+        ],
+        "energyCost": 3,
+        "damage": "40+"
+      }
+    ],
+    "abilities": [
+      "Rain Dance"
+    ],
+    "nationalPokedexNumbers": [
+      9
+    ],
+    "level": "52",
+    "evolvesFrom": "Wartortle",
+    "powers": [
+      {
+        "name": "Rain Dance",
+        "type": "Pokémon Power"
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Lightning",
+        "value": "×2"
+      }
+    ],
+    "resistances": [],
+    "retreatCost": [
+      "Colorless",
+      "Colorless",
+      "Colorless"
+    ],
+    "convertedRetreatCost": 3,
+    "mechanicsSourceUrl": "https://github.com/PokemonTCG/pokemon-tcg-data/blob/master/cards/en/base1.json",
+    "mechanicsNote": "Historic printed mechanics; not a statement of current competitive legality. Attack damage can depend on effects and coin flips; no full card text or flavor text reproduced."
+  },
+  {
+    "number": 3,
+    "name": "Chansey",
+    "rarity": "Rare Holo",
+    "type": "Colorless",
+    "category": "pokemon",
+    "photoId": "base1-first-003",
+    "note": "Chansey combines 120 HP with a pale, open holo field. Review the actual surface under angled light; a scan or slab number cannot establish condition.",
+    "illustrator": "Ken Sugimori",
+    "hp": 120,
+    "stage": "Basic",
+    "attacks": [
+      {
+        "name": "Scrunch",
+        "cost": [
+          "Colorless",
+          "Colorless"
+        ],
+        "energyCost": 2,
+        "damage": ""
+      },
+      {
+        "name": "Double-edge",
+        "cost": [
+          "Colorless",
+          "Colorless",
+          "Colorless",
+          "Colorless"
+        ],
+        "energyCost": 4,
+        "damage": "80"
+      }
+    ],
+    "abilities": [],
+    "nationalPokedexNumbers": [
+      113
+    ],
+    "level": "55",
+    "evolvesFrom": null,
+    "powers": [],
+    "weaknesses": [
+      {
+        "type": "Fighting",
+        "value": "×2"
+      }
+    ],
+    "resistances": [
+      {
+        "type": "Psychic",
+        "value": "-30"
+      }
+    ],
+    "retreatCost": [
+      "Colorless"
+    ],
+    "convertedRetreatCost": 1,
+    "mechanicsSourceUrl": "https://github.com/PokemonTCG/pokemon-tcg-data/blob/master/cards/en/base1.json",
+    "mechanicsNote": "Historic printed mechanics; not a statement of current competitive legality. Attack damage can depend on effects and coin flips; no full card text or flavor text reproduced."
+  },
+  {
+    "number": 4,
+    "name": "Charizard",
+    "rarity": "Rare Holo",
+    "type": "Fire",
+    "category": "pokemon",
+    "photoId": "base1-first-004",
+    "note": "Mitsuhiro Arita’s Charizard is the visual anchor of the set. The 120 HP and Fire Spin are original design details; a price comparison still needs the same edition, grading company and grade.",
+    "illustrator": "Mitsuhiro Arita",
+    "hp": 120,
+    "stage": "Stage 2",
+    "attacks": [
+      {
+        "name": "Fire Spin",
+        "cost": [
+          "Fire",
+          "Fire",
+          "Fire",
+          "Fire"
+        ],
+        "energyCost": 4,
+        "damage": "100"
+      }
+    ],
+    "abilities": [
+      "Energy Burn"
+    ],
+    "nationalPokedexNumbers": [
+      6
+    ],
+    "level": "76",
+    "evolvesFrom": "Charmeleon",
+    "powers": [
+      {
+        "name": "Energy Burn",
+        "type": "Pokémon Power"
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Water",
+        "value": "×2"
+      }
+    ],
+    "resistances": [
+      {
+        "type": "Fighting",
+        "value": "-30"
+      }
+    ],
+    "retreatCost": [
+      "Colorless",
+      "Colorless",
+      "Colorless"
+    ],
+    "convertedRetreatCost": 3,
+    "mechanicsSourceUrl": "https://github.com/PokemonTCG/pokemon-tcg-data/blob/master/cards/en/base1.json",
+    "mechanicsNote": "Historic printed mechanics; not a statement of current competitive legality. Attack damage can depend on effects and coin flips; no full card text or flavor text reproduced."
+  },
+  {
+    "number": 5,
+    "name": "Clefairy",
+    "rarity": "Rare Holo",
+    "type": "Colorless",
+    "category": "pokemon",
+    "photoId": "base1-first-005",
+    "note": "Sing and Metronome make this small holo a useful reminder that Base Set was designed to be played. Check the stamp, artwork frame and original English wording together.",
+    "illustrator": "Ken Sugimori",
+    "hp": 40,
+    "stage": "Basic",
+    "attacks": [
+      {
+        "name": "Sing",
+        "cost": [
+          "Colorless"
+        ],
+        "energyCost": 1,
+        "damage": ""
+      },
+      {
+        "name": "Metronome",
+        "cost": [
+          "Colorless",
+          "Colorless",
+          "Colorless"
+        ],
+        "energyCost": 3,
+        "damage": ""
+      }
+    ],
+    "abilities": [],
+    "nationalPokedexNumbers": [
+      35
+    ],
+    "level": "14",
+    "evolvesFrom": null,
+    "powers": [],
+    "weaknesses": [
+      {
+        "type": "Fighting",
+        "value": "×2"
+      }
+    ],
+    "resistances": [
+      {
+        "type": "Psychic",
+        "value": "-30"
+      }
+    ],
+    "retreatCost": [
+      "Colorless"
+    ],
+    "convertedRetreatCost": 1,
+    "mechanicsSourceUrl": "https://github.com/PokemonTCG/pokemon-tcg-data/blob/master/cards/en/base1.json",
+    "mechanicsNote": "Historic printed mechanics; not a statement of current competitive legality. Attack damage can depend on effects and coin flips; no full card text or flavor text reproduced."
+  },
+  {
+    "number": 6,
+    "name": "Gyarados",
+    "rarity": "Rare Holo",
+    "type": "Water",
+    "category": "pokemon",
+    "photoId": "base1-first-006",
+    "note": "Mitsuhiro Arita illustrated this Stage 1 evolution from Magikarp. Its blue artwork and Dragon Rage make it visually distinct from the other Water holos.",
+    "illustrator": "Mitsuhiro Arita",
+    "hp": 100,
+    "stage": "Stage 1",
+    "attacks": [
+      {
+        "name": "Dragon Rage",
+        "cost": [
+          "Water",
+          "Water",
+          "Water"
+        ],
+        "energyCost": 3,
+        "damage": "50"
+      },
+      {
+        "name": "Bubblebeam",
+        "cost": [
+          "Water",
+          "Water",
+          "Water",
+          "Water"
+        ],
+        "energyCost": 4,
+        "damage": "40"
+      }
+    ],
+    "abilities": [],
+    "nationalPokedexNumbers": [
+      130
+    ],
+    "level": "41",
+    "evolvesFrom": "Magikarp",
+    "powers": [],
+    "weaknesses": [
+      {
+        "type": "Grass",
+        "value": "×2"
+      }
+    ],
+    "resistances": [
+      {
+        "type": "Fighting",
+        "value": "-30"
+      }
+    ],
+    "retreatCost": [
+      "Colorless",
+      "Colorless",
+      "Colorless"
+    ],
+    "convertedRetreatCost": 3,
+    "mechanicsSourceUrl": "https://github.com/PokemonTCG/pokemon-tcg-data/blob/master/cards/en/base1.json",
+    "mechanicsNote": "Historic printed mechanics; not a statement of current competitive legality. Attack damage can depend on effects and coin flips; no full card text or flavor text reproduced."
+  },
+  {
+    "number": 7,
+    "name": "Hitmonchan",
+    "rarity": "Rare Holo",
+    "type": "Fighting",
+    "category": "pokemon",
+    "photoId": "base1-first-007",
+    "note": "The 70 HP Basic Pokémon’s Jab costs one Fighting Energy. This is a card with a gameplay story as well as a collecting story.",
+    "illustrator": "Ken Sugimori",
+    "hp": 70,
+    "stage": "Basic",
+    "attacks": [
+      {
+        "name": "Jab",
+        "cost": [
+          "Fighting"
+        ],
+        "energyCost": 1,
+        "damage": "20"
+      },
+      {
+        "name": "Special Punch",
+        "cost": [
+          "Fighting",
+          "Fighting",
+          "Colorless"
+        ],
+        "energyCost": 3,
+        "damage": "40"
+      }
+    ],
+    "abilities": [],
+    "nationalPokedexNumbers": [
+      107
+    ],
+    "level": "33",
+    "evolvesFrom": null,
+    "powers": [],
+    "weaknesses": [
+      {
+        "type": "Psychic",
+        "value": "×2"
+      }
+    ],
+    "resistances": [],
+    "retreatCost": [
+      "Colorless",
+      "Colorless"
+    ],
+    "convertedRetreatCost": 2,
+    "mechanicsSourceUrl": "https://github.com/PokemonTCG/pokemon-tcg-data/blob/master/cards/en/base1.json",
+    "mechanicsNote": "Historic printed mechanics; not a statement of current competitive legality. Attack damage can depend on effects and coin flips; no full card text or flavor text reproduced."
+  },
+  {
+    "number": 8,
+    "name": "Machamp",
+    "rarity": "Rare Holo",
+    "type": "Fighting",
+    "category": "pokemon",
+    "photoId": "base1-first-008",
+    "note": "The essential exception: the retail Machamp kept its 1st Edition stamp on later shadowed copies. A first-edition shadowless collection needs the shadowless version; a stamp alone does not identify it.",
+    "illustrator": "Ken Sugimori",
+    "hp": 100,
+    "stage": "Stage 2",
+    "attacks": [
+      {
+        "name": "Seismic Toss",
+        "cost": [
+          "Fighting",
+          "Fighting",
+          "Fighting",
+          "Colorless"
+        ],
+        "energyCost": 4,
+        "damage": "60"
+      }
+    ],
+    "abilities": [
+      "Strikes Back"
+    ],
+    "nationalPokedexNumbers": [
+      68
+    ],
+    "level": "67",
+    "evolvesFrom": "Machoke",
+    "powers": [
+      {
+        "name": "Strikes Back",
+        "type": "Pokémon Power"
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Psychic",
+        "value": "×2"
+      }
+    ],
+    "resistances": [],
+    "retreatCost": [
+      "Colorless",
+      "Colorless",
+      "Colorless"
+    ],
+    "convertedRetreatCost": 3,
+    "mechanicsSourceUrl": "https://github.com/PokemonTCG/pokemon-tcg-data/blob/master/cards/en/base1.json",
+    "mechanicsNote": "Historic printed mechanics; not a statement of current competitive legality. Attack damage can depend on effects and coin flips; no full card text or flavor text reproduced."
+  },
+  {
+    "number": 9,
+    "name": "Magneton",
+    "rarity": "Rare Holo",
+    "type": "Lightning",
+    "category": "pokemon",
+    "photoId": "base1-first-009",
+    "note": "Keiji Kinebuchi’s early digital artwork makes Magneton stand apart from the watercolor-style illustrations around it. Inspect the foil and borders independently.",
+    "illustrator": "Keiji Kinebuchi",
+    "hp": 60,
+    "stage": "Stage 1",
+    "attacks": [
+      {
+        "name": "Thunder Wave",
+        "cost": [
+          "Lightning",
+          "Lightning",
+          "Colorless"
+        ],
+        "energyCost": 3,
+        "damage": "30"
+      },
+      {
+        "name": "Selfdestruct",
+        "cost": [
+          "Lightning",
+          "Lightning",
+          "Colorless",
+          "Colorless"
+        ],
+        "energyCost": 4,
+        "damage": "80"
+      }
+    ],
+    "abilities": [],
+    "nationalPokedexNumbers": [
+      82
+    ],
+    "level": "28",
+    "evolvesFrom": "Magnemite",
+    "powers": [],
+    "weaknesses": [
+      {
+        "type": "Fighting",
+        "value": "×2"
+      }
+    ],
+    "resistances": [],
+    "retreatCost": [
+      "Colorless"
+    ],
+    "convertedRetreatCost": 1,
+    "mechanicsSourceUrl": "https://github.com/PokemonTCG/pokemon-tcg-data/blob/master/cards/en/base1.json",
+    "mechanicsNote": "Historic printed mechanics; not a statement of current competitive legality. Attack damage can depend on effects and coin flips; no full card text or flavor text reproduced."
+  },
+  {
+    "number": 10,
+    "name": "Mewtwo",
+    "rarity": "Rare Holo",
+    "type": "Psychic",
+    "category": "pokemon",
+    "photoId": "base1-first-010",
+    "note": "Base Set Mewtwo is #10/102, with 60 HP, Psychic and Barrier. Movie-related and Black Star promotional Mewtwos are different cards.",
+    "illustrator": "Ken Sugimori",
+    "hp": 60,
+    "stage": "Basic",
+    "attacks": [
+      {
+        "name": "Psychic",
+        "cost": [
+          "Psychic",
+          "Colorless"
+        ],
+        "energyCost": 2,
+        "damage": "10+"
+      },
+      {
+        "name": "Barrier",
+        "cost": [
+          "Psychic",
+          "Psychic"
+        ],
+        "energyCost": 2,
+        "damage": ""
+      }
+    ],
+    "abilities": [],
+    "nationalPokedexNumbers": [
+      150
+    ],
+    "level": "53",
+    "evolvesFrom": null,
+    "powers": [],
+    "weaknesses": [
+      {
+        "type": "Psychic",
+        "value": "×2"
+      }
+    ],
+    "resistances": [],
+    "retreatCost": [
+      "Colorless",
+      "Colorless",
+      "Colorless"
+    ],
+    "convertedRetreatCost": 3,
+    "mechanicsSourceUrl": "https://github.com/PokemonTCG/pokemon-tcg-data/blob/master/cards/en/base1.json",
+    "mechanicsNote": "Historic printed mechanics; not a statement of current competitive legality. Attack damage can depend on effects and coin flips; no full card text or flavor text reproduced."
+  },
+  {
+    "number": 11,
+    "name": "Nidoking",
+    "rarity": "Rare Holo",
+    "type": "Grass",
+    "category": "pokemon",
+    "photoId": "base1-first-011",
+    "note": "This is the Grass-type Stage 2 card from the original game design. The type printed on the card is the catalog authority, even when modern video-game typing differs.",
+    "illustrator": "Ken Sugimori",
+    "hp": 90,
+    "stage": "Stage 2",
+    "attacks": [
+      {
+        "name": "Thrash",
+        "cost": [
+          "Grass",
+          "Colorless",
+          "Colorless"
+        ],
+        "energyCost": 3,
+        "damage": "30+"
+      },
+      {
+        "name": "Toxic",
+        "cost": [
+          "Grass",
+          "Grass",
+          "Grass"
+        ],
+        "energyCost": 3,
+        "damage": "20"
+      }
+    ],
+    "abilities": [],
+    "nationalPokedexNumbers": [
+      34
+    ],
+    "level": "23",
+    "evolvesFrom": "Nidorino",
+    "powers": [],
+    "weaknesses": [
+      {
+        "type": "Psychic",
+        "value": "×2"
+      }
+    ],
+    "resistances": [],
+    "retreatCost": [
+      "Colorless",
+      "Colorless",
+      "Colorless"
+    ],
+    "convertedRetreatCost": 3,
+    "mechanicsSourceUrl": "https://github.com/PokemonTCG/pokemon-tcg-data/blob/master/cards/en/base1.json",
+    "mechanicsNote": "Historic printed mechanics; not a statement of current competitive legality. Attack damage can depend on effects and coin flips; no full card text or flavor text reproduced."
+  },
+  {
+    "number": 12,
+    "name": "Ninetales",
+    "rarity": "Rare Holo",
+    "type": "Fire",
+    "category": "pokemon",
+    "photoId": "base1-first-012",
+    "note": "The ordinary first-edition Ninetales has a printed Fire Blast damage value. The famous No Damage Ninetales is an unstamped Shadowless variety, not a standard first-edition checklist slot.",
+    "illustrator": "Ken Sugimori",
+    "hp": 80,
+    "stage": "Stage 1",
+    "attacks": [
+      {
+        "name": "Lure",
+        "cost": [
+          "Colorless",
+          "Colorless"
+        ],
+        "energyCost": 2,
+        "damage": ""
+      },
+      {
+        "name": "Fire Blast",
+        "cost": [
+          "Fire",
+          "Fire",
+          "Fire",
+          "Fire"
+        ],
+        "energyCost": 4,
+        "damage": "80"
+      }
+    ],
+    "abilities": [],
+    "nationalPokedexNumbers": [
+      38
+    ],
+    "level": "32",
+    "evolvesFrom": "Vulpix",
+    "powers": [],
+    "weaknesses": [
+      {
+        "type": "Water",
+        "value": "×2"
+      }
+    ],
+    "resistances": [],
+    "retreatCost": [
+      "Colorless"
+    ],
+    "convertedRetreatCost": 1,
+    "mechanicsSourceUrl": "https://github.com/PokemonTCG/pokemon-tcg-data/blob/master/cards/en/base1.json",
+    "mechanicsNote": "Historic printed mechanics; not a statement of current competitive legality. Attack damage can depend on effects and coin flips; no full card text or flavor text reproduced."
+  },
+  {
+    "number": 13,
+    "name": "Poliwrath",
+    "rarity": "Rare Holo",
+    "type": "Water",
+    "category": "pokemon",
+    "photoId": "base1-first-013",
+    "note": "The Stage 2 Water holo evolves from Poliwhirl. Keep the original 13/102 identity separate from later cards and visually similar reprints.",
+    "illustrator": "Ken Sugimori",
+    "hp": 90,
+    "stage": "Stage 2",
+    "attacks": [
+      {
+        "name": "Water Gun",
+        "cost": [
+          "Water",
+          "Water",
+          "Colorless"
+        ],
+        "energyCost": 3,
+        "damage": "30+"
+      },
+      {
+        "name": "Whirlpool",
+        "cost": [
+          "Water",
+          "Water",
+          "Colorless",
+          "Colorless"
+        ],
+        "energyCost": 4,
+        "damage": "40"
+      }
+    ],
+    "abilities": [],
+    "nationalPokedexNumbers": [
+      62
+    ],
+    "level": "48",
+    "evolvesFrom": "Poliwhirl",
+    "powers": [],
+    "weaknesses": [
+      {
+        "type": "Grass",
+        "value": "×2"
+      }
+    ],
+    "resistances": [],
+    "retreatCost": [
+      "Colorless",
+      "Colorless",
+      "Colorless"
+    ],
+    "convertedRetreatCost": 3,
+    "mechanicsSourceUrl": "https://github.com/PokemonTCG/pokemon-tcg-data/blob/master/cards/en/base1.json",
+    "mechanicsNote": "Historic printed mechanics; not a statement of current competitive legality. Attack damage can depend on effects and coin flips; no full card text or flavor text reproduced."
+  },
+  {
+    "number": 14,
+    "name": "Raichu",
+    "rarity": "Rare Holo",
+    "type": "Lightning",
+    "category": "pokemon",
+    "photoId": "base1-first-014",
+    "note": "This is the ordinary Base Set Raichu holo. A claimed PRERELEASE-stamped example requires specialist provenance; it is not an extra ordinary first-edition set card.",
+    "illustrator": "Ken Sugimori",
+    "hp": 80,
+    "stage": "Stage 1",
+    "attacks": [
+      {
+        "name": "Agility",
+        "cost": [
+          "Lightning",
+          "Colorless",
+          "Colorless"
+        ],
+        "energyCost": 3,
+        "damage": "20"
+      },
+      {
+        "name": "Thunder",
+        "cost": [
+          "Lightning",
+          "Lightning",
+          "Lightning",
+          "Colorless"
+        ],
+        "energyCost": 4,
+        "damage": "60"
+      }
+    ],
+    "abilities": [],
+    "nationalPokedexNumbers": [
+      26
+    ],
+    "level": "40",
+    "evolvesFrom": "Pikachu",
+    "powers": [],
+    "weaknesses": [
+      {
+        "type": "Fighting",
+        "value": "×2"
+      }
+    ],
+    "resistances": [],
+    "retreatCost": [
+      "Colorless"
+    ],
+    "convertedRetreatCost": 1,
+    "mechanicsSourceUrl": "https://github.com/PokemonTCG/pokemon-tcg-data/blob/master/cards/en/base1.json",
+    "mechanicsNote": "Historic printed mechanics; not a statement of current competitive legality. Attack damage can depend on effects and coin flips; no full card text or flavor text reproduced."
+  },
+  {
+    "number": 15,
+    "name": "Venusaur",
+    "rarity": "Rare Holo",
+    "type": "Grass",
+    "category": "pokemon",
+    "photoId": "base1-first-015",
+    "note": "Mitsuhiro Arita also illustrated Venusaur. Energy Trans offers a different kind of power from Charizard’s damage: moving Grass Energy around the board.",
+    "illustrator": "Mitsuhiro Arita",
+    "hp": 100,
+    "stage": "Stage 2",
+    "attacks": [
+      {
+        "name": "Solarbeam",
+        "cost": [
+          "Grass",
+          "Grass",
+          "Grass",
+          "Grass"
+        ],
+        "energyCost": 4,
+        "damage": "60"
+      }
+    ],
+    "abilities": [
+      "Energy Trans"
+    ],
+    "nationalPokedexNumbers": [
+      3
+    ],
+    "level": "67",
+    "evolvesFrom": "Ivysaur",
+    "powers": [
+      {
+        "name": "Energy Trans",
+        "type": "Pokémon Power"
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Fire",
+        "value": "×2"
+      }
+    ],
+    "resistances": [],
+    "retreatCost": [
+      "Colorless",
+      "Colorless"
+    ],
+    "convertedRetreatCost": 2,
+    "mechanicsSourceUrl": "https://github.com/PokemonTCG/pokemon-tcg-data/blob/master/cards/en/base1.json",
+    "mechanicsNote": "Historic printed mechanics; not a statement of current competitive legality. Attack damage can depend on effects and coin flips; no full card text or flavor text reproduced."
+  },
+  {
+    "number": 16,
+    "name": "Zapdos",
+    "rarity": "Rare Holo",
+    "type": "Lightning",
+    "category": "pokemon",
+    "photoId": "base1-first-016",
+    "note": "The last numbered Base Set holo is Zapdos. The often-discussed evolution-box foil issue concerns Fossil Zapdos, not this Base Set card.",
+    "illustrator": "Ken Sugimori",
+    "hp": 90,
+    "stage": "Basic",
+    "attacks": [
+      {
+        "name": "Thunder",
+        "cost": [
+          "Lightning",
+          "Lightning",
+          "Lightning",
+          "Colorless"
+        ],
+        "energyCost": 4,
+        "damage": "60"
+      },
+      {
+        "name": "Thunderbolt",
+        "cost": [
+          "Lightning",
+          "Lightning",
+          "Lightning",
+          "Lightning"
+        ],
+        "energyCost": 4,
+        "damage": "100"
+      }
+    ],
+    "abilities": [],
+    "nationalPokedexNumbers": [
+      145
+    ],
+    "level": "64",
+    "evolvesFrom": null,
+    "powers": [],
+    "weaknesses": [],
+    "resistances": [
+      {
+        "type": "Fighting",
+        "value": "-30"
+      }
+    ],
+    "retreatCost": [
+      "Colorless",
+      "Colorless",
+      "Colorless"
+    ],
+    "convertedRetreatCost": 3,
+    "mechanicsSourceUrl": "https://github.com/PokemonTCG/pokemon-tcg-data/blob/master/cards/en/base1.json",
+    "mechanicsNote": "Historic printed mechanics; not a statement of current competitive legality. Attack damage can depend on effects and coin flips; no full card text or flavor text reproduced."
+  },
+  {
+    "number": 17,
+    "name": "Beedrill",
+    "rarity": "Rare",
+    "type": "Grass",
+    "category": "pokemon",
+    "photoId": "base1-first-017",
+    "note": "Beedrill is a rare Grass-type card illustrated by Ken Sugimori. Check the edition stamp and 102-card set number before comparing listings.",
+    "illustrator": "Ken Sugimori",
+    "hp": 80,
+    "stage": "Stage 2",
+    "attacks": [
+      {
+        "name": "Twineedle",
+        "cost": [
+          "Colorless",
+          "Colorless",
+          "Colorless"
+        ],
+        "energyCost": 3,
+        "damage": "30×"
+      },
+      {
+        "name": "Poison Sting",
+        "cost": [
+          "Grass",
+          "Grass",
+          "Grass"
+        ],
+        "energyCost": 3,
+        "damage": "40"
+      }
+    ],
+    "abilities": [],
+    "nationalPokedexNumbers": [
+      15
+    ],
+    "level": "32",
+    "evolvesFrom": "Kakuna",
+    "powers": [],
+    "weaknesses": [
+      {
+        "type": "Fire",
+        "value": "×2"
+      }
+    ],
+    "resistances": [
+      {
+        "type": "Fighting",
+        "value": "-30"
+      }
+    ],
+    "retreatCost": [],
+    "convertedRetreatCost": 0,
+    "mechanicsSourceUrl": "https://github.com/PokemonTCG/pokemon-tcg-data/blob/master/cards/en/base1.json",
+    "mechanicsNote": "Historic printed mechanics; not a statement of current competitive legality. Attack damage can depend on effects and coin flips; no full card text or flavor text reproduced."
+  },
+  {
+    "number": 18,
+    "name": "Dragonair",
+    "rarity": "Rare",
+    "type": "Colorless",
+    "category": "pokemon",
+    "photoId": "base1-first-018",
+    "note": "Dragonair is a rare Colorless-type card illustrated by Mitsuhiro Arita. Check the edition stamp and 102-card set number before comparing listings.",
+    "illustrator": "Mitsuhiro Arita",
+    "hp": 80,
+    "stage": "Stage 1",
+    "attacks": [
+      {
+        "name": "Slam",
+        "cost": [
+          "Colorless",
+          "Colorless",
+          "Colorless"
+        ],
+        "energyCost": 3,
+        "damage": "30×"
+      },
+      {
+        "name": "Hyper Beam",
+        "cost": [
+          "Colorless",
+          "Colorless",
+          "Colorless",
+          "Colorless"
+        ],
+        "energyCost": 4,
+        "damage": "20"
+      }
+    ],
+    "abilities": [],
+    "nationalPokedexNumbers": [
+      148
+    ],
+    "level": "33",
+    "evolvesFrom": "Dratini",
+    "powers": [],
+    "weaknesses": [],
+    "resistances": [
+      {
+        "type": "Psychic",
+        "value": "-30"
+      }
+    ],
+    "retreatCost": [
+      "Colorless",
+      "Colorless"
+    ],
+    "convertedRetreatCost": 2,
+    "mechanicsSourceUrl": "https://github.com/PokemonTCG/pokemon-tcg-data/blob/master/cards/en/base1.json",
+    "mechanicsNote": "Historic printed mechanics; not a statement of current competitive legality. Attack damage can depend on effects and coin flips; no full card text or flavor text reproduced."
+  },
+  {
+    "number": 19,
+    "name": "Dugtrio",
+    "rarity": "Rare",
+    "type": "Fighting",
+    "category": "pokemon",
+    "photoId": "base1-first-019",
+    "note": "Dugtrio is a rare Fighting-type card illustrated by Keiji Kinebuchi. Check the edition stamp and 102-card set number before comparing listings.",
+    "illustrator": "Keiji Kinebuchi",
+    "hp": 70,
+    "stage": "Stage 1",
+    "attacks": [
+      {
+        "name": "Slash",
+        "cost": [
+          "Fighting",
+          "Fighting",
+          "Colorless"
+        ],
+        "energyCost": 3,
+        "damage": "40"
+      },
+      {
+        "name": "Earthquake",
+        "cost": [
+          "Fighting",
+          "Fighting",
+          "Fighting",
+          "Fighting"
+        ],
+        "energyCost": 4,
+        "damage": "70"
+      }
+    ],
+    "abilities": [],
+    "nationalPokedexNumbers": [
+      51
+    ],
+    "level": "36",
+    "evolvesFrom": "Diglett",
+    "powers": [],
+    "weaknesses": [
+      {
+        "type": "Grass",
+        "value": "×2"
+      }
+    ],
+    "resistances": [
+      {
+        "type": "Lightning",
+        "value": "-30"
+      }
+    ],
+    "retreatCost": [
+      "Colorless",
+      "Colorless"
+    ],
+    "convertedRetreatCost": 2,
+    "mechanicsSourceUrl": "https://github.com/PokemonTCG/pokemon-tcg-data/blob/master/cards/en/base1.json",
+    "mechanicsNote": "Historic printed mechanics; not a statement of current competitive legality. Attack damage can depend on effects and coin flips; no full card text or flavor text reproduced."
+  },
+  {
+    "number": 20,
+    "name": "Electabuzz",
+    "rarity": "Rare",
+    "type": "Lightning",
+    "category": "pokemon",
+    "photoId": "base1-first-020",
+    "note": "Electabuzz is a rare Lightning-type card illustrated by Ken Sugimori. Check the edition stamp and 102-card set number before comparing listings.",
+    "illustrator": "Ken Sugimori",
+    "hp": 70,
+    "stage": "Basic",
+    "attacks": [
+      {
+        "name": "Thundershock",
+        "cost": [
+          "Lightning"
+        ],
+        "energyCost": 1,
+        "damage": "10"
+      },
+      {
+        "name": "Thunderpunch",
+        "cost": [
+          "Lightning",
+          "Colorless"
+        ],
+        "energyCost": 2,
+        "damage": "30+"
+      }
+    ],
+    "abilities": [],
+    "nationalPokedexNumbers": [
+      125
+    ],
+    "level": "35",
+    "evolvesFrom": null,
+    "powers": [],
+    "weaknesses": [
+      {
+        "type": "Fighting",
+        "value": "×2"
+      }
+    ],
+    "resistances": [],
+    "retreatCost": [
+      "Colorless",
+      "Colorless"
+    ],
+    "convertedRetreatCost": 2,
+    "mechanicsSourceUrl": "https://github.com/PokemonTCG/pokemon-tcg-data/blob/master/cards/en/base1.json",
+    "mechanicsNote": "Historic printed mechanics; not a statement of current competitive legality. Attack damage can depend on effects and coin flips; no full card text or flavor text reproduced."
+  },
+  {
+    "number": 21,
+    "name": "Electrode",
+    "rarity": "Rare",
+    "type": "Lightning",
+    "category": "pokemon",
+    "photoId": "base1-first-021",
+    "note": "Electrode is a non-holo rare in this checklist. The printed star denotes rarity; it does not mean the card must have a holographic surface.",
+    "illustrator": "Keiji Kinebuchi",
+    "hp": 80,
+    "stage": "Stage 1",
+    "attacks": [
+      {
+        "name": "Electric Shock",
+        "cost": [
+          "Lightning",
+          "Lightning",
+          "Lightning"
+        ],
+        "energyCost": 3,
+        "damage": "50"
+      }
+    ],
+    "abilities": [
+      "Buzzap"
+    ],
+    "nationalPokedexNumbers": [
+      101
+    ],
+    "level": "40",
+    "evolvesFrom": "Voltorb",
+    "powers": [
+      {
+        "name": "Buzzap",
+        "type": "Pokémon Power"
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Fighting",
+        "value": "×2"
+      }
+    ],
+    "resistances": [],
+    "retreatCost": [
+      "Colorless"
+    ],
+    "convertedRetreatCost": 1,
+    "mechanicsSourceUrl": "https://github.com/PokemonTCG/pokemon-tcg-data/blob/master/cards/en/base1.json",
+    "mechanicsNote": "Historic printed mechanics; not a statement of current competitive legality. Attack damage can depend on effects and coin flips; no full card text or flavor text reproduced."
+  },
+  {
+    "number": 22,
+    "name": "Pidgeotto",
+    "rarity": "Rare",
+    "type": "Colorless",
+    "category": "pokemon",
+    "photoId": "base1-first-022",
+    "note": "Pidgeotto is a rare Colorless-type card illustrated by Ken Sugimori. Check the edition stamp and 102-card set number before comparing listings.",
+    "illustrator": "Ken Sugimori",
+    "hp": 60,
+    "stage": "Stage 1",
+    "attacks": [
+      {
+        "name": "Whirlwind",
+        "cost": [
+          "Colorless",
+          "Colorless"
+        ],
+        "energyCost": 2,
+        "damage": "20"
+      },
+      {
+        "name": "Mirror Move",
+        "cost": [
+          "Colorless",
+          "Colorless",
+          "Colorless"
+        ],
+        "energyCost": 3,
+        "damage": ""
+      }
+    ],
+    "abilities": [],
+    "nationalPokedexNumbers": [
+      17
+    ],
+    "level": "36",
+    "evolvesFrom": "Pidgey",
+    "powers": [],
+    "weaknesses": [
+      {
+        "type": "Lightning",
+        "value": "×2"
+      }
+    ],
+    "resistances": [
+      {
+        "type": "Fighting",
+        "value": "-30"
+      }
+    ],
+    "retreatCost": [
+      "Colorless"
+    ],
+    "convertedRetreatCost": 1,
+    "mechanicsSourceUrl": "https://github.com/PokemonTCG/pokemon-tcg-data/blob/master/cards/en/base1.json",
+    "mechanicsNote": "Historic printed mechanics; not a statement of current competitive legality. Attack damage can depend on effects and coin flips; no full card text or flavor text reproduced."
+  },
+  {
+    "number": 23,
+    "name": "Arcanine",
+    "rarity": "Uncommon",
+    "type": "Fire",
+    "category": "pokemon",
+    "photoId": "base1-first-023",
+    "note": "Arcanine evolves from Growlithe. Flamethrower and Take Down make it a powerful Fire-stage card; its diamond marks an uncommon, despite occasional marketplace listings calling it a rare.",
+    "illustrator": "Ken Sugimori",
+    "hp": 100,
+    "stage": "Stage 1",
+    "attacks": [
+      {
+        "name": "Flamethrower",
+        "cost": [
+          "Fire",
+          "Fire",
+          "Colorless"
+        ],
+        "energyCost": 3,
+        "damage": "50"
+      },
+      {
+        "name": "Take Down",
+        "cost": [
+          "Fire",
+          "Fire",
+          "Colorless",
+          "Colorless"
+        ],
+        "energyCost": 4,
+        "damage": "80"
+      }
+    ],
+    "abilities": [],
+    "nationalPokedexNumbers": [
+      59
+    ],
+    "level": "45",
+    "evolvesFrom": "Growlithe",
+    "powers": [],
+    "weaknesses": [
+      {
+        "type": "Water",
+        "value": "×2"
+      }
+    ],
+    "resistances": [],
+    "retreatCost": [
+      "Colorless",
+      "Colorless",
+      "Colorless"
+    ],
+    "convertedRetreatCost": 3,
+    "mechanicsSourceUrl": "https://github.com/PokemonTCG/pokemon-tcg-data/blob/master/cards/en/base1.json",
+    "mechanicsNote": "Historic printed mechanics; not a statement of current competitive legality. Attack damage can depend on effects and coin flips; no full card text or flavor text reproduced."
+  },
+  {
+    "number": 24,
+    "name": "Charmeleon",
+    "rarity": "Uncommon",
+    "type": "Fire",
+    "category": "pokemon",
+    "photoId": "base1-first-024",
+    "note": "Charmeleon is an uncommon Fire-type card illustrated by Mitsuhiro Arita. Check the edition stamp and 102-card set number before comparing listings.",
+    "illustrator": "Mitsuhiro Arita",
+    "hp": 80,
+    "stage": "Stage 1",
+    "attacks": [
+      {
+        "name": "Slash",
+        "cost": [
+          "Colorless",
+          "Colorless",
+          "Colorless"
+        ],
+        "energyCost": 3,
+        "damage": "30"
+      },
+      {
+        "name": "Flamethrower",
+        "cost": [
+          "Fire",
+          "Fire",
+          "Colorless"
+        ],
+        "energyCost": 3,
+        "damage": "50"
+      }
+    ],
+    "abilities": [],
+    "nationalPokedexNumbers": [
+      5
+    ],
+    "level": "32",
+    "evolvesFrom": "Charmander",
+    "powers": [],
+    "weaknesses": [
+      {
+        "type": "Water",
+        "value": "×2"
+      }
+    ],
+    "resistances": [],
+    "retreatCost": [
+      "Colorless"
+    ],
+    "convertedRetreatCost": 1,
+    "mechanicsSourceUrl": "https://github.com/PokemonTCG/pokemon-tcg-data/blob/master/cards/en/base1.json",
+    "mechanicsNote": "Historic printed mechanics; not a statement of current competitive legality. Attack damage can depend on effects and coin flips; no full card text or flavor text reproduced."
+  },
+  {
+    "number": 25,
+    "name": "Dewgong",
+    "rarity": "Uncommon",
+    "type": "Water",
+    "category": "pokemon",
+    "photoId": "base1-first-025",
+    "note": "Dewgong is an uncommon Water-type card illustrated by Mitsuhiro Arita. Check the edition stamp and 102-card set number before comparing listings.",
+    "illustrator": "Mitsuhiro Arita",
+    "hp": 80,
+    "stage": "Stage 1",
+    "attacks": [
+      {
+        "name": "Aurora Beam",
+        "cost": [
+          "Water",
+          "Water",
+          "Colorless"
+        ],
+        "energyCost": 3,
+        "damage": "50"
+      },
+      {
+        "name": "Ice Beam",
+        "cost": [
+          "Water",
+          "Water",
+          "Colorless",
+          "Colorless"
+        ],
+        "energyCost": 4,
+        "damage": "30"
+      }
+    ],
+    "abilities": [],
+    "nationalPokedexNumbers": [
+      87
+    ],
+    "level": "42",
+    "evolvesFrom": "Seel",
+    "powers": [],
+    "weaknesses": [
+      {
+        "type": "Lightning",
+        "value": "×2"
+      }
+    ],
+    "resistances": [],
+    "retreatCost": [
+      "Colorless",
+      "Colorless",
+      "Colorless"
+    ],
+    "convertedRetreatCost": 3,
+    "mechanicsSourceUrl": "https://github.com/PokemonTCG/pokemon-tcg-data/blob/master/cards/en/base1.json",
+    "mechanicsNote": "Historic printed mechanics; not a statement of current competitive legality. Attack damage can depend on effects and coin flips; no full card text or flavor text reproduced."
+  },
+  {
+    "number": 26,
+    "name": "Dratini",
+    "rarity": "Uncommon",
+    "type": "Colorless",
+    "category": "pokemon",
+    "photoId": "base1-first-026",
+    "note": "Dratini is an uncommon Colorless-type card illustrated by Ken Sugimori. Check the edition stamp and 102-card set number before comparing listings.",
+    "illustrator": "Ken Sugimori",
+    "hp": 40,
+    "stage": "Basic",
+    "attacks": [
+      {
+        "name": "Pound",
+        "cost": [
+          "Colorless"
+        ],
+        "energyCost": 1,
+        "damage": "10"
+      }
+    ],
+    "abilities": [],
+    "nationalPokedexNumbers": [
+      147
+    ],
+    "level": "10",
+    "evolvesFrom": null,
+    "powers": [],
+    "weaknesses": [],
+    "resistances": [
+      {
+        "type": "Psychic",
+        "value": "-30"
+      }
+    ],
+    "retreatCost": [
+      "Colorless"
+    ],
+    "convertedRetreatCost": 1,
+    "mechanicsSourceUrl": "https://github.com/PokemonTCG/pokemon-tcg-data/blob/master/cards/en/base1.json",
+    "mechanicsNote": "Historic printed mechanics; not a statement of current competitive legality. Attack damage can depend on effects and coin flips; no full card text or flavor text reproduced."
+  },
+  {
+    "number": 27,
+    "name": "Farfetch'd",
+    "rarity": "Uncommon",
+    "type": "Colorless",
+    "category": "pokemon",
+    "photoId": "base1-first-027",
+    "note": "Farfetch'd is an uncommon Colorless-type card illustrated by Ken Sugimori. Check the edition stamp and 102-card set number before comparing listings.",
+    "illustrator": "Ken Sugimori",
+    "hp": 50,
+    "stage": "Basic",
+    "attacks": [
+      {
+        "name": "Leek Slap",
+        "cost": [
+          "Colorless"
+        ],
+        "energyCost": 1,
+        "damage": "30"
+      },
+      {
+        "name": "Pot Smash",
+        "cost": [
+          "Colorless",
+          "Colorless",
+          "Colorless"
+        ],
+        "energyCost": 3,
+        "damage": "30"
+      }
+    ],
+    "abilities": [],
+    "nationalPokedexNumbers": [
+      83
+    ],
+    "level": "20",
+    "evolvesFrom": null,
+    "powers": [],
+    "weaknesses": [
+      {
+        "type": "Lightning",
+        "value": "×2"
+      }
+    ],
+    "resistances": [
+      {
+        "type": "Fighting",
+        "value": "-30"
+      }
+    ],
+    "retreatCost": [
+      "Colorless"
+    ],
+    "convertedRetreatCost": 1,
+    "mechanicsSourceUrl": "https://github.com/PokemonTCG/pokemon-tcg-data/blob/master/cards/en/base1.json",
+    "mechanicsNote": "Historic printed mechanics; not a statement of current competitive legality. Attack damage can depend on effects and coin flips; no full card text or flavor text reproduced."
+  },
+  {
+    "number": 28,
+    "name": "Growlithe",
+    "rarity": "Uncommon",
+    "type": "Fire",
+    "category": "pokemon",
+    "photoId": "base1-first-028",
+    "note": "Growlithe is an uncommon Fire-type card illustrated by Ken Sugimori. Check the edition stamp and 102-card set number before comparing listings.",
+    "illustrator": "Ken Sugimori",
+    "hp": 60,
+    "stage": "Basic",
+    "attacks": [
+      {
+        "name": "Flare",
+        "cost": [
+          "Fire",
+          "Colorless"
+        ],
+        "energyCost": 2,
+        "damage": "20"
+      }
+    ],
+    "abilities": [],
+    "nationalPokedexNumbers": [
+      58
+    ],
+    "level": "18",
+    "evolvesFrom": null,
+    "powers": [],
+    "weaknesses": [
+      {
+        "type": "Water",
+        "value": "×2"
+      }
+    ],
+    "resistances": [],
+    "retreatCost": [
+      "Colorless"
+    ],
+    "convertedRetreatCost": 1,
+    "mechanicsSourceUrl": "https://github.com/PokemonTCG/pokemon-tcg-data/blob/master/cards/en/base1.json",
+    "mechanicsNote": "Historic printed mechanics; not a statement of current competitive legality. Attack damage can depend on effects and coin flips; no full card text or flavor text reproduced."
+  },
+  {
+    "number": 29,
+    "name": "Haunter",
+    "rarity": "Uncommon",
+    "type": "Psychic",
+    "category": "pokemon",
+    "photoId": "base1-first-029",
+    "note": "Haunter is an uncommon Psychic-type card illustrated by Keiji Kinebuchi. Check the edition stamp and 102-card set number before comparing listings.",
+    "illustrator": "Keiji Kinebuchi",
+    "hp": 60,
+    "stage": "Stage 1",
+    "attacks": [
+      {
+        "name": "Hypnosis",
+        "cost": [
+          "Psychic"
+        ],
+        "energyCost": 1,
+        "damage": ""
+      },
+      {
+        "name": "Dream Eater",
+        "cost": [
+          "Psychic",
+          "Psychic"
+        ],
+        "energyCost": 2,
+        "damage": "50"
+      }
+    ],
+    "abilities": [],
+    "nationalPokedexNumbers": [
+      93
+    ],
+    "level": "22",
+    "evolvesFrom": "Gastly",
+    "powers": [],
+    "weaknesses": [],
+    "resistances": [
+      {
+        "type": "Fighting",
+        "value": "-30"
+      }
+    ],
+    "retreatCost": [
+      "Colorless"
+    ],
+    "convertedRetreatCost": 1,
+    "mechanicsSourceUrl": "https://github.com/PokemonTCG/pokemon-tcg-data/blob/master/cards/en/base1.json",
+    "mechanicsNote": "Historic printed mechanics; not a statement of current competitive legality. Attack damage can depend on effects and coin flips; no full card text or flavor text reproduced."
+  },
+  {
+    "number": 30,
+    "name": "Ivysaur",
+    "rarity": "Uncommon",
+    "type": "Grass",
+    "category": "pokemon",
+    "photoId": "base1-first-030",
+    "note": "Ivysaur is an uncommon Grass-type card illustrated by Ken Sugimori. Check the edition stamp and 102-card set number before comparing listings.",
+    "illustrator": "Ken Sugimori",
+    "hp": 60,
+    "stage": "Stage 1",
+    "attacks": [
+      {
+        "name": "Vine Whip",
+        "cost": [
+          "Grass",
+          "Colorless",
+          "Colorless"
+        ],
+        "energyCost": 3,
+        "damage": "30"
+      },
+      {
+        "name": "Poisonpowder",
+        "cost": [
+          "Grass",
+          "Grass",
+          "Grass"
+        ],
+        "energyCost": 3,
+        "damage": "20"
+      }
+    ],
+    "abilities": [],
+    "nationalPokedexNumbers": [
+      2
+    ],
+    "level": "20",
+    "evolvesFrom": "Bulbasaur",
+    "powers": [],
+    "weaknesses": [
+      {
+        "type": "Fire",
+        "value": "×2"
+      }
+    ],
+    "resistances": [],
+    "retreatCost": [
+      "Colorless"
+    ],
+    "convertedRetreatCost": 1,
+    "mechanicsSourceUrl": "https://github.com/PokemonTCG/pokemon-tcg-data/blob/master/cards/en/base1.json",
+    "mechanicsNote": "Historic printed mechanics; not a statement of current competitive legality. Attack damage can depend on effects and coin flips; no full card text or flavor text reproduced."
+  },
+  {
+    "number": 31,
+    "name": "Jynx",
+    "rarity": "Uncommon",
+    "type": "Psychic",
+    "category": "pokemon",
+    "photoId": "base1-first-031",
+    "note": "Jynx is an uncommon Psychic-type card illustrated by Ken Sugimori. Check the edition stamp and 102-card set number before comparing listings.",
+    "illustrator": "Ken Sugimori",
+    "hp": 70,
+    "stage": "Basic",
+    "attacks": [
+      {
+        "name": "Doubleslap",
+        "cost": [
+          "Psychic"
+        ],
+        "energyCost": 1,
+        "damage": "10×"
+      },
+      {
+        "name": "Meditate",
+        "cost": [
+          "Psychic",
+          "Psychic",
+          "Colorless"
+        ],
+        "energyCost": 3,
+        "damage": "20+"
+      }
+    ],
+    "abilities": [],
+    "nationalPokedexNumbers": [
+      124
+    ],
+    "level": "23",
+    "evolvesFrom": null,
+    "powers": [],
+    "weaknesses": [
+      {
+        "type": "Psychic",
+        "value": "×2"
+      }
+    ],
+    "resistances": [],
+    "retreatCost": [
+      "Colorless",
+      "Colorless"
+    ],
+    "convertedRetreatCost": 2,
+    "mechanicsSourceUrl": "https://github.com/PokemonTCG/pokemon-tcg-data/blob/master/cards/en/base1.json",
+    "mechanicsNote": "Historic printed mechanics; not a statement of current competitive legality. Attack damage can depend on effects and coin flips; no full card text or flavor text reproduced."
+  },
+  {
+    "number": 32,
+    "name": "Kadabra",
+    "rarity": "Uncommon",
+    "type": "Psychic",
+    "category": "pokemon",
+    "photoId": "base1-first-032",
+    "note": "Kadabra is an uncommon Psychic-type card illustrated by Ken Sugimori. Check the edition stamp and 102-card set number before comparing listings.",
+    "illustrator": "Ken Sugimori",
+    "hp": 60,
+    "stage": "Stage 1",
+    "attacks": [
+      {
+        "name": "Recover",
+        "cost": [
+          "Psychic",
+          "Psychic"
+        ],
+        "energyCost": 2,
+        "damage": ""
+      },
+      {
+        "name": "Super Psy",
+        "cost": [
+          "Psychic",
+          "Psychic",
+          "Colorless"
+        ],
+        "energyCost": 3,
+        "damage": "50"
+      }
+    ],
+    "abilities": [],
+    "nationalPokedexNumbers": [
+      64
+    ],
+    "level": "38",
+    "evolvesFrom": "Abra",
+    "powers": [],
+    "weaknesses": [
+      {
+        "type": "Psychic",
+        "value": "×2"
+      }
+    ],
+    "resistances": [],
+    "retreatCost": [
+      "Colorless",
+      "Colorless",
+      "Colorless"
+    ],
+    "convertedRetreatCost": 3,
+    "mechanicsSourceUrl": "https://github.com/PokemonTCG/pokemon-tcg-data/blob/master/cards/en/base1.json",
+    "mechanicsNote": "Historic printed mechanics; not a statement of current competitive legality. Attack damage can depend on effects and coin flips; no full card text or flavor text reproduced."
+  },
+  {
+    "number": 33,
+    "name": "Kakuna",
+    "rarity": "Uncommon",
+    "type": "Grass",
+    "category": "pokemon",
+    "photoId": "base1-first-033",
+    "note": "Kakuna is an uncommon Grass-type card illustrated by Keiji Kinebuchi. Check the edition stamp and 102-card set number before comparing listings.",
+    "illustrator": "Keiji Kinebuchi",
+    "hp": 80,
+    "stage": "Stage 1",
+    "attacks": [
+      {
+        "name": "Stiffen",
+        "cost": [
+          "Colorless",
+          "Colorless"
+        ],
+        "energyCost": 2,
+        "damage": ""
+      },
+      {
+        "name": "Poisonpowder",
+        "cost": [
+          "Grass",
+          "Grass"
+        ],
+        "energyCost": 2,
+        "damage": "20"
+      }
+    ],
+    "abilities": [],
+    "nationalPokedexNumbers": [
+      14
+    ],
+    "level": "23",
+    "evolvesFrom": "Weedle",
+    "powers": [],
+    "weaknesses": [
+      {
+        "type": "Fire",
+        "value": "×2"
+      }
+    ],
+    "resistances": [],
+    "retreatCost": [
+      "Colorless",
+      "Colorless"
+    ],
+    "convertedRetreatCost": 2,
+    "mechanicsSourceUrl": "https://github.com/PokemonTCG/pokemon-tcg-data/blob/master/cards/en/base1.json",
+    "mechanicsNote": "Historic printed mechanics; not a statement of current competitive legality. Attack damage can depend on effects and coin flips; no full card text or flavor text reproduced."
+  },
+  {
+    "number": 34,
+    "name": "Machoke",
+    "rarity": "Uncommon",
+    "type": "Fighting",
+    "category": "pokemon",
+    "photoId": "base1-first-034",
+    "note": "Machoke is an uncommon Fighting-type card illustrated by Ken Sugimori. Check the edition stamp and 102-card set number before comparing listings.",
+    "illustrator": "Ken Sugimori",
+    "hp": 80,
+    "stage": "Stage 1",
+    "attacks": [
+      {
+        "name": "Karate Chop",
+        "cost": [
+          "Fighting",
+          "Fighting",
+          "Colorless"
+        ],
+        "energyCost": 3,
+        "damage": "50-"
+      },
+      {
+        "name": "Submission",
+        "cost": [
+          "Fighting",
+          "Fighting",
+          "Colorless",
+          "Colorless"
+        ],
+        "energyCost": 4,
+        "damage": "60"
+      }
+    ],
+    "abilities": [],
+    "nationalPokedexNumbers": [
+      67
+    ],
+    "level": "40",
+    "evolvesFrom": "Machop",
+    "powers": [],
+    "weaknesses": [
+      {
+        "type": "Psychic",
+        "value": "×2"
+      }
+    ],
+    "resistances": [],
+    "retreatCost": [
+      "Colorless",
+      "Colorless",
+      "Colorless"
+    ],
+    "convertedRetreatCost": 3,
+    "mechanicsSourceUrl": "https://github.com/PokemonTCG/pokemon-tcg-data/blob/master/cards/en/base1.json",
+    "mechanicsNote": "Historic printed mechanics; not a statement of current competitive legality. Attack damage can depend on effects and coin flips; no full card text or flavor text reproduced."
+  },
+  {
+    "number": 35,
+    "name": "Magikarp",
+    "rarity": "Uncommon",
+    "type": "Water",
+    "category": "pokemon",
+    "photoId": "base1-first-035",
+    "note": "Magikarp is an uncommon Water-type card illustrated by Mitsuhiro Arita. Check the edition stamp and 102-card set number before comparing listings.",
+    "illustrator": "Mitsuhiro Arita",
+    "hp": 30,
+    "stage": "Basic",
+    "attacks": [
+      {
+        "name": "Tackle",
+        "cost": [
+          "Colorless"
+        ],
+        "energyCost": 1,
+        "damage": "10"
+      },
+      {
+        "name": "Flail",
+        "cost": [
+          "Water"
+        ],
+        "energyCost": 1,
+        "damage": "10×"
+      }
+    ],
+    "abilities": [],
+    "nationalPokedexNumbers": [
+      129
+    ],
+    "level": "8",
+    "evolvesFrom": null,
+    "powers": [],
+    "weaknesses": [
+      {
+        "type": "Lightning",
+        "value": "×2"
+      }
+    ],
+    "resistances": [],
+    "retreatCost": [
+      "Colorless"
+    ],
+    "convertedRetreatCost": 1,
+    "mechanicsSourceUrl": "https://github.com/PokemonTCG/pokemon-tcg-data/blob/master/cards/en/base1.json",
+    "mechanicsNote": "Historic printed mechanics; not a statement of current competitive legality. Attack damage can depend on effects and coin flips; no full card text or flavor text reproduced."
+  },
+  {
+    "number": 36,
+    "name": "Magmar",
+    "rarity": "Uncommon",
+    "type": "Fire",
+    "category": "pokemon",
+    "photoId": "base1-first-036",
+    "note": "Magmar is an uncommon Fire-type card illustrated by Ken Sugimori. Check the edition stamp and 102-card set number before comparing listings.",
+    "illustrator": "Ken Sugimori",
+    "hp": 50,
+    "stage": "Basic",
+    "attacks": [
+      {
+        "name": "Fire Punch",
+        "cost": [
+          "Fire",
+          "Fire"
+        ],
+        "energyCost": 2,
+        "damage": "30"
+      },
+      {
+        "name": "Flamethrower",
+        "cost": [
+          "Fire",
+          "Fire",
+          "Colorless"
+        ],
+        "energyCost": 3,
+        "damage": "50"
+      }
+    ],
+    "abilities": [],
+    "nationalPokedexNumbers": [
+      126
+    ],
+    "level": "24",
+    "evolvesFrom": null,
+    "powers": [],
+    "weaknesses": [
+      {
+        "type": "Water",
+        "value": "×2"
+      }
+    ],
+    "resistances": [],
+    "retreatCost": [
+      "Colorless",
+      "Colorless"
+    ],
+    "convertedRetreatCost": 2,
+    "mechanicsSourceUrl": "https://github.com/PokemonTCG/pokemon-tcg-data/blob/master/cards/en/base1.json",
+    "mechanicsNote": "Historic printed mechanics; not a statement of current competitive legality. Attack damage can depend on effects and coin flips; no full card text or flavor text reproduced."
+  },
+  {
+    "number": 37,
+    "name": "Nidorino",
+    "rarity": "Uncommon",
+    "type": "Grass",
+    "category": "pokemon",
+    "photoId": "base1-first-037",
+    "note": "Nidorino is an uncommon Grass-type card illustrated by Mitsuhiro Arita. Check the edition stamp and 102-card set number before comparing listings.",
+    "illustrator": "Mitsuhiro Arita",
+    "hp": 60,
+    "stage": "Stage 1",
+    "attacks": [
+      {
+        "name": "Double Kick",
+        "cost": [
+          "Grass",
+          "Colorless",
+          "Colorless"
+        ],
+        "energyCost": 3,
+        "damage": "30×"
+      },
+      {
+        "name": "Horn Drill",
+        "cost": [
+          "Grass",
+          "Grass",
+          "Colorless",
+          "Colorless"
+        ],
+        "energyCost": 4,
+        "damage": "50"
+      }
+    ],
+    "abilities": [],
+    "nationalPokedexNumbers": [
+      33
+    ],
+    "level": "25",
+    "evolvesFrom": "Nidoran ♂",
+    "powers": [],
+    "weaknesses": [
+      {
+        "type": "Psychic",
+        "value": "×2"
+      }
+    ],
+    "resistances": [],
+    "retreatCost": [
+      "Colorless"
+    ],
+    "convertedRetreatCost": 1,
+    "mechanicsSourceUrl": "https://github.com/PokemonTCG/pokemon-tcg-data/blob/master/cards/en/base1.json",
+    "mechanicsNote": "Historic printed mechanics; not a statement of current competitive legality. Attack damage can depend on effects and coin flips; no full card text or flavor text reproduced."
+  },
+  {
+    "number": 38,
+    "name": "Poliwhirl",
+    "rarity": "Uncommon",
+    "type": "Water",
+    "category": "pokemon",
+    "photoId": "base1-first-038",
+    "note": "Poliwhirl is an uncommon Water-type card illustrated by Ken Sugimori. Check the edition stamp and 102-card set number before comparing listings.",
+    "illustrator": "Ken Sugimori",
+    "hp": 60,
+    "stage": "Stage 1",
+    "attacks": [
+      {
+        "name": "Amnesia",
+        "cost": [
+          "Water",
+          "Water"
+        ],
+        "energyCost": 2,
+        "damage": ""
+      },
+      {
+        "name": "Doubleslap",
+        "cost": [
+          "Water",
+          "Water",
+          "Colorless"
+        ],
+        "energyCost": 3,
+        "damage": "30×"
+      }
+    ],
+    "abilities": [],
+    "nationalPokedexNumbers": [
+      61
+    ],
+    "level": "28",
+    "evolvesFrom": "Poliwag",
+    "powers": [],
+    "weaknesses": [
+      {
+        "type": "Grass",
+        "value": "×2"
+      }
+    ],
+    "resistances": [],
+    "retreatCost": [
+      "Colorless"
+    ],
+    "convertedRetreatCost": 1,
+    "mechanicsSourceUrl": "https://github.com/PokemonTCG/pokemon-tcg-data/blob/master/cards/en/base1.json",
+    "mechanicsNote": "Historic printed mechanics; not a statement of current competitive legality. Attack damage can depend on effects and coin flips; no full card text or flavor text reproduced."
+  },
+  {
+    "number": 39,
+    "name": "Porygon",
+    "rarity": "Uncommon",
+    "type": "Colorless",
+    "category": "pokemon",
+    "photoId": "base1-first-039",
+    "note": "Porygon is the set’s sole card credited to Tomoaki Imakuni. Its Conversion attacks make this uncommon a distinctive part of the original game and the four-artist checklist.",
+    "illustrator": "Tomoaki Imakuni",
+    "hp": 30,
+    "stage": "Basic",
+    "attacks": [
+      {
+        "name": "Conversion 1",
+        "cost": [
+          "Colorless"
+        ],
+        "energyCost": 1,
+        "damage": ""
+      },
+      {
+        "name": "Conversion 2",
+        "cost": [
+          "Colorless",
+          "Colorless"
+        ],
+        "energyCost": 2,
+        "damage": ""
+      }
+    ],
+    "abilities": [],
+    "nationalPokedexNumbers": [
+      137
+    ],
+    "level": "12",
+    "evolvesFrom": null,
+    "powers": [],
+    "weaknesses": [
+      {
+        "type": "Fighting",
+        "value": "×2"
+      }
+    ],
+    "resistances": [
+      {
+        "type": "Psychic",
+        "value": "-30"
+      }
+    ],
+    "retreatCost": [
+      "Colorless"
+    ],
+    "convertedRetreatCost": 1,
+    "mechanicsSourceUrl": "https://github.com/PokemonTCG/pokemon-tcg-data/blob/master/cards/en/base1.json",
+    "mechanicsNote": "Historic printed mechanics; not a statement of current competitive legality. Attack damage can depend on effects and coin flips; no full card text or flavor text reproduced."
+  },
+  {
+    "number": 40,
+    "name": "Raticate",
+    "rarity": "Uncommon",
+    "type": "Colorless",
+    "category": "pokemon",
+    "photoId": "base1-first-040",
+    "note": "Raticate is an uncommon Colorless-type card illustrated by Ken Sugimori. Check the edition stamp and 102-card set number before comparing listings.",
+    "illustrator": "Ken Sugimori",
+    "hp": 60,
+    "stage": "Stage 1",
+    "attacks": [
+      {
+        "name": "Bite",
+        "cost": [
+          "Colorless"
+        ],
+        "energyCost": 1,
+        "damage": "20"
+      },
+      {
+        "name": "Super Fang",
+        "cost": [
+          "Colorless",
+          "Colorless",
+          "Colorless"
+        ],
+        "energyCost": 3,
+        "damage": "?"
+      }
+    ],
+    "abilities": [],
+    "nationalPokedexNumbers": [
+      20
+    ],
+    "level": "41",
+    "evolvesFrom": "Rattata",
+    "powers": [],
+    "weaknesses": [
+      {
+        "type": "Fighting",
+        "value": "×2"
+      }
+    ],
+    "resistances": [
+      {
+        "type": "Psychic",
+        "value": "-30"
+      }
+    ],
+    "retreatCost": [
+      "Colorless"
+    ],
+    "convertedRetreatCost": 1,
+    "mechanicsSourceUrl": "https://github.com/PokemonTCG/pokemon-tcg-data/blob/master/cards/en/base1.json",
+    "mechanicsNote": "Historic printed mechanics; not a statement of current competitive legality. Attack damage can depend on effects and coin flips; no full card text or flavor text reproduced."
+  },
+  {
+    "number": 41,
+    "name": "Seel",
+    "rarity": "Uncommon",
+    "type": "Water",
+    "category": "pokemon",
+    "photoId": "base1-first-041",
+    "note": "Seel is an uncommon Water-type card illustrated by Ken Sugimori. Check the edition stamp and 102-card set number before comparing listings.",
+    "illustrator": "Ken Sugimori",
+    "hp": 60,
+    "stage": "Basic",
+    "attacks": [
+      {
+        "name": "Headbutt",
+        "cost": [
+          "Water"
+        ],
+        "energyCost": 1,
+        "damage": "10"
+      }
+    ],
+    "abilities": [],
+    "nationalPokedexNumbers": [
+      86
+    ],
+    "level": "12",
+    "evolvesFrom": null,
+    "powers": [],
+    "weaknesses": [
+      {
+        "type": "Lightning",
+        "value": "×2"
+      }
+    ],
+    "resistances": [],
+    "retreatCost": [
+      "Colorless"
+    ],
+    "convertedRetreatCost": 1,
+    "mechanicsSourceUrl": "https://github.com/PokemonTCG/pokemon-tcg-data/blob/master/cards/en/base1.json",
+    "mechanicsNote": "Historic printed mechanics; not a statement of current competitive legality. Attack damage can depend on effects and coin flips; no full card text or flavor text reproduced."
+  },
+  {
+    "number": 42,
+    "name": "Wartortle",
+    "rarity": "Uncommon",
+    "type": "Water",
+    "category": "pokemon",
+    "photoId": "base1-first-042",
+    "note": "The familiar evolution-box Wartortle error is associated with Unlimited copies. Do not add it to a first-edition list merely because the card number matches.",
+    "illustrator": "Ken Sugimori",
+    "hp": 70,
+    "stage": "Stage 1",
+    "attacks": [
+      {
+        "name": "Withdraw",
+        "cost": [
+          "Water",
+          "Colorless"
+        ],
+        "energyCost": 2,
+        "damage": ""
+      },
+      {
+        "name": "Bite",
+        "cost": [
+          "Water",
+          "Colorless",
+          "Colorless"
+        ],
+        "energyCost": 3,
+        "damage": "40"
+      }
+    ],
+    "abilities": [],
+    "nationalPokedexNumbers": [
+      8
+    ],
+    "level": "22",
+    "evolvesFrom": "Squirtle",
+    "powers": [],
+    "weaknesses": [
+      {
+        "type": "Lightning",
+        "value": "×2"
+      }
+    ],
+    "resistances": [],
+    "retreatCost": [
+      "Colorless"
+    ],
+    "convertedRetreatCost": 1,
+    "mechanicsSourceUrl": "https://github.com/PokemonTCG/pokemon-tcg-data/blob/master/cards/en/base1.json",
+    "mechanicsNote": "Historic printed mechanics; not a statement of current competitive legality. Attack damage can depend on effects and coin flips; no full card text or flavor text reproduced."
+  },
+  {
+    "number": 43,
+    "name": "Abra",
+    "rarity": "Common",
+    "type": "Psychic",
+    "category": "pokemon",
+    "photoId": "base1-first-043",
+    "note": "Abra is a common Psychic-type card illustrated by Mitsuhiro Arita. Check the edition stamp and 102-card set number before comparing listings.",
+    "illustrator": "Mitsuhiro Arita",
+    "hp": 30,
+    "stage": "Basic",
+    "attacks": [
+      {
+        "name": "Psyshock",
+        "cost": [
+          "Psychic"
+        ],
+        "energyCost": 1,
+        "damage": "10"
+      }
+    ],
+    "abilities": [],
+    "nationalPokedexNumbers": [
+      63
+    ],
+    "level": "10",
+    "evolvesFrom": null,
+    "powers": [],
+    "weaknesses": [
+      {
+        "type": "Psychic",
+        "value": "×2"
+      }
+    ],
+    "resistances": [],
+    "retreatCost": [],
+    "convertedRetreatCost": 0,
+    "mechanicsSourceUrl": "https://github.com/PokemonTCG/pokemon-tcg-data/blob/master/cards/en/base1.json",
+    "mechanicsNote": "Historic printed mechanics; not a statement of current competitive legality. Attack damage can depend on effects and coin flips; no full card text or flavor text reproduced."
+  },
+  {
+    "number": 44,
+    "name": "Bulbasaur",
+    "rarity": "Common",
+    "type": "Grass",
+    "category": "pokemon",
+    "photoId": "base1-first-044",
+    "note": "Bulbasaur is a common Grass-type card illustrated by Mitsuhiro Arita. Check the edition stamp and 102-card set number before comparing listings.",
+    "illustrator": "Mitsuhiro Arita",
+    "hp": 40,
+    "stage": "Basic",
+    "attacks": [
+      {
+        "name": "Leech Seed",
+        "cost": [
+          "Grass",
+          "Grass"
+        ],
+        "energyCost": 2,
+        "damage": "20"
+      }
+    ],
+    "abilities": [],
+    "nationalPokedexNumbers": [
+      1
+    ],
+    "level": "13",
+    "evolvesFrom": null,
+    "powers": [],
+    "weaknesses": [
+      {
+        "type": "Fire",
+        "value": "×2"
+      }
+    ],
+    "resistances": [],
+    "retreatCost": [
+      "Colorless"
+    ],
+    "convertedRetreatCost": 1,
+    "mechanicsSourceUrl": "https://github.com/PokemonTCG/pokemon-tcg-data/blob/master/cards/en/base1.json",
+    "mechanicsNote": "Historic printed mechanics; not a statement of current competitive legality. Attack damage can depend on effects and coin flips; no full card text or flavor text reproduced."
+  },
+  {
+    "number": 45,
+    "name": "Caterpie",
+    "rarity": "Common",
+    "type": "Grass",
+    "category": "pokemon",
+    "photoId": "base1-first-045",
+    "note": "Caterpie is a common Grass-type card illustrated by Ken Sugimori. Check the edition stamp and 102-card set number before comparing listings.",
+    "illustrator": "Ken Sugimori",
+    "hp": 40,
+    "stage": "Basic",
+    "attacks": [
+      {
+        "name": "String Shot",
+        "cost": [
+          "Grass"
+        ],
+        "energyCost": 1,
+        "damage": "10"
+      }
+    ],
+    "abilities": [],
+    "nationalPokedexNumbers": [
+      10
+    ],
+    "level": "13",
+    "evolvesFrom": null,
+    "powers": [],
+    "weaknesses": [
+      {
+        "type": "Fire",
+        "value": "×2"
+      }
+    ],
+    "resistances": [],
+    "retreatCost": [
+      "Colorless"
+    ],
+    "convertedRetreatCost": 1,
+    "mechanicsSourceUrl": "https://github.com/PokemonTCG/pokemon-tcg-data/blob/master/cards/en/base1.json",
+    "mechanicsNote": "Historic printed mechanics; not a statement of current competitive legality. Attack damage can depend on effects and coin flips; no full card text or flavor text reproduced."
+  },
+  {
+    "number": 46,
+    "name": "Charmander",
+    "rarity": "Common",
+    "type": "Fire",
+    "category": "pokemon",
+    "photoId": "base1-first-046",
+    "note": "Charmander is a common Fire-type card illustrated by Mitsuhiro Arita. Check the edition stamp and 102-card set number before comparing listings.",
+    "illustrator": "Mitsuhiro Arita",
+    "hp": 50,
+    "stage": "Basic",
+    "attacks": [
+      {
+        "name": "Scratch",
+        "cost": [
+          "Colorless"
+        ],
+        "energyCost": 1,
+        "damage": "10"
+      },
+      {
+        "name": "Ember",
+        "cost": [
+          "Fire",
+          "Colorless"
+        ],
+        "energyCost": 2,
+        "damage": "30"
+      }
+    ],
+    "abilities": [],
+    "nationalPokedexNumbers": [
+      4
+    ],
+    "level": "10",
+    "evolvesFrom": null,
+    "powers": [],
+    "weaknesses": [
+      {
+        "type": "Water",
+        "value": "×2"
+      }
+    ],
+    "resistances": [],
+    "retreatCost": [
+      "Colorless"
+    ],
+    "convertedRetreatCost": 1,
+    "mechanicsSourceUrl": "https://github.com/PokemonTCG/pokemon-tcg-data/blob/master/cards/en/base1.json",
+    "mechanicsNote": "Historic printed mechanics; not a statement of current competitive legality. Attack damage can depend on effects and coin flips; no full card text or flavor text reproduced."
+  },
+  {
+    "number": 47,
+    "name": "Diglett",
+    "rarity": "Common",
+    "type": "Fighting",
+    "category": "pokemon",
+    "photoId": "base1-first-047",
+    "note": "Diglett is a common Fighting-type card illustrated by Keiji Kinebuchi. Check the edition stamp and 102-card set number before comparing listings.",
+    "illustrator": "Keiji Kinebuchi",
+    "hp": 30,
+    "stage": "Basic",
+    "attacks": [
+      {
+        "name": "Dig",
+        "cost": [
+          "Fighting"
+        ],
+        "energyCost": 1,
+        "damage": "10"
+      },
+      {
+        "name": "Mud Slap",
+        "cost": [
+          "Fighting",
+          "Fighting"
+        ],
+        "energyCost": 2,
+        "damage": "30"
+      }
+    ],
+    "abilities": [],
+    "nationalPokedexNumbers": [
+      50
+    ],
+    "level": "8",
+    "evolvesFrom": null,
+    "powers": [],
+    "weaknesses": [
+      {
+        "type": "Grass",
+        "value": "×2"
+      }
+    ],
+    "resistances": [
+      {
+        "type": "Lightning",
+        "value": "-30"
+      }
+    ],
+    "retreatCost": [],
+    "convertedRetreatCost": 0,
+    "mechanicsSourceUrl": "https://github.com/PokemonTCG/pokemon-tcg-data/blob/master/cards/en/base1.json",
+    "mechanicsNote": "Historic printed mechanics; not a statement of current competitive legality. Attack damage can depend on effects and coin flips; no full card text or flavor text reproduced."
+  },
+  {
+    "number": 48,
+    "name": "Doduo",
+    "rarity": "Common",
+    "type": "Colorless",
+    "category": "pokemon",
+    "photoId": "base1-first-048",
+    "note": "Doduo is a common Colorless-type card illustrated by Mitsuhiro Arita. Check the edition stamp and 102-card set number before comparing listings.",
+    "illustrator": "Mitsuhiro Arita",
+    "hp": 50,
+    "stage": "Basic",
+    "attacks": [
+      {
+        "name": "Fury Attack",
+        "cost": [
+          "Colorless"
+        ],
+        "energyCost": 1,
+        "damage": "10×"
+      }
+    ],
+    "abilities": [],
+    "nationalPokedexNumbers": [
+      84
+    ],
+    "level": "10",
+    "evolvesFrom": null,
+    "powers": [],
+    "weaknesses": [
+      {
+        "type": "Lightning",
+        "value": "×2"
+      }
+    ],
+    "resistances": [
+      {
+        "type": "Fighting",
+        "value": "-30"
+      }
+    ],
+    "retreatCost": [],
+    "convertedRetreatCost": 0,
+    "mechanicsSourceUrl": "https://github.com/PokemonTCG/pokemon-tcg-data/blob/master/cards/en/base1.json",
+    "mechanicsNote": "Historic printed mechanics; not a statement of current competitive legality. Attack damage can depend on effects and coin flips; no full card text or flavor text reproduced."
+  },
+  {
+    "number": 49,
+    "name": "Drowzee",
+    "rarity": "Common",
+    "type": "Psychic",
+    "category": "pokemon",
+    "photoId": "base1-first-049",
+    "note": "Drowzee is a common Psychic-type card illustrated by Ken Sugimori. Check the edition stamp and 102-card set number before comparing listings.",
+    "illustrator": "Ken Sugimori",
+    "hp": 50,
+    "stage": "Basic",
+    "attacks": [
+      {
+        "name": "Pound",
+        "cost": [
+          "Colorless"
+        ],
+        "energyCost": 1,
+        "damage": "10"
+      },
+      {
+        "name": "Confuse Ray",
+        "cost": [
+          "Psychic",
+          "Psychic"
+        ],
+        "energyCost": 2,
+        "damage": "10"
+      }
+    ],
+    "abilities": [],
+    "nationalPokedexNumbers": [
+      96
+    ],
+    "level": "10",
+    "evolvesFrom": null,
+    "powers": [],
+    "weaknesses": [
+      {
+        "type": "Psychic",
+        "value": "×2"
+      }
+    ],
+    "resistances": [],
+    "retreatCost": [
+      "Colorless"
+    ],
+    "convertedRetreatCost": 1,
+    "mechanicsSourceUrl": "https://github.com/PokemonTCG/pokemon-tcg-data/blob/master/cards/en/base1.json",
+    "mechanicsNote": "Historic printed mechanics; not a statement of current competitive legality. Attack damage can depend on effects and coin flips; no full card text or flavor text reproduced."
+  },
+  {
+    "number": 50,
+    "name": "Gastly",
+    "rarity": "Common",
+    "type": "Psychic",
+    "category": "pokemon",
+    "photoId": "base1-first-050",
+    "note": "Gastly is a common Psychic-type card illustrated by Keiji Kinebuchi. Check the edition stamp and 102-card set number before comparing listings.",
+    "illustrator": "Keiji Kinebuchi",
+    "hp": 30,
+    "stage": "Basic",
+    "attacks": [
+      {
+        "name": "Sleeping Gas",
+        "cost": [
+          "Psychic"
+        ],
+        "energyCost": 1,
+        "damage": ""
+      },
+      {
+        "name": "Destiny Bond",
+        "cost": [
+          "Psychic",
+          "Colorless"
+        ],
+        "energyCost": 2,
+        "damage": ""
+      }
+    ],
+    "abilities": [],
+    "nationalPokedexNumbers": [
+      92
+    ],
+    "level": "8",
+    "evolvesFrom": null,
+    "powers": [],
+    "weaknesses": [],
+    "resistances": [
+      {
+        "type": "Fighting",
+        "value": "-30"
+      }
+    ],
+    "retreatCost": [],
+    "convertedRetreatCost": 0,
+    "mechanicsSourceUrl": "https://github.com/PokemonTCG/pokemon-tcg-data/blob/master/cards/en/base1.json",
+    "mechanicsNote": "Historic printed mechanics; not a statement of current competitive legality. Attack damage can depend on effects and coin flips; no full card text or flavor text reproduced."
+  },
+  {
+    "number": 51,
+    "name": "Koffing",
+    "rarity": "Common",
+    "type": "Grass",
+    "category": "pokemon",
+    "photoId": "base1-first-051",
+    "note": "Koffing is a common Grass-type card illustrated by Mitsuhiro Arita. Check the edition stamp and 102-card set number before comparing listings.",
+    "illustrator": "Mitsuhiro Arita",
+    "hp": 50,
+    "stage": "Basic",
+    "attacks": [
+      {
+        "name": "Foul Gas",
+        "cost": [
+          "Grass",
+          "Grass"
+        ],
+        "energyCost": 2,
+        "damage": "10"
+      }
+    ],
+    "abilities": [],
+    "nationalPokedexNumbers": [
+      109
+    ],
+    "level": "13",
+    "evolvesFrom": null,
+    "powers": [],
+    "weaknesses": [
+      {
+        "type": "Psychic",
+        "value": "×2"
+      }
+    ],
+    "resistances": [],
+    "retreatCost": [
+      "Colorless"
+    ],
+    "convertedRetreatCost": 1,
+    "mechanicsSourceUrl": "https://github.com/PokemonTCG/pokemon-tcg-data/blob/master/cards/en/base1.json",
+    "mechanicsNote": "Historic printed mechanics; not a statement of current competitive legality. Attack damage can depend on effects and coin flips; no full card text or flavor text reproduced."
+  },
+  {
+    "number": 52,
+    "name": "Machop",
+    "rarity": "Common",
+    "type": "Fighting",
+    "category": "pokemon",
+    "photoId": "base1-first-052",
+    "note": "Machop is a common Fighting-type card illustrated by Mitsuhiro Arita. Check the edition stamp and 102-card set number before comparing listings.",
+    "illustrator": "Mitsuhiro Arita",
+    "hp": 50,
+    "stage": "Basic",
+    "attacks": [
+      {
+        "name": "Low Kick",
+        "cost": [
+          "Fighting"
+        ],
+        "energyCost": 1,
+        "damage": "20"
+      }
+    ],
+    "abilities": [],
+    "nationalPokedexNumbers": [
+      66
+    ],
+    "level": "20",
+    "evolvesFrom": null,
+    "powers": [],
+    "weaknesses": [
+      {
+        "type": "Psychic",
+        "value": "×2"
+      }
+    ],
+    "resistances": [],
+    "retreatCost": [
+      "Colorless"
+    ],
+    "convertedRetreatCost": 1,
+    "mechanicsSourceUrl": "https://github.com/PokemonTCG/pokemon-tcg-data/blob/master/cards/en/base1.json",
+    "mechanicsNote": "Historic printed mechanics; not a statement of current competitive legality. Attack damage can depend on effects and coin flips; no full card text or flavor text reproduced."
+  },
+  {
+    "number": 53,
+    "name": "Magnemite",
+    "rarity": "Common",
+    "type": "Lightning",
+    "category": "pokemon",
+    "photoId": "base1-first-053",
+    "note": "Magnemite is a common Lightning-type card illustrated by Keiji Kinebuchi. Check the edition stamp and 102-card set number before comparing listings.",
+    "illustrator": "Keiji Kinebuchi",
+    "hp": 40,
+    "stage": "Basic",
+    "attacks": [
+      {
+        "name": "Thunder Wave",
+        "cost": [
+          "Lightning"
+        ],
+        "energyCost": 1,
+        "damage": "10"
+      },
+      {
+        "name": "Selfdestruct",
+        "cost": [
+          "Lightning",
+          "Colorless"
+        ],
+        "energyCost": 2,
+        "damage": "40"
+      }
+    ],
+    "abilities": [],
+    "nationalPokedexNumbers": [
+      81
+    ],
+    "level": "13",
+    "evolvesFrom": null,
+    "powers": [],
+    "weaknesses": [
+      {
+        "type": "Fighting",
+        "value": "×2"
+      }
+    ],
+    "resistances": [],
+    "retreatCost": [
+      "Colorless"
+    ],
+    "convertedRetreatCost": 1,
+    "mechanicsSourceUrl": "https://github.com/PokemonTCG/pokemon-tcg-data/blob/master/cards/en/base1.json",
+    "mechanicsNote": "Historic printed mechanics; not a statement of current competitive legality. Attack damage can depend on effects and coin flips; no full card text or flavor text reproduced."
+  },
+  {
+    "number": 54,
+    "name": "Metapod",
+    "rarity": "Common",
+    "type": "Grass",
+    "category": "pokemon",
+    "photoId": "base1-first-054",
+    "note": "Metapod is a common Grass-type card illustrated by Ken Sugimori. Check the edition stamp and 102-card set number before comparing listings.",
+    "illustrator": "Ken Sugimori",
+    "hp": 70,
+    "stage": "Stage 1",
+    "attacks": [
+      {
+        "name": "Stiffen",
+        "cost": [
+          "Colorless",
+          "Colorless"
+        ],
+        "energyCost": 2,
+        "damage": ""
+      },
+      {
+        "name": "Stun Spore",
+        "cost": [
+          "Grass",
+          "Grass"
+        ],
+        "energyCost": 2,
+        "damage": "20"
+      }
+    ],
+    "abilities": [],
+    "nationalPokedexNumbers": [
+      11
+    ],
+    "level": "21",
+    "evolvesFrom": "Caterpie",
+    "powers": [],
+    "weaknesses": [
+      {
+        "type": "Fire",
+        "value": "×2"
+      }
+    ],
+    "resistances": [],
+    "retreatCost": [
+      "Colorless",
+      "Colorless"
+    ],
+    "convertedRetreatCost": 2,
+    "mechanicsSourceUrl": "https://github.com/PokemonTCG/pokemon-tcg-data/blob/master/cards/en/base1.json",
+    "mechanicsNote": "Historic printed mechanics; not a statement of current competitive legality. Attack damage can depend on effects and coin flips; no full card text or flavor text reproduced."
+  },
+  {
+    "number": 55,
+    "name": "Nidoran ♂",
+    "rarity": "Common",
+    "type": "Grass",
+    "category": "pokemon",
+    "photoId": "base1-first-055",
+    "note": "Nidoran ♂ is a common Grass-type card illustrated by Ken Sugimori. Check the edition stamp and 102-card set number before comparing listings.",
+    "illustrator": "Ken Sugimori",
+    "hp": 40,
+    "stage": "Basic",
+    "attacks": [
+      {
+        "name": "Horn Hazard",
+        "cost": [
+          "Grass"
+        ],
+        "energyCost": 1,
+        "damage": "30"
+      }
+    ],
+    "abilities": [],
+    "nationalPokedexNumbers": [
+      32
+    ],
+    "level": "20",
+    "evolvesFrom": null,
+    "powers": [],
+    "weaknesses": [
+      {
+        "type": "Psychic",
+        "value": "×2"
+      }
+    ],
+    "resistances": [],
+    "retreatCost": [
+      "Colorless"
+    ],
+    "convertedRetreatCost": 1,
+    "mechanicsSourceUrl": "https://github.com/PokemonTCG/pokemon-tcg-data/blob/master/cards/en/base1.json",
+    "mechanicsNote": "Historic printed mechanics; not a statement of current competitive legality. Attack damage can depend on effects and coin flips; no full card text or flavor text reproduced."
+  },
+  {
+    "number": 56,
+    "name": "Onix",
+    "rarity": "Common",
+    "type": "Fighting",
+    "category": "pokemon",
+    "photoId": "base1-first-056",
+    "note": "Onix is a common Fighting-type card illustrated by Ken Sugimori. Check the edition stamp and 102-card set number before comparing listings.",
+    "illustrator": "Ken Sugimori",
+    "hp": 90,
+    "stage": "Basic",
+    "attacks": [
+      {
+        "name": "Rock Throw",
+        "cost": [
+          "Fighting"
+        ],
+        "energyCost": 1,
+        "damage": "10"
+      },
+      {
+        "name": "Harden",
+        "cost": [
+          "Fighting",
+          "Fighting"
+        ],
+        "energyCost": 2,
+        "damage": ""
+      }
+    ],
+    "abilities": [],
+    "nationalPokedexNumbers": [
+      95
+    ],
+    "level": "12",
+    "evolvesFrom": null,
+    "powers": [],
+    "weaknesses": [
+      {
+        "type": "Grass",
+        "value": "×2"
+      }
+    ],
+    "resistances": [],
+    "retreatCost": [
+      "Colorless",
+      "Colorless",
+      "Colorless"
+    ],
+    "convertedRetreatCost": 3,
+    "mechanicsSourceUrl": "https://github.com/PokemonTCG/pokemon-tcg-data/blob/master/cards/en/base1.json",
+    "mechanicsNote": "Historic printed mechanics; not a statement of current competitive legality. Attack damage can depend on effects and coin flips; no full card text or flavor text reproduced."
+  },
+  {
+    "number": 57,
+    "name": "Pidgey",
+    "rarity": "Common",
+    "type": "Colorless",
+    "category": "pokemon",
+    "photoId": "base1-first-057",
+    "note": "Pidgey is a common Colorless-type card illustrated by Ken Sugimori. Check the edition stamp and 102-card set number before comparing listings.",
+    "illustrator": "Ken Sugimori",
+    "hp": 40,
+    "stage": "Basic",
+    "attacks": [
+      {
+        "name": "Whirlwind",
+        "cost": [
+          "Colorless",
+          "Colorless"
+        ],
+        "energyCost": 2,
+        "damage": "10"
+      }
+    ],
+    "abilities": [],
+    "nationalPokedexNumbers": [
+      16
+    ],
+    "level": "8",
+    "evolvesFrom": null,
+    "powers": [],
+    "weaknesses": [
+      {
+        "type": "Lightning",
+        "value": "×2"
+      }
+    ],
+    "resistances": [
+      {
+        "type": "Fighting",
+        "value": "-30"
+      }
+    ],
+    "retreatCost": [
+      "Colorless"
+    ],
+    "convertedRetreatCost": 1,
+    "mechanicsSourceUrl": "https://github.com/PokemonTCG/pokemon-tcg-data/blob/master/cards/en/base1.json",
+    "mechanicsNote": "Historic printed mechanics; not a statement of current competitive legality. Attack damage can depend on effects and coin flips; no full card text or flavor text reproduced."
+  },
+  {
+    "number": 58,
+    "name": "Pikachu",
+    "rarity": "Common",
+    "type": "Lightning",
+    "category": "pokemon",
+    "photoId": "base1-first-058",
+    "note": "Both red-cheek and yellow-cheek first-edition Pikachu are collected. They share #58/102, so a set including both usually has 103 physical cards across 102 printed numbers. Verify the cheek color of the offered specimen.",
+    "illustrator": "Mitsuhiro Arita",
+    "hp": 40,
+    "stage": "Basic",
+    "attacks": [
+      {
+        "name": "Gnaw",
+        "cost": [
+          "Colorless"
+        ],
+        "energyCost": 1,
+        "damage": "10"
+      },
+      {
+        "name": "Thunder Jolt",
+        "cost": [
+          "Lightning",
+          "Colorless"
+        ],
+        "energyCost": 2,
+        "damage": "30"
+      }
+    ],
+    "abilities": [],
+    "nationalPokedexNumbers": [
+      25
+    ],
+    "level": "12",
+    "evolvesFrom": null,
+    "powers": [],
+    "weaknesses": [
+      {
+        "type": "Fighting",
+        "value": "×2"
+      }
+    ],
+    "resistances": [],
+    "retreatCost": [
+      "Colorless"
+    ],
+    "convertedRetreatCost": 1,
+    "mechanicsSourceUrl": "https://github.com/PokemonTCG/pokemon-tcg-data/blob/master/cards/en/base1.json",
+    "mechanicsNote": "Historic printed mechanics; not a statement of current competitive legality. Attack damage can depend on effects and coin flips; no full card text or flavor text reproduced."
+  },
+  {
+    "number": 59,
+    "name": "Poliwag",
+    "rarity": "Common",
+    "type": "Water",
+    "category": "pokemon",
+    "photoId": "base1-first-059",
+    "note": "Poliwag is a common Water-type card illustrated by Ken Sugimori. Check the edition stamp and 102-card set number before comparing listings.",
+    "illustrator": "Ken Sugimori",
+    "hp": 40,
+    "stage": "Basic",
+    "attacks": [
+      {
+        "name": "Water Gun",
+        "cost": [
+          "Water"
+        ],
+        "energyCost": 1,
+        "damage": "10+"
+      }
+    ],
+    "abilities": [],
+    "nationalPokedexNumbers": [
+      60
+    ],
+    "level": "13",
+    "evolvesFrom": null,
+    "powers": [],
+    "weaknesses": [
+      {
+        "type": "Grass",
+        "value": "×2"
+      }
+    ],
+    "resistances": [],
+    "retreatCost": [
+      "Colorless"
+    ],
+    "convertedRetreatCost": 1,
+    "mechanicsSourceUrl": "https://github.com/PokemonTCG/pokemon-tcg-data/blob/master/cards/en/base1.json",
+    "mechanicsNote": "Historic printed mechanics; not a statement of current competitive legality. Attack damage can depend on effects and coin flips; no full card text or flavor text reproduced."
+  },
+  {
+    "number": 60,
+    "name": "Ponyta",
+    "rarity": "Common",
+    "type": "Fire",
+    "category": "pokemon",
+    "photoId": "base1-first-060",
+    "note": "Ponyta is a common Fire-type card illustrated by Ken Sugimori. Check the edition stamp and 102-card set number before comparing listings.",
+    "illustrator": "Ken Sugimori",
+    "hp": 40,
+    "stage": "Basic",
+    "attacks": [
+      {
+        "name": "Smash Kick",
+        "cost": [
+          "Colorless",
+          "Colorless"
+        ],
+        "energyCost": 2,
+        "damage": "20"
+      },
+      {
+        "name": "Flame Tail",
+        "cost": [
+          "Fire",
+          "Fire"
+        ],
+        "energyCost": 2,
+        "damage": "30"
+      }
+    ],
+    "abilities": [],
+    "nationalPokedexNumbers": [
+      77
+    ],
+    "level": "10",
+    "evolvesFrom": null,
+    "powers": [],
+    "weaknesses": [
+      {
+        "type": "Water",
+        "value": "×2"
+      }
+    ],
+    "resistances": [],
+    "retreatCost": [
+      "Colorless"
+    ],
+    "convertedRetreatCost": 1,
+    "mechanicsSourceUrl": "https://github.com/PokemonTCG/pokemon-tcg-data/blob/master/cards/en/base1.json",
+    "mechanicsNote": "Historic printed mechanics; not a statement of current competitive legality. Attack damage can depend on effects and coin flips; no full card text or flavor text reproduced."
+  },
+  {
+    "number": 61,
+    "name": "Rattata",
+    "rarity": "Common",
+    "type": "Colorless",
+    "category": "pokemon",
+    "photoId": "base1-first-061",
+    "note": "Rattata is a common Colorless-type card illustrated by Mitsuhiro Arita. Check the edition stamp and 102-card set number before comparing listings.",
+    "illustrator": "Mitsuhiro Arita",
+    "hp": 30,
+    "stage": "Basic",
+    "attacks": [
+      {
+        "name": "Bite",
+        "cost": [
+          "Colorless"
+        ],
+        "energyCost": 1,
+        "damage": "20"
+      }
+    ],
+    "abilities": [],
+    "nationalPokedexNumbers": [
+      19
+    ],
+    "level": "9",
+    "evolvesFrom": null,
+    "powers": [],
+    "weaknesses": [
+      {
+        "type": "Fighting",
+        "value": "×2"
+      }
+    ],
+    "resistances": [
+      {
+        "type": "Psychic",
+        "value": "-30"
+      }
+    ],
+    "retreatCost": [],
+    "convertedRetreatCost": 0,
+    "mechanicsSourceUrl": "https://github.com/PokemonTCG/pokemon-tcg-data/blob/master/cards/en/base1.json",
+    "mechanicsNote": "Historic printed mechanics; not a statement of current competitive legality. Attack damage can depend on effects and coin flips; no full card text or flavor text reproduced."
+  },
+  {
+    "number": 62,
+    "name": "Sandshrew",
+    "rarity": "Common",
+    "type": "Fighting",
+    "category": "pokemon",
+    "photoId": "base1-first-062",
+    "note": "Sandshrew is a common Fighting-type card illustrated by Ken Sugimori. Check the edition stamp and 102-card set number before comparing listings.",
+    "illustrator": "Ken Sugimori",
+    "hp": 40,
+    "stage": "Basic",
+    "attacks": [
+      {
+        "name": "Sand-attack",
+        "cost": [
+          "Fighting"
+        ],
+        "energyCost": 1,
+        "damage": "10"
+      }
+    ],
+    "abilities": [],
+    "nationalPokedexNumbers": [
+      27
+    ],
+    "level": "12",
+    "evolvesFrom": null,
+    "powers": [],
+    "weaknesses": [
+      {
+        "type": "Grass",
+        "value": "×2"
+      }
+    ],
+    "resistances": [
+      {
+        "type": "Lightning",
+        "value": "-30"
+      }
+    ],
+    "retreatCost": [
+      "Colorless"
+    ],
+    "convertedRetreatCost": 1,
+    "mechanicsSourceUrl": "https://github.com/PokemonTCG/pokemon-tcg-data/blob/master/cards/en/base1.json",
+    "mechanicsNote": "Historic printed mechanics; not a statement of current competitive legality. Attack damage can depend on effects and coin flips; no full card text or flavor text reproduced."
+  },
+  {
+    "number": 63,
+    "name": "Squirtle",
+    "rarity": "Common",
+    "type": "Water",
+    "category": "pokemon",
+    "photoId": "base1-first-063",
+    "note": "Squirtle is a common Water-type card illustrated by Mitsuhiro Arita. Check the edition stamp and 102-card set number before comparing listings.",
+    "illustrator": "Mitsuhiro Arita",
+    "hp": 40,
+    "stage": "Basic",
+    "attacks": [
+      {
+        "name": "Bubble",
+        "cost": [
+          "Water"
+        ],
+        "energyCost": 1,
+        "damage": "10"
+      },
+      {
+        "name": "Withdraw",
+        "cost": [
+          "Water",
+          "Colorless"
+        ],
+        "energyCost": 2,
+        "damage": ""
+      }
+    ],
+    "abilities": [],
+    "nationalPokedexNumbers": [
+      7
+    ],
+    "level": "8",
+    "evolvesFrom": null,
+    "powers": [],
+    "weaknesses": [
+      {
+        "type": "Lightning",
+        "value": "×2"
+      }
+    ],
+    "resistances": [],
+    "retreatCost": [
+      "Colorless"
+    ],
+    "convertedRetreatCost": 1,
+    "mechanicsSourceUrl": "https://github.com/PokemonTCG/pokemon-tcg-data/blob/master/cards/en/base1.json",
+    "mechanicsNote": "Historic printed mechanics; not a statement of current competitive legality. Attack damage can depend on effects and coin flips; no full card text or flavor text reproduced."
+  },
+  {
+    "number": 64,
+    "name": "Starmie",
+    "rarity": "Common",
+    "type": "Water",
+    "category": "pokemon",
+    "photoId": "base1-first-064",
+    "note": "Starmie is a common Water-type card illustrated by Keiji Kinebuchi. Check the edition stamp and 102-card set number before comparing listings.",
+    "illustrator": "Keiji Kinebuchi",
+    "hp": 60,
+    "stage": "Stage 1",
+    "attacks": [
+      {
+        "name": "Recover",
+        "cost": [
+          "Water",
+          "Water"
+        ],
+        "energyCost": 2,
+        "damage": ""
+      },
+      {
+        "name": "Star Freeze",
+        "cost": [
+          "Water",
+          "Colorless",
+          "Colorless"
+        ],
+        "energyCost": 3,
+        "damage": "20"
+      }
+    ],
+    "abilities": [],
+    "nationalPokedexNumbers": [
+      121
+    ],
+    "level": "28",
+    "evolvesFrom": "Staryu",
+    "powers": [],
+    "weaknesses": [
+      {
+        "type": "Lightning",
+        "value": "×2"
+      }
+    ],
+    "resistances": [],
+    "retreatCost": [
+      "Colorless"
+    ],
+    "convertedRetreatCost": 1,
+    "mechanicsSourceUrl": "https://github.com/PokemonTCG/pokemon-tcg-data/blob/master/cards/en/base1.json",
+    "mechanicsNote": "Historic printed mechanics; not a statement of current competitive legality. Attack damage can depend on effects and coin flips; no full card text or flavor text reproduced."
+  },
+  {
+    "number": 65,
+    "name": "Staryu",
+    "rarity": "Common",
+    "type": "Water",
+    "category": "pokemon",
+    "photoId": "base1-first-065",
+    "note": "Staryu is a common Water-type card illustrated by Keiji Kinebuchi. Check the edition stamp and 102-card set number before comparing listings.",
+    "illustrator": "Keiji Kinebuchi",
+    "hp": 40,
+    "stage": "Basic",
+    "attacks": [
+      {
+        "name": "Slap",
+        "cost": [
+          "Water"
+        ],
+        "energyCost": 1,
+        "damage": "20"
+      }
+    ],
+    "abilities": [],
+    "nationalPokedexNumbers": [
+      120
+    ],
+    "level": "15",
+    "evolvesFrom": null,
+    "powers": [],
+    "weaknesses": [
+      {
+        "type": "Lightning",
+        "value": "×2"
+      }
+    ],
+    "resistances": [],
+    "retreatCost": [
+      "Colorless"
+    ],
+    "convertedRetreatCost": 1,
+    "mechanicsSourceUrl": "https://github.com/PokemonTCG/pokemon-tcg-data/blob/master/cards/en/base1.json",
+    "mechanicsNote": "Historic printed mechanics; not a statement of current competitive legality. Attack damage can depend on effects and coin flips; no full card text or flavor text reproduced."
+  },
+  {
+    "number": 66,
+    "name": "Tangela",
+    "rarity": "Common",
+    "type": "Grass",
+    "category": "pokemon",
+    "photoId": "base1-first-066",
+    "note": "Tangela is a common Grass-type card illustrated by Mitsuhiro Arita. Check the edition stamp and 102-card set number before comparing listings.",
+    "illustrator": "Mitsuhiro Arita",
+    "hp": 50,
+    "stage": "Basic",
+    "attacks": [
+      {
+        "name": "Bind",
+        "cost": [
+          "Grass",
+          "Colorless"
+        ],
+        "energyCost": 2,
+        "damage": "20"
+      },
+      {
+        "name": "Poisonpowder",
+        "cost": [
+          "Grass",
+          "Grass",
+          "Grass"
+        ],
+        "energyCost": 3,
+        "damage": "20"
+      }
+    ],
+    "abilities": [],
+    "nationalPokedexNumbers": [
+      114
+    ],
+    "level": "8",
+    "evolvesFrom": null,
+    "powers": [],
+    "weaknesses": [
+      {
+        "type": "Fire",
+        "value": "×2"
+      }
+    ],
+    "resistances": [],
+    "retreatCost": [
+      "Colorless",
+      "Colorless"
+    ],
+    "convertedRetreatCost": 2,
+    "mechanicsSourceUrl": "https://github.com/PokemonTCG/pokemon-tcg-data/blob/master/cards/en/base1.json",
+    "mechanicsNote": "Historic printed mechanics; not a statement of current competitive legality. Attack damage can depend on effects and coin flips; no full card text or flavor text reproduced."
+  },
+  {
+    "number": 67,
+    "name": "Voltorb",
+    "rarity": "Common",
+    "type": "Lightning",
+    "category": "pokemon",
+    "photoId": "base1-first-067",
+    "note": "Voltorb is a common Lightning-type card illustrated by Keiji Kinebuchi. Check the edition stamp and 102-card set number before comparing listings.",
+    "illustrator": "Keiji Kinebuchi",
+    "hp": 40,
+    "stage": "Basic",
+    "attacks": [
+      {
+        "name": "Tackle",
+        "cost": [
+          "Colorless"
+        ],
+        "energyCost": 1,
+        "damage": "10"
+      }
+    ],
+    "abilities": [],
+    "nationalPokedexNumbers": [
+      100
+    ],
+    "level": "10",
+    "evolvesFrom": null,
+    "powers": [],
+    "weaknesses": [
+      {
+        "type": "Fighting",
+        "value": "×2"
+      }
+    ],
+    "resistances": [],
+    "retreatCost": [
+      "Colorless"
+    ],
+    "convertedRetreatCost": 1,
+    "mechanicsSourceUrl": "https://github.com/PokemonTCG/pokemon-tcg-data/blob/master/cards/en/base1.json",
+    "mechanicsNote": "Historic printed mechanics; not a statement of current competitive legality. Attack damage can depend on effects and coin flips; no full card text or flavor text reproduced."
+  },
+  {
+    "number": 68,
+    "name": "Vulpix",
+    "rarity": "Common",
+    "type": "Fire",
+    "category": "pokemon",
+    "photoId": "base1-first-068",
+    "note": "The unusual “HP 50” ordering is widespread on early Vulpix and is not by itself an exceptional rarity. Blue Dot / Blue Spot examples are a separately documented printing variety.",
+    "illustrator": "Ken Sugimori",
+    "hp": 50,
+    "stage": "Basic",
+    "attacks": [
+      {
+        "name": "Confuse Ray",
+        "cost": [
+          "Fire",
+          "Fire"
+        ],
+        "energyCost": 2,
+        "damage": "10"
+      }
+    ],
+    "abilities": [],
+    "nationalPokedexNumbers": [
+      37
+    ],
+    "level": "11",
+    "evolvesFrom": null,
+    "powers": [],
+    "weaknesses": [
+      {
+        "type": "Water",
+        "value": "×2"
+      }
+    ],
+    "resistances": [],
+    "retreatCost": [
+      "Colorless"
+    ],
+    "convertedRetreatCost": 1,
+    "mechanicsSourceUrl": "https://github.com/PokemonTCG/pokemon-tcg-data/blob/master/cards/en/base1.json",
+    "mechanicsNote": "Historic printed mechanics; not a statement of current competitive legality. Attack damage can depend on effects and coin flips; no full card text or flavor text reproduced."
+  },
+  {
+    "number": 69,
+    "name": "Weedle",
+    "rarity": "Common",
+    "type": "Grass",
+    "category": "pokemon",
+    "photoId": "base1-first-069",
+    "note": "Weedle is a common Grass-type card illustrated by Mitsuhiro Arita. Check the edition stamp and 102-card set number before comparing listings.",
+    "illustrator": "Mitsuhiro Arita",
+    "hp": 40,
+    "stage": "Basic",
+    "attacks": [
+      {
+        "name": "Poison Sting",
+        "cost": [
+          "Grass"
+        ],
+        "energyCost": 1,
+        "damage": "10"
+      }
+    ],
+    "abilities": [],
+    "nationalPokedexNumbers": [
+      13
+    ],
+    "level": "12",
+    "evolvesFrom": null,
+    "powers": [],
+    "weaknesses": [
+      {
+        "type": "Fire",
+        "value": "×2"
+      }
+    ],
+    "resistances": [],
+    "retreatCost": [
+      "Colorless"
+    ],
+    "convertedRetreatCost": 1,
+    "mechanicsSourceUrl": "https://github.com/PokemonTCG/pokemon-tcg-data/blob/master/cards/en/base1.json",
+    "mechanicsNote": "Historic printed mechanics; not a statement of current competitive legality. Attack damage can depend on effects and coin flips; no full card text or flavor text reproduced."
+  },
+  {
+    "number": 70,
+    "name": "Clefairy Doll",
+    "rarity": "Rare",
+    "type": "Trainer",
+    "category": "trainer",
+    "photoId": "base1-first-070",
+    "note": "Clefairy Doll belongs to the original set’s Trainer checklist. These layouts do not use the ordinary Pokémon artwork-frame shadow test. Check the stamp, number and copyright line against an authentic same-edition example.",
+    "illustrator": "Keiji Kinebuchi",
+    "hp": 10,
+    "stage": null,
+    "attacks": [],
+    "abilities": [],
+    "nationalPokedexNumbers": [],
+    "level": null,
+    "evolvesFrom": null,
+    "powers": [],
+    "weaknesses": [],
+    "resistances": [],
+    "retreatCost": [],
+    "convertedRetreatCost": 0,
+    "mechanicsSourceUrl": "https://github.com/PokemonTCG/pokemon-tcg-data/blob/master/cards/en/base1.json",
+    "mechanicsNote": "Historic printed mechanics; not a statement of current competitive legality. Attack damage can depend on effects and coin flips; no full card text or flavor text reproduced."
+  },
+  {
+    "number": 71,
+    "name": "Computer Search",
+    "rarity": "Rare",
+    "type": "Trainer",
+    "category": "trainer",
+    "photoId": "base1-first-071",
+    "note": "Computer Search belongs to the original set’s Trainer checklist. These layouts do not use the ordinary Pokémon artwork-frame shadow test. Check the stamp, number and copyright line against an authentic same-edition example.",
+    "illustrator": "Keiji Kinebuchi",
+    "hp": null,
+    "stage": null,
+    "attacks": [],
+    "abilities": [],
+    "nationalPokedexNumbers": [],
+    "level": null,
+    "evolvesFrom": null,
+    "powers": [],
+    "weaknesses": [],
+    "resistances": [],
+    "retreatCost": [],
+    "convertedRetreatCost": 0,
+    "mechanicsSourceUrl": "https://github.com/PokemonTCG/pokemon-tcg-data/blob/master/cards/en/base1.json",
+    "mechanicsNote": "Historic printed mechanics; not a statement of current competitive legality. Attack damage can depend on effects and coin flips; no full card text or flavor text reproduced."
+  },
+  {
+    "number": 72,
+    "name": "Devolution Spray",
+    "rarity": "Rare",
+    "type": "Trainer",
+    "category": "trainer",
+    "photoId": "base1-first-072",
+    "note": "Devolution Spray belongs to the original set’s Trainer checklist. These layouts do not use the ordinary Pokémon artwork-frame shadow test. Check the stamp, number and copyright line against an authentic same-edition example.",
+    "illustrator": "Keiji Kinebuchi",
+    "hp": null,
+    "stage": null,
+    "attacks": [],
+    "abilities": [],
+    "nationalPokedexNumbers": [],
+    "level": null,
+    "evolvesFrom": null,
+    "powers": [],
+    "weaknesses": [],
+    "resistances": [],
+    "retreatCost": [],
+    "convertedRetreatCost": 0,
+    "mechanicsSourceUrl": "https://github.com/PokemonTCG/pokemon-tcg-data/blob/master/cards/en/base1.json",
+    "mechanicsNote": "Historic printed mechanics; not a statement of current competitive legality. Attack damage can depend on effects and coin flips; no full card text or flavor text reproduced."
+  },
+  {
+    "number": 73,
+    "name": "Impostor Professor Oak",
+    "rarity": "Rare",
+    "type": "Trainer",
+    "category": "trainer",
+    "photoId": "base1-first-073",
+    "note": "The printed first-edition card spells the name “Impostor Professor Oak.” Keep the exact card identity when matching datasets and sale titles.",
+    "illustrator": "Ken Sugimori",
+    "hp": null,
+    "stage": null,
+    "attacks": [],
+    "abilities": [],
+    "nationalPokedexNumbers": [],
+    "level": null,
+    "evolvesFrom": null,
+    "powers": [],
+    "weaknesses": [],
+    "resistances": [],
+    "retreatCost": [],
+    "convertedRetreatCost": 0,
+    "mechanicsSourceUrl": "https://github.com/PokemonTCG/pokemon-tcg-data/blob/master/cards/en/base1.json",
+    "mechanicsNote": "Historic printed mechanics; not a statement of current competitive legality. Attack damage can depend on effects and coin flips; no full card text or flavor text reproduced."
+  },
+  {
+    "number": 74,
+    "name": "Item Finder",
+    "rarity": "Rare",
+    "type": "Trainer",
+    "category": "trainer",
+    "photoId": "base1-first-074",
+    "note": "Item Finder belongs to the original set’s Trainer checklist. These layouts do not use the ordinary Pokémon artwork-frame shadow test. Check the stamp, number and copyright line against an authentic same-edition example.",
+    "illustrator": "Keiji Kinebuchi",
+    "hp": null,
+    "stage": null,
+    "attacks": [],
+    "abilities": [],
+    "nationalPokedexNumbers": [],
+    "level": null,
+    "evolvesFrom": null,
+    "powers": [],
+    "weaknesses": [],
+    "resistances": [],
+    "retreatCost": [],
+    "convertedRetreatCost": 0,
+    "mechanicsSourceUrl": "https://github.com/PokemonTCG/pokemon-tcg-data/blob/master/cards/en/base1.json",
+    "mechanicsNote": "Historic printed mechanics; not a statement of current competitive legality. Attack damage can depend on effects and coin flips; no full card text or flavor text reproduced."
+  },
+  {
+    "number": 75,
+    "name": "Lass",
+    "rarity": "Rare",
+    "type": "Trainer",
+    "category": "trainer",
+    "photoId": "base1-first-075",
+    "note": "Lass belongs to the original set’s Trainer checklist. These layouts do not use the ordinary Pokémon artwork-frame shadow test. Check the stamp, number and copyright line against an authentic same-edition example.",
+    "illustrator": "Ken Sugimori",
+    "hp": null,
+    "stage": null,
+    "attacks": [],
+    "abilities": [],
+    "nationalPokedexNumbers": [],
+    "level": null,
+    "evolvesFrom": null,
+    "powers": [],
+    "weaknesses": [],
+    "resistances": [],
+    "retreatCost": [],
+    "convertedRetreatCost": 0,
+    "mechanicsSourceUrl": "https://github.com/PokemonTCG/pokemon-tcg-data/blob/master/cards/en/base1.json",
+    "mechanicsNote": "Historic printed mechanics; not a statement of current competitive legality. Attack damage can depend on effects and coin flips; no full card text or flavor text reproduced."
+  },
+  {
+    "number": 76,
+    "name": "Pokémon Breeder",
+    "rarity": "Rare",
+    "type": "Trainer",
+    "category": "trainer",
+    "photoId": "base1-first-076",
+    "note": "Pokémon Breeder belongs to the original set’s Trainer checklist. These layouts do not use the ordinary Pokémon artwork-frame shadow test. Check the stamp, number and copyright line against an authentic same-edition example.",
+    "illustrator": "Ken Sugimori",
+    "hp": null,
+    "stage": null,
+    "attacks": [],
+    "abilities": [],
+    "nationalPokedexNumbers": [],
+    "level": null,
+    "evolvesFrom": null,
+    "powers": [],
+    "weaknesses": [],
+    "resistances": [],
+    "retreatCost": [],
+    "convertedRetreatCost": 0,
+    "mechanicsSourceUrl": "https://github.com/PokemonTCG/pokemon-tcg-data/blob/master/cards/en/base1.json",
+    "mechanicsNote": "Historic printed mechanics; not a statement of current competitive legality. Attack damage can depend on effects and coin flips; no full card text or flavor text reproduced."
+  },
+  {
+    "number": 77,
+    "name": "Pokémon Trader",
+    "rarity": "Rare",
+    "type": "Trainer",
+    "category": "trainer",
+    "photoId": "base1-first-077",
+    "note": "Pokémon Trader belongs to the original set’s Trainer checklist. These layouts do not use the ordinary Pokémon artwork-frame shadow test. Check the stamp, number and copyright line against an authentic same-edition example.",
+    "illustrator": "Ken Sugimori",
+    "hp": null,
+    "stage": null,
+    "attacks": [],
+    "abilities": [],
+    "nationalPokedexNumbers": [],
+    "level": null,
+    "evolvesFrom": null,
+    "powers": [],
+    "weaknesses": [],
+    "resistances": [],
+    "retreatCost": [],
+    "convertedRetreatCost": 0,
+    "mechanicsSourceUrl": "https://github.com/PokemonTCG/pokemon-tcg-data/blob/master/cards/en/base1.json",
+    "mechanicsNote": "Historic printed mechanics; not a statement of current competitive legality. Attack damage can depend on effects and coin flips; no full card text or flavor text reproduced."
+  },
+  {
+    "number": 78,
+    "name": "Scoop Up",
+    "rarity": "Rare",
+    "type": "Trainer",
+    "category": "trainer",
+    "photoId": "base1-first-078",
+    "note": "Scoop Up belongs to the original set’s Trainer checklist. These layouts do not use the ordinary Pokémon artwork-frame shadow test. Check the stamp, number and copyright line against an authentic same-edition example.",
+    "illustrator": "Keiji Kinebuchi",
+    "hp": null,
+    "stage": null,
+    "attacks": [],
+    "abilities": [],
+    "nationalPokedexNumbers": [],
+    "level": null,
+    "evolvesFrom": null,
+    "powers": [],
+    "weaknesses": [],
+    "resistances": [],
+    "retreatCost": [],
+    "convertedRetreatCost": 0,
+    "mechanicsSourceUrl": "https://github.com/PokemonTCG/pokemon-tcg-data/blob/master/cards/en/base1.json",
+    "mechanicsNote": "Historic printed mechanics; not a statement of current competitive legality. Attack damage can depend on effects and coin flips; no full card text or flavor text reproduced."
+  },
+  {
+    "number": 79,
+    "name": "Super Energy Removal",
+    "rarity": "Rare",
+    "type": "Trainer",
+    "category": "trainer",
+    "photoId": "base1-first-079",
+    "note": "Super Energy Removal belongs to the original set’s Trainer checklist. These layouts do not use the ordinary Pokémon artwork-frame shadow test. Check the stamp, number and copyright line against an authentic same-edition example.",
+    "illustrator": "Keiji Kinebuchi",
+    "hp": null,
+    "stage": null,
+    "attacks": [],
+    "abilities": [],
+    "nationalPokedexNumbers": [],
+    "level": null,
+    "evolvesFrom": null,
+    "powers": [],
+    "weaknesses": [],
+    "resistances": [],
+    "retreatCost": [],
+    "convertedRetreatCost": 0,
+    "mechanicsSourceUrl": "https://github.com/PokemonTCG/pokemon-tcg-data/blob/master/cards/en/base1.json",
+    "mechanicsNote": "Historic printed mechanics; not a statement of current competitive legality. Attack damage can depend on effects and coin flips; no full card text or flavor text reproduced."
+  },
+  {
+    "number": 80,
+    "name": "Defender",
+    "rarity": "Uncommon",
+    "type": "Trainer",
+    "category": "trainer",
+    "photoId": "base1-first-080",
+    "note": "Defender belongs to the original set’s Trainer checklist. These layouts do not use the ordinary Pokémon artwork-frame shadow test. Check the stamp, number and copyright line against an authentic same-edition example.",
+    "illustrator": "Keiji Kinebuchi",
+    "hp": null,
+    "stage": null,
+    "attacks": [],
+    "abilities": [],
+    "nationalPokedexNumbers": [],
+    "level": null,
+    "evolvesFrom": null,
+    "powers": [],
+    "weaknesses": [],
+    "resistances": [],
+    "retreatCost": [],
+    "convertedRetreatCost": 0,
+    "mechanicsSourceUrl": "https://github.com/PokemonTCG/pokemon-tcg-data/blob/master/cards/en/base1.json",
+    "mechanicsNote": "Historic printed mechanics; not a statement of current competitive legality. Attack damage can depend on effects and coin flips; no full card text or flavor text reproduced."
+  },
+  {
+    "number": 81,
+    "name": "Energy Retrieval",
+    "rarity": "Uncommon",
+    "type": "Trainer",
+    "category": "trainer",
+    "photoId": "base1-first-081",
+    "note": "Energy Retrieval belongs to the original set’s Trainer checklist. These layouts do not use the ordinary Pokémon artwork-frame shadow test. Check the stamp, number and copyright line against an authentic same-edition example.",
+    "illustrator": "Keiji Kinebuchi",
+    "hp": null,
+    "stage": null,
+    "attacks": [],
+    "abilities": [],
+    "nationalPokedexNumbers": [],
+    "level": null,
+    "evolvesFrom": null,
+    "powers": [],
+    "weaknesses": [],
+    "resistances": [],
+    "retreatCost": [],
+    "convertedRetreatCost": 0,
+    "mechanicsSourceUrl": "https://github.com/PokemonTCG/pokemon-tcg-data/blob/master/cards/en/base1.json",
+    "mechanicsNote": "Historic printed mechanics; not a statement of current competitive legality. Attack damage can depend on effects and coin flips; no full card text or flavor text reproduced."
+  },
+  {
+    "number": 82,
+    "name": "Full Heal",
+    "rarity": "Uncommon",
+    "type": "Trainer",
+    "category": "trainer",
+    "photoId": "base1-first-082",
+    "note": "Full Heal belongs to the original set’s Trainer checklist. These layouts do not use the ordinary Pokémon artwork-frame shadow test. Check the stamp, number and copyright line against an authentic same-edition example.",
+    "illustrator": "Keiji Kinebuchi",
+    "hp": null,
+    "stage": null,
+    "attacks": [],
+    "abilities": [],
+    "nationalPokedexNumbers": [],
+    "level": null,
+    "evolvesFrom": null,
+    "powers": [],
+    "weaknesses": [],
+    "resistances": [],
+    "retreatCost": [],
+    "convertedRetreatCost": 0,
+    "mechanicsSourceUrl": "https://github.com/PokemonTCG/pokemon-tcg-data/blob/master/cards/en/base1.json",
+    "mechanicsNote": "Historic printed mechanics; not a statement of current competitive legality. Attack damage can depend on effects and coin flips; no full card text or flavor text reproduced."
+  },
+  {
+    "number": 83,
+    "name": "Maintenance",
+    "rarity": "Uncommon",
+    "type": "Trainer",
+    "category": "trainer",
+    "photoId": "base1-first-083",
+    "note": "Maintenance belongs to the original set’s Trainer checklist. These layouts do not use the ordinary Pokémon artwork-frame shadow test. Check the stamp, number and copyright line against an authentic same-edition example.",
+    "illustrator": "Keiji Kinebuchi",
+    "hp": null,
+    "stage": null,
+    "attacks": [],
+    "abilities": [],
+    "nationalPokedexNumbers": [],
+    "level": null,
+    "evolvesFrom": null,
+    "powers": [],
+    "weaknesses": [],
+    "resistances": [],
+    "retreatCost": [],
+    "convertedRetreatCost": 0,
+    "mechanicsSourceUrl": "https://github.com/PokemonTCG/pokemon-tcg-data/blob/master/cards/en/base1.json",
+    "mechanicsNote": "Historic printed mechanics; not a statement of current competitive legality. Attack damage can depend on effects and coin flips; no full card text or flavor text reproduced."
+  },
+  {
+    "number": 84,
+    "name": "PlusPower",
+    "rarity": "Uncommon",
+    "type": "Trainer",
+    "category": "trainer",
+    "photoId": "base1-first-084",
+    "note": "PlusPower belongs to the original set’s Trainer checklist. These layouts do not use the ordinary Pokémon artwork-frame shadow test. Check the stamp, number and copyright line against an authentic same-edition example.",
+    "illustrator": "Keiji Kinebuchi",
+    "hp": null,
+    "stage": null,
+    "attacks": [],
+    "abilities": [],
+    "nationalPokedexNumbers": [],
+    "level": null,
+    "evolvesFrom": null,
+    "powers": [],
+    "weaknesses": [],
+    "resistances": [],
+    "retreatCost": [],
+    "convertedRetreatCost": 0,
+    "mechanicsSourceUrl": "https://github.com/PokemonTCG/pokemon-tcg-data/blob/master/cards/en/base1.json",
+    "mechanicsNote": "Historic printed mechanics; not a statement of current competitive legality. Attack damage can depend on effects and coin flips; no full card text or flavor text reproduced."
+  },
+  {
+    "number": 85,
+    "name": "Pokémon Center",
+    "rarity": "Uncommon",
+    "type": "Trainer",
+    "category": "trainer",
+    "photoId": "base1-first-085",
+    "note": "Pokémon Center belongs to the original set’s Trainer checklist. These layouts do not use the ordinary Pokémon artwork-frame shadow test. Check the stamp, number and copyright line against an authentic same-edition example.",
+    "illustrator": "Keiji Kinebuchi",
+    "hp": null,
+    "stage": null,
+    "attacks": [],
+    "abilities": [],
+    "nationalPokedexNumbers": [],
+    "level": null,
+    "evolvesFrom": null,
+    "powers": [],
+    "weaknesses": [],
+    "resistances": [],
+    "retreatCost": [],
+    "convertedRetreatCost": 0,
+    "mechanicsSourceUrl": "https://github.com/PokemonTCG/pokemon-tcg-data/blob/master/cards/en/base1.json",
+    "mechanicsNote": "Historic printed mechanics; not a statement of current competitive legality. Attack damage can depend on effects and coin flips; no full card text or flavor text reproduced."
+  },
+  {
+    "number": 86,
+    "name": "Pokémon Flute",
+    "rarity": "Uncommon",
+    "type": "Trainer",
+    "category": "trainer",
+    "photoId": "base1-first-086",
+    "note": "Pokémon Flute belongs to the original set’s Trainer checklist. These layouts do not use the ordinary Pokémon artwork-frame shadow test. Check the stamp, number and copyright line against an authentic same-edition example.",
+    "illustrator": "Keiji Kinebuchi",
+    "hp": null,
+    "stage": null,
+    "attacks": [],
+    "abilities": [],
+    "nationalPokedexNumbers": [],
+    "level": null,
+    "evolvesFrom": null,
+    "powers": [],
+    "weaknesses": [],
+    "resistances": [],
+    "retreatCost": [],
+    "convertedRetreatCost": 0,
+    "mechanicsSourceUrl": "https://github.com/PokemonTCG/pokemon-tcg-data/blob/master/cards/en/base1.json",
+    "mechanicsNote": "Historic printed mechanics; not a statement of current competitive legality. Attack damage can depend on effects and coin flips; no full card text or flavor text reproduced."
+  },
+  {
+    "number": 87,
+    "name": "Pokédex",
+    "rarity": "Uncommon",
+    "type": "Trainer",
+    "category": "trainer",
+    "photoId": "base1-first-087",
+    "note": "Pokédex belongs to the original set’s Trainer checklist. These layouts do not use the ordinary Pokémon artwork-frame shadow test. Check the stamp, number and copyright line against an authentic same-edition example.",
+    "illustrator": "Keiji Kinebuchi",
+    "hp": null,
+    "stage": null,
+    "attacks": [],
+    "abilities": [],
+    "nationalPokedexNumbers": [],
+    "level": null,
+    "evolvesFrom": null,
+    "powers": [],
+    "weaknesses": [],
+    "resistances": [],
+    "retreatCost": [],
+    "convertedRetreatCost": 0,
+    "mechanicsSourceUrl": "https://github.com/PokemonTCG/pokemon-tcg-data/blob/master/cards/en/base1.json",
+    "mechanicsNote": "Historic printed mechanics; not a statement of current competitive legality. Attack damage can depend on effects and coin flips; no full card text or flavor text reproduced."
+  },
+  {
+    "number": 88,
+    "name": "Professor Oak",
+    "rarity": "Uncommon",
+    "type": "Trainer",
+    "category": "trainer",
+    "photoId": "base1-first-088",
+    "note": "Professor Oak belongs to the original set’s Trainer checklist. These layouts do not use the ordinary Pokémon artwork-frame shadow test. Check the stamp, number and copyright line against an authentic same-edition example.",
+    "illustrator": "Ken Sugimori",
+    "hp": null,
+    "stage": null,
+    "attacks": [],
+    "abilities": [],
+    "nationalPokedexNumbers": [],
+    "level": null,
+    "evolvesFrom": null,
+    "powers": [],
+    "weaknesses": [],
+    "resistances": [],
+    "retreatCost": [],
+    "convertedRetreatCost": 0,
+    "mechanicsSourceUrl": "https://github.com/PokemonTCG/pokemon-tcg-data/blob/master/cards/en/base1.json",
+    "mechanicsNote": "Historic printed mechanics; not a statement of current competitive legality. Attack damage can depend on effects and coin flips; no full card text or flavor text reproduced."
+  },
+  {
+    "number": 89,
+    "name": "Revive",
+    "rarity": "Uncommon",
+    "type": "Trainer",
+    "category": "trainer",
+    "photoId": "base1-first-089",
+    "note": "Revive belongs to the original set’s Trainer checklist. These layouts do not use the ordinary Pokémon artwork-frame shadow test. Check the stamp, number and copyright line against an authentic same-edition example.",
+    "illustrator": "Keiji Kinebuchi",
+    "hp": null,
+    "stage": null,
+    "attacks": [],
+    "abilities": [],
+    "nationalPokedexNumbers": [],
+    "level": null,
+    "evolvesFrom": null,
+    "powers": [],
+    "weaknesses": [],
+    "resistances": [],
+    "retreatCost": [],
+    "convertedRetreatCost": 0,
+    "mechanicsSourceUrl": "https://github.com/PokemonTCG/pokemon-tcg-data/blob/master/cards/en/base1.json",
+    "mechanicsNote": "Historic printed mechanics; not a statement of current competitive legality. Attack damage can depend on effects and coin flips; no full card text or flavor text reproduced."
+  },
+  {
+    "number": 90,
+    "name": "Super Potion",
+    "rarity": "Uncommon",
+    "type": "Trainer",
+    "category": "trainer",
+    "photoId": "base1-first-090",
+    "note": "Super Potion belongs to the original set’s Trainer checklist. These layouts do not use the ordinary Pokémon artwork-frame shadow test. Check the stamp, number and copyright line against an authentic same-edition example.",
+    "illustrator": "Keiji Kinebuchi",
+    "hp": null,
+    "stage": null,
+    "attacks": [],
+    "abilities": [],
+    "nationalPokedexNumbers": [],
+    "level": null,
+    "evolvesFrom": null,
+    "powers": [],
+    "weaknesses": [],
+    "resistances": [],
+    "retreatCost": [],
+    "convertedRetreatCost": 0,
+    "mechanicsSourceUrl": "https://github.com/PokemonTCG/pokemon-tcg-data/blob/master/cards/en/base1.json",
+    "mechanicsNote": "Historic printed mechanics; not a statement of current competitive legality. Attack damage can depend on effects and coin flips; no full card text or flavor text reproduced."
+  },
+  {
+    "number": 91,
+    "name": "Bill",
+    "rarity": "Common",
+    "type": "Trainer",
+    "category": "trainer",
+    "photoId": "base1-first-091",
+    "note": "Bill belongs to the original set’s Trainer checklist. These layouts do not use the ordinary Pokémon artwork-frame shadow test. Check the stamp, number and copyright line against an authentic same-edition example.",
+    "illustrator": "Ken Sugimori",
+    "hp": null,
+    "stage": null,
+    "attacks": [],
+    "abilities": [],
+    "nationalPokedexNumbers": [],
+    "level": null,
+    "evolvesFrom": null,
+    "powers": [],
+    "weaknesses": [],
+    "resistances": [],
+    "retreatCost": [],
+    "convertedRetreatCost": 0,
+    "mechanicsSourceUrl": "https://github.com/PokemonTCG/pokemon-tcg-data/blob/master/cards/en/base1.json",
+    "mechanicsNote": "Historic printed mechanics; not a statement of current competitive legality. Attack damage can depend on effects and coin flips; no full card text or flavor text reproduced."
+  },
+  {
+    "number": 92,
+    "name": "Energy Removal",
+    "rarity": "Common",
+    "type": "Trainer",
+    "category": "trainer",
+    "photoId": "base1-first-092",
+    "note": "Energy Removal belongs to the original set’s Trainer checklist. These layouts do not use the ordinary Pokémon artwork-frame shadow test. Check the stamp, number and copyright line against an authentic same-edition example.",
+    "illustrator": "Keiji Kinebuchi",
+    "hp": null,
+    "stage": null,
+    "attacks": [],
+    "abilities": [],
+    "nationalPokedexNumbers": [],
+    "level": null,
+    "evolvesFrom": null,
+    "powers": [],
+    "weaknesses": [],
+    "resistances": [],
+    "retreatCost": [],
+    "convertedRetreatCost": 0,
+    "mechanicsSourceUrl": "https://github.com/PokemonTCG/pokemon-tcg-data/blob/master/cards/en/base1.json",
+    "mechanicsNote": "Historic printed mechanics; not a statement of current competitive legality. Attack damage can depend on effects and coin flips; no full card text or flavor text reproduced."
+  },
+  {
+    "number": 93,
+    "name": "Gust of Wind",
+    "rarity": "Common",
+    "type": "Trainer",
+    "category": "trainer",
+    "photoId": "base1-first-093",
+    "note": "Gust of Wind belongs to the original set’s Trainer checklist. These layouts do not use the ordinary Pokémon artwork-frame shadow test. Check the stamp, number and copyright line against an authentic same-edition example.",
+    "illustrator": "Keiji Kinebuchi",
+    "hp": null,
+    "stage": null,
+    "attacks": [],
+    "abilities": [],
+    "nationalPokedexNumbers": [],
+    "level": null,
+    "evolvesFrom": null,
+    "powers": [],
+    "weaknesses": [],
+    "resistances": [],
+    "retreatCost": [],
+    "convertedRetreatCost": 0,
+    "mechanicsSourceUrl": "https://github.com/PokemonTCG/pokemon-tcg-data/blob/master/cards/en/base1.json",
+    "mechanicsNote": "Historic printed mechanics; not a statement of current competitive legality. Attack damage can depend on effects and coin flips; no full card text or flavor text reproduced."
+  },
+  {
+    "number": 94,
+    "name": "Potion",
+    "rarity": "Common",
+    "type": "Trainer",
+    "category": "trainer",
+    "photoId": "base1-first-094",
+    "note": "Potion belongs to the original set’s Trainer checklist. These layouts do not use the ordinary Pokémon artwork-frame shadow test. Check the stamp, number and copyright line against an authentic same-edition example.",
+    "illustrator": "Keiji Kinebuchi",
+    "hp": null,
+    "stage": null,
+    "attacks": [],
+    "abilities": [],
+    "nationalPokedexNumbers": [],
+    "level": null,
+    "evolvesFrom": null,
+    "powers": [],
+    "weaknesses": [],
+    "resistances": [],
+    "retreatCost": [],
+    "convertedRetreatCost": 0,
+    "mechanicsSourceUrl": "https://github.com/PokemonTCG/pokemon-tcg-data/blob/master/cards/en/base1.json",
+    "mechanicsNote": "Historic printed mechanics; not a statement of current competitive legality. Attack damage can depend on effects and coin flips; no full card text or flavor text reproduced."
+  },
+  {
+    "number": 95,
+    "name": "Switch",
+    "rarity": "Common",
+    "type": "Trainer",
+    "category": "trainer",
+    "photoId": "base1-first-095",
+    "note": "Switch belongs to the original set’s Trainer checklist. These layouts do not use the ordinary Pokémon artwork-frame shadow test. Check the stamp, number and copyright line against an authentic same-edition example.",
+    "illustrator": "Keiji Kinebuchi",
+    "hp": null,
+    "stage": null,
+    "attacks": [],
+    "abilities": [],
+    "nationalPokedexNumbers": [],
+    "level": null,
+    "evolvesFrom": null,
+    "powers": [],
+    "weaknesses": [],
+    "resistances": [],
+    "retreatCost": [],
+    "convertedRetreatCost": 0,
+    "mechanicsSourceUrl": "https://github.com/PokemonTCG/pokemon-tcg-data/blob/master/cards/en/base1.json",
+    "mechanicsNote": "Historic printed mechanics; not a statement of current competitive legality. Attack damage can depend on effects and coin flips; no full card text or flavor text reproduced."
+  },
+  {
+    "number": 96,
+    "name": "Double Colorless Energy",
+    "rarity": "Uncommon",
+    "type": "Energy",
+    "category": "energy",
+    "photoId": "base1-first-096",
+    "note": "Double Colorless Energy is the seventh Energy design and an uncommon. The six numbered cards that follow are Basic Energy with no printed rarity symbol.",
+    "illustrator": "Keiji Kinebuchi",
+    "hp": null,
+    "stage": "Special",
+    "attacks": [],
+    "abilities": [],
+    "nationalPokedexNumbers": [],
+    "level": null,
+    "evolvesFrom": null,
+    "powers": [],
+    "weaknesses": [],
+    "resistances": [],
+    "retreatCost": [],
+    "convertedRetreatCost": 0,
+    "mechanicsSourceUrl": "https://github.com/PokemonTCG/pokemon-tcg-data/blob/master/cards/en/base1.json",
+    "mechanicsNote": "Historic printed mechanics; not a statement of current competitive legality. Attack damage can depend on effects and coin flips; no full card text or flavor text reproduced."
+  },
+  {
+    "number": 97,
+    "name": "Fighting Energy",
+    "rarity": "Basic Energy",
+    "type": "Energy",
+    "category": "energy",
+    "photoId": "base1-first-097",
+    "note": "One of the six Basic Energy designs that finish the numbered checklist. These cards have no printed rarity symbol; the absence is normal. Energy cards need their own stamp and copyright checks, not the Pokémon artwork-frame test.",
+    "illustrator": "Keiji Kinebuchi",
+    "hp": null,
+    "stage": "Basic",
+    "attacks": [],
+    "abilities": [],
+    "nationalPokedexNumbers": [],
+    "level": null,
+    "evolvesFrom": null,
+    "powers": [],
+    "weaknesses": [],
+    "resistances": [],
+    "retreatCost": [],
+    "convertedRetreatCost": 0,
+    "mechanicsSourceUrl": "https://github.com/PokemonTCG/pokemon-tcg-data/blob/master/cards/en/base1.json",
+    "mechanicsNote": "Historic printed mechanics; not a statement of current competitive legality. Attack damage can depend on effects and coin flips; no full card text or flavor text reproduced."
+  },
+  {
+    "number": 98,
+    "name": "Fire Energy",
+    "rarity": "Basic Energy",
+    "type": "Energy",
+    "category": "energy",
+    "photoId": "base1-first-098",
+    "note": "One of the six Basic Energy designs that finish the numbered checklist. These cards have no printed rarity symbol; the absence is normal. Energy cards need their own stamp and copyright checks, not the Pokémon artwork-frame test.",
+    "illustrator": "Keiji Kinebuchi",
+    "hp": null,
+    "stage": "Basic",
+    "attacks": [],
+    "abilities": [],
+    "nationalPokedexNumbers": [],
+    "level": null,
+    "evolvesFrom": null,
+    "powers": [],
+    "weaknesses": [],
+    "resistances": [],
+    "retreatCost": [],
+    "convertedRetreatCost": 0,
+    "mechanicsSourceUrl": "https://github.com/PokemonTCG/pokemon-tcg-data/blob/master/cards/en/base1.json",
+    "mechanicsNote": "Historic printed mechanics; not a statement of current competitive legality. Attack damage can depend on effects and coin flips; no full card text or flavor text reproduced."
+  },
+  {
+    "number": 99,
+    "name": "Grass Energy",
+    "rarity": "Basic Energy",
+    "type": "Energy",
+    "category": "energy",
+    "photoId": "base1-first-099",
+    "note": "One of the six Basic Energy designs that finish the numbered checklist. These cards have no printed rarity symbol; the absence is normal. Energy cards need their own stamp and copyright checks, not the Pokémon artwork-frame test.",
+    "illustrator": "Keiji Kinebuchi",
+    "hp": null,
+    "stage": "Basic",
+    "attacks": [],
+    "abilities": [],
+    "nationalPokedexNumbers": [],
+    "level": null,
+    "evolvesFrom": null,
+    "powers": [],
+    "weaknesses": [],
+    "resistances": [],
+    "retreatCost": [],
+    "convertedRetreatCost": 0,
+    "mechanicsSourceUrl": "https://github.com/PokemonTCG/pokemon-tcg-data/blob/master/cards/en/base1.json",
+    "mechanicsNote": "Historic printed mechanics; not a statement of current competitive legality. Attack damage can depend on effects and coin flips; no full card text or flavor text reproduced."
+  },
+  {
+    "number": 100,
+    "name": "Lightning Energy",
+    "rarity": "Basic Energy",
+    "type": "Energy",
+    "category": "energy",
+    "photoId": "base1-first-100",
+    "note": "One of the six Basic Energy designs that finish the numbered checklist. These cards have no printed rarity symbol; the absence is normal. Energy cards need their own stamp and copyright checks, not the Pokémon artwork-frame test.",
+    "illustrator": "Keiji Kinebuchi",
+    "hp": null,
+    "stage": "Basic",
+    "attacks": [],
+    "abilities": [],
+    "nationalPokedexNumbers": [],
+    "level": null,
+    "evolvesFrom": null,
+    "powers": [],
+    "weaknesses": [],
+    "resistances": [],
+    "retreatCost": [],
+    "convertedRetreatCost": 0,
+    "mechanicsSourceUrl": "https://github.com/PokemonTCG/pokemon-tcg-data/blob/master/cards/en/base1.json",
+    "mechanicsNote": "Historic printed mechanics; not a statement of current competitive legality. Attack damage can depend on effects and coin flips; no full card text or flavor text reproduced."
+  },
+  {
+    "number": 101,
+    "name": "Psychic Energy",
+    "rarity": "Basic Energy",
+    "type": "Energy",
+    "category": "energy",
+    "photoId": "base1-first-101",
+    "note": "One of the six Basic Energy designs that finish the numbered checklist. These cards have no printed rarity symbol; the absence is normal. Energy cards need their own stamp and copyright checks, not the Pokémon artwork-frame test.",
+    "illustrator": "Keiji Kinebuchi",
+    "hp": null,
+    "stage": "Basic",
+    "attacks": [],
+    "abilities": [],
+    "nationalPokedexNumbers": [],
+    "level": null,
+    "evolvesFrom": null,
+    "powers": [],
+    "weaknesses": [],
+    "resistances": [],
+    "retreatCost": [],
+    "convertedRetreatCost": 0,
+    "mechanicsSourceUrl": "https://github.com/PokemonTCG/pokemon-tcg-data/blob/master/cards/en/base1.json",
+    "mechanicsNote": "Historic printed mechanics; not a statement of current competitive legality. Attack damage can depend on effects and coin flips; no full card text or flavor text reproduced."
+  },
+  {
+    "number": 102,
+    "name": "Water Energy",
+    "rarity": "Basic Energy",
+    "type": "Energy",
+    "category": "energy",
+    "photoId": "base1-first-102",
+    "note": "One of the six Basic Energy designs that finish the numbered checklist. These cards have no printed rarity symbol; the absence is normal. Energy cards need their own stamp and copyright checks, not the Pokémon artwork-frame test.",
+    "illustrator": "Keiji Kinebuchi",
+    "hp": null,
+    "stage": "Basic",
+    "attacks": [],
+    "abilities": [],
+    "nationalPokedexNumbers": [],
+    "level": null,
+    "evolvesFrom": null,
+    "powers": [],
+    "weaknesses": [],
+    "resistances": [],
+    "retreatCost": [],
+    "convertedRetreatCost": 0,
+    "mechanicsSourceUrl": "https://github.com/PokemonTCG/pokemon-tcg-data/blob/master/cards/en/base1.json",
+    "mechanicsNote": "Historic printed mechanics; not a statement of current competitive legality. Attack damage can depend on effects and coin flips; no full card text or flavor text reproduced."
+  }
+]
