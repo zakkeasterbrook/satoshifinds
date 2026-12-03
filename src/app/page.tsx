@@ -4,6 +4,7 @@ import Image from "next/image";
 import EmailSignup from "../components/EmailSignup";
 import DiscoveryPostImage from "../components/DiscoveryPostImage";
 import HomeShoppingPicks from "../components/HomeShoppingPicks";
+import ArrowUpRight from "../components/base-set/ArrowUpRight";
 import { getVisibleBlogPosts } from "../lib/blog";
 import { cards, coverageLabel } from "../lib/pikachu";
 import { defaultTitle, pageMetadata } from "../lib/page-metadata";
@@ -106,7 +107,7 @@ export default function Home() {
             <h2 id="base-set-museum-title">One small stamp.<br /><em>An entire world.</em></h2>
             <p>Enter the English first-edition Base Set. Explore every numbered card, trace the history, compare the printings, and follow the evidence behind the auction headlines.</p>
             <ul className={styles.museumFeatureFacts}><li><strong>102</strong> numbered cards</li><li><strong>16</strong> holo Pokémon</li><li>Interactive edition &amp; PSA exhibits</li></ul>
-            <div className={styles.actions}><Link className={styles.lightButton} href={`/blog/${museumPost.slug}`}>Enter the Base Set museum <span aria-hidden="true">↗</span></Link><Link className={styles.inlineLink} href={`/blog/${museumPost.slug}#the-complete-102-card-collection`}>Browse the cards</Link></div>
+            <div className={styles.actions}><Link className={styles.lightButton} href={`/blog/${museumPost.slug}`}>Enter the Base Set museum <span aria-hidden="true"><ArrowUpRight /></span></Link><Link className={styles.inlineLink} href={`/blog/${museumPost.slug}#the-complete-102-card-collection`}>Browse the cards</Link></div>
           </div>
           <DiscoveryPostImage post={museumPost} href={`/blog/${museumPost.slug}`} label="Enter the English first-edition Base Set museum" className={styles.museumFeatureArt} sizes="(max-width: 760px) calc(100vw - 40px), 580px" />
         </div>

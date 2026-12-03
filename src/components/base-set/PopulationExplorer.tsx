@@ -2,6 +2,7 @@
 
 import { useId, useRef, useState } from "react";
 import type { CSSProperties } from "react";
+import ArrowUpRight from "./ArrowUpRight";
 import styles from "./Museum.module.css";
 
 export type PopulationRecord = {
@@ -71,7 +72,7 @@ export default function PopulationExplorer({ records, researchedAt, reportUrl }:
         <p className={styles.snapshotDate}>PUBLIC-PAGE SNAPSHOT · RETRIEVED {dateLabel(researchedAt)}</p>
         <h4>These records are not live or synchronized.</h4>
         <p>PSA’s public pages can show different cached counts. Their underlying update dates were not supplied, and the complete report required sign-in during research. Charizard’s sources disagree: 123 on CardFacts, 125 in 2026 auction records. The table preserves the observed CardFacts count.</p>
-        <a href={reportUrl} target="_blank" rel="noopener noreferrer">Check the official PSA set report ↗</a>
+        <a href={reportUrl} target="_blank" rel="noopener noreferrer">Check the official PSA set report <ArrowUpRight /></a>
       </div>
 
       <div className={styles.populationControls}>
@@ -98,7 +99,7 @@ export default function PopulationExplorer({ records, researchedAt, reportUrl }:
           <p className={styles.selectedPopulation}>{numberFormat.format(gradeCount(selected, grade))}<span>PSA {grade} · displayed population</span></p>
           <dl className={styles.populationGrades}>{([8, 9, 10] as const).map((value) => <div key={value} data-selected={value === grade}><dt>PSA {value}</dt><dd>{numberFormat.format(gradeCount(selected, value))}</dd></div>)}</dl>
           {caveats[selected.number] ? <p className={styles.sourceConflict}><strong>Read this with the number.</strong> {caveats[selected.number]}</p> : <p className={styles.populationExplanation}>A grading record describes submitted cards. It does not establish the print run, the surviving supply, or how many copies are for sale.</p>}
-          <a className={styles.outlineButton} href={selectedSource} target="_blank" rel="noopener noreferrer">Open this grade’s PSA source ↗</a>
+          <a className={styles.outlineButton} href={selectedSource} target="_blank" rel="noopener noreferrer">Open this grade’s PSA source <ArrowUpRight /></a>
           <p className={styles.smallNote}>Retrieved {dateLabel(selected.retrieved)}. Underlying data date unavailable. All-grade total not verified.</p>
         </aside>
       </div>
@@ -106,9 +107,9 @@ export default function PopulationExplorer({ records, researchedAt, reportUrl }:
       <div className={styles.populationFooter}><p>* Sources for Blastoise, Charizard and Machamp need additional context. Select their bars to read it. The other 86 numbered cards are outside this snapshot.</p><button type="button" onClick={downloadSources}>Download the source table ↓</button></div>
       <details className={styles.populationTable}>
         <summary>Compare all three grades and their sources</summary>
-        <div className={styles.checklistTable}><table><caption>Public PSA page observations retrieved {dateLabel(researchedAt)}. Unsynchronized; underlying update dates unknown.</caption><thead><tr><th scope="col">Card</th><th scope="col">PSA 8</th><th scope="col">PSA 9</th><th scope="col">PSA 10</th><th scope="col">Source</th></tr></thead><tbody>{records.map((record) => <tr key={record.number}><th scope="row">{String(record.number).padStart(2, "0")} · {record.name}{caveats[record.number] ? " *" : ""}</th><td>{numberFormat.format(record.psa8)}</td><td>{numberFormat.format(record.psa9)}</td><td>{numberFormat.format(record.psa10)}</td><td><a href={record.sourceUrl} target="_blank" rel="noopener noreferrer">PSA ↗</a>{record.number === 8 ? <> · <a href={record.sources?.find((source) => source.grade === 8)?.url} target="_blank" rel="noopener noreferrer">PSA 8 source ↗</a></> : null}</td></tr>)}</tbody></table></div>
+        <div className={styles.checklistTable}><table><caption>Public PSA page observations retrieved {dateLabel(researchedAt)}. Unsynchronized; underlying update dates unknown.</caption><thead><tr><th scope="col">Card</th><th scope="col">PSA 8</th><th scope="col">PSA 9</th><th scope="col">PSA 10</th><th scope="col">Source</th></tr></thead><tbody>{records.map((record) => <tr key={record.number}><th scope="row">{String(record.number).padStart(2, "0")} · {record.name}{caveats[record.number] ? " *" : ""}</th><td>{numberFormat.format(record.psa8)}</td><td>{numberFormat.format(record.psa9)}</td><td>{numberFormat.format(record.psa10)}</td><td><a href={record.sourceUrl} target="_blank" rel="noopener noreferrer">PSA <ArrowUpRight /></a>{record.number === 8 ? <> · <a href={record.sources?.find((source) => source.grade === 8)?.url} target="_blank" rel="noopener noreferrer">PSA 8 source <ArrowUpRight /></a></> : null}</td></tr>)}</tbody></table></div>
       </details>
-      <div className={styles.populationMethod}><a href="https://www.psacard.com/articles/articleview/3631/market-report-population-perspective" target="_blank" rel="noopener noreferrer">PSA explains population limitations ↗</a><a href="/tools/population">Read our population guide →</a></div>
+      <div className={styles.populationMethod}><a href="https://www.psacard.com/articles/articleview/3631/market-report-population-perspective" target="_blank" rel="noopener noreferrer">PSA explains population limitations <ArrowUpRight /></a><a href="/tools/population">Read our population guide →</a></div>
     </div>
   );
 }

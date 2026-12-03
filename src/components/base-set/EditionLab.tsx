@@ -2,6 +2,7 @@
 
 import { useId, useRef, useState } from "react";
 import type { KeyboardEvent } from "react";
+import ArrowUpRight from "./ArrowUpRight";
 import styles from "./Museum.module.css";
 
 const printings = [
@@ -135,8 +136,8 @@ export default function EditionLab() {
       <p className={styles.editionScope}><strong>Use the right test for the right card.</strong> This frame comparison applies to Pokémon cards. Trainers and Energy have different layouts and stamp positions. These visual clues identify a printing; they cannot, on their own, authenticate a card.</p>
       <div className={styles.exhibitSources}>
         <span>Follow the evidence</span>
-        <a href="https://www.cgcgrading.com/news/articles/pokemon-first-editions-3RuIuDcH5mM8koeRHgmzrx/" target="_blank" rel="noopener noreferrer">CGC: first-edition identification ↗</a>
-        <a href="https://www.psacard.com/psasetregistry/tcg/famous-figures/pokemon-machamp-master-set/composition/22158" target="_blank" rel="noopener noreferrer">PSA: separate Machamp printings ↗</a>
+        <a href="https://www.cgcgrading.com/news/articles/pokemon-first-editions-3RuIuDcH5mM8koeRHgmzrx/" target="_blank" rel="noopener noreferrer">CGC: first-edition identification <ArrowUpRight /></a>
+        <a href="https://www.psacard.com/psasetregistry/tcg/famous-figures/pokemon-machamp-master-set/composition/22158" target="_blank" rel="noopener noreferrer">PSA: separate Machamp printings <ArrowUpRight /></a>
       </div>
     </div>
   );

@@ -13,6 +13,7 @@ import CardCatalog from "./CardCatalog";
 import EditionLab from "./EditionLab";
 import PopulationExplorer from "./PopulationExplorer";
 import ReadingRail from "./ReadingRail";
+import ArrowUpRight from "./ArrowUpRight";
 import type { MuseumCard, MuseumChapter } from "./types";
 import styles from "./Museum.module.css";
 
@@ -172,7 +173,7 @@ export default function BaseSetMuseum({ post, shareUrl, shareImage }: { post: Bl
               <p className={styles.eyebrow}><span className={styles.heroStar} aria-hidden="true">✦</span> A SATOSHI FINDS COLLECTOR’S REFERENCE</p>
               <h1>{title}{subtitle ? <em>{subtitle}</em> : null}</h1>
               <p className={styles.heroDescription}>{post.description}</p>
-              <div className={styles.heroActions}><a className={styles.goldButton} href={`#${firstChapter}`}>Enter the story <span aria-hidden="true">↗</span></a><a className={styles.heroTextLink} href={`#${COLLECTION_ID}`}>Explore all 102 cards <span aria-hidden="true">↓</span></a></div>
+              <div className={styles.heroActions}><a className={styles.goldButton} href={`#${firstChapter}`}>Enter the story <span aria-hidden="true"><ArrowUpRight /></span></a><a className={styles.heroTextLink} href={`#${COLLECTION_ID}`}>Explore all 102 cards <span aria-hidden="true">↓</span></a></div>
               <p className={styles.heroByline}>By {post.author}<span aria-hidden="true">·</span>{post.minutes} min read<span aria-hidden="true">·</span><time dateTime={date}>Reviewed {reviewed}</time></p>
             </div>
             <div className={styles.heroVisual}>
@@ -198,7 +199,7 @@ export default function BaseSetMuseum({ post, shareUrl, shareImage }: { post: Bl
 
       <div className={styles.museumOrientation}>
         <p><span className={styles.eyebrow}>TAKE THE LONG WAY THROUGH</span>A story to read. A collection to explore. Sources to follow.</p>
-        <div><a href={`#${EDITION_ID}`}>Identify a printing <span aria-hidden="true">↗</span></a><a href={`#${POPULATION_ID}`}>Explore the PSA snapshot <span aria-hidden="true">↗</span></a><a href={`#${COLLECTION_ID}`}>Build your checklist <span aria-hidden="true">↗</span></a></div>
+        <div><a href={`#${EDITION_ID}`}>Identify a printing <span aria-hidden="true"><ArrowUpRight /></span></a><a href={`#${POPULATION_ID}`}>Explore the PSA snapshot <span aria-hidden="true"><ArrowUpRight /></span></a><a href={`#${COLLECTION_ID}`}>Build your checklist <span aria-hidden="true"><ArrowUpRight /></span></a></div>
       </div>
 
       <article id="museum-story" className={styles.story} aria-label={post.title}>
