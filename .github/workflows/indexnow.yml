@@ -1,32 +1,54 @@
 name: IndexNow ping
-# After main changes, wait for Vercel's production deploy, then tell Bing/Yandex
-# (IndexNow) which URLs changed. Free; no secrets needed.
+# Vercel documents this event after a successful deployment. Production only;
+# manual dispatch/CLI remains available for deployments outside the Git integration.
+# https://vercel.com/docs/git/vercel-for-github#repository-dispatch-events
 on:
-  push:
-    branches: [main]
-    paths: ["content/**", "src/**", "data/**", "public/**"]
+  repository_dispatch:
+    types: [vercel.deployment.success]
   workflow_dispatch:
     inputs:
+      urls:
+        description: "Optional changed paths/URLs, separated by commas or whitespace"
+        type: string
+        default: ""
       all:
-        description: "Submit every sitemap URL"
+        description: "Explicitly submit every sitemap URL (leave off for changed URLs)"
         type: boolean
         default: false
+concurrency:
+  group: indexnow-production
+  cancel-in-progress: false
 jobs:
   ping:
+    if: github.event_name == 'workflow_dispatch' || github.event.client_payload.environment == 'production'
     runs-on: ubuntu-latest
-    timeout-minutes: 20
+    timeout-minutes: 10
     steps:
       - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.event.client_payload.git.sha || github.sha }}
       - uses: actions/setup-node@v4
         with:
           node-version: 22
-      - name: Wait for production deploy
-        if: github.event_name == 'push'
-        run: sleep 480
-      - name: Submit to IndexNow (retries while the deploy finishes)
+      - name: Submit changed production URLs to IndexNow
+        env:
+          CHANGED_URLS: ${{ inputs.urls }}
+          SUBMIT_ALL: ${{ inputs.all }}
         run: |
-          for attempt in 1 2 3; do
-            node scripts/indexnow.mjs ${{ inputs.all && '--all' || '' }} && exit 0
-            echo "Attempt $attempt failed; retrying in 4 minutes"; sleep 240
-          done
-          exit 1
+          node --input-type=module <<'NODE'
+          import { runIndexNow } from './scripts/indexnow.mjs';
+          const args = [];
+          if (process.env.CHANGED_URLS?.trim()) args.push('--urls', process.env.CHANGED_URLS);
+          if (process.env.SUBMIT_ALL === 'true') args.push('--all');
+          let result;
+          for (let attempt = 1; attempt <= 3; attempt += 1) {
+            result = await runIndexNow(args);
+            console.log(JSON.stringify({ attempt, ...result }));
+            if (result.exitCode !== 75 || attempt === 3) break;
+            const delay = Math.max(30, result.retryAfterSeconds ?? 60);
+            // Respect long Retry-After values by deferring instead of retrying early.
+            if (delay > 60) break;
+            await new Promise((resolve) => setTimeout(resolve, delay * 1000));
+          }
+          process.exitCode = result.exitCode;
+          NODE

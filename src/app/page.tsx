@@ -3,6 +3,7 @@ import Link from "next/link";
 import Image from "next/image";
 import EmailSignup from "../components/EmailSignup";
 import DiscoveryPostImage from "../components/DiscoveryPostImage";
+import HomeShoppingPicks from "../components/HomeShoppingPicks";
 import { getVisibleBlogPosts } from "../lib/blog";
 import { cards, coverageLabel } from "../lib/pikachu";
 import { defaultTitle, pageMetadata } from "../lib/page-metadata";
@@ -76,8 +77,8 @@ export default function Home() {
           <h1 id="home-title">Know what<br />you <em>collect.</em></h1>
           <p className={styles.heroDeck}>Look past the listing. Discover the history, examine the details, and make your next collecting decision with better evidence.</p>
           <div className={styles.actions}>
-            <Link className={styles.primaryButton} href="/collections">Explore the archives</Link>
-            <Link className={styles.secondaryButton} href="/buying-guides">Buy with better information</Link>
+            <Link className={styles.primaryButton} href="/shop">Shop collector picks</Link>
+            <Link className={styles.secondaryButton} href="/collections">Explore the archives</Link>
           </div>
           <p className={styles.heroNote}>Real scans. Linked sources. Room for what we don’t yet know.</p>
         </div>
@@ -97,6 +98,7 @@ export default function Home() {
           <figcaption><span>Explore the images, sources, and qualifications in each record.</span><b aria-hidden="true">s.</b></figcaption>
         </figure>
       </section>
+      <HomeShoppingPicks />
       <section className={styles.proofBand} aria-label="Current publication coverage">
         <div className={`${styles.container} ${styles.proofGrid}`}>
           <Link href="/pikachu"><strong>{cards.length}</strong><span>Pikachu archive entries</span></Link>

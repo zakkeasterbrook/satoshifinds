@@ -21,6 +21,7 @@ export async function buildSearchIndex(): Promise<SearchIndexResponse> {
       {type:"tool" as const,id:"tool:buying-cost",title:"Total purchase cost calculator",href:"/tools/buying-cost",subtitle:"Buyer’s premium, shipping, tax and maximum bid",q:"budget bid auction price"},
       {type:"tool" as const,id:"tool:data",title:"Pikachu archive data and downloads",href:"/data",subtitle:"Complete CSV, JSON and source-linked index",q:"data research counts statistics"},
       {type:"tool" as const,id:"tool:buying-guides",title:"Pokémon card buying guides",href:"/buying-guides",subtitle:"Protection, binders, gifts and collecting decisions",q:"buy shop sleeves supplies"},
+      {type:"tool" as const,id:"tool:shop",title:"Shop collector picks",href:"/shop",subtitle:"Product photos, retailer comparisons and buying guides",q:"shop buy gifts pokemon one piece sleeves holders grading binders storage supplies battle academy"},
     ],
     ...getCardSearchIndex(),
     ...posts,

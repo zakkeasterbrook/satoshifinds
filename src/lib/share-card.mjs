@@ -77,6 +77,7 @@ const OWN = {
 
 /** Fixed pages. `path` is the route whose metadata uses the card. Own scans and graphics only, or a ledgered photo. */
 export const PAGE_CARDS = {
+  shop: { path: "/shop", layout: "stat", title: "Find the right gift or collecting supply.", kicker: "SHOP THE FINDS", stat: { value: "Find your fit", label: "Product photos, practical guides and retailer comparisons." }, alt: "Satoshi Finds product picks for gifts, games, card storage, protection and grading." },
   tools: { path: "/tools", layout: "stat", title: "Better questions. Better collecting decisions.", kicker: "FREE COLLECTOR TOOLS", stat: { value: "Know more", label: "Population worksheet. Full purchase cost. Source-linked archive data." }, alt: "Satoshi Finds free collector tools with visible methods." },
   population: { path: "/tools/population", layout: "stat", title: "Put a population number in context.", kicker: "THE POPULATION WORKSHEET", stat: { value: "Pop ≠ print run", label: "Dated observations, explicit scope and downloadable evidence." }, alt: "Population is not a print run. Satoshi Finds population report worksheet." },
   "buying-cost": { path: "/tools/buying-cost", layout: "stat", title: "The price is only the beginning.", kicker: "TOTAL PURCHASE COST CALCULATOR", stat: { value: "Before you bid", label: "Premium, shipping, tax and the maximum item price within your budget." }, alt: "Calculate the full purchase cost before bidding." },

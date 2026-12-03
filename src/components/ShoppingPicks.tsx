@@ -103,7 +103,8 @@ export default function ShoppingPicks({
                       target="_blank"
                       rel={amazon.rel}
                       aria-label={`${action}: ${pick.name} (opens in a new tab)`}
-                      data-product-id={pick.id}
+                      data-growth={pick.amazonLinkType === "product" ? "product_view" : "product_search"}
+                      data-product-id={photo?.id || pick.id}
                       data-placement={placement}
                     >
                       {action}
@@ -115,7 +116,8 @@ export default function ShoppingPicks({
                         target="_blank"
                         rel={ebay.rel}
                         aria-label={`Search eBay: ${pick.name} (opens in a new tab)`}
-                        data-product-id={pick.id}
+                        data-growth="product_search"
+                        data-product-id={photo?.id || pick.id}
                         data-placement={placement}
                       >
                         Search eBay

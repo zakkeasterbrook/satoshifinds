@@ -42,6 +42,7 @@ export default function BlogIndexPage() {
         <p className="hero-deck">Practical collecting guides and research notes, published as they are ready. Follow the evidence, compare the details, and make informed decisions about the cards you collect.</p>
         <nav className={styles.browseLinks} aria-label="Help with your next purchase">
           <span>Ready to choose?</span>
+          <Link href="/shop">Shop collector picks</Link>
           <Link href="/gifts">Find a Pokémon gift</Link>
           <Link href="/buying-guides">Browse buying guides</Link>
           <Link href="/tools/buying-cost">Work out the full cost</Link>

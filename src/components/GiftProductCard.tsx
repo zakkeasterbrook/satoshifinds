@@ -120,7 +120,9 @@ export default function GiftProductCard({ id, placement = "gifts", compact = fal
           href={shopping.href}
           target="_blank"
           rel={shopping.rel}
-          data-growth="marketplace_active"
+          data-growth="product_search"
+          data-product-id={photo?.id || product.id}
+          data-placement={placement}
           aria-label={`Compare ${product.shortName} on eBay (opens a listing search in a new tab)`}
         >
           Compare on eBay

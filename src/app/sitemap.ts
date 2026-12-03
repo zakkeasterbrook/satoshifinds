@@ -8,6 +8,7 @@ import { cards, marketing } from "../lib/pikachu";
 import { getProjects } from "../lib/projects";
 import { isIndexableCount } from "../lib/record-seo.mjs";
 import { getReports } from "../lib/reports";
+import { getPostShoppingPicks } from "../lib/shopping-picks";
 import { siteOrigin } from "../lib/site";
 import { parseContentDate, sourceLastModified } from "../lib/source-dates";
 
@@ -23,6 +24,19 @@ export const revalidate = 3600;
 const PIKACHU_SOURCES = ["src/data/pikachu/cards.json", "src/data/pikachu/details.json", "src/lib/pikachu.ts"];
 const CARDDASS_SOURCES = ["src/data/carddass/catalog.json", "src/data/carddass/specials.json"];
 const PROJECT_SOURCES = ["src/data/projects.generated.json"];
+const PRODUCT_PHOTO_SOURCES = [
+  "data/product-photos.json", "src/lib/product-photos.ts", "src/lib/product-photos-core.mjs",
+  "src/components/ProductPhoto.tsx", "src/components/ProductPhoto.module.css",
+  "src/components/ProductGallery.tsx", "src/components/ProductGallery.module.css",
+  "src/lib/affiliates.ts", "src/lib/affiliates-core.mjs",
+];
+const SHOPPING_PICK_SOURCES = [
+  "src/lib/shopping-picks.ts", "src/components/ShoppingPicks.tsx", "src/components/ShoppingPicks.module.css",
+];
+const GIFT_PRODUCT_SOURCES = [
+  "data/gift-products.json", "src/lib/gift-products.mjs",
+  "src/components/GiftProductCard.tsx", "src/components/GiftProductCard.module.css",
+];
 
 function loc(origin: string, pathname: string) {
   const href = new URL(pathname, origin).href;
@@ -72,12 +86,16 @@ function postVideos(post: { content: string; title: string }) {
   return videos;
 }
 
-function latestPostDate(posts: { updated?: string; date?: string }[]) {
-  const dates = posts
-    .map((post) => parseContentDate(post.updated || post.date))
+function latestDate(...values: (Date | string | undefined)[]) {
+  const dates = values
+    .map((value) => value instanceof Date ? value : parseContentDate(value))
     .filter((date): date is Date => date instanceof Date);
   if (dates.length === 0) return undefined;
   return new Date(Math.max(...dates.map((date) => date.getTime())));
+}
+
+function latestPostDate(posts: { updated?: string; date?: string }[]) {
+  return latestDate(...posts.map((post) => post.updated || post.date));
 }
 
 function checklistSource(slug: string) {
@@ -94,16 +112,21 @@ export default function sitemap(): MetadataRoute.Sitemap {
   const pikachuDate = sourceLastModified(...PIKACHU_SOURCES);
   const carddassDate = sourceLastModified(...CARDDASS_SOURCES);
   const projectDate = sourceLastModified(...PROJECT_SOURCES);
+  const productPhotoDate = sourceLastModified(...PRODUCT_PHOTO_SOURCES);
+  const shoppingPickDate = latestDate(productPhotoDate, sourceLastModified(...SHOPPING_PICK_SOURCES));
+  const giftProductDate = latestDate(productPhotoDate, sourceLastModified(...GIFT_PRODUCT_SOURCES));
+  const productEmbedDate = sourceLastModified("src/components/BlogEmbeds.tsx");
   const reports = getReports();
 
   const pages: Array<{ path: string; lastModified?: Date }> = [
-    { path: "/", lastModified: sourceLastModified("src/app/page.tsx") },
+    { path: "/", lastModified: latestDate(shoppingPickDate, sourceLastModified("src/app/page.tsx", "src/components/HomeShoppingPicks.tsx", "src/components/HomeShoppingPicks.module.css")) },
     { path: "/start", lastModified: sourceLastModified("src/app/start/page.tsx", "src/components/SocialStart.tsx") },
     { path: "/tools", lastModified: sourceLastModified("src/app/tools/page.tsx") },
     { path: "/tools/population", lastModified: sourceLastModified("src/app/tools/population/page.tsx", "src/lib/population-math.mjs") },
     { path: "/tools/buying-cost", lastModified: sourceLastModified("src/app/tools/buying-cost/page.tsx", "src/lib/buying-cost.mjs") },
     { path: "/data", lastModified: sourceLastModified("src/app/data/page.tsx", ...PIKACHU_SOURCES) },
-    { path: "/buying-guides", lastModified: sourceLastModified("src/app/buying-guides/page.tsx") },
+    { path: "/buying-guides", lastModified: latestDate(shoppingPickDate, sourceLastModified("src/app/buying-guides/page.tsx")) },
+    { path: "/shop", lastModified: latestDate(shoppingPickDate, giftProductDate, sourceLastModified("src/app/shop", "src/lib/shop-products.ts", "src/components/ShopExplorer.tsx", "src/components/ShopExplorer.module.css")) },
     { path: "/stories", lastModified: latestPostDate(reports) },
     { path: "/collections", lastModified: projectDate },
     { path: "/pikachu", lastModified: pikachuDate },
@@ -122,7 +145,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     pages.push({ path: "/blog", lastModified: latestPostDate(posts) });
   }
   if (isIndexableCount(guides.length, "/gifts")) {
-    pages.push({ path: "/gifts", lastModified: latestPostDate(guides) });
+    pages.push({ path: "/gifts", lastModified: latestDate(latestPostDate(guides), shoppingPickDate, giftProductDate, sourceLastModified("src/app/gifts")) });
   }
 
   for (const path of indexableHubPaths()) {
@@ -162,7 +185,18 @@ export default function sitemap(): MetadataRoute.Sitemap {
   }
 
   for (const post of posts) {
-    const item = entry(origin, `/blog/${encodeURIComponent(post.slug)}`, post.updated || post.date);
+    // Shared product records change these rendered articles without rewriting
+    // editorial dates. Leave archive records and unrelated posts untouched.
+    const hasProductGallery = /^```product-gallery(?:\s|$)/m.test(post.content);
+    const hasGiftProducts = /^```gift-product(?:\s|$)/m.test(post.content);
+    const lastModified = latestDate(
+      post.updated || post.date,
+      getPostShoppingPicks(post.slug) ? shoppingPickDate : undefined,
+      hasProductGallery ? productPhotoDate : undefined,
+      hasGiftProducts ? giftProductDate : undefined,
+      hasProductGallery || hasGiftProducts ? productEmbedDate : undefined,
+    );
+    const item = entry(origin, `/blog/${encodeURIComponent(post.slug)}`, lastModified);
     const images = postImages(origin, post);
     const videos = postVideos(post);
     if (images.length) item.images = images;

@@ -51,7 +51,23 @@ Verify the form reaches provider validation and confirmation using an authorized
 
 Leave `NEXT_PUBLIC_GROWTH_EVENTS_ENABLED=false` unless the existing Vercel account has custom-event entitlement. [Vercel documents custom events for Pro and Enterprise](https://vercel.com/docs/analytics/custom-events); [current property limits](https://vercel.com/docs/analytics/limits-and-pricing) allow two properties on ordinary Pro. Do not purchase or upgrade a plan merely to activate the flag.
 
-The event name is `Collector <action>`; properties are `page` and, for sponsored links, `merchant`—two at most. Actions cover affiliate clicks, active/sold marketplace links, downloads, following, RSS and newsletter submissions. Do not add email addresses, search terms or calculator inputs. Both Web Analytics and Speed Insights remove URL queries/fragments and suppress events when the browser reports Do Not Track as `1`. Recheck these behaviors after analytics changes.
+Product shopping clicks use fixed event names and exactly two properties: `product_id` and `placement`. These are the canonical catalog identifier and a static editorial placement label, taken from the link's `data-product-id` and `data-placement` attributes. The event URL supplies the page path after query and fragment redaction. Aliases such as `battle-academy` resolve to the same canonical `battle-academy-2024` identifier on photos and merchant buttons.
+
+| Fixed event name | Link action |
+| --- | --- |
+| `Collector shop_ebay_photo` | The product photograph and its exact eBay destination |
+| `Collector shop_ebay_photo_credit` | The photograph's credit link to the same exact destination |
+| `Collector shop_ebay_search` | Compare or search other eBay listings for that product |
+| `Collector shop_amazon_product` | An exact Amazon product page |
+| `Collector shop_amazon_search` | An Amazon product search |
+
+For new product buttons, use `data-growth="product_photo"`, `"product_photo_credit"`, `"product_view"`, or `"product_search"` as appropriate, plus the two editorial attributes above. The tracker derives the merchant from the HTTPS destination hostname and permits only the fixed merchant/action combinations in the table. Product IDs and placements must be lowercase slug labels; missing or invalid labels are not collected. Never populate these attributes from a visitor's text, search, email address or calculator inputs. Normal, keyboard-activated and middle-click navigation is measured without blocking the link.
+
+Other event names remain `Collector <action>` for affiliate clicks, active/sold marketplace links, downloads, following, RSS and newsletter submissions. Their properties are `page` and, for sponsored links, `merchant`—two at most. Newsletter submission measures an attempt, not a confirmed subscriber. Product clicks measure interest, not a completed purchase or credited commission. Keep EPN's transaction and earnings reports as the source for revenue.
+
+Article galleries provide an independently tracked comparison search with `product-gallery-<placement>-<product-id>-compare` as its EPN `customid`. Photographs and their credit links retain the exact approved product or listing destination and their existing `product-photo-<placement>-<product-id>` label. The comparison query comes from the shared curated shop catalog; it does not change the photo's source or imply that every search result is the same offer.
+
+Both Web Analytics and Speed Insights remove URL queries/fragments and suppress events when the browser reports Do Not Track as `1`; the interaction handler also rechecks that preference before sending. Leave the feature flag off when entitlement is not confirmed. Recheck property limits, URL redaction and Do Not Track behavior after analytics changes.
 
 ## Data and editorial upkeep
 

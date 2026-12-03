@@ -86,6 +86,11 @@ export default function SocialStart() {
         <p className={styles.deck}>Find the research behind the post. Explore the original images, follow the sources, and get to know what you collect.</p>
       </header>
 
+      <nav className={styles.shopping} aria-label="Find a gift or collecting supply">
+        <Link href="/shop"><strong>Shop the finds</strong><span>Browse product photos, useful supplies and retailer comparisons.</span></Link>
+        <Link href="/gifts"><strong>Find a Pokémon gift</strong><span>Choose for a player, pack opener or favorite-character fan.</span></Link>
+      </nav>
+
       <section aria-labelledby="start-book-title">
         <Link href="/carddass/read" className={styles.feature}>
           <div className={styles.book}>

@@ -42,6 +42,7 @@
 .budgetList article:first-child { border-top: 0; padding-top: 0; }
 .budgetList strong { font: 1.3rem/1.45 Georgia, serif; }
 .budgetList p { margin: 0; font-size: 1rem; color: #405344; }
+.budgetList .textLink { grid-column: 2; justify-self: start; display: inline-flex; align-items: center; min-height: 2.75rem; }
 .guideGrid { display: grid; grid-template-columns: repeat(3,minmax(0,1fr)); gap: 24px; }
 .guideCard { border: 1px solid #cbd4c2; background: #fcfaf3; min-width: 0; display: flex; flex-direction: column; }
 .guideImage { display: block; overflow: hidden; }
@@ -97,6 +98,7 @@
   .guideCard { display: flex; }
   .guideImage img { height: 210px; min-height: 0; }
   .budgetList article { grid-template-columns: 1fr; gap: 6px; }
+  .budgetList .textLink { grid-column: 1; }
   .budgetSection { padding: 24px 20px; }
   .primary { width: 100%; }
 }

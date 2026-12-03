@@ -36,12 +36,37 @@
 }
 
 .card {
+  display: flex;
+  flex-direction: column;
   min-width: 0;
   padding: 1rem;
   border: 1px solid var(--line);
   border-top: 3px solid var(--green);
   border-radius: 4px;
   background: #fcfaf3;
+}
+
+.gallery .comparison {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 2.75rem;
+  margin-top: 1rem;
+  padding: 0.625rem 0.75rem;
+  border: 1px solid #8f9c85;
+  border-radius: 3px;
+  color: var(--green);
+  font-size: 0.875rem;
+  font-weight: 700;
+  line-height: 1.5;
+  text-align: center;
+  text-decoration: none;
+}
+
+.gallery .comparison:hover {
+  background: #eef0e5;
+  text-decoration: underline;
+  text-underline-offset: 0.2em;
 }
 
 .gallery .name {

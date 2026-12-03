@@ -46,7 +46,7 @@ export default function ProductPhoto({
         aria-label={`${destinationLabel}: ${productName} (opens in a new tab)`}
         data-product-id={photo.id}
         data-placement={placement}
-        data-growth="marketplace_active"
+        data-growth="product_photo"
       >
         <span className={styles.frame}>
           <Image
@@ -64,7 +64,14 @@ export default function ProductPhoto({
       </a>
       <figcaption className={styles.caption}>
         <span>{photo.caption}</span>{" "}
-        <a href={shopping.href} target="_blank" rel={shopping.rel}>
+        <a
+          href={shopping.href}
+          target="_blank"
+          rel={shopping.rel}
+          data-product-id={photo.id}
+          data-placement={placement}
+          data-growth="product_photo_credit"
+        >
           {photo.sourceKind === "ebay-catalog" ? "eBay catalog photo" : "eBay listing photo"}
         </a>.
       </figcaption>

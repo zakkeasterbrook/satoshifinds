@@ -11,6 +11,7 @@ import styles from "./SiteHeader.module.css";
 type NavLink = { href: string; label: string; sections: string[] };
 
 const links: NavLink[] = [
+  { href: "/shop", label: "Shop", sections: ["/shop"] },
   { href: "/pokemon", label: "Pokémon", sections: ["/pokemon", "/pikachu", "/carddass", "/kfc", "/research/1998-kfc-pokemon"] },
   { href: "/one-piece", label: "One Piece", sections: ["/one-piece"] },
   { href: "/spongebob", label: "SpongeBob", sections: ["/spongebob"] },
