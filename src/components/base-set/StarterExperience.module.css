@@ -65,9 +65,7 @@
 .choiceAction > span { font-size: 1.2rem; }
 .affiliateNote { max-width: 74ch; margin: 1.2rem auto 0; color: #d1e0ee; font-size: 1rem; line-height: 1.6; text-align: center; }
 .artCredit { margin: .6rem auto 0; max-width: 68ch; color: #a7bdd0; text-align: center; font-size: .875rem; line-height: 1.6; }
-.entranceFooter { position: sticky; bottom: 0; z-index: 10; display: flex; align-items: center; justify-content: space-between; gap: 1rem; padding: 1.15rem 1.75rem; border-top: 1px solid #b8ddff26; background: #09182cf5; }
-.entranceFooter > p { margin: 0; max-width: 42ch; color: #edf7ff; font-size: 1rem; font-weight: 600; line-height: 1.6; }
-.entranceFooter > p > span { display: block; color: #a9bfd2; font-size: .875rem; font-weight: 400; }
+.entranceFooter { position: relative; display: flex; align-items: center; justify-content: flex-end; padding: .85rem 1.75rem; border-top: 1px solid #b8ddff26; background: #09182cf5; }
 .enterButton { display: inline-flex; align-items: center; justify-content: center; gap: .9rem; flex: 0 0 auto; min-height: 48px; padding: .8rem 1rem; border: 1px solid #b8ddff5c; border-radius: 14px; background: #162d49; color: #e5f6ff; font: 800 .875rem/1.4 Arial, sans-serif; cursor: pointer; }
 .enterButton:hover { background: #224569; }
 
@@ -86,31 +84,30 @@
   .topline { padding: .75rem 1rem; }
   .wordmark { font-size: 1.1rem; }
   .wordmark > span { font-size: .875rem; }
-  .chooser { padding: 1.25rem 1rem 1rem; }
-  .introduction h2 { max-width: 16ch; margin-block: .55rem .65rem; font-size: clamp(2rem, 7.8vw, 2.75rem); }
-  .eyebrow { font-size: .875rem; letter-spacing: .1em; }
-  .introduction > p:last-child { max-width: 31ch; font-size: 1rem; line-height: 1.4; }
-  .choices { grid-template-columns: 1fr; gap: .8rem; margin-top: 1.2rem; }
+  .chooser { padding: 1rem .875rem .875rem; }
+  .introduction h2 { max-width: none; margin-block: .35rem .4rem; font-size: clamp(1.7rem, 7.2vw, 2.1rem); }
+  .eyebrow { display: none; }
+  .introduction > p:last-child { max-width: none; margin-top: 0; font-size: 1rem; line-height: 1.4; }
+  .choices { grid-template-columns: 1fr; gap: .65rem; margin-top: .875rem; }
   .choice { display: grid; grid-template-columns: minmax(93px, .85fr) minmax(0, 1.65fr); min-height: 150px; border-radius: 18px; box-shadow: 0 5px 0 #0003; }
-  .choiceArt { height: 100%; min-height: 150px; padding: 10px 8px; border-radius: 17px 0 0 17px; }
-  .specimenImage { max-height: min(175px, var(--specimen-height)); }
+  .choiceArt { height: 100%; min-height: 150px; padding: 6px 8px; border-radius: 17px 0 0 17px; }
+  .specimenImage { max-height: min(138px, var(--specimen-height)); }
   .elementSphere { width: 64px; top: 51%; border-width: 1.5px; box-shadow: inset -5px -6px 0 #0002, inset 2px 3px 3px #fff6, 0 12px 15px #0004; }
   .orbit { left: 15%; right: 15%; bottom: 15%; height: 14px; border-width: 1px; }
-  .choiceCopy { gap: .3rem; padding: .8rem .85rem .75rem .4rem; }
+  .choiceCopy { gap: .125rem; padding: .35rem .65rem .4rem .4rem; }
   .choiceElement { font-size: .875rem; letter-spacing: .05em; }
   .choiceElement svg { width: 12px; height: 12px; }
   .choiceCopy > h3 { font-size: clamp(1.35rem, 5.8vw, 1.8rem); }
   .choiceInvitation { display: none; }
   .choiceEvolution { display: none; }
+  .specimenSource { margin-top: 0; }
   .specimenSource p { display: none; }
   .specimenSource a { font-size: .875rem; }
-  .choiceAction { min-height: 44px; padding: .45rem .65rem; margin-top: .15rem; border-radius: 8px; font-size: .875rem; }
+  .choiceAction { min-height: 44px; padding: .45rem .65rem; margin-top: 0; border-radius: 8px; font-size: .875rem; }
   .choiceAction > span { font-size: 1rem; }
   .affiliateNote { margin-top: 1rem; font-size: 1rem; }
   .artCredit { font-size: .875rem; }
-  .entranceFooter { flex-direction: column; gap: .65rem; padding: .85rem 1rem; text-align: center; }
-  .entranceFooter > p { font-size: 1rem; }
-  .entranceFooter > p > span { font-size: .875rem; }
+  .entranceFooter { padding: .75rem 1rem; }
   .enterButton { width: 100%; min-height: 44px; padding-block: .65rem; }
   .themeDock { right: max(.75rem, env(safe-area-inset-right)); bottom: max(.75rem, env(safe-area-inset-bottom)); border-radius: 17px; }
   .themeControl { min-height: 52px; gap: .5rem; padding: .45rem .6rem .45rem .5rem; border-radius: 17px 0 0 17px; }

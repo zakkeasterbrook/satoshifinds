@@ -167,8 +167,8 @@ export default function StarterExperience({ children, media = EMPTY_MEDIA, start
         <div className={styles.chooser}>
           <div className={styles.introduction}>
             <p className={styles.eyebrow}>THREE STARTERS. YOUR ADVENTURE.</p>
-            <h2 id="starter-entrance-title">Choose your <span>first partner.</span></h2>
-            <p id="starter-entrance-description">One choice, and you’re in. Make the whole collection feel like you.</p>
+            <h2 id="starter-entrance-title">Choose your <span>starter.</span></h2>
+            <p id="starter-entrance-description">Your theme changes instantly.</p>
           </div>
           <div className={styles.choices} aria-label="Choose your museum theme">
             {STARTERS.map((item) => {
@@ -199,7 +199,6 @@ export default function StarterExperience({ children, media = EMPTY_MEDIA, start
           <p className={styles.artCredit}>Original elemental scenery. Every card and packaging photograph stays true to its source.</p>
         </div>
         <footer className={styles.entranceFooter}>
-          <p>All 102 cards. One unforgettable beginning.<span>Change your starter or pause the effects any time.</span></p>
           <button type="button" className={styles.enterButton} onClick={() => enterMuseum()}>Explore the collection <span aria-hidden="true">→</span></button>
         </footer>
       </div>
