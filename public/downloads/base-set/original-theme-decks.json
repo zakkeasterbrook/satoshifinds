@@ -1,0 +1,407 @@
+[
+  {
+    "name": "Blackout",
+    "types": [
+      "Fighting",
+      "Water"
+    ],
+    "totalCards": 60,
+    "featuredHoloNumber": 7,
+    "featuredHoloName": "Hitmonchan",
+    "context": "Base Set preconstructed theme deck, not a claim that all contents carry first-edition stamps.",
+    "sourceUrl": "https://web.archive.org/web/19991128033510id_/http://www.wizards.com/pokemon/Blackout_list.asp",
+    "productSourceUrl": "https://web.archive.org/web/19991129040148id_/http://www.wizards.com/pokemon/Preconstructed.asp",
+    "cards": [
+      {
+        "number": 97,
+        "name": "Fighting Energy",
+        "quantity": 16
+      },
+      {
+        "number": 102,
+        "name": "Water Energy",
+        "quantity": 12
+      },
+      {
+        "number": 27,
+        "name": "Farfetch'd",
+        "quantity": 2
+      },
+      {
+        "number": 7,
+        "name": "Hitmonchan",
+        "quantity": 1
+      },
+      {
+        "number": 52,
+        "name": "Machop",
+        "quantity": 4
+      },
+      {
+        "number": 34,
+        "name": "Machoke",
+        "quantity": 2
+      },
+      {
+        "number": 56,
+        "name": "Onix",
+        "quantity": 3
+      },
+      {
+        "number": 62,
+        "name": "Sandshrew",
+        "quantity": 3
+      },
+      {
+        "number": 63,
+        "name": "Squirtle",
+        "quantity": 4
+      },
+      {
+        "number": 42,
+        "name": "Wartortle",
+        "quantity": 2
+      },
+      {
+        "number": 65,
+        "name": "Staryu",
+        "quantity": 3
+      },
+      {
+        "number": 92,
+        "name": "Energy Removal",
+        "quantity": 4
+      },
+      {
+        "number": 93,
+        "name": "Gust of Wind",
+        "quantity": 1
+      },
+      {
+        "number": 84,
+        "name": "PlusPower",
+        "quantity": 1
+      },
+      {
+        "number": 88,
+        "name": "Professor Oak",
+        "quantity": 1
+      },
+      {
+        "number": 79,
+        "name": "Super Energy Removal",
+        "quantity": 1
+      }
+    ]
+  },
+  {
+    "name": "Brushfire",
+    "types": [
+      "Fire",
+      "Grass"
+    ],
+    "totalCards": 60,
+    "featuredHoloNumber": 12,
+    "featuredHoloName": "Ninetales",
+    "context": "Base Set preconstructed theme deck, not a claim that all contents carry first-edition stamps.",
+    "sourceUrl": "https://web.archive.org/web/19991128083713id_/http://www.wizards.com/pokemon/Brushfire_list.asp",
+    "productSourceUrl": "https://web.archive.org/web/19991129040148id_/http://www.wizards.com/pokemon/Preconstructed.asp",
+    "cards": [
+      {
+        "number": 98,
+        "name": "Fire Energy",
+        "quantity": 18
+      },
+      {
+        "number": 99,
+        "name": "Grass Energy",
+        "quantity": 10
+      },
+      {
+        "number": 23,
+        "name": "Arcanine",
+        "quantity": 1
+      },
+      {
+        "number": 28,
+        "name": "Growlithe",
+        "quantity": 2
+      },
+      {
+        "number": 46,
+        "name": "Charmander",
+        "quantity": 4
+      },
+      {
+        "number": 24,
+        "name": "Charmeleon",
+        "quantity": 2
+      },
+      {
+        "number": 68,
+        "name": "Vulpix",
+        "quantity": 2
+      },
+      {
+        "number": 12,
+        "name": "Ninetales",
+        "quantity": 1
+      },
+      {
+        "number": 55,
+        "name": "Nidoran ♂",
+        "quantity": 4
+      },
+      {
+        "number": 66,
+        "name": "Tangela",
+        "quantity": 2
+      },
+      {
+        "number": 69,
+        "name": "Weedle",
+        "quantity": 4
+      },
+      {
+        "number": 92,
+        "name": "Energy Removal",
+        "quantity": 1
+      },
+      {
+        "number": 81,
+        "name": "Energy Retrieval",
+        "quantity": 2
+      },
+      {
+        "number": 93,
+        "name": "Gust of Wind",
+        "quantity": 1
+      },
+      {
+        "number": 75,
+        "name": "Lass",
+        "quantity": 1
+      },
+      {
+        "number": 84,
+        "name": "PlusPower",
+        "quantity": 1
+      },
+      {
+        "number": 94,
+        "name": "Potion",
+        "quantity": 3
+      },
+      {
+        "number": 95,
+        "name": "Switch",
+        "quantity": 1
+      }
+    ]
+  },
+  {
+    "name": "Overgrowth",
+    "types": [
+      "Grass",
+      "Water"
+    ],
+    "totalCards": 60,
+    "featuredHoloNumber": 6,
+    "featuredHoloName": "Gyarados",
+    "context": "Base Set preconstructed theme deck, not a claim that all contents carry first-edition stamps.",
+    "sourceUrl": "https://web.archive.org/web/19991129004544id_/http://www.wizards.com/pokemon/Overgrowth_list.asp",
+    "productSourceUrl": "https://web.archive.org/web/19991129040148id_/http://www.wizards.com/pokemon/Preconstructed.asp",
+    "cards": [
+      {
+        "number": 99,
+        "name": "Grass Energy",
+        "quantity": 16
+      },
+      {
+        "number": 102,
+        "name": "Water Energy",
+        "quantity": 12
+      },
+      {
+        "number": 44,
+        "name": "Bulbasaur",
+        "quantity": 4
+      },
+      {
+        "number": 30,
+        "name": "Ivysaur",
+        "quantity": 2
+      },
+      {
+        "number": 69,
+        "name": "Weedle",
+        "quantity": 4
+      },
+      {
+        "number": 33,
+        "name": "Kakuna",
+        "quantity": 2
+      },
+      {
+        "number": 17,
+        "name": "Beedrill",
+        "quantity": 1
+      },
+      {
+        "number": 35,
+        "name": "Magikarp",
+        "quantity": 2
+      },
+      {
+        "number": 6,
+        "name": "Gyarados",
+        "quantity": 1
+      },
+      {
+        "number": 65,
+        "name": "Staryu",
+        "quantity": 4
+      },
+      {
+        "number": 64,
+        "name": "Starmie",
+        "quantity": 3
+      },
+      {
+        "number": 91,
+        "name": "Bill",
+        "quantity": 2
+      },
+      {
+        "number": 93,
+        "name": "Gust of Wind",
+        "quantity": 2
+      },
+      {
+        "number": 94,
+        "name": "Potion",
+        "quantity": 1
+      },
+      {
+        "number": 90,
+        "name": "Super Potion",
+        "quantity": 2
+      },
+      {
+        "number": 95,
+        "name": "Switch",
+        "quantity": 2
+      }
+    ]
+  },
+  {
+    "name": "Zap!",
+    "types": [
+      "Psychic",
+      "Lightning"
+    ],
+    "totalCards": 60,
+    "featuredHoloNumber": 10,
+    "featuredHoloName": "Mewtwo",
+    "context": "Base Set preconstructed theme deck, not a claim that all contents carry first-edition stamps.",
+    "sourceUrl": "https://web.archive.org/web/20000302080747id_/http://www.wizards.com/pokemon/Zap_list.asp",
+    "productSourceUrl": "https://web.archive.org/web/19991129040148id_/http://www.wizards.com/pokemon/Preconstructed.asp",
+    "cards": [
+      {
+        "number": 100,
+        "name": "Lightning Energy",
+        "quantity": 12
+      },
+      {
+        "number": 101,
+        "name": "Psychic Energy",
+        "quantity": 16
+      },
+      {
+        "number": 53,
+        "name": "Magnemite",
+        "quantity": 3
+      },
+      {
+        "number": 58,
+        "name": "Pikachu",
+        "quantity": 4
+      },
+      {
+        "number": 43,
+        "name": "Abra",
+        "quantity": 3
+      },
+      {
+        "number": 32,
+        "name": "Kadabra",
+        "quantity": 1
+      },
+      {
+        "number": 49,
+        "name": "Drowzee",
+        "quantity": 2
+      },
+      {
+        "number": 50,
+        "name": "Gastly",
+        "quantity": 3
+      },
+      {
+        "number": 29,
+        "name": "Haunter",
+        "quantity": 2
+      },
+      {
+        "number": 31,
+        "name": "Jynx",
+        "quantity": 2
+      },
+      {
+        "number": 10,
+        "name": "Mewtwo",
+        "quantity": 1
+      },
+      {
+        "number": 91,
+        "name": "Bill",
+        "quantity": 2
+      },
+      {
+        "number": 71,
+        "name": "Computer Search",
+        "quantity": 1
+      },
+      {
+        "number": 80,
+        "name": "Defender",
+        "quantity": 1
+      },
+      {
+        "number": 93,
+        "name": "Gust of Wind",
+        "quantity": 2
+      },
+      {
+        "number": 94,
+        "name": "Potion",
+        "quantity": 1
+      },
+      {
+        "number": 88,
+        "name": "Professor Oak",
+        "quantity": 1
+      },
+      {
+        "number": 90,
+        "name": "Super Potion",
+        "quantity": 1
+      },
+      {
+        "number": 95,
+        "name": "Switch",
+        "quantity": 2
+      }
+    ]
+  }
+]

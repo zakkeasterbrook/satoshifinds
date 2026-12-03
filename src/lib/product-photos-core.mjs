@@ -62,7 +62,11 @@ export function productPhotoRecordProblems(photo, label = photo?.id || "Unnamed 
   if (!(photo.quantity === null || text(photo.quantity) || (Number.isFinite(photo.quantity) && photo.quantity > 0))) fail("quantity must be a positive count, an explicit quantity description, or null.");
   if (!realDate(photo.verificationDate)) fail("verificationDate must be a real YYYY-MM-DD date.");
   const image = httpsUrl(photo.src);
-  if (!image || image.hostname !== "i.ebayimg.com" || !/^\/(?:thumbs\/)?images\//.test(image.pathname) || !/\.(?:jpe?g|png|webp)$/i.test(image.pathname)) {
+  // eBay catalog Stock photos also use the observed legacy /00/s/<encoded-size>/z/<id>/$_57.JPG form.
+  // Accept only that original media path, alongside the established /images/ paths.
+  const imagePath = image && (/^\/(?:thumbs\/)?images\//.test(image.pathname)
+    || /^\/00\/s\/[A-Za-z0-9=]+\/z\/[A-Za-z0-9_~=-]+\/\$_\d+\.(?:jpe?g|png|webp)$/i.test(image.pathname));
+  if (!image || image.hostname !== "i.ebayimg.com" || !imagePath || !/\.(?:jpe?g|png|webp)$/i.test(image.pathname)) {
     fail("src must be the original HTTPS i.ebayimg.com JPEG, PNG or WebP image URL.");
   }
   if (photo.modified === true) fail("partner images must remain unmodified.");

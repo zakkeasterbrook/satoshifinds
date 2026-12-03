@@ -3,6 +3,7 @@ import Image from "next/image";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import BlogMarkdown from "../../../components/BlogMarkdown";
+import BaseSetMuseum from "../../../components/base-set/BaseSetMuseum";
 import CollectorNextStep from "../../../components/CollectorNextStep";
 import EmailSignup from "../../../components/EmailSignup";
 import RelatedPosts from "../../../components/RelatedPosts";
@@ -100,9 +101,8 @@ export default async function BlogPostPage({ params }: { params: Promise<{ slug:
   const faqs = faqFromMarkdown(post.content);
   const shoppingPicks = getPostShoppingPicks(post.slug);
   const ebayPlacement = ebayPlacements[post.slug];
-
-  return (
-    <main id="content">
+  const structuredData = (
+    <>
       <JsonLd
         data={articleJsonLd({
           type: "BlogPosting",
@@ -127,6 +127,16 @@ export default async function BlogPostPage({ params }: { params: Promise<{ slug:
           { name: post.title, url: `/blog/${post.slug}` },
         ])}
       />
+    </>
+  );
+
+  if (post.slug === "english-1st-edition-base-set") {
+    return <>{structuredData}<BaseSetMuseum post={post} shareUrl={shareUrl} shareImage={pinImage} /><EmailSignup heading="Keep a place in the collection." tag="blog-base-set-museum" /></>;
+  }
+
+  return (
+    <main id="content">
+      {structuredData}
       <article className="article-shell">
         <nav className={`breadcrumb ${styles.crumbs}`} aria-label="Breadcrumb">
           <Link href="/">Home</Link> / <Link href="/blog">Blog</Link>

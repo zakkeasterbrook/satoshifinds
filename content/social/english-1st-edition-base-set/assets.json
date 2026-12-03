@@ -1,0 +1,175 @@
+{
+  "title": "English first-edition Base Set: original museum and social assets",
+  "canonical": "https://www.satoshifinds.org/blog/english-1st-edition-base-set",
+  "checked": "2026-12-03",
+  "author": "Satoshi Finds",
+  "license": "Original work by Satoshi Finds",
+  "assets": [
+    {
+      "name": "museum-hero",
+      "title": "English first-edition Base Set: the collector’s museum",
+      "width": 1200,
+      "height": 630,
+      "png": "/images/blog/english-1st-edition-base-set/museum-hero.png",
+      "svg": "/images/blog/english-1st-edition-base-set/museum-hero.svg",
+      "alt": "Original Satoshi Finds museum graphic: 1999, English first-edition Pokémon Base Set, and a constellation of exactly 102 points representing the numbered set. The first 16 points are highlighted for the holo cards.",
+      "caption": "Original museum graphic by Satoshi Finds. The 102 points represent the numbered checklist; the first 16 mark its holo cards. No card artwork is reproduced.",
+      "sources": [
+        "https://corporate.pokemon.co.jp/en/aboutus/history/",
+        "https://web.archive.org/web/19990508221901id_/http://www.wizards.com:80/Pokemon/base_checklist.html"
+      ]
+    },
+    {
+      "name": "printing-families",
+      "title": "English Base Set printing families",
+      "width": 1400,
+      "height": 900,
+      "png": "/images/blog/english-1st-edition-base-set/printing-families.png",
+      "svg": "/images/blog/english-1st-edition-base-set/printing-families.svg",
+      "alt": "Table comparing English Base Set Pokémon printings. First Edition: stamp present, frame shadow absent. Shadowless: stamp absent, shadow absent. Unlimited: stamp normally absent, shadow present. 1999–2000: stamp normally absent, shadow present, later copyright line. Machamp is an exception because later shadowed copies can still carry the first-edition stamp. These features alone do not authenticate a card.",
+      "caption": "Original comparison by Satoshi Finds, based on CGC’s first-edition guide and PSA’s Machamp classifications. The table concerns English Base Set Pokémon layouts; Machamp needs its own variant check.",
+      "sources": [
+        "https://www.cgcgrading.com/news/articles/pokemon-first-editions-3RuIuDcH5mM8koeRHgmzrx/",
+        "https://www.psacard.com/psasetregistry/tcg/famous-figures/pokemon-machamp-master-set/composition/22158"
+      ]
+    },
+    {
+      "name": "set-composition",
+      "title": "The composition of the 102-card English Base Set",
+      "width": 1400,
+      "height": 900,
+      "png": "/images/blog/english-1st-edition-base-set/set-composition.png",
+      "svg": "/images/blog/english-1st-edition-base-set/set-composition.svg",
+      "alt": "English Base Set has 102 numbered cards: 69 Pokémon, 26 Trainers, and 7 Energy. By rarity there are 16 holo rares, 16 other rares, 32 uncommons, 32 commons, and 6 Basic Energy cards. Double Colorless Energy is an uncommon and is the seventh Energy design.",
+      "caption": "Original count and chart by Satoshi Finds, reconciled with Wizards of the Coast’s official checklist. Categories and rarity groups are separate views of the same 102 numbers.",
+      "sources": [
+        "https://web.archive.org/web/19990508221901id_/http://www.wizards.com:80/Pokemon/base_checklist.html"
+      ]
+    },
+    {
+      "name": "artist-index",
+      "title": "Illustrator credits in English Base Set",
+      "width": 1400,
+      "height": 900,
+      "png": "/images/blog/english-1st-edition-base-set/artist-index.png",
+      "svg": "/images/blog/english-1st-edition-base-set/artist-index.svg",
+      "alt": "Horizontal bar chart of printed illustrator credits across 102 English Base Set card designs: Ken Sugimori 44, Keiji Kinebuchi 38, Mitsuhiro Arita 19, and Tomoaki Imakuni 1. The count includes Pokémon, Trainers and Energy cards.",
+      "caption": "Original chart by Satoshi Finds, counted from the checked 102-card index and printed credits. The totals describe numbered card-design credits, including Trainers and Energy.",
+      "sources": [
+        "https://api.tcgdex.net/v2/en/sets/base1",
+        "https://www.satoshifinds.org/blog/english-1st-edition-base-set#card-index"
+      ]
+    },
+    {
+      "name": "slide-01-origin",
+      "title": "Before the price charts: 1999",
+      "width": 1080,
+      "height": 1350,
+      "png": "/images/social/english-1st-edition-base-set/slide-01-origin.png",
+      "svg": "/images/social/english-1st-edition-base-set/slide-01-origin.svg",
+      "alt": "Satoshi Finds slide 1 of 8. Before the price charts. 1999. English Base Set arrives in the United States in January 1999. A 102-point constellation represents its numbered cards.",
+      "caption": "Original social graphic by Satoshi Finds. The Pokémon corporate timeline records the US Base Set launch in January 1999.",
+      "sources": [
+        "https://corporate.pokemon.co.jp/en/aboutus/history/",
+        "https://web.archive.org/web/19990508221901id_/http://www.wizards.com:80/Pokemon/base_checklist.html"
+      ]
+    },
+    {
+      "name": "slide-02-102-cards",
+      "title": "The 102-card set",
+      "width": 1080,
+      "height": 1350,
+      "png": "/images/social/english-1st-edition-base-set/slide-02-102-cards.png",
+      "svg": "/images/social/english-1st-edition-base-set/slide-02-102-cards.svg",
+      "alt": "Satoshi Finds slide 2 of 8. Every number has a place. The English Base Set has 102 numbered card designs: 69 Pokémon, 26 Trainers and 7 Energy. Exactly 102 colored points visualize the category totals. Variants expand a collection but do not change the numbering.",
+      "caption": "Original social graphic and checklist counts by Satoshi Finds, reconciled with Wizards of the Coast’s official checklist.",
+      "sources": [
+        "https://web.archive.org/web/19990508221901id_/http://www.wizards.com:80/Pokemon/base_checklist.html"
+      ]
+    },
+    {
+      "name": "slide-03-edition",
+      "title": "A first check for the printing",
+      "width": 1080,
+      "height": 1350,
+      "png": "/images/social/english-1st-edition-base-set/slide-03-edition.png",
+      "svg": "/images/social/english-1st-edition-base-set/slide-03-edition.svg",
+      "alt": "Satoshi Finds slide 3 of 8. Table for English Base Set Pokémon: First Edition has a stamp and no frame shadow; Shadowless has neither; Unlimited normally has a shadow without a stamp. Machamp is an exception: later shadowed copies can have the stamp. A stamp does not authenticate the card.",
+      "caption": "Original social comparison by Satoshi Finds, based on CGC’s first-edition guide and PSA’s Machamp classifications.",
+      "sources": [
+        "https://www.cgcgrading.com/news/articles/pokemon-first-editions-3RuIuDcH5mM8koeRHgmzrx/",
+        "https://www.psacard.com/psasetregistry/tcg/famous-figures/pokemon-machamp-master-set/composition/22158"
+      ]
+    },
+    {
+      "name": "slide-04-machamp",
+      "title": "Machamp: the exception",
+      "width": 1080,
+      "height": 1350,
+      "png": "/images/social/english-1st-edition-base-set/slide-04-machamp.png",
+      "svg": "/images/social/english-1st-edition-base-set/slide-04-machamp.svg",
+      "alt": "Satoshi Finds slide 4 of 8. Machamp, number 8/102, is the exception. Wizards’ Starter Set advertised a holographic first-edition Machamp. Later shadowed Machamp cards can also have the edition stamp, so a complete first-edition Base Set collection needs the shadowless version.",
+      "caption": "Original social graphic by Satoshi Finds. Sources: Wizards’ archived Starter Set page and PSA’s separate Machamp print classifications.",
+      "sources": [
+        "https://web.archive.org/web/19990508221901/http://www.wizards.com:80/Pokemon/Starter.html",
+        "https://www.psacard.com/psasetregistry/tcg/famous-figures/pokemon-machamp-master-set/composition/22158"
+      ]
+    },
+    {
+      "name": "slide-05-products",
+      "title": "The products around Base Set",
+      "width": 1080,
+      "height": 1350,
+      "png": "/images/social/english-1st-edition-base-set/slide-05-products.png",
+      "svg": "/images/social/english-1st-edition-base-set/slide-05-products.svg",
+      "alt": "Satoshi Finds slide 5 of 8. A first-edition booster display holds 36 packs with 11 cards in each pack. The wider Base Set product family also included four 60-card theme decks: Blackout, Brushfire, Overgrowth and Zap! Theme-deck packaging alone does not establish first-edition contents.",
+      "caption": "Original social graphic by Satoshi Finds, based on Wizards’ original booster and theme-deck pages and a catalogued sealed first-edition booster display.",
+      "sources": [
+        "https://web.archive.org/web/19991128072255id_/http://www.wizards.com:80/pokemon/Booster.asp",
+        "https://comics.ha.com/itm/memorabilia/trading-cards/pokemon-1st-edition-base-set-sealed-booster-box-wizards-of-the-coast-1999-/a/7459-36071.s",
+        "https://web.archive.org/web/19991129040148id_/http://www.wizards.com/pokemon/Preconstructed.asp"
+      ]
+    },
+    {
+      "name": "slide-06-market",
+      "title": "Read the sale, then the price",
+      "width": 1080,
+      "height": 1350,
+      "png": "/images/social/english-1st-edition-base-set/slide-06-market.png",
+      "svg": "/images/social/english-1st-edition-base-set/slide-06-market.svg",
+      "alt": "Satoshi Finds slide 6 of 8. Read the sale, then the price. Match the printing and variant, match the grade and grading company, record the sale date, and check fees and transaction terms. Population reports measure grading records, not the original print run. Research edition dated 3 December 2026.",
+      "caption": "Original market-reading framework by Satoshi Finds. Research edition: December 3, 2026. No price or return forecast is presented.",
+      "sources": [
+        "https://www.psacard.com/pop/57801",
+        "https://www.satoshifinds.org/blog/english-1st-edition-base-set"
+      ]
+    },
+    {
+      "name": "slide-07-authenticity",
+      "title": "A real certification number can appear on a fake holder",
+      "width": 1080,
+      "height": 1350,
+      "png": "/images/social/english-1st-edition-base-set/slide-07-authenticity.png",
+      "svg": "/images/social/english-1st-edition-base-set/slide-07-authenticity.svg",
+      "alt": "Satoshi Finds slide 7 of 8. A real number can appear on a fake holder. PSA warns that counterfeit inserts can reuse genuine certification numbers. Match the official record, inspect the actual card, examine the holder, and question the provenance. Lookups are one check, not a guarantee.",
+      "caption": "Original social graphic by Satoshi Finds. PSA warns that genuine certification numbers can be copied onto counterfeit inserts. The sequence is an inspection aid, not an authentication guarantee.",
+      "sources": [
+        "https://www.psacard.com/cert",
+        "https://www.psacard.com/services/psasecurityabuyersguide/"
+      ]
+    },
+    {
+      "name": "slide-08-explore",
+      "title": "Explore the English first-edition Base Set museum",
+      "width": 1080,
+      "height": 1350,
+      "png": "/images/social/english-1st-edition-base-set/slide-08-explore.png",
+      "svg": "/images/social/english-1st-edition-base-set/slide-08-explore.svg",
+      "alt": "Satoshi Finds slide 8 of 8. Come for the nostalgia. Stay for the details. Explore the English first-edition Base Set collector’s museum at satoshifinds.org: 102 numbered cards, printing differences, products, market evidence, and source-linked history. Independent collector’s research.",
+      "caption": "Original Satoshi Finds social artwork for the independent English first-edition Base Set museum.",
+      "sources": [
+        "https://www.satoshifinds.org/blog/english-1st-edition-base-set"
+      ]
+    }
+  ]
+}

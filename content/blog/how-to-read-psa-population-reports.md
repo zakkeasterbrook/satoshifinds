@@ -20,6 +20,8 @@ Before treating a population number as a reason to pay more, identify what is be
 
 Use the free [Population Lab](/tools/population) alongside this guide. It calculates from your observations and exports the sources, dates and scope with the results. **Every numerical example below is hypothetical.**
 
+For a real, carefully qualified example, explore the [sixteen-holo PSA snapshot in our English Base Set museum](/blog/english-1st-edition-base-set#read-the-population-not-a-rarity-myth). It preserves source disagreements and separates its retrieval date from the underlying data dates.
+
 ## Write down the entire claim
 
 “Low pop” is incomplete without an identity and a date. Record the grading company, year, manufacturer, set, number, subject, language, variety, grade and qualifier. Save the source URL and observation date.
