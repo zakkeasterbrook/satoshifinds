@@ -66,6 +66,7 @@
 .exhibit[data-layout="four"] .photo > a > span:first-child { height: 270px; padding: 16px 11px; }
 .exhibit[data-layout="six"] .photo > a > span:first-child { height: 265px; }
 .exhibit[data-tone="green"] .photo > a { border-color: #aebc9f; }
+.exhibit[data-tone="green"] .photo > figcaption { color: var(--v-muted); }
 
 .observation { margin: 15px 0 0; color: var(--v-ink); font-size: 16px; line-height: 1.8; }
 .observation > span { display: block; margin-bottom: 4px; color: var(--v-gold); font-size: 14px; font-weight: 750; line-height: 1.6; text-transform: uppercase; letter-spacing: .11em; }
