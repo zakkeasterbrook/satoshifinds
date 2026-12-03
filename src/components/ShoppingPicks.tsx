@@ -1,7 +1,8 @@
-import Image from "next/image";
 import Link from "next/link";
 import { buildAffiliateLink, ebayLink, withEbayPlacement } from "../lib/affiliates";
 import { getShoppingPicks } from "../lib/shopping-picks";
+import { getProductPhoto, productPhotoLink } from "../lib/product-photos";
+import ProductPhoto from "./ProductPhoto";
 import styles from "./ShoppingPicks.module.css";
 
 type ShoppingPicksProps = {
@@ -19,6 +20,7 @@ export default function ShoppingPicks({
 }: ShoppingPicksProps) {
   const entries = getShoppingPicks(ids).map((pick) => ({
     pick,
+    photo: getProductPhoto(pick.id),
     amazon: buildAffiliateLink("amazon", pick.amazonUrl),
     ebay: pick.ebayQuery
       ? withEbayPlacement(ebayLink(pick.ebayQuery), `shopping-${placement}-${pick.id}`)
@@ -30,10 +32,10 @@ export default function ShoppingPicks({
   const sectionId = `shopping-${placementId}`;
   const headingId = `${sectionId}-heading`;
   const hasAmazonAffiliates = entries.some(({ amazon }) => amazon.affiliate);
-  const hasEbayAffiliates = entries.some(({ ebay }) => ebay?.affiliate);
+  const hasEbayAffiliates = entries.some(({ ebay, photo }) => ebay?.affiliate || (photo && productPhotoLink(photo, placement).affiliate));
   const hasAffiliates = hasAmazonAffiliates || hasEbayAffiliates;
   const hasSearches = entries.some(({ pick, ebay }) => pick.amazonLinkType === "search" || ebay);
-  const hasImages = entries.some(({ pick }) => Boolean(pick.image));
+  const hasImages = entries.some(({ photo }) => Boolean(photo));
 
   return (
     <section className={styles.section} id={sectionId} aria-labelledby={headingId}>
@@ -54,7 +56,7 @@ export default function ShoppingPicks({
       ) : null}
 
       <div className={styles.grid} data-count={entries.length} data-has-images={hasImages}>
-        {entries.map(({ pick, amazon, ebay }) => {
+        {entries.map(({ pick, amazon, ebay, photo }) => {
           const cardHeadingId = `${sectionId}-${pick.id}`;
           const action = pick.amazonLinkType === "product" ? "View on Amazon" : "Search Amazon";
           const affiliateLinks = amazon.affiliate && ebay?.affiliate
@@ -70,33 +72,12 @@ export default function ShoppingPicks({
               className={styles.card}
               key={pick.id}
               aria-labelledby={cardHeadingId}
-              data-has-image={Boolean(pick.image)}
+              data-has-image={Boolean(photo)}
             >
-              {pick.image ? (
-                <figure className={styles.figure}>
-                  <div className={styles.photoFrame}>
-                    <Image
-                      className={styles.photo}
-                      src={pick.image.src}
-                      alt={pick.image.alt}
-                      width={640}
-                      height={640}
-                      data-fit={pick.image.fit || "contain"}
-                      unoptimized
-                    />
-                  </div>
-                  <figcaption className={styles.photoCredit}>
-                    Photo: <a href={pick.image.creditUrl} target="_blank" rel="noopener noreferrer">{pick.image.credit}</a>
-                    {pick.image.license ? (
-                      <>
-                        {" · "}
-                        {pick.image.licenseUrl
-                          ? <a href={pick.image.licenseUrl} target="_blank" rel="noopener noreferrer">{pick.image.license}</a>
-                          : pick.image.license}
-                      </>
-                    ) : null}
-                  </figcaption>
-                </figure>
+              {photo ? (
+                <div className={styles.figure}>
+                  <ProductPhoto id={pick.id} name={pick.name} placement={placement} compact showDisclosure={false} />
+                </div>
               ) : null}
               <div className={styles.body}>
                 <p className={styles.bestFor}>

@@ -1,9 +1,9 @@
-import Image from "next/image";
 import Link from "next/link";
 
 import giftProducts from "../../data/gift-products.json";
-import imageRights from "../../data/image-rights.json";
 import { ebayLink, withEbayPlacement } from "../lib/affiliates";
+import { getProductPhoto } from "../lib/product-photos";
+import ProductPhoto from "./ProductPhoto";
 import styles from "./GiftProductCard.module.css";
 
 type GiftProduct = {
@@ -26,19 +26,8 @@ type GiftProduct = {
   image: string | null;
 };
 
-type LedgerImage = {
-  file: string;
-  alt?: string;
-  caption: string;
-  width?: number;
-  height?: number;
-};
-
 const catalogue = giftProducts as { checked: string; products: GiftProduct[] };
 const productsById = new Map(catalogue.products.map((product) => [product.id, product]));
-const imagesByPath = new Map(
-  (imageRights.images as LedgerImage[]).map((entry) => [entry.file, entry]),
-);
 const dateFormat = new Intl.DateTimeFormat("en-US", {
   month: "short",
   day: "numeric",
@@ -62,9 +51,7 @@ export default function GiftProductCard({ id, placement = "gifts", compact = fal
   if (!product) return null;
 
   const shopping = withEbayPlacement(ebayLink(product.ebayQuery), `${placement}-${product.id}`);
-  // A photo must be a local, ledgered asset. A missing approval renders useful text and the official photo link.
-  const image = product.image?.startsWith("/images/") ? imagesByPath.get(product.image) : undefined;
-  const photo = image?.alt && image.caption ? image : undefined;
+  const photo = getProductPhoto(product.id);
   const scheduledAtCheck = product.releaseDate > catalogue.checked;
   const disclosure = shopping.affiliate ? (
     <p className={styles.disclosure}>
@@ -88,28 +75,13 @@ export default function GiftProductCard({ id, placement = "gifts", compact = fal
       {photo ? (
         <>
           {disclosure}
-          <figure className={styles.figure}>
-            <a
-              className={styles.photoLink}
-              href={shopping.href}
-              target="_blank"
-              rel={shopping.rel}
-              data-growth="marketplace_active"
-              aria-label={`Compare ${product.shortName} listings on eBay (opens a new tab)`}
-            >
-              <Image
-                src={photo.file}
-                alt={photo.alt || product.name}
-                width={photo.width || 800}
-                height={photo.height || 600}
-                loading="lazy"
-                decoding="async"
-                unoptimized
-              />
-              <span className={styles.photoDestination}>Compare eBay listings</span>
-            </a>
-            <figcaption className={styles.credit}>{photo.caption}</figcaption>
-          </figure>
+          <ProductPhoto
+            id={product.id}
+            name={product.name}
+            placement={placement}
+            className={styles.productPhoto}
+            showDisclosure={false}
+          />
         </>
       ) : null}
 

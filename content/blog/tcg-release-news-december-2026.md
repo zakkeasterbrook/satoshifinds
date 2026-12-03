@@ -26,6 +26,11 @@ caption: The official 30th Celebration video from The Pokémon Company.
 
 To compare listings, [Search Amazon for the 30th Celebration Sylveon ex Tin]({{AFFILIATE:AMAZON:https://www.amazon.com/s?k=Pokemon+TCG+30th+Celebration+Sylveon+ex+Tin}}), [Search Amazon for the 30th Celebration Greninja ex Tin]({{AFFILIATE:AMAZON:https://www.amazon.com/s?k=Pokemon+TCG+30th+Celebration+Greninja+ex+Tin}}), or [Search Amazon for the 30th Celebration Binder Collection]({{AFFILIATE:AMAZON:https://www.amazon.com/s?k=Pokemon+TCG+30th+Celebration+Binder+Collection}}). These are search results, not verified in-stock offers. Confirm the seller, language, sealed condition, exact contents and delivery date; distinguish preorders from released stock and tins from similarly named boxes. The reported prices above are not Amazon price quotes.
 
+```product-gallery
+ids: 30th-sylveon-tin, 30th-greninja-tin, 30th-binder-collection
+title: Match the anniversary product
+```
+
 **A date to correct: Mega Greninja ex League Battle Deck.** Pokémon's [US product page](https://www.pokemon.com/us/pokemon-tcg/product-gallery/mega-greninja-ex-league-battle-deck) and its [official November roundup](https://www.pokemon.com/us/pokemon-news/check-out-every-pokemon-tcg-product-release-in-november-2026) both list **November 13, 2026**. A December roundup cited in our earlier version placed it alongside December products. We use the publisher's product-specific date, and have corrected our gift guide accordingly.
 
 **What is in a 30th Celebration pack.** Polkastarter, citing The Pokémon Company's June 1 media alert, says each pack has five foil cards, a foil Basic Energy and a Pokémon TCG Live code card, with one of 30 foil Pikachu cards in every pack. That is a secondary summary of the alert; we did not open the alert itself. Our [RGB Mew PSA 10 population update](/blog/rgb-mew-psa-10-population-december-2026) follows the three 30th Celebration RGB Mews as a dated look at populations and prices.
@@ -88,6 +93,11 @@ The product-specific pages add information that the summary listing leaves out:
 - **OP-18 The Dominance of God:** Bandai's [product listing](https://en.onepiece-cardgame.com/products/?page=2) dates it to November 20, 2026. Check the correct regional publisher page before planning a purchase or event.
 
 [Search Amazon for One Piece Illustration Box Vol.9]({{AFFILIATE:AMAZON:https://www.amazon.com/s?k=One+Piece+Card+Game+Illustration+Box+Vol+9+English}}) or [Search Amazon for One Piece Illustration Box Vol.10]({{AFFILIATE:AMAZON:https://www.amazon.com/s?k=One+Piece+Card+Game+Illustration+Box+Vol+10+English}}) if you want to compare listings. Match the English edition and volume, and check the listing's preorder status against Bandai's US release date above.
+
+```product-gallery
+ids: one-piece-illustration-9, one-piece-illustration-10
+title: Match the One Piece volume
+```
 
 ## What this means if you collect
 

@@ -51,6 +51,11 @@ The **30th Celebration Binder Collection** combines a 9-pocket binder with five 
 
 If you are comparing online delivery with pickup, [Search Amazon for a Delta Reign Elite Trainer Box]({{AFFILIATE:AMAZON:https://www.amazon.com/s?k=Pokemon+TCG+Delta+Reign+Elite+Trainer+Box}}) or [Search Amazon for the 30th Celebration Binder Collection]({{AFFILIATE:AMAZON:https://www.amazon.com/s?k=Pokemon+TCG+30th+Celebration+Binder+Collection}}). These links open searches that may include other products or preorders. Match the full product name, language and sealed contents, then check the seller and checkout delivery estimate for your address.
 
+```product-gallery
+ids: delta-reign-etb, 30th-binder-collection
+title: Compare sealed gift options
+```
+
 If you are comparing online alternatives, use the [product cards in our Christmas gift finder](/gifts) and verify the listing's arrival estimate for your address. Holiday urgency is not a reason to skip the seller and contents checks.
 
 ## Pokémon gift cards: the rules that change the choice
@@ -79,6 +84,11 @@ For a new digital gift, check TCGplayer's delivery and redemption timing above; 
 
 For a small physical extra, [Search Amazon for Ultra PRO 100-count penny sleeves]({{AFFILIATE:AMAZON:https://www.amazon.com/s?k=Ultra+Pro+Penny+Sleeves+100+standard+cards}}) or [Search Amazon for Ultra PRO 3 × 4-inch 35pt top loaders]({{AFFILIATE:AMAZON:https://www.amazon.com/s?k=Ultra+Pro+3x4+35pt+Toploaders+25}}). Check pack counts, dimensions, compatibility with the recipient's storage and the current checkout total. These search links do not establish delivery by your deadline.
 
+```product-gallery
+ids: ultra-pro-penny, ultra-pro-toploaders
+title: Small physical extras
+```
+
 ## A free option: make the gift time together playing
 
 [Pokémon TCG Live](https://www.pokemon.com/uk/pokemon-video-games/pokemon-trading-card-game-live) is Pokémon's free-to-play digital card game. The [official parents' guide](https://parents.pokemon.com/en-us/trading-card-game/) points new players toward its interactive tutorial. The meaningful gift can be an afternoon learning together, with a written invitation and a device ready to use.
@@ -103,6 +113,11 @@ Choose a budget you are comfortable with and make the plan specific. These are p
 Compare a complete [ECLIPSE 9-Pocket PRO-BINDER]({{AFFILIATE:ULTRAPRO:https://ultrapro.com/products/eclipse-9-pocket-pro-binder-jet-black}}) with other suitable binders. Its pockets are built in; separate ring-binder pages are a different system. Our [binder guide](/blog/best-binders-for-vintage-pokemon-cards) helps you check compatibility.
 
 [Search Amazon for the Ultra PRO ECLIPSE 9-Pocket PRO-BINDER]({{AFFILIATE:AMAZON:https://www.amazon.com/s?k=Ultra+Pro+Eclipse+9+Pocket+Pro+Binder}}). Match the complete album rather than loose pages, and choose the colour and delivery plan with the recipient.
+
+```product-gallery
+ids: eclipse-binder
+title: A binder to choose together
+```
 
 ![An open black carry case holding Pokémon cards, with colourful deck boxes beside it on a folding table.](/images/blog/best-binders-for-vintage-pokemon-cards/pokemon-cards.jpg)
 

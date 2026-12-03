@@ -1,6 +1,6 @@
 # Image playbook (every agent, every post)
 
-Goal: every image on satoshifinds.org is either **ours** or **licensed for commercial use with the licence on record**. The site is monetized, so "free to view" is not "free to use". When the licence is unclear, the image is out.
+Goal: every image on satoshifinds.org is either **ours**, **licensed for commercial use with the licence on record**, or **used under the documented partner permission below**. The site is monetized, so "free to view" is not "free to use". When permission is unclear, the image is out.
 
 Companion files: `data/image-rights.json` (the ledger), `/workspace/satoshi-company/image-audit/` (internal audit of older images, not in the public repo), `/workspace/satoshi-company/media-rights.md` (team policy), `/workspace/satoshi-company/image-permission-drafts.md` (drafted, unsent requests).
 
@@ -11,19 +11,56 @@ Companion files: `data/image-rights.json` (the ledger), `/workspace/satoshi-comp
 | 0 | Every post gets a hero and 2 to 4 inline images (owner's rule, Dec 2026). If no licensed photo fits, the answer is an original chart or diagram (step 2), not text-only. | `npm run check` warns about any live post without a hero, with fewer than 2 inline images, or without a video. |
 | 1 | **Search the free sources** with `npm run images:find -- search "keyword" "keyword 2"`. Sources: Openverse (Flickr, Wikimedia and others) and Wikimedia Commons. Only CC0, Public Domain, CC BY and CC BY-SA come back. | A licensed photo, usually of a place, a store, a product on a shelf, a person collecting. Vintage cards are rarely there. |
 | 2 | **Make an original**: a diagram (`scripts/make-diagrams.mjs`) or a chart from our own data (`data/charts/*.json` + `scripts/make-charts.mjs`). No card art, logos or copied images inside. | Fully ours, no licence issue, often better than a photo for "how to tell" posts. |
-| 3 | **Partner product images**, only after the affiliate program has approved us and only as its terms allow (its own link/widget/creative, or an API it grants). Record the programme terms in the ledger `notes`. Never re-host a retailer's catalogue photos "because we have an affiliate link". | Product shots for buyer's guides. |
+| 3 | **Partner product images**, only after the affiliate program has approved us and only as its terms allow (its own link/widget/creative, or an API it grants). Approved eBay catalog/tool photos use `data/product-photos.json` and the exact-destination rules below. Other programs need their own recorded permission before use. Never re-host a retailer's catalogue photos "because we have an affiliate link". | Product shots for buyer's guides. |
 | 4 | **Permission request** (draft only). Add a draft to `image-permission-drafts.md`, tell the owner, and wait. Nothing is sent without his say-so. Publish only after written permission is saved with the ledger entry (`kind: "permission"` is not yet supported: ask the owner first, then extend the checker). | A seller or auction photo, with written permission. |
 | 5 | Use original charts/diagrams for now, and note the wanted photo in `content/blog-planning/IMAGE-REQUESTS.md`. | |
 
+## Approved eBay product photographs
+
+The official EPN help article [What Pictures, Images & Graphics Can I Use?](https://partnerhelp.ebay.com/helpcenter/s/article/What-Pictures-Images-Graphics-Can-I-Use?language=en_US), published June 20, 2023 and reviewed December 2, 2026, permits partners to “use our product catalog images and text freely.” It also permits images supplied through eBay feeds/tools when linked directly to their associated listing and left unmodified. This is a specific partner permission; it does not grant blanket permission to copy seller photographs from ordinary listing pages.
+
+Two source types are supported:
+
+- **`ebay-catalog`:** verify the exact product, edition, quantity and relevant variant on its catalog page. Record the observed **Stock photo** label and the image supplied there. The photo must link to that same canonical `https://www.ebay.com/p/<epid>` page.
+- **`ebay-tool-listing`:** obtain the image and listing destination together from an authorized EPN tool or feed. Record the returned pair and tool provenance. The photo must link directly to that exact canonical `https://www.ebay.com/itm/<listingId>` page. Finding an image on a seller's page does not qualify as tool provenance.
+
+These records belong in **`data/product-photos.json`**, separate from the editorial image ledger. Its top-level `permission` records the official source, source publication date, review date, program, permission basis and review method. Each photo needs:
+
+| Fields | Required evidence |
+|---|---|
+| `id`, `aliases` | A canonical product ID and any other catalog IDs for the same product. An identifier cannot belong to two records. |
+| `name`, `brand`, `model`, `variant`, `quantity` | The pictured product and its material distinctions. `name` is optional; the other identity fields are required. Quantity may be null if unknown rather than invented. |
+| `src`, `width`, `height`, `alt`, `caption` | The original HTTPS `i.ebayimg.com` JPEG, PNG or WebP URL, measured dimensions and accurate visible description. Tool thumbnails may use `/thumbs/images/`; catalog images normally use `/images/`. |
+| `destinationUrl`, `sourceUrl`, `verificationDate` | Canonical matching eBay product/listing pages and the date checked. Tracking parameters are added by the central affiliate helper, not stored in these URLs. |
+| Catalog: `epid`, `stockPhotoEvidence` | The numeric EPID, with evidence fields `label` recording “Stock photo” (include an English translation for a localized label), matching `sourceUrl` and `identity` describing the image/model check. |
+| Tool: `listingId`, `toolEvidence` | The numeric listing ID and evidence fields `tool`, official tool/feed `sourceUrl`, `observedAt`, `listingId`, `imageUrl`, and `destinationUrl`. The last three must match the displayed record exactly. |
+
+An observed SHA-256 digest and byte count may also be recorded. Preserve the original image URL and content. Do not crop, annotate, stretch, apply effects or upscale a small tool thumbnail. `ProductPhoto` uses proportional `contain` display capped at the image's supplied dimensions, without image optimization or an advertising script.
+
+`ProductPhoto` always pairs the approved image with its own tracked eBay destination and a visible **View this product on eBay** label. Amazon or other retailer buttons remain separate choices. A catalog image does not establish the stock, price or exact variant of every seller's offer; retain any relevant variant note in the caption. Do not reuse these photos as editorial heroes, social artwork or illustrations of unrelated products.
+
+When a tool's associated offer is a multipack or case, disclose that quantity in both the caption and an optional `destinationLabel` (for example, **View case of 6 on eBay**). A photograph of one package must not imply that its linked offer sells one package. Keep comparison searches available for readers choosing a different quantity.
+
+The gift and shopping cards resolve photos by canonical ID or alias. For a compact gallery beside an article recommendation, use:
+
+```product-gallery
+ids: bcw-sleeves, ultra-pro-penny, ultra-pro-toploaders
+title: Compare the products
+```
+
+Use one tile per named product in the relevant recommendation group. Broad category searches, collectible comparisons and services do not receive a pretend exact-product photo. An incomplete or unapproved registry entry renders no photo.
+
+`npm run products:check` validates this registry and article gallery IDs. `npm run images:check` runs both the unchanged editorial-image gate and the product-photo gate; `npm run check` includes both. Partner images are allowed only through this checked registry and renderer. Remote images embedded directly in ordinary Markdown remain prohibited. Product images make ordinary browser requests to eBay's image host; the privacy page distinguishes those requests from the separately consent-loaded EPN advertisement panels.
+
 ## NEVER, whatever the pressure
 - Bulbapedia / Bulbagarden Archives (CC BY-NC-SA: non-commercial, and the files are mostly non-free card art).
-- eBay listings, auction houses (Goldin, Heritage, Fanatics Collect), PSA/CGC/BGS cert and registry pages, PriceCharting, TCGplayer or retailer catalogue photos, TCDB, forum posts (Elite Fourum, Reddit, Discord), Google Images, Pinterest.
+- Unapproved copies from eBay listings, auction houses (Goldin, Heritage, Fanatics Collect), PSA/CGC/BGS cert and registry pages, PriceCharting, TCGplayer or retailer catalogue photos, TCDB, forum posts (Elite Fourum, Reddit, Discord), Google Images, Pinterest. The documented EPN catalog/tool route above is the only eBay product-photo exception.
 - NC or ND Creative Commons, "free for personal use", "no copyright intended", watermarked stock, AI images presented as photos of real cards.
-- Hotlinking anything. Every image is downloaded, reviewed and stored under `public/images/blog/<post-slug>/`.
+- Remote editorial images. Editorial images are downloaded, reviewed and stored under `public/images/blog/<post-slug>/`. Original eBay-hosted partner images are allowed only through the separate approved product-photo registry above.
 - Screenshots of other sites, even "for commentary", unless the owner approves in writing.
 
 ## Card artwork is a separate question from the photo licence
-A CC licence covers the **photograph**, never the artwork on a card or pack in it. Pokémon art is © Nintendo / Creatures / GAME FREAK / The Pokémon Company. We show it only incidentally or as small cropped editorial comparison, never as a hero, wallpaper or product-selling image. Every ledger entry for a photo that includes card/pack art carries a `subject_note` saying so. When in doubt, use an original diagram instead of a card image.
+A CC licence covers the **photograph**, never the artwork on a card or pack in it. Pokémon art is © Nintendo / Creatures / GAME FREAK / The Pokémon Company. In the general editorial-photo pipeline, we show it only incidentally or as small cropped editorial comparison, never as a hero, wallpaper or product-selling image. Every ledger entry for a photo that includes card/pack art carries a `subject_note` saying so. Approved EPN product photographs follow the separate partner permission and matching-offer restrictions above; they are not general-purpose licensed artwork. When in doubt, use an original diagram instead of a card image.
 
 ## Per-post routine (copy into the PR description)
 1. List the images the post would benefit from (max 3 to 5).

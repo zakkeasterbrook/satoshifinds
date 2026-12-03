@@ -49,6 +49,11 @@ caption: How to use a ONE-TOUCH magnetic holder correctly, from a TCG channel.
 | [23PT UV ONE-TOUCH]({{AFFILIATE:ULTRAPRO:https://ultrapro.com/products/uv-one-touch}}) (SKU 15572; black border version SKU 15747) | "standard cards (2-1/2" X 3-1/2") up to 23pt in thickness" | $3.99 on both listings (black border version listed as sold out) |
 | [35PT UV ONE-TOUCH]({{AFFILIATE:ULTRAPRO:https://ultrapro.com/products/35pt-uv-one-touch-magnetic-card-holder-pos}}) (SKU 81575) | "standard cards (2-1/2" X 3-1/2") up to 35pt in thickness" | $3.99 (listed as sold out on this listing; also offered through the multi-option page) |
 
+```product-gallery
+ids: ultra-pro-one-touch-23pt, ultra-pro-one-touch-35pt
+title: Standard-card holders
+```
+
 Compare retailer listings: [Search Amazon for Ultra PRO 23PT UV ONE-TOUCH]({{AFFILIATE:AMAZON:https://www.amazon.com/s?k=Ultra+PRO+23PT+UV+ONE-TOUCH}}) or [Search Amazon for Ultra PRO 35PT UV ONE-TOUCH]({{AFFILIATE:AMAZON:https://www.amazon.com/s?k=Ultra+PRO+35PT+UV+ONE-TOUCH}}). Confirm the selected size, pack count, seller and condition; results may include other thicknesses.
 
 How to choose:
@@ -67,11 +72,21 @@ Ultra PRO makes a separate holder for this. The [ONE-TOUCH X for Sleeved Cards](
 
 [Search Amazon for Ultra PRO ONE-TOUCH X for Sleeved Cards]({{AFFILIATE:AMAZON:https://www.amazon.com/s?k=Ultra+PRO+ONE-TOUCH+X+for+Sleeved+Cards}}). Look for the **X for Sleeved Cards** version and compare your sleeve with the stated cavity size before ordering.
 
+```product-gallery
+ids: one-touch-x
+title: A holder for sleeved cards
+```
+
 Use the X if you plan to take the card out again, or if you already keep your best cards in a perfect-fit or penny sleeve and do not want to handle them bare. Our [guide to sleeves and top loaders](/blog/best-card-sleeves-and-top-loaders-for-pokemon-cards) covers which sleeve to put the card in first.
 
 ## Vintage sports cards are a different size
 
 Most modern trading cards, Pokémon included, are the standard 2.5 × 3.5 in. format. Some older sports cards are larger, and Ultra PRO sells a separate holder for them: the [35PT Vintage Card UV ONE-TOUCH]({{AFFILIATE:ULTRAPRO:https://ultrapro.com/products/35pt-vintage-card-uv-one-touch-magnetic-holder}}) "can hold vintage size cards (2 ⅝ in. x 3 ¾ in.) up to 35pt in thickness" ([Ultra PRO](https://ultrapro.com/products/35pt-vintage-card-uv-one-touch-magnetic-holder)). It was listed at $3.99 and sold out on December 2, 2026. Measure the card's width and height before buying: a vintage-size card will not fit a standard pocket, and a standard card will sit loose in a vintage one.
+
+```product-gallery
+ids: ultra-pro-one-touch-vintage-35pt
+title: The larger vintage-card format
+```
 
 ## How to measure a card you are unsure about
 
@@ -87,6 +102,11 @@ These come from CardBlx's guide; they are a seller's advice, but they match Ultr
 - **Forcing a card that is too thick.** "The holder will close, because the magnet is strong enough to pull the halves together on a card that is a few points too thick." If the halves do not meet flat and without effort, go up a size.
 - **Leaving the sleeve on in a regular holder.** Use the X for sleeved cards.
 - **Stacking holders face to face.** CardBlx warns that "plastic on plastic under weight hazes" and recommends storing holders upright, one per slot. Ultra PRO sells a [Graded Card Box for TOPLOADERs & ONE-TOUCH]({{AFFILIATE:ULTRAPRO:https://ultrapro.com/products/graded-card-box-for-toploaders-one-touch}}) for this; our [storage guide](/blog/how-to-store-vintage-pokemon-cards) covers boxes, temperature and light.
+
+```product-gallery
+ids: ultra-pro-graded-box
+title: Store holders upright
+```
 
 ## What about UV protection?
 

@@ -1,0 +1,73 @@
+import Image from "next/image";
+import Link from "next/link";
+import { getProductPhoto, productPhotoLink } from "../lib/product-photos";
+import styles from "./ProductPhoto.module.css";
+
+type ProductPhotoProps = {
+  id: string;
+  placement: string;
+  name?: string;
+  compact?: boolean;
+  showDisclosure?: boolean;
+  className?: string;
+};
+
+/** The image and its shopping destination always come from the same approved record. */
+export default function ProductPhoto({
+  id,
+  placement,
+  name,
+  compact = false,
+  showDisclosure = true,
+  className,
+}: ProductPhotoProps) {
+  const photo = getProductPhoto(id);
+  if (!photo) return null;
+  const shopping = productPhotoLink(photo, placement);
+  const productName = name || photo.name || `${photo.brand} ${photo.model}`;
+  const destinationLabel = photo.destinationLabel || "View this product on eBay";
+
+  return (
+    <figure
+      className={[styles.figure, compact ? styles.compact : "", className || ""].filter(Boolean).join(" ")}
+      data-product-photo={photo.id}
+    >
+      {showDisclosure && shopping.affiliate ? (
+        <p className={styles.disclosure}>
+          We may earn a commission if you buy through this eBay link.{" "}
+          <Link href="/affiliate-disclosure">Details</Link>.
+        </p>
+      ) : null}
+      <a
+        className={styles.photoLink}
+        href={shopping.href}
+        target="_blank"
+        rel={shopping.rel}
+        aria-label={`${destinationLabel}: ${productName} (opens in a new tab)`}
+        data-product-id={photo.id}
+        data-placement={placement}
+        data-growth="marketplace_active"
+      >
+        <span className={styles.frame}>
+          <Image
+            className={styles.image}
+            src={photo.src}
+            alt={photo.alt}
+            width={photo.width}
+            height={photo.height}
+            loading="lazy"
+            decoding="async"
+            unoptimized
+          />
+        </span>
+        <span className={styles.destination}>{destinationLabel}</span>
+      </a>
+      <figcaption className={styles.caption}>
+        <span>{photo.caption}</span>{" "}
+        <a href={shopping.href} target="_blank" rel={shopping.rel}>
+          {photo.sourceKind === "ebay-catalog" ? "eBay catalog photo" : "eBay listing photo"}
+        </a>.
+      </figcaption>
+    </figure>
+  );
+}

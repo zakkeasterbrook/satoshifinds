@@ -1,0 +1,95 @@
+.figure {
+  min-width: 0;
+  margin: 0;
+  color: var(--ink);
+}
+
+.figure .photoLink {
+  display: block;
+  min-width: 0;
+  overflow: hidden;
+  border: 1px solid #d5dccf;
+  border-radius: 4px;
+  background: #fff;
+  color: var(--green);
+  text-decoration: none;
+}
+
+.frame {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: var(--product-photo-height, 16rem);
+  min-width: 0;
+  padding: 1rem;
+  background: #fff;
+}
+
+.figure .image {
+  display: block;
+  width: auto;
+  height: auto;
+  max-width: 100%;
+  max-height: 100%;
+  margin: 0;
+  object-fit: contain;
+}
+
+.destination {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 2.75rem;
+  padding: 0.625rem 0.875rem;
+  border-top: 1px solid #dfe5d8;
+  background: #f0f3e9;
+  color: var(--green);
+  font-size: 0.875rem;
+  font-weight: 700;
+  line-height: 1.45;
+  text-align: center;
+}
+
+.photoLink:hover .destination {
+  background: #e4eada;
+  text-decoration: underline;
+  text-underline-offset: 0.2em;
+}
+
+.figure .caption {
+  display: block;
+  margin: 0.625rem 0 0;
+  color: var(--muted);
+  font-size: 0.875rem;
+  line-height: 1.6;
+  overflow-wrap: anywhere;
+}
+
+.caption a,
+.disclosure a {
+  color: var(--green);
+  text-decoration: underline;
+  text-underline-offset: 0.2em;
+}
+
+.figure .disclosure {
+  margin: 0 0 0.75rem;
+  color: var(--muted);
+  font-size: 0.875rem;
+  line-height: 1.6;
+}
+
+.figure a:focus-visible {
+  outline: 3px solid #a45630;
+  outline-offset: 4px;
+}
+
+.compact {
+  --product-photo-height: 15rem;
+}
+
+@media (max-width: 380px) {
+  .frame {
+    padding: 0.75rem;
+  }
+}

@@ -2,6 +2,7 @@ import { parseBlock } from "../lib/blog-embeds.mjs";
 import videoLedger from "../../data/videos.json";
 import styles from "./Blog.module.css";
 import GiftProductCard from "./GiftProductCard";
+import ProductGallery from "./ProductGallery";
 
 type Video = { id: string; title: string; channel: string; channel_url: string };
 const videos = new Map((videoLedger.videos as Video[]).map((v) => [v.id, v]));
@@ -48,7 +49,7 @@ export function XPost({ url, author, handle, date, text }: Record<string, string
   );
 }
 
-// react-markdown `pre` override: turns ```youtube and ```x-post fences into embeds; leaves other code alone.
+// Supported media and product fences become components; other code blocks stay unchanged.
 type HastNode = { type: string; tagName?: string; value?: string; properties?: { className?: unknown }; children?: HastNode[] };
 const textOf = (n?: HastNode): string => (!n ? "" : n.type === "text" ? n.value || "" : (n.children || []).map(textOf).join(""));
 export function embedFromPre(node?: HastNode, placement = "blog") {
@@ -58,6 +59,11 @@ export function embedFromPre(node?: HastNode, placement = "blog") {
   if (lang === "language-gift-product") {
     const d = parseBlock(textOf(code)) as Record<string, string>;
     return <GiftProductCard id={d.id} placement={placement} compact />;
+  }
+  if (lang === "language-product-gallery") {
+    const d = parseBlock(textOf(code)) as Record<string, string>;
+    const ids = (d.ids || d.id || "").split(/[,\s]+/).filter(Boolean);
+    return <ProductGallery ids={ids} title={d.title} placement={placement} />;
   }
   if (lang === "language-youtube") {
     const d = parseBlock(textOf(code)) as Record<string, string>;

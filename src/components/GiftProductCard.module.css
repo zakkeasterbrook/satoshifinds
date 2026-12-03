@@ -69,42 +69,8 @@
   outline-offset: 4px;
 }
 
-.card .figure {
+.card .productPhoto {
   margin: 20px 0 0;
-}
-
-.card .photoLink {
-  display: block;
-  border: 1px solid #d4dacd;
-  border-radius: 4px;
-  background: #ffffff;
-  overflow: hidden;
-}
-
-.card .photoLink img {
-  display: block;
-  width: 100%;
-  height: auto;
-  max-height: 300px;
-  aspect-ratio: 4 / 3;
-  object-fit: contain;
-  padding: 16px;
-}
-
-.card .photoDestination {
-  display: block;
-  padding: 9px 14px;
-  border-top: 1px solid #e1e5db;
-  font-size: 0.875rem;
-  line-height: 1.5;
-  text-align: center;
-}
-
-.card .credit {
-  margin-top: 9px;
-  color: #566153;
-  font-size: 0.875rem;
-  line-height: 1.6;
 }
 
 .card .facts {
@@ -232,8 +198,8 @@
     min-width: 230px;
   }
 
-  .compact .photoLink img {
-    max-height: 340px;
+  .compact .productPhoto {
+    --product-photo-height: 18rem;
   }
 }
 

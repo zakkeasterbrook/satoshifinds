@@ -117,6 +117,11 @@ None of this tells you whether a grading company's slab will sell for more. That
 
 Whichever grader you pick, you will sleeve the card first. Ultra PRO sells an [Official PSA Grading Submission Kit]({{AFFILIATE:ULTRAPRO:https://ultrapro.com/products/official-psa-card-grading-submission-kit}}) ($19.99 on 2026-12-02; per its page, a mailer, 20 Easy Grip Card Sleeves, 20 Semi-Rigid Card Holders, a microfiber cloth, shipping materials and four Ultra PRO × PSA card protectors) and a [Card Grading Submission Combo Pack]({{AFFILIATE:ULTRAPRO:https://ultrapro.com/products/card-grading-submission-combo-pack}}) of semi-rigid holders and sleeves. Ultra PRO also lists a [CGC Accessories collection]({{AFFILIATE:ULTRAPRO:https://ultrapro.com/collections/cgc-accessories}}). For sleeves and holders from BCW, see [BCW]({{AFFILIATE:BCW}}). Read your grader's current packing instructions before you ship, as this guide does not replace them. For sleeve-by-sleeve specs, see our [sleeves and top loaders guide](/blog/best-card-sleeves-and-top-loaders-for-pokemon-cards).
 
+```product-gallery
+ids: ultra-pro-psa-submission-kit, ultra-pro-grading-combo
+title: Submission supplies
+```
+
 To see what graded copies of a card actually list for, [search graded Pokémon listings on eBay]({{EBAY:PSA CGC TAG graded vintage pokemon card}}) and read the sold listings, not just the asking prices.
 
 ## Sources

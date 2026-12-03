@@ -105,6 +105,11 @@ Pokémon's [parents' guide](https://parents.pokemon.com/en-us/trading-card-game/
 
 **My First Battle** uses [two mini decks of 17 cards each](https://www.pokemon.com/us/pokemon-tcg/product-gallery/my-first-battle), with playmats, rules and game pieces. Choose it when a simpler introduction is the priority.
 
+```product-gallery
+ids: my-first-battle
+title: A simpler first game
+```
+
 **Battle Academy (2024 edition)** includes [three complete 60-card decks](https://www.pokemon.com/us/pokemon-tcg/product-gallery/pokemon-trading-card-game-battle-academy-2024), tutorial guides and a two-player board. The 2024 version features Armarouge ex, Pikachu ex and Darkrai ex. Check the edition when comparing photographs and prices; older Battle Academy boxes show different Pokémon.
 
 ```gift-product
@@ -152,9 +157,19 @@ Use our [buying-cost calculator](/tools/buying-cost) to include the expenses tha
 
 A binder or sleeves can solve a real problem for a child whose cards are loose in a drawer. The [ECLIPSE 9-Pocket PRO-BINDER]({{AFFILIATE:ULTRAPRO:https://ultrapro.com/products/eclipse-9-pocket-pro-binder-jet-black}}) has built-in side-loading pockets; Ultra PRO states a capacity of 360 cards in its Deck Protector sleeves. Separate [3-hole binder pages]({{AFFILIATE:ULTRAPRO:https://ultrapro.com/products/platinum-series-9-pocket-pages-25ct-for-standard-size-cards}}) belong in a compatible ring binder, not in that fixed-page product.
 
+```product-gallery
+ids: eclipse-binder, ultra-pro-platinum-pages-25
+title: Album or loose binder pages
+```
+
 For a small gift, compare [standard-card sleeves]({{AFFILIATE:BCW:https://www.bcwsupplies.com/card-sleeves}}) and a suitable storage box. Match the sleeve and pocket dimensions to the card, especially for oversize promos or cards already in rigid holders. Our guides to [binders](/blog/best-binders-for-vintage-pokemon-cards), [sleeves and toploaders](/blog/best-card-sleeves-and-top-loaders-for-pokemon-cards), and [card storage](/blog/how-to-store-vintage-pokemon-cards) explain the choices.
 
 [Search Amazon for Ultra PRO 100-count penny sleeves]({{AFFILIATE:AMAZON:https://www.amazon.com/s?k=Ultra+Pro+Penny+Sleeves+100+standard+cards}}) or [Search Amazon for Ultra PRO 3 × 4-inch 35pt top loaders]({{AFFILIATE:AMAZON:https://www.amazon.com/s?k=Ultra+Pro+3x4+35pt+Toploaders+25}}). Compare the current total, pack count and dimensions, and check compatibility with the intended holder or binder before choosing.
+
+```product-gallery
+ids: bcw-sleeves, ultra-pro-penny, ultra-pro-toploaders
+title: Small storage gifts
+```
 
 ## Before you buy: product, seller and return checks
 

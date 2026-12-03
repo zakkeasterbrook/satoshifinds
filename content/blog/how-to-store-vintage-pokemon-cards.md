@@ -34,6 +34,11 @@ NEDCC is blunt about light: visible light fades colors, ultraviolet light speeds
 
 Sleeve first, always. Ultra PRO states that its [PENNY SLEEVES](https://ultrapro.com/products/100ct-penny-sleeves-2-5-x-3-5-soft-trading-card-protectors) protect cards from dust, dirt and the natural oils from your hands during handling and storage; they are listed as non-PVC, acid-free polypropylene. NEDCC says polyester, polypropylene and polyethylene are [generally safe for storing paper and photographs](https://www.nedcc.org/preservation101/session-3/3storage-enclosures), but also warns that plastic can trap acidic byproducts of decay, so the choice of paper or plastic enclosures is a compromise between protection from handling and protection from chemical damage. It lists rubber bands, paper clips and similar fasteners as things that can stain and tear paper. That is a good reason not to bundle loose cards with a rubber band.
 
+```product-gallery
+ids: ultra-pro-penny
+title: A sleeve for loose cards
+```
+
 ![A large loose pile of Pokémon cards spread across a surface](/images/blog/how-to-store-vintage-pokemon-cards/pokemon-collection.jpg)
 
 ```youtube
@@ -56,6 +61,11 @@ Here is each box's stated capacity and size. Capacities are the makers' figures.
 | [BCW Graded Trading Card Box]({{AFFILIATE:BCW:https://www.bcwsupplies.com/graded-trading-card-box}}) | About 30 graded slabs (PSA, BGS, SGC, CSG, HGA), or 100 3x5 top loaders | Exterior 8⅞ × 5¾ × 3⅝ in, interior 8 × 5½ × 3⅜ in; 200 lb. test corrugated paper | $4.49 |
 | [Ultra PRO Graded Card Box for TOPLOADERs & ONE-TOUCH]({{AFFILIATE:ULTRAPRO:https://ultrapro.com/products/graded-card-box-for-toploaders-one-touch}}) | 10 PSA or Beckett graded cards; also top loaders up to 3 × 5 in and ONE-TOUCH holders | Archival-safe polypropylene; write-on strip; self-locking lid | $7.99 |
 
+```product-gallery
+ids: bcw-800-box, ultra-pro-250-box, bcw-graded-box, ultra-pro-graded-box
+title: Compare the storage boxes
+```
+
 How to choose:
 
 - **Loose or sleeved cards, many of them:** a cardboard 800-count box is the cheapest way to hold a lot of cards, but only sleeved or loose cards fit. BCW's own page says it will not take top loaders or slabs.
@@ -63,6 +73,11 @@ How to choose:
 - **Slabs:** use a slab-sized box, not a card box. BCW's graded box is cardboard (cheaper); Ultra PRO's is polypropylene (clear, so you can check the label without opening it).
 
 To keep slab faces scratch-free in a box, Ultra PRO sells [Graded Card Resealable Sleeves (100ct)](https://ultrapro.com/products/graded-card-resealable-sleeves-100ct), described as ultra-clear, archival-grade, non-PVC and acid-free polypropylene, sized to fit PSA, Beckett and 1/4 inch screwdowns, measuring about 3¾ × 5¾ in with a 1 inch flap, at $3.49 (accessed 2026-12-02; list price $4.99).
+
+```product-gallery
+ids: ultra-pro-graded-sleeves-100
+title: Sleeves for graded holders
+```
 
 ## A simple routine
 

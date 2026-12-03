@@ -80,36 +80,6 @@
   padding: 1.25rem 1.25rem 0;
 }
 
-.photoFrame {
-  height: 12.5rem;
-  border: 1px solid #e4e6dc;
-  background: #fff;
-}
-
-.photo {
-  display: block;
-  width: 100%;
-  height: 100%;
-  object-fit: contain;
-}
-
-.photo[data-fit="cover"] {
-  object-fit: cover;
-}
-
-.figure .photoCredit {
-  margin: 0.625rem 0 0;
-  color: var(--muted);
-  font-size: 0.875rem;
-  line-height: 1.5;
-  overflow-wrap: anywhere;
-}
-
-.photoCredit a {
-  text-decoration: underline;
-  text-underline-offset: 0.2em;
-}
-
 .body {
   display: flex;
   flex: 1;
@@ -271,9 +241,6 @@
     padding: 1.25rem 0 1.25rem 1.25rem;
   }
 
-  .photoFrame {
-    height: 11rem;
-  }
 }
 
 @container (max-width: 38rem) {
@@ -289,10 +256,6 @@
 
   .figure {
     padding: 1.25rem 1.25rem 0;
-  }
-
-  .photoFrame {
-    height: 12.5rem;
   }
 
   .card .name {

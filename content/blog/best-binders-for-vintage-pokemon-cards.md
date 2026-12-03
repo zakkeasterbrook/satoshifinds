@@ -30,6 +30,11 @@ heroAlt: "An open black zip case holding sleeved Pokémon cards, next to colourf
 | [Ultra PRO 9-Pocket Zippered Premium PRO-BINDER]({{AFFILIATE:ULTRAPRO:https://ultrapro.com/products/9-pocket-zippered-premium-pro-binder}}) | Zipper closure; 20 pages included; holds 180 standard cards; side-loading; acid free / non-PVC; sized to fit 13 in cube shelves ([Ultra PRO](https://ultrapro.com/products/9-pocket-zippered-premium-pro-binder)) | $28.99; shown as sold out when we checked |
 | BCW Z-Folio 9-Pocket LX Album | Album listed by retailers with a leatherette cover and a zipper ([Amazon listing title](https://www.amazon.com/BCW-GAMING-Z-FOLIO-9-POCKET-ALBUM/dp/B074XJGSS7)); per the Hobbiesville listing, pages are "acid-free, archival safe polypropylene... No PVC" ([Hobbiesville listing](https://www.hobbiesville.com/products/bcw-z-folio-9-pocket-lx-album-toploaders-binder-black)); listed with a 360-card capacity ([Monmouth Cards listing](https://monmouthcards.com/products/bcw-z-folio-9-pocket-lx-album-white)) | $26.99 at Monmouth Cards; BCW's own page for this item was not readable when we checked, so confirm specs at [BCW]({{AFFILIATE:BCW}}) |
 
+```product-gallery
+ids: ultra-pro-premium-binder, eclipse-binder, ultra-pro-zippered-premium-binder, bcw-z-folio
+title: Compare complete binders
+```
+
 Compare retailer listings: [Search Amazon for Ultra PRO ECLIPSE 9-Pocket PRO-BINDER]({{AFFILIATE:AMAZON:https://www.amazon.com/s?k=Ultra+PRO+ECLIPSE+9-Pocket+PRO-BINDER}}) or [Search Amazon for BCW Z-Folio 9-Pocket LX Album]({{AFFILIATE:AMAZON:https://www.amazon.com/s?k=BCW+Z-Folio+9-Pocket+LX+Album}}). Check the exact model, pocket capacity, seller and condition; search results can include different formats.
 
 ![Bar chart of stated binder capacity: Ultra PRO Premium 9-Pocket PRO-BINDER 360 cards, ECLIPSE 360 cards, both in Deck Protector sleeves; 9-Pocket Zippered Premium 180 standard cards.](/images/blog/best-binders-for-vintage-pokemon-cards/binder-capacity.svg)
@@ -45,6 +50,11 @@ Choose the binder construction first. The ECLIPSE is a complete album with its o
 | [Ultra PRO Platinum Series 9-Pocket pages (25ct)]({{AFFILIATE:ULTRAPRO:https://ultrapro.com/products/platinum-series-9-pocket-pages-25ct-for-standard-size-cards}}) | "Non-PVC, acid-free, ultra-clear polypropylene film"; solid bar seals; 3-hole punched; made in California, USA ([Ultra PRO](https://ultrapro.com/products/platinum-series-9-pocket-pages-25ct-for-standard-size-cards)) | $10.99 list; $7.69 shown when we checked |
 | [BCW LaserWeld 9-Pocket Page (50ct)]({{AFFILIATE:BCW:https://www.bcwsupplies.com/laserweld-pages-9-pocket-50-pack}}) | Archival-safe, acid-free polypropylene; 115-micron; top-loading; page 8⅞ × 11¼ in (about 225 × 286 mm, our conversion); fits standard 3-ring binders ([BCW](https://www.bcwsupplies.com/laserweld-pages-9-pocket-50-pack)) | $11.99 per 50-page pack |
 | BCW LaserWeld 9-Pocket Page, Side Load (50ct) | Side-loading version of the same page style ([BCW's page and album listing](https://bcwsupplies.com/trading-card/albums-pages)) | $14.99 per 50-page pack |
+
+```product-gallery
+ids: ultra-pro-platinum-pages-25, bcw-laserweld-pages-50
+title: Pages for a ring binder
+```
 
 [Search Amazon for Ultra PRO Platinum 9-Pocket Pages 25ct]({{AFFILIATE:AMAZON:https://www.amazon.com/s?k=Ultra+PRO+Platinum+9-Pocket+Pages+25ct}}) or [Search Amazon for BCW LaserWeld 9-Pocket Pages 50ct]({{AFFILIATE:AMAZON:https://www.amazon.com/s?k=BCW+LaserWeld+9-Pocket+Pages+50ct}}). Compare pack counts and loading style, and confirm the pages fit your ring binder.
 

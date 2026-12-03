@@ -1,0 +1,64 @@
+.gallery {
+  container-type: inline-size;
+  margin: 1.75rem 0;
+  color: var(--ink);
+}
+
+.gallery .heading {
+  margin: 0 0 0.875rem;
+  color: var(--green);
+  font-size: 1rem;
+  font-weight: 700;
+  line-height: 1.5;
+}
+
+.gallery .disclosure {
+  margin: 0 0 1rem;
+  color: var(--muted);
+  font-size: 0.875rem;
+  line-height: 1.6;
+}
+
+.disclosure a {
+  text-decoration: underline;
+  text-underline-offset: 0.2em;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1rem;
+}
+
+.grid[data-count="1"] {
+  grid-template-columns: minmax(0, 1fr);
+  max-width: 30rem;
+}
+
+.card {
+  min-width: 0;
+  padding: 1rem;
+  border: 1px solid var(--line);
+  border-top: 3px solid var(--green);
+  border-radius: 4px;
+  background: #fcfaf3;
+}
+
+.gallery .name {
+  margin: 0 0 1rem;
+  color: var(--ink);
+  font: 400 1.25rem/1.25 Georgia, serif;
+  letter-spacing: -0.02em;
+  overflow-wrap: anywhere;
+}
+
+.gallery a:focus-visible {
+  outline: 3px solid #a45630;
+  outline-offset: 4px;
+}
+
+@container (max-width: 36rem) {
+  .grid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}

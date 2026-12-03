@@ -32,6 +32,11 @@ caption: How to sleeve a card properly.
 | [Ultra PRO PENNY SLEEVES (100ct)]({{AFFILIATE:ULTRAPRO:https://ultrapro.com/products/100ct-penny-sleeves-2-5-x-3-5-soft-trading-card-protectors}}) | "Non-PVC, archival safe, and acid-free polypropylene film"; holds standard cards up to 35 points thick ([Ultra PRO](https://ultrapro.com/products/100ct-penny-sleeves-2-5-x-3-5-soft-trading-card-protectors)) | $3.99 list, shown at $3.19 on a 20%-off banner |
 | [Ultra PRO Easy Grade Card Sleeves (100ct)]({{AFFILIATE:ULTRAPRO:https://ultrapro.com/products/easy-grade-card-sleeves-100ct-for-standard-size-cards}}) | Archival-grade, acid-free, non-PVC; corner is angle-cut on the top layer to help insertion ([Ultra PRO](https://ultrapro.com/products/easy-grade-card-sleeves-100ct-for-standard-size-cards)) | $2.99 |
 
+```product-gallery
+ids: bcw-sleeves, ultra-pro-penny, ultra-pro-easy-grade-sleeves
+title: Soft sleeve options
+```
+
 Compare retailer listings: [Search Amazon for BCW Standard Card Sleeves 100ct]({{AFFILIATE:AMAZON:https://www.amazon.com/s?k=BCW+Standard+Card+Sleeves+100ct}}) or [Search Amazon for Ultra PRO PENNY SLEEVES 100ct]({{AFFILIATE:AMAZON:https://www.amazon.com/s?k=Ultra+PRO+PENNY+SLEEVES+100ct}}). Confirm the sleeve dimensions, pack count and seller before comparing the total cost.
 
 **A caution on the words "archival" and "acid-free."** The Northeast Document Conservation Center (NEDCC) says there are [no standards governing the use of these terms](https://www.nedcc.org/preservation101/session-3/3storage-enclosures), that they are sometimes misused, and that pH does not apply to plastics at all. It also says polyester, polypropylene and polyethylene are generally safe for storing paper and photographs. So the practical test for a sleeve is simple: it should be polypropylene (or polyester or polyethylene), with no PVC and no coating. Both the BCW and Ultra PRO sleeves above are listed as polypropylene.
@@ -52,6 +57,11 @@ caption: Two minutes on common top loader mistakes.
 | [BCW 3x4 Topload Card Holder – Standard]({{AFFILIATE:BCW:https://www.bcwsupplies.com/3x4-topload-card-holder}}) | Rigid PVC, 12 mil panels, fits cards up to 35pt; exterior 3 × 4 1/16 in (about 76.2 × 103.2 mm), interior 2¾ × 3⅞ in (about 69.9 × 98.4 mm); 25 per pack ([BCW](https://www.bcwsupplies.com/3x4-topload-card-holder)) | $3.99 per pack |
 | [Ultra PRO 3" x 4" Clear Regular TOPLOADER (25ct)]({{AFFILIATE:ULTRAPRO:https://ultrapro.com/products/3-inch-x-4-inch-clear-regular-toploaders-25ct-for-standard-size-cards}}) | "Super clear, rigid PVC plastic"; holds standard cards up to 35 points thick; 25 per pack ([Ultra PRO](https://ultrapro.com/products/3-inch-x-4-inch-clear-regular-toploaders-25ct-for-standard-size-cards)) | $5.99 per pack |
 
+```product-gallery
+ids: bcw-toploaders-standard, ultra-pro-toploaders
+title: Regular top-loader options
+```
+
 [Search Amazon for BCW Standard 3x4 Topload Card Holders 35pt]({{AFFILIATE:AMAZON:https://www.amazon.com/s?k=BCW+Standard+3x4+Topload+Card+Holder+35pt}}) or [Search Amazon for Ultra PRO 3x4 Clear Regular TOPLOADERS 25ct]({{AFFILIATE:AMAZON:https://www.amazon.com/s?k=Ultra+PRO+3x4+Clear+Regular+TOPLOADERS+25ct}}). These searches are for regular holders; verify the thickness rating and pack count on the selected listing.
 
 For thicker items, Ultra PRO's [3" x 4" Super Thick 130PT TOPLOADER (10ct)](https://ultrapro.com/products/3-inch-x-4-inch-super-thick-130pt-toploaders-10ct) lists an interior of 2.75 × 3.88 × 0.138 in (about 69.9 × 98.6 × 3.5 mm) at $7.99 per pack, and its catalogue also lists [120pt](https://ultrapro.com/products/3-inch-x-4-inch-clear-super-thick-120pt-toploaders-10ct) and [180pt](https://ultrapro.com/products/3-inch-x-4-inch-clear-super-thick-180pt-toploaders-10ct) versions. Match the holder's rating to the card's thickness, not the other way round.
@@ -67,6 +77,11 @@ Our reading: a rigid PVC toploader is a sensible tool for carrying a card to a s
 ## Layer two, alternative: semi-rigid holders
 
 Ultra PRO sells a [Card Grading Submission Combo Pack of semi-rigid holders and Easy Pull sleeves](https://ultrapro.com/products/card-grading-submission-combo-pack). Its page describes the holders as thin, made from clear PVC, with a ½ inch lip, rated for cards up to 2½ × 3½ in and 35 points, and calls them "the ideal protection choice for graded card submissions." Ultra PRO also sells an [Official PSA Grading Submission Kit](https://ultrapro.com/products/official-psa-card-grading-submission-kit) at $19.99 (accessed 2026-12-02) that, per its page, contains a mailer, 20 Easy Grip Card Sleeves, 20 Semi-Rigid Card Holders, a microfiber cloth, shipping materials and four Ultra PRO × PSA card protectors. If you are submitting cards, read the grader's current packing instructions before you ship; this guide does not replace them. For a dated comparison of PSA, CGC and TAG fees and labels, see our [PSA vs CGC vs TAG comparison](/blog/psa-vs-cgc-vs-tag-grading-pokemon-cards).
+
+```product-gallery
+ids: ultra-pro-grading-combo, ultra-pro-psa-submission-kit
+title: Submission supplies
+```
 
 ## What we would buy
 
