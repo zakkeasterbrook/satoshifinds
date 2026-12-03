@@ -1,0 +1,78 @@
+[
+  {
+    "number": 24,
+    "id": "base1-first-024",
+    "query": "Pokemon 1999 Base Set 1st Edition Charmeleon 24/102 English",
+    "observedAt": "2026-12-03",
+    "toolUrl": "https://epn.ebay.com/next/static/smart-placements-v2",
+    "pairs": [
+      {
+        "listingId": "327483772606",
+        "image": "https://i.ebayimg.com/images/g/9BAAAeSwJm5rDHwt/s-l225.jpg",
+        "title": "Pokemon Card - Charmeleon Base Set 24/102 1st Edition Shadowless Uncommon"
+      }
+    ],
+    "visualReview": "Visible English Charmeleon, 24/102, edition stamp below artwork at left, and early shadowless artwork frame. Replaces incorrectly identified catalog photograph.",
+    "width": 164,
+    "height": 225,
+    "observedSha256": "90134659dc865ce5dba2151c1f669f14d1373c43fce20a17efd18a2f1419f23b",
+    "imageBytes": 17453
+  },
+  {
+    "number": 24,
+    "id": "base1-printing-charmeleon-unlimited",
+    "query": "Pokemon 1999 Base Set 1st Edition Charmeleon 24/102 English",
+    "observedAt": "2026-12-03",
+    "toolUrl": "https://epn.ebay.com/next/static/smart-placements-v2",
+    "pairs": [
+      {
+        "listingId": "306968600280",
+        "image": "https://i.ebayimg.com/images/g/STsAAeSwdRNp6SCx/s-l225.jpg",
+        "title": "Pokémon TCG - Charmeleon - 24/102 - Uncommon - Base Set Unlimited [Heavy Play]"
+      }
+    ],
+    "visualReview": "Visible English Charmeleon 24/102 with no edition stamp and a dark drop shadow beside the artwork. Included as a printing comparison, outside the first-edition checklist.",
+    "width": 161,
+    "height": 225,
+    "observedSha256": "35bf4cbbb22ef843304170d9e2b6c7230868185b257afc81d84ddd7cb0f9dc56",
+    "imageBytes": 15709
+  },
+  {
+    "number": 8,
+    "id": "base1-printing-machamp-shadowed",
+    "query": "Pokemon Machamp 8/102 1st edition shadowed base set",
+    "observedAt": "2026-12-03",
+    "toolUrl": "https://epn.ebay.com/next/static/smart-placements-v2",
+    "pairs": [
+      {
+        "listingId": "257861585154",
+        "image": "https://i.ebayimg.com/images/g/kq8AAeSwhNJq83pS/s-l225.jpg",
+        "title": "Machamp - 8/102 - Holo Rare - 1st Edition - Shadowed Edition - Base Set 2-Player"
+      }
+    ],
+    "visualReview": "Visible English Machamp 8/102, first-edition stamp and later dark artwork-frame shadow. Included to explain the Machamp exception, not as an early shadowless checklist substitute.",
+    "width": 161,
+    "height": 225,
+    "observedSha256": "e34b97b5fa15b5a6a80d2c33fdfacc79bcd07ee3dbb852f9dfee32e914710ad3",
+    "imageBytes": 15722
+  },
+  {
+    "number": null,
+    "id": "base1-package-black-triangle",
+    "query": "Pokemon Base Set black triangle booster pack",
+    "observedAt": "2026-12-03",
+    "toolUrl": "https://epn.ebay.com/next/static/smart-placements-v2",
+    "pairs": [
+      {
+        "listingId": "267817508064",
+        "image": "https://i.ebayimg.com/images/g/JGMAAeSwtfNq1ZQ0/s-l225.jpg",
+        "title": "1999 Pokemon Base Set Charizard Booster Pack Sealed WOTC Black Triangle Error"
+      }
+    ],
+    "visualReview": "Visible Charizard Base Set wrapper with Trading Card Game banner high below the Pokémon logo and black overprint at the lower right. This is an Unlimited wrapper comparison, not a true first-edition wrapper or proof of seal integrity.",
+    "width": 150,
+    "height": 225,
+    "observedSha256": "0fbe919567b7ae3ccae572a7868e75eef6ad4080d7971efc0b372a5c45629ee0",
+    "imageBytes": 19934
+  }
+]

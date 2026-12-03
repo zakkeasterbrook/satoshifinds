@@ -7,14 +7,13 @@
     4,
     9,
     10,
-    24,
     41,
     43,
     46,
     65
   ],
-  "approvedCount": 11,
-  "missingCount": 91,
+  "approvedCount": 10,
+  "missingCount": 92,
   "candidateCount": 184,
   "records": [
     {
@@ -1021,8 +1020,8 @@
           "imageBytes": 272633
         }
       ],
-      "approvedForFirstEditionGallery": true,
-      "visualReviewNote": "Correct English first-edition stamped shadowless card, name and number visually confirmed."
+      "approvedForFirstEditionGallery": false,
+      "visualReviewNote": "CORRECTED 2026-12-03: no first-edition stamp is visible. The image is unstamped Shadowless and was incorrectly approved. Retained only in the clearly labelled printing comparison; first-edition checklist uses freshly sourced EPN listing327483772606."
     },
     {
       "number": 26,
@@ -3088,5 +3087,6 @@
       "approved": false,
       "reviewNote": "No explicit Stock photo image; seller photos not approved."
     }
-  ]
+  ],
+  "correctionNote": "Charmeleon24 false-positive corrected on2026-12-03. Ten catalog photographs remain approved for the first-edition checklist."
 }
