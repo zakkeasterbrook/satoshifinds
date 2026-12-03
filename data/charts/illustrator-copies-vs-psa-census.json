@@ -1,0 +1,41 @@
+{
+ "post": "pikachu-illustrator-card-history-and-forgeries",
+ "name": "illustrator-copies-vs-psa-census",
+ "type": "bar",
+ "title": "Copies said to exist vs. PSA's census count",
+ "subtitle": "A census counts grading events, so resubmitted cards can be counted twice.",
+ "unit": "count",
+ "bars": [
+  {
+   "label": "Contest awards",
+   "sublabel": "Pokumon; CGC (2023)",
+   "value": 39
+  },
+  {
+   "label": "Known copies incl. 2 extras",
+   "sublabel": "CGC (2023); Goldin (2026)",
+   "value": 41,
+   "highlight": true
+  },
+  {
+   "label": "PSA census, Feb 2026",
+   "sublabel": "as quoted by Goldin",
+   "value": 53
+  },
+  {
+   "label": "PSA census, Oct 2026",
+   "sublabel": "as quoted by Goldin",
+   "value": 56
+  }
+ ],
+ "source": "Sources: Pokumon; CGC counterfeit alert (Oct 8, 2023); Goldin lot pages closed Feb 16 and Oct 25, 2026.",
+ "note": "How many census entries are duplicates is not published.",
+ "alt": "Bar chart comparing counts: 39 contest awards and 41 known copies, per collector research, CGC and Goldin, against PSA census figures of 53 in February 2026 and 56 in October 2026 as quoted by Goldin.",
+ "caption": "Original chart by Satoshi Finds, drawn from the figures and sources in this article.",
+ "data_sources": [
+  "https://pokumon.com/article/early-pokemon-illustration-contests/",
+  "https://www.cgccards.uk/news/article/11934/",
+  "https://goldin.co/item/logan-paul-personally-owned-1998-pokemon-japanese-corocoro-promo-raretua0w",
+  "https://goldin.co/item/1997-pokemon-japanese-promo-gold-1st-1st-tournament-1-trophy-pikachu-pcqv81"
+ ]
+}

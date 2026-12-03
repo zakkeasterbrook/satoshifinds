@@ -12,6 +12,7 @@ Dates are proposals. A post's `date` is its publish day (hidden until 00:00 ET).
 | --- | --- | --- | --- | --- | --- |
 | 0 | Tue 2026-12-22 | The Complete Guide to 1st Edition Pokémon Cards | `complete-guide-to-1st-edition-pokemon-cards` | 1st edition pokemon cards | In PR |
 | 1 | Tue 2026-12-29 | No Rarity Japanese Base Set | `no-rarity-japanese-base-set-pokemon-cards` | no rarity japanese base set | In PR |
+| 2 | Thu 2026-12-31 | Pikachu Illustrator: history, the 41 copies, forgeries | `pikachu-illustrator-card-history-and-forgeries` | pikachu illustrator card price | In PR (do not merge before review) |
 
 Why these dates: the cornerstone links to the fake-card (Dec 14), promo (Dec 15) and Carddass (Dec 18) guides in PR #3, so it publishes after all three are live. Dec 23 is Growth's "shadowless ID" slot; the cornerstone covers that topic in full (sections 3 to 7), so we suggest Growth drops or merges that slot rather than publishing a second identification piece. Dec 24 to 26 stay unpublished per Growth's calendar, so No Rarity takes Dec 29.
 
