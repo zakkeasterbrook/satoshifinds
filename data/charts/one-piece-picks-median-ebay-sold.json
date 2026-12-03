@@ -1,0 +1,60 @@
+{
+ "post": "best-one-piece-cards-under-300-holiday-gifts-2026",
+ "name": "one-piece-picks-median-ebay-sold",
+ "type": "bar",
+ "png": true,
+ "title": "Seven One Piece cards under $300: median eBay sold price",
+ "subtitle": "Median of the five most recent matching eBay sold rows for each pick (to Dec 2, 2026).",
+ "unit": "usd",
+ "bars": [
+  {
+   "label": "Trafalgar Law OP10-022",
+   "sublabel": "Alt art leader, raw",
+   "value": 20.0
+  },
+  {
+   "label": "Sugar OP10-003",
+   "sublabel": "Alt art leader, raw",
+   "value": 28.0
+  },
+  {
+   "label": "Roronoa Zoro OP06-118",
+   "sublabel": "Alt art, raw",
+   "value": 66.0
+  },
+  {
+   "label": "Shanks OP01-120 (English)",
+   "sublabel": "Alt art, raw",
+   "value": 69.99
+  },
+  {
+   "label": "Nami OP01-016 (Japanese)",
+   "sublabel": "Alt art, PSA 10",
+   "value": 100.0,
+   "highlight": true
+  },
+  {
+   "label": "Shanks OP01-120 (English)",
+   "sublabel": "Alt art, PSA 10",
+   "value": 189.99,
+   "highlight": true
+  },
+  {
+   "label": "Roronoa Zoro OP01-025",
+   "sublabel": "Alt art, raw",
+   "value": 249.5
+  }
+ ],
+ "source": "Source: PriceCharting sold-listing tables (eBay rows), read December 2, 2026. Rows are in the article.",
+ "note": "Orange = graded PSA 10. Green = raw (ungraded). Medians of the rows we list, not a price index.",
+ "alt": "Bar chart of median eBay sold prices: Trafalgar Law OP10-022 alt art leader, raw $20; Sugar OP10-003 alt art leader, raw $28; Roronoa Zoro OP06-118 alt art, raw $66; Shanks OP01-120 (English) alt art, raw $70; Nami OP01-016 (Japanese) alt art, psa 10 $100; Shanks OP01-120 (English) alt art, psa 10 $190; Roronoa Zoro OP01-025 alt art, raw $250.",
+ "caption": "Original chart by Satoshi Finds, drawn from the sold rows and sources in this article.",
+ "data_sources": [
+  "https://www.pricecharting.com/game/one-piece-japanese-romance-dawn/nami-alternate-art-op01-016",
+  "https://www.pricecharting.com/game/one-piece-romance-dawn/roronoa-zoro-alternate-art-op01-025",
+  "https://www.pricecharting.com/game/one-piece-romance-dawn/shanks-alternate-art-op01-120",
+  "https://www.pricecharting.com/game/one-piece-royal-blood/sugar-alternate-art-op10-003",
+  "https://www.pricecharting.com/game/one-piece-royal-blood/trafalgar-law-alternate-art-op10-022",
+  "https://www.pricecharting.com/game/one-piece-wings-of-the-captain/roronoa-zoro-alternate-art-op06-118"
+ ]
+}
