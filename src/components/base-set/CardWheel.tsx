@@ -3,6 +3,7 @@
 import { useEffect, useRef, useState } from "react";
 import type { CSSProperties, KeyboardEvent, PointerEvent } from "react";
 import type { MuseumCard } from "./types";
+import AmbientElements from "./AmbientElements";
 import styles from "./CardWheel.module.css";
 
 type CardWheelProps = {
@@ -41,7 +42,7 @@ function WheelPhoto({ card, preview = false }: { card: MuseumCard; preview?: boo
       {/* eslint-disable-next-line @next/next/no-img-element */}
       <img src={photo.src} alt={photo.alt} width={photo.width} height={photo.height} loading="lazy" decoding="async" draggable={false} onError={() => setFailedSource(photo.src)} />
     </span>
-    <span className={styles.sourceLabel}>View pictured offer ↗</span>
+    <span className={styles.sourceLabel}>View pictured offer on eBay</span>
   </a>;
 }
 
@@ -151,7 +152,7 @@ export default function CardWheel({ cards, onInspect, initialNumber = 4, selecte
       }}
       data-drag-direction={dragDirection}
     >
-      <div className={styles.atmosphere} aria-hidden="true" />
+      <div className={styles.atmosphere} aria-hidden="true"><AmbientElements variant="hero" /></div>
       <div className={styles.orbit} aria-hidden="true"><span /><span /><span /></div>
       <div className={styles.sceneTopline}><span>1999 · ENGLISH · 1ST EDITION</span><span>{pad(card.number)} / 102</span></div>
       <div className={styles.objects}>
@@ -188,6 +189,6 @@ export default function CardWheel({ cards, onInspect, initialNumber = 4, selecte
     {cards.length > 1 && <label className={styles.scrubber}>Move through {cards.length} {cards.length === 102 ? "cards" : "matching cards"}
       <input type="range" min={1} max={cards.length} step={1} value={index + 1} onChange={(event) => setActiveNumber(cards[Number(event.target.value) - 1].number)} aria-valuetext={`${card.name}, ${index + 1} of ${cards.length}, number ${card.number} of 102`} />
     </label>}
-    <p className={styles.evidenceNote}>Original room artwork surrounds real, unmodified partner photographs. Images retain their supplied proportions and resolution. The photograph and its offer are not an independent authentication. {card.photo?.caption}</p>
+    <p className={styles.evidenceNote}>Original elemental scenery surrounds real, unmodified partner photographs. Images retain their supplied proportions and resolution. The photograph and its offer are not an independent authentication. {card.photo?.caption} Affiliate links: we may earn a commission from qualifying purchases. <a href="/affiliate-disclosure">Affiliate details</a>.</p>
   </div>;
 }

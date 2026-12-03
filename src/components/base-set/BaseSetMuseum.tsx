@@ -17,8 +17,10 @@ import ReadingRail from "./ReadingRail";
 import ArrowUpRight from "./ArrowUpRight";
 import MuseumExperience, { type MuseumObject } from "./MuseumExperience";
 import ProductAnatomy from "./ProductAnatomy";
-import StarterExperience from "./StarterExperience";
+import StarterExperience, { type StarterSpecimens } from "./StarterExperience";
+import AmbientElements from "./AmbientElements";
 import CardBackExhibit from "./CardBackExhibit";
+import CardColorGuide from "./CardColorGuide";
 import BuyingDesk from "./BuyingDesk";
 import { CollectionScopeSidebar, CollectorNotes } from "./CollectorFieldNotes";
 import { getResearchGraphics, ResearchGraphic } from "./ResearchGraphics";
@@ -176,6 +178,15 @@ function buildBuyingPaths() {
   }));
 }
 
+function buildStarterSpecimens(): StarterSpecimens {
+  return Object.fromEntries((["bulbasaur", "charmander", "squirtle"] as const).flatMap((starter, index) => {
+    const photo = getProductPhoto(["base1-first-044", "base1-first-046", "base1-first-063"][index]);
+    if (!photo) return [];
+    const link = productPhotoLink(photo, `base-set-starter-${starter}`);
+    return [[starter, { src: photo.src, width: photo.width, height: photo.height, href: link.href, alt: photo.alt, caption: photo.caption }]];
+  }));
+}
+
 function ReferenceDownloads() {
   return <aside id="reference-data" className={styles.referenceDownloads} aria-labelledby="reference-downloads-title">
     <p className={styles.eyebrow}>KEEP THE REFERENCE</p>
@@ -251,7 +262,12 @@ function ChapterContent({ section, post, cards }: { section: ArticleSection; pos
 export default function BaseSetMuseum({ post, shareUrl, shareImage }: { post: BlogPost; shareUrl?: string; shareImage?: string }) {
   const { introduction, sections } = splitArticle(post.content);
   const cards = buildCards();
-  const chapters: MuseumChapter[] = sections.map((section) => ({ id: section.id, label: chapterLabel(section) }));
+  const chapters: MuseumChapter[] = [
+    { id: "pack-art", label: "The wrappers" },
+    { id: "card-back", label: "Read the back" },
+    { id: "card-colors", label: "Card colors" },
+    ...sections.map((section) => ({ id: section.id, label: chapterLabel(section) })),
+  ];
   const date = post.updated || post.date;
   const reviewed = new Intl.DateTimeFormat("en-US", { month: "long", day: "numeric", year: "numeric", timeZone: "UTC" }).format(new Date(`${date}T12:00:00Z`));
   const firstChapter = sections[0]?.id || "museum-story";
@@ -261,7 +277,7 @@ export default function BaseSetMuseum({ post, shareUrl, shareImage }: { post: Bl
   const displayObjects = buildDisplayObjects();
 
   return (
-    <StarterExperience media={{
+    <StarterExperience starters={buildStarterSpecimens()} media={{
       bulbasaur: { image: "/images/blog/english-1st-edition-base-set/starter-world-bulbasaur.webp" },
       charmander: { image: "/images/blog/english-1st-edition-base-set/starter-world-charmander.webp" },
       squirtle: { image: "/images/blog/english-1st-edition-base-set/starter-world-squirtle.webp" },
@@ -269,6 +285,7 @@ export default function BaseSetMuseum({ post, shareUrl, shareImage }: { post: Bl
     <main className={styles.museum} id="content">
       <div id="museum-top" className={styles.museumTop} />
       <header className={`${styles.hero} ${styles.cinematicHero}`}>
+        <AmbientElements variant="hero" />
         <div className={styles.cinemaInner}>
           <div className={styles.cinemaTopline}>
             <nav aria-label="Breadcrumb"><Link href="/">Satoshi Finds</Link><span aria-hidden="true">/</span><Link href="/blog">The Journal</Link><span aria-hidden="true">/</span><span>Base Set</span></nav>
@@ -281,6 +298,7 @@ export default function BaseSetMuseum({ post, shareUrl, shareImage }: { post: Bl
               <p className={styles.cinemaDescription}>One box. Thirty-six packs. A whole collecting world inside.</p>
               <p className={styles.cinemaStandfirst}>Explore the original English Pokémon collection, card by card and pack by pack, with its history and sources attached.</p>
               <div className={styles.cinemaActions}><a className={styles.goldButton} href="#product-anatomy">Explore the box <span aria-hidden="true"><ArrowUpRight /></span></a><a className={styles.heroTextLink} href={`#${COLLECTION_ID}`}>All 102 cards <span aria-hidden="true">↗</span></a></div>
+              <nav className={styles.heroQuickLinks} aria-label="Visual guides"><a href="#pack-art">Pack artworks</a><a href="#card-back">The card back</a><a href="#card-colors">Color guide</a></nav>
               <a className={styles.storyEntrance} href={`#${firstChapter}`}><span aria-hidden="true">↓</span> Start with the story</a>
               <p className={styles.cinemaByline}>By {post.author}<span aria-hidden="true">·</span><time dateTime={date}>Reviewed {reviewed}</time></p>
             </div>
@@ -300,6 +318,8 @@ export default function BaseSetMuseum({ post, shareUrl, shareImage }: { post: Bl
       <div className={styles.productEntrance}><ProductAnatomy /></div>
 
       <div className={styles.productEntrance}><CardBackExhibit /></div>
+
+      <div className={styles.productEntrance}><CardColorGuide /></div>
 
       <div className={styles.journeyEntrance}>
         <div><p className={styles.eyebrow}>CHOOSE YOUR WAY IN</p><h2>A collection worth<br /><em>looking closer at.</em></h2></div>

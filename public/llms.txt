@@ -10,6 +10,9 @@
 - [Markdown reference](https://www.satoshifinds.org/data/base-set/english-first-edition.md): The complete 102-card index followed by individual card explanations and their historical sources.
 - [CSV checklist](https://www.satoshifinds.org/downloads/base-set/complete-102-checklist.csv): The complete numbered checklist.
 - [Buying desk](https://www.satoshifinds.org/blog/english-1st-edition-base-set#base-set-buying-desk): Object-specific buying questions and marketplace searches.
+- [Wrapper artworks and printing guide](https://www.satoshifinds.org/blog/english-1st-edition-base-set#pack-art): Charizard, Blastoise and Venusaur wrapper artworks; true first edition, ordinary Unlimited, uncovered stamp-error and black-triangle distinctions. External PSA photographs are reference links, not an image reuse license.
+- [Read the card back](https://www.satoshifinds.org/blog/english-1st-edition-base-set#card-back): A credited CC BY 4.0 single-card research scan and a guide to layout, orientation, borders, condition and printing. The scan's set, year, edition and authenticity are not established.
+- [Seven card-type colors](https://www.satoshifinds.org/blog/english-1st-edition-base-set#card-colors): Historical type counts and Pokémon/Energy examples. HEX values are illustrative interface colors, not official production specifications or authentication thresholds.
 
 ## Evidence and shopping
 

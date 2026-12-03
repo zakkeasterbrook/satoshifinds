@@ -1,5 +1,5 @@
 {
-  "schemaVersion": "1.2.0",
+  "schemaVersion": "1.3.0",
   "id": "satoshifinds-english-first-edition-base-set",
   "title": "English 1st Edition Base Set: numbered card reference and dated research",
   "canonicalUrl": "https://www.satoshifinds.org/blog/english-1st-edition-base-set",
@@ -158,7 +158,14 @@
     "https://api.tcgdex.net/v2/en/cards/base1-101",
     "https://api.tcgdex.net/v2/en/cards/base1-102",
     "https://www.cgccards.uk/news/article/14311/",
-    "https://www.psacard.com/info/tcg/pokemon-error-guide"
+    "https://www.psacard.com/info/tcg/pokemon-error-guide",
+    "https://doi.org/10.1016/j.compind.2024.104187",
+    "https://corporate.pokemon.co.jp/en/aboutus/history/",
+    "https://www.pokemon-card.com/20th/chronicle/",
+    "https://web.archive.org/web/20001004062951/http://www.wizards.com/news/pressrelease.asp?19990310a",
+    "https://www.cgccards.com/news/article/10262/pokemon-first-editions/",
+    "https://comics.ha.com/itm/memorabilia/trading-cards/pokemon-1st-edition-stamp-error-base-set-booster-pack-wrapping-uncut-sheet-wizards-of-the-coast-1999-/a/7371-37082.s",
+    "https://web.archive.org/web/19991127163932/http://www.wizards.com:80/news/pressrelease.asp?19990204c"
   ],
   "cards": [
     {
@@ -9193,11 +9200,234 @@
   "cardBack": {
     "recordUrl": "https://www.satoshifinds.org/blog/english-1st-edition-base-set#card-back",
     "scope": "The standard English back does not carry a first-edition stamp or numbered checklist position. The front establishes the printing; both sides matter when examining an individual specimen.",
-    "photographScope": "The displayed partner photograph shows six English-design card backs. It is not a matched reverse scan of the front reference and does not establish a first-edition printing, authenticity or an inverted-back error.",
+    "photographScope": "The displayed single-card research scan illustrates the English back design. The source does not establish its set, release year, edition or authenticity. It is not a matched reverse of the front comparison specimens or a verified 1999 first-edition scan.",
+    "photograph": {
+      "imageUrl": "https://www.satoshifinds.org/images/blog/english-1st-edition-base-set/english-card-back-research.png",
+      "width": 297,
+      "height": 411,
+      "source": "Nahar, Islam, Awrangjeb and Verhoeve, Automated corner grading of trading cards, Figure 4(d), page 5",
+      "sourceUrl": "https://doi.org/10.1016/j.compind.2024.104187",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "changes": "Complete Figure 4(d) panel extracted; no retouching or resampling.",
+      "useScope": "Small editorial comparison. Research-image license does not transfer ownership of Pokémon artwork or marks, establish card authenticity or imply endorsement."
+    },
     "expertBackPhotoUrl": "https://s3.amazonaws.com/ccg-corporate-production/news-images/Charizard%20Back_tb20250801133232901.jpg",
     "sourceUrls": [
       "https://www.cgccards.uk/news/article/14311/",
-      "https://www.psacard.com/info/tcg/pokemon-error-guide"
+      "https://www.psacard.com/info/tcg/pokemon-error-guide",
+      "https://doi.org/10.1016/j.compind.2024.104187"
     ]
+  },
+  "cardVisualGuide": {
+    "reviewedAt": "2026-12-03",
+    "scope": "English Base Set's seven original Pokémon types, six Basic Energy designs and Double Colorless Energy. Counts describe the 102 numbered checklist positions; they do not add variants or duplicate physical copies.",
+    "colorMethod": "The HEX values are illustrative interface colors chosen for this guide. They are not sampled ink measurements, official Pokémon production codes, Pantone references, CMYK separations or authentication thresholds. Lighting, cameras, screens, wear and printing variation change apparent color.",
+    "types": [
+      {
+        "type": "Grass",
+        "colorName": "Green",
+        "displayHex": "#7FAE43",
+        "exampleNumber": 44,
+        "exampleName": "Bulbasaur",
+        "energyNumber": 99,
+        "energyName": "Grass Energy",
+        "note": "Base Set groups some Pokémon that have different video-game types under Grass. The printed card type and attack costs are what matter when reading the card.",
+        "pokemonCardCount": 13
+      },
+      {
+        "type": "Fire",
+        "colorName": "Red–orange",
+        "displayHex": "#EB5E42",
+        "exampleNumber": 46,
+        "exampleName": "Charmander",
+        "energyNumber": 98,
+        "energyName": "Fire Energy",
+        "note": "The warm face color signals Fire type. It does not identify a first-edition printing, a holo finish or a particular level of rarity.",
+        "pokemonCardCount": 9
+      },
+      {
+        "type": "Water",
+        "colorName": "Blue",
+        "displayHex": "#5A9FC4",
+        "exampleNumber": 63,
+        "exampleName": "Squirtle",
+        "energyNumber": 102,
+        "energyName": "Water Energy",
+        "note": "Water is a front-side card type. The blue design on the reverse is shared across types and does not mean the card is a Water Pokémon.",
+        "pokemonCardCount": 12
+      },
+      {
+        "type": "Lightning",
+        "colorName": "Yellow",
+        "displayHex": "#E2BC34",
+        "exampleNumber": 58,
+        "exampleName": "Pikachu",
+        "energyNumber": 100,
+        "energyName": "Lightning Energy",
+        "note": "Lightning is the name used on these TCG cards. Pikachu's red-cheek and yellow-cheek variants both remain Lightning type and both occupy number 58.",
+        "pokemonCardCount": 8
+      },
+      {
+        "type": "Psychic",
+        "colorName": "Purple",
+        "displayHex": "#9571B8",
+        "exampleNumber": 43,
+        "exampleName": "Abra",
+        "energyNumber": 101,
+        "energyName": "Psychic Energy",
+        "note": "The type name, Energy symbols and attack requirements give more information than the face color alone. Read the exact historical effect in the card inspector.",
+        "pokemonCardCount": 8
+      },
+      {
+        "type": "Fighting",
+        "colorName": "Orange–brown",
+        "displayHex": "#C97242",
+        "exampleNumber": 52,
+        "exampleName": "Machop",
+        "energyNumber": 97,
+        "energyName": "Fighting Energy",
+        "note": "Base Set uses Fighting for several Pokémon with different video-game type descriptions. A brown-orange card face does not identify a printing era.",
+        "pokemonCardCount": 8
+      },
+      {
+        "type": "Colorless",
+        "colorName": "Pale neutral",
+        "displayHex": "#D6D3C9",
+        "exampleNumber": 61,
+        "exampleName": "Rattata",
+        "energyNumber": 96,
+        "energyName": "Double Colorless Energy",
+        "note": "Colorless attack requirements can be paid with any Energy type. Double Colorless Energy supplies two Colorless units; Base Set has no separate Basic Colorless Energy card.",
+        "pokemonCardCount": 11
+      }
+    ],
+    "releaseReading": [
+      {
+        "label": "Japan · 20 October 1996",
+        "meaning": "The Japanese card game began with the Pocket Monsters back. Do not treat that earlier Japanese design as the reverse of an English 1999 card.",
+        "sourceUrl": "https://www.pokemon-card.com/20th/chronicle/",
+        "sourceLabel": "Official card-game chronicle"
+      },
+      {
+        "label": "U.S. · September 1998",
+        "meaning": "Pokémon's U.S. franchise launch preceded the English card game's 1999 launch. A franchise date is not a Base Set first-edition shipping date.",
+        "sourceUrl": "https://corporate.pokemon.co.jp/en/aboutus/history/",
+        "sourceLabel": "Pokémon corporate chronology"
+      },
+      {
+        "label": "U.S. Base Set · 9 January 1999",
+        "meaning": "Wizards' announced public launch date. The standard English card back does not distinguish first edition from the later English printings.",
+        "sourceUrl": "https://web.archive.org/web/19991127163932/http://www.wizards.com:80/news/pressrelease.asp?19990204c",
+        "sourceLabel": "Wizards sales report, February 3, 1999"
+      },
+      {
+        "label": "Printing · read the front",
+        "meaning": "Use the first-edition stamp, artwork-frame shadow where applicable, copyright line and card-specific exceptions. No verified first-edition publisher shipping ledger or factory color specification is established here.",
+        "sourceUrl": "https://www.cgccards.com/news/article/10262/pokemon-first-editions/",
+        "sourceLabel": "CGC first-edition identification guide"
+      }
+    ],
+    "sourceUrls": [
+      "https://github.com/PokemonTCG/pokemon-tcg-data/blob/master/cards/en/base1.json",
+      "https://corporate.pokemon.co.jp/en/aboutus/history/",
+      "https://www.pokemon-card.com/20th/chronicle/",
+      "https://web.archive.org/web/20001004062951/http://www.wizards.com/news/pressrelease.asp?19990310a",
+      "https://www.psacard.com/info/tcg/pokemon-error-guide",
+      "https://www.cgccards.uk/news/article/14311/",
+      "https://www.cgccards.com/news/article/10262/pokemon-first-editions/",
+      "https://web.archive.org/web/19991127163932/http://www.wizards.com:80/news/pressrelease.asp?19990204c"
+    ],
+    "recordUrl": "https://www.satoshifinds.org/blog/english-1st-edition-base-set#card-colors"
+  },
+  "wrapperGuide": {
+    "reviewedAt": "2026-12-03",
+    "recordAnchor": "pack-art",
+    "artworks": [
+      "Charizard",
+      "Blastoise",
+      "Venusaur"
+    ],
+    "artworkScope": "Wrapper artwork does not promise the character inside. No guaranteed ratio of the three artworks per box is established here.",
+    "printings": [
+      {
+        "id": "first-edition",
+        "name": "True first edition",
+        "identification": "Lower red Trading Card Game banner and lower-right edition circle. A wrapper design alone does not authenticate the sealed object.",
+        "sourceUrl": "https://www.psacard.com/info/tcg-pack-guide/pokemon",
+        "externalReferenceImageUrl": "https://images.ctfassets.net/l40e281thfxr/2BEI2GCunw6uo1CsUyo8N5/2086fbe6f5522c265b3b6e2edb572161/1999_Base_1st_Edition.jpg?fm=webp&q=80",
+        "imageEmbeddingPermissionEstablished": false
+      },
+      {
+        "id": "unlimited",
+        "name": "Ordinary Unlimited",
+        "identification": "No first-edition circle; PSA separates thick- and thin-font variants of the eleven-card line.",
+        "sourceUrl": "https://www.psacard.com/info/tcg-pack-guide/pokemon",
+        "externalReferenceImageUrl": "https://images.ctfassets.net/l40e281thfxr/2yCvCa7fM8vLIXDdse86NE/b1879781a9e54c471abf86195487b791/1999_Base_Thick_Font.jpg?fm=webp&q=80",
+        "imageEmbeddingPermissionEstablished": false
+      },
+      {
+        "id": "stamp-error",
+        "name": "Unlimited first-edition stamp error",
+        "identification": "An erroneous first-edition circle appears on the Unlimited layout, whose red banner sits beneath the Pokémon logo.",
+        "sourceUrl": "https://www.psacard.com/info/tcg-pack-guide/pokemon",
+        "externalReferenceImageUrl": "https://images.ctfassets.net/l40e281thfxr/2JveSxaLoa71h8AoCBSC3U/83e15e4dac4a6f032895834a3dc3f0df/1999_Base_1st_Edition_Stamp_Error.jpg?fm=webp&q=80",
+        "imageEmbeddingPermissionEstablished": false
+      },
+      {
+        "id": "black-triangle",
+        "name": "Unlimited black-triangle correction",
+        "identification": "A black triangle covers an accidentally placed first-edition symbol on an Unlimited wrapper. Exact production date and quantity are not established.",
+        "sourceUrl": "https://www.psacard.com/info/tcg-pack-guide/pokemon",
+        "externalReferenceImageUrl": "https://images.ctfassets.net/l40e281thfxr/2giMPkzjzQAd8R6Ll8zCK1/d5b80e39a4604c96e0f50a0887719435/1999_Base_1st_Edition_Black_Triangle_Error.jpg?fm=webp&q=80",
+        "imageEmbeddingPermissionEstablished": false
+      },
+      {
+        "id": "shadowless-long",
+        "name": "Shadowless long crimp",
+        "identification": "No edition symbol; long, close-set crimp lines. PSA describes a greater likelihood of Shadowless contents than short-crimp wrappers, not a universal guarantee.",
+        "sourceUrl": "https://www.psacard.com/info/tcg-pack-guide/pokemon",
+        "externalReferenceImageUrl": "https://images.ctfassets.net/l40e281thfxr/5VgTtGKxHpEgd4zMxp8IX5/cf61d51b6766836fc6c758004a7bf41b/1999_Base_Long_Crimp.jpg?fm=webp&q=80",
+        "imageEmbeddingPermissionEstablished": false
+      },
+      {
+        "id": "shadowless-short",
+        "name": "Shadowless short crimp",
+        "identification": "No edition symbol; shorter, more widely spaced crimp lines. Exterior identity does not guarantee unseen contents.",
+        "sourceUrl": "https://www.psacard.com/info/tcg-pack-guide/pokemon",
+        "externalReferenceImageUrl": "https://images.ctfassets.net/l40e281thfxr/6nRhyoRTLKZ4r4GSPVvIr9/6fe2268da2bde50ad83831e44cdad889/1999_Base_Short_Crimp.jpg?fm=webp&q=80",
+        "imageEmbeddingPermissionEstablished": false
+      },
+      {
+        "id": "unlimited-thin",
+        "name": "Unlimited thin font",
+        "identification": "The eleven-card line has thinner lettering with wider spacing than the thick-font variety.",
+        "sourceUrl": "https://www.psacard.com/info/tcg-pack-guide/pokemon",
+        "externalReferenceImageUrl": "https://images.ctfassets.net/l40e281thfxr/3AtVZlXBWxyulR510CyuUs/e2af7fcf7e18517893b6c70dee0d23a5/1999_Base_Unlimited_Thin_Font.jpg?fm=webp&q=80",
+        "imageEmbeddingPermissionEstablished": false
+      },
+      {
+        "id": "unlimited-1999-2000",
+        "name": "Unlimited 1999–2000 wrapper reverse",
+        "identification": "PSA identifies the later legal line and curved Wizards logo on the wrapper reverse. This does not establish an exact first-edition distribution date.",
+        "sourceUrl": "https://www.psacard.com/info/tcg-pack-guide/pokemon",
+        "externalReferenceImageUrl": "https://images.ctfassets.net/l40e281thfxr/6pprIsrpwlnEl2OqHfFw1b/d401968a37d38841ae37587d407520b2/1999_Base_Unlimited_1999-2000.jpg?fm=webp&q=80",
+        "imageEmbeddingPermissionEstablished": false
+      }
+    ],
+    "sourceUrls": [
+      "https://www.psacard.com/info/tcg-pack-guide/pokemon",
+      "https://comics.ha.com/itm/memorabilia/trading-cards/pokemon-1st-edition-stamp-error-base-set-booster-pack-wrapping-uncut-sheet-wizards-of-the-coast-1999-/a/7371-37082.s"
+    ],
+    "uncutSheetScope": "Heritage documents a foil-wrapper sheet with all three artworks and erroneous edition marks; it is not a card sheet or factory shipping ledger.",
+    "unknowns": [
+      "Exact black-triangle manufacturing date",
+      "Black-triangle production total",
+      "Universal pack-weight threshold for a holo",
+      "Guaranteed hidden printing from wrapper features alone",
+      "Guaranteed artwork ratio per booster box"
+    ],
+    "imageRights": "PSA reference-image URLs are external viewing references, not a republication license. Partner photographs on the page have separate source and exact-offer records.",
+    "recordUrl": "https://www.satoshifinds.org/blog/english-1st-edition-base-set#pack-art"
   }
 }

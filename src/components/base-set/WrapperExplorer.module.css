@@ -1,0 +1,84 @@
+.explorer { --wrapper-ink: var(--museum-on-night, #f5f7ee); --wrapper-muted: var(--museum-night-muted, #cedbd1); --wrapper-stroke: color-mix(in srgb, var(--museum-accent, #b8e0a3) 28%, transparent); min-width: 0; max-width: 100%; background: var(--museum-night, #102f24); color: var(--wrapper-ink); scroll-margin-top: 6rem; }
+.explorer, .explorer * { box-sizing: border-box; }
+.artRoom { position: relative; isolation: isolate; min-width: 0; padding: clamp(1rem, 3vw, 2.75rem); border-top: 1px solid var(--wrapper-stroke); background: radial-gradient(ellipse at 50% 0, color-mix(in srgb, var(--museum-accent, #a9dd9b) 13%, transparent), transparent 65%); }
+.heading { display: grid; grid-template-columns: minmax(0, 1.1fr) minmax(0, .9fr); gap: 1.5rem 2.5rem; align-items: end; margin-bottom: 1.75rem; }
+.eyebrow { margin: 0 0 .875rem; color: var(--museum-accent, #b7e49e); font-size: .875rem; font-weight: 750; line-height: 1.6; letter-spacing: .14em; }
+.heading h3, .printingHeading h4 { margin: 0; color: var(--wrapper-ink); font: 400 clamp(2rem, 4.4vw, 3.75rem)/1.05 Georgia, serif; letter-spacing: -.035em; overflow-wrap: anywhere; }
+.heading h3 em, .printingHeading h4 em { color: var(--museum-accent, #b7e49e); font-weight: 400; }
+.heading > p, .printingHeading > p:last-child { margin: 0; color: var(--wrapper-muted); font-size: 1rem; line-height: 1.8; }
+.explorer a { text-underline-offset: .2em; }
+.heading a, .printingHeading a, .artworkRule a, .disclosure a, .fieldNotes a { color: var(--museum-accent, #b7e49e); text-decoration: underline; }
+.explorer a:focus-visible, .explorer summary:focus-visible { outline: 3px solid var(--museum-accent, #b7e49e); outline-offset: 4px; }
+.artGrid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1rem; min-width: 0; }
+.artCard { --art-color: var(--museum-accent, #b7e49e); position: relative; min-width: 0; padding: 1rem; border: 1px solid color-mix(in srgb, var(--art-color) 38%, transparent); border-radius: 1rem; background: linear-gradient(160deg, color-mix(in srgb, var(--art-color) 13%, transparent), transparent 48%), var(--museum-night-raised, #163e30); box-shadow: 0 8px 22px #0002; transition: border-color 180ms ease, box-shadow 180ms ease; }
+.artCard[data-art="charizard"] { --art-color: #ff955f; }
+.artCard[data-art="blastoise"] { --art-color: #80d6fb; }
+.artCard[data-art="venusaur"] { --art-color: #afe58d; }
+.artCard:hover { border-color: var(--art-color); box-shadow: 0 10px 28px color-mix(in srgb, var(--art-color) 10%, transparent); }
+.artTopline { display: flex; justify-content: space-between; flex-wrap: wrap; gap: .5rem; margin-bottom: .625rem; color: var(--art-color); font: .875rem/1.5 ui-monospace, SFMono-Regular, Menlo, monospace; letter-spacing: .08em; text-transform: uppercase; }
+.artTopline > span:last-child { padding: .125rem .5rem; border: 1px solid color-mix(in srgb, var(--art-color) 38%, transparent); border-radius: 999px; }
+.artCard h4 { margin: 0 0 1rem; color: var(--wrapper-ink); font: 400 clamp(1.75rem, 2.6vw, 2.25rem)/1.15 Georgia, serif; letter-spacing: -.03em; overflow-wrap: anywhere; }
+.explorer .partnerPhoto { --product-photo-height: 17rem; min-width: 0; color: var(--wrapper-ink); }
+.explorer .partnerPhoto > a { border-color: var(--wrapper-stroke); border-radius: .625rem; }
+.partnerPhoto > a > span:last-child { color: var(--wrapper-ink); background: var(--museum-night-raised, #163e30); border-color: var(--wrapper-stroke); font-size: .875rem; min-height: 3rem; }
+.partnerPhoto > a:hover > span:last-child { background: var(--museum-night, #102f24); }
+.explorer .partnerPhoto > figcaption { color: var(--wrapper-muted); font-size: .875rem; line-height: 1.7; }
+.partnerPhoto > figcaption a { color: var(--museum-accent, #b7e49e); }
+.explorer .partnerPhoto > p { color: var(--wrapper-muted); font-size: .875rem; line-height: 1.7; }
+.explorer .partnerPhoto > p a { color: var(--museum-accent, #b7e49e); }
+.specimenNote { margin: .75rem 0 0; color: var(--wrapper-muted); font-size: .875rem; line-height: 1.65; }
+.disclosure { margin: 1rem 0 0; color: var(--wrapper-muted); font-size: .875rem; line-height: 1.75; overflow-wrap: anywhere; }
+.artworkRule { display: grid; grid-template-columns: auto minmax(0, 1fr); gap: 1rem 1.5rem; align-items: center; margin-top: 1.75rem; padding: 1.25rem; border: 1px solid var(--wrapper-stroke); border-radius: .875rem; background: #ffffff05; }
+.ruleNumber { color: var(--museum-accent, #b7e49e); font: 400 4rem/1 Georgia, serif; letter-spacing: -.06em; }
+.artworkRule strong { display: block; color: var(--wrapper-ink); font-size: 1.0625rem; line-height: 1.5; }
+.artworkRule p { margin: .5rem 0 0; color: var(--wrapper-muted); font-size: 1rem; line-height: 1.7; }
+.printingRoom { min-width: 0; padding: clamp(1rem, 3vw, 2.75rem); border-top: 1px solid var(--wrapper-stroke); background: linear-gradient(150deg, #00000018, #ffffff03); scroll-margin-top: 6rem; }
+.printingHeading { max-width: 55rem; }
+.printingHeading h4 { font-size: clamp(1.875rem, 3.8vw, 3.25rem); }
+.printingHeading > p:last-child { margin-top: 1.25rem; max-width: 65ch; }
+.printingNav { display: flex; flex-wrap: wrap; gap: .625rem; margin-block: 1.5rem; }
+.printingNav a { display: inline-flex; align-items: center; justify-content: center; min-height: 2.875rem; max-width: 100%; padding: .625rem .875rem; border: 1px solid var(--wrapper-stroke); border-radius: 999px; background: #ffffff08; color: var(--wrapper-ink); font-size: .875rem; line-height: 1.4; text-align: center; text-decoration: none; overflow-wrap: anywhere; }
+.printingNav a:hover { background: #ffffff12; border-color: var(--museum-accent, #b7e49e); }
+.printingGrid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); align-items: start; gap: 1.25rem; min-width: 0; }
+.printingCard { min-width: 0; max-width: 100%; padding: 1.25rem; border: 1px solid var(--wrapper-stroke); border-radius: .875rem; background: var(--museum-night-raised, #163e30); scroll-margin-top: 6rem; }
+.caseTopline { display: flex; align-items: center; gap: .75rem; margin-bottom: 1rem; color: var(--museum-accent, #b7e49e); font: .875rem/1.5 ui-monospace, SFMono-Regular, Menlo, monospace; letter-spacing: .04em; }
+.caseTopline > span:first-child { display: grid; place-items: center; flex-shrink: 0; width: 2.5rem; height: 2.5rem; border: 1px solid var(--wrapper-stroke); border-radius: 50%; font-size: .875rem; }
+.caseTopline > span:last-child { min-width: 0; overflow-wrap: anywhere; }
+.printingCard h5 { margin: 0 0 1.25rem; color: var(--wrapper-ink); font: 400 clamp(1.5rem, 2.5vw, 2rem)/1.13 Georgia, serif; letter-spacing: -.025em; overflow-wrap: anywhere; }
+.firstEdition { border-top: 3px solid var(--museum-accent, #b7e49e); }
+.blackTriangle { border-top: 3px solid #bac4c8; background: linear-gradient(155deg, #00000035, #00000008), var(--museum-night-raised, #163e30); }
+.externalCase { background: linear-gradient(145deg, #ffffff07, #ffffff00), var(--museum-night, #102f24); }
+.cues { display: grid; gap: .875rem; margin: 1.25rem 0 0; }
+.cues > div { min-width: 0; padding-top: .875rem; border-top: 1px solid var(--wrapper-stroke); }
+.cues dt { margin: 0 0 .375rem; color: var(--museum-accent, #b7e49e); font-size: .875rem; font-weight: 700; line-height: 1.4; }
+.cues dd { margin: 0; color: var(--wrapper-ink); font-size: 1rem; line-height: 1.5; overflow-wrap: anywhere; }
+.caseMeaning { margin: 1rem 0 0; color: var(--wrapper-muted); font-size: 1rem; line-height: 1.75; }
+.referenceWindow { min-width: 0; margin-top: 1.5rem; padding-top: 1.25rem; border-top: 1px solid var(--wrapper-stroke); }
+.referenceEyebrow { margin: 0 0 .625rem; color: var(--museum-accent, #b7e49e); font-size: .875rem; font-weight: 700; line-height: 1.65; letter-spacing: .07em; }
+.referenceWindow > p:not(.referenceEyebrow) { margin: 0 0 1rem; color: var(--wrapper-muted); font-size: 1rem; line-height: 1.7; }
+.referenceWindow > a { display: flex; align-items: center; min-width: 0; min-height: 3rem; padding: .75rem .875rem; margin-top: .625rem; border: 1px solid var(--wrapper-stroke); border-radius: .5rem; background: #ffffff0b; color: var(--wrapper-ink); font-size: .875rem; font-weight: 650; line-height: 1.6; overflow-wrap: anywhere; }
+.referenceWindow > a:hover { background: #ffffff14; border-color: var(--museum-accent, #b7e49e); }
+.referenceWindow > span { display: block; margin-top: .75rem; color: var(--wrapper-muted); font-size: .875rem; line-height: 1.65; }
+.fieldNotes { min-width: 0; margin-top: 1.75rem; border: 1px solid var(--wrapper-stroke); border-radius: .75rem; background: #ffffff05; }
+.fieldNotes summary { min-height: 3.5rem; padding: 1rem 1.25rem; color: var(--wrapper-ink); font-size: 1rem; font-weight: 700; line-height: 1.6; cursor: pointer; overflow-wrap: anywhere; }
+.fieldNotes summary::marker { color: var(--museum-accent, #b7e49e); }
+.fieldNotes > div { padding: 0 1.25rem 1.25rem; }
+.fieldNotes p { margin: 0 0 1rem; color: var(--wrapper-muted); font-size: 1rem; line-height: 1.8; }
+.fieldNotes strong { color: var(--wrapper-ink); }
+.fieldNotes a { display: inline-flex; align-items: center; min-height: 2.75rem; font-size: 1rem; line-height: 1.6; }
+.detailLinks { display: flex; flex-wrap: wrap; gap: .625rem; min-width: 0; }
+.detailLinks > a { flex: 1 1 16rem; min-width: 0; min-height: 3rem; max-width: 100%; padding: .75rem .875rem; border: 1px solid var(--wrapper-stroke); border-radius: .5rem; background: #ffffff0b; color: var(--wrapper-ink); font-size: .875rem; overflow-wrap: anywhere; }
+.detailLinks > a:hover { background: #ffffff14; border-color: var(--museum-accent, #b7e49e); }
+.shopping { display: flex; flex-wrap: wrap; align-items: center; gap: 1rem; margin-top: 1.75rem; padding-top: 1.5rem; border-top: 1px solid var(--wrapper-stroke); }
+.shopping > div { min-width: 0; flex: 1 1 100%; }
+.shopping strong { color: var(--wrapper-ink); font-size: 1.125rem; line-height: 1.5; }
+.shopping p { margin: .5rem 0 0; color: var(--wrapper-muted); font-size: 1rem; line-height: 1.7; }
+.shopping > a { display: inline-flex; align-items: center; justify-content: center; min-height: 3rem; max-width: 100%; padding: .875rem 1rem; border: 1px solid var(--museum-accent, #b7e49e); border-radius: .625rem; background: var(--museum-accent, #b7e49e); color: var(--museum-on-accent, #17382d); font-size: .875rem; font-weight: 700; line-height: 1.5; text-align: center; text-decoration: none; overflow-wrap: anywhere; }
+.shopping > a:last-child { background: transparent; color: var(--wrapper-ink); border-color: var(--wrapper-stroke); }
+.shopping > a:hover { text-decoration: underline; }
+.shoppingDisclosure { margin: 1rem 0 0; color: var(--wrapper-muted); font-size: .875rem; line-height: 1.75; }
+@media (max-width: 960px) { .heading { grid-template-columns: minmax(0, 1fr); gap: 1rem; }.heading > p { max-width: 65ch; }.artGrid { gap: .75rem; }.artCard { padding: .875rem; } }
+@media (max-width: 760px) { .artGrid, .printingGrid { grid-template-columns: minmax(0, 1fr); gap: 1.25rem; }.artCard, .printingCard { width: 100%; max-width: 34rem; margin-inline: auto; }.artCard { padding: 1rem; }.artworkRule { align-items: start; }.ruleNumber { font-size: 3.5rem; }.printingNav { gap: .5rem; }.fieldNotes summary { padding-inline: 1rem; }.fieldNotes > div { padding-inline: 1rem; } }
+@media (max-width: 380px) { .artRoom, .printingRoom { padding-inline: .875rem; }.artCard, .printingCard { padding: .875rem; }.artworkRule { grid-template-columns: minmax(0, 1fr); padding: 1rem; gap: .75rem; }.ruleNumber { font-size: 2.75rem; }.printingNav { display: grid; grid-template-columns: minmax(0, 1fr); }.printingNav a { justify-content: flex-start; border-radius: .5rem; }.shopping > a { width: 100%; } }
+@media (prefers-reduced-motion: reduce) { .artCard { transition: none; } }
+@media print { .explorer { --wrapper-ink: #111; --wrapper-muted: #333; --wrapper-stroke: #aaa; --museum-accent: #333; --museum-night-raised: #fff; --museum-night: #fff; background: #fff; color: #111; }.artCard, .printingCard { break-inside: avoid; background: #fff; box-shadow: none; }.printingNav, .shopping, .shoppingDisclosure { display: none; } }
