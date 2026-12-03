@@ -8,11 +8,20 @@
     <title>eBay advertisement: Raw Base Set cards</title>
     <style>
       html, body { width: 100%; margin: 0; background: #fff; }
-      body { height: 250px; overflow-x: hidden; }
+      body { height: 250px; overflow-x: hidden; position: relative; }
+      .availability-note { position: absolute; inset: 0; box-sizing: border-box; display: flex; flex-direction: column; align-items: center; justify-content: center; max-width: 38rem; margin: auto; padding: .75rem 1rem; background: #f7f7ef; color: #203e2e; font: 400 16px/1.4 Arial, sans-serif; text-align: center; }
+      .availability-note h2 { margin: 0 0 .5rem; font-size: 18px; line-height: 1.3; }
+      .availability-note p { margin: 0; }
+      body:has(.epn-placement iframe) .availability-note { display: none; }
+      body:has(.epn-placement[style*="display: none"], .epn-placement[style*="display:none"], .epn-placement[hidden]) .availability-note { display: flex; }
       @media (max-width: 299px) { body { height: 220px; } }
     </style>
   </head>
   <body>
+    <div class="availability-note" role="status">
+      <h2>Current offers depend on availability</h2>
+      <p>eBay may not display a banner when few listings match. Use Browse current listings above to see the marketplace results.</p>
+    </div>
     <script async src="https://epnt.ebay.com/static/epn-smart-tools.js"></script>
     <div style="width:100%; height:100%;"><ins class="epn-placement" data-config-id="000fc6e76ba3f87ac5eff24a"></ins></div>
   </body>
