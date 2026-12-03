@@ -218,6 +218,7 @@
 .catalogViews button { min-width: 6.5rem; min-height: 2.875rem; padding: .625rem 1rem; border: 1px solid var(--museum-line, #b8c4aa); border-radius: 999px; background: var(--museum-paper, #f7f5eb); color: var(--museum-ink, #173e30); font-size: 1rem; line-height: 1.5; cursor: pointer; }
 .catalogViews button[aria-pressed="true"] { border-color: var(--museum-accent-strong, #476745); background: var(--museum-accent-strong, #476745); color: #fff; }
 .catalogViews button:focus-visible { outline: 3px solid var(--museum-accent-strong, #476745); outline-offset: 3px; }
+.cardBackLink { display: inline-flex; align-items: center; min-height: 2.75rem; max-width: 100%; padding-block: .625rem; overflow-wrap: anywhere; }
 .catalogCard { display: flex; flex-direction: column; min-width: 0; background: var(--m-white); border: 1px solid #c7cdb8; }
 .cardTopline { display: flex; justify-content: space-between; align-items: center; gap: 8px; padding: 12px 14px; border-bottom: 1px solid #e1e3d7; color: #657455; font: 12px/1.5 monospace; letter-spacing: .04em; }
 .cardTopline > span:last-child { font: 700 12px/1.4 Arial, sans-serif; letter-spacing: .09em; }

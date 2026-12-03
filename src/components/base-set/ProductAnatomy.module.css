@@ -162,6 +162,9 @@
   .packModel .diagramCaption { font-size: .9375rem; }
   .categoryLabel { font-size: .875rem; }
 }
+@media (max-width: 380px) {
+  .slots { grid-template-columns: minmax(0, 1fr); }
+}
 @media print {
   .packSource, .packCell { color: #183e31; }
   .readCard { display: none; }

@@ -2,6 +2,7 @@ import ProductPhoto from "../ProductPhoto";
 import styles from "./CardBackExhibit.module.css";
 
 const PRINT_STUDY = "https://www.cgccards.uk/news/article/14311/";
+const GENUINE_BACK_PHOTO = "https://s3.amazonaws.com/ccg-corporate-production/news-images/Charizard%20Back_tb20250801133232901.jpg";
 
 /** Real source photographs stay separate from the original explanatory diagram. */
 export default function CardBackExhibit() {
@@ -13,7 +14,7 @@ export default function CardBackExhibit() {
     <div className={styles.layout}>
       <div className={styles.photographs}>
         <div><h3>The front</h3><ProductPhoto id="base1-first-004" name="English first-edition Charizard front reference" placement="base-set-front-and-back-front" className={styles.photo} /></div>
-        <div><h3>The familiar blue back</h3><ProductPhoto id="base1-english-back-reference" name="English Pokémon card-back reference photograph" placement="base-set-front-and-back-back" className={styles.photo} /></div>
+        <div><h3>The familiar blue back</h3><a className={styles.expertPhoto} href={GENUINE_BACK_PHOTO} target="_blank" rel="noopener noreferrer">Open CGC’s genuine card-back photograph</a><p className={styles.expertCaption}>A clear, single-card reference hosted by CGC. <a href={PRINT_STUDY} target="_blank" rel="noopener noreferrer">Read the investigation and comparison</a>.</p><ProductPhoto id="base1-english-back-reference" name="English Pokémon card-back reference photograph" placement="base-set-front-and-back-back" className={styles.photo} /></div>
         <p className={styles.photoNote}>These are separate source listings, not a matched front-and-back scan. The back photograph shows six cards; it illustrates the design, not a verified first-edition specimen or an authenticated error. Select a photograph to inspect its source.</p>
       </div>
       <div className={styles.reading}>

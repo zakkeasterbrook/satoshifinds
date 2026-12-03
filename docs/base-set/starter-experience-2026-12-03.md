@@ -42,3 +42,7 @@ Use `--museum-accent` for accents on dark surfaces and `--museum-accent-strong` 
 ## Verification
 
 TypeScript checking and whitespace checks passed after implementation. Live browser checks are the integrating agent's release step: first visit, all three choices, immediate entry, pause/resume, returning preference, hash deep link, Escape, 320/360/390/430-pixel views and reduced motion. This document does not claim those browser checks have already been performed.
+
+### Pause readability correction
+
+The integrating agent's preview check found that an immediate pause could freeze the entrance caption at its initial opacity of zero. Removed the caption's entry animation: the heading and introductory copy now render fully visible from the first frame, while scenery, progress and the automatic-entry timer retain their existing pause/resume behavior. No timing or theme-storage code changed. A separate source review confirmed that Escape still enters the museum and releases the dialog, saved themes remain validated with a safe storage fallback, and reduced motion still skips the animated reveal. Browser confirmation of the correction remains with the integrating agent.

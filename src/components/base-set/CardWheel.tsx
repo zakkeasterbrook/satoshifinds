@@ -67,6 +67,9 @@ export default function CardWheel({ cards, onInspect, initialNumber = 4, selecte
   const startGesture = (event: PointerEvent<HTMLDivElement>) => {
     if (!event.isPrimary || (event.pointerType === "mouse" && event.button !== 0)) return;
     suppressDragClickUntil.current = 0;
+    gesture.current = null;
+    // Native action controls must not start a competing swipe gesture.
+    if ((event.target as HTMLElement).closest("button, input, select, textarea")) return;
     gesture.current = { id: event.pointerId, x: event.clientX, y: event.clientY, horizontal: false };
   };
   const updateGesture = (event: PointerEvent<HTMLDivElement>) => {
@@ -134,9 +137,13 @@ export default function CardWheel({ cards, onInspect, initialNumber = 4, selecte
       onPointerMove={updateGesture}
       onPointerUp={finishGesture}
       onPointerCancel={() => { cancelGesture(); suppressDragClickUntil.current = 0; }}
-      onLostPointerCapture={cancelGesture}
+      onLostPointerCapture={(event) => {
+        // Touch transfers implicit capture from the image to this scene. Its bubbled loss is expected.
+        if (event.target === event.currentTarget && gesture.current?.id === event.pointerId) cancelGesture();
+      }}
       onClickCapture={(event) => {
         // Suppress only the synthetic click after a horizontal drag; ordinary source taps stay native.
+        if (event.detail === 0) { suppressDragClickUntil.current = 0; return; }
         if (suppressDragClickUntil.current <= Date.now()) return;
         suppressDragClickUntil.current = 0;
         event.preventDefault();

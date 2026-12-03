@@ -90,6 +90,8 @@ export default function CardCatalog({ cards }: { cards: MuseumCard[] }) {
     window.history.replaceState(null, "", `#card-${pad(card.number)}`);
   };
   const close = () => {
+    // Restore focus before a native in-page link scrolls to its destination.
+    if (dialog.current?.open) dialog.current.close();
     setSelected(null);
     if (/^#card-\d{3}$/.test(window.location.hash)) window.history.replaceState(null, "", "#the-complete-102-card-collection");
   };
@@ -135,7 +137,7 @@ export default function CardCatalog({ cards }: { cards: MuseumCard[] }) {
         <h4>Look closer</h4><p>{selected.note}</p>
         {selected.category === "pokemon" ? <dl className={styles.battleSpecifications}>{selected.weaknesses ? <div><dt>Weakness</dt><dd>{modifiers(selected.weaknesses)}</dd></div> : null}{selected.resistances ? <div><dt>Resistance</dt><dd>{modifiers(selected.resistances)}</dd></div> : null}{selected.retreatCost ? <div><dt>Retreat cost</dt><dd>{energyCost(selected.retreatCost)}</dd></div> : null}</dl> : null}
         <CardLearning key={selected.number} card={selected} />
-        <a className={styles.referenceLink} href="#card-back" onClick={close}>Learn to read the card back</a>
+        <a className={`${styles.referenceLink} ${styles.cardBackLink}`} href="#card-back" onClick={close}>Learn to read the card back</a><p className={styles.smallNote}>A separate reference specimen illustrates the shared English back design.</p>
         <div className={styles.inspectorLinks}><a className={styles.primaryButton} href={selected.buy.href} rel={selected.buy.rel} target="_blank" data-growth="affiliate_click" data-placement={`base-set-card-${pad(selected.number)}-active`}>Compare listings on eBay</a><a className={styles.outlineButton} href={selected.sold.href} rel={selected.sold.rel} target="_blank" data-growth="affiliate_click" data-placement={`base-set-card-${pad(selected.number)}-sold`}>Check sold listings</a></div><p className={styles.smallNote}>These searches can contain mismatched editions, grades, replicas and misleading titles. Verify the actual photos and accepted sale details.</p><a className={styles.referenceLink} href={selected.referenceUrl} target="_blank" rel="noopener noreferrer">Full card metadata (TCGdex)</a>
         <label className={styles.dialogOwned}><input type="checkbox" checked={owned.includes(selected.number)} onChange={() => toggleOwned(selected.number)} /> I have this card in my collection</label>
         <div className={styles.inspectorNav}><button disabled={selected.number === 1} onClick={() => inspect(cards[selected.number - 2])}>Previous card</button><button disabled={selected.number === 102} onClick={() => inspect(cards[selected.number])}>Next card</button></div></div>

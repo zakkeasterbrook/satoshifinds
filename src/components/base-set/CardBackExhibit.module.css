@@ -7,6 +7,10 @@
 .layout { display: grid; grid-template-columns: 1.05fr 1fr; gap: 2.5rem; align-items: start; }
 .photographs { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1rem; min-width: 0; }
 .photographs h3 { margin: 0 0 .75rem; font: 400 1.35rem/1.3 Georgia, serif; }
+.expertPhoto { display: flex; align-items: center; min-height: 3rem; padding: .85rem 1rem; border: 1px solid var(--museum-accent, #d0e7a7); border-radius: .5rem; background: var(--museum-accent, #d0e7a7); color: var(--museum-on-accent, #20311a); font: 700 1rem/1.5 Arial, sans-serif; text-decoration: none; }
+.expertPhoto:hover { text-decoration: underline; text-underline-offset: .2em; }
+.expertCaption { margin: .65rem 0 1.25rem; color: var(--museum-night-muted, #c4d3b8); font: 400 .875rem/1.6 Arial, sans-serif; }
+.expertCaption a { color: inherit; text-underline-offset: .2em; }
 .photo { --product-photo-height: 17rem; min-width: 0; }
 .photo > p, .photo > figcaption { color: var(--museum-night-muted, #c4d3b8); font-size: .875rem; line-height: 1.65; }
 .photo a { color: inherit; }

@@ -15,6 +15,7 @@ reference.cardBack = {
   recordUrl: `${reference.canonicalUrl}#card-back`,
   scope: "The standard English back does not carry a first-edition stamp or numbered checklist position. The front establishes the printing; both sides matter when examining an individual specimen.",
   photographScope: "The displayed partner photograph shows six English-design card backs. It is not a matched reverse scan of the front reference and does not establish a first-edition printing, authenticity or an inverted-back error.",
+  expertBackPhotoUrl: "https://s3.amazonaws.com/ccg-corporate-production/news-images/Charizard%20Back_tb20250801133232901.jpg",
   sourceUrls: ["https://www.cgccards.uk/news/article/14311/", "https://www.psacard.com/info/tcg/pokemon-error-guide"],
 };
 reference.sourceUrls = [...new Set([...reference.sourceUrls, ...learning.sources.map((source) => source.url), ...learning.cards.flatMap((card) => card.sourceUrls), ...reference.cardBack.sourceUrls])];

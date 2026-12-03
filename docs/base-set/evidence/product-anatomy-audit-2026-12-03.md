@@ -44,7 +44,11 @@ Archive capture timestamps are separate from publication dates. Every important 
 
 The large layout uses the approved `base1-package-booster-box-sealed` display, with optional `-face` and `-detail` specimens. These are three different seller objects, not three authenticated views of one box. Their original EPN image/source pairings, limited native dimensions and candid captions remain in `ProductPhoto`. Root's capture and visual reviews are retained in `epn-sealed-box-photo-candidates-2026-12-03.json`. The third asking price is explicitly a placeholder and is never used as a value.
 
-The existing three approved pack photographs retain their scale/holder and seal limitations. No original product photograph is generated, cropped, retouched or enlarged beyond its supplied dimensions. The 36 neutral count cells do not assign holo results, wrapper artworks or physical box positions. The 11-slot comparison uses a native labelled checkbox and CSS: it illustrates both rare-slot treatments, makes no random draw and works without JavaScript. Photo links preserve exact destinations; box/pack searches and sold comparisons use the existing centralized affiliate helpers.
+The existing three approved pack photographs retain their scale/holder and seal limitations. No original product photograph is generated, cropped, retouched or enlarged beyond its supplied dimensions. The 36-pack count now repeats the approved Blastoise wrapper photograph, with one exact-source link and an explicit explanation that the count does not describe the pictured box's contents, artwork mix or physical arrangement. The 11-slot comparison uses approved photographs of five common cards, three uncommons, two Basic Energy and a Beedrill non-holo rare; a native labelled checkbox substitutes Charizard as the holo rare. It makes no random draw and works without JavaScript. Photo links preserve exact destinations; box/pack searches and sold comparisons use the existing centralized affiliate helpers.
+
+### Narrow-phone readability correction
+
+The root browser review at 320px found no page overflow, but the two-column example-card tiles were cramped: Charmander's name broke across lines and the source-link arrow wrapped. The final CSS uses one column for the eleven-card example grid at viewport widths of 380px and below. The 36-wrapper count remains three columns. Existing full-image containment and native-dimension limits remain in effect. This is a targeted readability change; root owns the final visual recheck.
 
 ## Verification
 
