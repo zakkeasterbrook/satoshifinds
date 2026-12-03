@@ -15,10 +15,12 @@ import EditionLab from "./EditionLab";
 import PopulationExplorer from "./PopulationExplorer";
 import ReadingRail from "./ReadingRail";
 import ArrowUpRight from "./ArrowUpRight";
+import MuseumExperience, { type MuseumObject } from "./MuseumExperience";
+import ProductAnatomy from "./ProductAnatomy";
 import BuyingDesk from "./BuyingDesk";
 import { CollectionScopeSidebar, CollectorNotes } from "./CollectorFieldNotes";
 import { getResearchGraphics, ResearchGraphic } from "./ResearchGraphics";
-import { getVisualExhibits, HeroCardStage, HoloProfiles, InlinePhotoExhibit, TrainerProfiles } from "./VisualExhibits";
+import { getVisualExhibits, HoloProfiles, InlinePhotoExhibit, TrainerProfiles } from "./VisualExhibits";
 import type { MuseumCard, MuseumChapter } from "./types";
 import styles from "./Museum.module.css";
 
@@ -138,6 +140,31 @@ function buildCards(): MuseumCard[] {
   });
 }
 
+function buildDisplayObjects(): MuseumObject[] {
+  const specimens = [
+    { id: "base1-package-booster-box-sealed", name: "The booster box", label: "36-PACK FORMAT", kind: "box" as const },
+    { id: "base1-first-004", name: "Charizard", label: "004 / 102", kind: "card" as const },
+    { id: "base1-first-002", name: "Blastoise", label: "002 / 102", kind: "card" as const },
+    { id: "base1-first-015", name: "Venusaur", label: "015 / 102", kind: "card" as const },
+    { id: "base1-package-pack-charizard", name: "Charizard pack", label: "WRAPPER ART", kind: "pack" as const },
+    { id: "base1-package-pack-blastoise", name: "Blastoise pack", label: "WRAPPER ART", kind: "pack" as const },
+    { id: "base1-package-pack-venusaur", name: "Venusaur pack", label: "WRAPPER ART", kind: "pack" as const },
+  ];
+  return specimens.flatMap((specimen) => {
+    const photo = getProductPhoto(specimen.id);
+    return photo ? [{
+      ...specimen,
+      src: photo.src,
+      width: photo.width,
+      height: photo.height,
+      alt: photo.alt,
+      caption: photo.caption,
+      sourceLabel: photo.sourceKind === "ebay-catalog" ? "eBay catalog photo" : "eBay listing photo",
+      link: productPhotoLink(photo, `base-set-display-${specimen.id}`),
+    }] : [];
+  });
+}
+
 function buildBuyingPaths() {
   return collectorFieldGuide.buyingPaths.map((path) => ({
     ...path,
@@ -223,54 +250,59 @@ export default function BaseSetMuseum({ post, shareUrl, shareImage }: { post: Bl
   const { introduction, sections } = splitArticle(post.content);
   const cards = buildCards();
   const chapters: MuseumChapter[] = sections.map((section) => ({ id: section.id, label: chapterLabel(section) }));
-  const titleBreak = post.title.indexOf(": ");
-  const title = titleBreak >= 0 ? post.title.slice(0, titleBreak) : post.title;
-  const subtitle = titleBreak >= 0 ? post.title.slice(titleBreak + 2) : "";
   const date = post.updated || post.date;
   const reviewed = new Intl.DateTimeFormat("en-US", { month: "long", day: "numeric", year: "numeric", timeZone: "UTC" }).format(new Date(`${date}T12:00:00Z`));
   const firstChapter = sections[0]?.id || "museum-story";
   const holoCount = cards.filter((card) => card.rarity === "Rare Holo").length;
   const trainerCount = cards.filter((card) => card.category === "trainer").length;
   const energyCount = cards.filter((card) => card.category === "energy").length;
+  const displayObjects = buildDisplayObjects();
 
   return (
     <main className={styles.museum} id="content">
       <div id="museum-top" className={styles.museumTop} />
-      <header className={styles.hero}>
-        <div className={styles.heroInner}>
-          <div className={styles.heroTopline}>
-            <nav aria-label="Breadcrumb"><Link href="/">Satoshi Finds</Link><span aria-hidden="true">/</span><Link href="/blog">The Journal</Link><span aria-hidden="true">/</span><span>The Base Set collection</span></nav>
-            <span className={styles.archiveNumber}>ARCHIVE 001 · 1999</span>
+      <header className={`${styles.hero} ${styles.cinematicHero}`}>
+        <div className={styles.cinemaInner}>
+          <div className={styles.cinemaTopline}>
+            <nav aria-label="Breadcrumb"><Link href="/">Satoshi Finds</Link><span aria-hidden="true">/</span><Link href="/blog">The Journal</Link><span aria-hidden="true">/</span><span>Base Set</span></nav>
+            <span className={styles.archiveNumber}><span aria-hidden="true">✦</span> THE COLLECTOR’S MUSEUM · 001</span>
           </div>
-          <figure className={styles.threadHero}>
-            {/* eslint-disable-next-line @next/next/no-img-element */}
-            <img src={post.heroImage || "/images/blog/english-1st-edition-base-set/museum-hero.png"} alt={post.heroAlt || "Original Satoshi Finds graphic: 1999, English first-edition Pokémon Base Set, and 102 points representing the collection."} width={1200} height={630} loading="eager" fetchPriority="high" decoding="async" />
-          </figure>
-          <div className={`${styles.heroGrid} ${styles.heroTextOnly}`}>
-            <div className={styles.heroCopy}>
-              <p className={styles.eyebrow}><span className={styles.heroStar} aria-hidden="true">✦</span> A SATOSHI FINDS COLLECTOR’S REFERENCE</p>
-              <h1>{title}{subtitle ? <em>{subtitle}</em> : null}</h1>
-              <p className={styles.heroDescription}>{post.description}</p>
-              <div className={styles.heroActions}><a className={styles.goldButton} href={`#${firstChapter}`}>Enter the story <span aria-hidden="true"><ArrowUpRight /></span></a><a className={styles.heroTextLink} href={`#${COLLECTION_ID}`}>Explore all 102 cards <span aria-hidden="true">↓</span></a></div>
-              <p className={styles.heroByline}>By {post.author}<span aria-hidden="true">·</span>{post.minutes} min read<span aria-hidden="true">·</span><time dateTime={date}>Reviewed {reviewed}</time></p>
+          <div className={styles.cinemaGrid}>
+            <div className={styles.cinemaCopy}>
+              <p className={styles.cinemaKicker}><span />ENGLISH 1ST EDITION · BASE SET</p>
+              <h1 className={styles.heroHeadline}>The set that<br /><em>started everything.</em></h1>
+              <p className={styles.cinemaDescription}>One box. Thirty-six packs. A whole collecting world inside.</p>
+              <p className={styles.cinemaStandfirst}>Explore the original English Pokémon collection, card by card and pack by pack, with its history and sources attached.</p>
+              <div className={styles.cinemaActions}><a className={styles.goldButton} href="#product-anatomy">Explore the box <span aria-hidden="true"><ArrowUpRight /></span></a><a className={styles.heroTextLink} href={`#${COLLECTION_ID}`}>All 102 cards <span aria-hidden="true">↗</span></a></div>
+              <a className={styles.storyEntrance} href={`#${firstChapter}`}><span aria-hidden="true">↓</span> Start with the story</a>
+              <p className={styles.cinemaByline}>By {post.author}<span aria-hidden="true">·</span><time dateTime={date}>Reviewed {reviewed}</time></p>
             </div>
+            <MuseumExperience objects={displayObjects} />
           </div>
-          <dl className={styles.heroStats}><div><dt>Numbered cards</dt><dd>{cards.length}</dd></div><div><dt>Holo Pokémon</dt><dd>{holoCount}</dd></div><div><dt>Trainer cards</dt><dd>{trainerCount}</dd></div><div><dt>Energy cards</dt><dd>{String(energyCount).padStart(2, "0")}</dd></div></dl>
+          <div className={styles.boxArithmetic} aria-label="Base Set booster-box format">
+            <div className={styles.arithmeticTitle}><span>INSIDE THE ORIGINAL FORMAT</span><strong>Small pack.<br />Big possibilities.</strong></div>
+            <dl><div><dt>Packs per box</dt><dd>36<span className={styles.mathOperator} aria-hidden="true">×</span></dd></div><div><dt>Cards per pack</dt><dd>11<span className={styles.mathOperator} aria-hidden="true">=</span></dd></div><div><dt>Cards per box</dt><dd>396</dd></div><div className={styles.holoExpectation}><dt>Expected holos, on average</dt><dd>~12</dd></div></dl>
+            <p>About one holo per three packs in Wizards’ contemporary description. An average, never a guarantee of a particular box’s contents. <a href="https://web.archive.org/web/19991128072255id_/http://www.wizards.com:80/pokemon/Booster.asp" target="_blank" rel="noopener noreferrer">Read the source</a></p>
+          </div>
+          <p className={styles.heroAffiliate}>Some source and shopping links are affiliate links. We may earn a commission from qualifying purchases. <Link href="/affiliate-disclosure">How this works</Link>.</p>
         </div>
       </header>
 
       <ReadingRail chapters={chapters} />
 
-      <div className={styles.museumOrientation}>
-        <p><span className={styles.eyebrow}>TAKE THE LONG WAY THROUGH</span>A story to read. A collection to explore. Sources to follow.</p>
-        <div><a href={`#${EDITION_ID}`}>Identify a printing <span aria-hidden="true"><ArrowUpRight /></span></a><a href={`#${POPULATION_ID}`}>Explore the PSA snapshot <span aria-hidden="true"><ArrowUpRight /></span></a><a href={`#${COLLECTION_ID}`}>Build your checklist <span aria-hidden="true"><ArrowUpRight /></span></a></div>
+      <div className={styles.productEntrance}><ProductAnatomy /></div>
+
+      <div className={styles.journeyEntrance}>
+        <div><p className={styles.eyebrow}>CHOOSE YOUR WAY IN</p><h2>A collection worth<br /><em>looking closer at.</em></h2></div>
+        <a href={`#${COLLECTION_ID}`}><span>01 / THE OBJECTS</span><strong>Meet all {cards.length} cards</strong><p>{holoCount} holo Pokémon. {trainerCount} Trainers. {energyCount} Energy cards. Every numbered position.</p><span className={styles.journeyArrow} aria-hidden="true">↗</span></a>
+        <a href={`#${EDITION_ID}`}><span>02 / THE DETAILS</span><strong>Learn what to look for</strong><p>Stamps, shadows, wrappers and the distinctions that change a collection.</p><span className={styles.journeyArrow} aria-hidden="true">↗</span></a>
+        <a href={`#${BUYING_ID}`}><span>03 / YOUR COLLECTION</span><strong>Find your next piece</strong><p>Follow a collecting path, compare sold records and inspect the actual offer.</p><span className={styles.journeyArrow} aria-hidden="true">↗</span></a>
       </div>
 
       <article id="museum-story" className={styles.story} aria-label={post.title}>
         {introduction ? <div className={styles.opening}><MuseumProse content={introduction} affiliateUrls={post.affiliateUrls} placement={PLACEMENT} /></div> : null}
-        <div className={styles.openingPhotoStage}><HeroCardStage /></div>
         {sections.map((section, index) => (
-          <section className={styles.chapter} key={section.id} aria-labelledby={section.id}>
+          <section className={styles.chapter} key={section.id} aria-labelledby={section.id} data-chapter={section.id}>
             <header className={styles.chapterHeading}><p className={styles.eyebrow}><span>{String(index + 1).padStart(2, "0")}</span> THE BASE SET ARCHIVE</p><h2 id={section.id}>{section.title}</h2></header>
             <ChapterContent section={section} post={post} cards={cards} />
           </section>

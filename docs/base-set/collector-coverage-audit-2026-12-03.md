@@ -2,7 +2,7 @@
 
 ## Scope and finding
 
-The existing English first-edition museum has a strong factual core: the 102 numbered cards, 103 photographs including both Pikachus, original product lists, printing identification, major variant boundaries, ten identified auction records, sixteen public PSA holo observations, and substantial authentication and buying guidance. It must remain clear that the market ledger is a selection and the population table is a dated sixteen-card snapshot. Neither is a complete current feed of every grade and variety.
+The existing English first-edition museum has a strong factual core: the 102 numbered cards, 103 card/cheek photographs including both Pikachus, original product lists, printing identification, major variant boundaries, ten identified auction records, sixteen public PSA holo observations, and substantial authentication and buying guidance. The later source-inventory pass counts 119 Base Set-related registered photographs after three seller-described sealed-box views were added. It must remain clear that the market ledger is a selection and the population table is a dated sixteen-card snapshot. Neither is a complete current feed of every grade and variety.
 
 An article cannot establish that every past collector discussion has been found. A durable expert reference can expose its scope, classify evidence, record unresolved claims, and add verified material without claiming closed historical certainty.
 
@@ -31,7 +31,7 @@ An article cannot establish that every past collector discussion has been found.
 
 ## New publication data
 
-`data/base-set/collector-field-guide.json` contains a prominent 102/103 sidebar, five sourced field-guide sections, and five buying paths. The sections add narrow gaps; they should be integrated into their recommended chapters rather than replacing or summarizing the complete manuscript. `evidence` labels distinguish a direct examination, an auction catalogue and an editorial inference.
+`data/base-set/collector-field-guide.json` contains a prominent 102/103 sidebar, seven sourced field-guide sections, and five buying paths. Eleven scoped source-photograph annotations now identify original photographs available at the linked publications. The sections add narrow gaps; they are integrated into their recommended chapters rather than replacing or summarizing the complete manuscript. `evidence` labels distinguish a direct examination, an auction catalogue and an editorial inference.
 
 No card-art files, PSA certification images or affiliate account data are added. Shopping queries should pass through the site's existing affiliate helpers, not become hardcoded account URLs. The eBay authentication section is about the buyer's service; EPN commission policy belongs in the separate publisher audit.
 
@@ -77,3 +77,17 @@ Prioritize genuine, owned photographs with a recorded photographer, date, object
 These are acquisition requirements, not a claim that the photographs already exist. Retain approved existing partner photographs until original replacements are supplied and verified. Do not relabel seller photography as Satoshi Finds-owned imagery, manufacture a forensic closeup from a thumbnail, or add PSA certificate photographs.
 
 The other major open records remain the publisher's first-edition production/shipping ledgers, exact country and store allocations, and a synchronized complete population export with exact variety definitions. They should remain visibly unresolved unless new evidence arrives.
+
+## Second completeness pass: what changed
+
+The detailed companion is [completeness-matrix-2026-12-03.md](completeness-matrix-2026-12-03.md). It audits 58 subjects, lists all 103 card/cheek photo records and all sixteen packaging/printing records, and distinguishes actual registered objects, contextual illustrations, original graphics, external source photographs and recorded video.
+
+The manuscript additions preserve all 400 original nonblank body lines in their original order and preserve all fifteen chapter headings. They add a precise PSA gem-share denominator explanation, service-pricing and coverage links, distinctions among print lines/holo bleed/square-cut provenance, an attributed 2022 case-opening lesson, and the sourced PokeRev opening video. The field notes add the [CGC English gray-stamp Zapdos examination](https://www.cgcgrading.com/news/articles/altered-card-alert-gray-stamp-zapdos-6H2S8zpLKaD1aRG8Dw8gef/) and a source-photo cabinet that labels each comparison's printing.
+
+The most consequential numeric limitation is unchanged: **every all-grade total in the sixteen-row PSA snapshot is null**. PSA 10 divided by PSA 8 + PSA 9 + PSA 10 is a share of those three displayed grades, not a defensible all-grade gem-mint rate. No such percentage was published. The new prose also separates this statistical meaning of “rate” from PSA's submission fees.
+
+The most consequential image limitation is resolution and coverage of the actual feature: **93 of 103 card/cheek photographs have a longest side of only 225 pixels**. They are useful catalog images; they are not a substitute for controlled photographs of stamps, surfaces, seams, backs or the named errors. The new sealed-box assets improve product context but remain seller-described views, and the original empty display remains labeled as empty. Source photographs are linked rather than silently copied or relabeled.
+
+Current service references are the [PSA pricing page](https://www.psacard.com/services/tradingcardgrading) and [coverage explanation](https://www.psacard.com/info/coverage). There is no static fee table to become stale and no claim that a service-level limit guarantees an item's valuation. The original case video and contemporary reporting establish the reported purchase/reveal only; no criminal responsibility or permanent loss was assigned to a named intermediary.
+
+Source-photo note types and links passed TypeScript and data checks. Final page screenshots, global build/deployment results and confirmation that every new registered box photograph is visibly mounted are separate root checks, not claims made by this document.

@@ -1,0 +1,43 @@
+{
+  "checked": "2026-12-03",
+  "tool": "eBay Partner Network Smart Placements preview",
+  "sourceUrl": "https://epn.ebay.com/next/static/smart-placements-v2",
+  "query": "Pokemon Base Set 1st Edition booster box -empty -acrylic -proxy -replica -unlimited -German -French -Japanese",
+  "configurationId": "000fc786d98bc177ebec2bdb",
+  "previewOnlyChanges": "900×220 was selected only in the unsaved preview; the dialog was closed without saving. The saved responsive feed remains unchanged.",
+  "photos": [
+    {
+      "id": "base1-package-booster-box-sealed",
+      "listingTitle": "PRISTINE 1999 Pokemon Base Set 1st Edition Shadowless Booster Box Factory Sealed",
+      "imageUrl": "https://i.ebayimg.com/images/g/luYAAeSwJxpquwIJ/s-l225.jpg",
+      "destinationUrl": "https://www.ebay.com/itm/318622033236",
+      "naturalWidth": 169,
+      "naturalHeight": 225,
+      "sha256": "9ad4f1762f1d13a7caf49fc8f9095df864db73696bbad746f5f81298ada21701",
+      "imageBytes": 16048,
+      "visualReview": "Visually reviewed the original partner thumbnail: yellow Base Set box panel, English text and Edition 1 marking visible. The seller offers this box as factory sealed. The photograph shows its closed display format, yellow top and Edition 1 marking; it does not independently authenticate the wrapping or contents."
+    },
+    {
+      "id": "base1-package-booster-box-face",
+      "listingTitle": "1999 Pokemon 1st Edition Base Set Booster Box Factory Sealed MINT!",
+      "imageUrl": "https://i.ebayimg.com/images/g/z8kAAeSw2jdpdWdq/s-l225.jpg",
+      "destinationUrl": "https://www.ebay.com/itm/920147504009",
+      "naturalWidth": 225,
+      "naturalHeight": 225,
+      "sha256": "e920f14754110f0a7120bf1cd6fd170224d2e19483fcc259a0782e12870f1169",
+      "imageBytes": 20329,
+      "visualReview": "Visually reviewed the original partner thumbnail: yellow Base Set box panel, English text and Edition 1 marking visible. A different box offered as factory sealed, photographed toward the yellow printed panel. The seller’s business card remains in the original photograph. This is a design reference, not independent authentication."
+    },
+    {
+      "id": "base1-package-booster-box-detail",
+      "listingTitle": "Pokemon Base Set first 1st edition booster box - orig receipt[placeholder price]",
+      "imageUrl": "https://i.ebayimg.com/images/g/ywgAAeSwV5tol4VU/s-l225.jpg",
+      "destinationUrl": "https://www.ebay.com/itm/267543199233",
+      "naturalWidth": 225,
+      "naturalHeight": 225,
+      "sha256": "c9591c3e67efb9b150c4422b9f6795b5503bdc26c3202c5386adc89a7770298d",
+      "imageBytes": 18746,
+      "visualReview": "Visually reviewed the original partner thumbnail: yellow Base Set box panel, English text and Edition 1 marking visible. A third listing’s close view of the yellow panel and surface wrapping. The listing title calls its asking price a placeholder; it is not a comparable sale or valuation."
+    }
+  ]
+}

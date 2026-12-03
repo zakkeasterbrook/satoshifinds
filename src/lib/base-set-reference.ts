@@ -1,5 +1,6 @@
 import reference from "../../public/data/base-set/english-first-edition.json";
 import fieldGuide from "../../data/base-set/collector-field-guide.json";
+import productAnatomy from "../../data/base-set/product-anatomy.json";
 import { publisherOrganization } from "./structured-data";
 import { siteOrigin } from "./site";
 
@@ -30,6 +31,7 @@ export function baseSetArticleExtensions(content: string): Record<string, unknow
   for (const note of [fieldGuide.sidebar, ...fieldGuide.sections]) {
     for (const source of note.sources) citations.add(source.url);
   }
+  for (const source of productAnatomy.sources) citations.add(source.url);
   return {
     "@id": `${museumUrl()}#article`,
     author: publisherOrganization(),
@@ -52,7 +54,7 @@ export function baseSetReferenceJsonLd(): Record<string, unknown> {
         "@type": "Dataset",
         "@id": datasetId,
         name: reference.title,
-        description: "A sourced reference to all 102 numbered English 1999 Base Set first-edition cards, with a dated 16-holo PSA population snapshot and documented historical sales. The 102-number and 103-card Pikachu variant conventions are distinguished. Population observations and sale prices are not live inventory, current offers or appraisals.",
+        description: "A sourced reference to all 102 numbered English 1999 Base Set first-edition cards, booster box and pack composition, approximate holo distribution, a dated 16-holo PSA population snapshot and documented historical sales. The 102-number and 103-card Pikachu variant conventions are distinguished. Unknown original-product measurements remain explicit. Population observations and sale prices are not live inventory, current offers or appraisals.",
         url: `${url}#sources-method-and-the-questions-still-open`,
         identifier: new URL(BASE_SET_REFERENCE_PATH, siteOrigin()).href,
         version: reference.asOf,
@@ -62,7 +64,7 @@ export function baseSetReferenceJsonLd(): Record<string, unknown> {
         publisher: publisherOrganization(),
         isAccessibleForFree: true,
         keywords: ["Pokémon", "English Base Set", "1st Edition", "1999", "card checklist", "PSA population snapshots", "historical auction results"],
-        variableMeasured: ["Card number", "Card name", "Printing", "Rarity", "Illustrator", "Dated grading population", "Historical published sale result"],
+        variableMeasured: ["Card number", "Card name", "Printing", "Rarity", "Illustrator", "Packs per booster display", "Cards per booster pack", "Approximate historical holo frequency", "Dated grading population", "Historical published sale result"],
         isBasedOn: reference.sourceUrls,
         mainEntity: { "@id": checklistId },
         isPartOf: { "@id": `${url}#article` },

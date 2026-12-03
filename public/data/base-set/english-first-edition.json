@@ -1,5 +1,5 @@
 {
-  "schemaVersion": "1.0.0",
+  "schemaVersion": "1.1.0",
   "id": "satoshifinds-english-first-edition-base-set",
   "title": "English 1st Edition Base Set: numbered card reference and dated research",
   "canonicalUrl": "https://www.satoshifinds.org/blog/english-1st-edition-base-set",
@@ -35,7 +35,9 @@
     "Exact original first-edition factory production quantity.",
     "A publisher shipping ledger establishing every first-edition regional allocation or retail arrival date.",
     "A synchronized, independently verified current population for all 102 cards.",
-    "The current availability, condition, authenticity and transaction terms of any marketplace search result."
+    "The current availability, condition, authenticity and transaction terms of any marketplace search result.",
+    "Verified exterior dimensions of the original 1999 English first-edition booster box, sealed pack and shipping carton.",
+    "A verified all-grade denominator for each population cohort; no gem-mint submission rate is calculated from the limited PSA 8/9/10 snapshot."
   ],
   "affiliateDisclosure": {
     "text": "Satoshi Finds may earn a commission from qualifying purchases through shopping links. Editorial sources are cited separately. Marketplace search links are not offers from Satoshi Finds.",
@@ -46,7 +48,17 @@
     "https://web.archive.org/web/19990508221901/http://www.wizards.com:80/Pokemon/base_checklist.html",
     "https://www.cgcgrading.com/news/articles/pokemon-first-editions-3RuIuDcH5mM8koeRHgmzrx/",
     "https://api.tcgdex.net/v2/en/sets/base1",
-    "https://github.com/PokemonTCG/pokemon-tcg-data/blob/master/cards/en/base1.json"
+    "https://github.com/PokemonTCG/pokemon-tcg-data/blob/master/cards/en/base1.json",
+    "https://web.archive.org/web/19991128072255/http://www.wizards.com:80/pokemon/Booster.asp",
+    "https://www.psacard.com/articles/articleview/8911/psa-set-registry-collecting-1999-poke-mon-1st-edition-gaming-card-base-series-started-all",
+    "https://comics.ha.com/itm/memorabilia/trading-cards/pokemon-1st-edition-base-set-sealed-booster-box-wizards-of-the-coast-1999-/a/7459-36071.s?ic4=GalleryView-Thumbnail-071515",
+    "https://www.psacard.com/info/tcg-pack-guide/pokemon",
+    "https://comics.ha.com/c/catalog-print.zx?ic5=CatalogHome-AucType-PrintableCatalog-071515&saleNo=7457",
+    "https://web.archive.org/web/19991128144500/http://www.wizards.com:80/pokemon/faq.asp",
+    "https://www.cgcgrading.com/news/articles/counterfeit-card-alert-disco-holo-test-print-charizard-2IUiUY3yhsnBAENd5h3Hs3/",
+    "https://comics.ha.com/itm/memorabilia/trading-cards/pokemon-reverse-holo-legendary-collection-set-complete-trading-card-set-the-pokemon-company-2002-cgc-graded/a/7287-36141.s?ic16=ViewItem-BrowseTabs-Auction-Archive-ThisAuction-120115",
+    "https://mktg-assets.tcgplayer.com/web/seller/guides/Card-Conditioning-Standards.pdf#page=9",
+    "https://ultrapro.com/products/acrylic-booster-box-display-for-pokemon"
   ],
   "cards": [
     {
@@ -3232,5 +3244,356 @@
       }
     ]
   },
-  "shoppingLinksUrl": "https://www.satoshifinds.org/data/base-set/shopping.json"
+  "shoppingLinksUrl": "https://www.satoshifinds.org/data/base-set/shopping.json",
+  "physicalProducts": {
+    "reviewedAt": "2026-12-03",
+    "scope": "English 1999 Base Set 1st Edition retail booster products. Diagrams show documented quantities, not a reconstruction of a particular sealed object's contents or collation.",
+    "sources": [
+      {
+        "id": "wizards-booster",
+        "label": "Wizards: original booster specification",
+        "publisher": "Wizards of the Coast",
+        "url": "https://web.archive.org/web/19991128072255/http://www.wizards.com:80/pokemon/Booster.asp",
+        "sourceDate": null,
+        "archiveCapturedAt": "1999-11-28",
+        "reviewedAt": "2026-12-03",
+        "kind": "contemporary publisher page",
+        "evidence": "Eleven cards per pack; approximate holographic rate of one per 33 cards. The archive capture date is not a stated publication date."
+      },
+      {
+        "id": "psa-composition",
+        "label": "PSA: pack composition",
+        "publisher": "PSA",
+        "url": "https://www.psacard.com/articles/articleview/8911/psa-set-registry-collecting-1999-poke-mon-1st-edition-gaming-card-base-series-started-all",
+        "sourceDate": "2016-06-20",
+        "reviewedAt": "2026-12-03",
+        "kind": "specialist retrospective",
+        "evidence": "Seven common-slot cards including two Basic Energy, three uncommons and one rare; approximately one pack in three has a holographic rare. Other assertions in this older article are not adopted wholesale."
+      },
+      {
+        "id": "heritage-box",
+        "label": "Heritage: documented 36-pack box",
+        "publisher": "Heritage Auctions",
+        "url": "https://comics.ha.com/itm/memorabilia/trading-cards/pokemon-1st-edition-base-set-sealed-booster-box-wizards-of-the-coast-1999-/a/7459-36071.s?ic4=GalleryView-Thumbnail-071515",
+        "sourceDate": "2026-09-18",
+        "reviewedAt": "2026-12-03",
+        "kind": "auctioneer's description of the examined object",
+        "evidence": "Actual 1999 first-edition box catalogued in original shrink-wrap, containing 36 packs of 11 cards, 396 cards in total. The lot supplies no physical dimensions."
+      },
+      {
+        "id": "psa-wrapper",
+        "label": "PSA: first-edition wrapper markers",
+        "publisher": "PSA",
+        "url": "https://www.psacard.com/info/tcg-pack-guide/pokemon",
+        "sourceDate": null,
+        "reviewedAt": "2026-12-03",
+        "kind": "grading company's identification guide",
+        "evidence": "True first-edition Base Set wrappers have the lower-right edition mark and the red Trading Card Game banner near the bottom; a top-banner stamped wrapper is an Unlimited error variety."
+      },
+      {
+        "id": "heritage-wrapper-art",
+        "label": "Heritage: the three wrapper artworks",
+        "publisher": "Heritage Auctions",
+        "url": "https://comics.ha.com/c/catalog-print.zx?ic5=CatalogHome-AucType-PrintableCatalog-071515&saleNo=7457",
+        "sourceDate": "2026-03-27",
+        "reviewedAt": "2026-12-03",
+        "kind": "auctioneer's catalogue of the examined three-pack group",
+        "evidence": "The first-edition Base Set three-pack group is identified as the complete wrapper-art set: Charizard, Blastoise and Venusaur."
+      },
+      {
+        "id": "wizards-faq",
+        "label": "Wizards: artwork and randomized contents",
+        "publisher": "Wizards of the Coast",
+        "url": "https://web.archive.org/web/19991128144500/http://www.wizards.com:80/pokemon/faq.asp",
+        "sourceDate": "1999-09-30",
+        "archiveCapturedAt": "1999-11-28",
+        "reviewedAt": "2026-12-03",
+        "kind": "contemporary publisher FAQ",
+        "evidence": "The Pokémon shown on the wrapper does not determine the cards inside."
+      },
+      {
+        "id": "cgc-machamp",
+        "label": "CGC: why Machamp is a starter card",
+        "publisher": "CGC",
+        "url": "https://www.cgcgrading.com/news/articles/counterfeit-card-alert-disco-holo-test-print-charizard-2IUiUY3yhsnBAENd5h3Hs3/",
+        "sourceDate": "2025-08-07",
+        "reviewedAt": "2026-12-03",
+        "kind": "grading company's examination",
+        "evidence": "Machamp was printed separately from the other Base Set holos and distributed in starter decks rather than booster packs."
+      },
+      {
+        "id": "wizards-checklist",
+        "label": "Wizards: the original 102-card checklist",
+        "publisher": "Wizards of the Coast",
+        "url": "https://web.archive.org/web/19990508221901/http://www.wizards.com:80/Pokemon/base_checklist.html",
+        "sourceDate": null,
+        "archiveCapturedAt": "1999-05-08",
+        "reviewedAt": "2026-12-03",
+        "kind": "contemporary publisher checklist",
+        "evidence": "Sixteen holo designs in the numbered set, including Machamp."
+      },
+      {
+        "id": "heritage-reverse",
+        "label": "Heritage: the later reverse-holo format",
+        "publisher": "Heritage Auctions",
+        "url": "https://comics.ha.com/itm/memorabilia/trading-cards/pokemon-reverse-holo-legendary-collection-set-complete-trading-card-set-the-pokemon-company-2002-cgc-graded/a/7287-36141.s?ic16=ViewItem-BrowseTabs-Auction-Archive-ThisAuction-120115",
+        "sourceDate": "2022-06-11",
+        "reviewedAt": "2026-12-03",
+        "kind": "auctioneer's format description",
+        "evidence": "Identifies the 2002 Legendary Collection as the first reverse-holo set. This later treatment is not a 1999 first-edition Base Set pack slot."
+      },
+      {
+        "id": "tcgplayer-size",
+        "label": "TCGplayer: card-size reference, page 9",
+        "publisher": "TCGplayer",
+        "url": "https://mktg-assets.tcgplayer.com/web/seller/guides/Card-Conditioning-Standards.pdf#page=9",
+        "sourceDate": "2025-03",
+        "reviewedAt": "2026-12-03",
+        "kind": "marketplace's conditioning standard",
+        "evidence": "Uses 63 mm width and 88 mm length for Pokémon cards. This is a modern reference standard, not a measurement or factory tolerance for an individual 1999 card."
+      },
+      {
+        "id": "ultrapro-case",
+        "label": "Ultra PRO: case interior, not booster-box size",
+        "publisher": "Ultra PRO",
+        "url": "https://ultrapro.com/products/acrylic-booster-box-display-for-pokemon",
+        "sourceDate": null,
+        "reviewedAt": "2026-12-03",
+        "kind": "accessory manufacturer's own specification",
+        "evidence": "Specifies inner case dimensions of 78.25 × 125.75 × 140 mm and recommends checking the customer's box dimensions. No first-edition box fit is inferred."
+      }
+    ],
+    "figures": {
+      "packsPerBox": {
+        "value": 36,
+        "unit": "packs",
+        "confidence": "documented object specification",
+        "asOf": "2026-12-03",
+        "sourceIds": [
+          "heritage-box"
+        ]
+      },
+      "cardsPerPack": {
+        "value": 11,
+        "unit": "cards",
+        "confidence": "contemporary publisher specification",
+        "asOf": "2026-12-03",
+        "sourceIds": [
+          "wizards-booster",
+          "heritage-box"
+        ]
+      },
+      "cardsPerBox": {
+        "value": 396,
+        "unit": "cards",
+        "calculation": "36 × 11",
+        "confidence": "documented quantity and exact arithmetic",
+        "asOf": "2026-12-03",
+        "sourceIds": [
+          "heritage-box",
+          "wizards-booster"
+        ]
+      },
+      "holoPerPack": {
+        "numerator": 1,
+        "denominator": 3,
+        "approximate": true,
+        "publisherBasis": "Approximately one holographic card per 33 cards",
+        "confidence": "approximate historical distribution, not a promise for an individual pack",
+        "asOf": "2026-12-03",
+        "sourceIds": [
+          "wizards-booster",
+          "psa-composition"
+        ],
+        "resaleScope": "Original approximate product distribution. This is not a verified probability for a pack selected, weighed or resold today."
+      },
+      "expectedHolosPerBox": {
+        "value": 12,
+        "approximate": true,
+        "calculation": "36 × approximately 1/3",
+        "guaranteed": false,
+        "confidence": "arithmetic expectation from approximate odds; no factory collation guarantee",
+        "asOf": "2026-12-03",
+        "sourceIds": [
+          "wizards-booster",
+          "psa-composition",
+          "heritage-box"
+        ]
+      },
+      "setHoloDesigns": {
+        "value": 16,
+        "confidence": "documented checklist count",
+        "asOf": "2026-12-03",
+        "sourceIds": [
+          "wizards-checklist"
+        ]
+      },
+      "normalBoosterHoloDesigns": {
+        "value": 15,
+        "calculation": "16 set holo designs minus starter-distributed Machamp",
+        "confidence": "checklist arithmetic with documented distribution exception",
+        "asOf": "2026-12-03",
+        "sourceIds": [
+          "wizards-checklist",
+          "cgc-machamp"
+        ]
+      },
+      "reverseHoloSlots": {
+        "value": 0,
+        "confidence": "release-format distinction",
+        "asOf": "2026-12-03",
+        "sourceIds": [
+          "wizards-booster",
+          "heritage-reverse"
+        ]
+      },
+      "wrapperArtworks": {
+        "value": 3,
+        "names": [
+          "Charizard",
+          "Blastoise",
+          "Venusaur"
+        ],
+        "confidence": "catalogued complete wrapper-art group",
+        "asOf": "2026-12-03",
+        "sourceIds": [
+          "heritage-wrapper-art"
+        ]
+      }
+    },
+    "packGroups": [
+      {
+        "id": "common",
+        "name": "Common",
+        "plural": "commons",
+        "symbol": "●",
+        "count": 5,
+        "note": "Common Pokémon and Trainer cards",
+        "confidence": "documented retrospective composition",
+        "asOf": "2026-12-03",
+        "sourceIds": [
+          "psa-composition"
+        ]
+      },
+      {
+        "id": "uncommon",
+        "name": "Uncommon",
+        "plural": "uncommons",
+        "symbol": "◆",
+        "count": 3,
+        "note": "Includes the uncommon part of the checklist",
+        "confidence": "documented retrospective composition",
+        "asOf": "2026-12-03",
+        "sourceIds": [
+          "psa-composition"
+        ]
+      },
+      {
+        "id": "energy",
+        "name": "Basic Energy",
+        "plural": "Basic Energy",
+        "symbol": "E",
+        "count": 2,
+        "note": "Basic Energy is separate from uncommon Double Colorless Energy",
+        "confidence": "documented retrospective composition",
+        "asOf": "2026-12-03",
+        "sourceIds": [
+          "psa-composition",
+          "wizards-checklist"
+        ]
+      },
+      {
+        "id": "rare",
+        "name": "Rare slot",
+        "plural": "rare slot",
+        "symbol": "★",
+        "count": 1,
+        "note": "A non-holo rare or a holo rare; the holo replaces the non-holo rare",
+        "confidence": "documented retrospective composition",
+        "asOf": "2026-12-03",
+        "sourceIds": [
+          "psa-composition"
+        ]
+      }
+    ],
+    "photos": {
+      "box": "base1-package-booster-box-sealed",
+      "boxDetails": [
+        "base1-package-booster-box-face",
+        "base1-package-booster-box-detail"
+      ],
+      "packs": [
+        {
+          "photoId": "base1-package-pack-charizard",
+          "name": "Charizard",
+          "note": "The photographed scale is not a contents guarantee."
+        },
+        {
+          "photoId": "base1-package-pack-blastoise",
+          "name": "Blastoise",
+          "note": "Inspect the wrapper and seals independently."
+        },
+        {
+          "photoId": "base1-package-pack-venusaur",
+          "name": "Venusaur",
+          "note": "A pack holder does not grade the cards inside."
+        }
+      ]
+    },
+    "dimensions": {
+      "box": {
+        "value": null,
+        "status": "not verified",
+        "asOf": "2026-12-03",
+        "confidence": "no reliable measurement for the exact English first-edition product established",
+        "note": "No verified outer width, depth and height for the original 1999 English first-edition box in the sources reviewed. Unlimited-box listings and modern protector dimensions are not substituted."
+      },
+      "pack": {
+        "value": null,
+        "status": "not verified",
+        "asOf": "2026-12-03",
+        "confidence": "no exact original wrapper measurement established",
+        "note": "No verified overall sealed-pack dimensions. Crimp style and packaging generation must be identified before comparing measurements."
+      },
+      "cardReference": {
+        "width": 63,
+        "height": 88,
+        "unit": "mm",
+        "status": "modern reference standard",
+        "asOf": "2026-12-03",
+        "confidence": "documented marketplace reference; not a measured 1999 specimen",
+        "sourceIds": [
+          "tcgplayer-size"
+        ]
+      },
+      "caseInteriorExample": {
+        "values": [
+          78.25,
+          125.75,
+          140
+        ],
+        "unit": "mm",
+        "status": "accessory interior only",
+        "asOf": "2026-12-03",
+        "confidence": "manufacturer's accessory specification; no first-edition fit guarantee",
+        "sourceIds": [
+          "ultrapro-case"
+        ]
+      },
+      "shippingCase": {
+        "quantity": null,
+        "dimensions": null,
+        "status": "not verified",
+        "asOf": "2026-12-03",
+        "confidence": "no contemporary English first-edition shipping-carton specification established",
+        "note": "Outer-carton dimensions and boxes per shipping case remain unverified here. A modern case format is not a substitute."
+      }
+    },
+    "shoppingQueries": {
+      "box": "Pokemon 1999 Base Set 1st Edition English sealed booster box 36 packs",
+      "pack": "Pokemon 1999 Base Set 1st Edition English sealed booster pack"
+    },
+    "museumUrl": "https://www.satoshifinds.org/blog/english-1st-edition-base-set#product-anatomy",
+    "photoNote": "Photo identifiers refer to individually linked partner specimens in the museum. The pictured offers and their source photographs are not independent authentication of contents or seals."
+  }
 }

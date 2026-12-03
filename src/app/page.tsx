@@ -4,6 +4,7 @@ import Image from "next/image";
 import EmailSignup from "../components/EmailSignup";
 import DiscoveryPostImage from "../components/DiscoveryPostImage";
 import HomeShoppingPicks from "../components/HomeShoppingPicks";
+import HomeBaseSetDisplay from "../components/base-set/HomeBaseSetDisplay";
 import ArrowUpRight from "../components/base-set/ArrowUpRight";
 import { getVisibleBlogPosts } from "../lib/blog";
 import { cards, coverageLabel } from "../lib/pikachu";
@@ -104,12 +105,12 @@ export default function Home() {
         <div className={`${styles.container} ${styles.museumFeatureInner}`}>
           <div className={styles.museumFeatureCopy}>
             <p className={styles.eyebrow}>THE COLLECTOR’S MUSEUM · ENGLISH · 1999</p>
-            <h2 id="base-set-museum-title">One small stamp.<br /><em>An entire world.</em></h2>
-            <p>Enter the English first-edition Base Set. Explore every numbered card, trace the history, compare the printings, and follow the evidence behind the auction headlines.</p>
-            <ul className={styles.museumFeatureFacts}><li><strong>102</strong> numbered cards</li><li><strong>16</strong> holo Pokémon</li><li>Interactive edition &amp; PSA exhibits</li></ul>
+            <h2 id="base-set-museum-title">A box of possibilities.<br /><em>A world of stories.</em></h2>
+            <p>The English first-edition Base Set, brought into focus. Explore the box, open the pack anatomy, inspect all 102 cards, and follow the evidence from January 1999 to the auction room.</p>
+            <ul className={styles.museumFeatureFacts}><li><strong>102</strong> numbered cards</li><li><strong>36</strong> packs per box</li><li><strong>16</strong> holo designs</li></ul>
             <div className={styles.actions}><Link className={styles.lightButton} href={`/blog/${museumPost.slug}`}>Enter the Base Set museum <span aria-hidden="true"><ArrowUpRight /></span></Link><Link className={styles.inlineLink} href={`/blog/${museumPost.slug}#the-complete-102-card-collection`}>Browse the cards</Link></div>
           </div>
-          <DiscoveryPostImage post={museumPost} href={`/blog/${museumPost.slug}`} label="Enter the English first-edition Base Set museum" className={styles.museumFeatureArt} sizes="(max-width: 760px) calc(100vw - 40px), 580px" />
+          <HomeBaseSetDisplay />
         </div>
       </section>}
       <HomeShoppingPicks />

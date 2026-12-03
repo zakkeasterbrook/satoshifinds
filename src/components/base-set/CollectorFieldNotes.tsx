@@ -1,8 +1,18 @@
 import fieldGuide from "../../../data/base-set/collector-field-guide.json";
 import styles from "./CollectorFieldNotes.module.css";
 
-export type CollectorFieldNote = (typeof fieldGuide.sections)[number];
 type Source = { label: string; url: string };
+type SourcePhotograph = { url: string; scope: string };
+export type CollectorFieldNote = {
+  id: string;
+  chapterId: string;
+  title: string;
+  evidence: string;
+  body: string[];
+  questions: string[];
+  sources: Source[];
+  visualReferences?: SourcePhotograph[];
+};
 
 const calendarDate = new Intl.DateTimeFormat("en-US", {
   month: "long",
@@ -21,14 +31,18 @@ function readableDate(date: string) {
 }
 
 /** Source records stay beside their claims, without turning them into shopping links. */
-function SourceLinks({ sources }: { sources: readonly Source[] }) {
+function SourceLinks({ sources, photographs = [] }: { sources: readonly Source[]; photographs?: readonly SourcePhotograph[] }) {
   return <div className={styles.sources}>
-    <p className={styles.sourceLabel}>Read the {sources.length === 1 ? "source" : "sources"}</p>
-    <ul>{sources.map((source) => <li key={source.url}>
+    <p className={styles.sourceLabel}>{photographs.length ? "Original source photographs and references" : `Read the ${sources.length === 1 ? "source" : "sources"}`}</p>
+    <ul>{sources.map((source) => {
+      const photograph = photographs.find((entry) => entry.url === source.url);
+      return <li key={source.url}>
       <a href={source.url} target="_blank" rel="noopener noreferrer" aria-label={`${source.label} (opens in a new tab)`}>
         {source.label}<span aria-hidden="true"> ↗</span>
       </a>
-    </li>)}</ul>
+      {photograph ? <p className={styles.photoScope}><span>Source photographs</span>{photograph.scope}</p> : null}
+    </li>;
+    })}</ul>
   </div>;
 }
 
@@ -85,7 +99,8 @@ export function CollectionScopeSidebar() {
 
 /** Keep chapter placement data-driven as new, sourced field notes are added. */
 export function getCollectorNotes(chapterId: string): CollectorFieldNote[] {
-  return fieldGuide.sections.filter((note) => note.chapterId === chapterId);
+  const notes: CollectorFieldNote[] = fieldGuide.sections;
+  return notes.filter((note) => note.chapterId === chapterId);
 }
 
 /** Native disclosures preserve keyboard interaction and every paragraph without a client bundle. */
@@ -112,7 +127,7 @@ export function CollectorNotes({ chapterId }: { chapterId: string }) {
       </summary>
       <div className={styles.noteContent}>
         <div className={styles.noteCopy}>{note.body.map((paragraph) => <p key={paragraph}>{paragraph}</p>)}</div>
-        <SourceLinks sources={note.sources} />
+        <SourceLinks sources={note.sources} photographs={note.visualReferences} />
         <Questions questions={note.questions} id={`${note.id}-questions`} />
       </div>
     </details>)}</div>

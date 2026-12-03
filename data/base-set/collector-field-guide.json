@@ -28,8 +28,14 @@
       "sourceVisibility": "The main lot currently gates the price behind sign-in. Heritage's own public archive search displays $137,500 for the same auction and lot."
     },
     "sources": [
-      {"label": "Heritage lot: identity, contents, individual sale date and 25% premium", "url": "https://comics.ha.com/itm/memorabilia/trading-cards/pokemon-1st-edition-base-set-complete-set-of-103-psa-trading-card-game-mint-9-wizards-of-the-coast-1999-/a/7457-36070.s"},
-      {"label": "Heritage archive: published $137,500 result for lot 7457-36070", "url": "https://www.ha.com/c/search/results.zx?archive_state=5327&mode=archive&page=25~2&si=2&sold_status=1526&term=pokemon"}
+      {
+        "label": "Heritage lot: identity, contents, individual sale date and 25% premium",
+        "url": "https://comics.ha.com/itm/memorabilia/trading-cards/pokemon-1st-edition-base-set-complete-set-of-103-psa-trading-card-game-mint-9-wizards-of-the-coast-1999-/a/7457-36070.s"
+      },
+      {
+        "label": "Heritage archive: published $137,500 result for lot 7457-36070",
+        "url": "https://www.ha.com/c/search/results.zx?archive_state=5327&mode=archive&page=25~2&si=2&sold_status=1526&term=pokemon"
+      }
     ]
   },
   "sections": [
@@ -42,10 +48,25 @@
         "Trainer Deck A and Trainer Deck B are separate collecting subjects. The earlier Machamp discussion identifies Deck A's non-holo example. Heritage's Deck B catalogue describes a 60-card Misty deck with red-bordered backs, red Trainer Deck B lettering and a non-holographic Blastoise.",
         "Those details matter when a familiar Base Set front turns up with an unfamiliar back. A training-deck card can be a legitimate historical object without replacing the ordinary first-edition card of the same name in a 102-card checklist. Ask for the back photograph and the exact issue."
       ],
-      "questions": ["Is this a retail first-edition card or a training-deck issue?", "Does the reverse show the deck-specific border and wording?"],
+      "questions": [
+        "Is this a retail first-edition card or a training-deck issue?",
+        "Does the reverse show the deck-specific border and wording?"
+      ],
       "sources": [
-        {"label": "Heritage's Trainer Deck B catalogue", "url": "https://comics.ha.com/itm/memorabilia/trading-cards/pokemon-trainer-deck-b-misty-s-deck-sealed-box-wizards-of-the-coast-1999-/a/7442-36163.s"},
-        {"label": "CGC on the Trainer Deck A Machamp exception", "url": "https://www.cgcgrading.com/news/articles/counterfeit-card-alert-disco-holo-test-print-charizard-2IUiUY3yhsnBAENd5h3Hs3/"}
+        {
+          "label": "Heritage's Trainer Deck B catalogue",
+          "url": "https://comics.ha.com/itm/memorabilia/trading-cards/pokemon-trainer-deck-b-misty-s-deck-sealed-box-wizards-of-the-coast-1999-/a/7442-36163.s"
+        },
+        {
+          "label": "CGC on the Trainer Deck A Machamp exception",
+          "url": "https://www.cgcgrading.com/news/articles/counterfeit-card-alert-disco-holo-test-print-charizard-2IUiUY3yhsnBAENd5h3Hs3/"
+        }
+      ],
+      "visualReferences": [
+        {
+          "url": "https://comics.ha.com/itm/memorabilia/trading-cards/pokemon-trainer-deck-b-misty-s-deck-sealed-box-wizards-of-the-coast-1999-/a/7442-36163.s",
+          "scope": "Heritage photographs of the sealed Trainer Deck B box. The box is the pictured object; the catalogue description supplies the contents and reverse-design information."
+        }
       ]
     },
     {
@@ -57,10 +78,29 @@
         "CGC authenticated a Charizard test print in June 2022 with an unusual foil it calls Disco, missing design elements and square corners. Its study interprets a sheet annotation as January 21, 1999 and notes a later sheet layout. CGC therefore places the likely test after Base Set's launch, while leaving its exact purpose unresolved.",
         "That is a related production artifact, not an additional regular first-edition checklist card. CGC later examined counterfeit Disco cards in 2025. Neither an unusual foil nor a seller's prototype description establishes authenticity, chronology or factory-cut status."
       ],
-      "questions": ["What examination supports the test-print attribution?", "Is the stated production date a record, an inference or a seller's claim?"],
+      "questions": [
+        "What examination supports the test-print attribution?",
+        "Is the stated production date a record, an inference or a seller's claim?"
+      ],
       "sources": [
-        {"label": "CGC's June 16, 2022 test-print examination", "url": "https://www.cgcgrading.com/news/articles/test-print-charizard-55hCqJbN5ENPWOsLkbLB4N/"},
-        {"label": "CGC's August 7, 2025 counterfeit comparison", "url": "https://www.cgcgrading.com/news/articles/counterfeit-card-alert-disco-holo-test-print-charizard-2IUiUY3yhsnBAENd5h3Hs3/"}
+        {
+          "label": "CGC's June 16, 2022 test-print examination",
+          "url": "https://www.cgcgrading.com/news/articles/test-print-charizard-55hCqJbN5ENPWOsLkbLB4N/"
+        },
+        {
+          "label": "CGC's August 7, 2025 counterfeit comparison",
+          "url": "https://www.cgcgrading.com/news/articles/counterfeit-card-alert-disco-holo-test-print-charizard-2IUiUY3yhsnBAENd5h3Hs3/"
+        }
+      ],
+      "visualReferences": [
+        {
+          "url": "https://www.cgcgrading.com/news/articles/test-print-charizard-55hCqJbN5ENPWOsLkbLB4N/",
+          "scope": "CGC photographs of the examined test print and its unusual foil. This is a production artifact, not a normal first-edition retail card."
+        },
+        {
+          "url": "https://www.cgcgrading.com/news/articles/counterfeit-card-alert-disco-holo-test-print-charizard-2IUiUY3yhsnBAENd5h3Hs3/",
+          "scope": "CGC comparison photographs from the 2025 counterfeit investigation. The examined counterfeits must not be used as genuine test-print references."
+        }
       ]
     },
     {
@@ -72,9 +112,21 @@
         "On November 1, 2023, CGC announced that it had authenticated two Prerelease Raichu cards after physical analysis and provenance research. The company explicitly could not prove the often-repeated claim that only eleven were made.",
         "The special Prerelease mark is a different attribution from the first-edition symbol. This belongs in the wider Base Set history, with its own evidence and uncertainties, rather than being silently counted as another regular English first-edition card."
       ],
-      "questions": ["Does the claim concern a Prerelease mark or the first-edition symbol?", "Which examined object and provenance support it?"],
+      "questions": [
+        "Does the claim concern a Prerelease mark or the first-edition symbol?",
+        "Which examined object and provenance support it?"
+      ],
       "sources": [
-        {"label": "CGC's November 1, 2023 Prerelease Raichu investigation", "url": "https://www.cgcgrading.com/news/articles/cgc-prerelease-raichu-5iKgrr9kSWNUzHKBBm6Xm9/"}
+        {
+          "label": "CGC's November 1, 2023 Prerelease Raichu investigation",
+          "url": "https://www.cgcgrading.com/news/articles/cgc-prerelease-raichu-5iKgrr9kSWNUzHKBBm6Xm9/"
+        }
+      ],
+      "visualReferences": [
+        {
+          "url": "https://www.cgcgrading.com/news/articles/cgc-prerelease-raichu-5iKgrr9kSWNUzHKBBm6Xm9/",
+          "scope": "CGC photographs accompanying its examination of Prerelease Raichu. The Prerelease mark belongs to this separate attribution, not to the standard first-edition symbol."
+        }
       ]
     },
     {
@@ -86,11 +138,23 @@
         "PSA documents a crossover service that can move a card from another company's holder into a PSA holder. That makes grading history different from physical identity. Adding PSA, CGC and other reports together does not, by itself, produce a deduplicated count of surviving cards.",
         "Likewise, a change in a population row is not proof that the same number of previously unknown cards has just been discovered. Compare exact varieties and dates, preserve source corrections, and avoid estimating duplicate entries without records that identify the affected objects."
       ],
-      "questions": ["Are these grading records or individually matched physical cards?", "Could a crossover, variety correction or changed source snapshot explain the difference?"],
+      "questions": [
+        "Are these grading records or individually matched physical cards?",
+        "Could a crossover, variety correction or changed source snapshot explain the difference?"
+      ],
       "sources": [
-        {"label": "PSA's definition of crossover", "url": "https://www.psacard.com/resources/lingo"},
-        {"label": "PSA's population limits and submission bias", "url": "https://www.psacard.com/articles/articleview/3631/market-report-population-perspective"},
-        {"label": "PSA's notes on later variety recognition", "url": "https://www.psacard.com/Pop/Search"}
+        {
+          "label": "PSA's definition of crossover",
+          "url": "https://www.psacard.com/resources/lingo"
+        },
+        {
+          "label": "PSA's population limits and submission bias",
+          "url": "https://www.psacard.com/articles/articleview/3631/market-report-population-perspective"
+        },
+        {
+          "label": "PSA's notes on later variety recognition",
+          "url": "https://www.psacard.com/Pop/Search"
+        }
       ]
     },
     {
@@ -102,10 +166,111 @@
         "At this review, eBay's U.S. trading-card page lists eligible individual raw and graded cards at $200 and above, subject to its category, location and other conditions. Look for the Authenticity Guarantee badge on the actual listing and read the current terms.",
         "The program excludes sets, lots, decks, boxes and packs. A costly sealed Base Set box does not become eligible simply because of its price. For graded singles, the inspection checks the case and label; it does not regrade the card. Authentication eligibility, the seller's return policy and affiliate commission are separate questions."
       ],
-      "questions": ["Does this exact listing display the badge?", "Is it an eligible single card rather than a pack, box or collection?", "What return terms apply to this transaction?"],
+      "questions": [
+        "Does this exact listing display the badge?",
+        "Is it an eligible single card rather than a pack, box or collection?",
+        "What return terms apply to this transaction?"
+      ],
       "sources": [
-        {"label": "eBay trading-card Authenticity Guarantee and eligibility", "url": "https://www.ebay.com/authenticity-guarantee/tradingcards"},
-        {"label": "eBay's selling eligibility help", "url": "https://www.ebay.com/help/selling/listings/selling-authenticity-guarantee?id=4644"}
+        {
+          "label": "eBay trading-card Authenticity Guarantee and eligibility",
+          "url": "https://www.ebay.com/authenticity-guarantee/tradingcards"
+        },
+        {
+          "label": "eBay's selling eligibility help",
+          "url": "https://www.ebay.com/help/selling/listings/selling-authenticity-guarantee?id=4644"
+        }
+      ]
+    },
+    {
+      "id": "variant-photo-reference-cabinet",
+      "chapterId": "the-variants-and-errors-that-belong-here",
+      "title": "Inspect the original variant photographs",
+      "evidence": "Source photographs; printing and evidence scope stated separately",
+      "body": [
+        "A card photograph beside a passage may identify the design without showing the particular error being discussed. These links open the original photographic references for the fine details. Keep the printing label with the image: Shadowless, Unlimited and other sets do not become first-edition Base Set examples by appearing in the same guide."
+      ],
+      "questions": [
+        "Does the pictured card actually show the named feature?",
+        "Is its language and printing the same as the object being offered?"
+      ],
+      "sources": [
+        {
+          "label": "PSA: photographs in its Pokémon error guide",
+          "url": "https://www.psacard.com/info/tcg/pokemon-error-guide"
+        },
+        {
+          "label": "CGC: Ghost Stamp Pikachu and altered-stamp comparisons",
+          "url": "https://www.cgcgrading.com/news/articles/ghost-stamp-pikachu-C6MYuzqB6I2ZGNtmtvwiw/"
+        },
+        {
+          "label": "CGC: Ninetales black-flame and blue-flame comparison",
+          "url": "https://www.cgcgrading.com/news/articles/pokemon-ninetales-variant-61UWZMoFcSTlfc55eRqvwL/"
+        },
+        {
+          "label": "CGC: photographed gray-stamp collection",
+          "url": "https://www.cgcgrading.com/news/articles/cards-registry-gray-stamp-1Y3XFRgFJSCxzyghRRl6cK/"
+        },
+        {
+          "label": "CGC: sheet-sticking photographs and damage classification",
+          "url": "https://www.cgcgrading.com/news/articles/cgc-clarifies-stance-on-sheet-sticking-and-pok-mon-cards-2BVd4lRp9JFEjG4C3Tzxom/"
+        },
+        {
+          "label": "Quuador: a collector’s illustrated stamp study",
+          "url": "https://www.elitefourum.com/t/1st-edition-stamp-variations-lets-iron-it-out/17624"
+        }
+      ],
+      "visualReferences": [
+        {
+          "url": "https://www.psacard.com/info/tcg/pokemon-error-guide",
+          "scope": "Several issues appear on this page. Use its set headings: No Damage Ninetales is Shadowless, and the familiar Zapdos foil-area error is Fossil."
+        },
+        {
+          "url": "https://www.cgcgrading.com/news/articles/ghost-stamp-pikachu-C6MYuzqB6I2ZGNtmtvwiw/",
+          "scope": "Photographs of the outlined stamp feature and the examined alteration. The Ghost Stamp Pikachu context is Shadowless ZAP! material."
+        },
+        {
+          "url": "https://www.cgcgrading.com/news/articles/pokemon-ninetales-variant-61UWZMoFcSTlfc55eRqvwL/",
+          "scope": "Direct artwork comparisons identify the Unlimited black-flame variant while showing why dark flames are already familiar on early Ninetales."
+        },
+        {
+          "url": "https://www.cgcgrading.com/news/articles/cards-registry-gray-stamp-1Y3XFRgFJSCxzyghRRl6cK/",
+          "scope": "Front-and-back photographs of examples in a collector’s gray-stamp set. The accompanying interview contains collector observations, not a factory production ledger."
+        },
+        {
+          "url": "https://www.cgcgrading.com/news/articles/cgc-clarifies-stance-on-sheet-sticking-and-pok-mon-cards-2BVd4lRp9JFEjG4C3Tzxom/",
+          "scope": "Photographs of surface damage and stamp-ink transfer. CGC treats sheet sticking as damage even when it originated during manufacture."
+        },
+        {
+          "url": "https://www.elitefourum.com/t/1st-edition-stamp-variations-lets-iron-it-out/17624",
+          "scope": "A first-hand collector study of numeral width and stamp impressions. Its terminology and observations should not be presented as publisher-certified production quantities."
+        }
+      ]
+    },
+    {
+      "id": "altered-gray-stamp-zapdos",
+      "chapterId": "counterfeits-altered-stamps-and-resealed-packs",
+      "title": "A gray-looking stamp can be an alteration",
+      "evidence": "CGC examination published August 18, 2022",
+      "body": [
+        "CGC examined an English Base Set Zapdos submitted as a gray-stamp example and identified an altered edition mark. Its published comparison considers placement and the ink’s behavior under specialist lighting. A pale mark under ordinary lighting had not settled the question.",
+        "The photographs document that examination. They are useful for understanding why an expert compares several features; they are not a universal home-lighting test or proof that another seller’s gray stamp is genuine."
+      ],
+      "questions": [
+        "Is the mark part of the card’s original printing?",
+        "What examination supports the claimed stamp variety?"
+      ],
+      "sources": [
+        {
+          "label": "CGC: altered Gray Stamp Zapdos, with examination photographs",
+          "url": "https://www.cgcgrading.com/news/articles/altered-card-alert-gray-stamp-zapdos-6H2S8zpLKaD1aRG8Dw8gef/"
+        }
+      ],
+      "visualReferences": [
+        {
+          "url": "https://www.cgcgrading.com/news/articles/altered-card-alert-gray-stamp-zapdos-6H2S8zpLKaD1aRG8Dw8gef/",
+          "scope": "CGC’s normal-light and infrared comparisons of the altered Zapdos mark and a genuine reference stamp. These are case-specific forensic photographs."
+        }
       ]
     }
   ],
@@ -114,46 +279,102 @@
       "id": "raw-card",
       "title": "A raw card",
       "body": "Start with the numbered design and the exact printing. Condition descriptions need photographs of the actual card.",
-      "questions": ["Which card number, cheek color or stamp variety is required?", "Is this the actual pictured card?"],
-      "checklist": ["Confirm English, Base Set, card number and first-edition layout.", "Request front, back, stamp, edges and angled surface views.", "Separate a factory feature from damage or an added mark.", "Compare completed sales for similar condition and calculate the full delivered cost."],
+      "questions": [
+        "Which card number, cheek color or stamp variety is required?",
+        "Is this the actual pictured card?"
+      ],
+      "checklist": [
+        "Confirm English, Base Set, card number and first-edition layout.",
+        "Request front, back, stamp, edges and angled surface views.",
+        "Separate a factory feature from damage or an added mark.",
+        "Compare completed sales for similar condition and calculate the full delivered cost."
+      ],
       "searchQuery": "1999 Pokemon Base Set 1st Edition English raw",
-      "sourceUrls": ["https://www.cgcgrading.com/news/articles/pokemon-first-editions-3RuIuDcH5mM8koeRHgmzrx/", "https://www.psacard.com/gradingstandards"]
+      "sourceUrls": [
+        "https://www.cgcgrading.com/news/articles/pokemon-first-editions-3RuIuDcH5mM8koeRHgmzrx/",
+        "https://www.psacard.com/gradingstandards"
+      ]
     },
     {
       "id": "graded-card",
       "title": "A graded card",
       "body": "Match the card, label and official record. A valid certification number alone does not authenticate a seller's holder.",
-      "questions": ["Does the record describe the exact edition and variant?", "Do identifying features match the offered object?"],
-      "checklist": ["Read the full grade and variety, including any qualifier or altered designation.", "Use the grader's official lookup and compare the physical card and holder.", "Inspect centering and visible defects instead of relying only on the grade number.", "Check any marketplace authentication badge and the applicable return terms."],
+      "questions": [
+        "Does the record describe the exact edition and variant?",
+        "Do identifying features match the offered object?"
+      ],
+      "checklist": [
+        "Read the full grade and variety, including any qualifier or altered designation.",
+        "Use the grader's official lookup and compare the physical card and holder.",
+        "Inspect centering and visible defects instead of relying only on the grade number.",
+        "Check any marketplace authentication badge and the applicable return terms."
+      ],
       "searchQuery": "1999 Pokemon Base Set 1st Edition English PSA",
-      "sourceUrls": ["https://www.psacard.com/cert", "https://www.psacard.com/services/psasecurityabuyersguide/", "https://www.ebay.com/authenticity-guarantee/tradingcards"]
+      "sourceUrls": [
+        "https://www.psacard.com/cert",
+        "https://www.psacard.com/services/psasecurityabuyersguide/",
+        "https://www.ebay.com/authenticity-guarantee/tradingcards"
+      ]
     },
     {
       "id": "sealed-pack",
       "title": "A sealed pack",
       "body": "Identify the wrapper before considering its weight. First-edition, Unlimited stamp-error and black-triangle wrappers have different collecting identities.",
-      "questions": ["Is the offer an unopened pack or empty packaging?", "What supports the seal and weighing-history claims?"],
-      "checklist": ["Compare banner placement and edition-mark area.", "Inspect both sides, seams and crimps; preserve available provenance.", "Clarify what heavy, light or unweighed means in this particular listing.", "A pack grade does not grade the unseen cards; do not assume eBay's single-card authentication applies."],
+      "questions": [
+        "Is the offer an unopened pack or empty packaging?",
+        "What supports the seal and weighing-history claims?"
+      ],
+      "checklist": [
+        "Compare banner placement and edition-mark area.",
+        "Inspect both sides, seams and crimps; preserve available provenance.",
+        "Clarify what heavy, light or unweighed means in this particular listing.",
+        "A pack grade does not grade the unseen cards; do not assume eBay's single-card authentication applies."
+      ],
       "searchQuery": "Pokemon Base Set 1st Edition sealed booster pack 1999 English",
-      "sourceUrls": ["https://www.psacard.com/info/tcg-pack-guide/pokemon", "https://www.psacard.com/services/unopenedpackgrading", "https://www.ebay.com/authenticity-guarantee/tradingcards"]
+      "sourceUrls": [
+        "https://www.psacard.com/info/tcg-pack-guide/pokemon",
+        "https://www.psacard.com/services/unopenedpackgrading",
+        "https://www.ebay.com/authenticity-guarantee/tradingcards"
+      ]
     },
     {
       "id": "sealed-box",
       "title": "A sealed booster box",
       "body": "The object is the original sealed display and its documented history. An empty display, replica or box break is a different offer.",
-      "questions": ["Is this the entire original sealed 36-pack box?", "What independent inspection and chain of custody are available?"],
-      "checklist": ["Inspect all faces, folds, seals and wrapping with clear actual-item photographs.", "Distinguish original sealed contents from an empty display or individually assembled packs.", "Ask for the evidence behind ownership, storage and seal-integrity claims.", "Arrange appropriate specialist examination and understand payment, transport and dispute terms before committing."],
+      "questions": [
+        "Is this the entire original sealed 36-pack box?",
+        "What independent inspection and chain of custody are available?"
+      ],
+      "checklist": [
+        "Inspect all faces, folds, seals and wrapping with clear actual-item photographs.",
+        "Distinguish original sealed contents from an empty display or individually assembled packs.",
+        "Ask for the evidence behind ownership, storage and seal-integrity claims.",
+        "Arrange appropriate specialist examination and understand payment, transport and dispute terms before committing."
+      ],
       "searchQuery": "Pokemon Base Set 1st Edition sealed booster box 36 packs 1999 English",
-      "sourceUrls": ["https://comics.ha.com/itm/memorabilia/trading-cards/pokemon-1st-edition-base-set-sealed-booster-box-wizards-of-the-coast-1999-/a/7459-36071.s", "https://www.ebay.com/authenticity-guarantee/tradingcards"]
+      "sourceUrls": [
+        "https://comics.ha.com/itm/memorabilia/trading-cards/pokemon-1st-edition-base-set-sealed-booster-box-wizards-of-the-coast-1999-/a/7459-36071.s",
+        "https://www.ebay.com/authenticity-guarantee/tradingcards"
+      ]
     },
     {
       "id": "complete-set",
       "title": "A complete collection",
       "body": "Request the inventory that makes complete a checkable claim. Compare the whole collection with the whole sale record.",
-      "questions": ["Does the target have 102 cards or both Pikachus for 103?", "Are grades, printing and condition consistent with the description?"],
-      "checklist": ["Reconcile every number from 1 through 102, including all Trainers and Energy.", "Identify both Pikachu cheek versions if the offer claims 103 cards.", "Confirm the Machamp printing and list every individual grade or condition exception.", "Compare inventories and premium-inclusive results; do not multiply one showcase sale into a universal set valuation."],
+      "questions": [
+        "Does the target have 102 cards or both Pikachus for 103?",
+        "Are grades, printing and condition consistent with the description?"
+      ],
+      "checklist": [
+        "Reconcile every number from 1 through 102, including all Trainers and Energy.",
+        "Identify both Pikachu cheek versions if the offer claims 103 cards.",
+        "Confirm the Machamp printing and list every individual grade or condition exception.",
+        "Compare inventories and premium-inclusive results; do not multiply one showcase sale into a universal set valuation."
+      ],
       "searchQuery": "Pokemon 1999 Base Set 1st Edition complete set 103 English",
-      "sourceUrls": ["https://comics.ha.com/itm/memorabilia/trading-cards/pokemon-1st-edition-base-set-complete-set-of-103-psa-trading-card-game-mint-9-wizards-of-the-coast-1999-/a/7457-36070.s"]
+      "sourceUrls": [
+        "https://comics.ha.com/itm/memorabilia/trading-cards/pokemon-1st-edition-base-set-complete-set-of-103-psa-trading-card-game-mint-9-wizards-of-the-coast-1999-/a/7457-36070.s"
+      ]
     }
   ]
 }
