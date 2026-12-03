@@ -65,19 +65,40 @@ function splitArticle(content: string): { introduction: string; sections: Articl
 }
 
 function chapterLabel(section: ArticleSection): string {
+  if (section.id === "before-it-was-a-price-chart") return "The story";
+  if (section.id === "january-1999-with-the-details-left-in") return "The 1999 launch";
+  if (section.id === "the-sixteen-holos-beyond-a-price-ranking") return "The 16 holos";
+  if (section.id === "preserve-the-card-before-you-grade-it") return "Care & grading";
   if (section.id === COLLECTION_ID) return "The 102 cards";
   if (section.id === EDITION_ID) return "Identify it";
   if (section.id === POPULATION_ID) return "PSA populations";
   if (section.id === PACKAGING_ID) return "Packs & decks";
   if (/headline.*sold|auction|market|value/.test(section.id)) return "The market";
+  if (/fake|authentic|counterfeit/.test(section.id)) return "Authenticity";
   if (/pack|box|sealed|distribution/.test(section.id)) return "Packs & boxes";
   if (/error|variant/.test(section.id)) return "Errors & variants";
-  if (/fake|authentic|counterfeit/.test(section.id)) return "Authenticity";
   if (/build-a-collection|collect.*terms/.test(section.id)) return "Collect your way";
   if (/sources|bibliography|method/.test(section.id)) return "Sources";
   if (/artist|artwork/.test(section.id)) return "The artists";
   if (/question|faq/.test(section.id)) return "Questions";
   return section.title.length > 26 ? `${section.title.slice(0, 23).trim()}…` : section.title;
+}
+
+function MuseumProse({ content, affiliateUrls, placement }: { content: string; affiliateUrls: string[]; placement: string }) {
+  const sectionAffiliateUrls = affiliateUrls.filter((href) => content.includes(href));
+  const hasAmazonLinks = sectionAffiliateUrls.some((href) => {
+    const hostname = new URL(href).hostname;
+    return hostname === "amazon.com" || hostname.endsWith(".amazon.com");
+  });
+
+  return <div className={styles.prose}>
+    {sectionAffiliateUrls.length > 0 ? <p className={styles.variantDisclosure}>
+      We may earn a commission from qualifying purchases through the shopping links in this section.{" "}
+      {hasAmazonLinks ? <>As an Amazon Associate I earn from qualifying purchases.{" "}</> : null}
+      <Link href="/affiliate-disclosure">Affiliate disclosure</Link>.
+    </p> : null}
+    <BlogMarkdown content={content} affiliateUrls={affiliateUrls} placement={placement} showAffiliateDisclosure={false} />
+  </div>;
 }
 
 function buildCards(): MuseumCard[] {
@@ -181,11 +202,11 @@ export default function BaseSetMuseum({ post, shareUrl, shareImage }: { post: Bl
       </div>
 
       <article id="museum-story" className={styles.story} aria-label={post.title}>
-        {introduction ? <div className={styles.opening}><div className={styles.prose}><BlogMarkdown content={introduction} affiliateUrls={post.affiliateUrls} placement={PLACEMENT} /></div></div> : null}
+        {introduction ? <div className={styles.opening}><MuseumProse content={introduction} affiliateUrls={post.affiliateUrls} placement={PLACEMENT} /></div> : null}
         {sections.map((section, index) => (
           <section className={styles.chapter} key={section.id} aria-labelledby={section.id}>
             <header className={styles.chapterHeading}><p className={styles.eyebrow}><span>{String(index + 1).padStart(2, "0")}</span> THE BASE SET ARCHIVE</p><h2 id={section.id}>{section.title}</h2></header>
-            {section.body ? <div className={styles.prose}><BlogMarkdown content={section.body} affiliateUrls={post.affiliateUrls} placement={`${PLACEMENT}-${section.id}`} /></div> : null}
+            {section.body ? <MuseumProse content={section.body} affiliateUrls={post.affiliateUrls} placement={`${PLACEMENT}-${section.id}`} /> : null}
             {section.id === EDITION_ID ? <div className={styles.exhibit}><EditionLab /></div> : null}
             {section.id === COLLECTION_ID ? <div className={styles.exhibit}><div className={styles.downloadShelf}><a href="/downloads/base-set/complete-102-checklist.csv" download><span>CSV · ALL 102 NUMBERED POSITIONS</span><strong>Keep the complete checklist</strong><span aria-hidden="true">↓</span></a></div><CardCatalog cards={cards} /></div> : null}
             {section.id === POPULATION_ID ? <div className={styles.exhibit}><PopulationExplorer records={marketData.population} researchedAt={marketData.researchedAt} reportUrl={marketData.officialFullReport} /></div> : null}

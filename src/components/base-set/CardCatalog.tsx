@@ -52,10 +52,8 @@ export default function CardCatalog({ cards }: { cards: MuseumCard[] }) {
     setLoaded(true);
     const followHash = () => {
       const match = window.location.hash.match(/^#card-(\d{3})$/);
-      if (match) {
-        const card = cards.find((item) => item.number === Number(match[1]));
-        if (card) setSelected(card);
-      }
+      const card = match ? cards.find((item) => item.number === Number(match[1])) : null;
+      setSelected(card ?? null);
     };
     followHash();
     window.addEventListener("hashchange", followHash);
@@ -132,7 +130,7 @@ export default function CardCatalog({ cards }: { cards: MuseumCard[] }) {
         {selected.powers?.length ? <div className={styles.printedPowers}><h4>Pokémon Powers</h4><ul>{selected.powers.map((power) => <li key={power.name}><strong>{power.name}</strong><span>{power.type}</span></li>)}</ul></div> : null}
         {selected.attacks?.length ? <><h4>On the original card</h4><ul className={styles.printedAttacks}>{selected.attacks.map((attack) => <li key={attack.name}><div><strong>{attack.name}</strong>{attack.damage !== undefined && attack.damage !== "" ? <span>{attack.damage} damage</span> : null}</div>{attack.cost ? <p>Cost: {energyCost(attack.cost)}</p> : null}</li>)}</ul></> : null}
         {selected.category === "pokemon" ? <dl className={styles.battleSpecifications}>{selected.weaknesses ? <div><dt>Weakness</dt><dd>{modifiers(selected.weaknesses)}</dd></div> : null}{selected.resistances ? <div><dt>Resistance</dt><dd>{modifiers(selected.resistances)}</dd></div> : null}{selected.retreatCost ? <div><dt>Retreat cost</dt><dd>{energyCost(selected.retreatCost)}</dd></div> : null}</dl> : null}
-        {selected.mechanicsSourceUrl ? <p className={styles.smallNote}>Historic printed values; damage may depend on effects and coin flips. Read the card’s complete rules before play. <a href={selected.mechanicsSourceUrl} target="_blank" rel="noopener noreferrer">Mechanics data source</a>.</p> : null}
+        {selected.mechanicsSourceUrl ? <p className={styles.smallNote}>{selected.category === "pokemon" ? "Historic printed values; damage may depend on effects and coin flips. Read the card’s complete rules before play." : "Read the card’s complete original rules and effects before play."} <a href={selected.mechanicsSourceUrl} target="_blank" rel="noopener noreferrer">Mechanics data source</a>.</p> : null}
         <div className={styles.inspectorLinks}><a className={styles.primaryButton} href={selected.buy.href} rel={selected.buy.rel} target="_blank" data-growth="affiliate_click" data-placement={`base-set-card-${pad(selected.number)}-active`}>Compare listings on eBay</a><a className={styles.outlineButton} href={selected.sold.href} rel={selected.sold.rel} target="_blank" data-growth="affiliate_click" data-placement={`base-set-card-${pad(selected.number)}-sold`}>Check sold listings</a></div><p className={styles.smallNote}>These searches can contain mismatched editions, grades, replicas and misleading titles. Verify the actual photos and accepted sale details.</p><a className={styles.referenceLink} href={selected.referenceUrl} target="_blank" rel="noopener noreferrer">Full card metadata (TCGdex)</a>
         <label className={styles.dialogOwned}><input type="checkbox" checked={owned.includes(selected.number)} onChange={() => toggleOwned(selected.number)} /> I have this card in my collection</label>
         <div className={styles.inspectorNav}><button disabled={selected.number === 1} onClick={() => inspect(cards[selected.number - 2])}>Previous card</button><button disabled={selected.number === 102} onClick={() => inspect(cards[selected.number])}>Next card</button></div></div>
