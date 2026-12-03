@@ -1,9 +1,9 @@
 .scope,
 .notes {
-  --field-forest: #203e2d;
-  --field-muted: #586550;
-  --field-line: #cbd1bc;
-  --field-paper: #faf8ef;
+  --field-forest: var(--museum-ink, #203e2d);
+  --field-muted: var(--museum-muted, #586550);
+  --field-line: var(--museum-line, #cbd1bc);
+  --field-paper: var(--museum-white, #faf8ef);
   margin: 36px 0 40px;
   color: var(--field-forest);
   font-family: Arial, Helvetica, sans-serif;
@@ -15,7 +15,7 @@
 .scope {
   padding: clamp(22px, 3.4vw, 40px);
   border: 1px solid var(--field-line);
-  border-top: 3px solid #a88a41;
+  border-top: 3px solid var(--museum-accent-strong, #a88a41);
   border-radius: 3px;
   background: var(--field-paper);
 }
@@ -23,7 +23,7 @@
 .scopeHeading .eyebrow,
 .notesHeading .eyebrow {
   margin: 0 0 10px;
-  color: #74612e;
+  color: var(--museum-accent-strong, #74612e);
   font-size: 14px;
   font-weight: 700;
   line-height: 1.6;
@@ -70,9 +70,9 @@
   grid-template-columns: .7fr 1fr 1fr;
   gap: 0;
   margin: 25px 0 0;
-  border: 1px solid #244735;
-  background: #203e2d;
-  color: #f6f2e8;
+  border: 1px solid var(--museum-night-line, #244735);
+  background: var(--museum-night, #203e2d);
+  color: var(--museum-on-night, #f6f2e8);
 }
 
 .saleFacts > div {
@@ -82,7 +82,7 @@
   gap: 13px;
   min-width: 0;
   padding: 22px 20px;
-  border-right: 1px solid #5d7256;
+  border-right: 1px solid var(--museum-night-line, #5d7256);
 }
 
 .saleFacts > div:last-child {
@@ -90,14 +90,14 @@
 }
 
 .saleFacts dt {
-  color: #d2dcc4;
+  color: var(--museum-night-muted, #d2dcc4);
   font-size: 14px;
   line-height: 1.6;
 }
 
 .saleFacts dd {
   margin: 0;
-  color: #ead28e;
+  color: var(--museum-accent, #ead28e);
   font: 400 clamp(32px, 3.4vw, 43px)/1.1 Georgia, "Times New Roman", serif;
   letter-spacing: -.035em;
   font-variant-numeric: lining-nums tabular-nums;
@@ -105,7 +105,7 @@
 
 .saleFacts .saleDate {
   max-width: 12ch;
-  color: #f6f2e8;
+  color: var(--museum-on-night, #f6f2e8);
   font-size: clamp(24px, 2.2vw, 30px);
   line-height: 1.2;
 }
@@ -160,7 +160,7 @@
 }
 
 .sources a {
-  color: #345c3d;
+  color: var(--museum-accent-strong, #345c3d);
   text-decoration: underline;
   text-decoration-thickness: 1px;
   text-underline-offset: .2em;
@@ -168,16 +168,16 @@
 }
 
 .sources a:hover {
-  color: #112c22;
+  color: var(--museum-ink, #112c22);
   text-decoration-thickness: 2px;
 }
 
 .sources .photoScope {
   margin: 8px 0 17px;
   padding: 12px 15px;
-  border-left: 2px solid #9a8040;
-  background: #eeefe3;
-  color: #42533d;
+  border-left: 2px solid var(--museum-accent-strong, #9a8040);
+  background: var(--museum-wash, #eeefe3);
+  color: var(--museum-ink, #42533d);
   font-size: 16px;
   line-height: 1.75;
 }
@@ -185,7 +185,7 @@
 .photoScope > span {
   display: block;
   margin-bottom: 4px;
-  color: #74612e;
+  color: var(--museum-accent-strong, #74612e);
   font-size: 14px;
   font-weight: 700;
   line-height: 1.6;
@@ -193,15 +193,15 @@
 
 .sources a:focus-visible,
 .note > summary:focus-visible {
-  outline: 3px solid #a4792f;
+  outline: 3px solid var(--museum-accent-strong, #a4792f);
   outline-offset: 4px;
 }
 
 .questions {
   margin-top: 24px;
   padding: 19px 22px;
-  border-left: 3px solid #9a8040;
-  background: #eeeddf;
+  border-left: 3px solid var(--museum-accent-strong, #9a8040);
+  background: var(--museum-wash, #eeeddf);
 }
 
 .questions h4 {
@@ -214,7 +214,7 @@
 .questions ul {
   margin: 0;
   padding-left: 20px;
-  color: #42533d;
+  color: var(--museum-ink, #42533d);
   font-size: 16px;
   line-height: 1.8;
 }
@@ -253,7 +253,7 @@
 
 .noteList {
   border: 1px solid var(--field-line);
-  border-top: 3px solid #718463;
+  border-top: 3px solid var(--museum-accent-strong, #718463);
   border-radius: 3px;
   background: var(--field-paper);
 }
@@ -283,7 +283,7 @@
 }
 
 .note > summary:hover {
-  background: #f0f0e4;
+  background: var(--museum-wash, #f0f0e4);
 }
 
 .summaryText {
@@ -305,7 +305,7 @@
   place-items: center;
   width: 30px;
   height: 30px;
-  border: 1px solid #acb79a;
+  border: 1px solid var(--museum-line, #acb79a);
   border-radius: 50%;
   color: var(--field-forest);
   font-size: 23px;
@@ -322,7 +322,7 @@
 }
 
 .note[open] > summary {
-  background: #eeefe2;
+  background: var(--museum-wash, #eeefe2);
   border-bottom: 1px solid var(--field-line);
 }
 
@@ -346,7 +346,7 @@
   .saleFacts > div:last-child {
     grid-column: 1 / -1;
     display: block;
-    border-top: 1px solid #5d7256;
+    border-top: 1px solid var(--museum-night-line, #5d7256);
   }
 
   .saleFacts .saleDate {

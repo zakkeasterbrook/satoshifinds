@@ -1,0 +1,1981 @@
+{
+  "schemaVersion": "1.0.0",
+  "reviewedAt": "2026-12-03",
+  "title": "Read every card: English Base Set learning notes",
+  "scope": "Original explanations of historical printed mechanics. This is an educational reading aid, not a complete rulebook, an authentication opinion, or a claim of current tournament legality. It does not reproduce complete flavor text or substitute modern reprint wording.",
+  "method": "Card identities, named attacks, Powers and numerical fields were reconciled with the stored 102-card checklist. Effect explanations were written from the historical Pokémon TCG data record and checked against the accessible TCGdex individual records. Price and legality fields from those data services were not imported.",
+  "sources": [
+    {
+      "label": "Pokémon TCG data: historical Base Set mechanics",
+      "url": "https://github.com/PokemonTCG/pokemon-tcg-data/blob/master/cards/en/base1.json",
+      "role": "Card names, numbered positions, effects and printed numerical metadata; not a first-edition photograph license."
+    },
+    {
+      "label": "TCGdex: individual Base Set records",
+      "url": "https://api.tcgdex.net/v2/en/sets/base1",
+      "role": "Per-card mechanics comparison; individual successful endpoints are linked in each record."
+    },
+    {
+      "label": "Pokémon: reading card fields",
+      "url": "https://support.pokemon.com/hc/en-us/articles/360001025274-How-do-I-use-the-Trading-Card-Game-database",
+      "role": "General meaning of attack requirements, Weakness, Resistance, retreat and illustrator fields. Modern once-per-turn retreat wording is not imported into this historical guide."
+    },
+    {
+      "label": "Pokémon: Energy questions",
+      "url": "https://asia.pokemon-card.com/sg/rules/search/?pageNo=13&tag=13",
+      "role": "General distinction between Energy types, Colorless requirements and retreat cost."
+    }
+  ],
+  "coverage": {
+    "cards": 102,
+    "pokemon": 69,
+    "trainers": 26,
+    "energy": 7,
+    "attacks": 114,
+    "powers": 6,
+    "tcgdexRecordsChecked": 96
+  },
+  "cards": [
+    {
+      "number": 1,
+      "name": "Alakazam",
+      "category": "pokemon",
+      "summary": "Move damage before it becomes a Knock Out. Alakazam can redistribute damage across your own Pokémon while still offering a damaging attack.",
+      "attacks": [
+        {
+          "name": "Confuse Ray",
+          "explanation": "Deals 30 damage, then a successful coin flip also makes the opposing Active Pokémon Confused."
+        }
+      ],
+      "powers": [
+        {
+          "name": "Damage Swap",
+          "explanation": "Damage Swap repeatedly moves one damage counter between your own Pokémon before attacking. A move is forbidden if it would Knock Out the recipient. Alakazam cannot use it while Asleep, Confused or Paralyzed."
+        }
+      ],
+      "watchFor": "Moving counters changes where the damage sits; it does not reduce the total damage on your board.",
+      "sourceUrls": [
+        "https://api.tcgdex.net/v2/en/cards/base1-1",
+        "https://github.com/PokemonTCG/pokemon-tcg-data/blob/master/cards/en/base1.json"
+      ]
+    },
+    {
+      "number": 2,
+      "name": "Blastoise",
+      "category": "pokemon",
+      "summary": "Build Water attackers faster. Rain Dance supplies extra attachments, while Hydro Pump rewards some additional Water Energy on Blastoise itself.",
+      "attacks": [
+        {
+          "name": "Hydro Pump",
+          "explanation": "Starts at 40 damage. Water Energy beyond the three required units adds 10 each, but only two extra units contribute, for a 60-damage base maximum before other modifiers."
+        }
+      ],
+      "powers": [
+        {
+          "name": "Rain Dance",
+          "explanation": "Rain Dance lets you attach Water Energy cards from your hand to your Water Pokémon repeatedly before attacking, in addition to the normal attachment. It is unavailable while Blastoise is Asleep, Confused or Paralyzed."
+        }
+      ],
+      "watchFor": "The Power needs Water Energy cards in hand and Water Pokémon in play; it does not search the deck.",
+      "sourceUrls": [
+        "https://api.tcgdex.net/v2/en/cards/base1-2",
+        "https://github.com/PokemonTCG/pokemon-tcg-data/blob/master/cards/en/base1.json"
+      ]
+    },
+    {
+      "number": 3,
+      "name": "Chansey",
+      "category": "pokemon",
+      "summary": "A large Basic Pokémon with a costly trade-off. Chansey can try to prevent damage or make a powerful attack that also damages itself.",
+      "attacks": [
+        {
+          "name": "Scrunch",
+          "explanation": "A heads result protects Chansey from damage during the following opposing turn. Attack effects other than damage are not stopped."
+        },
+        {
+          "name": "Double-edge",
+          "explanation": "Deals 80 damage to the opposing Active Pokémon and also 80 damage to Chansey itself."
+        }
+      ],
+      "powers": [],
+      "watchFor": "Double-edge can put Chansey within reach of a Knock Out even when it began the turn undamaged.",
+      "sourceUrls": [
+        "https://api.tcgdex.net/v2/en/cards/base1-3",
+        "https://github.com/PokemonTCG/pokemon-tcg-data/blob/master/cards/en/base1.json"
+      ]
+    },
+    {
+      "number": 4,
+      "name": "Charizard",
+      "category": "pokemon",
+      "summary": "Turn attached Energy into fuel for Fire Spin. Charizard combines a high printed damage number with a repeating discard requirement.",
+      "attacks": [
+        {
+          "name": "Fire Spin",
+          "explanation": "Deals 100 damage, but using it requires discarding two attached Energy cards. Meeting the four-Fire attack requirement and paying the discard are separate requirements."
+        }
+      ],
+      "powers": [
+        {
+          "name": "Energy Burn",
+          "explanation": "Energy Burn makes all Energy attached to Charizard provide Fire Energy for the remainder of your turn. It changes Energy type, not the amount of Energy or the number of cards attached. It is blocked by Sleep, Confusion or Paralysis."
+        }
+      ],
+      "watchFor": "The discard refers to two Energy cards, not merely two Energy units.",
+      "sourceUrls": [
+        "https://api.tcgdex.net/v2/en/cards/base1-4",
+        "https://github.com/PokemonTCG/pokemon-tcg-data/blob/master/cards/en/base1.json"
+      ]
+    },
+    {
+      "number": 5,
+      "name": "Clefairy",
+      "category": "pokemon",
+      "summary": "Borrow the opponent’s attack. Clefairy’s options are a chance to cause Sleep and a copying attack whose result depends on the opponent.",
+      "attacks": [
+        {
+          "name": "Sing",
+          "explanation": "A successful coin flip makes the opposing Active Pokémon Asleep; the attack has no printed damage number."
+        },
+        {
+          "name": "Metronome",
+          "explanation": "The printed Metronome wording copies one attack of the opposing Active Pokémon while ignoring its Energy requirement and use requirements such as discards. Clefairy remains Colorless."
+        }
+      ],
+      "powers": [],
+      "watchFor": "This describes the 1999 printed wording. Copying interactions can depend on the historic rulings or rules format being used.",
+      "sourceUrls": [
+        "https://api.tcgdex.net/v2/en/cards/base1-5",
+        "https://github.com/PokemonTCG/pokemon-tcg-data/blob/master/cards/en/base1.json"
+      ]
+    },
+    {
+      "number": 6,
+      "name": "Gyarados",
+      "category": "pokemon",
+      "summary": "An evolved Water attacker with a choice between steady damage and a chance to stop the opponent for a turn.",
+      "attacks": [
+        {
+          "name": "Dragon Rage",
+          "explanation": "Deals 50 damage with no additional printed effect."
+        },
+        {
+          "name": "Bubblebeam",
+          "explanation": "Deals 40 damage and adds Paralysis on a successful coin flip."
+        }
+      ],
+      "powers": [],
+      "watchFor": "The card’s Water type does not mean it is weak to Lightning: read the printed Grass Weakness.",
+      "sourceUrls": [
+        "https://api.tcgdex.net/v2/en/cards/base1-6",
+        "https://github.com/PokemonTCG/pokemon-tcg-data/blob/master/cards/en/base1.json"
+      ]
+    },
+    {
+      "number": 7,
+      "name": "Hitmonchan",
+      "category": "pokemon",
+      "summary": "A Basic attacker that can start with one Fighting Energy. The larger punch needs a greater Energy commitment.",
+      "attacks": [
+        {
+          "name": "Jab",
+          "explanation": "Deals 20 damage with no additional printed effect."
+        },
+        {
+          "name": "Special Punch",
+          "explanation": "Deals 40 damage with no additional printed effect."
+        }
+      ],
+      "powers": [],
+      "watchFor": "Jab needs one Fighting unit; the Colorless part of Special Punch can be supplied by any Energy type.",
+      "sourceUrls": [
+        "https://api.tcgdex.net/v2/en/cards/base1-7",
+        "https://github.com/PokemonTCG/pokemon-tcg-data/blob/master/cards/en/base1.json"
+      ]
+    },
+    {
+      "number": 8,
+      "name": "Machamp",
+      "category": "pokemon",
+      "summary": "Attack for a fixed 60 damage and potentially return damage when hit. The Pokémon Power belongs to Machamp’s defensive role.",
+      "attacks": [
+        {
+          "name": "Seismic Toss",
+          "explanation": "Deals 60 damage with no additional printed effect."
+        }
+      ],
+      "powers": [
+        {
+          "name": "Strikes Back",
+          "explanation": "Strikes Back returns 10 damage to the attacker when an opposing attack damages Machamp, even if that hit Knocks Machamp Out. The returned damage ignores Weakness and Resistance. The Power is off if Machamp was Asleep, Confused or Paralyzed when attacked."
+        }
+      ],
+      "watchFor": "Its genuine first-edition stamp also appears on later Machamp printings; the printing still needs a separate identification.",
+      "sourceUrls": [
+        "https://api.tcgdex.net/v2/en/cards/base1-8",
+        "https://github.com/PokemonTCG/pokemon-tcg-data/blob/master/cards/en/base1.json"
+      ]
+    },
+    {
+      "number": 9,
+      "name": "Magneton",
+      "category": "pokemon",
+      "summary": "Choose between Paralysis pressure and a self-damaging attack that reaches both Benches. Magneton’s 60 HP makes Selfdestruct a major commitment.",
+      "attacks": [
+        {
+          "name": "Thunder Wave",
+          "explanation": "Deals 30 damage; a successful coin flip adds Paralysis."
+        },
+        {
+          "name": "Selfdestruct",
+          "explanation": "Deals 80 damage to the opposing Active Pokémon, 80 to Magneton, and 20 to every Pokémon on both Benches. Bench damage ignores Weakness and Resistance."
+        }
+      ],
+      "powers": [],
+      "watchFor": "Selfdestruct affects your Bench as well as the opponent’s. Its self-damage normally exceeds Magneton’s printed HP.",
+      "sourceUrls": [
+        "https://api.tcgdex.net/v2/en/cards/base1-9",
+        "https://github.com/PokemonTCG/pokemon-tcg-data/blob/master/cards/en/base1.json"
+      ]
+    },
+    {
+      "number": 10,
+      "name": "Mewtwo",
+      "category": "pokemon",
+      "summary": "Punish a heavily supplied opponent or spend Psychic Energy on temporary protection. Mewtwo’s two attacks solve different problems.",
+      "attacks": [
+        {
+          "name": "Psychic",
+          "explanation": "Starts at 10 damage and adds 10 for each Energy card attached to the opposing Active Pokémon. Count physical cards, not the total Energy units they provide."
+        },
+        {
+          "name": "Barrier",
+          "explanation": "Discard one attached Psychic Energy card to prevent damage and other attack effects on Mewtwo during the following opposing turn."
+        }
+      ],
+      "powers": [],
+      "watchFor": "Double Colorless Energy is one Energy card when Psychic counts the opponent’s attachments.",
+      "sourceUrls": [
+        "https://api.tcgdex.net/v2/en/cards/base1-10",
+        "https://github.com/PokemonTCG/pokemon-tcg-data/blob/master/cards/en/base1.json"
+      ],
+      "sourceNotes": [
+        "The TCGdex text omits the inline Psychic symbol in Barrier. The explanation retains the Psychic discard visible on the original card."
+      ]
+    },
+    {
+      "number": 11,
+      "name": "Nidoking",
+      "category": "pokemon",
+      "summary": "Choose immediate damage with recoil risk or intensified Poison. Toxic’s ongoing effect is central to understanding Nidoking.",
+      "attacks": [
+        {
+          "name": "Thrash",
+          "explanation": "Deals 30 damage. Heads adds 10 more to the opponent; tails instead deals 10 damage to Nidoking."
+        },
+        {
+          "name": "Toxic",
+          "explanation": "Deals 20 damage and inflicts Poison that places 20 damage after each player’s turn rather than the usual 10. It can replace an existing Poison effect."
+        }
+      ],
+      "powers": [],
+      "watchFor": "The printed 20 beside Toxic is the attack’s damage, separate from its later Poison damage.",
+      "sourceUrls": [
+        "https://api.tcgdex.net/v2/en/cards/base1-11",
+        "https://github.com/PokemonTCG/pokemon-tcg-data/blob/master/cards/en/base1.json"
+      ]
+    },
+    {
+      "number": 12,
+      "name": "Ninetales",
+      "category": "pokemon",
+      "summary": "Choose which opposing Pokémon becomes Active, or spend Fire Energy on a large attack.",
+      "attacks": [
+        {
+          "name": "Lure",
+          "explanation": "If the opponent has a Bench, you choose one of those Pokémon to replace their Active Pokémon. Lure has no printed damage number."
+        },
+        {
+          "name": "Fire Blast",
+          "explanation": "Deals 80 damage and requires discarding one attached Fire Energy card."
+        }
+      ],
+      "powers": [],
+      "watchFor": "The normal first-edition card has the 80-damage Fire Blast value. The documented No Damage issue discussed in the article belongs to Shadowless material.",
+      "sourceUrls": [
+        "https://api.tcgdex.net/v2/en/cards/base1-12",
+        "https://github.com/PokemonTCG/pokemon-tcg-data/blob/master/cards/en/base1.json"
+      ],
+      "sourceNotes": [
+        "The TCGdex text omits the inline Fire symbol in Fire Blast. The explanation retains the Fire discard visible on the original card."
+      ]
+    },
+    {
+      "number": 13,
+      "name": "Poliwrath",
+      "category": "pokemon",
+      "summary": "Poliwrath combines a scalable Water attack with Energy disruption. Compare the different purposes of its two attacks.",
+      "attacks": [
+        {
+          "name": "Water Gun",
+          "explanation": "Starts at 30 damage. Each extra Water Energy unit beyond the attack requirement adds 10, counting at most two extras for a 50-damage base maximum."
+        },
+        {
+          "name": "Whirlpool",
+          "explanation": "Deals 40 damage and lets you discard one Energy card attached to the opposing Active Pokémon, if it has any."
+        }
+      ],
+      "powers": [],
+      "watchFor": "Whirlpool removes an Energy card rather than a fixed number of Energy units.",
+      "sourceUrls": [
+        "https://api.tcgdex.net/v2/en/cards/base1-13",
+        "https://github.com/PokemonTCG/pokemon-tcg-data/blob/master/cards/en/base1.json"
+      ]
+    },
+    {
+      "number": 14,
+      "name": "Raichu",
+      "category": "pokemon",
+      "summary": "A chance to protect Raichu competes with a stronger attack that risks recoil damage.",
+      "attacks": [
+        {
+          "name": "Agility",
+          "explanation": "Deals 20 damage. Heads also shields Raichu from damage and other attack effects during the following opposing turn."
+        },
+        {
+          "name": "Thunder",
+          "explanation": "Deals 60 damage; tails adds 30 damage to Raichu itself."
+        }
+      ],
+      "powers": [],
+      "watchFor": "Agility’s protection is broader than attacks such as Withdraw: it includes attack effects as well as damage.",
+      "sourceUrls": [
+        "https://api.tcgdex.net/v2/en/cards/base1-14",
+        "https://github.com/PokemonTCG/pokemon-tcg-data/blob/master/cards/en/base1.json"
+      ]
+    },
+    {
+      "number": 15,
+      "name": "Venusaur",
+      "category": "pokemon",
+      "summary": "Move Grass Energy to the Pokémon that needs it. Venusaur can reorganize existing attachments and then attack for a fixed amount.",
+      "attacks": [
+        {
+          "name": "Solarbeam",
+          "explanation": "Deals 60 damage with no additional printed effect."
+        }
+      ],
+      "powers": [
+        {
+          "name": "Energy Trans",
+          "explanation": "Energy Trans repeatedly transfers an attached Grass Energy card between your own Pokémon before you attack. Venusaur cannot use the Power while Asleep, Confused or Paralyzed."
+        }
+      ],
+      "watchFor": "Energy Trans moves existing attachments; it does not attach a new Energy card from your hand.",
+      "sourceUrls": [
+        "https://api.tcgdex.net/v2/en/cards/base1-15",
+        "https://github.com/PokemonTCG/pokemon-tcg-data/blob/master/cards/en/base1.json"
+      ]
+    },
+    {
+      "number": 16,
+      "name": "Zapdos",
+      "category": "pokemon",
+      "summary": "Zapdos offers two strong attacks with different costs: possible self-damage or losing every attached Energy card.",
+      "attacks": [
+        {
+          "name": "Thunder",
+          "explanation": "Deals 60 damage. A tails result also deals 30 damage to Zapdos."
+        },
+        {
+          "name": "Thunderbolt",
+          "explanation": "Deals 100 damage and requires discarding all Energy cards attached to Zapdos."
+        }
+      ],
+      "powers": [],
+      "watchFor": "Thunderbolt discards every attached Energy card, even when more Energy is attached than its attack requirement needs.",
+      "sourceUrls": [
+        "https://api.tcgdex.net/v2/en/cards/base1-16",
+        "https://github.com/PokemonTCG/pokemon-tcg-data/blob/master/cards/en/base1.json"
+      ]
+    },
+    {
+      "number": 17,
+      "name": "Beedrill",
+      "category": "pokemon",
+      "summary": "A Stage 2 attacker with two-coin damage or a chance to inflict Poison. Its empty retreat field is also a useful detail.",
+      "attacks": [
+        {
+          "name": "Twineedle",
+          "explanation": "Flip two coins and count heads: zero, one or two heads produces 0, 30 or 60 base damage."
+        },
+        {
+          "name": "Poison Sting",
+          "explanation": "Deals 40 damage. Heads additionally makes the opposing Active Pokémon Poisoned."
+        }
+      ],
+      "powers": [],
+      "watchFor": "The multiplication symbol means a variable result; 30 is not guaranteed damage for Twineedle.",
+      "sourceUrls": [
+        "https://api.tcgdex.net/v2/en/cards/base1-17",
+        "https://github.com/PokemonTCG/pokemon-tcg-data/blob/master/cards/en/base1.json"
+      ]
+    },
+    {
+      "number": 18,
+      "name": "Dragonair",
+      "category": "pokemon",
+      "summary": "Dragonair can gamble on two flips or remove an opposing Energy card. Its Colorless requirements allow different Energy types to supply the costs.",
+      "attacks": [
+        {
+          "name": "Slam",
+          "explanation": "Two coin flips produce 0, 30 or 60 base damage according to the number of heads."
+        },
+        {
+          "name": "Hyper Beam",
+          "explanation": "Deals 20 damage and, when the opposing Active Pokémon has Energy attached, lets you choose one of those Energy cards to discard."
+        }
+      ],
+      "powers": [],
+      "watchFor": "Hyper Beam counts a card removed, so a multi-unit Energy card can be a different loss from one Basic Energy card.",
+      "sourceUrls": [
+        "https://api.tcgdex.net/v2/en/cards/base1-18",
+        "https://github.com/PokemonTCG/pokemon-tcg-data/blob/master/cards/en/base1.json"
+      ]
+    },
+    {
+      "number": 19,
+      "name": "Dugtrio",
+      "category": "pokemon",
+      "summary": "A straightforward slash shares the card with an attack that also damages your own Bench.",
+      "attacks": [
+        {
+          "name": "Slash",
+          "explanation": "Deals 40 damage without an additional printed effect."
+        },
+        {
+          "name": "Earthquake",
+          "explanation": "Deals 70 damage to the opposing Active Pokémon and 10 damage to each Pokémon on your own Bench, without applying Bench Weakness or Resistance."
+        }
+      ],
+      "powers": [],
+      "watchFor": "Earthquake’s Bench damage goes to your side, not to the opponent’s Bench.",
+      "sourceUrls": [
+        "https://api.tcgdex.net/v2/en/cards/base1-19",
+        "https://github.com/PokemonTCG/pokemon-tcg-data/blob/master/cards/en/base1.json"
+      ]
+    },
+    {
+      "number": 20,
+      "name": "Electabuzz",
+      "category": "pokemon",
+      "summary": "An inexpensive Paralysis attempt leads into a punch with two possible outcomes. Read both the bonus and recoil branches.",
+      "attacks": [
+        {
+          "name": "Thundershock",
+          "explanation": "Deals 10 damage. Heads adds Paralysis."
+        },
+        {
+          "name": "Thunderpunch",
+          "explanation": "Heads produces 40 base damage. Tails produces 30 base damage to the opponent and 10 damage to Electabuzz."
+        }
+      ],
+      "powers": [],
+      "watchFor": "A tails result does not cancel Thunderpunch’s damage to the opponent.",
+      "sourceUrls": [
+        "https://api.tcgdex.net/v2/en/cards/base1-20",
+        "https://github.com/PokemonTCG/pokemon-tcg-data/blob/master/cards/en/base1.json"
+      ]
+    },
+    {
+      "number": 21,
+      "name": "Electrode",
+      "category": "pokemon",
+      "summary": "Electrode can remain an attacker or turn itself into an Energy attachment through a deliberate Knock Out.",
+      "attacks": [
+        {
+          "name": "Electric Shock",
+          "explanation": "Deals 50 damage; tails also deals 10 damage to Electrode."
+        }
+      ],
+      "powers": [
+        {
+          "name": "Buzzap",
+          "explanation": "Buzzap lets you Knock Out Electrode before attacking, attach it to another of your Pokémon, and choose an Energy type. It then functions as an Energy card supplying two units of that type. Sleep, Confusion and Paralysis prevent its use."
+        }
+      ],
+      "watchFor": "Buzzap involves a real Knock Out. Do not treat the two Energy units as a free attachment with no consequences.",
+      "sourceUrls": [
+        "https://api.tcgdex.net/v2/en/cards/base1-21",
+        "https://github.com/PokemonTCG/pokemon-tcg-data/blob/master/cards/en/base1.json"
+      ]
+    },
+    {
+      "number": 22,
+      "name": "Pidgeotto",
+      "category": "pokemon",
+      "summary": "Disrupt the opponent’s Active position or respond to the attack Pidgeotto received on the preceding turn.",
+      "attacks": [
+        {
+          "name": "Whirlwind",
+          "explanation": "Deals 20 damage first. If the opponent has a Bench, the opponent chooses a Benched Pokémon to replace the one just attacked."
+        },
+        {
+          "name": "Mirror Move",
+          "explanation": "If Pidgeotto was attacked on the preceding turn, its printed effect returns the final result of that attack to the opposing Active Pokémon. The result depends on what happened to Pidgeotto."
+        }
+      ],
+      "powers": [],
+      "watchFor": "Whirlwind gives the replacement choice to the opponent; it is different from Gust of Wind or Lure.",
+      "sourceUrls": [
+        "https://api.tcgdex.net/v2/en/cards/base1-22",
+        "https://github.com/PokemonTCG/pokemon-tcg-data/blob/master/cards/en/base1.json"
+      ]
+    },
+    {
+      "number": 23,
+      "name": "Arcanine",
+      "category": "pokemon",
+      "summary": "Arcanine offers substantial damage through either an Energy discard or recoil. Both attacks have a cost beyond their Energy requirement.",
+      "attacks": [
+        {
+          "name": "Flamethrower",
+          "explanation": "Deals 50 damage and requires discarding one attached Fire Energy card."
+        },
+        {
+          "name": "Take Down",
+          "explanation": "Deals 80 damage to the opponent and 30 damage to Arcanine."
+        }
+      ],
+      "powers": [],
+      "watchFor": "Recoil and Energy discards are different resources to manage; neither is shown by the damage number alone.",
+      "sourceUrls": [
+        "https://api.tcgdex.net/v2/en/cards/base1-23",
+        "https://github.com/PokemonTCG/pokemon-tcg-data/blob/master/cards/en/base1.json"
+      ],
+      "sourceNotes": [
+        "Some text-only transcriptions omit the inline Fire symbol in Flamethrower. The effect requires a Fire Energy card."
+      ]
+    },
+    {
+      "number": 24,
+      "name": "Charmeleon",
+      "category": "pokemon",
+      "summary": "The middle stage of the Charmander line can attack without a discard or spend Fire Energy for more damage.",
+      "attacks": [
+        {
+          "name": "Slash",
+          "explanation": "Deals 30 damage with no additional printed effect."
+        },
+        {
+          "name": "Flamethrower",
+          "explanation": "Deals 50 damage and requires discarding one attached Fire Energy card."
+        }
+      ],
+      "powers": [],
+      "watchFor": "Evolution stage describes how Charmeleon enters play; the printed level is a separate descriptive number.",
+      "sourceUrls": [
+        "https://api.tcgdex.net/v2/en/cards/base1-24",
+        "https://github.com/PokemonTCG/pokemon-tcg-data/blob/master/cards/en/base1.json"
+      ],
+      "sourceNotes": [
+        "Some text-only transcriptions omit the inline Fire symbol in Flamethrower. The effect requires a Fire Energy card."
+      ]
+    },
+    {
+      "number": 25,
+      "name": "Dewgong",
+      "category": "pokemon",
+      "summary": "Dewgong trades some damage for a Paralysis chance when switching from Aurora Beam to Ice Beam.",
+      "attacks": [
+        {
+          "name": "Aurora Beam",
+          "explanation": "Deals 50 damage without an additional printed effect."
+        },
+        {
+          "name": "Ice Beam",
+          "explanation": "Deals 30 damage. A heads result also makes the opposing Active Pokémon Paralyzed."
+        }
+      ],
+      "powers": [],
+      "watchFor": "The attack with the lower printed damage can have an additional control effect.",
+      "sourceUrls": [
+        "https://api.tcgdex.net/v2/en/cards/base1-25",
+        "https://github.com/PokemonTCG/pokemon-tcg-data/blob/master/cards/en/base1.json"
+      ]
+    },
+    {
+      "number": 26,
+      "name": "Dratini",
+      "category": "pokemon",
+      "summary": "A simple Basic starting point for Dragonair. Pound introduces a one-unit Colorless attack cost.",
+      "attacks": [
+        {
+          "name": "Pound",
+          "explanation": "Deals 10 damage with no additional printed effect."
+        }
+      ],
+      "powers": [],
+      "watchFor": "Its Colorless requirement can be paid with any Energy type; a Basic Colorless Energy card is not required.",
+      "sourceUrls": [
+        "https://api.tcgdex.net/v2/en/cards/base1-26",
+        "https://github.com/PokemonTCG/pokemon-tcg-data/blob/master/cards/en/base1.json"
+      ]
+    },
+    {
+      "number": 27,
+      "name": "Farfetch'd",
+      "category": "pokemon",
+      "summary": "Farfetch’d has an early one-use chance at 30 damage, then a repeatable attack with a larger Energy requirement.",
+      "attacks": [
+        {
+          "name": "Leek Slap",
+          "explanation": "A heads result deals 30 damage; tails deals none. The attempt is spent either way for as long as this Farfetch’d remains in play."
+        },
+        {
+          "name": "Pot Smash",
+          "explanation": "Deals 30 damage with no additional printed effect."
+        }
+      ],
+      "powers": [],
+      "watchFor": "Moving Farfetch’d to the Bench does not restore Leek Slap.",
+      "sourceUrls": [
+        "https://api.tcgdex.net/v2/en/cards/base1-27",
+        "https://github.com/PokemonTCG/pokemon-tcg-data/blob/master/cards/en/base1.json"
+      ]
+    },
+    {
+      "number": 28,
+      "name": "Growlithe",
+      "category": "pokemon",
+      "summary": "A Basic Fire Pokémon with one direct attack and a route into Arcanine.",
+      "attacks": [
+        {
+          "name": "Flare",
+          "explanation": "Deals 20 damage without an additional printed effect."
+        }
+      ],
+      "powers": [],
+      "watchFor": "Flare has a Fire requirement, but it does not instruct you to discard Energy after attacking.",
+      "sourceUrls": [
+        "https://api.tcgdex.net/v2/en/cards/base1-28",
+        "https://github.com/PokemonTCG/pokemon-tcg-data/blob/master/cards/en/base1.json"
+      ]
+    },
+    {
+      "number": 29,
+      "name": "Haunter",
+      "category": "pokemon",
+      "summary": "Haunter sets up Sleep and has an attack that can be used only against a sleeping target.",
+      "attacks": [
+        {
+          "name": "Hypnosis",
+          "explanation": "Makes the opposing Active Pokémon Asleep without an attack coin flip."
+        },
+        {
+          "name": "Dream Eater",
+          "explanation": "Deals 50 damage, but it is usable only when the opposing Active Pokémon is Asleep."
+        }
+      ],
+      "powers": [],
+      "watchFor": "An opponent may wake before your next attack; using Hypnosis does not guarantee that Dream Eater will be available later.",
+      "sourceUrls": [
+        "https://api.tcgdex.net/v2/en/cards/base1-29",
+        "https://github.com/PokemonTCG/pokemon-tcg-data/blob/master/cards/en/base1.json"
+      ]
+    },
+    {
+      "number": 30,
+      "name": "Ivysaur",
+      "category": "pokemon",
+      "summary": "Ivysaur supplies either straightforward damage or a lower-damage attack with guaranteed Poison when its effect succeeds.",
+      "attacks": [
+        {
+          "name": "Vine Whip",
+          "explanation": "Deals 30 damage without an additional printed effect."
+        },
+        {
+          "name": "Poisonpowder",
+          "explanation": "Deals 20 damage and makes the opposing Active Pokémon Poisoned."
+        }
+      ],
+      "powers": [],
+      "watchFor": "Poisonpowder’s effect here does not require the coin flip seen on Kakuna’s attack with the same name.",
+      "sourceUrls": [
+        "https://api.tcgdex.net/v2/en/cards/base1-30",
+        "https://github.com/PokemonTCG/pokemon-tcg-data/blob/master/cards/en/base1.json"
+      ]
+    },
+    {
+      "number": 31,
+      "name": "Jynx",
+      "category": "pokemon",
+      "summary": "Jynx can flip for small hits or increase damage against a Pokémon that is already hurt.",
+      "attacks": [
+        {
+          "name": "Doubleslap",
+          "explanation": "Two coin flips yield 0, 10 or 20 base damage, depending on heads."
+        },
+        {
+          "name": "Meditate",
+          "explanation": "Starts at 20 damage, then adds 10 for each damage counter already on the opposing Active Pokémon."
+        }
+      ],
+      "powers": [],
+      "watchFor": "Meditate counts damage counters, not remaining HP or attached Energy.",
+      "sourceUrls": [
+        "https://api.tcgdex.net/v2/en/cards/base1-31",
+        "https://github.com/PokemonTCG/pokemon-tcg-data/blob/master/cards/en/base1.json"
+      ]
+    },
+    {
+      "number": 32,
+      "name": "Kadabra",
+      "category": "pokemon",
+      "summary": "Kadabra can spend Psychic Energy to clear its own damage or use a direct damaging attack.",
+      "attacks": [
+        {
+          "name": "Recover",
+          "explanation": "Discard one attached Psychic Energy card to remove every damage counter from Kadabra. Recover has no printed damage number."
+        },
+        {
+          "name": "Super Psy",
+          "explanation": "Deals 50 damage without an additional printed effect."
+        }
+      ],
+      "powers": [],
+      "watchFor": "Recover clears damage counters; that statement does not mean it removes every possible status or attack effect.",
+      "sourceUrls": [
+        "https://api.tcgdex.net/v2/en/cards/base1-32",
+        "https://github.com/PokemonTCG/pokemon-tcg-data/blob/master/cards/en/base1.json"
+      ],
+      "sourceNotes": [
+        "Some text-only transcriptions omit the inline Psychic symbol in Recover. The effect requires a Psychic Energy card."
+      ]
+    },
+    {
+      "number": 33,
+      "name": "Kakuna",
+      "category": "pokemon",
+      "summary": "Kakuna pairs a chance to prevent damage with a chance to apply Poison. Its 80 HP is a printed battle value, distinct from its Evolution stage.",
+      "attacks": [
+        {
+          "name": "Stiffen",
+          "explanation": "Heads prevents damage to Kakuna during the following opposing turn, while other attack effects can still occur."
+        },
+        {
+          "name": "Poisonpowder",
+          "explanation": "Deals 20 damage; heads also makes the opposing Active Pokémon Poisoned."
+        }
+      ],
+      "powers": [],
+      "watchFor": "Stiffen protects against damage only, not all effects of attacks.",
+      "sourceUrls": [
+        "https://api.tcgdex.net/v2/en/cards/base1-33",
+        "https://github.com/PokemonTCG/pokemon-tcg-data/blob/master/cards/en/base1.json"
+      ]
+    },
+    {
+      "number": 34,
+      "name": "Machoke",
+      "category": "pokemon",
+      "summary": "Machoke’s damage changes with its own condition. One attack weakens as damage accumulates; the other adds recoil.",
+      "attacks": [
+        {
+          "name": "Karate Chop",
+          "explanation": "Start at 50 damage and subtract 10 for each damage counter on Machoke. The attack cannot produce a negative damage amount."
+        },
+        {
+          "name": "Submission",
+          "explanation": "Deals 60 damage to the opponent and 20 damage to Machoke."
+        }
+      ],
+      "powers": [],
+      "watchFor": "Karate Chop checks damage on Machoke itself, unlike Jynx’s Meditate, which checks the opponent.",
+      "sourceUrls": [
+        "https://api.tcgdex.net/v2/en/cards/base1-34",
+        "https://github.com/PokemonTCG/pokemon-tcg-data/blob/master/cards/en/base1.json"
+      ]
+    },
+    {
+      "number": 35,
+      "name": "Magikarp",
+      "category": "pokemon",
+      "summary": "Magikarp can make a small fixed attack or turn existing damage into a stronger Flail before evolving.",
+      "attacks": [
+        {
+          "name": "Tackle",
+          "explanation": "Deals 10 damage without an additional printed effect."
+        },
+        {
+          "name": "Flail",
+          "explanation": "Deals 10 damage for every damage counter on Magikarp. With no damage counters, its base damage is zero."
+        }
+      ],
+      "powers": [],
+      "watchFor": "Its printed 30 HP leaves little room to build Flail damage while keeping Magikarp in play.",
+      "sourceUrls": [
+        "https://api.tcgdex.net/v2/en/cards/base1-35",
+        "https://github.com/PokemonTCG/pokemon-tcg-data/blob/master/cards/en/base1.json"
+      ]
+    },
+    {
+      "number": 36,
+      "name": "Magmar",
+      "category": "pokemon",
+      "summary": "A Basic Fire attacker with a steady punch and a larger attack paid for by discarding Fire Energy.",
+      "attacks": [
+        {
+          "name": "Fire Punch",
+          "explanation": "Deals 30 damage with no additional printed effect."
+        },
+        {
+          "name": "Flamethrower",
+          "explanation": "Deals 50 damage and requires discarding one attached Fire Energy card."
+        }
+      ],
+      "powers": [],
+      "watchFor": "This is the Base Set Magmar: later sets use different HP, artwork and attacks.",
+      "sourceUrls": [
+        "https://api.tcgdex.net/v2/en/cards/base1-36",
+        "https://github.com/PokemonTCG/pokemon-tcg-data/blob/master/cards/en/base1.json"
+      ],
+      "sourceNotes": [
+        "Some text-only transcriptions omit the inline Fire symbol in Flamethrower. The effect requires a Fire Energy card."
+      ]
+    },
+    {
+      "number": 37,
+      "name": "Nidorino",
+      "category": "pokemon",
+      "summary": "Nidorino offers a two-coin attack and a more expensive fixed-damage alternative on the way to Nidoking.",
+      "attacks": [
+        {
+          "name": "Double Kick",
+          "explanation": "Two coin flips result in 0, 30 or 60 base damage."
+        },
+        {
+          "name": "Horn Drill",
+          "explanation": "Deals 50 damage with no additional printed effect."
+        }
+      ],
+      "powers": [],
+      "watchFor": "Double Kick can exceed Horn Drill’s printed damage, but it can also deal zero.",
+      "sourceUrls": [
+        "https://api.tcgdex.net/v2/en/cards/base1-37",
+        "https://github.com/PokemonTCG/pokemon-tcg-data/blob/master/cards/en/base1.json"
+      ]
+    },
+    {
+      "number": 38,
+      "name": "Poliwhirl",
+      "category": "pokemon",
+      "summary": "Poliwhirl can deny one named attack for a turn or use a two-coin damage attack.",
+      "attacks": [
+        {
+          "name": "Amnesia",
+          "explanation": "Choose an attack printed on the opposing Active Pokémon. That Pokémon cannot use the chosen attack during the following opposing turn."
+        },
+        {
+          "name": "Doubleslap",
+          "explanation": "Two flips give 0, 30 or 60 base damage according to how many are heads."
+        }
+      ],
+      "powers": [],
+      "watchFor": "Amnesia restricts the selected attack; it does not say that every attack or Pokémon Power is disabled.",
+      "sourceUrls": [
+        "https://api.tcgdex.net/v2/en/cards/base1-38",
+        "https://github.com/PokemonTCG/pokemon-tcg-data/blob/master/cards/en/base1.json"
+      ]
+    },
+    {
+      "number": 39,
+      "name": "Porygon",
+      "category": "pokemon",
+      "summary": "Porygon changes type matchups instead of dealing printed attack damage. Its two attacks affect different sides of that matchup.",
+      "attacks": [
+        {
+          "name": "Conversion 1",
+          "explanation": "If the opposing Active Pokémon already has a Weakness, change that Weakness to a chosen type other than Colorless."
+        },
+        {
+          "name": "Conversion 2",
+          "explanation": "Change Porygon’s Resistance to a chosen type other than Colorless."
+        }
+      ],
+      "powers": [],
+      "watchFor": "Conversion 1 cannot create a Weakness on a Pokémon that has none.",
+      "sourceUrls": [
+        "https://api.tcgdex.net/v2/en/cards/base1-39",
+        "https://github.com/PokemonTCG/pokemon-tcg-data/blob/master/cards/en/base1.json"
+      ]
+    },
+    {
+      "number": 40,
+      "name": "Raticate",
+      "category": "pokemon",
+      "summary": "Raticate can deal fixed damage or calculate an attack from the opponent’s remaining HP.",
+      "attacks": [
+        {
+          "name": "Bite",
+          "explanation": "Deals 20 damage with no additional printed effect."
+        },
+        {
+          "name": "Super Fang",
+          "explanation": "Calculate half of the opposing Active Pokémon’s remaining HP, then round upward to the next multiple of 10. That is Super Fang’s damage before other applicable modifiers."
+        }
+      ],
+      "powers": [],
+      "watchFor": "For 50 remaining HP, half is 25 and the rounded attack value is 30. Use remaining HP, not the printed maximum.",
+      "sourceUrls": [
+        "https://api.tcgdex.net/v2/en/cards/base1-40",
+        "https://github.com/PokemonTCG/pokemon-tcg-data/blob/master/cards/en/base1.json"
+      ]
+    },
+    {
+      "number": 41,
+      "name": "Seel",
+      "category": "pokemon",
+      "summary": "Seel is a Basic Water Pokémon with one direct attack and an Evolution route into Dewgong.",
+      "attacks": [
+        {
+          "name": "Headbutt",
+          "explanation": "Deals 10 damage without an additional printed effect."
+        }
+      ],
+      "powers": [],
+      "watchFor": "The card’s Water type and its Colorless attack requirement describe different things.",
+      "sourceUrls": [
+        "https://api.tcgdex.net/v2/en/cards/base1-41",
+        "https://github.com/PokemonTCG/pokemon-tcg-data/blob/master/cards/en/base1.json"
+      ]
+    },
+    {
+      "number": 42,
+      "name": "Wartortle",
+      "category": "pokemon",
+      "summary": "Wartortle can try to prevent damage while preparing a larger bite. It is the Stage 1 link between Squirtle and Blastoise.",
+      "attacks": [
+        {
+          "name": "Withdraw",
+          "explanation": "Heads prevents damage to Wartortle during the following opposing turn. Other effects of attacks are not prevented."
+        },
+        {
+          "name": "Bite",
+          "explanation": "Deals 40 damage without an additional printed effect."
+        }
+      ],
+      "powers": [],
+      "watchFor": "Withdraw is an attack, so using it does not also let Wartortle use Bite in that same attack step.",
+      "sourceUrls": [
+        "https://api.tcgdex.net/v2/en/cards/base1-42",
+        "https://github.com/PokemonTCG/pokemon-tcg-data/blob/master/cards/en/base1.json"
+      ]
+    },
+    {
+      "number": 43,
+      "name": "Abra",
+      "category": "pokemon",
+      "summary": "Abra offers a low-cost Paralysis chance with little HP to absorb a return attack.",
+      "attacks": [
+        {
+          "name": "Psyshock",
+          "explanation": "Deals 10 damage and adds Paralysis on heads."
+        }
+      ],
+      "powers": [],
+      "watchFor": "An empty retreat field means no Energy discard is printed for retreat; it does not erase damage or every retreat restriction.",
+      "sourceUrls": [
+        "https://api.tcgdex.net/v2/en/cards/base1-43",
+        "https://github.com/PokemonTCG/pokemon-tcg-data/blob/master/cards/en/base1.json"
+      ],
+      "sourceNotes": [
+        "The TCGdex endpoint reported a Colorless Psyshock cost when checked. The original card and historical data show one Psychic Energy; that is the requirement presented here."
+      ]
+    },
+    {
+      "number": 44,
+      "name": "Bulbasaur",
+      "category": "pokemon",
+      "summary": "Bulbasaur’s single attack can recover a small amount of its own damage while dealing damage to the opponent.",
+      "attacks": [
+        {
+          "name": "Leech Seed",
+          "explanation": "Deals 20 damage. If at least some damage from the attack gets through, you may remove one damage counter from Bulbasaur."
+        }
+      ],
+      "powers": [],
+      "watchFor": "Leech Seed’s healing is unavailable when all of its attack damage is prevented.",
+      "sourceUrls": [
+        "https://api.tcgdex.net/v2/en/cards/base1-44",
+        "https://github.com/PokemonTCG/pokemon-tcg-data/blob/master/cards/en/base1.json"
+      ]
+    },
+    {
+      "number": 45,
+      "name": "Caterpie",
+      "category": "pokemon",
+      "summary": "Caterpie’s String Shot combines a small hit with a chance to slow the opposing Active Pokémon through Paralysis.",
+      "attacks": [
+        {
+          "name": "String Shot",
+          "explanation": "Deals 10 damage; heads adds Paralysis."
+        }
+      ],
+      "powers": [],
+      "watchFor": "The printed attack does not instruct you to remove Energy from Caterpie when using it.",
+      "sourceUrls": [
+        "https://api.tcgdex.net/v2/en/cards/base1-45",
+        "https://github.com/PokemonTCG/pokemon-tcg-data/blob/master/cards/en/base1.json"
+      ]
+    },
+    {
+      "number": 46,
+      "name": "Charmander",
+      "category": "pokemon",
+      "summary": "Charmander starts the Fire Evolution line with a simple scratch and a stronger attack that consumes Fire Energy.",
+      "attacks": [
+        {
+          "name": "Scratch",
+          "explanation": "Deals 10 damage with no additional printed effect."
+        },
+        {
+          "name": "Ember",
+          "explanation": "Deals 30 damage and requires discarding one attached Fire Energy card."
+        }
+      ],
+      "powers": [],
+      "watchFor": "Ember’s required discard is separate from having enough Energy attached to declare the attack.",
+      "sourceUrls": [
+        "https://api.tcgdex.net/v2/en/cards/base1-46",
+        "https://github.com/PokemonTCG/pokemon-tcg-data/blob/master/cards/en/base1.json"
+      ],
+      "sourceNotes": [
+        "Some text-only transcriptions omit the inline Fire symbol in Ember. The effect requires a Fire Energy card."
+      ]
+    },
+    {
+      "number": 47,
+      "name": "Diglett",
+      "category": "pokemon",
+      "summary": "Diglett gives a compact lesson in Energy cost versus damage: one Fighting unit buys a small hit, two buy a larger one.",
+      "attacks": [
+        {
+          "name": "Dig",
+          "explanation": "Deals 10 damage with no additional printed effect."
+        },
+        {
+          "name": "Mud Slap",
+          "explanation": "Deals 30 damage with no additional printed effect."
+        }
+      ],
+      "powers": [],
+      "watchFor": "Neither attack text adds the Energy discard found on many Fire attacks.",
+      "sourceUrls": [
+        "https://api.tcgdex.net/v2/en/cards/base1-47",
+        "https://github.com/PokemonTCG/pokemon-tcg-data/blob/master/cards/en/base1.json"
+      ]
+    },
+    {
+      "number": 48,
+      "name": "Doduo",
+      "category": "pokemon",
+      "summary": "Doduo relies on two flips for its single attack. Its low-cost attack and empty retreat field are different parts of the card.",
+      "attacks": [
+        {
+          "name": "Fury Attack",
+          "explanation": "Flip two coins; the base damage is 0, 10 or 20 according to the number of heads."
+        }
+      ],
+      "powers": [],
+      "watchFor": "The 10× label is a multiplier, not a promise that at least 10 damage will happen.",
+      "sourceUrls": [
+        "https://api.tcgdex.net/v2/en/cards/base1-48",
+        "https://github.com/PokemonTCG/pokemon-tcg-data/blob/master/cards/en/base1.json"
+      ]
+    },
+    {
+      "number": 49,
+      "name": "Drowzee",
+      "category": "pokemon",
+      "summary": "Drowzee can attack simply or spend an additional Energy unit for a chance to cause Confusion.",
+      "attacks": [
+        {
+          "name": "Pound",
+          "explanation": "Deals 10 damage without an additional printed effect."
+        },
+        {
+          "name": "Confuse Ray",
+          "explanation": "Deals 10 damage. Heads also makes the opposing Active Pokémon Confused."
+        }
+      ],
+      "powers": [],
+      "watchFor": "Two attacks with the same printed damage can differ in cost and additional effects.",
+      "sourceUrls": [
+        "https://api.tcgdex.net/v2/en/cards/base1-49",
+        "https://github.com/PokemonTCG/pokemon-tcg-data/blob/master/cards/en/base1.json"
+      ]
+    },
+    {
+      "number": 50,
+      "name": "Gastly",
+      "category": "pokemon",
+      "summary": "Gastly uses status and a conditional Knock Out effect rather than a printed damage number.",
+      "attacks": [
+        {
+          "name": "Sleeping Gas",
+          "explanation": "Heads makes the opposing Active Pokémon Asleep."
+        },
+        {
+          "name": "Destiny Bond",
+          "explanation": "Discard one attached Psychic Energy card. If a Pokémon Knocks Gastly Out during the following opposing turn, Destiny Bond also Knocks that Pokémon Out."
+        }
+      ],
+      "powers": [],
+      "watchFor": "Destiny Bond has a stated time window and trigger; it is not a permanent effect on every later opponent.",
+      "sourceUrls": [
+        "https://api.tcgdex.net/v2/en/cards/base1-50",
+        "https://github.com/PokemonTCG/pokemon-tcg-data/blob/master/cards/en/base1.json"
+      ],
+      "sourceNotes": [
+        "Some text-only transcriptions omit the inline Psychic symbol in Destiny Bond. The effect requires a Psychic Energy card."
+      ]
+    },
+    {
+      "number": 51,
+      "name": "Koffing",
+      "category": "pokemon",
+      "summary": "Foul Gas deals a small hit and lets the coin decide which status is applied.",
+      "attacks": [
+        {
+          "name": "Foul Gas",
+          "explanation": "Deals 10 damage. Heads applies Poison; tails applies Confusion."
+        }
+      ],
+      "powers": [],
+      "watchFor": "The coin chooses between two conditions; tails does not make the whole attack fail.",
+      "sourceUrls": [
+        "https://api.tcgdex.net/v2/en/cards/base1-51",
+        "https://github.com/PokemonTCG/pokemon-tcg-data/blob/master/cards/en/base1.json"
+      ]
+    },
+    {
+      "number": 52,
+      "name": "Machop",
+      "category": "pokemon",
+      "summary": "Machop offers a direct one-Fighting attack and begins the Machoke–Machamp Evolution line.",
+      "attacks": [
+        {
+          "name": "Low Kick",
+          "explanation": "Deals 20 damage with no additional printed effect."
+        }
+      ],
+      "powers": [],
+      "watchFor": "Its 50 HP and 20 attack damage are separate numbers; the attack does not increase HP.",
+      "sourceUrls": [
+        "https://api.tcgdex.net/v2/en/cards/base1-52",
+        "https://github.com/PokemonTCG/pokemon-tcg-data/blob/master/cards/en/base1.json"
+      ]
+    },
+    {
+      "number": 53,
+      "name": "Magnemite",
+      "category": "pokemon",
+      "summary": "Magnemite has a Paralysis chance and a self-destruct option that damages both Benches.",
+      "attacks": [
+        {
+          "name": "Thunder Wave",
+          "explanation": "Deals 10 damage; heads adds Paralysis."
+        },
+        {
+          "name": "Selfdestruct",
+          "explanation": "Deals 40 damage to the opposing Active Pokémon, 40 to Magnemite and 10 to every Pokémon on both Benches. Bench damage ignores Weakness and Resistance."
+        }
+      ],
+      "powers": [],
+      "watchFor": "Selfdestruct’s recoil equals Magnemite’s printed 40 HP before other effects are considered.",
+      "sourceUrls": [
+        "https://api.tcgdex.net/v2/en/cards/base1-53",
+        "https://github.com/PokemonTCG/pokemon-tcg-data/blob/master/cards/en/base1.json"
+      ]
+    },
+    {
+      "number": 54,
+      "name": "Metapod",
+      "category": "pokemon",
+      "summary": "Metapod can try to block damage or deal damage with a chance of Paralysis.",
+      "attacks": [
+        {
+          "name": "Stiffen",
+          "explanation": "Heads prevents damage during the following opposing turn, but other attack effects still apply."
+        },
+        {
+          "name": "Stun Spore",
+          "explanation": "Deals 20 damage; a successful coin flip also causes Paralysis."
+        }
+      ],
+      "powers": [],
+      "watchFor": "The defensive Stiffen and offensive Stun Spore each occupy the turn’s attack choice.",
+      "sourceUrls": [
+        "https://api.tcgdex.net/v2/en/cards/base1-54",
+        "https://github.com/PokemonTCG/pokemon-tcg-data/blob/master/cards/en/base1.json"
+      ]
+    },
+    {
+      "number": 55,
+      "name": "Nidoran ♂",
+      "category": "pokemon",
+      "summary": "Nidoran♂ has a single all-or-nothing attack and begins the Nidoking Evolution line.",
+      "attacks": [
+        {
+          "name": "Horn Hazard",
+          "explanation": "Heads produces 30 base damage. Tails makes the attack do nothing."
+        }
+      ],
+      "powers": [],
+      "watchFor": "Unlike recoil attacks, the tails branch here is a failed attack rather than self-damage.",
+      "sourceUrls": [
+        "https://api.tcgdex.net/v2/en/cards/base1-55",
+        "https://github.com/PokemonTCG/pokemon-tcg-data/blob/master/cards/en/base1.json"
+      ]
+    },
+    {
+      "number": 56,
+      "name": "Onix",
+      "category": "pokemon",
+      "summary": "Onix combines a large Basic HP total with a low-damage attack and a defense against smaller hits.",
+      "attacks": [
+        {
+          "name": "Rock Throw",
+          "explanation": "Deals 10 damage without an additional printed effect."
+        },
+        {
+          "name": "Harden",
+          "explanation": "During the following opposing turn, prevent damage of 30 or less after Weakness and Resistance are calculated. Other attack effects can still happen."
+        }
+      ],
+      "powers": [],
+      "watchFor": "Harden does not reduce every attack by 30; a qualifying small hit is prevented, while a larger hit is not covered by that threshold.",
+      "sourceUrls": [
+        "https://api.tcgdex.net/v2/en/cards/base1-56",
+        "https://github.com/PokemonTCG/pokemon-tcg-data/blob/master/cards/en/base1.json"
+      ]
+    },
+    {
+      "number": 57,
+      "name": "Pidgey",
+      "category": "pokemon",
+      "summary": "Pidgey’s small attack can make the opponent change which Pokémon is Active.",
+      "attacks": [
+        {
+          "name": "Whirlwind",
+          "explanation": "Deals 10 damage first. If the opponent has Benched Pokémon, the opponent chooses one to replace the attacked Active Pokémon."
+        }
+      ],
+      "powers": [],
+      "watchFor": "The opponent chooses the replacement. Whirlwind is not a free choice of target for you.",
+      "sourceUrls": [
+        "https://api.tcgdex.net/v2/en/cards/base1-57",
+        "https://github.com/PokemonTCG/pokemon-tcg-data/blob/master/cards/en/base1.json"
+      ]
+    },
+    {
+      "number": 58,
+      "name": "Pikachu",
+      "category": "pokemon",
+      "summary": "Pikachu can make a small safe hit or use more Energy for a larger attack with recoil risk.",
+      "attacks": [
+        {
+          "name": "Gnaw",
+          "explanation": "Deals 10 damage without an additional printed effect."
+        },
+        {
+          "name": "Thunder Jolt",
+          "explanation": "Deals 30 damage. Tails also deals 10 damage to Pikachu."
+        }
+      ],
+      "powers": [],
+      "watchFor": "Red-cheek and yellow-cheek first-edition variants share number 58 and these game mechanics; the cheek color is a collecting distinction.",
+      "sourceUrls": [
+        "https://api.tcgdex.net/v2/en/cards/base1-58",
+        "https://github.com/PokemonTCG/pokemon-tcg-data/blob/master/cards/en/base1.json"
+      ]
+    },
+    {
+      "number": 59,
+      "name": "Poliwag",
+      "category": "pokemon",
+      "summary": "Poliwag’s single Water Gun can grow stronger with additional Water Energy, up to a stated cap.",
+      "attacks": [
+        {
+          "name": "Water Gun",
+          "explanation": "Starts at 10 damage and adds 10 for each extra Water Energy unit beyond the attack requirement. Only two extras count, making 30 the base maximum before other modifiers."
+        }
+      ],
+      "powers": [],
+      "watchFor": "Attaching more Water Energy after the two counted extras does not keep increasing Water Gun’s printed bonus.",
+      "sourceUrls": [
+        "https://api.tcgdex.net/v2/en/cards/base1-59",
+        "https://github.com/PokemonTCG/pokemon-tcg-data/blob/master/cards/en/base1.json"
+      ],
+      "sourceNotes": [
+        "The TCGdex text omits the Water symbols and mis-transcribes the bonus cap. The original card counts extra Water Energy and stops after two extra units."
+      ]
+    },
+    {
+      "number": 60,
+      "name": "Ponyta",
+      "category": "pokemon",
+      "summary": "Ponyta offers a Colorless-cost kick and a Fire-cost attack with a higher damage number.",
+      "attacks": [
+        {
+          "name": "Smash Kick",
+          "explanation": "Deals 20 damage without an additional printed effect."
+        },
+        {
+          "name": "Flame Tail",
+          "explanation": "Deals 30 damage without an additional printed effect."
+        }
+      ],
+      "powers": [],
+      "watchFor": "A Fire Pokémon can have an attack whose requirement is entirely Colorless.",
+      "sourceUrls": [
+        "https://api.tcgdex.net/v2/en/cards/base1-60",
+        "https://github.com/PokemonTCG/pokemon-tcg-data/blob/master/cards/en/base1.json"
+      ]
+    },
+    {
+      "number": 61,
+      "name": "Rattata",
+      "category": "pokemon",
+      "summary": "Rattata is a small Basic attacker with a one-unit bite and an Evolution route into Raticate.",
+      "attacks": [
+        {
+          "name": "Bite",
+          "explanation": "Deals 20 damage without an additional printed effect."
+        }
+      ],
+      "powers": [],
+      "watchFor": "The Colorless attack symbol accepts any Energy type, while the Psychic Resistance is a separate defensive property.",
+      "sourceUrls": [
+        "https://api.tcgdex.net/v2/en/cards/base1-61",
+        "https://github.com/PokemonTCG/pokemon-tcg-data/blob/master/cards/en/base1.json"
+      ]
+    },
+    {
+      "number": 62,
+      "name": "Sandshrew",
+      "category": "pokemon",
+      "summary": "Sandshrew makes the next opposing attack less reliable after its small hit.",
+      "attacks": [
+        {
+          "name": "Sand-attack",
+          "explanation": "Deals 10 damage. If the affected opposing Pokémon attacks on the following turn, the opponent must flip a coin; tails makes that attack do nothing."
+        }
+      ],
+      "powers": [],
+      "watchFor": "The printed effect imposes a coin check; it does not automatically prevent the next attack.",
+      "sourceUrls": [
+        "https://api.tcgdex.net/v2/en/cards/base1-62",
+        "https://github.com/PokemonTCG/pokemon-tcg-data/blob/master/cards/en/base1.json"
+      ]
+    },
+    {
+      "number": 63,
+      "name": "Squirtle",
+      "category": "pokemon",
+      "summary": "Squirtle can try to Paralyze the opponent or use its attack to attempt temporary damage prevention.",
+      "attacks": [
+        {
+          "name": "Bubble",
+          "explanation": "Deals 10 damage and adds Paralysis on heads."
+        },
+        {
+          "name": "Withdraw",
+          "explanation": "Heads prevents damage to Squirtle during the following opposing turn; other attack effects can still occur."
+        }
+      ],
+      "powers": [],
+      "watchFor": "Neither of these coin-flip effects is guaranteed merely because its attack’s Energy cost is paid.",
+      "sourceUrls": [
+        "https://api.tcgdex.net/v2/en/cards/base1-63",
+        "https://github.com/PokemonTCG/pokemon-tcg-data/blob/master/cards/en/base1.json"
+      ]
+    },
+    {
+      "number": 64,
+      "name": "Starmie",
+      "category": "pokemon",
+      "summary": "Starmie can trade Water Energy for full damage-counter removal or attack with a chance to Paralyze.",
+      "attacks": [
+        {
+          "name": "Recover",
+          "explanation": "Discard one attached Water Energy card to remove every damage counter from Starmie."
+        },
+        {
+          "name": "Star Freeze",
+          "explanation": "Deals 20 damage; heads adds Paralysis."
+        }
+      ],
+      "powers": [],
+      "watchFor": "Recover is a healing attack with an Energy discard, not a Pokémon Power you use alongside Star Freeze.",
+      "sourceUrls": [
+        "https://api.tcgdex.net/v2/en/cards/base1-64",
+        "https://github.com/PokemonTCG/pokemon-tcg-data/blob/master/cards/en/base1.json"
+      ],
+      "sourceNotes": [
+        "The TCGdex text omits the inline Water symbol in Recover. The explanation retains the Water discard visible on the original card."
+      ]
+    },
+    {
+      "number": 65,
+      "name": "Staryu",
+      "category": "pokemon",
+      "summary": "Staryu gives a simple one-Water attack before evolving into Starmie.",
+      "attacks": [
+        {
+          "name": "Slap",
+          "explanation": "Deals 20 damage with no additional printed effect."
+        }
+      ],
+      "powers": [],
+      "watchFor": "Its compact rules box is still part of the same numbered 102-card collection as the elaborate holo cards.",
+      "sourceUrls": [
+        "https://api.tcgdex.net/v2/en/cards/base1-65",
+        "https://github.com/PokemonTCG/pokemon-tcg-data/blob/master/cards/en/base1.json"
+      ]
+    },
+    {
+      "number": 66,
+      "name": "Tangela",
+      "category": "pokemon",
+      "summary": "Tangela chooses between a Paralysis chance and Poison while keeping the same printed damage amount.",
+      "attacks": [
+        {
+          "name": "Bind",
+          "explanation": "Deals 20 damage and causes Paralysis on heads."
+        },
+        {
+          "name": "Poisonpowder",
+          "explanation": "Deals 20 damage and makes the opposing Active Pokémon Poisoned."
+        }
+      ],
+      "powers": [],
+      "watchFor": "The Poisonpowder effect here has no printed coin requirement.",
+      "sourceUrls": [
+        "https://api.tcgdex.net/v2/en/cards/base1-66",
+        "https://github.com/PokemonTCG/pokemon-tcg-data/blob/master/cards/en/base1.json"
+      ]
+    },
+    {
+      "number": 67,
+      "name": "Voltorb",
+      "category": "pokemon",
+      "summary": "Voltorb is a Basic starting point for Electrode with one simple damaging attack.",
+      "attacks": [
+        {
+          "name": "Tackle",
+          "explanation": "Deals 10 damage without an additional printed effect."
+        }
+      ],
+      "powers": [],
+      "watchFor": "Do not import Electrode’s Buzzap Power into Voltorb: the pre-evolution has its own printed rules.",
+      "sourceUrls": [
+        "https://api.tcgdex.net/v2/en/cards/base1-67",
+        "https://github.com/PokemonTCG/pokemon-tcg-data/blob/master/cards/en/base1.json"
+      ]
+    },
+    {
+      "number": 68,
+      "name": "Vulpix",
+      "category": "pokemon",
+      "summary": "Vulpix uses a small damaging attack with a chance of Confusion before evolving into Ninetales.",
+      "attacks": [
+        {
+          "name": "Confuse Ray",
+          "explanation": "Deals 10 damage; heads also makes the opposing Active Pokémon Confused."
+        }
+      ],
+      "powers": [],
+      "watchFor": "The familiar early HP-before-number layout is a printing feature, not an extra attack effect or an automatic rarity premium.",
+      "sourceUrls": [
+        "https://api.tcgdex.net/v2/en/cards/base1-68",
+        "https://github.com/PokemonTCG/pokemon-tcg-data/blob/master/cards/en/base1.json"
+      ]
+    },
+    {
+      "number": 69,
+      "name": "Weedle",
+      "category": "pokemon",
+      "summary": "Weedle starts the Kakuna–Beedrill line with a chance to apply Poison.",
+      "attacks": [
+        {
+          "name": "Poison Sting",
+          "explanation": "Deals 10 damage and adds Poison on heads."
+        }
+      ],
+      "powers": [],
+      "watchFor": "Its Poison Sting has a coin requirement; similarly named attacks elsewhere can have different wording.",
+      "sourceUrls": [
+        "https://api.tcgdex.net/v2/en/cards/base1-69",
+        "https://github.com/PokemonTCG/pokemon-tcg-data/blob/master/cards/en/base1.json"
+      ]
+    },
+    {
+      "number": 70,
+      "name": "Clefairy Doll",
+      "category": "trainer",
+      "summary": "A Trainer that becomes a temporary Pokémon.",
+      "effect": "Play it into the Pokémon role with 10 HP. It has no attacks, cannot retreat and cannot be Asleep, Confused, Paralyzed or Poisoned. Its Knock Out does not count as a Pokémon Knock Out, and you may discard it during your turn before attacking.",
+      "attacks": [],
+      "powers": [],
+      "watchFor": "Its printed 10 HP is an exception among these Trainer cards; it is not an ordinary Basic Pokémon card for every purpose.",
+      "sourceUrls": [
+        "https://api.tcgdex.net/v2/en/cards/base1-70",
+        "https://github.com/PokemonTCG/pokemon-tcg-data/blob/master/cards/en/base1.json"
+      ]
+    },
+    {
+      "number": 71,
+      "name": "Computer Search",
+      "category": "trainer",
+      "summary": "Turn expendable cards into the exact card you need.",
+      "effect": "Discard two other cards from your hand, find any one card in your deck and add it to your hand, then shuffle the deck.",
+      "attacks": [],
+      "powers": [],
+      "watchFor": "The search can find a Pokémon, Trainer or Energy. You must also account for the two-card discard.",
+      "sourceUrls": [
+        "https://github.com/PokemonTCG/pokemon-tcg-data/blob/master/cards/en/base1.json"
+      ]
+    },
+    {
+      "number": 72,
+      "name": "Devolution Spray",
+      "category": "trainer",
+      "summary": "Remove Evolution cards from one of your Pokémon.",
+      "effect": "Choose one of your Pokémon and an Evolution stage. Discard attached Evolution cards at that stage and above it. The printed effect also clears Sleep, Confusion, Paralysis, Poison and attack effects as an evolution would.",
+      "attacks": [],
+      "powers": [],
+      "watchFor": "This discards Evolution cards instead of returning them to your hand. Check the remaining Pokémon’s HP against its existing damage.",
+      "sourceUrls": [
+        "https://github.com/PokemonTCG/pokemon-tcg-data/blob/master/cards/en/base1.json"
+      ]
+    },
+    {
+      "number": 73,
+      "name": "Impostor Professor Oak",
+      "category": "trainer",
+      "summary": "Replace the opponent’s current hand.",
+      "effect": "The opponent shuffles their hand into their deck and then draws seven cards.",
+      "attacks": [],
+      "powers": [],
+      "watchFor": "It affects the opponent; Professor Oak at number 88 discards and replaces your own hand.",
+      "sourceUrls": [
+        "https://github.com/PokemonTCG/pokemon-tcg-data/blob/master/cards/en/base1.json"
+      ]
+    },
+    {
+      "number": 74,
+      "name": "Item Finder",
+      "category": "trainer",
+      "summary": "Recover a Trainer from the discard pile.",
+      "effect": "Discard two other cards from your hand to move one Trainer card from your discard pile into your hand.",
+      "attacks": [],
+      "powers": [],
+      "watchFor": "The recovered card must be a Trainer. Item Finder does not retrieve every card type.",
+      "sourceUrls": [
+        "https://github.com/PokemonTCG/pokemon-tcg-data/blob/master/cards/en/base1.json"
+      ]
+    },
+    {
+      "number": 75,
+      "name": "Lass",
+      "category": "trainer",
+      "summary": "Remove Trainer cards from both players’ hands.",
+      "effect": "Both players reveal their hands. Each shuffles the Trainer cards from their own hand back into their own deck.",
+      "attacks": [],
+      "powers": [],
+      "watchFor": "Your Trainer cards are affected too. Pokémon and Energy in those hands are not the cards being shuffled by this effect.",
+      "sourceUrls": [
+        "https://github.com/PokemonTCG/pokemon-tcg-data/blob/master/cards/en/base1.json"
+      ]
+    },
+    {
+      "number": 76,
+      "name": "Pokémon Breeder",
+      "category": "trainer",
+      "summary": "Skip the middle card of an Evolution line.",
+      "effect": "Place a matching Stage 2 card from your hand directly onto its Basic Pokémon. The Basic still has to be eligible to evolve at that time.",
+      "attacks": [],
+      "powers": [],
+      "watchFor": "The original card’s evolution-timing restriction still matters; the effect is not blanket permission to evolve at any moment.",
+      "sourceUrls": [
+        "https://github.com/PokemonTCG/pokemon-tcg-data/blob/master/cards/en/base1.json"
+      ]
+    },
+    {
+      "number": 77,
+      "name": "Pokémon Trader",
+      "category": "trainer",
+      "summary": "Exchange one Pokémon card for another.",
+      "effect": "Reveal a Basic Pokémon or Evolution card from your hand and exchange it for a Basic or Evolution card found in your deck. Show the selected cards and shuffle afterward.",
+      "attacks": [],
+      "powers": [],
+      "watchFor": "This exchange does not find Trainers or Energy.",
+      "sourceUrls": [
+        "https://api.tcgdex.net/v2/en/cards/base1-77",
+        "https://github.com/PokemonTCG/pokemon-tcg-data/blob/master/cards/en/base1.json"
+      ]
+    },
+    {
+      "number": 78,
+      "name": "Scoop Up",
+      "category": "trainer",
+      "summary": "Save the Basic card while abandoning its attachments.",
+      "effect": "Choose one of your Pokémon in play. Return its underlying Basic Pokémon card to your hand and discard the other cards attached to it.",
+      "attacks": [],
+      "powers": [],
+      "watchFor": "An evolved Pokémon does not return to hand as a complete Evolution stack under this wording.",
+      "sourceUrls": [
+        "https://api.tcgdex.net/v2/en/cards/base1-78",
+        "https://github.com/PokemonTCG/pokemon-tcg-data/blob/master/cards/en/base1.json"
+      ]
+    },
+    {
+      "number": 79,
+      "name": "Super Energy Removal",
+      "category": "trainer",
+      "summary": "Spend one of your Energy cards to remove up to two opposing attachments.",
+      "effect": "Discard an Energy card attached to one of your Pokémon. Choose one opposing Pokémon and discard up to two Energy cards attached to it.",
+      "attacks": [],
+      "powers": [],
+      "watchFor": "Both removed Energy cards must come from the same chosen opposing Pokémon.",
+      "sourceUrls": [
+        "https://api.tcgdex.net/v2/en/cards/base1-79",
+        "https://github.com/PokemonTCG/pokemon-tcg-data/blob/master/cards/en/base1.json"
+      ]
+    },
+    {
+      "number": 80,
+      "name": "Defender",
+      "category": "trainer",
+      "summary": "Attach temporary damage reduction.",
+      "effect": "Attach Defender to one of your Pokémon. It reduces attack damage to that Pokémon by 20 after Weakness and Resistance, and is discarded at the end of the opponent’s next turn.",
+      "attacks": [],
+      "powers": [],
+      "watchFor": "Its duration reaches through the opponent’s next turn; it is not a permanent increase to HP.",
+      "sourceUrls": [
+        "https://api.tcgdex.net/v2/en/cards/base1-80",
+        "https://github.com/PokemonTCG/pokemon-tcg-data/blob/master/cards/en/base1.json"
+      ]
+    },
+    {
+      "number": 81,
+      "name": "Energy Retrieval",
+      "category": "trainer",
+      "summary": "Recover Basic Energy by discarding another hand card.",
+      "effect": "Discard one other card from your hand and return up to two Basic Energy cards from your discard pile to your hand.",
+      "attacks": [],
+      "powers": [],
+      "watchFor": "Double Colorless Energy is not Basic Energy and is outside this recovery effect.",
+      "sourceUrls": [
+        "https://api.tcgdex.net/v2/en/cards/base1-81",
+        "https://github.com/PokemonTCG/pokemon-tcg-data/blob/master/cards/en/base1.json"
+      ]
+    },
+    {
+      "number": 82,
+      "name": "Full Heal",
+      "category": "trainer",
+      "summary": "Clear the listed status conditions from your Active Pokémon.",
+      "effect": "Remove Sleep, Confusion, Paralysis and Poison from your Active Pokémon.",
+      "attacks": [],
+      "powers": [],
+      "watchFor": "Removing a condition does not remove its damage counters. Burn was not one of this card’s listed conditions.",
+      "sourceUrls": [
+        "https://api.tcgdex.net/v2/en/cards/base1-82",
+        "https://github.com/PokemonTCG/pokemon-tcg-data/blob/master/cards/en/base1.json"
+      ]
+    },
+    {
+      "number": 83,
+      "name": "Maintenance",
+      "category": "trainer",
+      "summary": "Return two cards to the deck and draw one.",
+      "effect": "Shuffle two other cards from your hand into your deck, then draw a card.",
+      "attacks": [],
+      "powers": [],
+      "watchFor": "The exchange is two cards returned for one drawn; it does not increase the number of cards in hand by two.",
+      "sourceUrls": [
+        "https://api.tcgdex.net/v2/en/cards/base1-83",
+        "https://github.com/PokemonTCG/pokemon-tcg-data/blob/master/cards/en/base1.json"
+      ]
+    },
+    {
+      "number": 84,
+      "name": "PlusPower",
+      "category": "trainer",
+      "summary": "Add temporary damage to an attack that already deals damage.",
+      "effect": "Attach PlusPower to your Active Pokémon for this turn. If its attack damages the opposing Active Pokémon after Weakness and Resistance, add 10 damage. Discard PlusPower at the end of the turn.",
+      "attacks": [],
+      "powers": [],
+      "watchFor": "Under the printed wording, the bonus is checked after Weakness and Resistance and requires damage to be getting through.",
+      "sourceUrls": [
+        "https://api.tcgdex.net/v2/en/cards/base1-84",
+        "https://github.com/PokemonTCG/pokemon-tcg-data/blob/master/cards/en/base1.json"
+      ]
+    },
+    {
+      "number": 85,
+      "name": "Pokémon Center",
+      "category": "trainer",
+      "summary": "Clear damage at the cost of Energy on the healed Pokémon.",
+      "effect": "Remove all damage counters from each of your Pokémon that currently has damage. Discard all Energy cards attached to those healed Pokémon.",
+      "attacks": [],
+      "powers": [],
+      "watchFor": "An undamaged Pokémon is not included merely because it has Energy attached.",
+      "sourceUrls": [
+        "https://api.tcgdex.net/v2/en/cards/base1-85",
+        "https://github.com/PokemonTCG/pokemon-tcg-data/blob/master/cards/en/base1.json"
+      ]
+    },
+    {
+      "number": 86,
+      "name": "Pokémon Flute",
+      "category": "trainer",
+      "summary": "Put an opposing Basic Pokémon back onto the opponent’s Bench.",
+      "effect": "Choose a Basic Pokémon card in the opponent’s discard pile and place it on the opponent’s Bench, provided that Bench has space.",
+      "attacks": [],
+      "powers": [],
+      "watchFor": "The returned Pokémon goes to the opponent’s side, not to your hand or Bench.",
+      "sourceUrls": [
+        "https://api.tcgdex.net/v2/en/cards/base1-86",
+        "https://github.com/PokemonTCG/pokemon-tcg-data/blob/master/cards/en/base1.json"
+      ]
+    },
+    {
+      "number": 87,
+      "name": "Pokédex",
+      "category": "trainer",
+      "summary": "Choose the order of your next cards.",
+      "effect": "Inspect up to the top five cards of your deck, then put them back in the order you choose.",
+      "attacks": [],
+      "powers": [],
+      "watchFor": "Looking and rearranging are not drawing: the cards remain in the deck.",
+      "sourceUrls": [
+        "https://api.tcgdex.net/v2/en/cards/base1-87",
+        "https://github.com/PokemonTCG/pokemon-tcg-data/blob/master/cards/en/base1.json"
+      ]
+    },
+    {
+      "number": 88,
+      "name": "Professor Oak",
+      "category": "trainer",
+      "summary": "Trade your existing hand for seven fresh cards.",
+      "effect": "Discard the cards remaining in your hand and draw seven cards.",
+      "attacks": [],
+      "powers": [],
+      "watchFor": "The old hand goes to the discard pile rather than being shuffled back into the deck.",
+      "sourceUrls": [
+        "https://api.tcgdex.net/v2/en/cards/base1-88",
+        "https://github.com/PokemonTCG/pokemon-tcg-data/blob/master/cards/en/base1.json"
+      ]
+    },
+    {
+      "number": 89,
+      "name": "Revive",
+      "category": "trainer",
+      "summary": "Return a Basic Pokémon to your Bench with damage already on it.",
+      "effect": "Take a Basic Pokémon from your discard pile and place it on a free Bench position. Give it damage equal to half its printed HP, rounded down to a multiple of 10.",
+      "attacks": [],
+      "powers": [],
+      "watchFor": "For a Basic with 50 HP, the starting damage is 20. This rounding direction differs from Raticate’s Super Fang.",
+      "sourceUrls": [
+        "https://api.tcgdex.net/v2/en/cards/base1-89",
+        "https://github.com/PokemonTCG/pokemon-tcg-data/blob/master/cards/en/base1.json"
+      ]
+    },
+    {
+      "number": 90,
+      "name": "Super Potion",
+      "category": "trainer",
+      "summary": "Spend attached Energy for a larger heal.",
+      "effect": "Discard an Energy card attached to one of your Pokémon to remove up to four damage counters from that same Pokémon.",
+      "attacks": [],
+      "powers": [],
+      "watchFor": "Four counters represent 40 damage; you cannot remove more damage than the Pokémon actually has.",
+      "sourceUrls": [
+        "https://api.tcgdex.net/v2/en/cards/base1-90",
+        "https://github.com/PokemonTCG/pokemon-tcg-data/blob/master/cards/en/base1.json"
+      ]
+    },
+    {
+      "number": 91,
+      "name": "Bill",
+      "category": "trainer",
+      "summary": "Draw two additional cards.",
+      "effect": "Put the next two cards of your deck into your hand.",
+      "attacks": [],
+      "powers": [],
+      "watchFor": "Bill does not require the hand discard printed on Professor Oak.",
+      "sourceUrls": [
+        "https://api.tcgdex.net/v2/en/cards/base1-91",
+        "https://github.com/PokemonTCG/pokemon-tcg-data/blob/master/cards/en/base1.json"
+      ]
+    },
+    {
+      "number": 92,
+      "name": "Energy Removal",
+      "category": "trainer",
+      "summary": "Remove one opposing Energy attachment.",
+      "effect": "Choose an Energy card attached to any opposing Pokémon and discard that card.",
+      "attacks": [],
+      "powers": [],
+      "watchFor": "The target may be an Active or Benched Pokémon, and the effect identifies an Energy card rather than one Energy unit.",
+      "sourceUrls": [
+        "https://api.tcgdex.net/v2/en/cards/base1-92",
+        "https://github.com/PokemonTCG/pokemon-tcg-data/blob/master/cards/en/base1.json"
+      ]
+    },
+    {
+      "number": 93,
+      "name": "Gust of Wind",
+      "category": "trainer",
+      "summary": "Choose a new opposing Active Pokémon.",
+      "effect": "Choose a Pokémon on the opponent’s Bench and exchange it with the opponent’s Active Pokémon.",
+      "attacks": [],
+      "powers": [],
+      "watchFor": "You choose the replacement. That is different from Pidgey and Pidgeotto’s Whirlwind.",
+      "sourceUrls": [
+        "https://api.tcgdex.net/v2/en/cards/base1-93",
+        "https://github.com/PokemonTCG/pokemon-tcg-data/blob/master/cards/en/base1.json"
+      ]
+    },
+    {
+      "number": 94,
+      "name": "Potion",
+      "category": "trainer",
+      "summary": "Remove a small amount of damage without an Energy discard.",
+      "effect": "Choose one of your Pokémon and remove up to two of its damage counters.",
+      "attacks": [],
+      "powers": [],
+      "watchFor": "Two counters represent 20 damage. Healing damage does not by itself clear a Special Condition.",
+      "sourceUrls": [
+        "https://api.tcgdex.net/v2/en/cards/base1-94",
+        "https://github.com/PokemonTCG/pokemon-tcg-data/blob/master/cards/en/base1.json"
+      ]
+    },
+    {
+      "number": 95,
+      "name": "Switch",
+      "category": "trainer",
+      "summary": "Exchange your Active Pokémon with one on your Bench.",
+      "effect": "Choose one of your Benched Pokémon and switch it with your Active Pokémon.",
+      "attacks": [],
+      "powers": [],
+      "watchFor": "This card effect is a switch, not a payment of the printed retreat cost.",
+      "sourceUrls": [
+        "https://api.tcgdex.net/v2/en/cards/base1-95",
+        "https://github.com/PokemonTCG/pokemon-tcg-data/blob/master/cards/en/base1.json"
+      ]
+    },
+    {
+      "number": 96,
+      "name": "Double Colorless Energy",
+      "category": "energy",
+      "summary": "One card, two Colorless Energy units.",
+      "effect": "While attached, Double Colorless Energy supplies two Colorless units. Those units can meet Colorless requirements but do not by themselves meet a specific Fire, Water or other colored requirement.",
+      "attacks": [],
+      "powers": [],
+      "watchFor": "It is a Special Energy card and has an uncommon diamond. A card that recovers only Basic Energy does not recover this one.",
+      "sourceUrls": [
+        "https://api.tcgdex.net/v2/en/cards/base1-96",
+        "https://github.com/PokemonTCG/pokemon-tcg-data/blob/master/cards/en/base1.json"
+      ]
+    },
+    {
+      "number": 97,
+      "name": "Fighting Energy",
+      "category": "energy",
+      "summary": "Basic Fighting Energy powers Fighting requirements.",
+      "effect": "One attached card supplies one Fighting Energy unit. It can also meet one Colorless requirement, such as the flexible part of an attack or retreat cost.",
+      "attacks": [],
+      "powers": [],
+      "watchFor": "The fist symbol identifies Fighting. It is a resource card, not an attack; Hitmonchan’s Jab is an example of an attack that needs it.",
+      "sourceUrls": [
+        "https://api.tcgdex.net/v2/en/cards/base1-97",
+        "https://github.com/PokemonTCG/pokemon-tcg-data/blob/master/cards/en/base1.json"
+      ]
+    },
+    {
+      "number": 98,
+      "name": "Fire Energy",
+      "category": "energy",
+      "summary": "Basic Fire Energy supplies Fire attack requirements.",
+      "effect": "One attached card supplies one Fire Energy unit and can also meet one Colorless requirement. Some Base Set Fire attacks separately require discarding a Fire Energy card.",
+      "attacks": [],
+      "powers": [],
+      "watchFor": "Charmander’s Ember and Ninetales’s Fire Blast illustrate why meeting a cost and paying an extra discard are separate checks.",
+      "sourceUrls": [
+        "https://api.tcgdex.net/v2/en/cards/base1-98",
+        "https://github.com/PokemonTCG/pokemon-tcg-data/blob/master/cards/en/base1.json"
+      ]
+    },
+    {
+      "number": 99,
+      "name": "Grass Energy",
+      "category": "energy",
+      "summary": "Basic Grass Energy supplies Grass attack requirements.",
+      "effect": "One attached card supplies one Grass Energy unit or can meet one Colorless requirement. Venusaur’s Energy Trans can move an existing Grass Energy attachment between your Pokémon.",
+      "attacks": [],
+      "powers": [],
+      "watchFor": "Moving this card with a Power is different from drawing it or making a new ordinary attachment.",
+      "sourceUrls": [
+        "https://api.tcgdex.net/v2/en/cards/base1-99",
+        "https://github.com/PokemonTCG/pokemon-tcg-data/blob/master/cards/en/base1.json"
+      ]
+    },
+    {
+      "number": 100,
+      "name": "Lightning Energy",
+      "category": "energy",
+      "summary": "Basic Lightning Energy supplies Lightning attack requirements.",
+      "effect": "One attached card supplies one Lightning Energy unit and can also satisfy one Colorless requirement.",
+      "attacks": [],
+      "powers": [],
+      "watchFor": "The card’s lightning-bolt symbol identifies the Energy type; it does not guarantee that a Lightning attack will Paralyze its target.",
+      "sourceUrls": [
+        "https://api.tcgdex.net/v2/en/cards/base1-100",
+        "https://github.com/PokemonTCG/pokemon-tcg-data/blob/master/cards/en/base1.json"
+      ]
+    },
+    {
+      "number": 101,
+      "name": "Psychic Energy",
+      "category": "energy",
+      "summary": "Basic Psychic Energy supplies Psychic attack requirements.",
+      "effect": "One attached card supplies one Psychic Energy unit or can meet one Colorless requirement. Some effects, such as Kadabra’s Recover, specifically ask for a Psychic Energy card to be discarded.",
+      "attacks": [],
+      "powers": [],
+      "watchFor": "The Psychic symbol is an Energy type. Sleep, Confusion and Paralysis are separate effects described by individual attacks or Powers.",
+      "sourceUrls": [
+        "https://api.tcgdex.net/v2/en/cards/base1-101",
+        "https://github.com/PokemonTCG/pokemon-tcg-data/blob/master/cards/en/base1.json"
+      ]
+    },
+    {
+      "number": 102,
+      "name": "Water Energy",
+      "category": "energy",
+      "summary": "Basic Water Energy completes the numbered checklist.",
+      "effect": "One attached card supplies one Water Energy unit or can meet one Colorless requirement. Blastoise’s Rain Dance can attach Water Energy cards beyond the normal attachment.",
+      "attacks": [],
+      "powers": [],
+      "watchFor": "Number 102/102 marks this checklist position; it does not count how many copies of Water Energy were printed.",
+      "sourceUrls": [
+        "https://api.tcgdex.net/v2/en/cards/base1-102",
+        "https://github.com/PokemonTCG/pokemon-tcg-data/blob/master/cards/en/base1.json"
+      ]
+    }
+  ]
+}

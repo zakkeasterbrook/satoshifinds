@@ -27,10 +27,22 @@ const views: Array<{ id: View; label: string }> = [
 /** Native source photographs in an original display; no image editing or animation library. */
 export default function MuseumExperience({ objects }: { objects: MuseumObject[] }) {
   const [view, setView] = useState<View>("collection");
+  const [activeId, setActiveId] = useState(objects[0]?.id ?? "");
   const [light, setLight] = useState(true);
   const display = useRef<HTMLDivElement>(null);
   const frame = useRef<number | null>(null);
   const reducedMotion = useRef(true);
+  const visibleObjects = objects.filter((object) => view === "cards" ? object.kind === "card" : view === "products" ? object.kind !== "card" : true);
+  const activeIndex = Math.max(0, visibleObjects.findIndex((object) => object.id === activeId));
+  const activeObject = visibleObjects[activeIndex];
+  const chooseView = (nextView: View) => {
+    setView(nextView);
+    const nextObjects = objects.filter((object) => nextView === "cards" ? object.kind === "card" : nextView === "products" ? object.kind !== "card" : true);
+    setActiveId(nextObjects[0]?.id ?? "");
+  };
+  const changeObject = (direction: number) => {
+    if (visibleObjects.length) setActiveId(visibleObjects[(activeIndex + direction + visibleObjects.length) % visibleObjects.length].id);
+  };
 
   useEffect(() => {
     const preference = window.matchMedia("(prefers-reduced-motion: reduce)");
@@ -70,21 +82,25 @@ export default function MuseumExperience({ objects }: { objects: MuseumObject[] 
       <div className={styles.caseLight} aria-hidden="true" />
       <div className={styles.caseTopline}><span>ENGLISH FIRST EDITION</span><span>EST. 1999</span></div>
       <div className={styles.objects} id="museum-display-objects">
-        {objects.map((object) => <figure key={object.id} className={styles.object} data-kind={object.kind} data-object={object.id} data-product-photo={object.id} hidden={view === "cards" ? object.kind !== "card" : view === "products" ? object.kind === "card" : false}>
+        {objects.map((object) => <figure key={object.id} className={styles.object} data-kind={object.kind} data-object={object.id} data-product-photo={object.id} data-active={object.id === activeObject?.id} hidden={view === "cards" ? object.kind !== "card" : view === "products" ? object.kind === "card" : false}>
           <a className={styles.objectLink} href={object.link.href} rel={object.link.rel} target="_blank" aria-label={`Inspect source: ${object.name} on eBay (opens in a new tab)`} data-product-id={object.id} data-placement={`base-set-display-${object.id}`} data-growth="product_photo" style={{ "--source-width": `${object.width}px`, "--source-height": `${object.height}px` } as CSSProperties}>
             <span className={styles.photoFrame}>
               {/* eslint-disable-next-line @next/next/no-img-element */}
-              <img src={object.src} width={object.width} height={object.height} alt={object.alt} loading={object.id === "base1-first-004" ? "eager" : "lazy"} fetchPriority={object.id === "base1-first-004" ? "high" : undefined} decoding="async" />
+              <img src={object.src} width={object.width} height={object.height} alt={object.alt} loading={object.id === objects[0]?.id || object.id === "base1-first-004" ? "eager" : "lazy"} fetchPriority={object.id === objects[0]?.id ? "high" : undefined} decoding="async" />
             </span>
             <span className={styles.objectCaption}><span>{object.label}</span><strong>{object.name}</strong><span className={styles.inspect}>Inspect source</span></span>
           </a>
         </figure>)}
       </div>
-      <p className={styles.galleryHint}>Swipe to explore the objects</p>
+      <div className={styles.galleryNavigation} role="group" aria-label="Browse complete photographs">
+        <button type="button" onClick={() => changeObject(-1)} aria-controls="museum-display-objects" aria-label="Previous object" disabled={visibleObjects.length < 2}>Previous</button>
+        <p className={styles.objectStatus} role="status" aria-live="polite" aria-atomic="true"><span aria-hidden="true">{visibleObjects.length ? activeIndex + 1 : 0} / {visibleObjects.length}</span><span className={styles.srOnly}>Object {visibleObjects.length ? activeIndex + 1 : 0} of {visibleObjects.length}: {activeObject?.name ?? "No objects"}</span></p>
+        <button type="button" onClick={() => changeObject(1)} aria-controls="museum-display-objects" aria-label="Next object" disabled={visibleObjects.length < 2}>Next</button>
+      </div>
       <div className={styles.caseBottomline}><span>SOURCE PHOTOGRAPHS</span><button type="button" className={styles.lightControl} aria-pressed={light} onClick={() => { resetLight(); setLight(!light); }}><span aria-hidden="true" />Gallery light {light ? "on" : "off"}</button></div>
     </div>
     <div className={styles.displayControls} role="group" aria-label="Choose objects to view">
-      {views.map((item) => <button key={item.id} type="button" aria-pressed={view === item.id} aria-controls="museum-display-objects" onClick={() => setView(item.id)}>{item.label}</button>)}
+      {views.map((item) => <button key={item.id} type="button" aria-pressed={view === item.id} aria-controls="museum-display-objects" onClick={() => chooseView(item.id)}>{item.label}</button>)}
     </div>
     <p className={styles.sourceNote}>Source photographs. Select an object to inspect its eBay source. The box is offered as sealed; a photograph does not authenticate its contents. <a href="/affiliate-disclosure">Affiliate disclosure</a>.</p>
     <details className={styles.credits}>

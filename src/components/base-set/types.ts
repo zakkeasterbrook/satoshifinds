@@ -37,3 +37,16 @@ export type MuseumCard = {
 };
 
 export type MuseumChapter = { id: string; label: string };
+
+export type CardLearningRecord = {
+  number: number;
+  name: string;
+  category: string;
+  summary: string;
+  effect?: string;
+  attacks: { name: string; explanation: string }[];
+  powers: { name: string; explanation: string }[];
+  watchFor: string;
+  sourceUrls: string[];
+  sourceNotes?: string[];
+};
