@@ -3,22 +3,41 @@ import fs from "node:fs";
 const read = (file) => JSON.parse(fs.readFileSync(file, "utf8"));
 const checklist = read("data/base-set/cards.json");
 const learning = read("data/base-set/card-learning.json");
+const visualGuide = read("data/base-set/card-visual-guide.json");
+const wrapperGuide = read("data/base-set/wrapper-guide.json");
 const target = "public/data/base-set/english-first-edition.json";
 const reference = read(target);
 const notesByNumber = new Map(learning.cards.map((card) => [card.number, card]));
 if (checklist.length !== 102 || reference.cards.length !== 102 || notesByNumber.size !== 102) throw new Error("The complete 102-card scope must be preserved.");
 
 const fieldNames = ["hp", "stage", "level", "nationalPokedexNumbers", "evolvesFrom", "attacks", "powers", "weaknesses", "resistances", "retreatCost", "convertedRetreatCost", "mechanicsSourceUrl", "mechanicsNote"];
-reference.schemaVersion = "1.2.0";
+reference.schemaVersion = "1.3.0";
 reference.cardLearning = Object.fromEntries(Object.entries(learning).filter(([key]) => key !== "cards"));
+reference.cardVisualGuide = {
+  ...visualGuide,
+  recordUrl: `${reference.canonicalUrl}#card-colors`,
+  types: visualGuide.types.map((type) => ({ ...type, pokemonCardCount: checklist.filter((card) => card.category === "pokemon" && card.type === type.type).length })),
+};
+reference.wrapperGuide = { ...wrapperGuide, recordUrl: `${reference.canonicalUrl}#pack-art` };
 reference.cardBack = {
   recordUrl: `${reference.canonicalUrl}#card-back`,
   scope: "The standard English back does not carry a first-edition stamp or numbered checklist position. The front establishes the printing; both sides matter when examining an individual specimen.",
-  photographScope: "The displayed partner photograph shows six English-design card backs. It is not a matched reverse scan of the front reference and does not establish a first-edition printing, authenticity or an inverted-back error.",
+  photographScope: "The displayed single-card research scan illustrates the English back design. The source does not establish its set, release year, edition or authenticity. It is not a matched reverse of the front comparison specimens or a verified 1999 first-edition scan.",
+  photograph: {
+    imageUrl: "https://www.satoshifinds.org/images/blog/english-1st-edition-base-set/english-card-back-research.png",
+    width: 297,
+    height: 411,
+    source: "Nahar, Islam, Awrangjeb and Verhoeve, Automated corner grading of trading cards, Figure 4(d), page 5",
+    sourceUrl: "https://doi.org/10.1016/j.compind.2024.104187",
+    license: "CC BY 4.0",
+    licenseUrl: "https://creativecommons.org/licenses/by/4.0/",
+    changes: "Complete Figure 4(d) panel extracted; no retouching or resampling.",
+    useScope: "Small editorial comparison. Research-image license does not transfer ownership of Pokémon artwork or marks, establish card authenticity or imply endorsement.",
+  },
   expertBackPhotoUrl: "https://s3.amazonaws.com/ccg-corporate-production/news-images/Charizard%20Back_tb20250801133232901.jpg",
-  sourceUrls: ["https://www.cgccards.uk/news/article/14311/", "https://www.psacard.com/info/tcg/pokemon-error-guide"],
+  sourceUrls: ["https://www.cgccards.uk/news/article/14311/", "https://www.psacard.com/info/tcg/pokemon-error-guide", "https://doi.org/10.1016/j.compind.2024.104187"],
 };
-reference.sourceUrls = [...new Set([...reference.sourceUrls, ...learning.sources.map((source) => source.url), ...learning.cards.flatMap((card) => card.sourceUrls), ...reference.cardBack.sourceUrls])];
+reference.sourceUrls = [...new Set([...reference.sourceUrls, ...learning.sources.map((source) => source.url), ...learning.cards.flatMap((card) => card.sourceUrls), ...reference.cardBack.sourceUrls, ...visualGuide.sourceUrls, ...wrapperGuide.sourceUrls])];
 for (const card of reference.cards) {
   const metadata = checklist.find((item) => item.number === card.number);
   const note = notesByNumber.get(card.number);
@@ -39,6 +58,14 @@ const markdownFile = "public/data/base-set/english-first-edition.md";
 const heading = "## Read every card — historical mechanics and learning notes";
 const original = fs.readFileSync(markdownFile, "utf8").split(heading)[0].trimEnd();
 const lines = ["", "", heading, "", learning.scope, "", "These are original explanations of the historical printed effects. Per-card source notes flag differences in reference transcriptions. They are not live prices, authentication conclusions or current tournament rulings.", "", "### Reading the back", "", reference.cardBack.scope, "", reference.cardBack.photographScope, "", `[Open the back exhibit](${reference.cardBack.recordUrl}). [CGC's photographed print comparison](${reference.cardBack.sourceUrls[0]}). [PSA's error guide](${reference.cardBack.sourceUrls[1]}).`, ""];
+lines.push(`Research image: ${reference.cardBack.photograph.source}. [Paper](${reference.cardBack.photograph.sourceUrl}), [CC BY 4.0](${reference.cardBack.photograph.licenseUrl}). ${reference.cardBack.photograph.changes} ${reference.cardBack.photograph.useScope}`, "", "### Card types, colors and release context", "", visualGuide.scope, "", visualGuide.colorMethod, "", "| Type | Display color | Illustrative HEX | Numbered Pokémon cards | Example | Energy |", "| --- | --- | --- | ---: | --- | --- |");
+for (const type of reference.cardVisualGuide.types) lines.push(`| ${type.type} | ${type.colorName} | ${type.displayHex} | ${type.pokemonCardCount} | ${type.exampleName} ${type.exampleNumber}/102 | ${type.energyName} ${type.energyNumber}/102 |`);
+lines.push("");
+for (const type of reference.cardVisualGuide.types) lines.push(`**${type.type}.** ${type.note}`, "");
+for (const release of visualGuide.releaseReading) lines.push(`**${release.label}.** ${release.meaning} [Source](${release.sourceUrl}).`, "");
+lines.push("### Wrapper artworks and printings", "", `${wrapperGuide.artworks.join(", ")}. ${wrapperGuide.artworkScope}`, "");
+for (const printing of wrapperGuide.printings) lines.push(`**${printing.name}.** ${printing.identification} [PSA guide](${printing.sourceUrl}). [External reference photograph](${printing.externalReferenceImageUrl}).`, "");
+lines.push(wrapperGuide.uncutSheetScope, "", `[Heritage's photographed wrapper sheet](${wrapperGuide.sourceUrls[1]}). ${wrapperGuide.imageRights}`, "", `Unverified: ${wrapperGuide.unknowns.join("; ")}.`, "");
 for (const card of reference.cards) {
   const note = card.learning;
   const mechanics = card.mechanics;

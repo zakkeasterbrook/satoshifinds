@@ -1,0 +1,113 @@
+{
+  "reviewedAt": "2026-12-03",
+  "scope": "English Base Set's seven original Pokémon types, six Basic Energy designs and Double Colorless Energy. Counts describe the 102 numbered checklist positions; they do not add variants or duplicate physical copies.",
+  "colorMethod": "The HEX values are illustrative interface colors chosen for this guide. They are not sampled ink measurements, official Pokémon production codes, Pantone references, CMYK separations or authentication thresholds. Lighting, cameras, screens, wear and printing variation change apparent color.",
+  "types": [
+    {
+      "type": "Grass",
+      "colorName": "Green",
+      "displayHex": "#7FAE43",
+      "exampleNumber": 44,
+      "exampleName": "Bulbasaur",
+      "energyNumber": 99,
+      "energyName": "Grass Energy",
+      "note": "Base Set groups some Pokémon that have different video-game types under Grass. The printed card type and attack costs are what matter when reading the card."
+    },
+    {
+      "type": "Fire",
+      "colorName": "Red–orange",
+      "displayHex": "#EB5E42",
+      "exampleNumber": 46,
+      "exampleName": "Charmander",
+      "energyNumber": 98,
+      "energyName": "Fire Energy",
+      "note": "The warm face color signals Fire type. It does not identify a first-edition printing, a holo finish or a particular level of rarity."
+    },
+    {
+      "type": "Water",
+      "colorName": "Blue",
+      "displayHex": "#5A9FC4",
+      "exampleNumber": 63,
+      "exampleName": "Squirtle",
+      "energyNumber": 102,
+      "energyName": "Water Energy",
+      "note": "Water is a front-side card type. The blue design on the reverse is shared across types and does not mean the card is a Water Pokémon."
+    },
+    {
+      "type": "Lightning",
+      "colorName": "Yellow",
+      "displayHex": "#E2BC34",
+      "exampleNumber": 58,
+      "exampleName": "Pikachu",
+      "energyNumber": 100,
+      "energyName": "Lightning Energy",
+      "note": "Lightning is the name used on these TCG cards. Pikachu's red-cheek and yellow-cheek variants both remain Lightning type and both occupy number 58."
+    },
+    {
+      "type": "Psychic",
+      "colorName": "Purple",
+      "displayHex": "#9571B8",
+      "exampleNumber": 43,
+      "exampleName": "Abra",
+      "energyNumber": 101,
+      "energyName": "Psychic Energy",
+      "note": "The type name, Energy symbols and attack requirements give more information than the face color alone. Read the exact historical effect in the card inspector."
+    },
+    {
+      "type": "Fighting",
+      "colorName": "Orange–brown",
+      "displayHex": "#C97242",
+      "exampleNumber": 52,
+      "exampleName": "Machop",
+      "energyNumber": 97,
+      "energyName": "Fighting Energy",
+      "note": "Base Set uses Fighting for several Pokémon with different video-game type descriptions. A brown-orange card face does not identify a printing era."
+    },
+    {
+      "type": "Colorless",
+      "colorName": "Pale neutral",
+      "displayHex": "#D6D3C9",
+      "exampleNumber": 61,
+      "exampleName": "Rattata",
+      "energyNumber": 96,
+      "energyName": "Double Colorless Energy",
+      "note": "Colorless attack requirements can be paid with any Energy type. Double Colorless Energy supplies two Colorless units; Base Set has no separate Basic Colorless Energy card."
+    }
+  ],
+  "releaseReading": [
+    {
+      "label": "Japan · 20 October 1996",
+      "meaning": "The Japanese card game began with the Pocket Monsters back. Do not treat that earlier Japanese design as the reverse of an English 1999 card.",
+      "sourceUrl": "https://www.pokemon-card.com/20th/chronicle/",
+      "sourceLabel": "Official card-game chronicle"
+    },
+    {
+      "label": "U.S. · September 1998",
+      "meaning": "Pokémon's U.S. franchise launch preceded the English card game's 1999 launch. A franchise date is not a Base Set first-edition shipping date.",
+      "sourceUrl": "https://corporate.pokemon.co.jp/en/aboutus/history/",
+      "sourceLabel": "Pokémon corporate chronology"
+    },
+    {
+      "label": "U.S. Base Set · 9 January 1999",
+      "meaning": "Wizards' announced public launch date. The standard English card back does not distinguish first edition from the later English printings.",
+      "sourceUrl": "https://web.archive.org/web/19991127163932/http://www.wizards.com:80/news/pressrelease.asp?19990204c",
+      "sourceLabel": "Wizards sales report, February 3, 1999"
+    },
+    {
+      "label": "Printing · read the front",
+      "meaning": "Use the first-edition stamp, artwork-frame shadow where applicable, copyright line and card-specific exceptions. No verified first-edition publisher shipping ledger or factory color specification is established here.",
+      "sourceUrl": "https://www.cgccards.com/news/article/10262/pokemon-first-editions/",
+      "sourceLabel": "CGC first-edition identification guide"
+    }
+  ],
+  "sourceUrls": [
+    "https://github.com/PokemonTCG/pokemon-tcg-data/blob/master/cards/en/base1.json",
+    "https://corporate.pokemon.co.jp/en/aboutus/history/",
+    "https://www.pokemon-card.com/20th/chronicle/",
+    "https://web.archive.org/web/20001004062951/http://www.wizards.com/news/pressrelease.asp?19990310a",
+    "https://www.psacard.com/info/tcg/pokemon-error-guide",
+    "https://www.cgccards.uk/news/article/14311/",
+    "https://www.cgccards.com/news/article/10262/pokemon-first-editions/",
+    "https://web.archive.org/web/19991127163932/http://www.wizards.com:80/news/pressrelease.asp?19990204c"
+  ]
+}

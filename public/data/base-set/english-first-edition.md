@@ -174,9 +174,75 @@ These are original explanations of the historical printed effects. Per-card sour
 
 The standard English back does not carry a first-edition stamp or numbered checklist position. The front establishes the printing; both sides matter when examining an individual specimen.
 
-The displayed partner photograph shows six English-design card backs. It is not a matched reverse scan of the front reference and does not establish a first-edition printing, authenticity or an inverted-back error.
+The displayed single-card research scan illustrates the English back design. The source does not establish its set, release year, edition or authenticity. It is not a matched reverse of the front comparison specimens or a verified 1999 first-edition scan.
 
 [Open the back exhibit](https://www.satoshifinds.org/blog/english-1st-edition-base-set#card-back). [CGC's photographed print comparison](https://www.cgccards.uk/news/article/14311/). [PSA's error guide](https://www.psacard.com/info/tcg/pokemon-error-guide).
+
+Research image: Nahar, Islam, Awrangjeb and Verhoeve, Automated corner grading of trading cards, Figure 4(d), page 5. [Paper](https://doi.org/10.1016/j.compind.2024.104187), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Complete Figure 4(d) panel extracted; no retouching or resampling. Small editorial comparison. Research-image license does not transfer ownership of Pokémon artwork or marks, establish card authenticity or imply endorsement.
+
+### Card types, colors and release context
+
+English Base Set's seven original Pokémon types, six Basic Energy designs and Double Colorless Energy. Counts describe the 102 numbered checklist positions; they do not add variants or duplicate physical copies.
+
+The HEX values are illustrative interface colors chosen for this guide. They are not sampled ink measurements, official Pokémon production codes, Pantone references, CMYK separations or authentication thresholds. Lighting, cameras, screens, wear and printing variation change apparent color.
+
+| Type | Display color | Illustrative HEX | Numbered Pokémon cards | Example | Energy |
+| --- | --- | --- | ---: | --- | --- |
+| Grass | Green | #7FAE43 | 13 | Bulbasaur 44/102 | Grass Energy 99/102 |
+| Fire | Red–orange | #EB5E42 | 9 | Charmander 46/102 | Fire Energy 98/102 |
+| Water | Blue | #5A9FC4 | 12 | Squirtle 63/102 | Water Energy 102/102 |
+| Lightning | Yellow | #E2BC34 | 8 | Pikachu 58/102 | Lightning Energy 100/102 |
+| Psychic | Purple | #9571B8 | 8 | Abra 43/102 | Psychic Energy 101/102 |
+| Fighting | Orange–brown | #C97242 | 8 | Machop 52/102 | Fighting Energy 97/102 |
+| Colorless | Pale neutral | #D6D3C9 | 11 | Rattata 61/102 | Double Colorless Energy 96/102 |
+
+**Grass.** Base Set groups some Pokémon that have different video-game types under Grass. The printed card type and attack costs are what matter when reading the card.
+
+**Fire.** The warm face color signals Fire type. It does not identify a first-edition printing, a holo finish or a particular level of rarity.
+
+**Water.** Water is a front-side card type. The blue design on the reverse is shared across types and does not mean the card is a Water Pokémon.
+
+**Lightning.** Lightning is the name used on these TCG cards. Pikachu's red-cheek and yellow-cheek variants both remain Lightning type and both occupy number 58.
+
+**Psychic.** The type name, Energy symbols and attack requirements give more information than the face color alone. Read the exact historical effect in the card inspector.
+
+**Fighting.** Base Set uses Fighting for several Pokémon with different video-game type descriptions. A brown-orange card face does not identify a printing era.
+
+**Colorless.** Colorless attack requirements can be paid with any Energy type. Double Colorless Energy supplies two Colorless units; Base Set has no separate Basic Colorless Energy card.
+
+**Japan · 20 October 1996.** The Japanese card game began with the Pocket Monsters back. Do not treat that earlier Japanese design as the reverse of an English 1999 card. [Source](https://www.pokemon-card.com/20th/chronicle/).
+
+**U.S. · September 1998.** Pokémon's U.S. franchise launch preceded the English card game's 1999 launch. A franchise date is not a Base Set first-edition shipping date. [Source](https://corporate.pokemon.co.jp/en/aboutus/history/).
+
+**U.S. Base Set · 9 January 1999.** Wizards' announced public launch date. The standard English card back does not distinguish first edition from the later English printings. [Source](https://web.archive.org/web/19991127163932/http://www.wizards.com:80/news/pressrelease.asp?19990204c).
+
+**Printing · read the front.** Use the first-edition stamp, artwork-frame shadow where applicable, copyright line and card-specific exceptions. No verified first-edition publisher shipping ledger or factory color specification is established here. [Source](https://www.cgccards.com/news/article/10262/pokemon-first-editions/).
+
+### Wrapper artworks and printings
+
+Charizard, Blastoise, Venusaur. Wrapper artwork does not promise the character inside. No guaranteed ratio of the three artworks per box is established here.
+
+**True first edition.** Lower red Trading Card Game banner and lower-right edition circle. A wrapper design alone does not authenticate the sealed object. [PSA guide](https://www.psacard.com/info/tcg-pack-guide/pokemon). [External reference photograph](https://images.ctfassets.net/l40e281thfxr/2BEI2GCunw6uo1CsUyo8N5/2086fbe6f5522c265b3b6e2edb572161/1999_Base_1st_Edition.jpg?fm=webp&q=80).
+
+**Ordinary Unlimited.** No first-edition circle; PSA separates thick- and thin-font variants of the eleven-card line. [PSA guide](https://www.psacard.com/info/tcg-pack-guide/pokemon). [External reference photograph](https://images.ctfassets.net/l40e281thfxr/2yCvCa7fM8vLIXDdse86NE/b1879781a9e54c471abf86195487b791/1999_Base_Thick_Font.jpg?fm=webp&q=80).
+
+**Unlimited first-edition stamp error.** An erroneous first-edition circle appears on the Unlimited layout, whose red banner sits beneath the Pokémon logo. [PSA guide](https://www.psacard.com/info/tcg-pack-guide/pokemon). [External reference photograph](https://images.ctfassets.net/l40e281thfxr/2JveSxaLoa71h8AoCBSC3U/83e15e4dac4a6f032895834a3dc3f0df/1999_Base_1st_Edition_Stamp_Error.jpg?fm=webp&q=80).
+
+**Unlimited black-triangle correction.** A black triangle covers an accidentally placed first-edition symbol on an Unlimited wrapper. Exact production date and quantity are not established. [PSA guide](https://www.psacard.com/info/tcg-pack-guide/pokemon). [External reference photograph](https://images.ctfassets.net/l40e281thfxr/2giMPkzjzQAd8R6Ll8zCK1/d5b80e39a4604c96e0f50a0887719435/1999_Base_1st_Edition_Black_Triangle_Error.jpg?fm=webp&q=80).
+
+**Shadowless long crimp.** No edition symbol; long, close-set crimp lines. PSA describes a greater likelihood of Shadowless contents than short-crimp wrappers, not a universal guarantee. [PSA guide](https://www.psacard.com/info/tcg-pack-guide/pokemon). [External reference photograph](https://images.ctfassets.net/l40e281thfxr/5VgTtGKxHpEgd4zMxp8IX5/cf61d51b6766836fc6c758004a7bf41b/1999_Base_Long_Crimp.jpg?fm=webp&q=80).
+
+**Shadowless short crimp.** No edition symbol; shorter, more widely spaced crimp lines. Exterior identity does not guarantee unseen contents. [PSA guide](https://www.psacard.com/info/tcg-pack-guide/pokemon). [External reference photograph](https://images.ctfassets.net/l40e281thfxr/6nRhyoRTLKZ4r4GSPVvIr9/6fe2268da2bde50ad83831e44cdad889/1999_Base_Short_Crimp.jpg?fm=webp&q=80).
+
+**Unlimited thin font.** The eleven-card line has thinner lettering with wider spacing than the thick-font variety. [PSA guide](https://www.psacard.com/info/tcg-pack-guide/pokemon). [External reference photograph](https://images.ctfassets.net/l40e281thfxr/3AtVZlXBWxyulR510CyuUs/e2af7fcf7e18517893b6c70dee0d23a5/1999_Base_Unlimited_Thin_Font.jpg?fm=webp&q=80).
+
+**Unlimited 1999–2000 wrapper reverse.** PSA identifies the later legal line and curved Wizards logo on the wrapper reverse. This does not establish an exact first-edition distribution date. [PSA guide](https://www.psacard.com/info/tcg-pack-guide/pokemon). [External reference photograph](https://images.ctfassets.net/l40e281thfxr/6pprIsrpwlnEl2OqHfFw1b/d401968a37d38841ae37587d407520b2/1999_Base_Unlimited_1999-2000.jpg?fm=webp&q=80).
+
+Heritage documents a foil-wrapper sheet with all three artworks and erroneous edition marks; it is not a card sheet or factory shipping ledger.
+
+[Heritage's photographed wrapper sheet](https://comics.ha.com/itm/memorabilia/trading-cards/pokemon-1st-edition-stamp-error-base-set-booster-pack-wrapping-uncut-sheet-wizards-of-the-coast-1999-/a/7371-37082.s). PSA reference-image URLs are external viewing references, not a republication license. Partner photographs on the page have separate source and exact-offer records.
+
+Unverified: Exact black-triangle manufacturing date; Black-triangle production total; Universal pack-weight threshold for a holo; Guaranteed hidden printing from wrapper features alone; Guaranteed artwork ratio per booster box.
 
 ### 1/102 — Alakazam
 

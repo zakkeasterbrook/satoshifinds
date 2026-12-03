@@ -2964,6 +2964,26 @@
       "alt": "Sheet 2 of 2 of US patent 3,005,282, Figures 7 to 12: cross-sections and bottom views of brick variants with cross-shaped and square internal supports, plus a corner view of a brick. Inventor: Godtfred Kirk Christiansen.",
       "width": 1280,
       "height": 1880
+    },
+    {
+      "file": "/images/blog/english-1st-edition-base-set/english-card-back-research.png",
+      "kind": "third-party",
+      "post": "english-1st-edition-base-set",
+      "title": "English Pokémon card-back research scan — Figure 4(d)",
+      "author": "Lutfun Nahar, Md. Saiful Islam, Mohammad Awrangjeb and Rob Verhoeve",
+      "author_url": "https://doi.org/10.1016/j.compind.2024.104187",
+      "source_url": "https://researchonline.ljmu.ac.uk/id/eprint/25294/1/Automated%20corner%20grading%20of%20trading%20cards%20Defect%20identification%20and%20confidence%20calibration%20through%20deep%20learning.pdf",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "checked": "2026-12-03",
+      "sha256": "064984e9f81f43d503b936e2afee86588eee86d72c422e8e922ee1079151a3a4",
+      "width": 297,
+      "height": 411,
+      "changes": "Extracted panel 4(d), pixel bounds [1112,0,1409,411], from the 1752×411 embedded Figure 4 JPEG. Complete card and narrow surround retained; no retouching or resampling. Saved losslessly as PNG.",
+      "caption": "English card-back design from Figure 4(d), page 5, of Automated corner grading of trading cards: Defect identification and confidence calibration through deep learning, by Lutfun Nahar, Md. Saiful Islam, Mohammad Awrangjeb and Rob Verhoeve. ©2024 The Authors, CC BY 4.0, https://doi.org/10.1016/j.compind.2024.104187. Panel extracted without retouching or resampling. The source does not establish a set, year, edition or authenticity for this specimen.",
+      "subject_note": "The open-access license covers the research image, not ownership of Pokémon artwork or marks. Shown small only for editorial comparison of the English card-back design, never as a product offer, hero, wallpaper, authentication specimen or verified first-edition scan. No endorsement implied.",
+      "alt": "Single English Pokémon card back with a dark-blue border, yellow upright and inverted logos and a red-and-white Poké Ball within a blue-and-white swirl.",
+      "permission_evidence": "Publisher-formatted PDF page1 states ©2024 The Authors, Elsevier, CC BY4.0. Page5 Figure4 has no separate restrictive credit. Sections3.1–3.3 describe authors’ card-scanning acquisition. Evidence and extraction digest recorded in docs/base-set/pack-research-2026-12-03.md."
     }
   ]
 }

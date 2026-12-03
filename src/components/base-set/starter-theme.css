@@ -1,55 +1,62 @@
 /* The theme belongs to this museum. It never recolors specimen photography. */
 .base-set-starter,
 .base-set-starter[data-starter="bulbasaur"] {
-  --museum-ink: #233f2c;
-  --museum-muted: #53644e;
-  --museum-paper: #f7faf2;
-  --museum-wash: #eaf1df;
-  --museum-white: #fffef8;
-  --museum-line: #c6d4bb;
-  --museum-accent: #d0e7a7;
-  --museum-accent-strong: #395b2d;
-  --museum-on-accent: #20311a;
-  --museum-night: #102b20;
-  --museum-night-raised: #244c35;
-  --museum-night-line: #5d795c;
-  --museum-on-night: #f5f8ea;
-  --museum-night-muted: #c4d3b8;
-  --museum-glow: #b9e58b;
+  --museum-ink: #123d25;
+  --museum-muted: #42624a;
+  --museum-paper: #f5fcee;
+  --museum-wash: #e3f5d4;
+  --museum-white: #fcfff8;
+  --museum-line: #b4d69d;
+  --museum-accent: #a4ef65;
+  --museum-accent-strong: #276b30;
+  --museum-on-accent: #143416;
+  --museum-night: #062b1b;
+  --museum-night-raised: #145c34;
+  --museum-night-line: #458c55;
+  --museum-on-night: #f4ffeb;
+  --museum-night-muted: #c2e2b5;
+  --museum-glow: #74e53f;
+  --museum-element: #45c83e;
+  --museum-element-secondary: #9ce744;
+  --museum-effects-play-state: paused;
 }
 
 .base-set-starter[data-starter="charmander"] {
-  --museum-ink: #48271d;
-  --museum-muted: #755d50;
-  --museum-paper: #fff8f0;
-  --museum-wash: #f8e9d9;
-  --museum-white: #fffdf8;
-  --museum-line: #dfc7b2;
-  --museum-accent: #ffc48d;
-  --museum-accent-strong: #98411e;
-  --museum-on-accent: #42200f;
-  --museum-night: #351b13;
-  --museum-night-raised: #613821;
-  --museum-night-line: #91664f;
-  --museum-on-night: #fff4e6;
-  --museum-night-muted: #e3c3aa;
-  --museum-glow: #ffb868;
+  --museum-ink: #521c1d;
+  --museum-muted: #79504c;
+  --museum-paper: #fff7f2;
+  --museum-wash: #ffe5d8;
+  --museum-white: #fffcfa;
+  --museum-line: #efb3a0;
+  --museum-accent: #ff8857;
+  --museum-accent-strong: #a82e17;
+  --museum-on-accent: #42120a;
+  --museum-night: #2b0c14;
+  --museum-night-raised: #701d27;
+  --museum-night-line: #aa4b45;
+  --museum-on-night: #fff6ee;
+  --museum-night-muted: #f4c6b8;
+  --museum-glow: #ff4a23;
+  --museum-element: #ff4a23;
+  --museum-element-secondary: #ff251c;
 }
 
 .base-set-starter[data-starter="squirtle"] {
-  --museum-ink: #193b4e;
-  --museum-muted: #536e7c;
-  --museum-paper: #f5faff;
-  --museum-wash: #e6f1f8;
-  --museum-white: #fcfeff;
-  --museum-line: #bed1de;
-  --museum-accent: #a9e0ef;
-  --museum-accent-strong: #216784;
-  --museum-on-accent: #113448;
-  --museum-night: #0d283b;
-  --museum-night-raised: #224d66;
-  --museum-night-line: #527b91;
-  --museum-on-night: #f0faff;
-  --museum-night-muted: #bfd9e6;
-  --museum-glow: #96e1ff;
+  --museum-ink: #12345b;
+  --museum-muted: #45627e;
+  --museum-paper: #f0f9ff;
+  --museum-wash: #dcedff;
+  --museum-white: #fbfeff;
+  --museum-line: #a7ccec;
+  --museum-accent: #88dfff;
+  --museum-accent-strong: #075f9a;
+  --museum-on-accent: #083453;
+  --museum-night: #051d49;
+  --museum-night-raised: #074f91;
+  --museum-night-line: #367fb5;
+  --museum-on-night: #f2fbff;
+  --museum-night-muted: #bdddf6;
+  --museum-glow: #2db8ff;
+  --museum-element: #158bff;
+  --museum-element-secondary: #20c9f3;
 }

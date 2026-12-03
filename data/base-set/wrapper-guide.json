@@ -1,0 +1,89 @@
+{
+  "reviewedAt": "2026-12-03",
+  "recordAnchor": "pack-art",
+  "artworks": [
+    "Charizard",
+    "Blastoise",
+    "Venusaur"
+  ],
+  "artworkScope": "Wrapper artwork does not promise the character inside. No guaranteed ratio of the three artworks per box is established here.",
+  "printings": [
+    {
+      "id": "first-edition",
+      "name": "True first edition",
+      "identification": "Lower red Trading Card Game banner and lower-right edition circle. A wrapper design alone does not authenticate the sealed object.",
+      "sourceUrl": "https://www.psacard.com/info/tcg-pack-guide/pokemon",
+      "externalReferenceImageUrl": "https://images.ctfassets.net/l40e281thfxr/2BEI2GCunw6uo1CsUyo8N5/2086fbe6f5522c265b3b6e2edb572161/1999_Base_1st_Edition.jpg?fm=webp&q=80",
+      "imageEmbeddingPermissionEstablished": false
+    },
+    {
+      "id": "unlimited",
+      "name": "Ordinary Unlimited",
+      "identification": "No first-edition circle; PSA separates thick- and thin-font variants of the eleven-card line.",
+      "sourceUrl": "https://www.psacard.com/info/tcg-pack-guide/pokemon",
+      "externalReferenceImageUrl": "https://images.ctfassets.net/l40e281thfxr/2yCvCa7fM8vLIXDdse86NE/b1879781a9e54c471abf86195487b791/1999_Base_Thick_Font.jpg?fm=webp&q=80",
+      "imageEmbeddingPermissionEstablished": false
+    },
+    {
+      "id": "stamp-error",
+      "name": "Unlimited first-edition stamp error",
+      "identification": "An erroneous first-edition circle appears on the Unlimited layout, whose red banner sits beneath the Pokémon logo.",
+      "sourceUrl": "https://www.psacard.com/info/tcg-pack-guide/pokemon",
+      "externalReferenceImageUrl": "https://images.ctfassets.net/l40e281thfxr/2JveSxaLoa71h8AoCBSC3U/83e15e4dac4a6f032895834a3dc3f0df/1999_Base_1st_Edition_Stamp_Error.jpg?fm=webp&q=80",
+      "imageEmbeddingPermissionEstablished": false
+    },
+    {
+      "id": "black-triangle",
+      "name": "Unlimited black-triangle correction",
+      "identification": "A black triangle covers an accidentally placed first-edition symbol on an Unlimited wrapper. Exact production date and quantity are not established.",
+      "sourceUrl": "https://www.psacard.com/info/tcg-pack-guide/pokemon",
+      "externalReferenceImageUrl": "https://images.ctfassets.net/l40e281thfxr/2giMPkzjzQAd8R6Ll8zCK1/d5b80e39a4604c96e0f50a0887719435/1999_Base_1st_Edition_Black_Triangle_Error.jpg?fm=webp&q=80",
+      "imageEmbeddingPermissionEstablished": false
+    },
+    {
+      "id": "shadowless-long",
+      "name": "Shadowless long crimp",
+      "identification": "No edition symbol; long, close-set crimp lines. PSA describes a greater likelihood of Shadowless contents than short-crimp wrappers, not a universal guarantee.",
+      "sourceUrl": "https://www.psacard.com/info/tcg-pack-guide/pokemon",
+      "externalReferenceImageUrl": "https://images.ctfassets.net/l40e281thfxr/5VgTtGKxHpEgd4zMxp8IX5/cf61d51b6766836fc6c758004a7bf41b/1999_Base_Long_Crimp.jpg?fm=webp&q=80",
+      "imageEmbeddingPermissionEstablished": false
+    },
+    {
+      "id": "shadowless-short",
+      "name": "Shadowless short crimp",
+      "identification": "No edition symbol; shorter, more widely spaced crimp lines. Exterior identity does not guarantee unseen contents.",
+      "sourceUrl": "https://www.psacard.com/info/tcg-pack-guide/pokemon",
+      "externalReferenceImageUrl": "https://images.ctfassets.net/l40e281thfxr/6nRhyoRTLKZ4r4GSPVvIr9/6fe2268da2bde50ad83831e44cdad889/1999_Base_Short_Crimp.jpg?fm=webp&q=80",
+      "imageEmbeddingPermissionEstablished": false
+    },
+    {
+      "id": "unlimited-thin",
+      "name": "Unlimited thin font",
+      "identification": "The eleven-card line has thinner lettering with wider spacing than the thick-font variety.",
+      "sourceUrl": "https://www.psacard.com/info/tcg-pack-guide/pokemon",
+      "externalReferenceImageUrl": "https://images.ctfassets.net/l40e281thfxr/3AtVZlXBWxyulR510CyuUs/e2af7fcf7e18517893b6c70dee0d23a5/1999_Base_Unlimited_Thin_Font.jpg?fm=webp&q=80",
+      "imageEmbeddingPermissionEstablished": false
+    },
+    {
+      "id": "unlimited-1999-2000",
+      "name": "Unlimited 1999–2000 wrapper reverse",
+      "identification": "PSA identifies the later legal line and curved Wizards logo on the wrapper reverse. This does not establish an exact first-edition distribution date.",
+      "sourceUrl": "https://www.psacard.com/info/tcg-pack-guide/pokemon",
+      "externalReferenceImageUrl": "https://images.ctfassets.net/l40e281thfxr/6pprIsrpwlnEl2OqHfFw1b/d401968a37d38841ae37587d407520b2/1999_Base_Unlimited_1999-2000.jpg?fm=webp&q=80",
+      "imageEmbeddingPermissionEstablished": false
+    }
+  ],
+  "sourceUrls": [
+    "https://www.psacard.com/info/tcg-pack-guide/pokemon",
+    "https://comics.ha.com/itm/memorabilia/trading-cards/pokemon-1st-edition-stamp-error-base-set-booster-pack-wrapping-uncut-sheet-wizards-of-the-coast-1999-/a/7371-37082.s"
+  ],
+  "uncutSheetScope": "Heritage documents a foil-wrapper sheet with all three artworks and erroneous edition marks; it is not a card sheet or factory shipping ledger.",
+  "unknowns": [
+    "Exact black-triangle manufacturing date",
+    "Black-triangle production total",
+    "Universal pack-weight threshold for a holo",
+    "Guaranteed hidden printing from wrapper features alone",
+    "Guaranteed artwork ratio per booster box"
+  ],
+  "imageRights": "PSA reference-image URLs are external viewing references, not a republication license. Partner photographs on the page have separate source and exact-offer records."
+}

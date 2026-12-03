@@ -5,6 +5,7 @@ import cardData from "../../../data/base-set/cards.json";
 import { ebayLink, ebaySoldLink, withEbayPlacement } from "../../lib/affiliates";
 import { getProductPhoto, productPhotoLink } from "../../lib/product-photos";
 import ProductPhoto from "../ProductPhoto";
+import WrapperExplorer from "./WrapperExplorer";
 import styles from "./ProductAnatomy.module.css";
 
 // Representative designs illustrate the documented categories, never a predicted pack.
@@ -88,6 +89,8 @@ export default function ProductAnatomy() {
       <p>Before the auctions, the grades and the glass cases, there was a box on a shop counter. Here is what it held—and what the packaging can actually tell us.</p>
     </header>
 
+    <WrapperExplorer />
+
     <div className={styles.boxStage}>
       <div className={styles.objectPanel}>
         <p className={styles.objectLabel}>THE BOOSTER DISPLAY</p>
@@ -134,13 +137,6 @@ export default function ProductAnatomy() {
         <div><p className={styles.largeFigure}>≈ 12</p><h4>Expected holos per box</h4><p>36 packs × approximately ⅓ gives an expectation of about twelve. The rate is approximate and does not guarantee a box’s count, a named holo or a complete set. <Source id="wizards-booster">Basis for the calculation</Source>.</p></div>
       </div>
       <aside className={styles.machamp}><span className={styles.machampCount}>16 <span>→</span> 15</span><div><h4>Sixteen set holos. Fifteen normal booster holo designs.</h4><p>Machamp is the exception: its retail holo came through starter products, not ordinary boosters. Subtract it from the sixteen set holos to understand the booster pool. These counts do not establish equal odds for each design. <Source id="wizards-checklist">Original checklist</Source> · <Source id="cgc-machamp">CGC’s distribution explanation</Source>.</p></div></aside>
-    </section>
-
-    <section className={styles.wrapperSection} aria-labelledby="wrapper-art-title">
-      <header className={styles.sectionHeading}><p className={styles.eyebrow}>THE THREE WRAPPER ARTWORKS</p><h3 id="wrapper-art-title">The picture is a promise of adventure.</h3><p>Charizard, Blastoise and Venusaur form the <Source id="heritage-wrapper-art">three-artwork wrapper set</Source>. The character outside does not guarantee that character inside. <Source id="wizards-faq">Wizards answered that question in 1999</Source>.</p></header>
-      <div className={styles.wrapperGrid}>{anatomy.photos.packs.map((pack) => <div key={pack.photoId} className={styles.wrapper}><h4>{pack.name}</h4><ProductPhoto id={pack.photoId} placement={`base-set-anatomy-${pack.name.toLowerCase()}`} showDisclosure={false} className={styles.packPhoto} /><p>{pack.note}</p></div>)}</div>
-      <p className={styles.wrapperRule}><strong>Read the whole wrapper.</strong> PSA places the genuine first-edition Base Set mark at the lower right and its red Trading Card Game banner near the bottom. A stamped wrapper with the banner near the top belongs to the Unlimited stamp-error category. <Source id="psa-wrapper">Compare PSA’s photographed wrapper guide</Source>.</p>
-      <ShoppingLinks object="pack" />
     </section>
 
     <section className={styles.measurements} aria-labelledby="product-measurements-title">
