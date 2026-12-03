@@ -18,6 +18,8 @@ These checks are not native iPhone Safari or native touch-device testing. Pointe
 - The card inspector and expanded field guide remained contained at 320 pixels. The 768-pixel inspector used the intended two-column presentation.
 - The box-count exhibit visibly used recognizable Blastoise wrappers. The pack examples visibly used real card photographs. The holo toggle changed the visible rare from Beedrill to Charizard while preserving eleven cards and hiding the inactive rare link.
 - The card-back exhibit fit at 320 pixels and clearly identified its source photograph as six backs from a separate listing, not a matched first-edition reverse scan.
+- The buying desk fit at 320 pixels, including its loaded external offer frame. Selecting Charizard and PSA 10 generated an eBay search containing both identifiers and the configured affiliate campaign. The offer frame was 237 pixels wide; current advertisement inventory remains controlled by eBay.
+- The full desktop document at 1,348 pixels had no document-level horizontal overflow. Its hero showed the box, three featured cards and three wrapper examples. Searching Charizard returned one card; Grid switched presentation; Reset filters restored all 102 cards.
 
 ## Issues found and corrected for the following preview
 
@@ -33,4 +35,14 @@ The final content audit confirmed exactly 36 repeated wrapper photographs with a
 
 ## Release verification
 
-Follow-up preview and production verification will be recorded here after the corrections are deployed. The temporary harness is a review tool, not part of the museum deliverable.
+The corrected source passed the full production build: 664 static pages generated; 414 indexable pages passed the rendered SEO/JSON-LD checks; image rights, registered product photos, all 15 article chapters, original manuscript preservation and runtime-bundle checks passed. The targeted React review found no additional release blocker.
+
+Follow-up preview commit `4fcf2fd2d85e4df92a5aaebae80fbb7d6623ac29` was deployed and checked:
+
+- Immediately pausing the Bulbasaur entrance left its heading/copy at opacity 1 with no copy animation. Immediate entry worked.
+- At 390 pixels, Next object selected Charizard, Previous object returned to the booster box, and the complete hero photograph/caption remained inside the screen.
+- At 320 pixels, the example-pack grid became one 209.8-pixel column with eleven visible slots. Bulbasaur's source photograph displayed at its natural 176 × 225 dimensions; Charmander's full name and photograph were clearly readable. The page still reported no horizontal overflow.
+- The example-card link opened Charmander's inspector. Its card-back link closed the inspector and reached the exhibit containing the direct CGC photograph link.
+- A pointer drag from Diglett's photograph advanced to Doduo without navigating away. The separate Read card control opened Doduo, and Escape closed its inspector. The final 320-pixel report had no open dialog and no horizontal overflow.
+
+The temporary harness is removed from the release source; it remains accessible only in the earlier review deployments. Publication status is verified separately against the production deployment and canonical page after merging.
