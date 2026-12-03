@@ -1,0 +1,56 @@
+[
+  {
+    "id": "launch-timeline",
+    "chapterId": "before-it-was-a-price-chart",
+    "assetName": "thread-launch-timeline",
+    "anchor": { "kind": "after-paragraph", "match": "The Japanese card game came first." }
+  },
+  {
+    "id": "stamp-locations",
+    "chapterId": "how-to-identify-an-english-first-edition",
+    "assetName": "thread-stamp-locations",
+    "anchor": { "kind": "after-paragraph", "match": "The stamp changes location with card type." }
+  },
+  {
+    "id": "msrp-timeline",
+    "chapterId": "the-products-that-carried-the-story",
+    "assetName": "thread-msrp-timeline",
+    "anchor": { "kind": "after-paragraph", "match": "Wrapper artwork is decoration, not a contents checklist." }
+  },
+  {
+    "id": "wrapper-test",
+    "chapterId": "the-products-that-carried-the-story",
+    "assetName": "thread-wrapper-test",
+    "anchor": { "kind": "after-paragraph", "match": "The wrapper's edition details demand their own attention." }
+  },
+  {
+    "id": "pack-math",
+    "chapterId": "the-products-that-carried-the-story",
+    "assetName": "thread-pack-math",
+    "anchor": { "kind": "after-paragraph", "match": "The original publisher's approximate holo odds are also a reason" }
+  },
+  {
+    "id": "error-map",
+    "chapterId": "the-variants-and-errors-that-belong-here",
+    "assetName": "thread-error-map",
+    "anchor": { "kind": "after-paragraph", "match": "The early template quirks are especially good museum details" }
+  },
+  {
+    "id": "ghost-stamp-investigation",
+    "chapterId": "the-variants-and-errors-that-belong-here",
+    "assetName": "thread-ghost-stamp-investigation",
+    "anchor": { "kind": "after-paragraph", "match": "Keep likely in that historical explanation." }
+  },
+  {
+    "id": "sales-ledger",
+    "chapterId": "what-the-headline-cards-actually-sold-for",
+    "assetName": "thread-sales-ledger",
+    "anchor": { "kind": "after-paragraph", "match": "The ledger below places those headlines beside other parts" }
+  },
+  {
+    "id": "psa10-snapshot",
+    "chapterId": "read-the-population-not-a-rarity-myth",
+    "assetName": "thread-psa10-snapshot",
+    "anchor": { "kind": "after-paragraph", "match": "The table shows why the set remains interesting beyond its most famous card." }
+  }
+]

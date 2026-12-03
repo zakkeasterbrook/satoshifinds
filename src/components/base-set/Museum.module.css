@@ -686,3 +686,37 @@
 @media print {
   .inlineInteractive { break-inside: avoid; }
 }
+
+/* The same original title card opens the article and its social introduction. */
+.threadHero { width: min(100%, 1200px); margin: 30px auto 0; overflow: hidden; border: 1px solid rgb(219 193 126 / 24%); border-radius: 12px; }
+.threadHero img { display: block; width: 100%; height: auto; aspect-ratio: 1200 / 630; }
+.heroGrid.heroTextOnly { grid-template-columns: minmax(0, 1fr); padding-block: 42px 44px; }
+.heroTextOnly .heroCopy { max-width: 1100px; }
+.heroTextOnly h1 { max-width: 21ch; }
+.heroTextOnly .heroDescription { max-width: 74ch; font-size: 17px; }
+.openingPhotoStage { width: min(1050px, calc(100% - 96px)); margin: 40px auto 0; }
+.checklistTable tr[id] { scroll-margin-top: 110px; }
+.checklistTable tr:target { background: #e9dfbc; outline: 2px solid #857031; outline-offset: -2px; }
+.fullChecklist summary, .checklistTable table, .checklistTable caption { font-size: 14px; }
+.referenceDownloads { margin-block: 40px 12px; padding: clamp(22px, 4vw, 36px); border: 1px solid #c9c3b1; border-radius: 12px; background: #ebe7d9; }
+.referenceDownloads > .eyebrow { font-size: 14px; margin-bottom: 12px; }
+.referenceDownloads h3 { max-width: 30ch; margin-bottom: 14px; font-family: Georgia, "Times New Roman", serif; font-size: clamp(28px, 4vw, 38px); line-height: 1.15; font-weight: 400; }
+.referenceDownloads > p:not(.eyebrow) { max-width: 68ch; font-size: 16px; line-height: 1.75; }
+.referenceDownloads > div { display: flex; flex-wrap: wrap; gap: 12px 24px; margin-top: 22px; }
+.referenceDownloads a { display: inline-flex; align-items: center; justify-content: space-between; gap: 14px; min-height: 44px; padding: 10px 0; font-size: 14px; font-weight: 600; text-decoration: underline; text-underline-offset: 4px; }
+.referenceDownloads a:focus-visible { outline: 2px solid currentColor; outline-offset: 5px; border-radius: 2px; }
+@media (max-width: 1100px) { .openingPhotoStage { width: calc(100% - 64px); } }
+@media (max-width: 760px) {
+  .threadHero { margin-top: 20px; border-radius: 8px; }
+  .heroGrid.heroTextOnly { padding-block: 30px 32px; }
+  .heroTextOnly .heroDescription { font-size: 16px; }
+  .openingPhotoStage { width: calc(100% - 42px); margin-top: 28px; }
+  .referenceDownloads > div { flex-direction: column; align-items: stretch; gap: 6px; }
+}
+@media (max-width: 380px) { .openingPhotoStage { width: calc(100% - 36px); } }
+@media print {
+  .threadHero { max-width: 650px; }
+  .heroGrid.heroTextOnly { padding-block: 24px; }
+  .openingPhotoStage { width: 100%; }
+  .referenceDownloads { break-inside: avoid; }
+}

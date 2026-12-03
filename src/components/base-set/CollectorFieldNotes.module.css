@@ -1,0 +1,371 @@
+.scope,
+.notes {
+  --field-forest: #203e2d;
+  --field-muted: #586550;
+  --field-line: #cbd1bc;
+  --field-paper: #faf8ef;
+  margin: 36px 0 40px;
+  color: var(--field-forest);
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 16px;
+  line-height: 1.8;
+  overflow-wrap: break-word;
+}
+
+.scope {
+  padding: clamp(22px, 3.4vw, 40px);
+  border: 1px solid var(--field-line);
+  border-top: 3px solid #a88a41;
+  border-radius: 3px;
+  background: var(--field-paper);
+}
+
+.scopeHeading .eyebrow,
+.notesHeading .eyebrow {
+  margin: 0 0 10px;
+  color: #74612e;
+  font-size: 14px;
+  font-weight: 700;
+  line-height: 1.6;
+  letter-spacing: .09em;
+  text-transform: uppercase;
+}
+
+.scopeHeading h3 {
+  max-width: 26ch;
+  margin: 0;
+  color: var(--field-forest);
+  font: 400 clamp(29px, 3vw, 39px)/1.17 Georgia, "Times New Roman", serif;
+  letter-spacing: -.035em;
+  text-wrap: balance;
+}
+
+.scopeHeading .evidence {
+  margin: 12px 0 24px;
+}
+
+.evidence {
+  display: block;
+  color: var(--field-muted);
+  font-size: 14px;
+  line-height: 1.65;
+  font-weight: 400;
+  letter-spacing: 0;
+}
+
+.scopeCopy p,
+.noteCopy p {
+  margin: 0 0 18px;
+  font-size: 16px;
+  line-height: 1.85;
+}
+
+.scopeCopy p:last-child,
+.noteCopy p:last-child {
+  margin-bottom: 0;
+}
+
+.saleFacts {
+  display: grid;
+  grid-template-columns: .7fr 1fr 1fr;
+  gap: 0;
+  margin: 25px 0 0;
+  border: 1px solid #244735;
+  background: #203e2d;
+  color: #f6f2e8;
+}
+
+.saleFacts > div {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 13px;
+  min-width: 0;
+  padding: 22px 20px;
+  border-right: 1px solid #5d7256;
+}
+
+.saleFacts > div:last-child {
+  border-right: 0;
+}
+
+.saleFacts dt {
+  color: #d2dcc4;
+  font-size: 14px;
+  line-height: 1.6;
+}
+
+.saleFacts dd {
+  margin: 0;
+  color: #ead28e;
+  font: 400 clamp(32px, 3.4vw, 43px)/1.1 Georgia, "Times New Roman", serif;
+  letter-spacing: -.035em;
+  font-variant-numeric: lining-nums tabular-nums;
+}
+
+.saleFacts .saleDate {
+  max-width: 12ch;
+  color: #f6f2e8;
+  font-size: clamp(24px, 2.2vw, 30px);
+  line-height: 1.2;
+}
+
+.saleGrade {
+  margin: 12px 0 24px;
+  color: var(--field-muted);
+  font-size: 16px;
+  line-height: 1.7;
+}
+
+.saleFootnote {
+  margin-top: 21px;
+  padding-top: 19px;
+  border-top: 1px solid var(--field-line);
+}
+
+.saleFootnote > p {
+  margin: 0 0 12px;
+  color: var(--field-muted);
+  font-size: 16px;
+  line-height: 1.8;
+}
+
+.saleFootnote strong {
+  color: var(--field-forest);
+}
+
+.sources {
+  margin-top: 20px;
+}
+
+.sources .sourceLabel {
+  margin: 0 0 7px;
+  color: var(--field-muted);
+  font-size: 14px;
+  line-height: 1.7;
+  font-weight: 700;
+}
+
+.sources ul {
+  margin: 0;
+  padding-left: 20px;
+  color: var(--field-muted);
+  font-size: 14px;
+  line-height: 1.8;
+}
+
+.sources li {
+  margin: 6px 0;
+  padding-left: 3px;
+}
+
+.sources a {
+  color: #345c3d;
+  text-decoration: underline;
+  text-decoration-thickness: 1px;
+  text-underline-offset: .2em;
+  overflow-wrap: anywhere;
+}
+
+.sources a:hover {
+  color: #112c22;
+  text-decoration-thickness: 2px;
+}
+
+.sources a:focus-visible,
+.note > summary:focus-visible {
+  outline: 3px solid #a4792f;
+  outline-offset: 4px;
+}
+
+.questions {
+  margin-top: 24px;
+  padding: 19px 22px;
+  border-left: 3px solid #9a8040;
+  background: #eeeddf;
+}
+
+.questions h4 {
+  margin: 0 0 10px;
+  color: var(--field-forest);
+  font: 700 16px/1.7 Arial, Helvetica, sans-serif;
+  letter-spacing: 0;
+}
+
+.questions ul {
+  margin: 0;
+  padding-left: 20px;
+  color: #42533d;
+  font-size: 16px;
+  line-height: 1.8;
+}
+
+.questions li {
+  margin: 7px 0;
+  padding-left: 3px;
+}
+
+.questions li:last-child {
+  margin-bottom: 0;
+}
+
+.notesHeading {
+  display: flex;
+  align-items: end;
+  justify-content: space-between;
+  gap: 16px 28px;
+  margin-bottom: 18px;
+}
+
+.notesHeading h3 {
+  margin: 0;
+  color: var(--field-forest);
+  font: 400 clamp(26px, 2.5vw, 33px)/1.2 Georgia, "Times New Roman", serif;
+  letter-spacing: -.03em;
+}
+
+.notesHeading .reviewed {
+  flex-shrink: 0;
+  margin: 0;
+  color: var(--field-muted);
+  font-size: 14px;
+  line-height: 1.65;
+}
+
+.noteList {
+  border: 1px solid var(--field-line);
+  border-top: 3px solid #718463;
+  border-radius: 3px;
+  background: var(--field-paper);
+}
+
+.note + .note {
+  border-top: 1px solid var(--field-line);
+}
+
+.note > summary {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 30px;
+  align-items: center;
+  gap: 18px;
+  min-height: 85px;
+  padding: 19px clamp(20px, 3vw, 32px);
+  cursor: pointer;
+  list-style: none;
+  touch-action: manipulation;
+}
+
+.note > summary::-webkit-details-marker {
+  display: none;
+}
+
+.note > summary::marker {
+  content: "";
+}
+
+.note > summary:hover {
+  background: #f0f0e4;
+}
+
+.summaryText {
+  display: grid;
+  gap: 7px;
+  min-width: 0;
+}
+
+.noteTitle {
+  color: var(--field-forest);
+  font-size: 18px;
+  font-weight: 700;
+  line-height: 1.5;
+  text-wrap: pretty;
+}
+
+.toggle {
+  display: grid;
+  place-items: center;
+  width: 30px;
+  height: 30px;
+  border: 1px solid #acb79a;
+  border-radius: 50%;
+  color: var(--field-forest);
+  font-size: 23px;
+  line-height: 1;
+}
+
+.whenOpen,
+.note[open] .whenClosed {
+  display: none;
+}
+
+.note[open] .whenOpen {
+  display: inline;
+}
+
+.note[open] > summary {
+  background: #eeefe2;
+  border-bottom: 1px solid var(--field-line);
+}
+
+.noteContent {
+  padding: 24px clamp(20px, 3vw, 32px) 28px;
+}
+
+@media (max-width: 650px) {
+  .saleFacts {
+    grid-template-columns: 1fr 1.35fr;
+  }
+
+  .saleFacts > div {
+    padding: 18px 16px;
+  }
+
+  .saleFacts > div:nth-child(2) {
+    border-right: 0;
+  }
+
+  .saleFacts > div:last-child {
+    grid-column: 1 / -1;
+    display: block;
+    border-top: 1px solid #5d7256;
+  }
+
+  .saleFacts .saleDate {
+    max-width: none;
+    margin-top: 7px;
+    font-size: 26px;
+  }
+
+  .notesHeading {
+    align-items: start;
+    flex-direction: column;
+    gap: 12px;
+  }
+
+  .questions {
+    padding: 16px;
+  }
+}
+
+@media print {
+  .scope,
+  .noteList,
+  .note[open] > summary,
+  .questions {
+    background: #fff;
+  }
+
+  .saleFacts {
+    background: #fff;
+  }
+
+  .saleFacts dt,
+  .saleFacts dd,
+  .saleFacts .saleDate {
+    color: #112c22;
+  }
+
+  .toggle {
+    display: none;
+  }
+}

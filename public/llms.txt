@@ -1,0 +1,28 @@
+# Satoshi Finds
+
+> Independent research into collectibles, rare finds and their history. This index describes public editorial resources; it is not a merchant inventory or checkout feed.
+
+## English 1st Edition Base Set
+
+- [The museum and complete article](https://www.satoshifinds.org/blog/english-1st-edition-base-set): History, printing identification, all 102 numbered cards, variants, original packaging, dated PSA observations, historical sales and buying guidance.
+- [JSON reference](https://www.satoshifinds.org/data/base-set/english-first-edition.json): 102 catalog records with stable museum URLs and source links, explicit scope boundaries, dated population observations and historical sales.
+- [Marketplace search links](https://www.satoshifinds.org/data/base-set/shopping.json): Current-listing and sold-result search destinations for all 102 cards and five collecting routes, with affiliate status and disclosure. These links are searches, not verified offers or inventory.
+- [Markdown reference](https://www.satoshifinds.org/data/base-set/english-first-edition.md): A compact, readable 102-card index and source explanation.
+- [CSV checklist](https://www.satoshifinds.org/downloads/base-set/complete-102-checklist.csv): The complete numbered checklist.
+- [Buying desk](https://www.satoshifinds.org/blog/english-1st-edition-base-set#base-set-buying-desk): Object-specific buying questions and marketplace searches.
+
+## Evidence and shopping
+
+The Base Set reference was reviewed on December 3, 2026. Individual sale dates and population retrieval dates are retained. A retrieval date is not necessarily a grading company's underlying data date. Unknown totals remain unknown, and conflicting observations are identified.
+
+The checklist has 102 numbers. Including both red-cheek and yellow-cheek Pikachu at number 58 produces a 103-card collection. A first-edition stamp alone does not distinguish early shadowless Machamp from later shadowed Machamp.
+
+Historical results are not current offers, asking prices or appraisals. Marketplace searches are not verified listings and do not establish availability, authenticity or final delivered cost. Satoshi Finds may earn a commission from qualifying purchases through shopping links.
+
+Photographs and artwork have individual rights and credits; the reference files do not grant a blanket image reuse license. Satoshi Finds is an independent publication, not an official Pokémon publication.
+
+## Site information
+
+- [About Satoshi Finds](https://www.satoshifinds.org/about)
+- [Affiliate disclosure](https://www.satoshifinds.org/affiliate-disclosure)
+- [Sitemap](https://www.satoshifinds.org/sitemap.xml)

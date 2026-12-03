@@ -1,6 +1,7 @@
 import Link from "next/link";
 import cardData from "../../../data/base-set/cards.json";
 import marketData from "../../../data/base-set/market.json";
+import collectorFieldGuide from "../../../data/base-set/collector-field-guide.json";
 import type { BlogPost } from "../../lib/blog";
 import { extractHeadings } from "../../lib/blog-seo.mjs";
 import { anchorOffset, articleBlocks, cardProfiles, interleaveArticle } from "../../lib/base-set-story.mjs";
@@ -14,6 +15,9 @@ import EditionLab from "./EditionLab";
 import PopulationExplorer from "./PopulationExplorer";
 import ReadingRail from "./ReadingRail";
 import ArrowUpRight from "./ArrowUpRight";
+import BuyingDesk from "./BuyingDesk";
+import { CollectionScopeSidebar, CollectorNotes } from "./CollectorFieldNotes";
+import { getResearchGraphics, ResearchGraphic } from "./ResearchGraphics";
 import { getVisualExhibits, HeroCardStage, HoloProfiles, InlinePhotoExhibit, TrainerProfiles } from "./VisualExhibits";
 import type { MuseumCard, MuseumChapter } from "./types";
 import styles from "./Museum.module.css";
@@ -22,6 +26,8 @@ const COLLECTION_ID = "the-complete-102-card-collection";
 const EDITION_ID = "how-to-identify-an-english-first-edition";
 const POPULATION_ID = "read-the-population-not-a-rarity-myth";
 const PACKAGING_ID = "the-products-that-carried-the-story";
+const BUYING_ID = "build-a-collection-on-your-terms";
+const SOURCES_ID = "sources-method-and-the-questions-still-open";
 const PLACEMENT = "base-set-museum";
 
 type ArticleSection = { id: string; title: string; body: string };
@@ -132,14 +138,38 @@ function buildCards(): MuseumCard[] {
   });
 }
 
+function buildBuyingPaths() {
+  return collectorFieldGuide.buyingPaths.map((path) => ({
+    ...path,
+    buy: withEbayPlacement(ebayLink(path.searchQuery), `base-set-desk-${path.id}-active`),
+    sold: withEbayPlacement(ebaySoldLink(path.searchQuery), `base-set-desk-${path.id}-sold`),
+    embed: `/embeds/ebay-base-set-${path.id}.html`,
+  }));
+}
+
+function ReferenceDownloads() {
+  return <aside id="reference-data" className={styles.referenceDownloads} aria-labelledby="reference-downloads-title">
+    <p className={styles.eyebrow}>KEEP THE REFERENCE</p>
+    <h3 id="reference-downloads-title">A source-dated catalog for research and citation.</h3>
+    <p>Keep the complete card index, source links and research notes in a format you can revisit.</p>
+    <div><a href="/data/base-set/english-first-edition.json" download>Download the card data · JSON <span aria-hidden="true">↓</span></a><a href="/data/base-set/english-first-edition.md" download>Download the readable reference · Markdown <span aria-hidden="true">↓</span></a><a href="/data/base-set/shopping.json">Current and sold search directory · JSON</a></div>
+  </aside>;
+}
+
 function ChapterContent({ section, post, cards }: { section: ArticleSection; post: BlogPost; cards: MuseumCard[] }) {
   const blocks = articleBlocks(section.body);
   const exhibits = getVisualExhibits(section.id);
+  const graphics = getResearchGraphics(section.id);
   const inserts = exhibits.map((exhibit) => ({
     id: exhibit.id,
     kind: "photo",
     start: anchorOffset(blocks, exhibit.anchor, exhibit.id),
   }));
+  inserts.push(...graphics.map((graphic) => ({
+    id: graphic.id,
+    kind: "research",
+    start: anchorOffset(blocks, graphic.anchor, graphic.id),
+  })));
   const addInteractive = (kind: string, paragraph: string) => inserts.push({
     id: `${section.id}-${kind}`,
     kind,
@@ -147,6 +177,7 @@ function ChapterContent({ section, post, cards }: { section: ArticleSection; pos
   });
   if (section.id === EDITION_ID) addInteractive("edition", "Before you look at a price, look at the card.");
   if (section.id === COLLECTION_ID) addInteractive("catalog", "The 102-card checklist has a structure");
+  if (section.id === COLLECTION_ID) addInteractive("collection-scope", "When you define a complete set, decide how to handle Pikachu");
   if (section.id === POPULATION_ID) addInteractive("population", "That distinction makes population data more useful.");
 
   const holos = section.id === "the-sixteen-holos-beyond-a-price-ranking" ? cardProfiles(blocks, "holo") : undefined;
@@ -164,6 +195,11 @@ function ChapterContent({ section, post, cards }: { section: ArticleSection; pos
         const exhibit = exhibits.find((item) => item.id === segment.id);
         return exhibit ? <InlinePhotoExhibit key={segment.id} exhibit={exhibit} /> : null;
       }
+      if (segment.kind === "research") {
+        const graphic = graphics.find((item) => item.id === segment.id);
+        return graphic ? <ResearchGraphic key={segment.id} graphic={graphic} /> : null;
+      }
+      if (segment.kind === "collection-scope") return <CollectionScopeSidebar key={segment.id} />;
       if (segment.kind === "holos" && holos) return <HoloProfiles key={segment.id} rows={holos.rows} />;
       if (segment.kind === "trainers" && trainers) return <TrainerProfiles key={segment.id} rows={trainers.rows} />;
       if (segment.kind === "edition") return <div className={styles.inlineInteractive} key={segment.id}><EditionLab photos={{
@@ -176,6 +212,9 @@ function ChapterContent({ section, post, cards }: { section: ArticleSection; pos
       if (segment.kind === "population") return <div className={styles.inlineInteractive} key={segment.id}><PopulationExplorer records={marketData.population} researchedAt={marketData.researchedAt} reportUrl={marketData.officialFullReport} /></div>;
       throw new Error(`Unrecognized museum visual: ${segment.kind}`);
     })}
+    <CollectorNotes chapterId={section.id} />
+    {section.id === BUYING_ID ? <BuyingDesk paths={buildBuyingPaths()} cards={cards.map(({ number, name }) => ({ number, name }))} /> : null}
+    {section.id === SOURCES_ID ? <ReferenceDownloads /> : null}
     {section.id === PACKAGING_ID ? <div className={styles.downloadShelf}><a href="/downloads/base-set/original-theme-decks.json" download><span>JSON · BLACKOUT, BRUSHFIRE, OVERGROWTH &amp; ZAP!</span><strong>Download the four original deck lists</strong><span aria-hidden="true">↓</span></a></div> : null}
   </div>;
 }
@@ -203,7 +242,11 @@ export default function BaseSetMuseum({ post, shareUrl, shareImage }: { post: Bl
             <nav aria-label="Breadcrumb"><Link href="/">Satoshi Finds</Link><span aria-hidden="true">/</span><Link href="/blog">The Journal</Link><span aria-hidden="true">/</span><span>The Base Set collection</span></nav>
             <span className={styles.archiveNumber}>ARCHIVE 001 · 1999</span>
           </div>
-          <div className={styles.heroGrid}>
+          <figure className={styles.threadHero}>
+            {/* eslint-disable-next-line @next/next/no-img-element */}
+            <img src={post.heroImage || "/images/blog/english-1st-edition-base-set/museum-hero.png"} alt={post.heroAlt || "Original Satoshi Finds graphic: 1999, English first-edition Pokémon Base Set, and 102 points representing the collection."} width={1200} height={630} loading="eager" fetchPriority="high" decoding="async" />
+          </figure>
+          <div className={`${styles.heroGrid} ${styles.heroTextOnly}`}>
             <div className={styles.heroCopy}>
               <p className={styles.eyebrow}><span className={styles.heroStar} aria-hidden="true">✦</span> A SATOSHI FINDS COLLECTOR’S REFERENCE</p>
               <h1>{title}{subtitle ? <em>{subtitle}</em> : null}</h1>
@@ -211,7 +254,6 @@ export default function BaseSetMuseum({ post, shareUrl, shareImage }: { post: Bl
               <div className={styles.heroActions}><a className={styles.goldButton} href={`#${firstChapter}`}>Enter the story <span aria-hidden="true"><ArrowUpRight /></span></a><a className={styles.heroTextLink} href={`#${COLLECTION_ID}`}>Explore all 102 cards <span aria-hidden="true">↓</span></a></div>
               <p className={styles.heroByline}>By {post.author}<span aria-hidden="true">·</span>{post.minutes} min read<span aria-hidden="true">·</span><time dateTime={date}>Reviewed {reviewed}</time></p>
             </div>
-            <HeroCardStage />
           </div>
           <dl className={styles.heroStats}><div><dt>Numbered cards</dt><dd>{cards.length}</dd></div><div><dt>Holo Pokémon</dt><dd>{holoCount}</dd></div><div><dt>Trainer cards</dt><dd>{trainerCount}</dd></div><div><dt>Energy cards</dt><dd>{String(energyCount).padStart(2, "0")}</dd></div></dl>
         </div>
@@ -226,6 +268,7 @@ export default function BaseSetMuseum({ post, shareUrl, shareImage }: { post: Bl
 
       <article id="museum-story" className={styles.story} aria-label={post.title}>
         {introduction ? <div className={styles.opening}><MuseumProse content={introduction} affiliateUrls={post.affiliateUrls} placement={PLACEMENT} /></div> : null}
+        <div className={styles.openingPhotoStage}><HeroCardStage /></div>
         {sections.map((section, index) => (
           <section className={styles.chapter} key={section.id} aria-labelledby={section.id}>
             <header className={styles.chapterHeading}><p className={styles.eyebrow}><span>{String(index + 1).padStart(2, "0")}</span> THE BASE SET ARCHIVE</p><h2 id={section.id}>{section.title}</h2></header>
