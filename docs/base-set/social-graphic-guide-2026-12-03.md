@@ -4,7 +4,7 @@ Prepared December 3, 2026. Draft copy and image instructions only; nothing has b
 
 **Landing page:** https://www.satoshifinds.org/blog/english-1st-edition-base-set
 
-Use the original 1999 title card for the opening post so the image matches the top of the article. The nine supporting graphics are original typography and diagrams; none reproduces card artwork, PSA holders or certificate photographs. Use the full images without cropping away qualifications. Each tall graphic has a text transcript and source links on the landing page.
+Use the original 1999 title card for the opening post; it remains the article's social preview artwork. The live article now opens with an interactive arrangement of sourced box, pack and card photographs. The nine supporting graphics are original typography and diagrams; none reproduces card artwork, PSA holders or certificate photographs. Use the full images without cropping away qualifications. Each tall graphic has a text transcript and source links on the landing page.
 
 ## Ready-to-use X thread
 
@@ -80,7 +80,7 @@ Use these descriptions as the upload alt text. The image names match the thread 
 
 ### museum-hero
 
-**Purpose:** Establish the 1999 setting and visually match the article’s opening.
+**Purpose:** Establish the 1999 setting with the article's social preview artwork. The live entrance uses an interactive photographic display.
 
 **Alt text:** Original Satoshi Finds graphic: 1999, English first-edition Pokémon Base Set, and 102 points representing the numbered collection.
 
