@@ -17,6 +17,8 @@ import ReadingRail from "./ReadingRail";
 import ArrowUpRight from "./ArrowUpRight";
 import MuseumExperience, { type MuseumObject } from "./MuseumExperience";
 import ProductAnatomy from "./ProductAnatomy";
+import StarterExperience from "./StarterExperience";
+import CardBackExhibit from "./CardBackExhibit";
 import BuyingDesk from "./BuyingDesk";
 import { CollectionScopeSidebar, CollectorNotes } from "./CollectorFieldNotes";
 import { getResearchGraphics, ResearchGraphic } from "./ResearchGraphics";
@@ -259,6 +261,11 @@ export default function BaseSetMuseum({ post, shareUrl, shareImage }: { post: Bl
   const displayObjects = buildDisplayObjects();
 
   return (
+    <StarterExperience media={{
+      bulbasaur: { image: "/images/blog/english-1st-edition-base-set/starter-world-bulbasaur.webp" },
+      charmander: { image: "/images/blog/english-1st-edition-base-set/starter-world-charmander.webp" },
+      squirtle: { image: "/images/blog/english-1st-edition-base-set/starter-world-squirtle.webp" },
+    }}>
     <main className={styles.museum} id="content">
       <div id="museum-top" className={styles.museumTop} />
       <header className={`${styles.hero} ${styles.cinematicHero}`}>
@@ -270,7 +277,7 @@ export default function BaseSetMuseum({ post, shareUrl, shareImage }: { post: Bl
           <div className={styles.cinemaGrid}>
             <div className={styles.cinemaCopy}>
               <p className={styles.cinemaKicker}><span />ENGLISH 1ST EDITION · BASE SET</p>
-              <h1 className={styles.heroHeadline}>The set that<br /><em>started everything.</em></h1>
+              <h1 className={styles.heroHeadline}>The set that <br /><em>started everything.</em></h1>
               <p className={styles.cinemaDescription}>One box. Thirty-six packs. A whole collecting world inside.</p>
               <p className={styles.cinemaStandfirst}>Explore the original English Pokémon collection, card by card and pack by pack, with its history and sources attached.</p>
               <div className={styles.cinemaActions}><a className={styles.goldButton} href="#product-anatomy">Explore the box <span aria-hidden="true"><ArrowUpRight /></span></a><a className={styles.heroTextLink} href={`#${COLLECTION_ID}`}>All 102 cards <span aria-hidden="true">↗</span></a></div>
@@ -291,6 +298,8 @@ export default function BaseSetMuseum({ post, shareUrl, shareImage }: { post: Bl
       <ReadingRail chapters={chapters} />
 
       <div className={styles.productEntrance}><ProductAnatomy /></div>
+
+      <div className={styles.productEntrance}><CardBackExhibit /></div>
 
       <div className={styles.journeyEntrance}>
         <div><p className={styles.eyebrow}>CHOOSE YOUR WAY IN</p><h2>A collection worth<br /><em>looking closer at.</em></h2></div>
@@ -319,5 +328,6 @@ export default function BaseSetMuseum({ post, shareUrl, shareImage }: { post: Bl
         <p className={styles.closingNote}>An independent Satoshi Finds reference. Pokémon names and artwork belong to their respective rights holders. No affiliation with or endorsement by The Pokémon Company is implied.</p>
       </footer>
     </main>
+    </StarterExperience>
   );
 }

@@ -6579,6 +6579,41 @@
       "modified": false,
       "changes": "None. Exact image URL and bytes returned by the approved EPN preview, with no crop, retouching, AI modification or inferred high-resolution replacement.",
       "subjectNote": "These are different sellers’ pictured objects, not multiple faces of one authenticated box. Original retail configuration is documented separately; no contents, condition, price or seal guarantee is inferred."
+    },
+    {
+      "id": "base1-english-back-reference",
+      "aliases": [],
+      "sourceKind": "ebay-tool-listing",
+      "name": "English Pokémon card-back design reference",
+      "src": "https://i.ebayimg.com/images/g/Qf4AAeSwmRhovB~1/s-l225.jpg",
+      "width": 169,
+      "height": 225,
+      "alt": "Source photograph showing six blue English Pokémon card backs laid out in two rows of three.",
+      "caption": "Six English-style card backs in a seller photograph. The seller describes an inverted-back Base Set error; this view alone does not verify the printing, error or authenticity.",
+      "destinationLabel": "Inspect the source listing on eBay",
+      "destinationUrl": "https://www.ebay.com/itm/317247150733",
+      "sourceUrl": "https://www.ebay.com/itm/317247150733",
+      "listingId": "317247150733",
+      "brand": "Pokémon",
+      "model": "English card-back design reference",
+      "variant": "General reverse-design reference; photographed printing and error attribution not independently verified",
+      "quantity": null,
+      "verificationDate": "2026-12-03",
+      "toolEvidence": {
+        "tool": "EPN Smart Placements preview",
+        "sourceUrl": "https://epn.ebay.com/next/static/smart-placements-v2",
+        "observedAt": "2026-12-03",
+        "listingId": "317247150733",
+        "imageUrl": "https://i.ebayimg.com/images/g/Qf4AAeSwmRhovB~1/s-l225.jpg",
+        "destinationUrl": "https://www.ebay.com/itm/317247150733",
+        "configurationId": "000fc6e76ba3f87ac5eff24a",
+        "previewSearch": "Pokemon inverted back error -proxy -replica -custom",
+        "identity": "Exact photograph and associated listing were returned together in the signed-in EPN preview. Visual inspection confirms six blue English-design card backs. The view is not sufficient to identify a first-edition printing or validate an inverted-back claim. Preview changes were not saved."
+      },
+      "observedSha256": "09f29a8576888c602eb973713aa63ee3c24040a54b3a7935f4ca24773b7268cc",
+      "imageBytes": 18052,
+      "changes": "None. Original eBay-hosted image with proportional display, no crop, effects, rotation or upscaling.",
+      "subjectNote": "Source photograph shown only with its exact associated listing under EPN tool-image guidance. Not an owner scan or an authentication reference."
     }
   ]
 }

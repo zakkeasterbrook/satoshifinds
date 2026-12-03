@@ -2758,6 +2758,60 @@
       "data_sources": [
         "https://www.cgcgrading.com/news/articles/ghost-stamp-pikachu-C6MYuzqB6I2ZGNtmtvwiw/"
       ]
+    },
+    {
+      "file": "/images/blog/english-1st-edition-base-set/starter-world-bulbasaur.webp",
+      "kind": "original",
+      "post": "english-1st-edition-base-set",
+      "title": "The forest room — original atmosphere illustration",
+      "author": "Satoshi Finds",
+      "author_url": "https://satoshifinds.org",
+      "source_url": "",
+      "license": "Original work by Satoshi Finds",
+      "license_url": "",
+      "checked": "2026-12-03",
+      "sha256": "0ef5d17f39a12298bf5e89a54c6a0e2dcc8ee8b0eb2f4f88d01cdc81bfe896f4",
+      "changes": "Original generated artwork optimized to WebP for the site.",
+      "alt": "An imaginary sunlit botanical observatory with lush ferns and an empty circular stone platform.",
+      "caption": "Original AI-generated atmosphere illustration by Satoshi Finds. An imaginary setting, not a historical photograph.",
+      "subject_note": "Generated with the built-in image generation tool. Contains no Pokémon characters, card artwork, packaging, logos or third-party photographs.",
+      "data_sources": []
+    },
+    {
+      "file": "/images/blog/english-1st-edition-base-set/starter-world-charmander.webp",
+      "kind": "original",
+      "post": "english-1st-edition-base-set",
+      "title": "The ember room — original atmosphere illustration",
+      "author": "Satoshi Finds",
+      "author_url": "https://satoshifinds.org",
+      "source_url": "",
+      "license": "Original work by Satoshi Finds",
+      "license_url": "",
+      "checked": "2026-12-03",
+      "sha256": "c3b706cc848c8cf60722010631c72f07bed8847924849dabaffe26a7f6442e2d",
+      "changes": "Original generated artwork optimized to WebP for the site.",
+      "alt": "An imaginary volcanic observatory with an empty basalt platform, copper arches and distant glowing lava.",
+      "caption": "Original AI-generated atmosphere illustration by Satoshi Finds. An imaginary setting, not a historical photograph.",
+      "subject_note": "Generated with the built-in image generation tool. Contains no Pokémon characters, card artwork, packaging, logos or third-party photographs.",
+      "data_sources": []
+    },
+    {
+      "file": "/images/blog/english-1st-edition-base-set/starter-world-squirtle.webp",
+      "kind": "original",
+      "post": "english-1st-edition-base-set",
+      "title": "The tidal room — original atmosphere illustration",
+      "author": "Satoshi Finds",
+      "author_url": "https://satoshifinds.org",
+      "source_url": "",
+      "license": "Original work by Satoshi Finds",
+      "license_url": "",
+      "checked": "2026-12-03",
+      "sha256": "17927c2103a7d4424e4dc7ea56d9fe709ebb7e6e2ee89c55106a7446f10da339",
+      "changes": "Original generated artwork optimized to WebP for the site.",
+      "alt": "An imaginary underwater observatory with an empty pale stone platform, clear water and turquoise light.",
+      "caption": "Original AI-generated atmosphere illustration by Satoshi Finds. An imaginary setting, not a historical photograph.",
+      "subject_note": "Generated with the built-in image generation tool. Contains no Pokémon characters, card artwork, packaging, logos or third-party photographs.",
+      "data_sources": []
     }
   ]
 }

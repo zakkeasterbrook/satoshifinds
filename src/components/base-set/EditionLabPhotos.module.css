@@ -5,8 +5,8 @@
 .photograph {
   min-width: 0;
   padding: 17px;
-  border: 1px solid #bcc5a9;
-  background: #f5f3e8;
+  border: 1px solid var(--museum-line, #bcc5a9);
+  background: var(--museum-paper, #f5f3e8);
 }
 
 .photoHeading {
@@ -16,17 +16,17 @@
   align-items: baseline;
   gap: 7px 14px;
   padding-bottom: 13px;
-  border-bottom: 1px solid #cbd0ba;
+  border-bottom: 1px solid var(--museum-line, #cbd0ba);
 }
 
 .photoHeading > span {
-  color: #6d7659;
+  color: var(--museum-muted, #6d7659);
   font: 12px/1.6 monospace;
   letter-spacing: 0.08em;
 }
 
 .photoHeading > strong {
-  color: #344b32;
+  color: var(--museum-ink, #344b32);
   font-size: 14px;
   line-height: 1.6;
 }
@@ -59,8 +59,8 @@
 
 .photoDock [data-product-photo] > figcaption {
   margin-top: 11px;
-  color: #5d684f;
-  font-size: 13px;
+  color: var(--museum-muted, #5d684f);
+  font-size: 14px;
   line-height: 1.75;
 }
 
@@ -70,7 +70,7 @@
   gap: 12px;
   margin-top: 17px;
   padding-top: 15px;
-  border-top: 1px solid #cbd0ba;
+  border-top: 1px solid var(--museum-line, #cbd0ba);
 }
 
 .observations > div {
@@ -82,7 +82,7 @@
   display: flex;
   align-items: center;
   gap: 6px;
-  color: #607052;
+  color: var(--museum-muted, #607052);
   font-size: 14px;
   line-height: 1.5;
 }
@@ -93,20 +93,20 @@
   width: 22px;
   height: 22px;
   flex: 0 0 22px;
-  border: 1px solid #97a17f;
+  border: 1px solid var(--museum-line, #97a17f);
   border-radius: 50%;
   font: 12px/1 monospace;
 }
 
 .observations strong {
-  color: #304a30;
+  color: var(--museum-ink, #304a30);
   font: 400 22px/1.2 Georgia, serif;
 }
 
 .comparisonNote {
   margin-top: 14px !important;
-  color: #5c6a4f;
-  font-size: 13px;
+  color: var(--museum-muted, #5c6a4f);
+  font-size: 16px;
   line-height: 1.75;
 }
 
