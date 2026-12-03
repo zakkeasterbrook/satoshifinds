@@ -720,3 +720,111 @@
   .openingPhotoStage { width: 100%; }
   .referenceDownloads { break-inside: avoid; }
 }
+
+/* An exhibit entrance: real objects, open space and a continuous reading journey. */
+.cinematicHero { overflow: clip; position: relative; background: radial-gradient(ellipse at 83% 30%, #1d3d2d 0%, #0c251b 45%, #0b2018 100%); border-bottom-color: #6e6c48; }
+.cinematicHero::before { content: ""; position: absolute; width: 720px; height: 720px; top: -460px; left: -330px; border: 1px solid #c9bc7538; border-radius: 50%; pointer-events: none; }
+.cinemaInner { position: relative; width: min(1540px, calc(100% - 80px)); margin-inline: auto; }
+.cinemaTopline { display: flex; align-items: center; justify-content: space-between; gap: 25px; min-height: 69px; border-bottom: 1px solid #72836b40; }
+.cinemaTopline nav { display: flex; flex-wrap: wrap; align-items: center; gap: 10px; color: #c0cdb9; font-size: 13px; line-height: 1.5; }
+.cinemaTopline nav a { color: inherit; text-decoration: none; }
+.cinemaTopline nav a:hover { color: #f0d18c; text-decoration: underline; text-underline-offset: 4px; }
+.cinemaTopline nav span[aria-hidden] { color: #879477; }
+.cinemaTopline .archiveNumber { font-size: 12px; letter-spacing: .1em; }
+.cinemaTopline .archiveNumber > span { margin-right: 6px; font-size: 17px; }
+.cinemaGrid { display: grid; grid-template-columns: minmax(0, .85fr) minmax(0, 1.35fr); align-items: center; gap: clamp(32px, 4.5vw, 76px); padding-block: 43px 36px; }
+.cinemaCopy { min-width: 0; padding-bottom: 28px; }
+.cinemaKicker { display: flex; align-items: center; gap: 10px; color: #e5c77d; font-size: 12px; font-weight: 700; line-height: 1.6; letter-spacing: .12em; }
+.cinemaKicker > span { display: block; width: 6px; height: 6px; background: #e5c77d; border-radius: 50%; box-shadow: 0 0 0 5px #e5c77d12; }
+.cinematicHero .heroHeadline { max-width: 13ch; margin: 22px 0 0; color: #fff8e7; font: 400 clamp(54px, 5.9vw, 91px)/.99 Georgia, "Times New Roman", serif; letter-spacing: -.065em; text-wrap: balance; }
+.cinematicHero .heroHeadline em { display: inline; margin: 0; color: #dfc481; font: italic 400 1em/.99 Georgia, "Times New Roman", serif; letter-spacing: -.065em; }
+.cinemaDescription { max-width: 29ch; margin-top: 24px !important; color: #efe8d3; font: 400 clamp(20px, 1.9vw, 27px)/1.4 Georgia, serif; letter-spacing: -.018em; }
+.cinemaStandfirst { max-width: 46ch; margin-top: 16px !important; color: #bfcdba; font-size: 16px; line-height: 1.8; }
+.cinemaActions { display: flex; flex-wrap: wrap; align-items: center; gap: 20px 26px; margin-top: 29px; }
+.cinemaActions .goldButton { min-height: 51px; border-radius: 4px; background: #e4c77e; font-size: 14px; box-shadow: 0 5px 24px #0002; }
+.cinemaActions .goldButton:hover { background: #f1d792; }
+.cinemaActions .heroTextLink { font-size: 14px; }
+.storyEntrance { display: inline-flex; align-items: center; gap: 13px; min-height: 44px; margin-top: 18px; color: #ced7c5; font-size: 14px; text-decoration: none; }
+.storyEntrance > span { font-size: 20px; color: #e5cb8c; }
+.storyEntrance:hover { color: #f5dc9f; }
+.cinemaByline { display: flex; align-items: baseline; flex-wrap: wrap; gap: 5px 9px; margin-top: 20px !important; color: #aabda7; font-size: 13px; line-height: 1.8; }
+.boxArithmetic { display: grid; grid-template-columns: 1fr 3fr; gap: 18px 42px; padding: 27px 0 24px; border-top: 1px solid #7a8a6a55; border-bottom: 1px solid #7a8a6a55; }
+.arithmeticTitle { align-self: center; }
+.arithmeticTitle > span { display: block; color: #bbccb3; font: 11px/1.6 ui-monospace, SFMono-Regular, Consolas, monospace; letter-spacing: .1em; }
+.arithmeticTitle strong { display: block; margin-top: 8px; color: #eae5d2; font: 400 24px/1.2 Georgia, serif; letter-spacing: -.025em; }
+.boxArithmetic dl { display: grid; grid-template-columns: 1fr auto 1fr auto 1.3fr 1.65fr; gap: 10px 25px; align-items: center; margin: 0; }
+.boxArithmetic dl > div { display: flex; flex-direction: column-reverse; gap: 9px; align-items: center; text-align: center; }
+.boxArithmetic dt { color: #bdcdb4; font-size: 13px; line-height: 1.6; }
+.boxArithmetic dd { margin: 0; color: #f7eac6; font: 400 clamp(40px, 4vw, 57px)/1 Georgia, serif; letter-spacing: -.065em; }
+.boxArithmetic dl > span { margin-bottom: 24px; color: #93a37c; font: 400 25px/1 Georgia, serif; }
+.boxArithmetic .holoExpectation { border-left: 1px solid #7b8b6d66; padding-left: 24px; }
+.boxArithmetic .holoExpectation dd { color: #dfc580; }
+.boxArithmetic > p { grid-column: 2; max-width: 80ch; margin: 0; color: #acbfa5; font-size: 13px; line-height: 1.75; }
+.boxArithmetic a { color: #dfcc92; text-decoration: underline; text-underline-offset: 3px; white-space: nowrap; }
+.heroAffiliate { padding: 16px 0 20px; color: #afc0a8; font-size: 12px; line-height: 1.75; text-align: right; }
+.heroAffiliate a { color: #daceaa; text-decoration: underline; text-underline-offset: 3px; }
+.readingRail { background: #f7f4e9ed; backdrop-filter: blur(16px); border-bottom-color: #c7ccb9; }
+.railInner { width: min(1540px, calc(100% - 80px)); min-height: 66px; }
+.chapterLinks { gap: 25px; }
+.chapterLinks a { min-height: 65px; font-size: 13px; }
+.railBrand { color: #213b29; }
+.railCollection { border-radius: 3px; font-size: 13px; }
+.journeyEntrance { display: grid; grid-template-columns: 1.1fr 1fr 1fr 1fr; gap: 0; width: min(1440px, calc(100% - 80px)); margin: 0 auto; padding: 42px 0; border-bottom: 1px solid #cbd1bc; }
+.journeyEntrance > div { padding: 6px 32px 6px 0; }
+.journeyEntrance .eyebrow { color: #787851; font-size: 11px; }
+.journeyEntrance h2 { margin-top: 13px; font: 400 clamp(23px, 2.2vw, 32px)/1.15 Georgia, serif; letter-spacing: -.04em; }
+.journeyEntrance h2 em { color: #69754b; font-weight: 400; }
+.journeyEntrance > a { position: relative; display: block; min-width: 0; padding: 7px 27px 8px; border-left: 1px solid #cbd1bc; color: #233c29; text-decoration: none; transition: background .2s; }
+.journeyEntrance > a > span:first-child { display: block; margin-bottom: 12px; color: #7b7958; font: 11px/1.6 ui-monospace, SFMono-Regular, Consolas, monospace; letter-spacing: .07em; }
+.journeyEntrance strong { display: block; padding-right: 17px; font: 400 24px/1.2 Georgia, serif; letter-spacing: -.035em; }
+.journeyEntrance p:not(.eyebrow) { margin-top: 10px; color: #66705b; font-size: 14px; line-height: 1.75; }
+.journeyArrow { position: absolute; top: 39px; right: 13px; color: #8b7737; font-size: 20px; }
+.journeyEntrance > a:hover { background: #e7e9dc; }
+.productEntrance { width: min(1440px, calc(100% - 80px)); margin: 0 auto; }
+.opening { width: min(1440px, calc(100% - 80px)); padding-top: 50px; }
+.opening .prose { max-width: 900px; }
+.opening .prose :global(.article-body) > p:first-child { font-size: 26px; line-height: 1.6; }
+.chapter { width: min(1440px, calc(100% - 80px)); padding-block: 74px; border-bottom-color: #cbd1bc; }
+.chapterHeading { max-width: 900px; margin-bottom: 37px; }
+.chapterHeading > .eyebrow { font-size: 12px; letter-spacing: .13em; }
+.chapterHeading > .eyebrow span { width: 39px; height: 39px; border-radius: 50%; background: #e5e6d4; border-color: #babf9f; font-size: 13px; }
+.chapterHeading h2 { font-size: clamp(38px, 4.2vw, 59px); max-width: 24ch; line-height: 1.06; }
+.prose { max-width: 900px; }
+.prose :global(.article-body) { font-size: 18px; line-height: 1.9; }
+.narrative > [data-visual-exhibit] { border-radius: 10px; margin-block: 48px; }
+.narrative > [data-research-graphic] { border-radius: 10px; margin-block: 48px; }
+.narrative > [data-visual-exhibit] [data-product-photo] > a { border-radius: 5px; }
+.narrative > [data-visual-exhibit] [data-product-photo] > a > span:first-child { min-height: 330px; }
+.narrative > [data-visual-exhibit][data-layout="single"] [data-product-photo] > a > span:first-child { min-height: 445px; }
+.editionLab, .catalog, .population { border-radius: 10px; }
+.catalogCard { border-radius: 6px; overflow: hidden; box-shadow: 0 3px 10px #1b382807; transition: box-shadow .2s, border-color .2s; }
+.catalogCard:hover { border-color: #a5ad8a; box-shadow: 0 7px 22px #1b382815; }
+.filters :is(input, select) { font-size: 14px; border-radius: 4px; min-height: 48px; }
+.fullChecklist { margin-top: 35px; }
+.museumClosing { background: #10271d; }
+@media (min-width: 1600px) { .cinemaGrid { gap: 70px; }.cinematicHero .heroHeadline { font-size: 99px; } }
+@media (max-width: 1100px) { .cinemaInner, .railInner { width: calc(100% - 52px); }.cinemaGrid { grid-template-columns: minmax(0, .8fr) minmax(0, 1.25fr); gap: 30px; }.cinematicHero .heroHeadline { font-size: clamp(50px, 5.8vw, 69px); }.cinemaKicker { font-size: 11px; letter-spacing: .08em; }.cinemaActions { gap: 15px; }.cinemaActions .goldButton { padding-inline: 15px; gap: 10px; }.cinemaActions .heroTextLink { font-size: 13px; }.cinemaStandfirst { font-size: 15px; }.boxArithmetic { grid-template-columns: .85fr 3fr; gap: 17px 25px; }.boxArithmetic dl { gap: 10px 16px; }.journeyEntrance, .productEntrance, .opening, .chapter { width: calc(100% - 64px); }.journeyEntrance { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 22px 0; }.journeyEntrance > div { grid-column: 1 / -1; padding: 0; }.journeyEntrance h2 br { display: none; }.journeyEntrance h2 { margin-top: 8px; }.journeyEntrance > a:nth-child(2) { border-left: 0; padding-left: 0; } }
+@media (max-width: 760px) { .cinemaInner, .railInner { width: calc(100% - 38px); }.cinemaTopline { min-height: 57px; gap: 10px; }.cinemaTopline nav { font-size: 12px; gap: 8px; }.cinemaTopline .archiveNumber { font-size: 10px; max-width: 110px; text-align: right; line-height: 1.8; }.cinemaTopline .archiveNumber > span { display: none; }.cinemaGrid { display: flex; flex-direction: column; gap: 28px; padding-block: 24px 28px; }.cinemaGrid > :last-child { width: 100%; }.cinemaCopy { padding-bottom: 0; width: 100%; }.cinematicHero .heroHeadline { max-width: 15ch; font-size: clamp(44px, 9.5vw, 70px); margin-top: 14px; }.cinematicHero .heroHeadline br { display: none; }.cinemaKicker { font-size: 11px; }.cinemaDescription { max-width: 35ch; margin-top: 17px !important; font-size: 22px; }.cinemaStandfirst { max-width: 56ch; margin-top: 10px !important; font-size: 15px; line-height: 1.75; }.cinemaActions { margin-top: 20px; gap: 22px; }.storyEntrance { margin-top: 9px; min-height: 36px; }.cinemaByline { margin-top: 10px !important; font-size: 12px; }.boxArithmetic { grid-template-columns: 1fr; gap: 20px; padding-top: 23px; }.arithmeticTitle { display: flex; align-items: baseline; justify-content: space-between; gap: 18px; }.arithmeticTitle strong { font-size: 20px; margin: 0; }.arithmeticTitle strong br { display: none; }.arithmeticTitle > span { font-size: 10px; max-width: 12ch; }.boxArithmetic dl { grid-template-columns: 1fr auto 1fr auto 1.15fr 1.3fr; gap: 7px; }.boxArithmetic dd { font-size: 38px; }.boxArithmetic dt { font-size: 11px; line-height: 1.6; }.boxArithmetic dl > span { font-size: 18px; margin-bottom: 20px; }.boxArithmetic .holoExpectation { padding-left: 10px; }.boxArithmetic > p { grid-column: 1; font-size: 12px; }.heroAffiliate { padding-block: 14px 17px; text-align: left; font-size: 12px; }.journeyEntrance, .productEntrance, .opening, .chapter { width: calc(100% - 40px); }.journeyEntrance { padding-block: 30px; grid-template-columns: 1fr; gap: 14px; }.journeyEntrance > div { padding-bottom: 3px; }.journeyEntrance h2 { font-size: 28px; }.journeyEntrance > a { border-left: 0; border-top: 1px solid #cbd1bc; padding: 17px 27px 5px 0; }.journeyEntrance > a > span:first-child { font-size: 10px; margin-bottom: 7px; }.journeyEntrance strong { font-size: 25px; }.journeyEntrance p:not(.eyebrow) { margin-top: 7px; font-size: 14px; }.journeyArrow { top: 38px; right: 3px; }.opening { padding-top: 36px; }.opening .prose :global(.article-body) > p:first-child { font-size: 23px; }.chapter { padding-block: 48px; }.chapterHeading { margin-bottom: 26px; }.chapterHeading h2 { font-size: clamp(36px, 8vw, 47px); }.prose :global(.article-body) { font-size: 17px; }.narrative > [data-visual-exhibit], .narrative > [data-research-graphic] { margin-block: 33px; }.narrative > [data-visual-exhibit] [data-product-photo] > a > span:first-child { min-height: 300px; } }
+@media (max-width: 390px) { .cinemaInner { width: calc(100% - 30px); }.cinematicHero .heroHeadline { font-size: 43px; }.cinemaActions .goldButton { font-size: 13px; }.journeyEntrance, .productEntrance, .opening, .chapter { width: calc(100% - 34px); }.boxArithmetic dl { gap: 5px; }.boxArithmetic dd { font-size: 34px; } }
+@media (prefers-reduced-motion: reduce) { .readingRail { backdrop-filter: none; }.catalogCard, .journeyEntrance > a { transition: none; } }
+@media print { .cinematicHero { background: #fff; color: #173c28; }.cinematicHero::before, .cinemaActions, .storyEntrance, .journeyEntrance { display: none; }.cinemaInner, .productEntrance { width: 100%; }.cinemaGrid { grid-template-columns: 1fr 1.2fr; gap: 25px; padding-block: 25px; }.cinematicHero .heroHeadline { font-size: 44px; }.cinemaDescription { font-size: 19px; }.cinemaStandfirst { font-size: 12px; }.boxArithmetic { grid-template-columns: 1fr 3fr; }.boxArithmetic dd { font-size: 32px; }.chapter, .opening { width: 100%; }.chapter { padding-block: 28px; }.prose :global(.article-body) { font-size: 11pt; } }
+
+.boxArithmetic dl { grid-template-columns: 1fr 1fr 1.3fr 1.65fr; }
+.boxArithmetic dl > div { position: relative; }
+.boxArithmetic .mathOperator { position: absolute; top: 13px; right: -17px; color: #93a37c; font: 400 25px/1 Georgia, serif; }
+@media (max-width: 760px) {
+  /* The objects arrive immediately after the heading on a phone. */
+  .cinemaGrid { display: grid; grid-template-columns: minmax(0, 1fr); gap: 0; }
+  .cinemaCopy { display: contents; }
+  .cinemaKicker { grid-row: 1; }
+  .cinematicHero .heroHeadline { grid-row: 2; margin: 13px 0 23px; }
+  .cinemaGrid > :last-child { grid-row: 3; }
+  .cinemaDescription { grid-row: 4; margin-top: 25px !important; }
+  .cinemaStandfirst { grid-row: 5; }
+  .cinemaActions { grid-row: 6; }
+  .storyEntrance { grid-row: 7; width: fit-content; }
+  .cinemaByline { grid-row: 8; }
+  .boxArithmetic dl { grid-template-columns: 1fr 1fr 1.15fr 1.3fr; gap: 12px; }
+  .boxArithmetic .mathOperator { top: 10px; right: -12px; font-size: 18px; }
+}
+@media print { .boxArithmetic .mathOperator { color: #193424; } }

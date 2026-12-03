@@ -26,3 +26,5 @@ Photographs and artwork have individual rights and credits; the reference files 
 - [About Satoshi Finds](https://www.satoshifinds.org/about)
 - [Affiliate disclosure](https://www.satoshifinds.org/affiliate-disclosure)
 - [Sitemap](https://www.satoshifinds.org/sitemap.xml)
+
+- [Box and pack anatomy](https://www.satoshifinds.org/blog/english-1st-edition-base-set#product-anatomy): 36 packs, 11 cards per pack, 396 cards per box, approximate holo distribution, Machamp’s distribution exception and explicitly unverified original-product dimensions. Sources and calculations also appear in the JSON reference.

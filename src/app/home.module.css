@@ -328,11 +328,11 @@
 .museumFeature { background:#112c22; color:#f6f2e8; border-block:1px solid #70815d; }
 .museumFeatureInner { display:grid; grid-template-columns:1.05fr 1fr; align-items:center; gap:65px; padding-block:56px; }
 .museumFeatureCopy { min-width:0; }
-.museumFeature .eyebrow { color:#e1c97c; font-size:.6875rem; letter-spacing:.12em; }
+.museumFeature .eyebrow { color:#b8dfc8; font-size:.875rem; letter-spacing:.1em; }
 .museumFeature h2 { margin-top:20px; font:clamp(2.7rem,4.3vw,3.85rem)/1.07 Georgia,serif; letter-spacing:-.05em; }
 .museumFeature h2 em { color:#e1c97c; font-weight:400; }
-.museumFeatureCopy > p:not(.eyebrow) { max-width:49ch; margin-top:22px; color:#c3cfbd; font-size:.9375rem; line-height:1.85; }
-.museumFeatureFacts { display:flex; align-items:center; flex-wrap:wrap; gap:10px 23px; margin:24px 0 0; padding:18px 0; border-block:1px solid #52664b; list-style:none; color:#c6d0ba; font-size:.75rem; }
+.museumFeatureCopy > p:not(.eyebrow) { max-width:49ch; margin-top:22px; color:#d0ddcf; font-size:1rem; line-height:1.85; }
+.museumFeatureFacts { display:flex; align-items:center; flex-wrap:wrap; gap:10px 23px; margin:24px 0 0; padding:18px 0; border-block:1px solid #52664b; list-style:none; color:#d0ddcf; font-size:.875rem; }
 .museumFeatureFacts li { display:flex; align-items:baseline; gap:7px; }
 .museumFeatureFacts strong { color:#ead591; font:1.45rem/1 Georgia,serif; }
 .museumFeature .actions { margin-top:25px; gap:15px 23px; }
@@ -350,7 +350,7 @@
 @media(max-width:760px) {
   .museumFeatureInner { grid-template-columns:1fr; gap:32px; padding-block:38px; }
   .museumFeature h2 { font-size:clamp(2.7rem,7vw,3.4rem); }
-  .museumFeatureCopy > p:not(.eyebrow) { max-width:58ch; font-size:.9375rem; }
+  .museumFeatureCopy > p:not(.eyebrow) { max-width:58ch; font-size:1rem; }
   .museumFeature .museumFeatureArt { width:100%; max-width:620px; }
   .museumFeature .museumFeatureArt > figcaption { font-size:.75rem; }
 }

@@ -172,6 +172,25 @@
   text-decoration-thickness: 2px;
 }
 
+.sources .photoScope {
+  margin: 8px 0 17px;
+  padding: 12px 15px;
+  border-left: 2px solid #9a8040;
+  background: #eeefe3;
+  color: #42533d;
+  font-size: 16px;
+  line-height: 1.75;
+}
+
+.photoScope > span {
+  display: block;
+  margin-bottom: 4px;
+  color: #74612e;
+  font-size: 14px;
+  font-weight: 700;
+  line-height: 1.6;
+}
+
 .sources a:focus-visible,
 .note > summary:focus-visible {
   outline: 3px solid #a4792f;

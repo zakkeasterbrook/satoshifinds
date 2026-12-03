@@ -17,6 +17,28 @@ This is independent editorial research. Satoshi Finds does not sell the catalog 
 Satoshi Finds may earn a commission from qualifying purchases through shopping links. Editorial sources are cited separately. Marketplace search links are not offers from Satoshi Finds.
 [Affiliate disclosure](https://www.satoshifinds.org/affiliate-disclosure).
 
+## Booster box and pack anatomy
+
+[Explore the illustrated product exhibit](https://www.satoshifinds.org/blog/english-1st-edition-base-set#product-anatomy).
+
+| Measure | Documented quantity or stated limit |
+| --- | --- |
+| Packs per retail display | 36 |
+| Cards per pack | 11 |
+| Cards per display | 396, calculated as 36 × 11 |
+| Typical allocation | 5 commons, 3 uncommons, 2 Basic Energy and 1 rare slot; these groups do not specify physical pack order |
+| Holos in a normal pack | 0 or 1; the holo replaces the non-holo rare |
+| Historical holo rate | Approximately 1 per 3 packs, from Wizards’ approximate 1 per 33 cards |
+| Expected holos per display | Approximately 12; an arithmetic expectation, not a guaranteed collation |
+| Holo designs | 16 in the numbered set; 15 in the normal booster pool because the retail Machamp holo came through starter products |
+| Reverse-holo slots | None in this release |
+| Wrapper artworks | Charizard, Blastoise and Venusaur |
+| Original box, sealed-pack and shipping-carton dimensions | Not verified; modern accessory measurements are not substitutes |
+
+The historical rate is not a verified probability for a pack selected, weighed or resold today. No individual-card odds are inferred from the design counts. The JSON reference preserves each figure’s sources, confidence, calculation and scope.
+
+Sources: [Wizards’ original booster specification](https://web.archive.org/web/19991128072255/http://www.wizards.com:80/pokemon/Booster.asp), [PSA’s pack-composition guide](https://www.psacard.com/articles/articleview/8911/psa-set-registry-collecting-1999-poke-mon-1st-edition-gaming-card-base-series-started-all), [Heritage’s examined 36-pack box](https://comics.ha.com/itm/memorabilia/trading-cards/pokemon-1st-edition-base-set-sealed-booster-box-wizards-of-the-coast-1999-/a/7459-36071.s), [CGC’s Machamp distribution explanation](https://www.cgcgrading.com/news/articles/counterfeit-card-alert-disco-holo-test-print-charizard-2IUiUY3yhsnBAENd5h3Hs3/), and [PSA’s wrapper guide](https://www.psacard.com/info/tcg-pack-guide/pokemon).
+
 ## Numbered catalog
 
 | Number | Card | Rarity | Illustrator | Museum record |

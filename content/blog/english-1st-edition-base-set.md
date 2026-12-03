@@ -340,6 +340,15 @@ Featured holo: **Mewtwo 10/102**. [Original Wizards deck list](https://web.archi
 | 2 | Switch | 95/102 |
 | **60** | **Total cards** | |
 
+### See the format in motion
+
+PokeRev's recorded first-edition Base Set opening, published **March 10, 2024**, lets you follow the physical sequence from display box to foil wrapper to individual cards. Watch it as a record of that opening; its title's price belongs to its 2024 presentation. [PokeRev's original video](https://www.youtube.com/watch?v=EJcWaAnsvlg).
+
+```youtube
+id: EJcWaAnsvlg
+caption: A recorded collector opening shows the box, foil wrappers and cards in use. The video title reflects its 2024 presentation; it is not a current valuation or evidence that every box has the same contents.
+```
+
 ## The variants and errors that belong here
 
 Base Set becomes even more interesting when you slow down. The broad design is familiar, but the details record choices, corrections and imperfections in manufacturing. That history rewards careful observation. It also demands careful labels.
@@ -399,6 +408,14 @@ CGC's 2022 Ghost Stamp investigation links the unusual Pikachu to Shadowless ZAP
 Keep *likely* in that historical explanation. A plausible reconstruction from someone with production experience is valuable evidence; it is not a surviving worksheet for every printed sheet.
 
 Another boundary matters: CGC treats sheet sticking as damage, even when wet stamp ink transferred during manufacture. Likewise, a factory crimp or a major miscut needs proper identification; ordinary wear and mild off-centering should not acquire extravagant descriptions by default. [CGC's sheet-sticking policy](https://www.cgcgrading.com/news/articles/cgc-clarifies-stance-on-sheet-sticking-and-pok-mon-cards-2BVd4lRp9JFEjG4C3Tzxom/) and [error classification guide](https://www.cgcgrading.com/news/articles/error-card-types-7BTxQvTdkDljvlD4xAGVoR/)
+
+### Print lines, holo bleed and cards cut from sheets
+
+A print line can be a manufacturing defect and still count against a card's condition. Factory origin does not automatically make a feature a scarce, separately valued error. PSA's discussion of print defects distinguishes lines and unwanted ink from ordinary handling wear; its grading standards also consider a defect's effect on the whole card. A photograph alone does not assign a universal grade deduction. [PSA on print defects](https://www.psacard.com/articles/articleview/5705/do-your-cards-suffer-from-pd) · [Current grading standards](https://www.psacard.com/gradingstandards).
+
+*Holo bleed* describes foil showing outside its intended area. PSA announced in October 2021 that it had resumed grading TCG cards with that feature. CGC's error guide, updated in August 2025, distinguishes the general collector term from a sufficiently pronounced **insufficient-ink** error. Its pictured Zapdos example is from **Evolutions**, not 1999 Base Set. These references explain terminology and grading approaches; they do not establish a new first-edition Base Set variant or a guaranteed premium. [PSA's dated explanation and photographs](https://www.psacard.com/articles/articleview/10526/psa-resumes-grading-tcg-holo-bleeds) · [CGC's illustrated error guide](https://www.cgcgrading.com/news/articles/error-card-types-7BTxQvTdkDljvlD4xAGVoR/).
+
+Square corners require their own evidence. CGC's guide says it will not grade square-cut Wizards-era examples without provenance back to a Wizards employee because so many were cut from sheets outside the factory. A genuine printed sheet and a factory-finished individual card are different collecting identities. [CGC's square-cut policy](https://www.cgcgrading.com/news/articles/error-card-types-7BTxQvTdkDljvlD4xAGVoR/).
 
 ## What the headline cards actually sold for
 
@@ -482,6 +499,14 @@ For the remaining checklist entries, use the official report to search the exact
 
 A percentage needs the same care as a count. If you calculate a gem rate, the numerator and denominator must describe the same printing, the same grader, and the same snapshot. Decide whether the denominator includes authentic-only, half-grade, and qualified records, and disclose that choice. The result describes the submitted population. It cannot tell you the chance of finding a PSA 10 in an unopened pack.
 
+### What a PSA gem-mint rate can actually tell you
+
+For a clearly defined population, the calculation is **PSA 10 share = PSA 10 records ÷ all records in the stated counting scope × 100**. Record the exact card, printing, observation date and treatment of qualified, half-grade and authentic-only entries. This is a share of grading records, not the percentage of all factory-made cards that were perfect, and not the probability that an ungraded purchase will receive a 10. PSA explains both its population categories and the limits of what is recorded. [PSA population guidance](https://www.psacard.com/Pop/Search) · [PSA's definition of population](https://www.psacard.com/psasetregistry/glossary).
+
+**No defensible all-grade gem rate is available from this exhibit's current sixteen rows.** The observations contain PSA 8, 9 and 10 counts, but their all-grade totals are unverified. Adding those three columns would omit lower grades and produce a different denominator. We leave the rate unavailable rather than show a misleading percentage or use zero as a placeholder. Machamp also requires the specifically shadowless row, and a calculation must not combine Charizard's 123 from one source with a total from a different snapshot.
+
+If you obtain a complete, dated report for the exact variety, the [Population Lab](/tools/population) can calculate a share while retaining the denominator and source. A change between observations is a net change in the report; by itself, it does not identify newly discovered physical cards.
+
 ## Counterfeits, altered stamps and resealed packs
 
 Collecting knowledge should make a buyer more observant. It should not create the confidence to authenticate a major purchase from one blurry photo.
@@ -513,6 +538,12 @@ For a pack or box, ask for every side, seams, crimps, folds, damage and availabl
 Treat heavy, light and unweighed as claims to clarify. What was measured, how, and relative to which comparison packs? A seller who has never weighed a pack cannot speak for every previous owner. Satoshi Finds does not use a universal gram cutoff as a guarantee of either authenticity or a holographic pull.
 
 PSA's pack service examines originality and seal integrity, including evidence of resealing or restoration. For opaque wrappers, however, the label describes outside features and does not guarantee the contents. Its current guarantee terms also exclude unopened material. Read the live terms for the service you are relying on. [PSA pack grading](https://www.psacard.com/services/unopenedpackgrading) and [guarantee terms](https://www.psacard.com/financialguarantee)
+
+### A sealed case needs its own investigation
+
+The best-known warning came in January 2022. In a video released on January 13, Logan Paul described a reported **$3.5 million** purchase of a purported first-edition Base Set case; the recorded opening revealed G.I. Joe cards in place of the advertised Pokémon contents. Contemporary reporting documented the reveal. The amount describes the reported purchase, not a verified permanent loss or a value for a genuine case. [Paul's original video](https://www.youtube.com/watch?v=i8lmQ5Ls6bw) · [GameSpot's January 13 report](https://www.gamespot.com/articles/logan-paul-spent-3-5-million-on-fake-pokemon-cards/1100-6499638/).
+
+The lesson reaches beyond that incident: a shipping case, an individual display box and a loose pack are separate objects to examine. Record the outer labels, barcode or product code, seals, documented ownership and what any examiner actually inspected. A plausible exterior does not establish unseen contents. Keep the full case claim separate from the independently documented 36-pack display format, and do not infer a universal first-edition case configuration from a single photographed carton.
 
 ## Build a collection on your terms
 
@@ -574,6 +605,8 @@ Keep the collecting record with the object: number, printing, variant, condition
 For raw cards, choose a compatible soft sleeve and a supportive holder or binder system that does not force the card into place. Store the collection so that heavy objects cannot press against it. For graded cards, protect the outside of the holder from scratching and avoid a display position that exposes the collection to sustained sunlight or heat. The principles follow the [Library of Congress guidance on storage materials and environment](https://www.loc.gov/preservation/about/faqs/general.html); compatibility with an individual card or slab still needs checking.
 
 Before submitting a card, read the grader's current packing instructions, service terms and declared-value requirements. Estimate the full cost, including transport and any coverage you choose. Write down the purpose: authentication, a consistent set presentation, a sale requirement or preserving an especially important card. A hoped-for grade is not a storage plan, and a submission fee is not evidence that the outcome will justify the expense. Our [grading-cost guide](/blog/is-grading-pokemon-cards-worth-it) helps frame that decision.
+
+If “PSA rate” means the submission fee, that is a separate question from the gem-mint share discussed above. Check the [official service pricing](https://www.psacard.com/services/tradingcardgrading) for the current service level, fee, eligibility, maximum insured value and estimated turnaround. PSA's [coverage explanation](https://www.psacard.com/info/coverage) distinguishes the service-level limit from an automatic valuation guarantee and explains when a higher service tier may be required after grading. Those terms belong in the cost decision before the card is sent.
 
 **Supply links may be affiliate links.** Compare [standard soft card sleeves on Amazon]({{AFFILIATE:AMAZON:https://www.amazon.com/s?k=Ultra+PRO+Penny+Sleeves+standard+cards+100}}), [regular 3 × 4-inch top loaders on Amazon]({{AFFILIATE:AMAZON:https://www.amazon.com/s?k=BCW+3x4+Topload+Card+Holder+35pt}}), or [slab sleeves on eBay]({{EBAY:graded card slab sleeves resealable PSA}}). Check the manufacturer dimensions, thickness, quantity and material description before choosing. These are searches, not a claim that every result fits. For product-level distinctions, see our [sleeve and top-loader guide](/blog/best-card-sleeves-and-top-loaders-for-pokemon-cards).
 
