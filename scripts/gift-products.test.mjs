@@ -35,3 +35,12 @@ test("all products retain their exact search and distinct attribution, with appr
   }
   assert.equal(placements.size, catalogue.products.length);
 });
+
+test("the graded storage box searches for model 15449 and keeps the original catalog credit", () => {
+  const photos = JSON.parse(fs.readFileSync(new URL("../data/product-photos.json", import.meta.url), "utf8")).photos;
+  const box = photos.find((photo) => photo.id === "ultra-pro-graded-box");
+  assert.equal(box.catalogSearchQuery, "Ultra PRO 15449 Graded Card Box");
+  assert.match(box.destinationLabel, /search.*15449/i);
+  assert.equal(box.sourceUrl, "https://www.ebay.com/p/18041207273");
+  assert.equal(box.stockPhotoEvidence.sourceUrl, box.sourceUrl);
+});

@@ -5,7 +5,7 @@ import ProductPhoto from "../../components/ProductPhoto";
 import ShopExplorer from "../../components/ShopExplorer";
 import { buildAffiliateLink, ebayLink, withEbayPlacement } from "../../lib/affiliates";
 import { pageMetadata } from "../../lib/page-metadata";
-import { getProductPhoto, productPhotoLink } from "../../lib/product-photos";
+import { getProductPhoto, productPhotoLink, type ProductPhotoRecord } from "../../lib/product-photos";
 import { shopCategories, shopProducts, type ShopProduct } from "../../lib/shop-products";
 import { getShoppingPicks } from "../../lib/shopping-picks";
 import { breadcrumbJsonLd, collectionPageJsonLd } from "../../lib/structured-data";
@@ -17,7 +17,7 @@ const description = "Browse Pokémon gifts, binders, sleeves, card holders, grad
 
 export const metadata: Metadata = pageMetadata({ title, description, path: "/shop" });
 
-function ShopProductCard({ product }: { product: ShopProduct }) {
+function ShopProductCard({ product, photo }: { product: ShopProduct; photo: ProductPhotoRecord }) {
   const category = shopCategories.find((item) => item.id === product.category);
   const comparison = withEbayPlacement(ebayLink(product.ebayQuery), `shop-search-${product.id}`);
   const pick = product.shoppingPickId ? getShoppingPicks([product.shoppingPickId])[0] : undefined;
@@ -33,7 +33,7 @@ function ShopProductCard({ product }: { product: ShopProduct }) {
       <ProductPhoto id={product.id} name={product.name} placement="shop" className={styles.photo} compact showDisclosure={false} />
       <div className={styles.cardActions}>
         <div className={styles.merchants}>
-          <a
+          {!photo.catalogSearchQuery && <a
             href={comparison.href}
             rel={comparison.rel}
             target="_blank"
@@ -42,7 +42,7 @@ function ShopProductCard({ product }: { product: ShopProduct }) {
             data-growth="product_search"
             data-product-id={product.id}
             data-placement="shop"
-          >Compare other eBay listings</a>
+          >Compare other eBay listings</a>}
           {amazon && pick ? (
             <a
               href={amazon.href}
@@ -77,7 +77,7 @@ export default function ShopPage() {
     id: product.id,
     category: product.category,
     searchText: `${product.name} ${product.summary} ${product.id} ${photo.brand} ${photo.model} ${photo.variant}`,
-    card: <ShopProductCard key={product.id} product={product} />,
+    card: <ShopProductCard key={product.id} product={product} photo={photo} />,
   }));
 
   return (
@@ -102,7 +102,7 @@ export default function ShopPage() {
           </nav>
         </header>
         <aside className={styles.shoppingNote} aria-label="About these shopping links">
-          <p>The photo opens the pictured eBay product or offer. Use “Compare other eBay listings” for alternatives, and check the exact model, quantity, condition and delivery estimate.</p>
+          <p>The label below each photo tells you whether it opens a product page, an individual offer or a search for the pictured model. Check the model, quantity, condition and delivery estimate on eBay.</p>
           {hasEbayAffiliates || hasAmazonAffiliates ? (
             <p className={styles.disclosure}>
               {hasAmazonAffiliates ? "As an Amazon Associate I earn from qualifying purchases. " : ""}
