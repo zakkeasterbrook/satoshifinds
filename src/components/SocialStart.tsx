@@ -103,8 +103,15 @@ export default function SocialStart() {
         <p className={styles.eyebrow}>THE SATOSHI FINDS RESEARCH DESK</p>
         <h1>A closer look<br /><em>starts here.</em></h1>
         <p className={styles.deck}>Find the research behind the post. Explore the original images, follow the sources, and get to know what you collect.</p>
-        <Link className={styles.museumAction} href="/blog/english-1st-edition-base-set">Enter the Base Set museum</Link>
-        <nav className={styles.museumLinks} aria-label="Scans from the Pikachu and Luffy post"><Link href="/carddass/pages/7">See the 1996 Pikachu scan</Link><Link href="/research/1999-bandai-one-piece/pages/23">Compare the two 1999 Luffy cards</Link></nav>
+        <div className={styles.featureActions}>
+          <Link className={styles.museumAction} href="/luffy-files">The Luffy Files</Link>
+          <Link className={styles.museumAction} href="/blog/english-1st-edition-base-set">Enter the Base Set museum</Link>
+        </div>
+        <nav className={styles.museumLinks} aria-label="Card scans and checklists from our posts">
+          <Link href="/luffy-files/browse?promo=1">Browse Luffy promos</Link>
+          <Link href="/carddass/pages/7">See the 1996 Pikachu scan</Link>
+          <Link href="/research/1999-bandai-one-piece/pages/23">Compare the two 1999 Luffy cards</Link>
+        </nav>
       </header>
 
       {isDecemberInNewYork() && <DecemberGiftDesk placement="social-start" />}

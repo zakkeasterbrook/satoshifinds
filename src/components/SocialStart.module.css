@@ -19,6 +19,8 @@
 .museumCopy > p:not(.eyebrow) { margin-top:14px; color:var(--muted); font-size:1rem; line-height:1.7; }
 .museumAction { box-sizing:border-box; display:inline-flex; align-items:center; justify-content:center; min-height:48px; max-width:100%; margin-top:20px; padding:12px 18px; border:1px solid #183b2c; border-radius:3px; background:#183b2c; color:#f5f2e9; font-size:1rem; line-height:1.5; font-weight:700; text-align:center; }
 .museumAction:hover { background:#204733; }
+.featureActions { display:flex; flex-wrap:wrap; gap:8px 12px; margin-top:20px; }
+.featureActions .museumAction { margin-top:0; }
 .museumLinks { display:flex; flex-wrap:wrap; gap:0 20px; margin-top:12px; }
 .museumLinks a { display:inline-flex; align-items:center; min-height:44px; font-size:.9375rem; line-height:1.5; text-decoration:underline; }
 .museum a:focus-visible { outline:3px solid #a45630; outline-offset:4px; }
