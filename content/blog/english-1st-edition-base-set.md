@@ -379,7 +379,7 @@ The best way to learn these distinctions is to compare verified examples at the 
 | Caterpie 45/102, Metapod 54/102 and Vulpix 68/102 | The health display | These early examples place HP before the number |
 | Voltorb 67/102 | The descriptive text | Its wording uses Monster Ball, an interesting period detail |
 
-Dragonair's attribution appears in [CGC's first-edition catalog](https://www.cgccards.com/population-report/tcg/pok%C3%A9mon/2/original%20series/1014/base-set---1st-edition---english/16990/); the Vulpix distinction is covered by [PSA's error guide](https://www.psacard.com/info/tcg/pokemon-error-guide). The remaining observations can be read directly on the catalog scans of [Kakuna](https://assets.tcgdex.net/en/base/base1/33/high.webp), [Bulbasaur](https://assets.tcgdex.net/en/base/base1/44/high.webp), [Caterpie](https://assets.tcgdex.net/en/base/base1/45/high.webp), [Metapod](https://assets.tcgdex.net/en/base/base1/54/high.webp), [Vulpix](https://assets.tcgdex.net/en/base/base1/68/high.webp), and [Voltorb](https://assets.tcgdex.net/en/base/base1/67/high.webp).
+Dragonair's attribution comes from CGC's first-edition catalog, whose page did not load when we re-checked it on December 3, 2026, so treat that single entry as unverified until the page can be re-read; the Vulpix distinction is covered by [PSA's error guide](https://www.psacard.com/info/tcg/pokemon-error-guide). The remaining observations can be read directly on the catalog scans of [Kakuna](https://assets.tcgdex.net/en/base/base1/33/high.webp), [Bulbasaur](https://assets.tcgdex.net/en/base/base1/44/high.webp), [Caterpie](https://assets.tcgdex.net/en/base/base1/45/high.webp), [Metapod](https://assets.tcgdex.net/en/base/base1/54/high.webp), [Vulpix](https://assets.tcgdex.net/en/base/base1/68/high.webp), and [Voltorb](https://assets.tcgdex.net/en/base/base1/67/high.webp).
 
 The early template quirks are especially good museum details because anyone can find them. Their presence alone does not establish that an individual copy is unusually scarce. Vulpix's HP order, for example, continued into ordinary Unlimited material before a later correction. [CGC's Base Set variant overview](https://www.cgcgrading.com/news/articles/pokemon-variants-LVgyPfC5KQ5dcQeg14B5I/)
 
@@ -397,7 +397,7 @@ These belong in the wider Base Set story, but their printing must stay visible:
 | Ninetales black flames | An Unlimited art variant; dark flames are already normal in the early artwork |
 | Zapdos missing/corrected foil | **Fossil, not Base Set** |
 
-The scope is documented in [PSA's error guide](https://www.psacard.com/info/tcg/pokemon-error-guide), [CGC's Unlimited catalog](https://www.cgccards.com/population-report/tcg/pok%C3%A9mon/2/original-series/1014/base-set-unlimited/18936/?populationID=470883), [CGC's variant overview](https://www.cgcgrading.com/news/articles/pokemon-variants-LVgyPfC5KQ5dcQeg14B5I/), and its [Ninetales comparison](https://www.cgcgrading.com/news/articles/pokemon-ninetales-variant-61UWZMoFcSTlfc55eRqvwL/).
+The scope is documented in [PSA's error guide](https://www.psacard.com/info/tcg/pokemon-error-guide), [CGC's variant overview](https://www.cgcgrading.com/news/articles/pokemon-variants-LVgyPfC5KQ5dcQeg14B5I/), and its [Ninetales comparison](https://www.cgcgrading.com/news/articles/pokemon-ninetales-variant-61UWZMoFcSTlfc55eRqvwL/).
 
 This is more than catalog housekeeping. A genuine error from the wrong printing is still the wrong answer to a buyer's question.
 
@@ -583,7 +583,7 @@ Use the catalog’s shopping links to find candidates and its source links to ch
 
 Treat those searches as starting identities, then narrow the grade, condition, wrapper artwork or other details to your actual target. Search engines can return wrong editions, empty packaging, replicas and unrelated modern products. The photographs and item description must agree with the claim before the price becomes useful.
 
-Public sold pages can also conceal the actual accepted Best Offer amount. Where available, eBay's Product Research records the accepted price. Our [sold-comparison method](/blog/how-to-value-pokemon-cards-ebay-sold-listings) explains how to keep that ambiguity out of a price average. [eBay Product Research](https://www.ebay.com/help/selling/selling-tools/terapeak?id=4853)
+Public sold pages can also conceal the actual accepted Best Offer amount. Where available, eBay's Product Research records the accepted price. Our [sold-comparison method](/blog/how-to-value-pokemon-cards-ebay-sold-listings) explains how to keep that ambiguity out of a price average. (Product Research is eBay's Terapeak tool; its help page moved, so we no longer link a stale address.)
 
 
 The pleasure of this set does not depend on owning the largest auction result. It can be the moment the last Trainer fills a page, the first time you notice an artist’s signature in the printed credit, or the way a familiar holo catches the light again. A strong collection has a clear scope, evidence behind its purchases, and a reason for existing that belongs to its owner.
@@ -663,6 +663,16 @@ The pack grade concerns the packaged object. It does not transfer a grade to the
 ### What is my first-edition card worth today?
 
 Begin with an exact identity and a condition assessment, then assemble recent verified sales for genuinely comparable objects. A different grade, variety, auction date or fee convention can change the comparison. The ten documented transactions in this article show how to keep the evidence attached to a number; they do not supply a current quote for every card in the index.
+
+**Keep reading**
+
+- [The Complete Guide to 1st Edition Pokémon Cards](/blog/complete-guide-to-1st-edition-pokemon-cards): the wider first-edition story beyond Base Set.
+- [How to spot fake vintage Pokémon cards](/blog/how-to-spot-fake-vintage-pokemon-cards): authentication habits to use before you buy.
+- [How to check a PSA Pokémon slab before you buy](/blog/how-to-verify-psa-graded-pokemon-cards-before-buying): verify a certificate number the way the ledger above lists them.
+- [PSA Pop 1 is not one of one](/blog/how-to-read-psa-population-reports): how to read the population figures in the table above.
+- [PSA vs CGC vs TAG for Pokémon cards](/blog/psa-vs-cgc-vs-tag-grading-pokemon-cards): choosing a grader.
+- [No Rarity Japanese Base Set](/blog/no-rarity-japanese-base-set-pokemon-cards): the Japanese cards that came first.
+- [How to store vintage Pokémon cards](/blog/how-to-store-vintage-pokemon-cards): protect a card before you grade it.
 
 ## Sources, method and the questions still open
 
