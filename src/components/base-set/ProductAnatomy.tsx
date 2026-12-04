@@ -27,13 +27,13 @@ function CardExample({ number }: { number: number }) {
   const placement = `base-set-anatomy-example-${number}`;
   const source = productPhotoLink(photo, placement);
   return <div className={styles.cardExample} data-example-card={number}>
-    <a className={styles.examplePhoto} href={source.href} target="_blank" rel={source.rel} style={{ "--example-native-width": `${photo.width}px`, "--example-native-height": `${photo.height}px` } as CSSProperties} aria-label={`View the pictured ${card.name}, ${number}/102, on eBay (opens in a new tab)`} data-product-photo={photo.id} data-product-id={photo.id} data-growth="product_photo" data-placement={placement}>
+    <a className={styles.examplePhoto} href={source.href} target="_blank" rel={source.rel} style={{ "--example-native-width": `${photo.width}px`, "--example-native-height": `${photo.height}px` } as CSSProperties} aria-label={`${photo.catalogSearchQuery ? "Compare listings for" : "View the pictured"} ${card.name}, ${number}/102, on eBay (opens in a new tab)`} data-product-photo={photo.id} data-product-id={photo.id} data-growth="product_photo" data-placement={placement}>
       <span className={styles.exampleFrame}>
         {/* Full approved source photograph, contained and never enlarged past its registered dimensions. */}
         {/* eslint-disable-next-line @next/next/no-img-element */}
         <img src={photo.src} alt={photo.alt} width={photo.width} height={photo.height} loading="lazy" decoding="async" />
       </span>
-      <span className={styles.photoSource}>eBay source ↗</span>
+      <span className={styles.photoSource}>{photo.catalogSearchQuery ? "Compare eBay listings" : "eBay source"} ↗</span>
     </a>
     <strong className={styles.exampleName}>{card.name}</strong>
     <span className={styles.exampleNumber}>{number}/102</span>

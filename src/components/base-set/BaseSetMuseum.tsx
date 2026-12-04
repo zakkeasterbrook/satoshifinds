@@ -23,6 +23,7 @@ import StarterExperience, { type StarterSpecimens } from "./StarterExperience";
 import AmbientElements from "./AmbientElements";
 import CardBackExhibit from "./CardBackExhibit";
 import CardColorGuide from "./CardColorGuide";
+import { baseSetCardSearch } from "../../lib/base-set-buying-desk.mjs";
 import BuyingDesk from "./BuyingDesk";
 import ShoppingPicks from "../ShoppingPicks";
 import { CollectionScopeSidebar, CollectorNotes } from "./CollectorFieldNotes";
@@ -110,10 +111,12 @@ function buildCards(): MuseumCard[] {
   return cardData.map((card) => {
     const number = String(card.number).padStart(3, "0");
     const photo = getProductPhoto(card.photoId);
-    const query = photo?.catalogSearchQuery || `Pokemon 1999 Base Set 1st Edition ${card.name} ${card.number}/102 English${card.number === 8 ? " Shadowless" : ""}`;
+    const catalogSearchQuery = photo?.catalogSearchQuery;
+    const query = baseSetCardSearch({ ...card, catalogSearchQuery });
     return {
       number: card.number,
       name: card.name,
+      catalogSearchQuery,
       rarity: card.rarity,
       type: card.type,
       category: card.category,
@@ -258,7 +261,7 @@ function ChapterContent({ section, post, cards }: { section: ArticleSection; pos
       throw new Error(`Unrecognized museum visual: ${segment.kind}`);
     })}
     <CollectorNotes chapterId={section.id} />
-    {section.id === BUYING_ID ? <BuyingDesk paths={buildBuyingPaths()} cards={cards.map(({ number, name }) => ({ number, name }))} /> : null}
+    {section.id === BUYING_ID ? <BuyingDesk paths={buildBuyingPaths()} cards={cards.map(({ number, name, catalogSearchQuery }) => ({ number, name, catalogSearchQuery }))} /> : null}
     {section.id === SOURCES_ID ? <ReferenceDownloads /> : null}
     {section.id === PACKAGING_ID ? <div className={styles.downloadShelf}><a href="/downloads/base-set/original-theme-decks.json" download><span>JSON · BLACKOUT, BRUSHFIRE, OVERGROWTH &amp; ZAP!</span><strong>Download the four original deck lists</strong><span aria-hidden="true">↓</span></a></div> : null}
   </div>;

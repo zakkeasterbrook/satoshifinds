@@ -11,6 +11,7 @@ export type MuseumPhoto = {
 };
 
 export type MuseumCard = {
+  catalogSearchQuery?: string;
   number: number;
   name: string;
   rarity: string;

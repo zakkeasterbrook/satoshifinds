@@ -1,7 +1,8 @@
 import cards from "../../../../../data/base-set/cards.json";
 import fieldGuide from "../../../../../data/base-set/collector-field-guide.json";
 import { ebayLink, ebaySoldLink, withEbayPlacement } from "../../../../lib/affiliates";
-import { buildBuyingDeskQuery } from "../../../../lib/base-set-buying-desk.mjs";
+import { getProductPhoto } from "../../../../lib/product-photos";
+import { baseSetCardSearch, buildBuyingDeskQuery } from "../../../../lib/base-set-buying-desk.mjs";
 import { siteOrigin } from "../../../../lib/site";
 
 /** Public search destinations, generated at build time; this route never retrieves inventory. */
@@ -43,8 +44,7 @@ export function GET() {
     },
     cards: cards.map((card) => {
       const number = String(card.number).padStart(3, "0");
-      // Identical identity and Machamp qualification to the museum card catalog.
-      const query = `Pokemon 1999 Base Set 1st Edition ${card.name} ${card.number}/102 English${card.number === 8 ? " Shadowless" : ""}`;
+      const query = baseSetCardSearch({ ...card, catalogSearchQuery: getProductPhoto(card.photoId)?.catalogSearchQuery });
       return {
         id: `pokemon-base1-en-first-${number}`,
         number: card.number,

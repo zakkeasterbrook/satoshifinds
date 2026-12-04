@@ -62,7 +62,7 @@ const picks: readonly ShoppingPick[] = [
     amazonUrl: "https://www.amazon.com/dp/B0H7818YHY",
     amazonLinkType: "product",
     ebayQuery: "Pokemon 30th Celebration Binder Collection sealed",
-    guideHref: "/blog/pokemon-gifts-for-kids-2026#30th-celebration-binder-collection-check-the-release-status",
+    guideHref: "/blog/pokemon-gifts-for-kids-2026#30th-celebration-binder-collection-check-stock-and-dispatch",
     guideLabel: "See what is in the collection",
     sourceUrls: ["https://www.pokemon.com/us/pokemon-tcg/product-gallery/30th-celebration-binder-collection", "https://www.target.com/p/-/A-1010892074", "https://us.amazon.com/Pok%C3%A9mon-TCG-Celebration-Binder-Collection/dp/B0H7818YHY"],
   },

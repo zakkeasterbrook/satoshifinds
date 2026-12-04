@@ -18,7 +18,7 @@ heroAlt: "Red and silver wrapped presents with white and red ribbons arranged on
 
 This guide compares documented product contents and gift suitability, with sources checked on **December 4, 2026**. Shopping links are starting points for comparison: check the exact edition, seller, condition, total price and delivery estimate before ordering. Stock and checkout prices can change.
 
-The Amazon links below open search results, which may include other products, preorders or incomplete items. Use the product details in each section to match the listing; a search result does not establish stock or authenticity.
+Links labeled “Search Amazon” open search results. The Binder Collection links to its Amazon product page. Check the selected seller and contents before ordering.
 
 ## Choose a gift in one minute
 
@@ -97,7 +97,9 @@ The [Binder Collection](https://www.pokemon.com/us/pokemon-tcg/product-gallery/3
 
 Pokémon's official [Binder Collection product page](https://www.pokemon.com/us/pokemon-tcg/product-gallery/30th-celebration-binder-collection) lists a US launch of **December 4, 2026**, at the Pokémon Center and where Pokémon TCG products are sold. A launch date is not a delivery date. Confirm that the seller has stock ready to dispatch, and read the arrival estimate for your address before you rely on Christmas delivery.
 
-[Search Amazon for the 30th Celebration Binder Collection]({{AFFILIATE:AMAZON:https://www.amazon.com/s?k=Pokemon+TCG+30th+Celebration+Binder+Collection}}). Check that both the binder and five packs are included, and read the stock and dispatch terms.
+The sealed US product is model **10-10450-108**. If the listing shows loose pages, an empty binder or a box that has already been opened, check which contents the seller will send. For store pickup, wait for confirmation that the order is ready before making the trip. [Best Buy’s product specifications, SKU 6685568](https://www.bestbuy.com/product/pokemon-30th-celebration-binder-collection/6685568)
+
+[View the 30th Celebration Binder Collection on Amazon]({{AFFILIATE:AMAZON:https://www.amazon.com/dp/B0H7818YHY}}) or [compare the pictured binder collection and eBay listings](/shop#shop-30th-binder-collection).
 
 ## Buying for a beginner: choose a game they can actually start
 

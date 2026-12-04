@@ -90,7 +90,7 @@ export function ResearchGraphic({ graphic }: { graphic: ResearchGraphicPlacement
     <a className={styles.imageLink} href={asset.png} target="_blank" rel="noopener noreferrer" aria-label={`Open full-size graphic: ${asset.title}`}>
       {/* The native export stays available for close reading and sharing. */}
       {/* eslint-disable-next-line @next/next/no-img-element */}
-      <img src={asset.png} alt={asset.alt} width={asset.width} height={asset.height} loading="lazy" decoding="async" />
+      <img src={asset.svg} alt={asset.alt} width={asset.width} height={asset.height} loading="lazy" decoding="async" />
     </a>
     <figcaption className={styles.caption}>
       <p id={captionId}>{asset.caption}</p>
