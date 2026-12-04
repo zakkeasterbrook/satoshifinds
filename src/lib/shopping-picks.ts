@@ -58,7 +58,7 @@ const picks: readonly ShoppingPick[] = [
     name: "Pokémon 30th Celebration Binder Collection",
     bestFor: "Opening packs and organizing cards",
     reason: "A 9-pocket binder and five booster packs combine something to open with somewhere to start a collection.",
-    consideration: "US street date listed as December 4, 2026 (checked December 2). Confirm the sealed contents, preorder status and delivery estimate.",
+    consideration: "Official US launch: December 4, 2026 (pokemon.com, checked December 4). Confirm the sealed contents, preorder status and delivery estimate.",
     amazonUrl: "https://www.amazon.com/dp/B0H7818YHY",
     amazonLinkType: "product",
     ebayQuery: "Pokemon 30th Celebration Binder Collection sealed",

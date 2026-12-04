@@ -57,7 +57,7 @@ counts += T(38, 991, "Compare the extras and full checkout total.", { size: 27, 
 counts += T(38, 1038, `Published contents · checked ${catalogue.checked}`, { size: 22, fill: C.muted });
 write("pack-counts", "How many packs?", countAlt, 1070, counts,
   items.flatMap((item) => item.sourceUrls),
-  "Original chart by Satoshi Finds, using the published product contents linked in this guide (checked December 2, 2026). Bars compare booster-pack counts only. They do not compare prices, stock, pull odds or expected value. The ETB shown is the standard nine-pack edition.");
+  "Original chart by Satoshi Finds, using the published product contents linked in this guide (checked December 4, 2026). Bars compare booster-pack counts only. They do not compare prices, stock, pull odds or expected value. The ETB shown is the standard nine-pack edition.");
 
 const centerSource = "https://www.pokemon.com/uk/pokemon-tcg/product-gallery/30th-celebration-pokemon-center-elite-trainer-box";
 const standard = products.get("30th-elite-trainer-box");
@@ -88,4 +88,4 @@ edition += T(38, 1044, "A product photo is not authentication.", { size: 29, wei
 edition += T(38, 1090, `Original buying checklist · checked ${catalogue.checked}`, { size: 22, fill: C.muted });
 write("edition-checklist", "Match the exact gift.", editionAlt, 1120, edition,
   [...standard.sourceUrls, centerSource, products.get("30th-sylveon-box").officialUrl],
-  "Original diagram by Satoshi Finds. Standard and Pokémon Center ETB pack/promo counts follow the official product pages linked in this guide (checked December 2, 2026). The remaining prompts are an editorial listing checklist. No product photography or card artwork is reproduced.");
+  "Original diagram by Satoshi Finds. Standard and Pokémon Center ETB pack/promo counts follow the official product pages linked in this guide (checked December 4, 2026). The remaining prompts are an editorial listing checklist. No product photography or card artwork is reproduced.");
