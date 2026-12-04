@@ -16,3 +16,22 @@ test('invalid dates and dangerous URL schemes do not publish',t=>{const f=fixtur
 test('book pages, per-object writing, and relative sources stay inside the project',t=>{const f=fixture(t);fs.writeFileSync(path.join(f.folder,'pages.json'),JSON.stringify([{title:'Chapter one',image:'assets/Front.png',text:'Searchable original page text'}]));fs.writeFileSync(path.join(f.folder,'object.md'),'Object-specific research.');f.data.book={pages:'pages.json'};f.data.sources=[{title:'A scan',url:'assets/Back.png'}];f.cards[0].report='object.md';f.write();const p=readProjects(f.root)[0];assert.equal(p.book.pages[0].number,1);assert.equal(p.cards[0].content,'Object-specific research.');assert.equal(p.sources[0].url,'/_projects/test-report/assets/Back.png')});
 test('removing a folder removes its generated routes and assets',t=>{const f=fixture(t);prepareProjects(f.root);fs.rmSync(f.folder,{recursive:true});assert.deepEqual(prepareProjects(f.root),[]);assert.ok(!fs.existsSync(path.join(f.root,'public/_projects/test-report')))});
 test('project slugs cannot silently shadow existing published stories',t=>{const f=fixture(t);fs.mkdirSync(path.join(f.root,'content/reports'),{recursive:true});fs.writeFileSync(path.join(f.root,'content/reports/test-report.md'),'---\ntitle: Existing story\ndraft: false\n---\nExisting writing.');assert.throws(()=>readProjects(f.root),/already uses this slug/)});
+
+test('text-only card records retain their documented evidence and omit missing scans', (t) => {
+ const f = fixture(t);
+ const card = f.cards[0];
+ card.front = '';
+ card.back = '';
+ card.frontUnavailable = true;
+ f.write();
+ assert.throws(() => readProjects(f.root), /evidence note and sources/);
+ card.note = 'The checklist documents this card. No front photograph is available.';
+ card.sources = [{ title: 'Checklist', url: 'https://example.org/checklist' }];
+ f.write();
+ const [published] = readProjects(f.root)[0].cards;
+ assert.equal(published.front, '');
+ assert.equal(published.note, card.note);
+ delete card.frontUnavailable;
+ f.write();
+ assert.throws(() => readProjects(f.root), /front: expected nonempty text/);
+});

@@ -3,6 +3,7 @@ import path from 'node:path';
 import { unified } from 'unified';
 import remarkParse from 'remark-parse';
 import matter from 'gray-matter';
+import { prepareOnePieceBook } from './prepare-one-piece-book.mjs';
 const slugPattern=/^[a-z0-9]+(?:-[a-z0-9]+)*$/;
 const parser=unified().use(remarkParse);
 const own=(o,k)=>Object.prototype.hasOwnProperty.call(o,k);
@@ -18,6 +19,7 @@ function regularFile(root,relative,label){
 }
 function walkFiles(root){if(!fs.existsSync(root))return [];return fs.readdirSync(root,{withFileTypes:true}).flatMap(e=>{if(e.isSymbolicLink())throw Error(`${path.join(root,e.name)}: symbolic links are not supported.`);return e.isDirectory()?walkFiles(path.join(root,e.name)):[path.join(root,e.name)]})}
 export function readProjects(root=process.cwd()){
+ prepareOnePieceBook(root);
  const base=path.join(root,'content/projects');if(!fs.existsSync(base))return [];
  const projects=[];
  for(const entry of fs.readdirSync(base,{withFileTypes:true}).sort((a,b)=>a.name.localeCompare(b.name))){
@@ -45,9 +47,12 @@ export function readProjects(root=process.cwd()){
   if(data.cards&&!fs.existsSync(path.join(folder,cardFile)))throw Error(`${prefix}: configured cards file does not exist.`);
   const cards=list(rawCards,`${prefix} cards`).map((c,i)=>{
    if(!slugPattern.test(c?.id||''))throw Error(`${prefix} cards[${i}]: id must be lowercase words/numbers separated by hyphens.`);
+   if (c.frontUnavailable === true && (!c.note?.trim() || !Array.isArray(c.sources) || !c.sources.length)) {
+    throw Error(`${prefix} card ${c.id}: a record without a front scan needs an evidence note and sources.`);
+   }
    if(parts.length&&!parts.some(p=>p.id===c.part))throw Error(`${prefix} card ${c.id}: part must match a project part id.`);
    for(const k of ['frontRotation','backRotation'])if(c[k]!==undefined&&![0,180].includes(c[k]))throw Error(`${prefix} card ${c.id}: ${k} currently supports 0 or 180.`);
-   return {id:c.id,title:text(c.title,`${prefix} card ${c.id} title`),number:text(c.number,`${prefix} card number`,true),part:c.part||'',front:asset(c.front,`${c.id} front`),back:asset(c.back,`${c.id} back`,true),frontRotation:c.frontRotation||0,backRotation:c.backRotation||0,note:text(c.note,`${prefix} card note`,true),tags:list(c.tags,`${prefix} card tags`).map(t=>text(t,`${prefix} tag`)),sources:sources(c.sources,`${c.id} sources`),content:c.report?markdown(c.report,`${c.id} report`):''};
+   return {id:c.id,title:text(c.title,`${prefix} card ${c.id} title`),number:text(c.number,`${prefix} card number`,true),part:c.part||'',front:asset(c.front,`${c.id} front`,c.frontUnavailable===true),back:asset(c.back,`${c.id} back`,true),frontRotation:c.frontRotation||0,backRotation:c.backRotation||0,note:text(c.note,`${prefix} card note`,true),tags:list(c.tags,`${prefix} card tags`).map(t=>text(t,`${prefix} tag`)),sources:sources(c.sources,`${c.id} sources`),content:c.report?markdown(c.report,`${c.id} report`):''};
   });
   if(new Set(cards.map(c=>c.id)).size!==cards.length)throw Error(`${prefix}: duplicate card IDs.`);
   const figures=(value,where)=>list(value,`${prefix} ${where}`).map((v,i)=>{if(v.part&&!parts.some(p=>p.id===v.part))throw Error(`${prefix} ${where}: unknown part ${v.part}`);return {title:text(v.title,`${prefix} ${where}[${i}] title`),src:asset(v.src,`${where}[${i}] image`),alt:text(v.alt,`${prefix} ${where} alt`,true)||v.title,caption:text(v.caption,`${prefix} ${where} caption`,true),thumbnail:asset(v.thumbnail,`${where} thumbnail`,true),part:v.part||'',download:asset(v.download,`${where} download`,true)}});

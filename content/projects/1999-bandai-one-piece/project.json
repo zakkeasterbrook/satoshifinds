@@ -1,0 +1,385 @@
+{
+  "schemaVersion": 1,
+  "draft": false,
+  "title": "1999 One Piece: The First Bandai Cards",
+  "excerpt": "Explore Bandai’s first 42 One Piece vending cards, the Jump Festa Luffy promo and early cinema cards through original scans and a 63-page research book.",
+  "date": "2026-10-08",
+  "updated": "2026-12-04",
+  "category": "One Piece",
+  "topics": [
+    "One Piece",
+    "Bandai",
+    "Carddass",
+    "Hyper Battle",
+    "1999",
+    "Jump Festa"
+  ],
+  "kind": "Collection study",
+  "version": "Research edition 4",
+  "cover": "assets/cover.webp",
+  "coverAlt": "Original C01 Luffy and C-J1 Jump Festa card photographs beside the Satoshi Finds 1999 One Piece title",
+  "report": "report.md",
+  "cards": "cards.json",
+  "parts": [
+    {
+      "id": "first-stage",
+      "title": "First Stage · 42 cards",
+      "description": "November 1999 vending release"
+    },
+    {
+      "id": "1999-promos",
+      "title": "C-J1 · Jump Festa",
+      "description": "December 18–19, 1999"
+    },
+    {
+      "id": "1999-imprint",
+      "title": "S-T1 · Cinema promo",
+      "description": "1999 imprint; distribution date unresolved"
+    },
+    {
+      "id": "later-promos",
+      "title": "Later promo dossiers",
+      "description": "C-E1, C-E2, C-E3, S-E1, C-T1 and C-EC1"
+    },
+    {
+      "id": "pandaman",
+      "title": "C-J2 + C-J3 · Pandaman",
+      "description": "Two separate promo records; C-J3 pictured"
+    }
+  ],
+  "setImages": [
+    {
+      "title": "All 42 First Stage fronts",
+      "part": "first-stage",
+      "src": "assets/first-stage-all-42.jpg",
+      "thumbnail": "assets/first-stage-preview.webp",
+      "download": "assets/first-stage-all-42.jpg",
+      "alt": "All 42 original First Stage card fronts in numerical order",
+      "caption": "C01–C34 and S01–S08. Six prism designs and 36 normal designs. This is the First Stage checklist, not the count including promos. Actual archive scans; original proportions preserved."
+    }
+  ],
+  "visuals": [],
+  "sources": [
+    {
+      "title": "[1] Card Check Box",
+      "url": "https://cardcheckbox.com/a06a-bandai-2/chb-onepiece.html",
+      "note": "Japanese product chronology and identifiers"
+    },
+    {
+      "title": "[2] Juggernauts TCG Catalogue",
+      "url": "https://ss1.xrea.com/card.g1.xrea.com/t2/tbc08hou.html",
+      "note": "Contemporary catalogue last updated January 28, 2002; month conflicts retained"
+    },
+    {
+      "title": "[3] First Stage Bandai vending display",
+      "url": "https://grandlinewiki.net/images/tcg/hyperbattle/1ststagelg.png",
+      "note": "Original printed product evidence; archived scan credited to OnePieceCollection.fr"
+    },
+    {
+      "title": "[4] Suruga-ya event guidebook record",
+      "url": "https://www.suruga-ya.jp/product/detail/185178539",
+      "note": "Jump Festa 2000 guidebook; dates December 18–19, 1999"
+    },
+    {
+      "title": "[5] Yahoo! Auctions g1223279938",
+      "url": "https://auctions.yahoo.co.jp/jp/auction/g1223279938",
+      "note": "Photographed giveaway presentation and seller provenance statement"
+    },
+    {
+      "title": "[6] eBay 257751474805",
+      "url": "https://www.ebay.com/itm/257751474805",
+      "note": "C-J1 front and reverse photographs; seller jacksond20"
+    },
+    {
+      "title": "[7] Weekly Shonen Jump No. 6 of 1998",
+      "url": "https://www.ebay.com/itm/278166881075",
+      "note": "Magazine and character card page photographs in a secondary sales record"
+    },
+    {
+      "title": "[8] Official One Piece episode record",
+      "url": "https://one-piece.com/anime/1/index.html",
+      "note": "TV episode 1 broadcast date"
+    },
+    {
+      "title": "[9] Grand Line Wiki Hyper Battle overview",
+      "url": "https://grandlinewiki.net/tcg/carddasshyper.html",
+      "note": "Collector checklist, promo directory and release context; not uniformly error free"
+    },
+    {
+      "title": "[10] PSA certification 148671360",
+      "url": "https://www.psacard.com/cert/148671360/psa",
+      "note": "Paired C01 specimen photographs and identification"
+    },
+    {
+      "title": "[11] Dream Hobby Japanese merchandise list",
+      "url": "https://dream-hobby.hatenablog.com/entry/2023/11/11/185115",
+      "note": "Secondary release chronology with conflicts noted in report"
+    },
+    {
+      "title": "[12] Bandai official Carddass catalogue page 27",
+      "url": "https://sec.carddass.com/club/products?mode=jumbo&page=27&tag_id=3",
+      "note": "Manufacturer dates for several 2000–2001 releases"
+    },
+    {
+      "title": "[13] Bandai official Carddass catalogue page 26",
+      "url": "https://sec.carddass.com/club/products?mode=jumbo&page=26&tag_id=3",
+      "note": "Manufacturer dates for Treasure Packs and later releases"
+    },
+    {
+      "title": "[14] One Piece Carddass Wiki set index",
+      "url": "https://opccg.de/en/hyper-battle/set/",
+      "note": "Secondary set dates; entry counts represent archive coverage, not full checklists"
+    },
+    {
+      "title": "[15] Suruga-ya official catalogue book record",
+      "url": "https://www.suruga-ya.jp/kaitori/kaitori_detail/179008944",
+      "note": "ISBN 9784087820485; February 22, 2002 bibliographic date"
+    },
+    {
+      "title": "[16] Mercari C-E3 record",
+      "url": "https://jp.mercari.com/item/m16288657322",
+      "note": "Seller explicitly describes a 2001 tournament winner award; secondary evidence"
+    },
+    {
+      "title": "[17] S-T1 individual record",
+      "url": "https://opccg.de/en/hyper-battle/card/ja/S-T1/",
+      "note": "Printed 1999 imprint and advance ticket distribution; scan via Grand Line Wiki st1.html"
+    },
+    {
+      "title": "[18] C-T1 individual record",
+      "url": "https://opccg.de/en/hyper-battle/card/ja/C-T1/",
+      "note": "Visitor distribution and printed card details; scan via Grand Line Wiki ct1.html"
+    },
+    {
+      "title": "[19] Anime Collection forum, January 12, 2011",
+      "url": "https://forum.animecollection.fr/viewtopic.php?f=12&p=1373&t=183",
+      "note": "Early checklist of IDs, reprint mappings and product inclusions"
+    },
+    {
+      "title": "[20] One Piece Carddass Wiki C-T2",
+      "url": "https://opccg.de/en/hyper-battle/card/ja/C-T2/",
+      "note": "Independent record for the movie promotion card"
+    },
+    {
+      "title": "[21] One Piece Carddass Wiki H-P1",
+      "url": "https://opccg.de/en/hyper-battle/card/ja/H-P1/",
+      "note": "Independent record for the PlayStation promotion card"
+    },
+    {
+      "title": "[22] C-EC1 image and overview",
+      "url": "https://grandlinewiki.net/tcg/hyperbattle/cec1.html",
+      "note": "Image record; distribution context from overview [9]"
+    },
+    {
+      "title": "[23] Individual First Stage archive records",
+      "url": "https://grandlinewiki.net/tcg/hyperbattle/c01.html",
+      "note": "42 linked card pages; each plate links its own source"
+    },
+    {
+      "title": "[24] Suruga-ya S-T1 record",
+      "url": "https://www.suruga-ya.jp/product/detail/GG786817",
+      "note": "Advance ticket benefit; January 1 date not accepted as independently verified"
+    },
+    {
+      "title": "[25] Akamaru Jump promo record",
+      "url": "https://jp.mercari.com/item/m24871515276",
+      "note": "C-J09 tied to the Spring 2001 magazine supplement"
+    },
+    {
+      "title": "[26] Suruga-ya V Jump promo record",
+      "url": "https://www.suruga-ya.jp/product/detail/GN691281",
+      "note": "H-VJ1 tied to the January 2002 oversized issue"
+    },
+    {
+      "title": "[27] PC Watch, March 16, 2000",
+      "url": "https://pc.watch.impress.co.jp/docs/article/20000316/toy.htm",
+      "note": "Contemporary Toy Show dates and trade-day split"
+    },
+    {
+      "title": "[28] Yahoo! Flea Market z691955390",
+      "url": "https://paypayfleamarket.yahoo.co.jp/item/z691955390",
+      "note": "C-E1 images and booth visitor attribution"
+    },
+    {
+      "title": "[29] Yahoo! Flea Market c1223286608",
+      "url": "https://paypayfleamarket.yahoo.co.jp/item/c1223286608",
+      "note": "Alternative C-E1 workshop statement"
+    },
+    {
+      "title": "[30] Mercari m89240778353",
+      "url": "https://jp.mercari.com/item/m89240778353",
+      "note": "C-E2 owner account: Asakusa October 14, 2000; image 14 not inspected"
+    },
+    {
+      "title": "[31] Mercari m44302422806",
+      "url": "https://jp.mercari.com/item/m44302422806",
+      "note": "C-E2 top finisher attribution"
+    },
+    {
+      "title": "[32] eBay 307081627931",
+      "url": "https://www.ebay.com/itm/307081627931",
+      "note": "Paired C-E2 PSA images, certification 160876368"
+    },
+    {
+      "title": "[33] eBay 389548849370",
+      "url": "https://www.ebay.com/itm/389548849370",
+      "note": "C-E3 front/back images with visible 2001 imprint"
+    },
+    {
+      "title": "[34] Yahoo! Flea Market z655337642",
+      "url": "https://paypayfleamarket.yahoo.co.jp/item/z655337642",
+      "note": "S-E1 photographs and 2000 winner attribution"
+    },
+    {
+      "title": "[35] OnePieceVintage collector discussion",
+      "url": "https://www.reddit.com/r/OnePieceVintage/comments/1s54gpa/one_piece_hyper_battle_promotional_card/",
+      "note": "C-E claims; secondary discussion"
+    },
+    {
+      "title": "[36] OnePieceVintage evidence debate",
+      "url": "https://www.reddit.com/r/OnePieceVintage/comments/1sez5yh/hyper_battle_promotional_cards/",
+      "note": "Participants question sourcing of prize claims"
+    },
+    {
+      "title": "[37] Mercari m66093849524",
+      "url": "https://jp.mercari.com/item/m66093849524",
+      "note": "Japanese C-E3 winner statement"
+    },
+    {
+      "title": "[38] Mercari m37397437531",
+      "url": "https://jp.mercari.com/item/m37397437531",
+      "note": "C-J3 title and workshop attribution"
+    },
+    {
+      "title": "[39] Dejideji Japanese hobby article",
+      "url": "https://dejideji.com/one-piececard-mukashi/",
+      "note": "Retrospective Pandaman workshop context"
+    },
+    {
+      "title": "[40] Suruga-ya Masters Series 1 pack",
+      "url": "https://www.suruga-ya.jp/product/detail/620001244",
+      "note": "April 24, 2000 retailer date; 66 types, six-card pack"
+    },
+    {
+      "title": "[41] Dream Hobby Visual Adventure chronology",
+      "url": "https://dream-hobby.hatenablog.com/entry/2023/11/11/190221",
+      "note": "Japanese collector: Album 1 late April 2000, 42 types"
+    },
+    {
+      "title": "[42] Mandarake, July 14, 2006",
+      "url": "https://www.mandarake.co.jp/information/2006/07/14/sng09/index.html",
+      "note": "Original Visual Adventure Album 1 dated 2000; 44-type claim conflicts with [41]"
+    },
+    {
+      "title": "[43] Bandai Visual Adventure follow-up",
+      "url": "https://www.bandai.co.jp/catalog/item.php?jan_cd=4902425775135000",
+      "note": "Early October 2000; description refers to preceding Part 1"
+    },
+    {
+      "title": "[44] Bandai Jumbo Carddass WDX",
+      "url": "https://www.bandai.co.jp/catalog/item.php?jan_cd=4902425785042000",
+      "note": "Manufacturer: early January 2001; sticker sheets"
+    },
+    {
+      "title": "[45] Bandai Kaizoku-o Gummy",
+      "url": "https://www.bandai.co.jp/catalog/item.php?jan_cd=4543112040084000",
+      "note": "Manufacturer: late February 2002; plastic card bundled with gummies"
+    },
+    {
+      "title": "[46] Yahoo! Flea Market z551066956",
+      "url": "https://paypayfleamarket.yahoo.co.jp/item/z551066956",
+      "note": "Paired S-T1 photographs; 1999 imprint inspected directly"
+    },
+    {
+      "title": "[47] Mercari m44114480204",
+      "url": "https://jp.mercari.com/item/m44114480204",
+      "note": "Conflicting 1999 claim for Masters; not adopted as release evidence"
+    },
+    {
+      "title": "[48] MT Trading Visual Adventure history",
+      "url": "https://mt-trading-llc.com/en/one-piece-card-history/families/visual-adventure/",
+      "note": "Modern secondary 1999/2000 attribution; original 1999 release proof not recovered"
+    },
+    {
+      "title": "[49] Toei Spring 2000 Anime Fair",
+      "url": "https://www.toei-anim.co.jp/movie/2000_spring/index.html",
+      "note": "Indexed official page: March 4 programme; direct page fetch unavailable; ticket start date not established"
+    },
+    {
+      "title": "[50] Gavas WonderSwan game record",
+      "url": "https://www.gavas.jp/products/detail.php?product_id=15185",
+      "note": "Retailer date July 19, 2000 for Mezase Kaizoku-o"
+    },
+    {
+      "title": "[51] MT Trading desk-pad family history",
+      "url": "https://mt-trading-llc.com/en/one-piece-card-history/families/one-piece-desk-pad-products/",
+      "note": "Adjacent stationery; multiple manufacturers, not proof of Bandai card issue"
+    },
+    {
+      "title": "[52] OnePieceCollection promo archive",
+      "url": "https://www.onepiececollection.fr/cartes.php?idc=19&ids=122",
+      "note": "C-J2 record 4895; HD link returns a scan-pending graphic, not a card scan"
+    },
+    {
+      "title": "[53] eBay 800499965743 / MKA-Japan",
+      "url": "https://www.ebay.com/itm/800499965743",
+      "note": "C-J3 paired specimen photographs; visible 2000 imprint; PSA certification 167728969"
+    }
+  ],
+  "downloads": [
+    {
+      "title": "The complete 63-page report",
+      "file": "assets/SatoshiFinds_1999_OnePiece_Bandai_Report.pdf"
+    },
+    {
+      "title": "44-entry 1999 research register (CSV)",
+      "file": "assets/1999-card-register.csv"
+    },
+    {
+      "title": "All 42 First Stage fronts",
+      "file": "assets/first-stage-all-42.jpg"
+    },
+    {
+      "title": "Source directory (JSON)",
+      "file": "assets/sources.json"
+    }
+  ],
+  "timeline": [
+    {
+      "date": "November 1999",
+      "title": "First Stage",
+      "text": "42 designs. Carddass vending assortment: four cards for ¥100. Exact first-sale day not verified."
+    },
+    {
+      "date": "December 18–19, 1999",
+      "title": "C-J1 at Jump Festa 2000",
+      "text": "Bandai booth visitor benefit. Event name and calendar year differ."
+    },
+    {
+      "date": "1999 imprint / distribution unresolved",
+      "title": "S-T1 advance-ticket promotion",
+      "text": "Spring 2000 cinema programme. First ticket-gift date remains open."
+    },
+    {
+      "date": "March 16–19, 2000",
+      "title": "Tokyo Toy Show / C-E1 attribution",
+      "text": "Trade days March 16–17; public days March 18–19. Card-specific handout day not verified."
+    },
+    {
+      "date": "October 14, 2000",
+      "title": "C-E2 owner account",
+      "text": "A Japanese owner reports receiving C-E2 in Asakusa. This is not proof of first distribution or total production."
+    },
+    {
+      "date": "2001 imprint",
+      "title": "C-E3 organized play promo",
+      "text": "Commonly described as a winner card. Original award rules remain unverified."
+    }
+  ],
+  "book": {
+    "title": "1999 One Piece · The complete Satoshi Finds report",
+    "pdf": "assets/SatoshiFinds_1999_OnePiece_Bandai_Report.pdf",
+    "pages": "book-pages.json"
+  },
+  "affiliate": false
+}

@@ -23,3 +23,6 @@ satoshi-update-backups/
 .image-staging/
 image-audit-out/
 .image-staging*/
+
+# Reassembled from the lossless book-source parts when preparing content.
+/content/projects/1999-bandai-one-piece/assets/SatoshiFinds_1999_OnePiece_Bandai_Report.pdf
