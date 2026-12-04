@@ -1,5 +1,6 @@
 "use client";
 import { useRef, useState } from "react";
+import { xShareIntent } from "../lib/x-share";
 import styles from "./SharePage.module.css";
 
 export default function SharePage({title, path, compact = false}: {title?: string; path?: string; compact?: boolean}) {
@@ -7,7 +8,7 @@ export default function SharePage({title, path, compact = false}: {title?: strin
   const [fallback,setFallback] = useState("");
   const field = useRef<HTMLInputElement>(null);
   function details() {
-    const url = new URL(path || `${window.location.pathname}${window.location.search}`, window.location.origin);
+    const url = new URL(path || window.location.href, window.location.origin);
     return {title: title || document.title, url: url.href};
   }
   async function copy() {
@@ -22,10 +23,9 @@ export default function SharePage({title, path, compact = false}: {title?: strin
     catch(error) { if(!(error instanceof DOMException && error.name === "AbortError")) await copy(); }
   }
   function shareX() {
-    const item=details();const intent=new URL("https://x.com/intent/post");
-    intent.searchParams.set("text",`${item.title.replace(/\s*\|\s*Satoshi Finds$/,"")}\n\nvia @satoshifinds`);
-    intent.searchParams.set("url",item.url);
-    window.open(intent.href,"_blank","noopener,noreferrer");
+    const item = details();
+    const title = item.title.replace(/\s*\|\s*Satoshi Finds$/, "");
+    window.open(xShareIntent(title, item.url), "_blank", "noopener,noreferrer");
   }
   return <aside className={`${styles.share} ${compact ? styles.compact : ""}`} aria-label="Share this page">
     {!compact && <div className={styles.heading}><span>PASS THE STORY ON</span><p>A find worth sharing.</p></div>}
