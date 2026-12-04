@@ -40,6 +40,8 @@ export type BlogPost = {
   shareStatLabel?: string;
   giftAges: string[];
   giftBudgets: string[];
+  /** Optional `featured: true` frontmatter pins this post as the featured story. */
+  featured: boolean;
   draft: boolean;
   scheduled: boolean;
   badge: "Draft" | "Scheduled" | null;
@@ -155,6 +157,7 @@ function readPostFile(file: string): BlogPost {
     shareStatLabel: optionalString(record, "shareStatLabel", name),
     giftAges,
     giftBudgets,
+    featured: record.featured === true,
     draft,
     scheduled: badge === "Scheduled",
     badge,
