@@ -13,6 +13,7 @@ import EbayListings, { type EbayListingsKind } from "../../../components/EbayLis
 import { getPostShoppingPicks } from "../../../lib/shopping-picks";
 import { siteOrigin } from "../../../lib/site";
 import { topicsForPost } from "../../../lib/blog-topics.mjs";
+import { isGiftGuidePost } from "../../../lib/gifts.mjs";
 import { Arrow } from "../../../components/Icons";
 import styles from "../../../components/Blog.module.css";
 import { getRelatedBlogPosts, getVisibleBlogPost, getVisibleBlogPosts, tagSlug } from "../../../lib/blog";
@@ -29,8 +30,6 @@ import { BASE_SET_SLUG, BASE_SET_REFERENCE_PATH, BASE_SET_REFERENCE_MARKDOWN_PAT
 const heroLedger = new Map((imageRights.images as { file: string; caption: string }[]).map((e) => [e.file, e.caption]));
 const heroCredit = (file: string) => heroLedger.get(file) || "";
 const ebayPlacements: Record<string, EbayListingsKind> = {
-  "pokemon-gifts-for-kids-2026": "starter-games",
-  "last-minute-pokemon-gifts-2026": "albums",
   "best-binders-for-vintage-pokemon-cards": "albums",
   "best-card-sleeves-and-top-loaders-for-pokemon-cards": "protection",
 };
@@ -106,7 +105,8 @@ export default async function BlogPostPage({ params }: { params: Promise<{ slug:
   const shareUrl = new URL(`/blog/${post.slug}`, siteOrigin()).href;
   const pinImage = new URL(blogShareUrl(post.slug, postShareSpec(post, loadLedger())), siteOrigin()).href;
   const faqs = faqFromMarkdown(post.content);
-  const shoppingPicks = getPostShoppingPicks(post.slug);
+  // Gift guides already show product photos and shopping links beside the advice.
+  const shoppingPicks = isGiftGuidePost(post) ? undefined : getPostShoppingPicks(post.slug);
   const ebayPlacement = ebayPlacements[post.slug];
   const structuredData = (
     <>

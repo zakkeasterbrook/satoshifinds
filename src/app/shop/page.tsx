@@ -17,7 +17,7 @@ const description = "Browse Pokémon gifts, binders, sleeves, card holders, grad
 
 export const metadata: Metadata = pageMetadata({ title, description, path: "/shop" });
 
-function ShopProductCard({ product, photo }: { product: ShopProduct; photo: ProductPhotoRecord }) {
+function ShopProductCard({ product, photo }: { product: ShopProduct; photo?: ProductPhotoRecord }) {
   const category = shopCategories.find((item) => item.id === product.category);
   const comparison = withEbayPlacement(ebayLink(product.ebayQuery), `shop-search-${product.id}`);
   const pick = product.shoppingPickId ? getShoppingPicks([product.shoppingPickId])[0] : undefined;
@@ -30,19 +30,24 @@ function ShopProductCard({ product, photo }: { product: ShopProduct; photo: Prod
         <h3 id={`shop-title-${product.id}`}>{product.name}</h3>
         <p className={styles.purpose}>{product.summary}</p>
       </header>
-      <ProductPhoto id={product.id} name={product.name} placement="shop" className={styles.photo} compact showDisclosure={false} />
+      {photo ? <ProductPhoto id={product.id} name={product.name} placement="shop" className={styles.photo} compact showDisclosure={false} /> : null}
       <div className={styles.cardActions}>
+        {!photo && product.officialPhotoUrl ? (
+          <a href={product.officialPhotoUrl} target="_blank" rel="noopener noreferrer" className={styles.guideLink}>
+            View the manufacturer’s product photos
+          </a>
+        ) : null}
         <div className={styles.merchants}>
-          {!photo.catalogSearchQuery && <a
+          {!photo?.catalogSearchQuery && <a
             href={comparison.href}
             rel={comparison.rel}
             target="_blank"
             className={styles.comparison}
-            aria-label={`Compare other eBay listings for ${product.name} (opens a new tab)`}
+            aria-label={`Compare eBay listings for ${product.name} (opens a new tab)`}
             data-growth="product_search"
             data-product-id={product.id}
             data-placement="shop"
-          >Compare other eBay listings</a>}
+          >{photo ? "Compare other eBay listings" : "Compare listings on eBay"}</a>}
           {amazon && pick ? (
             <a
               href={amazon.href}
@@ -65,9 +70,10 @@ function ShopProductCard({ product, photo }: { product: ShopProduct; photo: Prod
 export default function ShopPage() {
   const entries = shopProducts.flatMap((product) => {
     const photo = getProductPhoto(product.id);
-    return photo ? [{ product, photo }] : [];
+    return photo || product.officialPhotoUrl ? [{ product, photo }] : [];
   });
-  const hasEbayAffiliates = entries.some(({ photo }) => productPhotoLink(photo, "shop").affiliate);
+  const hasEbayAffiliates = entries.some(({ product, photo }) =>
+    photo ? productPhotoLink(photo, "shop").affiliate : ebayLink(product.ebayQuery).affiliate);
   const hasAmazonAffiliates = entries.some(({ product }) => {
     if (!product.shoppingPickId) return false;
     const pick = getShoppingPicks([product.shoppingPickId])[0];
@@ -76,7 +82,7 @@ export default function ShopPage() {
   const items = entries.map(({ product, photo }) => ({
     id: product.id,
     category: product.category,
-    searchText: `${product.name} ${product.summary} ${product.id} ${photo.brand} ${photo.model} ${photo.variant}`,
+    searchText: [product.name, product.summary, product.id, photo?.brand, photo?.model, photo?.variant].filter(Boolean).join(" "),
     card: <ShopProductCard key={product.id} product={product} photo={photo} />,
   }));
 
@@ -87,7 +93,7 @@ export default function ShopPage() {
         name: title,
         description,
         url: "/shop",
-        items: entries.map(({ product, photo }) => ({ name: product.name, url: `/shop#shop-${product.id}`, image: photo.src })),
+        items: entries.map(({ product, photo }) => ({ name: product.name, url: `/shop#shop-${product.id}`, image: photo?.src })),
       })} />
       <div className={`wrap ${styles.inner}`}>
         <nav className={styles.breadcrumbs} aria-label="Breadcrumb"><Link href="/">Home</Link><span aria-hidden="true">/</span><span aria-current="page">Shop</span></nav>

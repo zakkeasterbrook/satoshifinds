@@ -4,8 +4,7 @@ import Link from "next/link";
 
 import GiftProductCard from "../../components/GiftProductCard";
 import JsonLd from "../../components/JsonLd";
-import ShoppingPicks from "../../components/ShoppingPicks";
-import EbayListings from "../../components/EbayListings";
+import PackPriceComparison from "../../components/PackPriceComparison";
 import styles from "../../components/GiftGuide.module.css";
 import { getVisibleBlogPosts, type BlogPost } from "../../lib/blog";
 import { getGiftGuidePosts } from "../../lib/gifts.mjs";
@@ -17,17 +16,21 @@ import giftProducts from "../../../data/gift-products.json";
 
 export const revalidate = 3600;
 
-const title = "Pokémon Christmas Gifts 2026";
-const description = "Find Pokémon Christmas gifts for kids and collectors. Compare 30th Celebration boxes, beginner decks, pack counts, delivery checks and last-minute options.";
+const title = "Pokémon Christmas Gifts for Kids & Adults";
+const description = "Choose a first Pokémon game, a pack-opening gift or the exact card an adult collector wants. Compare delivered prices per pack and find free gift ideas.";
 export const metadata: Metadata = pageMetadata({ title, description, path: "/gifts" });
 
 const anniversaryIds = ["30th-mini-tin", "30th-booster-bundle", "30th-sylveon-box", "30th-greninja-box", "30th-elite-trainer-box", "30th-binder-collection"];
 const playerIds = ["battle-academy-2024", "mega-greninja-league-deck"];
-const hero = imageRights.images.find((image) => image.file === "/images/blog/visual-collecting/gifts.jpg")!;
-const guideOrder = ["pokemon-30th-celebration-gift-guide-2026", "pokemon-gifts-for-kids-2026", "last-minute-pokemon-gifts-2026"];
+const hero = imageRights.images.find((image) => image.file === "/images/blog/pokemon-gifts-for-kids-2026/pokemon-cards-and-sets.jpg")!;
+const adultGuide = "/blog/pokemon-gifts-for-adult-collectors";
+const packOptions = giftProducts.products.filter((item) => anniversaryIds.includes(item.id) && item.packCount > 0)
+  .map((item) => ({ id: item.id, name: item.shortName.replace(/^30th Celebration /, ""), packs: item.packCount }));
+const guideOrder = ["pokemon-gifts-for-kids-2026", "pokemon-gifts-for-adult-collectors", "pokemon-30th-celebration-gift-guide-2026", "last-minute-pokemon-gifts-2026"];
 const faqs = [
   { question: "What is a good Pokémon gift for a beginner?", answer: "For someone who wants to learn to play, start by comparing Battle Academy. The 2024 edition includes three complete decks, a board and tutorials. Booster packs and Elite Trainer Boxes do not provide a complete ready-to-play deck." },
   { question: "Which 30th Celebration gift should I compare first?", answer: "For a small pack-opening gift, compare the two-pack Mini Tin. For packs alone, compare the six-pack Booster Bundle. For a Sylveon or Greninja fan, consider the matching ex Box. The standard Elite Trainer Box adds sleeves and storage to nine packs." },
+  { question: "What can I give a Pokémon collector who already has a lot of cards?", answer: "Ask for a photo of one empty binder pocket and a reference picture of the card that belongs there. Match the language, number, artwork and finish before comparing offers. If they prefer to pick their own copy, give them a trip to a local card shop together." },
   { question: "Will a gift ordered online arrive by Christmas?", answer: "Check the seller's handling time and the checkout delivery estimate for your address. A product release date, carrier shipping recommendation or marketplace search result does not guarantee Christmas delivery. Check local pickup or an electronic gift card when time is short." },
 ];
 
@@ -69,27 +72,48 @@ export default function GiftsPage() {
     <section className={`wrap ${styles.hero}`} aria-labelledby="gift-title">
       <div className={styles.heroCopy}>
         <p className={styles.eyebrow}>THE CHRISTMAS EDIT / 2026</p>
-        <h1 id="gift-title">Pokémon gifts.<br /><em>Chosen with care.</em></h1>
-        <p className={styles.deck}>For the player, the pack opener, and the person with one favorite Pokémon. Find a gift that fits what they love.</p>
+        <h1 id="gift-title">Pokémon gifts for<br /><em>Christmas 2026.</em></h1>
+        <p className={styles.deck}>Would they rather play a game with you, open packs together, or fill one empty pocket in their binder? Start with what they enjoy.</p>
         <div className={styles.actions}>
-          <a className={styles.primary} href="#30th-celebration">Compare 30th Celebration gifts</a>
+          <Link className={styles.primary} href="/blog/pokemon-gifts-for-kids-2026">Choose a gift for a child</Link>
+          <Link className={styles.textLink} href={adultGuide}>Choose for an adult collector</Link>
           <Link className={styles.textLink} href="/blog/last-minute-pokemon-gifts-2026">Need a last-minute gift?</Link>
-          <Link className={styles.textLink} href="/shop">Browse all gifts and collector supplies</Link>
         </div>
         <p className={styles.checked}>US product facts checked <time dateTime={giftProducts.checked}>December 4, 2026</time>. Check current prices and delivery before buying.</p>
       </div>
       <figure className={styles.heroPhoto}>
-        <Image src={hero.file} alt={hero.alt} width={900} height={680} unoptimized preload />
-        <figcaption><span>A little help finding their next favorite thing.</span><details><summary>About this photo</summary><PhotoCredit image={hero} /></details></figcaption>
+        <Image src={hero.file} alt={hero.alt} width={hero.width} height={hero.height} sizes="(max-width: 800px) 100vw, 40vw" preload />
+        <figcaption><span>Which box would they actually open?</span><details><summary>About this photo</summary><PhotoCredit image={hero} /></details></figcaption>
       </figure>
     </section>
 
     <nav className={`wrap ${styles.chooser}`} aria-label="Choose a Pokémon gift">
       <a href="#play"><span>THE PLAYER</span><strong>Give them a game.</strong><small>Ready-to-play decks and beginner options</small></a>
       <a href="#30th-celebration"><span>THE PACK OPENER</span><strong>Give them a surprise.</strong><small>Compare tins, bundles and boxes</small></a>
-      <a href="#character-gifts"><span>THE CHARACTER FAN</span><strong>Know their favorite.</strong><small>Sylveon and Greninja gift boxes</small></a>
-      <a href="#budgets"><span>THE GIFT GIVER</span><strong>Make the budget count.</strong><small>Plan the full cost before checkout</small></a>
+      <Link href={adultGuide}><span>THE COLLECTOR</span><strong>Fill a binder gap.</strong><small>Match the exact card, printing and condition</small></Link>
+      <a href="#price-per-pack"><span>THE GIFT GIVER</span><strong>Compare two offers.</strong><small>Work out what each pack costs</small></a>
     </nav>
+
+    <section className={`wrap ${styles.section}`} id="ages" aria-labelledby="recipient-title">
+      <div className={styles.sectionHead}><div><p className={styles.eyebrow}>A GIFT THAT FITS THE PERSON</p><h2 id="recipient-title">Ask one good question.</h2></div></div>
+      <div className={styles.adviceGrid}>
+        <article id="young-kids"><h3>“Do they want to learn?”</h3><p>My First Battle gives two beginners 17-card mini decks and a short first game. For a family ready to learn the full game, the 2024 Battle Academy includes three 60-card decks and guided lessons.</p><a className={styles.textLink} href="#play">Compare playable gifts</a></article>
+        <article id="tweens"><h3>“Do they love opening packs?”</h3><p>The 30th Celebration Mini Tin has two packs. The Booster Bundle has six. A child who loves opening packs can enjoy either, so count how many openings your budget buys.</p><a className={styles.textLink} href="#30th-celebration">Compare pack-opening gifts</a></article>
+        <article id="teens"><h3>“Is there a card they really want?”</h3><p>A specific single can be a more personal present. Ask for the card name, set, number, language and condition before choosing a listing.</p><Link className={styles.textLink} href="/blog/how-to-value-pokemon-cards-ebay-sold-listings">Learn to compare exact cards</Link></article>
+        <article id="adults"><h3>“What do they already own?”</h3><p>Ask for a photo of the binder page or a screenshot of the exact card. Two cards can share a name and number while the artwork, edition or foil changes which one belongs in the gap.</p><Link className={styles.textLink} href={adultGuide}>Use the collector’s wishlist</Link></article>
+      </div>
+      <p className={styles.sectionIntro}><strong>They love Pokémon and have never asked for cards?</strong> Find out which character they would put on their shelf or carry with them. A plush of their favorite can mean more than a sealed box. For an adult who builds models, the <Link href={adultGuide}>collector guide</Link> includes a 587-piece Eevee build and its finished size.</p>
+      <p className={styles.note} id="all-ages">If they want to try Pokémon together first, use the free <a href="https://play.pokemon.com/en-us/play-lab/">Pokémon Play Lab</a> or choose a <a href="https://parents.pokemon.com/en-us/">printable activity from Pokémon Parents</a>. Follow the age guidance on the exact product when choosing a physical gift.</p>
+    </section>
+
+    <section className={`wrap ${styles.section}`} id="price-per-pack" aria-labelledby="pack-price-title">
+      <div className={styles.sectionHead}><div><p className={styles.eyebrow}>PACKS FOR YOUR BUDGET</p><h2 id="pack-price-title">What does each pack actually cost?</h2></div></div>
+      <p className={styles.sectionIntro}>Enter the full price for one sealed box or tin from each seller, including shipping and tax. The calculator spreads that total across the packs. Give the binder, promo or tin extra weight only if the recipient wants it.</p>
+      <PackPriceComparison options={packOptions} />
+      <p className={styles.note}>For example, at a hypothetical $30 delivered, the five-pack Binder Collection costs $6 per pack. A six-pack Booster Bundle at the same total costs $5 per pack. The binder may still be the better gift for someone with a stack of loose cards.</p>
+      <p className={styles.note}>Checking a Binder Collection listing? The US retail package contains a nine-pocket binder and five packs. Best Buy identifies it as SKU 6685568. Check who sells the offer and the pickup or delivery terms for your location. <a href="https://www.bestbuy.com/product/pokemon-trading-card-game-30th-celebration-binder-collection/JJG2TL8245/sku/6685568">Check the retailer’s product details</a>.</p>
+      <p className={styles.note}>Pokémon says putting a booster in a box or tin does not increase its odds of containing a particular card. <a href="https://support.pokemon.com/hc/en-us/articles/360001024394-What-types-of-Trading-Card-Game-products-are-available">Read Pokémon’s explanation of booster contents</a>.</p>
+    </section>
 
     <section className={`wrap ${styles.section}`} id="30th-celebration" aria-labelledby="anniversary-title">
       <div className={styles.sectionHead}><div><p className={styles.eyebrow}>THE ANNIVERSARY COLLECTION</p><h2 id="anniversary-title">Six ways to give<br />30th Celebration.</h2></div><Link className={styles.textLink} href="/blog/pokemon-30th-celebration-gift-guide-2026">Read the full box comparison</Link></div>
@@ -103,37 +127,12 @@ export default function GiftsPage() {
       <div className={styles.sectionHead}><div><p className={styles.eyebrow}>FOR PEOPLE WHO WANT TO PLAY</p><h2 id="play-title">A first game.<br />Or their next deck.</h2></div><Link className={styles.textLink} href="/blog/pokemon-gifts-for-kids-2026">Read the parent’s guide</Link></div>
       <p className={styles.sectionIntro}>Experience matters more than the size of the box. Start with guided play for a beginner; choose a more advanced deck for someone who already knows the rules.</p>
       <div className={styles.playerGrid}>{playerIds.map((id) => <GiftProductCard key={id} id={id} placement="gifts-christmas-2026" />)}</div>
-      <EbayListings
-        kind="starter-games"
-        placement="gift-hub"
-        title="See what a first game looks like."
-        description="Explore Battle Academy boxes on eBay. Editions and contents vary, so check the listing and delivery estimate before choosing a gift."
-      />
-    </section>
-
-    <div className={`wrap ${styles.section}`}>
-      <ShoppingPicks
-        ids={["battle-academy", "anniversary-binder", "eclipse-binder"]}
-        placement="gift-hub"
-        title="More ways to find the right gift."
-        description="A starter game, a binder with packs, or a complete album. Match the exact edition and compare the full checkout total and arrival estimate across stores."
-      />
-    </div>
-
-    <section className={`wrap ${styles.section}`} id="ages" aria-labelledby="recipient-title">
-      <div className={styles.sectionHead}><div><p className={styles.eyebrow}>A GIFT THAT FITS THE PERSON</p><h2 id="recipient-title">Ask one good question.</h2></div></div>
-      <div className={styles.adviceGrid}>
-        <article id="young-kids"><h3>“Do they want to learn?”</h3><p>For a child learning with an adult, compare a guided starter product. Check the age guidance on the exact package and consider their reading level.</p><a className={styles.textLink} href="#play">Compare playable gifts</a></article>
-        <article id="tweens"><h3>“Do they love opening packs?”</h3><p>Compare pack counts and the complete checkout cost. Choose the packaging and extras they will use without promising a particular pull.</p><a className={styles.textLink} href="#30th-celebration">Compare pack-opening gifts</a></article>
-        <article id="teens"><h3>“Is there a card they really want?”</h3><p>A specific single can be a more personal present. Ask for the card name, set, number, language and condition before choosing a listing.</p><Link className={styles.textLink} href="/blog/how-to-value-pokemon-cards-ebay-sold-listings">Learn to compare exact cards</Link></article>
-        <article id="adults"><h3>“What do they already own?”</h3><p>For an established collector, a wishlist helps avoid duplicate accessories or the wrong edition. Check their storage needs before buying a binder.</p><Link className={styles.textLink} href="/blog/best-binders-for-vintage-pokemon-cards">Compare binder options</Link></article>
-      </div>
-      <p className={styles.note} id="all-ages">These are shopping prompts, not product safety age ratings. Follow the manufacturer’s guidance for the specific item.</p>
     </section>
 
     <section className={`wrap ${styles.budgetSection}`} id="budgets" aria-labelledby="budget-title">
       <div><p className={styles.eyebrow}>SPEND WITH INTENTION</p><h2 id="budget-title">Your budget is<br />the checkout total.</h2><p>Include the item, shipping and tax. The ideas below are places to start comparing, not promises that a particular product is available at that price.</p><Link className={styles.textLink} href="/tools/buying-cost">Calculate the full buying cost</Link></div>
       <div className={styles.budgetList}>
+        <article id="free"><strong>Free</strong><p>Print a Pokémon activity for Christmas morning, or spend an hour helping someone identify cards they already have.</p><a className={styles.textLink} href="https://parents.pokemon.com/en-us/">Get Pokémon’s free activities</a></article>
         <article id="under-25"><strong>Under $25</strong><p>Start with card protection or an affordable favorite-character single. Leave room for shipping.</p><Link className={styles.textLink} href="/shop">Browse protection and storage</Link></article>
         <article id="under-50"><strong>Under $50</strong><p>Compare a complete starter product, a small sealed gift or one carefully chosen card against your limit.</p><a className={styles.textLink} href="#play">Compare starter games</a></article>
         <article id="under-100"><strong>Under $100</strong><p>Compare a larger box with a smaller gift plus useful storage. Pay for extras the recipient actually wants.</p><a className={styles.textLink} href="#30th-celebration">Compare boxes and bundles</a></article>

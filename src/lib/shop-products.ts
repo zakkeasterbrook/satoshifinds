@@ -18,6 +18,7 @@ export type ShopProduct = Readonly<{
   guideLabel: string;
   ebayQuery: string;
   shoppingPickId?: string;
+  officialPhotoUrl?: string;
 }>;
 
 // Amazon destinations remain in shopping-picks.ts. Only its nine existing records are referenced.
@@ -46,10 +47,11 @@ export const shopProducts: readonly ShopProduct[] = [
     "id": "mega-greninja-league-deck",
     "name": "Pokémon TCG Mega Greninja ex League Battle Deck",
     "category": "playing",
-    "summary": "A League Battle Deck for an experienced player. The pictured linked offer is a preorder case of six decks.",
+    "summary": "One 60-card deck for an experienced player. Check the sealed box quantity and the expected dispatch date.",
     "guideHref": "/blog/pokemon-gifts-for-kids-2026",
     "guideLabel": "Check playable gift options",
-    "ebayQuery": "Pokemon \"Mega Greninja ex\" \"League Battle Deck\" sealed English -code"
+    "ebayQuery": "Pokemon \"Mega Greninja ex\" \"League Battle Deck\" English sealed -case -lot -code -empty",
+    "officialPhotoUrl": "https://www.pokemon.com/us/pokemon-tcg/product-gallery/mega-greninja-ex-league-battle-deck"
   },
   {
     "id": "30th-mini-tin",

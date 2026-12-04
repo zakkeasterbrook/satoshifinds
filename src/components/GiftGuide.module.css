@@ -43,7 +43,7 @@
 .budgetList strong { font: 1.3rem/1.45 Georgia, serif; }
 .budgetList p { margin: 0; font-size: 1rem; color: #405344; }
 .budgetList .textLink { grid-column: 2; justify-self: start; display: inline-flex; align-items: center; min-height: 2.75rem; }
-.guideGrid { display: grid; grid-template-columns: repeat(3,minmax(0,1fr)); gap: 24px; }
+.guideGrid { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: 24px; }
 .guideCard { border: 1px solid #cbd4c2; background: #fcfaf3; min-width: 0; display: flex; flex-direction: column; }
 .guideImage { display: block; overflow: hidden; }
 .guideImage img { width: 100%; height: 220px; object-fit: cover; display: block; }
@@ -102,3 +102,12 @@
   .budgetSection { padding: 24px 20px; }
   .primary { width: 100%; }
 }
+
+.comparison { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: 22px; }
+.offer { display: grid; align-content: start; gap: 9px; min-width: 0; padding: 20px; background: #f8f7ee; border: 1px solid #bbc9b7; }
+.offer legend { padding-inline: 7px; font: 1.4rem Georgia, serif; }
+.offer label { color: #304c39; font-weight: 600; }
+.offer input, .offer select { width: 100%; min-height: 44px; box-sizing: border-box; padding: 8px; margin-bottom: 8px; font: inherit; color: #223b2c; background: white; border: 1px solid #7b8a7b; border-radius: 3px; }
+.offer output { min-height: 1.65em; color: #324b3b; line-height: 1.65; }
+.offer output strong { font-size: 1.2rem; }
+@media (max-width: 640px) { .comparison { grid-template-columns: 1fr; } }

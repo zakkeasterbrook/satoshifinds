@@ -7,12 +7,12 @@ import ProductPhoto from "./ProductPhoto";
 import styles from "./HomeShoppingPicks.module.css";
 
 const shortlist = [
-  { id: "my-first-battle", budget: "SHOPPING BUDGET · UP TO $25", title: "A first battle together." },
-  { id: "30th-binder-collection", budget: "SHOPPING BUDGET · UP TO $100", title: "Packs and a place for favorites." },
-  { id: "30th-elite-trainer-box", budget: "SHOPPING BUDGET · UP TO $300", title: "A bigger collector gift." },
+  { id: "my-first-battle", label: "FOR A FIRST GAME", title: "A first battle together." },
+  { id: "30th-binder-collection", label: "FOR THE BINDER BUILDER", title: "Packs and a place for favorites." },
+  { id: "30th-elite-trainer-box", label: "FOR THE PACK OPENER", title: "Nine packs and play supplies." },
 ] as const;
 
-/** Editorial budget suggestions, not quoted or guaranteed live prices. */
+/** Show each product alongside the reason to choose it. */
 export default function DecemberGiftDesk({ placement }: { placement: string }) {
   const headingId = `december-gifts-${placement}`;
   const entries = shortlist.flatMap((item) => {
@@ -31,8 +31,8 @@ export default function DecemberGiftDesk({ placement }: { placement: string }) {
   return (
     <section className={`wrap ${styles.section}`} aria-labelledby={headingId}>
       <header className={styles.header}>
-        <div><p className={styles.eyebrow}>DECEMBER GIFT DESK</p><h2 id={headingId}>Make their collection a little more special.</h2>
-          <p className={styles.intro}>Choose a useful gift for a new player, a pack opener or a longtime collector. These are shopping budget ideas, not verified prices. Check the current offer and delivery date before ordering.</p></div>
+        <div><p className={styles.eyebrow}>DECEMBER GIFT DESK</p><h2 id={headingId}>What kind of Pokémon gift would they enjoy?</h2>
+          <p className={styles.intro}>Start with <Link href="/blog/pokemon-gifts-for-kids-2026">the guide for kids</Link> or <Link href="/blog/pokemon-gifts-for-adult-collectors">the guide for adult collectors</Link>. If they want packs, compare the contents and the delivered price before choosing a box.</p></div>
         <Link href="/gifts" className={styles.browse}>Explore all Christmas gifts</Link>
       </header>
       {(hasEbay || hasAmazon) && <p className={styles.disclosure}>{hasAmazon ? "As an Amazon Associate I earn from qualifying purchases. " : ""}{hasEbay ? "We may earn a commission from purchases through our eBay links. " : ""}<Link href="/affiliate-disclosure">How our links work</Link>.</p>}
@@ -40,13 +40,13 @@ export default function DecemberGiftDesk({ placement }: { placement: string }) {
       <div className={styles.grid} tabIndex={0} role="region" aria-label="Three Christmas gift ideas">
         {entries.map(({ item, product, photo, ebay, amazon, pick }) => (
           <article key={product.id} className={styles.card}>
-            <p className={styles.eyebrow}>{item.budget}</p><h3>{item.title}</h3><p className={styles.productName}>{product.name}</p>
+            <p className={styles.eyebrow}>{item.label}</p><h3>{item.title}</h3><p className={styles.productName}>{product.name}</p>
             <ProductPhoto id={photo.id} placement={`gift-desk-${placement}`} className={styles.photo} showDisclosure={false} captionMode="details" />
             <p className={styles.note}>{product.summary}</p>
             <div className={styles.actions}>
+              <Link href={product.guideHref}>Read the guide</Link>
               <a href={ebay.href} rel={ebay.rel} target="_blank" data-growth="product_search" data-product-id={product.id} data-placement={`gift-desk-${placement}`}>Compare eBay listings</a>
               {amazon && <a href={amazon.href} rel={amazon.rel} target="_blank" data-growth={pick?.amazonLinkType === "product" ? "product_view" : "product_search"} data-product-id={product.id} data-placement={`gift-desk-${placement}`}>{pick?.amazonLinkType === "product" ? "View on Amazon" : "Search Amazon"}</a>}
-              <Link href={product.guideHref}>Read the guide</Link>
             </div>
           </article>
         ))}

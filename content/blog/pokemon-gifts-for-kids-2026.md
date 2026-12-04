@@ -11,14 +11,10 @@ keywords: ["pokemon gifts for kids", "pokemon christmas gifts", "pokemon cards g
 category: "pokemon"
 giftAges: ["young-kids", "tweens", "teens", "all-ages"]
 giftBudgets: ["under-25", "under-50", "under-100"]
-heroImage: "/images/blog/visual-collecting/gifts.jpg"
-heroAlt: "Red and silver wrapped presents with white and red ribbons arranged on shelves."
+heroImage: "/images/blog/pokemon-gifts-for-kids-2026/pyrkon-2022-pokemon-trading-card-game.jpg"
+heroAlt: "People playing the Pokémon Trading Card Game at tables at the Pyrkon 2022 convention."
 ---
-**A good Pokémon gift starts with one question: does this child want to play, open packs, or collect a favourite character?** Choose a beginner game for learning, a sealed box for opening, or a specific card for someone who already knows exactly what they want. A binder is useful when the collection is growing.
-
-This guide compares documented product contents and gift suitability, with sources checked on **December 4, 2026**. Shopping links are starting points for comparison: check the exact edition, seller, condition, total price and delivery estimate before ordering. Stock and checkout prices can change.
-
-Links labeled “Search Amazon” open search results. The Binder Collection links to its Amazon product page. Check the selected seller and contents before ordering.
+**Ask the child what they want to do with their Pokémon cards on Christmas morning.** If they want to play with you, give them two decks and a way to learn the rules. If they love the surprise of opening packs, a small sealed tin works. If they can show you the exact Pikachu they want, look for that single card. A binder makes sense when they already have a pile of favorites to organize.
 
 ## Choose a gift in one minute
 
@@ -31,9 +27,9 @@ Links labeled “Search Amazon” open search results. The Binder Collection lin
 | Building a collection | A binder, or the 30th Celebration Binder Collection | A binder-only listing and a sealed binder collection are different purchases. |
 | Playing with an existing deck | A deck or accessory the player has requested | Ask which deck or card they want before buying a competitive upgrade. |
 
-These are our editorial gift suggestions. A child's experience matters as much as age; check the manufacturer's age label and small-parts warnings on the exact product.
+A child's experience matters as much as age. Check the manufacturer's age label on the exact package. If the family already owns Battle Academy, use the decks they have and wrap a handwritten invitation to play the first game together.
 
-For a product-by-product comparison, read our [30th Celebration Christmas gift guide](/blog/pokemon-30th-celebration-gift-guide-2026) or browse the [Christmas gift finder](/gifts).
+Buying for a grown-up who kept their childhood cards? Our [Pokémon gift guide for adult collectors](/blog/pokemon-gifts-for-adult-collectors) shows how to match a card to the gap in their binder. For a child who wants packs, [compare the six 30th Celebration boxes](/blog/pokemon-30th-celebration-gift-guide-2026), or browse the [Christmas gift finder](/gifts).
 
 ## 30th Celebration gifts: which box should you choose?
 
@@ -41,17 +37,21 @@ The anniversary name covers several different products. Compare the complete pro
 
 ### 30th Celebration Mini Tin: a small pack-opening gift
 
-```gift-product
-id: 30th-mini-tin
-```
-
 The [official Mini Tin page](https://www.pokemon.com/us/pokemon-tcg/product-gallery/30th-celebration-mini-tin) lists **two booster packs, a sticker sheet and an art card**. There are ten tin designs whose art cards form two larger pictures. It suits a child who enjoys opening packs and keeping the tin afterward.
 
 Check the quantity carefully. One tin, a display of tins and an empty collectible tin are different listings. If a favourite character is the reason for buying, choose a listing that identifies the design rather than one that sends a random assortment.
 
+```gift-product
+id: 30th-mini-tin
+```
+
 [Search Amazon for a 30th Celebration Mini Tin]({{AFFILIATE:AMAZON:https://www.amazon.com/s?k=Pokemon+TCG+30th+Celebration+Mini+Tin}}). Confirm the selected design and the number of sealed tins included.
 
 ### Sylveon ex or Greninja ex Box: a recognisable character gift
+
+Each [30th Celebration ex Box](https://www.pokemon.com/us/pokemon-tcg/product-gallery/30th-celebration-sylveon-ex-box-and-greninja-ex-box) has **four booster packs, the matching foil promo card and an oversize card**. The included character gives the gift a clear theme even when the packs contain different Pokémon.
+
+Match the word **Box** and the chosen character to the listing. A similarly named tin is a different product. An oversize card also needs different storage from a standard card; do not assume it will fit in a regular binder pocket.
 
 ```gift-product
 id: 30th-sylveon-box
@@ -61,43 +61,39 @@ id: 30th-sylveon-box
 id: 30th-greninja-box
 ```
 
-Each [30th Celebration ex Box](https://www.pokemon.com/us/pokemon-tcg/product-gallery/30th-celebration-sylveon-ex-box-and-greninja-ex-box) has **four booster packs, the matching foil promo card and an oversize card**. The included character gives the gift a clear theme even when the packs contain different Pokémon.
-
-Match the word **Box** and the chosen character to the listing. A similarly named tin is a different product. An oversize card also needs different storage from a standard card; do not assume it will fit in a regular binder pocket.
-
 [Search Amazon for the 30th Celebration Sylveon ex Box]({{AFFILIATE:AMAZON:https://www.amazon.com/s?k=Pokemon+TCG+30th+Celebration+Sylveon+ex+Box}}) or [Search Amazon for the 30th Celebration Greninja ex Box]({{AFFILIATE:AMAZON:https://www.amazon.com/s?k=Pokemon+TCG+30th+Celebration+Greninja+ex+Box}}). Check that the offer includes the complete sealed box, rather than a single promo or empty container.
 
 ### 30th Celebration Elite Trainer Box: packs plus useful extras
-
-```gift-product
-id: 30th-elite-trainer-box
-```
 
 The standard [30th Celebration ETB](https://www.pokemon.com/us/pokemon-tcg/product-gallery/30th-celebration-elite-trainer-box) includes **nine booster packs and a Nidorina promo**, alongside sleeves and gameplay accessories. It is a substantial gift for a child who likes opening packs or already plays.
 
 The standard ETB and any Pokémon Center edition should be compared as separate products. Check the stated pack count and contents on the exact listing. An ETB is not a full ready-to-play deck; for a first family game, choose a teaching product below.
 
+```gift-product
+id: 30th-elite-trainer-box
+```
+
 [Search Amazon for the 30th Celebration Elite Trainer Box]({{AFFILIATE:AMAZON:https://www.amazon.com/s?k=Pokemon+TCG+30th+Celebration+Elite+Trainer+Box}}). Match the standard nine-pack edition when comparing it with the product described here.
 
 ### 30th Celebration Booster Bundle: focus on the packs
+
+The [Booster Bundle](https://www.pokemon.com/us/pokemon-tcg/product-gallery/30th-celebration-booster-bundle) contains **six booster packs**. It is a straightforward comparison when the recipient already has a binder, sleeves and dice. Read the quantity and check that the listing is for a sealed bundle, not loose packs or an empty display box.
 
 ```gift-product
 id: 30th-booster-bundle
 ```
 
-The [Booster Bundle](https://www.pokemon.com/us/pokemon-tcg/product-gallery/30th-celebration-booster-bundle) contains **six booster packs**. It is a straightforward comparison when the recipient already has a binder, sleeves and dice. Read the quantity and check that the listing is for a sealed bundle, not loose packs or an empty display box.
-
 ### 30th Celebration Binder Collection: check stock and dispatch
-
-```gift-product
-id: 30th-binder-collection
-```
 
 The [Binder Collection](https://www.pokemon.com/us/pokemon-tcg/product-gallery/30th-celebration-binder-collection) combines a **9-pocket binder and five booster packs**. It offers both something to open and a place to begin organising the cards.
 
 Pokémon's official [Binder Collection product page](https://www.pokemon.com/us/pokemon-tcg/product-gallery/30th-celebration-binder-collection) lists a US launch of **December 4, 2026**, at the Pokémon Center and where Pokémon TCG products are sold. A launch date is not a delivery date. Confirm that the seller has stock ready to dispatch, and read the arrival estimate for your address before you rely on Christmas delivery.
 
 The sealed US product is model **10-10450-108**. If the listing shows loose pages, an empty binder or a box that has already been opened, check which contents the seller will send. For store pickup, wait for confirmation that the order is ready before making the trip. [Best Buy’s product specifications, SKU 6685568](https://www.bestbuy.com/product/pokemon-30th-celebration-binder-collection/6685568)
+
+```gift-product
+id: 30th-binder-collection
+```
 
 [View the 30th Celebration Binder Collection on Amazon]({{AFFILIATE:AMAZON:https://www.amazon.com/dp/B0H7818YHY}}) or [compare the pictured binder collection and eBay listings](/shop#shop-30th-binder-collection).
 
@@ -131,7 +127,7 @@ For an experienced player, an upgrade can be more useful than another teaching s
 id: mega-greninja-league-deck
 ```
 
-[Search Amazon for the Mega Greninja ex League Battle Deck]({{AFFILIATE:AMAZON:https://www.amazon.com/s?k=Pokemon+TCG+Mega+Greninja+ex+League+Battle+Deck}}). Match the complete deck rather than a single card, code or similarly named box.
+Best Buy identifies the single-deck package as model **10-10633-101**, SKU **6690163**. A photo of one deck can also appear on a listing for a six-deck case. Compare the quantity and the estimated arrival for your address. [See the single-deck retailer specifications](https://www.bestbuy.com/product/pokemon-trading-card-game-mega-greninja-ex-league-battle-deck/6690163).
 
 ## Plan a $25, $50 or $100 gift budget
 
@@ -145,7 +141,7 @@ id: mega-greninja-league-deck
 
 For pack-focused gifts, divide the delivered cost by the number of packs, then consider the extras separately. **Hypothetical example:** a six-pack bundle at $30 delivered is $5 per pack; a nine-pack box at $54 delivered is $6 per pack, plus its promo and accessories. Those are invented teaching figures, not current offers. A promo the child loves may justify the difference, but it should be a deliberate choice.
 
-Use our [buying-cost calculator](/tools/buying-cost) to include the expenses that the headline price leaves out.
+Enter the two checkout totals in our [30th Celebration price-per-pack calculator](/gifts#price-per-pack) to compare the boxes in front of you. For a single card or a purchase with extra fees, use the [buying-cost calculator](/tools/buying-cost).
 
 ## Sealed packs or a specific card?
 

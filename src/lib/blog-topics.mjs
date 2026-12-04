@@ -40,9 +40,9 @@ export const TOPICS = [
   {
     slug: "gift-guide",
     name: "Pokémon gift guides",
-    title: "Pokémon Gift Guides for Parents",
-    description: "Pokémon gift guides for parents: gifts by age and budget, what is in each box, how to avoid fake packs, last-minute options and shipping deadlines.",
-    intro: "Gift guides written for parents who are not collectors.",
+    title: "Pokémon Gift Guides for Kids and Collectors",
+    description: "Choose Pokémon gifts for a first game, a favorite character or a longtime collector. Compare pack counts, match a wishlist card and check delivery.",
+    intro: "Start with what the recipient enjoys. These guides cover first games, surprise packs, and the details that help you buy the right card for an established collection.",
     tags: ["Gift guide"],
   },
   {
