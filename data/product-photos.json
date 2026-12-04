@@ -136,7 +136,9 @@
       "observedSha256": "812278d711073ff122b9cadd5f485f8e9d0383f64816ae2540095b6c204feda8",
       "imageBytes": 392280,
       "changes": "None. Original eBay-hosted image; proportional display with object-fit: contain.",
-      "subjectNote": "Product and packaging marks remain the property of their respective owners. Used only inside the matching eBay product offer under EPN catalog-image guidance."
+      "subjectNote": "Product and packaging marks remain the property of their respective owners. Used only inside the matching eBay product offer under EPN catalog-image guidance.",
+      "catalogSearchQuery": "Pokemon TCG My First Battle Pikachu Bulbasaur",
+      "destinationLabel": "Search eBay for the Pikachu & Bulbasaur box"
     },
     {
       "id": "ultra-pro-graded-sleeves-100",
@@ -6776,8 +6778,9 @@
       "changes": "None. Exact image URL linked by the catalog’s Stock photo label; original bytes without crop, retouching, rotation, AI modification or inferred higher-resolution replacement.",
       "subjectNote": "Product and packaging artwork belongs to its respective owners. Used only in the matching eBay catalog-linked gallery under the recorded EPN image guidance. No claim about an individual seller’s seal, complete contents, first-edition cards or grade follows from this catalog photograph.",
       "originalLocalPath": "/workspace/scratch/8044c9bd8ea0/catalog-packaging-review/5003305846-stock.png",
-      "destinationLabel": "Explore matching Base Set offers in eBay’s catalog",
-      "modified": false
+      "destinationLabel": "Search eBay for Unlimited Charizard-art packs",
+      "modified": false,
+      "catalogSearchQuery": "1999 Pokemon Base Set Unlimited Charizard artwork booster pack English -Blastoise -Venusaur -1st"
     }
   ]
 }
