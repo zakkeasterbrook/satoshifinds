@@ -45,7 +45,8 @@ export async function unsubscribe(code: string) {
   // A delivery worker may update the record's ETag while this removal is in flight.
   for (let attempt = 0; attempt < 3; attempt++) {
     try {
-      const stored = await get(path, { access: "private", useCache: false });
+      // A conditional delete needs the strong ETag of the uncompressed representation.
+      const stored = await get(path, { access: "private", useCache: false, headers: { "Accept-Encoding": "identity" } });
       if (!stored || stored.statusCode !== 200) return false;
       const record = await new Response(stored.stream).json();
       if (typeof record.unsubscribeCode !== "string" || !validRemovalCode(record.unsubscribeCode)) return false;
