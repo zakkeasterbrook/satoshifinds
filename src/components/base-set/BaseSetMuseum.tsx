@@ -1,4 +1,5 @@
 import Link from "next/link";
+import Image from "next/image";
 import cardData from "../../../data/base-set/cards.json";
 import marketData from "../../../data/base-set/market.json";
 import collectorFieldGuide from "../../../data/base-set/collector-field-guide.json";
@@ -17,6 +18,7 @@ import ReadingRail from "./ReadingRail";
 import ArrowUpRight from "./ArrowUpRight";
 import MuseumExperience, { type MuseumObject } from "./MuseumExperience";
 import ProductAnatomy from "./ProductAnatomy";
+import ReleaseStory from "./ReleaseStory";
 import StarterExperience, { type StarterSpecimens } from "./StarterExperience";
 import AmbientElements from "./AmbientElements";
 import CardBackExhibit from "./CardBackExhibit";
@@ -146,7 +148,7 @@ function buildCards(): MuseumCard[] {
 
 function buildDisplayObjects(): MuseumObject[] {
   const specimens = [
-    { id: "base1-package-booster-box-sealed", name: "The booster box", label: "36-PACK FORMAT", kind: "box" as const },
+    { id: "base1-package-booster-box-three-quarter", name: "The booster box", label: "36-PACK FORMAT", kind: "box" as const },
     { id: "base1-first-004", name: "Charizard", label: "004 / 102", kind: "card" as const },
     { id: "base1-first-002", name: "Blastoise", label: "002 / 102", kind: "card" as const },
     { id: "base1-first-015", name: "Venusaur", label: "015 / 102", kind: "card" as const },
@@ -263,7 +265,10 @@ export default function BaseSetMuseum({ post, shareUrl, shareImage }: { post: Bl
   const { introduction, sections } = splitArticle(post.content);
   const cards = buildCards();
   const chapters: MuseumChapter[] = [
+    { id: "release-story", label: "The retail release" },
     { id: "pack-art", label: "The wrappers" },
+    { id: "sealed-inspection", label: "Seals & crimps" },
+    { id: "pack-weights", label: "Pack weights" },
     { id: "card-back", label: "Read the back" },
     { id: "card-colors", label: "Card colors" },
     ...sections.map((section) => ({ id: section.id, label: chapterLabel(section) })),
@@ -293,12 +298,13 @@ export default function BaseSetMuseum({ post, shareUrl, shareImage }: { post: Bl
           </div>
           <div className={styles.cinemaGrid}>
             <div className={styles.cinemaCopy}>
+              {post.heroImage ? <figure className={styles.releaseCover}><Image src={post.heroImage} alt={post.heroAlt || "English first-edition Base Set — original editorial cover"} width={1600} height={1067} sizes="(max-width: 760px) calc(100vw - 32px), (max-width: 1190px) 640px, 40vw" priority /><figcaption>Base Set artwork in the wild. These are Unlimited wrappers; compare the first-edition examples below. <a href="https://www.flickr.com/photos/gageskidmore/55285351709/" target="_blank" rel="noopener noreferrer">Photo: Gage Skidmore</a> · <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener noreferrer">CC BY-SA 4.0</a>, resized.</figcaption></figure> : null}
               <p className={styles.cinemaKicker}><span />ENGLISH 1ST EDITION · BASE SET</p>
               <h1 className={styles.heroHeadline}>The set that <br /><em>started everything.</em></h1>
               <p className={styles.cinemaDescription}>One box. Thirty-six packs. A whole collecting world inside.</p>
               <p className={styles.cinemaStandfirst}>Explore the original English Pokémon collection, card by card and pack by pack, with its history and sources attached.</p>
               <div className={styles.cinemaActions}><a className={styles.goldButton} href="#product-anatomy">Explore the box <span aria-hidden="true"><ArrowUpRight /></span></a><a className={styles.heroTextLink} href={`#${COLLECTION_ID}`}>All 102 cards <span aria-hidden="true">↗</span></a></div>
-              <nav className={styles.heroQuickLinks} aria-label="Visual guides"><a href="#pack-art">Pack artworks</a><a href="#card-back">The card back</a><a href="#card-colors">Color guide</a></nav>
+              <nav className={styles.heroQuickLinks} aria-label="Visual guides"><a href="#release-story">The retail release</a><a href="#pack-art">Pack artworks</a><a href="#sealed-inspection">Seals &amp; crimps</a><a href="#pack-weights">Pack weights</a><a href="#card-back">The card back</a><a href="#card-colors">Color guide</a></nav>
               <a className={styles.storyEntrance} href={`#${firstChapter}`}><span aria-hidden="true">↓</span> Start with the story</a>
               <p className={styles.cinemaByline}>By {post.author}<span aria-hidden="true">·</span><time dateTime={date}>Reviewed {reviewed}</time></p>
             </div>
@@ -314,6 +320,8 @@ export default function BaseSetMuseum({ post, shareUrl, shareImage }: { post: Bl
       </header>
 
       <ReadingRail chapters={chapters} />
+
+      <div className={styles.productEntrance}><ReleaseStory /></div>
 
       <div className={styles.productEntrance}><ProductAnatomy /></div>
 

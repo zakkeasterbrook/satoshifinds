@@ -5,13 +5,17 @@ const checklist = read("data/base-set/cards.json");
 const learning = read("data/base-set/card-learning.json");
 const visualGuide = read("data/base-set/card-visual-guide.json");
 const wrapperGuide = read("data/base-set/wrapper-guide.json");
+const releaseStory = read("data/base-set/release-story.json");
+const sealedGuide = read("data/base-set/sealed-guide.json");
 const target = "public/data/base-set/english-first-edition.json";
 const reference = read(target);
 const notesByNumber = new Map(learning.cards.map((card) => [card.number, card]));
 if (checklist.length !== 102 || reference.cards.length !== 102 || notesByNumber.size !== 102) throw new Error("The complete 102-card scope must be preserved.");
 
 const fieldNames = ["hp", "stage", "level", "nationalPokedexNumbers", "evolvesFrom", "attacks", "powers", "weaknesses", "resistances", "retreatCost", "convertedRetreatCost", "mechanicsSourceUrl", "mechanicsNote"];
-reference.schemaVersion = "1.3.0";
+reference.schemaVersion = "1.4.0";
+reference.releaseStory = { ...releaseStory, recordUrl: `${reference.canonicalUrl}#release-story` };
+reference.sealedProductGuide = { ...sealedGuide, recordUrl: `${reference.canonicalUrl}#sealed-inspection`, weightRecordUrl: `${reference.canonicalUrl}#pack-weights` };
 reference.cardLearning = Object.fromEntries(Object.entries(learning).filter(([key]) => key !== "cards"));
 reference.cardVisualGuide = {
   ...visualGuide,
@@ -37,7 +41,7 @@ reference.cardBack = {
   expertBackPhotoUrl: "https://s3.amazonaws.com/ccg-corporate-production/news-images/Charizard%20Back_tb20250801133232901.jpg",
   sourceUrls: ["https://www.cgccards.uk/news/article/14311/", "https://www.psacard.com/info/tcg/pokemon-error-guide", "https://doi.org/10.1016/j.compind.2024.104187"],
 };
-reference.sourceUrls = [...new Set([...reference.sourceUrls, ...learning.sources.map((source) => source.url), ...learning.cards.flatMap((card) => card.sourceUrls), ...reference.cardBack.sourceUrls, ...visualGuide.sourceUrls, ...wrapperGuide.sourceUrls])];
+reference.sourceUrls = [...new Set([...reference.sourceUrls, ...learning.sources.map((source) => source.url), ...learning.cards.flatMap((card) => card.sourceUrls), ...reference.cardBack.sourceUrls, ...visualGuide.sourceUrls, ...wrapperGuide.sourceUrls, ...releaseStory.sources.map((source) => source.url), ...sealedGuide.sources.map((source) => source.url)])];
 for (const card of reference.cards) {
   const metadata = checklist.find((item) => item.number === card.number);
   const note = notesByNumber.get(card.number);
@@ -66,6 +70,27 @@ for (const release of visualGuide.releaseReading) lines.push(`**${release.label}
 lines.push("### Wrapper artworks and printings", "", `${wrapperGuide.artworks.join(", ")}. ${wrapperGuide.artworkScope}`, "");
 for (const printing of wrapperGuide.printings) lines.push(`**${printing.name}.** ${printing.identification} [PSA guide](${printing.sourceUrl}). [External reference photograph](${printing.externalReferenceImageUrl}).`, "");
 lines.push(wrapperGuide.uncutSheetScope, "", `[Heritage's photographed wrapper sheet](${wrapperGuide.sourceUrls[1]}). ${wrapperGuide.imageRights}`, "", `Unverified: ${wrapperGuide.unknowns.join("; ")}.`, "");
+const releaseSource = (id) => releaseStory.sources.find((source) => source.id === id);
+lines.push("### The 1999 retail family", "", releaseStory.scope, "", releaseStory.introduction, "", releaseStory.starter.description, "", `[Original starter specification](${releaseSource(releaseStory.starter.sourceId).url}).`, "", "| Theme deck | Types | Featured holo | Cards | Original source |", "| --- | --- | --- | ---: | --- |");
+for (const deck of releaseStory.themes) lines.push(`| ${deck.name} | ${deck.types} | ${deck.featuredHolo} ${deck.featuredCardNumber}/102 | ${deck.cardCount} | [Deck list](${releaseSource(deck.sourceId).url}) |`);
+lines.push("", releaseStory.themesNote, "", releaseStory.boosters.artworkNote, "");
+for (const event of releaseStory.timeline) lines.push(`**${event.label} — ${event.title}.** ${event.text} ${event.sourceIds.map((id) => `[${releaseSource(id).label}](${releaseSource(id).url})`).join(" · ")}.`, "");
+lines.push(releaseStory.retailNote, "", releaseStory.unknownRegionalShipping, "", `The archive filenames ${releaseStory.archiveFiles.map((file) => `\`${file.filename}\` (${file.printedDate})`).join(" and ")} are identifiers; the dates in parentheses are the printed release dates.`, "", `[Open the retail-family exhibit](${reference.releaseStory.recordUrl}).`, "");
+const sealedSource = (id) => sealedGuide.sources.find((source) => source.id === id);
+lines.push("### Box wrapping, pack seals and crimps", "", sealedGuide.scope, "", sealedGuide.boxInspection.specimenScope, "", `A box survey should cover: ${sealedGuide.boxInspection.faces.join(", ")}. Inspection details: ${sealedGuide.boxInspection.focus.join(", ")}.`, "", `Not established by the reviewed evidence: ${sealedGuide.boxInspection.unknowns.join("; ")}.`, "");
+for (const term of sealedGuide.terms) lines.push(`**${term.term}.** ${term.meaning}`, "");
+lines.push(sealedGuide.packInspection.gradeScope, "", sealedGuide.packInspection.holeNuance, "");
+for (const photo of sealedGuide.referencePhotos) lines.push(`[${photo.name} — original PSA photograph](${photo.url}). ${photo.cue}. External reference; embedding permission is not established.`, "");
+lines.push("### Dated pack-weight observations", "", `${sealedGuide.measurementScope.sampleKind}. ${sealedGuide.measurementScope.measuredBy}.`, "", "| Artwork | Format | Reported weight | Record date | Original record |", "| --- | --- | ---: | --- | --- |");
+for (const observation of sealedGuide.weightObservations) lines.push(`| ${observation.artwork} | ${observation.format} | ${observation.reportedWeight} | ${observation.recordDate} | [${observation.lot}](${sealedSource(observation.sourceId).url}) |`);
+const blister = sealedGuide.blisterObservation;
+lines.push("", `**Separate format: ${blister.artwork} blister, ${blister.reportedWeight}.** ${blister.scope} [${blister.dateLabel}, lot ${blister.lot}](${sealedSource(blister.sourceId).url}).`, "");
+for (const limitation of sealedGuide.measurementScope.limitations) lines.push(`- ${limitation}.`);
+lines.push("", "For a useful measurement record:", "");
+for (const recommendation of sealedGuide.measurementScope.recommendedRecord) lines.push(`- ${recommendation}`);
+lines.push("", `[Open the sealed-product guide](${reference.sealedProductGuide.recordUrl}) · [Inspect the dated weight records](${reference.sealedProductGuide.weightRecordUrl}).`, "", "Sources:", "");
+for (const source of sealedGuide.sources) lines.push(`- [${source.label}](${source.url}) — ${source.scope}`);
+lines.push("");
 for (const card of reference.cards) {
   const note = card.learning;
   const mechanics = card.mechanics;

@@ -948,3 +948,22 @@
 .heroQuickLinks a:hover { color: var(--museum-on-night); }
 .heroQuickLinks a:focus-visible { outline: 3px solid var(--museum-accent); outline-offset: 4px; }
 @media (max-width: 760px) { .heroQuickLinks { grid-row: 7; gap: .25rem 1rem; } .storyEntrance { grid-row: 8; } .cinemaByline { grid-row: 9; } .heroQuickLinks a { font-size: .875rem; } }
+
+/* The licensed packaging photograph and the source-object display share the opening. */
+.releaseCover { max-width: 40rem; margin: 0 0 1.5rem; }
+.releaseCover img { display: block; width: 100%; height: auto; border-radius: .75rem; border: 1px solid #b6c9dc50; box-shadow: 0 12px 34px #0004; }
+.releaseCover figcaption { margin: .5rem 0 0; color: var(--museum-night-muted, #c4d1c9); font-size: .875rem; line-height: 1.5; }
+@media (max-width: 760px) {
+  .releaseCover { grid-row: 1; width: 100%; margin: 0 0 1.25rem; }
+  .cinemaKicker { grid-row: 2; }
+  .cinematicHero .heroHeadline { grid-row: 3; }
+  .cinemaGrid > :last-child { grid-row: 4; }
+  .cinemaDescription { grid-row: 5; }
+  .cinemaStandfirst { grid-row: 6; }
+  .cinemaActions { grid-row: 7; }
+  .heroQuickLinks { grid-row: 8; }
+  .storyEntrance { grid-row: 9; }
+  .cinemaByline { grid-row: 10; }
+}
+
+.releaseCover figcaption a { color: inherit; text-decoration: underline; text-underline-offset: .2em; }

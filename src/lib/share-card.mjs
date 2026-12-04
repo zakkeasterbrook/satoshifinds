@@ -33,12 +33,16 @@ const LICENSE_SHORT = (l) => String(l || "").replace(/^Public Domain.*/i, "Publi
 export function creditLine(entry) {
   if (!entry || entry.kind === "original") return "";
   const who = String(entry.author || "").replace(/\s+from\s+.*$/i, "").trim().slice(0, 42);
-  return `Photo: ${who} · ${LICENSE_SHORT(entry.license)}${entry.changes && entry.changes !== "none" ? ", cropped" : ""}`;
+  const changes = entry.changes || "";
+  const cropped = /crop/i.test(changes) && !/(?:no|without|not) cropp?/i.test(changes);
+  const change = cropped ? ", cropped" : /resiz/i.test(changes) ? ", resized" : "";
+  return `Photo: ${who} · ${LICENSE_SHORT(entry.license)}${change}`;
 }
 
 /**
  * Card spec for a blog post.
- * Frontmatter (all optional): shareTitle, shareImage (a ledgered JPEG), shareStat, shareStatLabel.
+ * Frontmatter (all optional): shareTitle, shareImage (a ledgered JPEG), shareLayout, shareStat, shareStatLabel.
+ * An explicit cover layout uses a complete original cover or a licensed photograph with its credit and context; partner photos are excluded.
  * Photo card = shareImage, else a JPEG heroImage. Otherwise a "stat" card from shareStat (charts and graphics are not photos).
  * Returns { problem } when neither exists, so `npm run check` can fail the build before a gray card ships.
  */
@@ -47,6 +51,11 @@ export function postShareSpec(post, ledger) {
   const kicker = shareKicker(post.tags);
   const stat = post.shareStat ? { value: String(post.shareStat), label: String(post.shareStatLabel || "") } : undefined;
   const photo = post.shareImage || (post.heroImage && PHOTO.test(post.heroImage) ? post.heroImage : undefined);
+  if (post.shareLayout === "cover") {
+    const entry = ledger.get(photo);
+    if (!photo || !["original", "third-party", "owner-scan"].includes(entry?.kind)) return { problem: "cover layout requires a licensed, ledgered JPEG shareImage or heroImage" };
+    return { layout: "cover", title, kicker, images: [photo], credit: creditLine(entry), photoLabel: post.sharePhotoLabel || "", alt: post.heroAlt || title, ledgered: true };
+  }
   if (photo) {
     const entry = ledger.get(photo);
     const alt = `${title}${post.heroAlt && photo === post.heroImage ? ": " + post.heroAlt : ""}`.slice(0, 400);

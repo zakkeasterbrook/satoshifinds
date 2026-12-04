@@ -4,7 +4,7 @@ import { getProductPhoto, productPhotoLink } from "../../lib/product-photos";
 import styles from "./HomeBaseSetDisplay.module.css";
 
 const objects = [
-  { id: "base1-package-booster-box-sealed", name: "The booster box", label: "36 packs", kind: "box" },
+  { id: "base1-package-booster-box-three-quarter", name: "The booster box", label: "36 packs", kind: "box" },
   { id: "base1-first-004", name: "Charizard", label: "4 / 102", kind: "card" },
   { id: "base1-package-pack-blastoise", name: "The foil wrapper", label: "11 cards", kind: "pack" },
 ] as const;

@@ -34,18 +34,23 @@ export default function WrapperExplorer() {
   return <section className={styles.explorer} id="pack-art" aria-labelledby="wrapper-art-title" data-wrapper-explorer>
     <div className={styles.artRoom}>
       <header className={styles.heading}>
-        <div><p className={styles.eyebrow}>THE THREE WRAPPER ARTWORKS</p><h3 id="wrapper-art-title">Three faces.<br /><em>One beginning.</em></h3></div>
+        <div><p className={styles.eyebrow}>THE THREE WRAPPER ARTWORKS</p><h3 id="wrapper-art-title">Three artworks.<br /><em>One Base Set.</em></h3></div>
         <p>Charizard. Blastoise. Venusaur. The <Source id="heritage-wrapper-art">complete three-artwork wrapper set</Source> made the promise of a new adventure before a single card was revealed.</p>
       </header>
 
+      <p className={styles.disclosure}>Photographs link to their eBay source offers. We may earn a commission. <a href="/affiliate-disclosure">Details</a>.</p>
       <div className={styles.artGrid}>
         {anatomy.photos.packs.map((pack, index) => <article className={styles.artCard} key={pack.photoId} data-art={artThemes[pack.name]?.name}>
-          <div className={styles.artTopline}><span>{String(index + 1).padStart(2, "0")} / 03</span><span>{artThemes[pack.name]?.element}</span></div>
+          <div className={styles.artTopline}><span aria-hidden="true">{String(index + 1).padStart(2, "0")} / 03</span><span>{artThemes[pack.name]?.element}</span></div>
           <h4>{pack.name}</h4>
-          <ProductPhoto id={pack.photoId} placement={`base-set-wrapper-art-${pack.name.toLowerCase()}`} className={styles.partnerPhoto} />
-          <p className={styles.specimenNote}>{pack.note}</p>
+          <ProductPhoto id={pack.photoId} placement={`base-set-wrapper-art-${pack.name.toLowerCase()}`} className={styles.partnerPhoto} captionMode="details" linkLabel="eBay source" showDisclosure={false} />
         </article>)}
       </div>
+      <details className={styles.specimenNotes}>
+        <summary>About the three photographed specimens</summary>
+        <ul>{anatomy.photos.packs.map((pack) => <li key={pack.photoId}><strong>{pack.name}.</strong> {pack.note}</li>)}</ul>
+        <p>These are separate marketplace specimens. Open a photograph for its exact offer, or its photo details for the full caption and credit.</p>
+      </details>
 
       <aside className={styles.artworkRule}>
         <span className={styles.ruleNumber} aria-hidden="true">11</span>
@@ -56,19 +61,22 @@ export default function WrapperExplorer() {
     <section className={styles.printingRoom} id="wrapper-printings" aria-labelledby="wrapper-printings-title">
       <header className={styles.printingHeading}>
         <p className={styles.eyebrow}>THE WRAPPER DETECTIVE</p>
-        <h4 id="wrapper-printings-title">One small mark.<br /><em>A different story.</em></h4>
+        <h4 id="wrapper-printings-title">Read the layout.<br /><em>Then the mark.</em></h4>
         <p>Look at the layout before trusting the stamp. <a href={PSA_GUIDE} target="_blank" rel="noopener noreferrer">PSA’s photographed guide</a> separates these four identities.</p>
       </header>
       <nav className={styles.printingNav} aria-label="Jump to a wrapper printing">
         <a href="#wrapper-first-edition">1st Edition</a><a href="#wrapper-unlimited">Unlimited</a><a href="#wrapper-stamp-error">Uncovered stamp error</a><a href="#wrapper-black-triangle">Black triangle</a>
       </nav>
+      <p className={styles.disclosure}>The pictured specimens link to eBay; we may earn a commission. PSA’s reference buttons open its full photographs in a new tab. <a href="/affiliate-disclosure">Affiliate details</a>.</p>
 
       <div className={styles.printingGrid}>
         <article className={`${styles.printingCard} ${styles.firstEdition}`} id="wrapper-first-edition">
           <div className={styles.caseTopline}><span>01</span><span>FIRST EDITION</span></div>
           <h5>The original layout</h5>
-          <ProductPhoto id="base1-package-pack-blastoise" placement="base-set-wrapper-compare-first" className={styles.partnerPhoto} />
-          <dl className={styles.cues}><div><dt>Banner</dt><dd>Near the bottom</dd></div><div><dt>Edition mark</dt><dd>Circle at the lower right</dd></div></dl>
+          <div className={styles.comparisonBody}>
+            <ProductPhoto id="base1-package-pack-blastoise" placement="base-set-wrapper-compare-first" className={styles.partnerPhoto} captionMode="details" linkLabel="eBay source" showDisclosure={false} />
+            <dl className={styles.cues}><div><dt>Banner</dt><dd>Near the bottom</dd></div><div><dt>Edition mark</dt><dd>Circle at the lower right</dd></div></dl>
+          </div>
           <p className={styles.caseMeaning}>Read the red Trading Card Game banner and edition circle together.</p>
         </article>
 
@@ -78,11 +86,9 @@ export default function WrapperExplorer() {
           <dl className={styles.cues}><div><dt>Edition mark</dt><dd>No first-edition circle</dd></div><div><dt>Other distinctions</dt><dd>Thick- and thin-font varieties</dd></div></dl>
           <p className={styles.caseMeaning}>PSA distinguishes the lettering in the eleven-card line. The absence of a stamp is part of the identification.</p>
           <div className={styles.referenceWindow}>
-            <p className={styles.referenceEyebrow}>EXTERNAL PHOTOGRAPHIC REFERENCES</p>
-            <p>Study the complete specimens in PSA’s original images.</p>
-            <a href={PSA_UNLIMITED_THICK} target="_blank" rel="noopener noreferrer">Open thick-font wrapper photograph</a>
-            <a href={PSA_UNLIMITED_THIN} target="_blank" rel="noopener noreferrer">Open thin-font wrapper photograph</a>
-            <span>Full reference photographs · open in a new tab</span>
+            <p className={styles.referenceEyebrow}>SEE THE ACTUAL WRAPPERS</p>
+            <a href={PSA_UNLIMITED_THICK} target="_blank" rel="noopener noreferrer">PSA photo: thick-font wrapper <span aria-hidden="true">↗</span></a>
+            <a href={PSA_UNLIMITED_THIN} target="_blank" rel="noopener noreferrer">PSA photo: thin-font wrapper <span aria-hidden="true">↗</span></a>
           </div>
         </article>
 
@@ -92,25 +98,28 @@ export default function WrapperExplorer() {
           <dl className={styles.cues}><div><dt>Banner</dt><dd>High, beneath the Pokémon logo</dd></div><div><dt>Edition mark</dt><dd>First-edition symbol left uncovered</dd></div></dl>
           <p className={styles.caseMeaning}>PSA classifies this as an Unlimited wrapper with an erroneous first-edition symbol.</p>
           <div className={styles.referenceWindow}>
-            <p className={styles.referenceEyebrow}>EXTERNAL PHOTOGRAPHIC REFERENCE</p>
-            <p>The specimen for this comparison is shown in PSA’s full reference photograph.</p>
-            <a href={PSA_STAMP_ERROR} target="_blank" rel="noopener noreferrer">Open the uncovered stamp-error photograph</a>
-            <span>Full reference photograph · opens in a new tab</span>
+            <p className={styles.referenceEyebrow}>SEE THE ACTUAL WRAPPER</p>
+            <a href={PSA_STAMP_ERROR} target="_blank" rel="noopener noreferrer">PSA photo: uncovered stamp error <span aria-hidden="true">↗</span></a>
           </div>
         </article>
 
         <article className={`${styles.printingCard} ${styles.blackTriangle}`} id="wrapper-black-triangle">
           <div className={styles.caseTopline}><span>04</span><span>UNLIMITED BLACK TRIANGLE</span></div>
           <h5>The correction you can see</h5>
-          <ProductPhoto id="base1-package-black-triangle" placement="base-set-wrapper-compare-black-triangle" className={styles.partnerPhoto} />
-          <dl className={styles.cues}><div><dt>Banner</dt><dd>Near the top</dd></div><div><dt>Edition area</dt><dd>Black triangular overprint</dd></div></dl>
+          <div className={styles.comparisonBody}>
+            <ProductPhoto id="base1-package-black-triangle" placement="base-set-wrapper-compare-black-triangle" className={styles.partnerPhoto} captionMode="details" linkLabel="eBay source" showDisclosure={false} />
+            <dl className={styles.cues}><div><dt>Banner</dt><dd>Near the top</dd></div><div><dt>Edition area</dt><dd>Black triangular overprint</dd></div></dl>
+          </div>
           <p className={styles.caseMeaning}>PSA explains that the triangle covered accidentally printed first-edition symbols on Unlimited wrappers.</p>
-          <nav className={styles.shopping} aria-label="Compare Unlimited black-triangle booster packs">
-            <div><strong>Find black-triangle packs</strong><p>The photograph opens its exact source listing. These separate searches find other candidates if that listing ends.</p></div>
-            <a href={blackTriangleBuy.href} target="_blank" rel={blackTriangleBuy.rel}>Browse current black-triangle packs</a>
-            <a href={blackTriangleSold.href} target="_blank" rel={blackTriangleSold.rel}>Compare sold black-triangle packs</a>
-          </nav>
-          <p className={styles.shoppingDisclosure}>Affiliate searches. We may earn a commission from qualifying purchases. Check each listing’s printing, contents claims and availability.</p>
+          <details className={styles.shoppingDrawer}>
+            <summary>Compare black-triangle packs</summary>
+            <nav className={styles.shopping} aria-label="Compare Unlimited black-triangle booster packs">
+              <div><p>The photograph opens its exact source listing. These searches find other candidates if that listing ends.</p></div>
+              <a href={blackTriangleBuy.href} target="_blank" rel={blackTriangleBuy.rel}>Current black-triangle packs</a>
+              <a href={blackTriangleSold.href} target="_blank" rel={blackTriangleSold.rel}>Sold black-triangle packs</a>
+            </nav>
+            <p className={styles.shoppingDisclosure}>Affiliate searches; we may earn a commission. Check each listing’s printing, contents claims and availability.</p>
+          </details>
         </article>
       </div>
 
@@ -120,7 +129,7 @@ export default function WrapperExplorer() {
           <p><strong>Identify the wrapper first.</strong> These layout cues distinguish printing categories. They do not establish that a particular pack is unopened, correctly described or authentic, and cannot expose the hidden cards.</p>
           <p><strong>Keep the specimen evidence together.</strong> Examine the full front, back, both crimps and seams. A cropped stamp, a scale reading or a holder label is not the complete object. The photographs above are separate marketplace examples.</p>
           <p><strong>Let unknowns stay unknown.</strong> This comparison supplies no verified production count, exact correction date or universal pack-weight threshold.</p>
-          <a href={PSA_GUIDE} target="_blank" rel="noopener noreferrer">Read PSA’s complete pack-variation guide</a>
+          <div className={styles.detailLinks}><a href="#sealed-inspection">Continue to the sealed-product inspection guide</a><a href={PSA_GUIDE} target="_blank" rel="noopener noreferrer">Read PSA’s complete pack-variation guide</a></div>
         </div>
       </details>
 
@@ -130,6 +139,7 @@ export default function WrapperExplorer() {
           <p><strong>Read both sealed ends.</strong> PSA distinguishes long crimps with more tightly spaced lines from short crimps with fewer, wider-spaced lines. Neither wrapper category carries a first-edition symbol.</p>
           <p>PSA considers long-crimp packs more likely to contain Shadowless cards than short-crimp packs. Its guide gives no percentage, and the wrapper does not guarantee the cards inside.</p>
           <div className={styles.detailLinks}>
+            <a href="#sealed-inspection">Compare the sealed ends in the inspection guide</a>
             <a href={PSA_LONG_CRIMP} target="_blank" rel="noopener noreferrer">Open PSA’s long-crimp photograph</a>
             <a href={PSA_SHORT_CRIMP} target="_blank" rel="noopener noreferrer">Open PSA’s short-crimp photograph</a>
             <a href={PSA_GUIDE} target="_blank" rel="noopener noreferrer">Read PSA’s crimp classifications</a>

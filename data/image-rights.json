@@ -2984,6 +2984,33 @@
       "subject_note": "The open-access license covers the research image, not ownership of Pokémon artwork or marks. Shown small only for editorial comparison of the English card-back design, never as a product offer, hero, wallpaper, authentication specimen or verified first-edition scan. No endorsement implied.",
       "alt": "Single English Pokémon card back with a dark-blue border, yellow upright and inverted logos and a red-and-white Poké Ball within a blue-and-white swirl.",
       "permission_evidence": "Publisher-formatted PDF page1 states ©2024 The Authors, Elsevier, CC BY4.0. Page5 Figure4 has no separate restrictive credit. Sections3.1–3.3 describe authors’ card-scanning acquisition. Evidence and extraction digest recorded in docs/base-set/pack-research-2026-12-03.md."
+    },
+    {
+      "file": "/images/blog/english-1st-edition-base-set/base-set-pack-artworks-gage-skidmore.jpg",
+      "kind": "third-party",
+      "post": "english-1st-edition-base-set",
+      "title": "Pokemon packs",
+      "author": "Gage Skidmore",
+      "author_url": "https://www.flickr.com/photos/gageskidmore/",
+      "source_url": "https://www.flickr.com/photos/gageskidmore/55285351709/",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "checked": "2026-12-03",
+      "sha256": "de3740de2e446a894c6a1f4130ef4dfeab6c0af2b8c924ea5c3f5d6f7898bd74",
+      "changes": "Full frame retained. Proportionally resized from 8192 × 5464 to 1600 × 1067 pixels, re-encoded as a progressive JPEG and metadata removed. No cropping, illustration, color effects, compositing or retouching.",
+      "caption": "Charizard, Blastoise and Venusaur Base Set wrapper artworks in a dealer display at Collect-A-Con, Scottsdale, May 16, 2026. The front row shows the later top-banner Unlimited layout, not first-edition wrappers. Photo “Pokemon packs” by Gage Skidmore, CC BY-SA 4.0, via Flickr (https://www.flickr.com/photos/gageskidmore/55285351709/). Full frame preserved and shared under the same licence. Resized.",
+      "subject_note": "The CC BY-SA 4.0 licence covers the photograph only; Pokémon packaging artwork and trademarks remain with their respective rights holders. The complete dealer-case scene is historical editorial context. It does not document first-edition packs or verify the displayed packs’ authenticity, sealing, contents or prices. Later expansion packs are visible in the background. No identifiable people or PSA certification images are present.",
+      "alt": "Real Charizard, Blastoise and Venusaur Base Set booster wrappers with the top-banner Unlimited layout, arranged in a dealer display with later packs behind them.",
+      "width": 1600,
+      "height": 1067,
+      "download_url": "https://www.flickr.com/photo_download.gne?size=o&id=55285351709&secret=012eb09ec1",
+      "original_image_url": "https://live.staticflickr.com/65535/55285351709_012eb09ec1_o.jpg",
+      "original_width": 8192,
+      "original_height": 5464,
+      "original_sha256": "5549f97676aeb7194b219a86d0cf91b06bb410ec3a2912769772f5f36da32d78",
+      "license_evidence_url": "https://www.flickr.com/photos/gageskidmore/55285351709/sizes/o/",
+      "permission_evidence": "The primary Flickr photograph page links its Some rights reserved label to https://creativecommons.org/licenses/by-sa/4.0/ and credits Gage Skidmore. Its original-size page repeats that licence beside the photographer credit, states that all sizes are downloadable under a Creative Commons licence, and offers the 8192 × 5464 original. The official CC BY-SA 4.0 deed permits commercial sharing and adaptation with attribution and ShareAlike. Both primary pages were reviewed before download.",
+      "share_alike_note": "This resized photograph remains CC BY-SA 4.0. Any cropped, annotated or otherwise adapted social-cover derivative must credit Gage Skidmore, identify changes, link the source and licence, and be offered under CC BY-SA 4.0."
     }
   ]
 }

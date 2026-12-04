@@ -1,0 +1,220 @@
+.guide {
+  --sealed-ink: var(--museum-ink, #173c2d);
+  --sealed-muted: var(--museum-muted, #526353);
+  --sealed-line: var(--museum-line, #c5d0bf);
+  --sealed-accent: var(--museum-accent-strong, #315c37);
+  min-width: 0;
+  max-width: 100%;
+  background: var(--museum-paper, #fafbf3);
+  color: var(--sealed-ink);
+  scroll-margin-top: 6rem;
+}
+
+.guide, .guide * { box-sizing: border-box; }
+.guide :is(section, article, figure, div, dl, nav) { min-width: 0; }
+.guide :is(p, li, td, th, a, dt, dd) { overflow-wrap: anywhere; }
+.guide a { text-underline-offset: .2em; }
+.guide a:focus-visible, .guide summary:focus-visible { outline: 3px solid #b85b32; outline-offset: 4px; }
+
+.heading, .room, .packRoom, .weightRoom {
+  padding: clamp(1.25rem, 4vw, 3rem);
+  border-top: 1px solid var(--sealed-line);
+}
+
+.heading {
+  background: linear-gradient(130deg, var(--museum-wash, #eaf0df), var(--museum-paper, #fafbf3));
+}
+
+.eyebrow {
+  margin: 0 0 .75rem;
+  color: var(--sealed-accent);
+  font-size: .875rem;
+  font-weight: 750;
+  line-height: 1.55;
+  letter-spacing: .1em;
+}
+
+.heading h3 {
+  max-width: 22ch;
+  margin: 0;
+  color: var(--sealed-ink);
+  font: 400 clamp(2rem, 4.6vw, 3.5rem)/1.1 Georgia, serif;
+  letter-spacing: -.035em;
+  text-wrap: balance;
+}
+
+.heading > p:not(.eyebrow):not(.disclosure) {
+  max-width: 65ch;
+  margin: 1.25rem 0 0;
+  color: var(--sealed-muted);
+  font-size: 1.0625rem;
+  line-height: 1.75;
+}
+
+.jumpLinks { display: flex; flex-wrap: wrap; gap: .625rem; margin: 1.5rem 0; }
+.jumpLinks a {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  padding: .625rem .9rem;
+  border: 1px solid var(--sealed-line);
+  border-radius: 3rem;
+  background: var(--museum-paper, #fafbf3);
+  color: var(--sealed-ink);
+  font-size: .9375rem;
+  font-weight: 700;
+  line-height: 1.4;
+  text-decoration: none;
+}
+.jumpLinks a:hover { border-color: var(--sealed-accent); text-decoration: underline; }
+.disclosure { margin: 0; color: var(--sealed-muted); font-size: .875rem; line-height: 1.7; }
+.disclosure a { color: var(--sealed-accent); }
+.room, .packRoom, .weightRoom { scroll-margin-top: 6rem; }
+.roomHeading { display: flex; align-items: flex-start; gap: 1rem; margin-bottom: 1.125rem; }
+.chapter {
+  display: flex;
+  flex: 0 0 2.75rem;
+  align-items: center;
+  justify-content: center;
+  width: 2.75rem;
+  height: 2.75rem;
+  border: 1px solid var(--sealed-line);
+  border-radius: 50%;
+  color: var(--sealed-accent);
+  font: 600 .9375rem/1 ui-monospace, monospace;
+}
+.roomHeading .eyebrow { margin-bottom: .35rem; }
+.roomHeading h4 { margin: 0; color: var(--sealed-ink); font: 400 clamp(1.75rem, 3.4vw, 2.625rem)/1.15 Georgia, serif; letter-spacing: -.025em; }
+.intro { max-width: 72ch; margin: 0 0 1.5rem; color: var(--sealed-muted); font-size: 1rem; line-height: 1.8; }
+.faces { display: grid; grid-template-columns: repeat(6, minmax(0, 1fr)); gap: .5rem; margin: 1.5rem 0; }
+.faces > span { display: flex; align-items: center; gap: .5rem; padding: .65rem .5rem; border-block: 1px solid var(--sealed-line); font-size: .9375rem; line-height: 1.5; }
+.faces b { color: var(--sealed-accent); font: 500 .875rem/1 ui-monospace, monospace; }
+.boxPhotos { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1.25rem; }
+.specimen { padding: 1rem; border: 1px solid var(--sealed-line); border-radius: .75rem; background: var(--museum-wash, #edf1e5); }
+.specimenLabel { margin: 0 0 .5rem; color: var(--sealed-accent); font-size: .875rem; font-weight: 700; line-height: 1.5; }
+.specimen h5 { margin: 0 0 1rem; color: var(--sealed-ink); font: 400 1.5rem/1.2 Georgia, serif; }
+.guide .boxPhoto { --product-photo-height: 16rem; --product-photo-padding: .5rem; }
+.specimen > p:last-child, .packSpecimen > p:last-child { margin: .875rem 0 0; color: var(--sealed-muted); font-size: .9375rem; line-height: 1.7; }
+.objectScope, .measurementScope { margin: 1.25rem 0 0; color: var(--sealed-muted); font-size: .9375rem; line-height: 1.8; }
+.objectScope strong, .measurementScope strong { color: var(--sealed-ink); }
+.sourcePanel { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); align-items: center; gap: 1.5rem; margin-top: 1.5rem; padding: 1.25rem; border: 1px solid var(--sealed-line); border-radius: .75rem; background: var(--museum-wash, #edf1e5); }
+.sourcePanel h5 { margin: 0; color: var(--sealed-ink); font: 400 1.5rem/1.25 Georgia, serif; }
+.sourcePanel p:last-child { margin: .75rem 0 0; color: var(--sealed-muted); font-size: .9375rem; line-height: 1.75; }
+.sourceButtons { display: grid; gap: .625rem; }
+.sourceButtons a { display: flex; align-items: center; justify-content: space-between; gap: .75rem; min-height: 48px; padding: .875rem; border: 1px solid var(--sealed-line); border-radius: .375rem; color: var(--sealed-ink); background: var(--museum-paper, #fafbf3); font-size: .9375rem; font-weight: 700; line-height: 1.5; }
+.sourceButtons a:hover { border-color: var(--sealed-accent); }
+.notes { margin: 1.5rem 0 0; border-block: 1px solid var(--sealed-line); }
+.notes summary { padding: 1rem 0; color: var(--sealed-ink); font-size: 1rem; font-weight: 700; line-height: 1.6; cursor: pointer; }
+.notes > div { padding: 0 0 1rem; }
+.notes p { margin: .75rem 0 0; color: var(--sealed-muted); font-size: .9375rem; line-height: 1.8; }
+.notes a { color: var(--sealed-accent); }
+
+.packRoom { background: var(--museum-wash, #edf1e5); }
+.packLayout { display: grid; grid-template-columns: minmax(0, .85fr) minmax(0, 1.15fr); align-items: start; gap: 2rem; margin-top: 1.5rem; }
+.packSpecimen { max-width: 27rem; width: 100%; margin-inline: auto; }
+.guide .packPhoto { --product-photo-height: 30rem; --product-photo-padding: .75rem; }
+.termList { display: grid; gap: 1rem; margin: 0; }
+.termList > div { padding-top: 1rem; border-top: 1px solid var(--sealed-line); }
+.termList dt { color: var(--sealed-ink); font-size: 1.0625rem; font-weight: 750; line-height: 1.5; }
+.termList dd { margin: .375rem 0 0; color: var(--sealed-muted); font-size: .9375rem; line-height: 1.75; }
+.sourceLine { margin: 1rem 0 0; color: var(--sealed-muted); font-size: .9375rem; line-height: 1.8; }
+.sourceLine a { color: var(--sealed-accent); }
+.holeNote { margin-top: 1.25rem; padding: 1rem 1.125rem; border-left: 3px solid var(--sealed-accent); background: var(--museum-paper, #fafbf3); color: var(--sealed-ink); }
+.holeNote > strong { font-size: 1rem; line-height: 1.6; }
+.holeNote p { margin: .5rem 0 0; color: var(--sealed-muted); font-size: .9375rem; line-height: 1.8; }
+.holeNote a { color: var(--sealed-accent); }
+.referenceHeader { margin-top: 2rem; }
+.referenceHeader h5 { margin: 0; color: var(--sealed-ink); font: 400 1.75rem/1.25 Georgia, serif; }
+.referenceHeader p { margin: .5rem 0 1rem; color: var(--sealed-muted); font-size: .9375rem; line-height: 1.75; }
+.references { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: .875rem; }
+.references > a { display: flex; flex-direction: column; gap: .625rem; padding: 1.25rem; border: 1px solid var(--sealed-line); border-radius: .5rem; background: var(--museum-paper, #fafbf3); color: var(--sealed-ink); text-decoration: none; }
+.references > a:hover { border-color: var(--sealed-accent); box-shadow: 0 4px 15px #143b2210; }
+.referenceLabel { color: var(--sealed-accent); font-size: .875rem; font-weight: 750; line-height: 1.5; letter-spacing: .04em; }
+.references strong { font: 400 1.375rem/1.25 Georgia, serif; }
+.references > a > span:not(.referenceLabel) { color: var(--sealed-muted); font-size: .9375rem; line-height: 1.65; }
+.references b { display: flex; justify-content: space-between; gap: .5rem; margin-top: auto; padding-top: .625rem; color: var(--sealed-accent); font-size: .9375rem; line-height: 1.6; text-decoration: underline; }
+.referenceScope { margin: 1rem 0 0; color: var(--sealed-muted); font-size: .9375rem; line-height: 1.8; }
+.referenceScope a { color: var(--sealed-accent); }
+
+.weightPlot { margin: 1.5rem 0; padding: 1.5rem; border: 1px solid var(--sealed-line); border-radius: .75rem; background: var(--museum-night, #173b2c); color: var(--museum-on-night, #f6f8ed); }
+.weightPlot figcaption { display: flex; flex-direction: column; gap: .35rem; }
+.weightPlot figcaption strong { font: 400 clamp(1.375rem, 2.4vw, 1.875rem)/1.25 Georgia, serif; }
+.weightPlot figcaption > span { color: var(--museum-night-muted, #cedbd1); font-size: .875rem; line-height: 1.6; }
+.axis { display: flex; justify-content: space-between; gap: .25rem; margin-top: 1.5rem; padding-top: .5rem; border-top: 1px solid #ffffff55; color: var(--museum-night-muted, #cedbd1); font: 400 .875rem/1.4 ui-monospace, monospace; }
+.plotRows { display: grid; gap: 1.125rem; margin: 1.25rem 0 0; padding: 0; list-style: none; }
+.plotRows li { margin: 0; }
+.plotLabel { display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: .25rem .75rem; margin-bottom: .5rem; font-size: .9375rem; line-height: 1.5; }
+.plotLabel b { margin-right: .4rem; color: var(--museum-night-muted, #cedbd1); font: 400 .875rem/1.4 ui-monospace, monospace; }
+.plotLabel strong { color: var(--museum-accent, #c7e6a6); font: 650 1rem/1.4 ui-monospace, monospace; font-variant-numeric: tabular-nums; }
+.plotTrack { position: relative; height: .5rem; border-radius: 1rem; background: #ffffff20; }
+.plotTrack::before { position: absolute; top: -.25rem; bottom: -.25rem; left: 50%; width: 1px; background: #ffffff30; content: ""; }
+.plotMarker { position: absolute; top: 50%; left: var(--marker-position); width: .875rem; height: .875rem; border: 2px solid var(--museum-on-night, #fff); border-radius: 50%; background: var(--museum-accent-strong, #386d46); transform: translate(-50%, -50%); }
+.plotNote { margin: 1.5rem 0 0; color: var(--museum-night-muted, #cedbd1); font-size: .875rem; line-height: 1.75; }
+.weightTable { max-width: 100%; }
+.weightTable table { width: 100%; table-layout: fixed; border-collapse: collapse; font-size: .9375rem; line-height: 1.65; }
+.weightTable caption { padding: 0 0 1rem; color: var(--sealed-muted); font-size: .875rem; line-height: 1.75; text-align: left; }
+.weightTable th, .weightTable td { padding: 1rem .75rem; border-bottom: 1px solid var(--sealed-line); text-align: left; vertical-align: top; }
+.weightTable thead th { background: var(--museum-wash, #edf1e5); font-size: .875rem; }
+.weightTable th:first-child { width: 35%; }
+.weightTable th:nth-child(2) { width: 22%; }
+.weightTable tbody th { color: var(--sealed-ink); font-size: 1rem; font-weight: 700; }
+.rowNumber { display: inline-block; margin-right: .5rem; color: var(--sealed-muted); font: 400 .875rem/1.5 ui-monospace, monospace; }
+.tableFormat { display: block; margin-top: .25rem; color: var(--sealed-muted); font-size: .875rem; font-weight: 400; }
+.weightTable td > strong { color: var(--sealed-accent); font-size: 1.0625rem; font-variant-numeric: tabular-nums; }
+.weightTable td a { color: var(--sealed-accent); }
+.lot { display: block; margin-top: .25rem; font-size: .875rem; }
+.blister { display: grid; grid-template-columns: minmax(0, 1fr) auto; align-items: center; gap: 1.5rem; margin-top: 1.5rem; padding: 1.25rem; border: 1px solid var(--sealed-line); border-radius: .75rem; background: var(--museum-wash, #edf1e5); }
+.blister h5 { margin: 0; color: var(--sealed-ink); font: 400 1.5rem/1.25 Georgia, serif; }
+.blister p:last-child { margin: .5rem 0 0; color: var(--sealed-muted); font-size: .9375rem; line-height: 1.75; }
+.blisterValue { display: flex; flex-direction: column; gap: .75rem; }
+.blisterValue > strong { color: var(--sealed-accent); font: 400 clamp(2rem, 3vw, 2.75rem)/1.1 Georgia, serif; white-space: nowrap; }
+.blisterValue a { color: var(--sealed-accent); font-size: .875rem; line-height: 1.7; }
+.blisterValue a span { display: block; }
+.notes ol { display: grid; gap: .75rem; margin: .5rem 0 0; padding-left: 1.5rem; color: var(--sealed-muted); font-size: .9375rem; line-height: 1.8; }
+.footer { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 1rem 2rem; padding: 1.25rem clamp(1.25rem, 4vw, 3rem); border-top: 1px solid var(--sealed-line); background: var(--museum-wash, #edf1e5); }
+.footer p { flex: 1 1 20rem; margin: 0; color: var(--sealed-muted); font-size: .875rem; line-height: 1.75; }
+.footer a { display: inline-flex; align-items: center; min-height: 44px; color: var(--sealed-accent); font-size: .9375rem; font-weight: 700; line-height: 1.5; }
+
+@media (max-width: 860px) {
+  .packLayout { grid-template-columns: 1fr; gap: 1.5rem; }
+  .packSpecimen { max-width: 25rem; }
+  .sourcePanel { grid-template-columns: 1fr; gap: 1rem; }
+  .references { grid-template-columns: 1fr; }
+  .references > a { padding: 1rem; }
+}
+@media (max-width: 600px) {
+  .heading, .room, .packRoom, .weightRoom { padding: 1.5rem 1rem; }
+  .roomHeading { gap: .75rem; }
+  .chapter { flex-basis: 2.5rem; width: 2.5rem; height: 2.5rem; }
+  .faces { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+  .boxPhotos { grid-template-columns: 1fr; }
+  .specimen { padding: .875rem; }
+  .weightPlot { padding: 1.125rem 1rem; }
+  .weightTable table { table-layout: auto; }
+  .weightTable thead { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+  .weightTable tbody, .weightTable tr { display: block; width: 100%; }
+  .weightTable tr { padding: 1rem 0; border-top: 1px solid var(--sealed-line); }
+  .weightTable tbody th, .weightTable td { display: block; width: 100%; padding: 0; border: 0; }
+  .weightTable th:first-child { width: 100%; margin-bottom: .75rem; }
+  .weightTable td + td { margin-top: .625rem; }
+  .weightTable td::before { display: block; margin-bottom: .125rem; color: var(--sealed-muted); font-size: .875rem; content: attr(data-label); }
+  .tableFormat { display: inline; margin-left: .5rem; }
+  .blister { grid-template-columns: 1fr; gap: 1rem; }
+  .blisterValue { align-items: flex-start; }
+  .footer { padding-inline: 1rem; }
+}
+@media (max-width: 360px) {
+  .guide .packPhoto { --product-photo-height: 28rem; --product-photo-padding: .5rem; }
+  .heading h3 { font-size: 2rem; }
+  .sourcePanel, .blister { padding: 1rem; }
+  .faces > span { gap: .375rem; padding-inline: .25rem; }
+}
+@media print {
+  .jumpLinks { display: none; }
+  .weightPlot { background: #fff; color: #183e31; border-color: #777; }
+  .weightPlot :is(span, strong, b, p) { color: #183e31; }
+  .plotTrack { background: #ddd; }
+  .plotMarker { background: #183e31; border-color: #183e31; }
+  .axis { border-color: #777; }
+  .boxPhotos, .packLayout { break-inside: avoid; }
+}

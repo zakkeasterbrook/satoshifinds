@@ -6,6 +6,7 @@ import { ebayLink, ebaySoldLink, withEbayPlacement } from "../../lib/affiliates"
 import { getProductPhoto, productPhotoLink } from "../../lib/product-photos";
 import ProductPhoto from "../ProductPhoto";
 import WrapperExplorer from "./WrapperExplorer";
+import SealedProductGuide from "./SealedProductGuide";
 import styles from "./ProductAnatomy.module.css";
 
 // Representative designs illustrate the documented categories, never a predicted pack.
@@ -89,13 +90,11 @@ export default function ProductAnatomy() {
       <p>Before the auctions, the grades and the glass cases, there was a box on a shop counter. Here is what it held—and what the packaging can actually tell us.</p>
     </header>
 
-    <WrapperExplorer />
-
     <div className={styles.boxStage}>
       <div className={styles.objectPanel}>
         <p className={styles.objectLabel}>THE BOOSTER DISPLAY</p>
         <h3>The real retail object</h3>
-        {boxPhoto && <ProductPhoto id={boxPhoto.id} name="English first-edition Base Set booster box, offered as factory sealed" placement="base-set-anatomy-box" showDisclosure={false} className={styles.boxPhoto} />}
+        {boxPhoto && <ProductPhoto id={boxPhoto.id} name="English first-edition Base Set booster box, offered as factory sealed" placement="base-set-anatomy-box" showDisclosure={false} captionMode="details" className={styles.boxPhoto} />}
         <p className={styles.objectNote}>A pictured marketplace specimen. Its source describes it as factory sealed; the photograph alone does not establish its seal history or contents.</p>
         <ShoppingLinks object="box" />
       </div>
@@ -107,12 +106,9 @@ export default function ProductAnatomy() {
       </div>
     </div>
 
-    <details className={styles.boxDetails}>
-      <summary>Study the printed panels and wrapping</summary>
-      <p>These are separate marketplace specimens, each linked to its own source. They are not additional views of one authenticated box.</p>
-      <div className={styles.detailPhotos}>{anatomy.photos.boxDetails.map((id) => <ProductPhoto key={id} id={id} placement={`base-set-anatomy-${id}`} showDisclosure={false} className={styles.detailPhoto} />)}</div>
-      <p>Look at the edition printing, all box faces, seams, corners and the wrapping together. Heritage describes its documented example in original shrink-wrap; a similar-looking photograph does not transfer that provenance to another box. <Source id="heritage-box">Examine the documented auction object</Source>.</p>
-    </details>
+    <WrapperExplorer />
+
+    <SealedProductGuide />
 
     <section className={styles.packSection} aria-labelledby="pack-anatomy-title">
       <header className={styles.sectionHeading}><p className={styles.eyebrow}>THE ELEVEN-CARD PACK</p><h3 id="pack-anatomy-title">The rare card was only one part of the story.</h3><p>Five commons. Three uncommons. Two Basic Energy. One rare slot. A holographic rare replaces the non-holo rare in that last category. <Source id="psa-composition">PSA’s composition reference</Source>.</p></header>

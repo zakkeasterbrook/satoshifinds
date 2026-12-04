@@ -11,6 +11,8 @@ type ProductPhotoProps = {
   showDisclosure?: boolean;
   className?: string;
   priority?: boolean;
+  captionMode?: "full" | "details";
+  linkLabel?: string;
 };
 
 /** The image and its shopping destination always come from the same approved record. */
@@ -22,12 +24,14 @@ export default function ProductPhoto({
   showDisclosure = true,
   className,
   priority = false,
+  captionMode = "full",
+  linkLabel,
 }: ProductPhotoProps) {
   const photo = getProductPhoto(id);
   if (!photo) return null;
   const shopping = productPhotoLink(photo, placement);
   const productName = name || photo.name || `${photo.brand} ${photo.model}`;
-  const destinationLabel = photo.destinationLabel || "View this product on eBay";
+  const destinationLabel = linkLabel || photo.destinationLabel || "View this product on eBay";
 
   return (
     <figure
@@ -66,7 +70,7 @@ export default function ProductPhoto({
         <span className={styles.destination}>{destinationLabel}</span>
       </a>
       <figcaption className={styles.caption}>
-        <span>{photo.caption}</span>{" "}
+        {captionMode === "details" ? <details className={styles.sourceDetails}><summary>Photo details</summary><p>{photo.caption}{" "}<a href={shopping.href} target="_blank" rel={shopping.rel} data-product-id={photo.id} data-placement={placement} data-growth="product_photo_credit">{photo.sourceKind === "ebay-catalog" ? "eBay catalog photo" : "eBay listing photo"}</a>.</p></details> : <><span>{photo.caption}</span>{" "}
         <a
           href={shopping.href}
           target="_blank"
@@ -76,7 +80,7 @@ export default function ProductPhoto({
           data-growth="product_photo_credit"
         >
           {photo.sourceKind === "ebay-catalog" ? "eBay catalog photo" : "eBay listing photo"}
-        </a>.
+        </a>.</>}
       </figcaption>
     </figure>
   );

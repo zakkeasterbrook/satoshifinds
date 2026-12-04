@@ -3,6 +3,8 @@ import fieldGuide from "../../data/base-set/collector-field-guide.json";
 import productAnatomy from "../../data/base-set/product-anatomy.json";
 import visualGuide from "../../data/base-set/card-visual-guide.json";
 import wrapperGuide from "../../data/base-set/wrapper-guide.json";
+import releaseStory from "../../data/base-set/release-story.json";
+import sealedGuide from "../../data/base-set/sealed-guide.json";
 import { publisherOrganization } from "./structured-data";
 import { siteOrigin } from "./site";
 
@@ -34,6 +36,7 @@ export function baseSetArticleExtensions(content: string): Record<string, unknow
     for (const source of note.sources) citations.add(source.url);
   }
   for (const source of productAnatomy.sources) citations.add(source.url);
+  for (const source of [...releaseStory.sources, ...sealedGuide.sources]) citations.add(source.url);
   for (const source of [...visualGuide.sourceUrls, ...wrapperGuide.sourceUrls, ...reference.cardBack.sourceUrls]) citations.add(source);
   return {
     "@id": `${museumUrl()}#article`,
@@ -57,7 +60,7 @@ export function baseSetReferenceJsonLd(): Record<string, unknown> {
         "@type": "Dataset",
         "@id": datasetId,
         name: reference.title,
-        description: "A sourced reference to all 102 numbered English 1999 Base Set first-edition cards, their historical mechanics, card-back design, seven original card types, wrapper artworks and printing distinctions, booster-box composition, approximate holo distribution, dated 16-holo PSA population observations and historical sales. Illustrative display colors are not factory printing specifications. The 102-number and 103-card Pikachu conventions are distinguished. Historical records are not live inventory, current offers or appraisals.",
+        description: "A sourced reference to all 102 numbered English 1999 Base Set first-edition cards, historical card mechanics, the card back, seven card types, the retail launch, starter and theme decks, wrapper artworks, printing distinctions, seals, crimps, individual pack-weight observations, booster composition, approximate holo distribution, dated 16-holo PSA population observations and historical sales. Display colors are illustrative. Pack weights are individual observations, not universal holo thresholds. Historical records are not live inventory, current offers or appraisals.",
         url: `${url}#sources-method-and-the-questions-still-open`,
         identifier: new URL(BASE_SET_REFERENCE_PATH, siteOrigin()).href,
         version: reference.asOf,
@@ -67,7 +70,7 @@ export function baseSetReferenceJsonLd(): Record<string, unknown> {
         publisher: publisherOrganization(),
         isAccessibleForFree: true,
         keywords: ["Pokémon", "English Base Set", "1st Edition", "1999", "card checklist", "PSA population snapshots", "historical auction results"],
-        variableMeasured: ["Card number", "Card name", "Printing", "Rarity", "Illustrator", "Packs per booster display", "Cards per booster pack", "Approximate historical holo frequency", "Dated grading population", "Historical published sale result"],
+        variableMeasured: ["Card number", "Card name", "Printing", "Rarity", "Illustrator", "Packs per booster display", "Cards per booster pack", "Approximate historical holo frequency", "Dated individual pack measurement", "Dated grading population", "Historical published sale result"],
         isBasedOn: reference.sourceUrls,
         mainEntity: { "@id": checklistId },
         isPartOf: { "@id": `${url}#article` },
