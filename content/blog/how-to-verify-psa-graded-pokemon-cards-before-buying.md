@@ -7,6 +7,7 @@ shareTitle: "A working PSA cert is only the beginning"
 shareStat: "Check the actual slab"
 shareStatLabel: "Record, photographs, holder, seller and purchase terms"
 date: "2026-12-02"
+updated: "2026-12-04"
 author: "Satoshi Finds"
 category: "pokemon"
 tags: ["Pokémon", "PSA", "Grading", "Authentication", "Buying guide"]
@@ -50,6 +51,8 @@ Build a comparison that another person could follow:
 | Seller's explanation | Does it address the exact discrepancy you asked about? |
 
 Treat lighting and camera angle as variables. Ask for another angle instead of declaring a reflection to be damage. Conversely, do not dismiss an obvious mismatch just because both labels carry the same number.
+
+Current photographs matter especially for gold Mega Hyper Rares. PSA has observed changes in their foil even inside holders. Our [guide to the nine cards in PSA’s Mega Hyper Rare announcement](/blog/psa-gold-pokemon-cards-mega-hyper-rares) lists the exact English card numbers, explains the Japanese-language exception and shows what to request from a seller.
 
 **No certification image means less evidence for this particular comparison.** It does not by itself establish a counterfeit. PSA's Set Registry information acknowledges that it lacks SecureScan images for some graded items ([PSA Set Registry information](https://www.psacard.com/psasetregistry/Information)).
 

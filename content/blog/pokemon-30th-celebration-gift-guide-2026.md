@@ -21,6 +21,8 @@ This guide compares six products using their published contents. **Product infor
 
 For someone learning the game, start with our [Pokémon gifts for kids guide](/blog/pokemon-gifts-for-kids-2026). The products below contain packs and extras; none supplies a complete ready-to-play deck.
 
+Have two offers open? [Compare their delivered cost per pack](/gifts#price-per-pack) using the published pack counts for each box.
+
 ## Choose the experience first
 
 | What the recipient enjoys | Start by comparing | Packs in one product | Main extra |

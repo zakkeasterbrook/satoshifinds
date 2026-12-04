@@ -27,3 +27,5 @@
   .card { scroll-snap-align: start; }
   .swipe { display: block; margin-top: 1rem; font-size: .875rem; line-height: 1.6; color: var(--muted); }
 }
+
+.intro a { text-decoration: underline; text-underline-offset: .18em; }

@@ -57,3 +57,13 @@ test("catalog photos with multiple artwork variants send shoppers to the picture
     assert.equal(photo.sourceUrl, `https://www.ebay.com/p/${catalogId}`);
   }
 });
+
+test("the single-player Mega Greninja gift cannot link a six-deck case photo", () => {
+  const product = catalogue.products.find((item) => item.id === "mega-greninja-league-deck");
+  const { photos } = JSON.parse(fs.readFileSync(new URL("../data/product-photos.json", import.meta.url), "utf8"));
+  const photo = photos.find((item) => item.id === product.id || item.aliases.includes(product.id));
+
+  assert.match(product.ebayQuery, /-case\b/);
+  assert.match(product.officialUrl, /^https:\/\/www\.pokemon\.com\/us\/pokemon-tcg\/product-gallery\/mega-greninja-ex-league-battle-deck$/);
+  if (photo) assert.equal(photo.quantity, 1, "the photo offer must supply one deck");
+});

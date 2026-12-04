@@ -367,6 +367,8 @@ A *variant* is a distinguishable version. An *error* describes something that we
 
 Pikachu 58/102 appears with both red and yellow cheeks in the first-edition and Shadowless material. A documented first-edition red-cheek example is preserved in Heritage's auction archive. The meaningful collecting choice is whether your target includes one version or both. Do not convert an often-repeated estimate of the color split into an exact production statistic. [Heritage's documented first-edition Pikachu](https://comics.ha.com/itm/memorabilia/trading-cards/pokemon-pikachu-58-1st-edition-base-set-cgc-trading-card-game-9-wizards-of-the-coast-1999-red-cheeks/a/332603-58046.s)
 
+Buying one as a gift? Ask which cheek color the collector is missing and whether they want a stamped copy. Our [Pokémon gift guide for adult collectors](/blog/pokemon-gifts-for-adult-collectors) has a wishlist you can send before choosing a listing.
+
 The visual difference is small enough to invite a second look and clear enough to explain without specialist vocabulary. That is part of its appeal: a common card becomes a tiny lesson in how a set can have more collecting possibilities than its numbered checklist suggests.
 
 ### Learn to read the stamp

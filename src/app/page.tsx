@@ -71,7 +71,7 @@ export default function Home() {
         <aside className={styles.seasonal} aria-label="Seasonal gift guide">
           <div className={styles.container}>
             <span>CHRISTMAS GIFT GUIDE</span>
-            <Link href="/gifts">Compare Pokémon gifts, 30th Celebration boxes and last-minute options</Link>
+            <Link href="/gifts">Find a Christmas gift for a Pokémon player, a pack opener or a longtime collector</Link>
           </div>
         </aside>
       )}
@@ -82,7 +82,7 @@ export default function Home() {
           <h1 id="home-title">Know what<br />you <em>collect.</em></h1>
           <p className={styles.heroDeck}>Look past the listing. Discover the history, examine the details, and make your next collecting decision with better evidence.</p>
           <div className={styles.actions}>
-            <Link className={styles.primaryButton} href="/shop">Shop collector picks</Link>
+            <Link className={styles.primaryButton} href={seasonalGifts ? "/gifts" : "/buying-guides"}>{seasonalGifts ? "Find a Pokémon Christmas gift" : "Read the buying guides"}</Link>
             <Link className={styles.secondaryButton} href="/collections">Explore the archives</Link>
           </div>
           <p className={styles.heroNote}>Real scans. Linked sources. Room for what we don’t yet know.</p>
