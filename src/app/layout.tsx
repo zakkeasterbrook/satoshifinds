@@ -49,6 +49,12 @@ export const metadata: Metadata = {
   creator: site.author,
   publisher: site.name,
 
+  // Allow large editorial image previews without setting indexing rules.
+  // Explicit page-level robots metadata still overrides this default.
+  robots: {
+    "max-image-preview": "large",
+  },
+
   // Pages with their own previews override these site-wide defaults.
   openGraph: {
     type: "website",

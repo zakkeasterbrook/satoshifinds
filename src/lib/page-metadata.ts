@@ -74,7 +74,9 @@ export function pageMetadata({
   return {
     title: { absolute: documentTitle },
     description,
-    robots,
+    // An undefined key would replace the inherited root robots metadata.
+    // Keep explicit indexing rules, including noindex routes, unchanged.
+    ...(robots !== undefined ? { robots } : {}),
     alternates: path || alternates
       ? {
           ...(canonical ? { canonical } : {}),

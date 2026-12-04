@@ -21,6 +21,22 @@ type ReadingItem = {
 
 const reading: ReadingItem[] = [
   {
+    label: "THE CARD STORAGE GUIDE",
+    title: "How to store vintage Pokémon cards",
+    text: "A practical guide to temperature, light, boxes and holders, with the preservation sources linked.",
+    href: "/blog/how-to-store-vintage-pokemon-cards",
+    action: "Read the storage guide",
+    postSlug: "how-to-store-vintage-pokemon-cards",
+  },
+  {
+    label: "THE FIRST LEGO SETS",
+    title: "The first LEGO sets, from 1949",
+    text: "See the original brick designs, the Kiddicraft connection and the history behind Automatic Binding Bricks.",
+    href: "/blog/first-lego-sets-automatic-binding-bricks-history",
+    action: "Explore early LEGO",
+    postSlug: "first-lego-sets-automatic-binding-bricks-history",
+  },
+  {
     label: "READ THE EVIDENCE",
     title: "What does “Pop 1” really mean?",
     text: "Understand what a grading census counts before paying a premium for a rarity claim.",
@@ -86,24 +102,42 @@ export default function SocialStart() {
         <p className={styles.deck}>Find the research behind the post. Explore the original images, follow the sources, and get to know what you collect.</p>
       </header>
 
-      <nav className={styles.shopping} aria-label="Find a gift or collecting supply">
-        <Link href="/shop"><strong>Shop the finds</strong><span>Browse product photos, useful supplies and retailer comparisons.</span></Link>
-        <Link href="/gifts"><strong>Find a Pokémon gift</strong><span>Choose for a player, pack opener or favorite-character fan.</span></Link>
-      </nav>
-
-      <section aria-labelledby="start-book-title">
-        <Link href="/carddass/read" className={styles.feature}>
-          <div className={styles.book}>
-            <Image src="/before-the-booster/cover.webp" width={1100} height={1556} alt="Before the Booster, Satoshi’s illustrated reference to 1996 Pocket Monsters Carddass" sizes="(max-width: 540px) 110px, 190px" loading="eager" fetchPriority="high" />
-          </div>
-          <div className={styles.featureCopy}>
-            <p className={styles.eyebrow}>START WITH THE FREE BOOK</p>
-            <h2 id="start-book-title">Before<br /><em>the Booster.</em></h2>
-            <p>The story of 1996 Pocket Monsters Carddass, from the fronts you recognize to the illustrations on the back.</p>
-            <span className={styles.detail}>{book.pages.length} illustrated pages · Read online</span>
-            <span className={styles.featureAction}>Open the book <Arrow /></span>
-          </div>
-        </Link>
+      <section className={styles.museum} aria-labelledby="start-base-set-title">
+        <figure>
+          <Link
+            className={styles.museumImage}
+            href="/blog/english-1st-edition-base-set"
+            aria-label="Explore the English 1st Edition Base Set museum"
+          >
+            <Image
+              src="/images/blog/english-1st-edition-base-set/base-set-pack-artworks-gage-skidmore.jpg"
+              width={1600}
+              height={1067}
+              alt="Real Charizard, Blastoise and Venusaur Base Set booster wrappers with the top-banner Unlimited layout, arranged in a dealer display."
+              sizes="(max-width: 804px) calc(100vw - 44px), 760px"
+              loading="eager"
+              fetchPriority="high"
+            />
+          </Link>
+          <figcaption className={styles.museumCredit}>
+            Unlimited wrappers pictured; compare the first-edition examples inside. Photo:{" "}
+            <a href="https://www.flickr.com/photos/gageskidmore/55285351709/" target="_blank" rel="noopener noreferrer">Gage Skidmore</a>
+            {" · "}
+            <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener noreferrer">CC BY-SA 4.0</a>
+            . Full frame retained; resized.
+          </figcaption>
+        </figure>
+        <div className={styles.museumCopy}>
+          <p className={styles.eyebrow}>THE BASE SET MUSEUM</p>
+          <h2 id="start-base-set-title"><Link href="/blog/english-1st-edition-base-set">English 1st Edition<br /><em>Base Set.</em></Link></h2>
+          <p>Explore all 102 numbered cards, the three pack artworks and the printing details that matter.</p>
+          <Link className={styles.museumAction} href="/blog/english-1st-edition-base-set">Explore the Base Set museum</Link>
+          <nav className={styles.museumLinks} aria-label="Inside the Base Set museum">
+            <Link href="/blog/english-1st-edition-base-set#pack-art">Pack artworks</Link>
+            <Link href="/blog/english-1st-edition-base-set#how-to-identify-an-english-first-edition">Identify the printing</Link>
+            <Link href="/blog/english-1st-edition-base-set#the-complete-102-card-collection">All 102 cards</Link>
+          </nav>
+        </div>
       </section>
 
       <section className={styles.reading} aria-labelledby="start-reading-title">
@@ -121,6 +155,26 @@ export default function SocialStart() {
           <span>Working through a purchase or a population claim?</span>
           <Link href="/tools">Open the free collector tools <Arrow /></Link>
         </div>
+      </section>
+
+      <nav className={styles.shopping} aria-label="Find a gift or collecting supply">
+        <Link href="/shop"><strong>Shop the finds</strong><span>Browse product photos, useful supplies and retailer comparisons.</span></Link>
+        <Link href="/gifts"><strong>Find a Pokémon gift</strong><span>Choose for a player, pack opener or favorite-character fan.</span></Link>
+      </nav>
+
+      <section aria-labelledby="start-book-title">
+        <Link href="/carddass/read" className={styles.feature}>
+          <div className={styles.book}>
+            <Image src="/before-the-booster/cover.webp" width={1100} height={1556} alt="Before the Booster, Satoshi’s illustrated reference to 1996 Pocket Monsters Carddass" sizes="(max-width: 540px) 110px, 190px" loading="lazy" />
+          </div>
+          <div className={styles.featureCopy}>
+            <p className={styles.eyebrow}>START WITH THE FREE BOOK</p>
+            <h2 id="start-book-title">Before<br /><em>the Booster.</em></h2>
+            <p>The story of 1996 Pocket Monsters Carddass, from the fronts you recognize to the illustrations on the back.</p>
+            <span className={styles.detail}>{book.pages.length} illustrated pages · Read online</span>
+            <span className={styles.featureAction}>Open the book <Arrow /></span>
+          </div>
+        </Link>
       </section>
 
       <section className={styles.support} aria-labelledby="start-support-title">

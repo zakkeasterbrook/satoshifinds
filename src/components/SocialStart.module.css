@@ -5,6 +5,24 @@
 .intro h1 { margin-top:18px; font:clamp(3.15rem,8vw,4.5rem)/1.04 Georgia,serif; letter-spacing:-.05em; text-wrap:balance; }
 .intro h1 em { color:var(--green); }
 .deck { max-width:570px; margin-top:20px; color:var(--muted); font-size:1rem; line-height:1.75; }
+.museum { overflow:hidden; margin-bottom:32px; border:1px solid #cbd3bf; background:#fbf9f1; }
+.museum figure { margin:0; }
+.museumImage { display:block; background:#183b2c; }
+.museumImage img { display:block; width:100%; height:auto; }
+.museumCredit { padding:12px 20px 0; color:#495544; font-size:.875rem; line-height:1.6; }
+.museumCredit a { text-decoration:underline; }
+.museumCopy { padding:22px 24px 24px; }
+.museumCopy .eyebrow { color:#53634a; }
+.museumCopy h2 { margin-top:10px; font:clamp(2.2rem,6vw,3.2rem)/1.08 Georgia,serif; letter-spacing:-.04em; text-wrap:balance; }
+.museumCopy h2 em { color:var(--green); }
+.museumCopy h2 a:hover { text-decoration:underline; }
+.museumCopy > p:not(.eyebrow) { margin-top:14px; color:var(--muted); font-size:1rem; line-height:1.7; }
+.museumAction { box-sizing:border-box; display:inline-flex; align-items:center; justify-content:center; min-height:48px; max-width:100%; margin-top:20px; padding:12px 18px; border:1px solid #183b2c; border-radius:3px; background:#183b2c; color:#f5f2e9; font-size:1rem; line-height:1.5; font-weight:700; text-align:center; }
+.museumAction:hover { background:#204733; }
+.museumLinks { display:flex; flex-wrap:wrap; gap:0 20px; margin-top:12px; }
+.museumLinks a { display:inline-flex; align-items:center; min-height:44px; font-size:.9375rem; line-height:1.5; text-decoration:underline; }
+.museum a:focus-visible { outline:3px solid #a45630; outline-offset:4px; }
+.museumImage:focus-visible { outline-offset:-4px; }
 .shopping { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:1rem; margin-bottom:2rem; }
 .shopping a { display:flex; flex-direction:column; gap:.5rem; padding:1.25rem; border:1px solid var(--line); border-top:3px solid var(--green); background:#fffdf7; }
 .shopping strong { color:var(--green); font-size:1.125rem; line-height:1.4; }
@@ -23,7 +41,7 @@
 .featureCopy > p:not(.eyebrow) { color:#dce3d4; font-size:1rem; line-height:1.7; margin-top:14px; }
 .detail { display:block; font-size:.8125rem; color:#dce3d4; margin-top:15px; }
 .featureAction { display:inline-flex; align-items:center; gap:12px; font-size:.875rem; font-weight:700; margin-top:17px; padding-bottom:3px; border-bottom:1px solid #aebc8d; }
-.reading { margin-top:38px; }
+.reading { margin-block:32px; }
 .sectionHeading { display:flex; align-items:center; justify-content:space-between; flex-wrap:wrap; gap:12px; padding-bottom:19px; }
 .sectionHeading h2 { font:1.9rem/1.2 Georgia,serif; letter-spacing:-.03em; }
 .sectionHeading > a { display:inline-flex; align-items:center; gap:8px; font-size:.8125rem; text-decoration:underline; }
@@ -51,6 +69,9 @@
 @media(max-width:540px) {
   .page { padding-top:30px; }
   .intro { padding-bottom:25px; }
+  .museumCredit { padding:12px 18px 0; }
+  .museumCopy { padding:20px 18px; }
+  .museumAction { width:100%; }
   .intro h1 { font-size:3.25rem; }
   .feature { grid-template-columns:110px 1fr; gap:20px; padding:22px 18px; align-items:start; }
   .book { padding-top:4px; }

@@ -1,0 +1,30 @@
+{
+  "title": "Which Base Set pack would you pick?",
+  "video": "satoshifinds-base-set-reel.mp4",
+  "cover": "satoshifinds-base-set-reel-cover.jpg",
+  "durationSeconds": 20,
+  "width": 1080,
+  "height": 1920,
+  "fps": 30,
+  "photograph": {
+    "author": "Gage Skidmore",
+    "sourceUrl": "https://www.flickr.com/photos/gageskidmore/55285351709/",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "sourceFile": "base-set-pack-photo.jpg",
+    "sha256": "de3740de2e446a894c6a1f4130ef4dfeab6c0af2b8c924ea5c3f5d6f7898bd74",
+    "scope": "Actual Unlimited top-banner Base Set wrappers in a dealer display; not first-edition specimens."
+  },
+  "adaptation": {
+    "creator": "Satoshi Finds",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "changes": "Photograph cropped and panned in a vertical video; original headings, labels and sound added. No pack artwork, seals, stamps or card contents are generated or retouched. Cover is a direct frame extraction.",
+    "audio": "Original synthesized low-volume ambient chords; no external recordings or samples."
+  },
+  "underlyingRights": "Pokémon packaging artwork and trademarks remain with their respective owners. The photograph license does not imply brand endorsement.",
+  "captionCredit": "Photo: Gage Skidmore, CC BY-SA 4.0 — https://www.flickr.com/photos/gageskidmore/55285351709/. Cropped and panned. Unlimited wrappers shown. Video and original sound: Satoshi Finds, CC BY-SA 4.0 — https://creativecommons.org/licenses/by-sa/4.0/.",
+  "claimsSource": "https://www.satoshifinds.org/blog/english-1st-edition-base-set",
+  "videoSha256": "b52d46d12858e14fd94bd04b764eca4e25237c1ea755e884ba625a1ff3fffab5",
+  "videoBytes": 1850395
+}

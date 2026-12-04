@@ -76,6 +76,7 @@ export default function Home() {
       )}
       <section className={`${styles.container} ${styles.hero}`} aria-labelledby="home-title">
         <div className={styles.heroCopy}>
+          <Link className={styles.instagramGuide} href="/start/instagram"><strong>From Instagram?</strong> Find the guide behind the post.</Link>
           <p className={styles.eyebrow}>INDEPENDENT COLLECTIBLE RESEARCH</p>
           <h1 id="home-title">Know what<br />you <em>collect.</em></h1>
           <p className={styles.heroDeck}>Look past the listing. Discover the history, examine the details, and make your next collecting decision with better evidence.</p>
