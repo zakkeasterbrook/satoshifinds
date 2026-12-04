@@ -1,5 +1,6 @@
 "use client";
 import Image from "next/image";
+import Link from "next/link";
 import { useMemo, useState } from "react";
 import { useRouter, useSearchParams } from "next/navigation";
 import book from "../data/carddass/book.json";
@@ -33,7 +34,7 @@ export default function BookReader() {
         <label>Page <select aria-label="Book page" value={page} onChange={(e) => go(Number(e.target.value))}>{book.pages.map((p) => <option key={p.number} value={p.number}>{p.number}</option>)}</select> / {book.pageCount}</label>
         <button onClick={() => go(page + 1)} disabled={page === book.pageCount} aria-label="Next page">Next →</button>
       </div>
-      <div className="reader-options"><button onClick={() => setZoom(!zoom)} aria-pressed={zoom}>{zoom ? "Fit page" : "Enlarge page"}</button><a href={`/before-the-booster/Before_the_Booster_satoshi.pdf#page=${page}`} target="_blank" rel="noopener noreferrer">Open original PDF ↗</a></div>
+      <div className="reader-options"><button onClick={() => setZoom(!zoom)} aria-pressed={zoom}>{zoom ? "Fit page" : "Enlarge page"}</button><a href={`/before-the-booster/Before_the_Booster_satoshi.pdf#page=${page}`} target="_blank" rel="noopener noreferrer">Open original PDF ↗</a>{page === 7 && <Link href="/carddass/pages/7">Cite page 7</Link>}</div>
       <div className={`reader-canvas ${zoom ? "reader-zoomed" : ""}`}><Image src={`/archive/carddass/pages/${String(page).padStart(3, "0")}.webp`} alt={`Before the Booster, page ${page}. A text version follows the page image.`} width={current.width} height={current.height} priority sizes={zoom ? "2000px" : "(max-width: 900px) 100vw, 900px"} /></div>
       <details className="reader-transcript"><summary>Read the extracted page text</summary><p>Text follows the PDF extraction order; the original page preserves the layout.</p><pre>{current.text}</pre></details>
       <p className="fine-print">Page images are reading previews. Use the original PDF for its selectable text, bookmarks, fillable checklist, and best available detail.</p>

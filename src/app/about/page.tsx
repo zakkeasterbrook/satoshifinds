@@ -70,7 +70,7 @@ export default function AboutPage() {
         <div>
           <p className="kicker"><span className="signal-dot" /> ABOUT SATOSHI FINDS</p>
           <h1 id="about-title">The find is<br /><em>only the start.</em></h1>
-          <p className="about-lead">I’m Satoshi. I collect things that make me curious.</p>
+          <p className="about-lead" id="satoshi">I’m Satoshi. I collect things that make me curious.</p>
           <p className="about-copy">
             A familiar character on an unfamiliar card. A detail on the back
             that nobody seems to mention. Something that makes you stop and

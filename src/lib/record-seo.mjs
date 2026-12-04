@@ -144,6 +144,11 @@ export function pikachuRecordHeading(card) {
   return parts.join(" · ");
 }
 
+/** The bibliography combines sources for the pictured front and the documented reverse. */
+export function pikachuRecordSources(card) {
+  return [...new Set([...(card.sources || []), ...(card.back?.sources || [])])];
+}
+
 export function pikachuRecordDescription(card) {
   const heading = pikachuRecordHeading(card);
   const kind = String(card?.kind || "catalog record").trim();

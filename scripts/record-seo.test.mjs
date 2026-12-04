@@ -20,12 +20,21 @@ import {
   isIndexableCount,
   pikachuRecordDescription,
   pikachuRecordHeading,
+  pikachuRecordSources,
   researchCardDescription,
   researchCardHeading,
   researchProjectHeading,
 } from "../src/lib/record-seo.mjs";
 
 const root = path.join(path.dirname(fileURLToPath(import.meta.url)), "..");
+
+test("Pikachu record citations retain reverse-specific evidence and remove duplicate references", () => {
+  const family = "https://example.org/family";
+  const reverse = "https://example.org/comparison";
+  assert.deepEqual(pikachuRecordSources({ sources: [family], back: { sources: [family, reverse] } }), [family, reverse]);
+  assert.deepEqual(pikachuRecordSources({ sources: [family], back: null }), [family]);
+  assert.deepEqual(pikachuRecordSources({}), []);
+});
 
 function allPikachuCards() {
   const cards = JSON.parse(fs.readFileSync(path.join(root, "src/data/pikachu/cards.json"), "utf8"));

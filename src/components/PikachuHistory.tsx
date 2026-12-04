@@ -1,12 +1,13 @@
 import type { ArchiveCard } from "../lib/pikachu-archive";
+import { pikachuRecordSources } from "../lib/record-seo.mjs";
 import { timelineDate } from "../lib/pikachu-timeline";
 
 function sourceName(url:string,index:number) {
   try {const host=new URL(url).hostname.replace(/^www\./,"");return `${index+1}. ${host}`;} catch {return `${index+1}. Research source`;}
 }
-export default function PikachuHistory({card}:{card:ArchiveCard & {history?: string[]; sources?: string[]; back?: {sources?: string[]} | null}}) {
+export default function PikachuHistory({ card }: { card: ArchiveCard & { history?: string[]; sources?: string[]; back?: { sources?: string[] } | null } }) {
+  const sources = pikachuRecordSources(card);
   const timing=timelineDate(card);
-  const sources=[...new Set([...(card.sources || []),...((card.back && "sources" in card.back && card.back.sources) || [])])];
   return <div className="pc-history">
     <section><h3>History &amp; distribution</h3>{(card.history?.length ? card.history : [card.note]).map((text,index)=><p key={index}>{text}</p>)}</section>
     <section><h3>Identification &amp; variants</h3>{card.variants.length ? <ul>{card.variants.map((variant,index)=><li key={index}>{variant}</li>)}</ul> : <p>{card.note}</p>}</section>

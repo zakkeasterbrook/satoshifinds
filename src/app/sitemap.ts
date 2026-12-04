@@ -7,6 +7,7 @@ import { getGiftGuidePosts } from "../lib/gifts.mjs";
 import { cards, marketing } from "../lib/pikachu";
 import { getProjects } from "../lib/projects";
 import { isIndexableCount } from "../lib/record-seo.mjs";
+import { bookReferencePath, onePieceReferences, pikachuIdentification } from "../lib/book-references";
 import { getReports } from "../lib/reports";
 import { getPostShoppingPicks } from "../lib/shopping-picks";
 import { siteOrigin } from "../lib/site";
@@ -117,6 +118,8 @@ export default function sitemap(): MetadataRoute.Sitemap {
   const giftProductDate = latestDate(productPhotoDate, sourceLastModified(...GIFT_PRODUCT_SOURCES));
   const productEmbedDate = sourceLastModified("src/components/BlogEmbeds.tsx");
   const reports = getReports();
+  const referenceDate = sourceLastModified("src/lib/book-references.ts");
+  const studyDate = sourceLastModified("src/components/ResearchCitation.tsx");
 
   const pages: Array<{ path: string; lastModified?: Date }> = [
     { path: "/", lastModified: latestDate(shoppingPickDate, sourceLastModified("src/app/page.tsx", "src/components/HomeShoppingPicks.tsx", "src/components/HomeShoppingPicks.module.css")) },
@@ -128,9 +131,9 @@ export default function sitemap(): MetadataRoute.Sitemap {
     { path: "/buying-guides", lastModified: latestDate(shoppingPickDate, sourceLastModified("src/app/buying-guides/page.tsx")) },
     { path: "/shop", lastModified: latestDate(shoppingPickDate, giftProductDate, sourceLastModified("src/app/shop", "src/lib/shop-products.ts", "src/components/ShopExplorer.tsx", "src/components/ShopExplorer.module.css")) },
     { path: "/stories", lastModified: latestPostDate(reports) },
-    { path: "/collections", lastModified: projectDate },
+    { path: "/collections", lastModified: latestDate(projectDate, sourceLastModified("src/app/collections/page.tsx", "src/components/ResearchReferenceIndex.tsx")) },
     { path: "/pikachu", lastModified: pikachuDate },
-    { path: "/carddass", lastModified: carddassDate },
+    { path: "/carddass", lastModified: latestDate(carddassDate, studyDate) },
     { path: "/carddass/catalog", lastModified: carddassDate },
     { path: "/about" },
     { path: "/support" },
@@ -156,6 +159,10 @@ export default function sitemap(): MetadataRoute.Sitemap {
     entries.push(entry(origin, page.path, page.lastModified));
   }
 
+  for (const page of [pikachuIdentification, ...onePieceReferences]) {
+    entries.push(entry(origin, bookReferencePath(page), referenceDate));
+  }
+
   for (const set of getChecklistSets()) {
     entries.push(entry(origin, `/checklists/${encodeURIComponent(set.slug)}`, sourceLastModified(...checklistSource(set.slug))));
   }
@@ -174,7 +181,8 @@ export default function sitemap(): MetadataRoute.Sitemap {
 
   for (const project of getProjects()) {
     const projectPath = `/research/${encodeURIComponent(project.slug)}`;
-    entries.push(entry(origin, projectPath, project.updated || project.date || projectDate));
+    const hasCitation = ["1999-bandai-one-piece", "1998-kfc-pokemon"].includes(project.slug);
+    entries.push(entry(origin, projectPath, latestDate(project.updated || project.date || projectDate, hasCitation ? studyDate : undefined)));
 
     for (const card of project.cards) {
       entries.push(entry(origin, `${projectPath}/cards/${encodeURIComponent(card.id)}`, project.updated || project.date || projectDate));

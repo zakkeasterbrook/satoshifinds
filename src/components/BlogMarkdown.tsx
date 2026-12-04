@@ -1,4 +1,3 @@
-import type React from "react";
 import { cache } from "react";
 import Link from "next/link";
 import Markdown from "react-markdown";
@@ -7,14 +6,10 @@ import { AFFILIATE_REL } from "../lib/affiliates";
 import { getAllBlogPosts } from "../lib/blog";
 import { internalBlogLinkState } from "../lib/blog-links.mjs";
 import { siteOrigin } from "../lib/site";
-import { headingIdFactory } from "../lib/blog-seo.mjs";
+import { markdownHeadings } from "./MarkdownHeadings";
 import imageRights from "../../data/image-rights.json";
 import styles from "./Blog.module.css";
 import { embedFromPre } from "./BlogEmbeds";
-
-type HastNode = { type?: string; value?: string; children?: HastNode[] };
-const nodeText = (node?: HastNode): string =>
-  !node ? "" : node.type === "text" ? node.value || "" : (node.children || []).map(nodeText).join("");
 
 type LedgerImage = { file: string; alt?: string; caption: string; width?: number; height?: number; source_url?: string; license_url?: string; kind: string };
 const ledger = new Map((imageRights.images as LedgerImage[]).map((entry) => [entry.file, entry]));
@@ -31,24 +26,12 @@ export default function BlogMarkdown({ content, affiliateUrls, placement = "blog
   const origin = siteOrigin();
 
   let disclosed = false;
-  // Same ids, in the same order, as extractHeadings() in src/lib/blog-seo.mjs (used for the table of contents).
-  const nextId = headingIdFactory();
-  const heading = (Tag: "h2" | "h3" | "h4" | "h5" | "h6") =>
-    function Heading({ node, children }: { node?: unknown; children?: React.ReactNode }) {
-      const id = nextId(nodeText(node as HastNode));
-      return <Tag id={id}>{children}</Tag>;
-    };
-
   return (
     <div className="article-body">
       <Markdown
         remarkPlugins={[remarkGfm]}
         components={{
-          h2: heading("h2"),
-          h3: heading("h3"),
-          h4: heading("h4"),
-          h5: heading("h5"),
-          h6: heading("h6"),
+          ...markdownHeadings(),
           a: ({ href, children }) => {
             if (!href) return <a>{children}</a>;
 

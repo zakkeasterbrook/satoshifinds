@@ -1,0 +1,9 @@
+.section { margin-block: 2rem 3.5rem; }
+.section h2 { margin-bottom: 1.2rem; font: 2rem/1.15 Georgia, serif; }
+.list { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1rem; list-style: none; padding: 0; }
+.link { display: flex; gap: 1rem; align-items: center; height: 100%; padding: 1rem; background: #fbf9f1; border: 1px solid var(--line); }
+.scan { width: min(25%, 80px); height: auto; object-fit: contain; }
+.link small { display: block; color: var(--muted); margin-bottom: .45rem; line-height: 1.45; }
+.link strong { color: var(--green); line-height: 1.45; }
+.link:hover strong, .link:focus-visible strong { text-decoration: underline; }
+@media (max-width: 860px) { .list { grid-template-columns: 1fr; } .scan { width: 54px; } }

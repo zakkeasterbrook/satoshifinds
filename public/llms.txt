@@ -2,6 +2,15 @@
 
 > Independent research into collectibles, rare finds and their history. This index describes public editorial resources; it is not a merchant inventory or checkout feed.
 
+## Illustrated research and primary sources
+
+- [Collectibles research archives](https://www.satoshifinds.org/collections) collects the original studies, card records, and selected illustrated book pages.
+- [Before the Booster](https://www.satoshifinds.org/carddass) documents Bandai’s 1996 Japanese Pocket Monsters Carddass Parts 1 and 2. [Page 7, Pikachu No. 025](https://www.satoshifinds.org/carddass/pages/7) identifies the front and labels the diagrams on an example reverse.
+- [1999 Bandai One Piece study](https://www.satoshifinds.org/research/1999-bandai-one-piece) documents the Japanese Hyper Battle release. [Page 12, the vending display](https://www.satoshifinds.org/research/1999-bandai-one-piece/pages/12) shows the advertised price and number of cards per purchase. [Page 23, Monkey D. Luffy](https://www.satoshifinds.org/research/1999-bandai-one-piece/pages/23) compares C01 and C02 by number, printed power and finish.
+- [1998 KFC Pokémon study](https://www.satoshifinds.org/research/1998-kfc-pokemon) documents seven card designs, the shared reverse, and the printed rules. The study links to the booklet and illustrated catalog records.
+- [Pikachu archive](https://www.satoshifinds.org/pikachu) catalogs pictured specimens by release, language, and identifying details.
+- [Research data and downloads](https://www.satoshifinds.org/data) provides public files with their scope and source information.
+
 ## English 1st Edition Base Set
 
 - [The museum and complete article](https://www.satoshifinds.org/blog/english-1st-edition-base-set): History, printing identification, all 102 numbered cards, variants, original packaging, dated PSA observations, historical sales and buying guidance.
@@ -15,6 +24,8 @@
 - [Seals, crimps and pack weights](https://www.satoshifinds.org/blog/english-1st-edition-base-set#sealed-inspection): Box wrapping, pack closures, Shadowless long and short crimps, hanging formats and source-linked measurements of individual packs. No universal heavy/light cutoff or guaranteed holo outcome is established.
 - [Read the card back](https://www.satoshifinds.org/blog/english-1st-edition-base-set#card-back): A credited CC BY 4.0 single-card research scan and a guide to layout, orientation, borders, condition and printing. The scan's set, year, edition and authenticity are not established.
 - [Seven card-type colors](https://www.satoshifinds.org/blog/english-1st-edition-base-set#card-colors): Historical type counts and Pokémon/Energy examples. HEX values are illustrative interface colors, not official production specifications or authentication thresholds.
+
+- [Box and pack anatomy](https://www.satoshifinds.org/blog/english-1st-edition-base-set#product-anatomy): 36 packs, 11 cards per pack, 396 cards per box, approximate holo distribution, Machamp’s distribution exception and explicitly unverified original-product dimensions. Sources and calculations also appear in the JSON reference.
 
 ## Evidence and shopping
 
@@ -31,5 +42,3 @@ Photographs and artwork have individual rights and credits; the reference files 
 - [About Satoshi Finds](https://www.satoshifinds.org/about)
 - [Affiliate disclosure](https://www.satoshifinds.org/affiliate-disclosure)
 - [Sitemap](https://www.satoshifinds.org/sitemap.xml)
-
-- [Box and pack anatomy](https://www.satoshifinds.org/blog/english-1st-edition-base-set#product-anatomy): 36 packs, 11 cards per pack, 396 cards per box, approximate holo distribution, Machamp’s distribution exception and explicitly unverified original-product dimensions. Sources and calculations also appear in the JSON reference.

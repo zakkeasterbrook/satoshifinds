@@ -56,6 +56,8 @@ export default async function ObjectPage({ params }: { params: Promise<{ slug: s
       <JsonLd
         data={creativeWorkJsonLd({
           name: researchCardHeading(card, project),
+          subjectName: card.title,
+          sources: card.sources.map((source) => source.url),
           description: researchCardDescription(card, project),
           image: images,
           url: `/research/${slug}/cards/${id}`,
@@ -97,6 +99,7 @@ export default async function ObjectPage({ params }: { params: Promise<{ slug: s
       </div>
       {card.content && <div className="project-object-prose"><ProjectMarkdown content={card.content} slug={slug} /></div>}
       <ProjectSources sources={card.sources} />
+      <p className="fine-print">Catalog record by <Link href="/about">Satoshi Finds</Link>.</p>
       <RelatedCards cards={related} heading="Other cards in this set" kicker={project.category.toUpperCase()} />
       <nav className="object-neighbors" aria-label="Adjacent objects">
         {previous ? <Link href={`/research/${slug}/cards/${previous.id}`}>← {previous.title}</Link> : <span />}
