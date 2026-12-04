@@ -34,7 +34,7 @@ function WheelPhoto({ card, preview = false }: { card: MuseumCard; preview?: boo
     data-growth="product_photo"
     data-product-id={`base1-first-${pad(card.number)}`}
     data-placement="base-set-card-wheel"
-    aria-label={`View the pictured ${card.name} ${card.number}/102 offer on eBay (opens in a new tab)`}
+    aria-label={`${photo.search ? "Compare matching listings for" : "View the pictured offer for"} ${card.name} ${card.number}/102 on eBay (opens in a new tab)`}
     draggable={false}
   >
     <span className={styles.photoSurface}>
@@ -42,7 +42,7 @@ function WheelPhoto({ card, preview = false }: { card: MuseumCard; preview?: boo
       {/* eslint-disable-next-line @next/next/no-img-element */}
       <img src={photo.src} alt={photo.alt} width={photo.width} height={photo.height} loading="lazy" decoding="async" draggable={false} onError={() => setFailedSource(photo.src)} />
     </span>
-    <span className={styles.sourceLabel}>View pictured offer on eBay</span>
+    <span className={styles.sourceLabel}>{photo.search ? "Compare matching listings on eBay" : "View pictured offer on eBay"}</span>
   </a>;
 }
 
@@ -189,6 +189,6 @@ export default function CardWheel({ cards, onInspect, initialNumber = 4, selecte
     {cards.length > 1 && <label className={styles.scrubber}>Move through {cards.length} {cards.length === 102 ? "cards" : "matching cards"}
       <input type="range" min={1} max={cards.length} step={1} value={index + 1} onChange={(event) => setActiveNumber(cards[Number(event.target.value) - 1].number)} aria-valuetext={`${card.name}, ${index + 1} of ${cards.length}, number ${card.number} of 102`} />
     </label>}
-    <p className={styles.evidenceNote}>Original elemental scenery surrounds real, unmodified partner photographs. Images retain their supplied proportions and resolution. The photograph and its offer are not an independent authentication. {card.photo?.caption} Affiliate links: we may earn a commission from qualifying purchases. <a href="/affiliate-disclosure">Affiliate details</a>.</p>
+    <p className={styles.evidenceNote}>Original elemental scenery surrounds real, unmodified partner photographs. Images retain their supplied proportions and resolution. The reference photograph and linked offers do not independently authenticate a card. {card.photo?.caption} Affiliate links: we may earn a commission from qualifying purchases. <a href="/affiliate-disclosure">Affiliate details</a>.</p>
   </div>;
 }
