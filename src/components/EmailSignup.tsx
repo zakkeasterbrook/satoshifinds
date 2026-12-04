@@ -2,7 +2,6 @@ import { emailForm } from "../lib/monetization";
 import EmailSignupForm from "./EmailSignupForm";
 import { site } from "../lib/site";
 
-// Offer working follow options until a real subscription provider is connected.
 export default function EmailSignup({
   heading = "Stay curious",
   tag,
@@ -16,7 +15,11 @@ export default function EmailSignup({
       <div>
         <p className="kicker">THE NEXT GOOD FIND</p>
         <h2>{form ? heading : "Keep finding more."}</h2>
-        <p>{form ? "Original research, practical collecting guides, and new tools. Subscribe for updates when there is something worth reading." : "Follow new investigations on Instagram or X, or add the free research feed to your RSS reader."}</p>
+        {form?.native ? (
+          <p>Subscribe for occasional collector updates and request two free illustrated books by email. Start with <em>Before the Booster</em>, about the 1996 Pokémon Carddass cards, and explore <em>1999 One Piece: The First Bandai Cards</em>.</p>
+        ) : (
+          <p>{form ? "Original research, practical collecting guides, and new tools. Subscribe for updates when there is something worth reading." : "Follow new investigations on Instagram or X, or add the free research feed to your RSS reader."}</p>
+        )}
       </div>
       {form ? (
         <EmailSignupForm form={form} tag={tag} />
