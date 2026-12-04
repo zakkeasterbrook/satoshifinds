@@ -38,19 +38,21 @@ export function validRemovalCode(code: string) {
 }
 
 export async function unsubscribe(code: string) {
-  if (!validRemovalCode(code)) return;
+  if (!validRemovalCode(code)) return false;
   const path = `${folder}/${code.split(".")[0]}.json`;
   try {
     const stored = await get(path, { access: "private", useCache: false });
-    if (!stored || stored.statusCode !== 200) return;
+    if (!stored || stored.statusCode !== 200) return false;
     const record = await new Response(stored.stream).json();
-    if (typeof record.unsubscribeCode !== "string" || !validRemovalCode(record.unsubscribeCode)) return;
+    if (typeof record.unsubscribeCode !== "string" || !validRemovalCode(record.unsubscribeCode)) return false;
     if (timingSafeEqual(Buffer.from(code), Buffer.from(record.unsubscribeCode))) {
       await del(path, { ifMatch: stored.blob.etag });
+      return true;
     }
   } catch (error) {
     if (!(error instanceof BlobNotFoundError)) throw error;
   }
+  return false;
 }
 
 // Ordinary browser forms and the inline signup both send small URL-encoded payloads.
