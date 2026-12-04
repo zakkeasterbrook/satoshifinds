@@ -12,7 +12,7 @@ let beforeGet;
 let pageCursors;
 function readValue(path) { return JSON.parse(records.get(path).body); }
 function change(path, update) {
-  records.set(path, { body: JSON.stringify(update(readValue(path))), etag: String(++revision) });
+  records.set(path, { body: JSON.stringify(update(readValue(path))), etag: '"' + ++revision + '"' });
 }
 mock.module("@vercel/blob", { exports: {
   BlobNotFoundError, BlobPreconditionFailedError,
@@ -22,17 +22,20 @@ mock.module("@vercel/blob", { exports: {
     const found = records.get(path);
     if (options.ifMatch && options.ifMatch !== found?.etag) throw new BlobPreconditionFailedError();
     if (found && !options.ifMatch && !options.allowOverwrite) throw new Error("Already exists");
-    const etag = String(++revision);
+    const etag = '"' + ++revision + '"';
     records.set(path, { body, etag });
     return { etag };
   },
-  async get(path, { access, useCache }) {
+  async get(path, { access, useCache, headers }) {
     assert.equal(access, "private");
     assert.equal(useCache, false);
     beforeGet?.(path);
     const entry = records.get(path);
     if (!entry) return null;
-    return { statusCode: 200, stream: new Response(entry.body).body, blob: { etag: entry.etag } };
+    // Compressed responses have a weak validator, unusable for If-Match on the underlying blob.
+    const compressed = Buffer.byteLength(entry.body) > 4096 && new Headers(headers).get("Accept-Encoding") !== "identity";
+    const etag = compressed ? "W/" + entry.etag : entry.etag;
+    return { statusCode: 200, stream: new Response(entry.body).body, blob: { etag } };
   },
   async head(path) { if (!records.has(path)) throw new BlobNotFoundError(); },
   async del(path, options) {
@@ -134,6 +137,15 @@ test("an unresolved send past the idempotency window goes to review", async () =
   assert.equal(await deliverWelcome(path, code), "review");
   assert.equal(readValue(path).welcome.reason, "retry-window-expired");
   assert.equal(requests.length, 0);
+});
+
+test("a subscriber can unsubscribe while a full-size welcome email is pending", async () => {
+  const { path, code } = (await subscribe("qa@example.org", "home")).delivery;
+  globalThis.fetch = async () => Response.json({ name: "application_error" }, { status: 503 });
+  assert.equal(await deliverWelcome(path, code), "deferred");
+  assert.ok(Buffer.byteLength(records.get(path).body) > 4096);
+  assert.equal(await unsubscribe(code), true);
+  assert.equal(await deliverWelcome(path, code), "removed");
 });
 
 test("a changed claim is diagnosed before the provider is contacted", async t => {

@@ -33,7 +33,8 @@ function canSend() {
 
 async function readJson<T>(path: string) {
   try {
-    const blob = await get(path, { access: "private", useCache: false });
+    // Read the uncompressed representation so the ETag matches the conditional Blob writes.
+    const blob = await get(path, { access: "private", useCache: false, headers: { "Accept-Encoding": "identity" } });
     if (blob?.statusCode !== 200) return null;
     const value = await new Response(blob.stream).json() as T;
     return { value, etag: blob.blob.etag };
