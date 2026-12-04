@@ -1,5 +1,5 @@
 {
-  "schemaVersion": "1.3.0",
+  "schemaVersion": "1.4.0",
   "id": "satoshifinds-english-first-edition-base-set",
   "title": "English 1st Edition Base Set: numbered card reference and dated research",
   "canonicalUrl": "https://www.satoshifinds.org/blog/english-1st-edition-base-set",
@@ -165,7 +165,22 @@
     "https://web.archive.org/web/20001004062951/http://www.wizards.com/news/pressrelease.asp?19990310a",
     "https://www.cgccards.com/news/article/10262/pokemon-first-editions/",
     "https://comics.ha.com/itm/memorabilia/trading-cards/pokemon-1st-edition-stamp-error-base-set-booster-pack-wrapping-uncut-sheet-wizards-of-the-coast-1999-/a/7371-37082.s",
-    "https://web.archive.org/web/19991127163932/http://www.wizards.com:80/news/pressrelease.asp?19990204c"
+    "https://web.archive.org/web/19991127163932/http://www.wizards.com:80/news/pressrelease.asp?19990204c",
+    "https://web.archive.org/web/19990508221901/http://www.wizards.com:80/Pokemon/Starter.html",
+    "https://web.archive.org/web/19991129040148id_/http://www.wizards.com/pokemon/Preconstructed.asp",
+    "https://web.archive.org/web/19991128033510id_/http://www.wizards.com/pokemon/Blackout_list.asp",
+    "https://web.archive.org/web/19991128083713id_/http://www.wizards.com/pokemon/Brushfire_list.asp",
+    "https://web.archive.org/web/19991129004544id_/http://www.wizards.com/pokemon/Overgrowth_list.asp",
+    "https://web.archive.org/web/20000302080747id_/http://www.wizards.com/pokemon/Zap_list.asp",
+    "https://comics.ha.com/itm/memorabilia/trading-cards/pokemon-1st-edition-base-set-sealed-booster-packs-group-of-3-wizards-of-the-coast-1999-/a/7457-36128.s",
+    "https://corporate.pokemon.com/en-gb/about/",
+    "https://comics.ha.com/itm/memorabilia/trading-cards/pokemon-1st-edition-base-set-sealed-booster-box-wizards-of-the-coast-1999-/a/7459-36071.s",
+    "https://comics.ha.com/itm/memorabilia/trading-cards/pokemon-1st-edition-base-set-sealed-booster-box-wizards-of-the-coast-1999-/a/7362-36059.s",
+    "https://www.psacard.com/services/unopenedpackgrading",
+    "https://www.psacard.com/gradingstandards?type=packs",
+    "https://comics.ha.com/itm/memorabilia/trading-cards/pokemon-1st-edition-base-set-sealed-booster-pack-wizards-of-the-coast-1999-2044-grams/a/7459-36066.s?ic4=GalleryView-Thumbnail-071515",
+    "https://comics.ha.com/itm/memorabilia/trading-cards/pokemon-1st-edition-base-set-sealed-booster-pack-wizards-of-the-coast-1999-2133-grams/a/7457-36125.s?ic16=ViewItem-BrowseTabs-Auction-Archive-ThisAuction-120115",
+    "https://comics.ha.com/itm/memorabilia/trading-cards/pokemon-1st-edition-base-set-sealed-blister-booster-pack-wizards-of-the-coast-1999-3309-grams/a/7457-36129.s"
   ],
   "cards": [
     {
@@ -9429,5 +9444,512 @@
     ],
     "imageRights": "PSA reference-image URLs are external viewing references, not a republication license. Partner photographs on the page have separate source and exact-offer records.",
     "recordUrl": "https://www.satoshifinds.org/blog/english-1st-edition-base-set#pack-art"
+  },
+  "releaseStory": {
+    "version": 1,
+    "reviewedAt": "2026-12-03",
+    "recordAnchor": "release-story",
+    "scope": "The original English Base Set retail family. Packaging photographs illustrate product designs; they do not establish the printing, completeness or seal history of an individual offer.",
+    "eyebrow": "At the shop counter · 1999",
+    "title": "Before the grail, there was a game.",
+    "introduction": "A starter to learn together. Four decks to find your style. Three booster artworks to catch your eye. This is the retail family that brought Base Set to the table.",
+    "starter": {
+      "photoId": "base1-package-starter-set-catalog",
+      "contentsPhotoId": "base1-package-starter-set-contents",
+      "photoContext": "Catalog photograph. Its retail sticker does not establish the original price or card printing.",
+      "title": "Two seats at the table.",
+      "description": "The two-player Starter Set taught the game with two 30-card decks. Wizards named a first-edition Machamp as its holographic card and supplied the guides and counters to start playing.",
+      "contents": [
+        {
+          "quantity": "2 × 30",
+          "label": "cards in the teaching decks"
+        },
+        {
+          "quantity": "1",
+          "label": "Machamp holographic card"
+        },
+        {
+          "quantity": "10",
+          "label": "damage counters"
+        },
+        {
+          "quantity": "2",
+          "label": "guides: starter and advanced"
+        }
+      ],
+      "sourceId": "wizards-starter",
+      "contentsNote": "An opened example lets you see the carton, card stacks and printed materials together. Its pictured contents are a separate specimen, not an inventory of the catalog photograph."
+    },
+    "boosters": {
+      "cardsPerPack": 11,
+      "packsPerBox": 36,
+      "artworks": [
+        "Charizard",
+        "Blastoise",
+        "Venusaur"
+      ],
+      "artworkNote": "Three wrappers, one randomized booster format. The Pokémon outside does not promise the card inside.",
+      "sourceIds": [
+        "wizards-booster",
+        "wizards-faq",
+        "heritage-three-art",
+        "heritage-box"
+      ]
+    },
+    "themes": [
+      {
+        "id": "blackout",
+        "name": "Blackout",
+        "types": "Fighting + Water",
+        "photoId": "base1-package-deck-blackout",
+        "photoContext": "Box-only specimen.",
+        "featuredHolo": "Hitmonchan",
+        "featuredCardNumber": 7,
+        "cardCount": 60,
+        "sourceId": "wizards-blackout"
+      },
+      {
+        "id": "brushfire",
+        "name": "Brushfire",
+        "types": "Fire + Grass",
+        "photoId": "base1-package-deck-brushfire",
+        "photoContext": "Packaging specimen; check contents.",
+        "featuredHolo": "Ninetales",
+        "featuredCardNumber": 12,
+        "cardCount": 60,
+        "sourceId": "wizards-brushfire"
+      },
+      {
+        "id": "overgrowth",
+        "name": "Overgrowth",
+        "types": "Grass + Water",
+        "photoId": "base1-package-deck-overgrowth",
+        "photoContext": "Box inside an outer hanging enclosure.",
+        "featuredHolo": "Gyarados",
+        "featuredCardNumber": 6,
+        "cardCount": 60,
+        "sourceId": "wizards-overgrowth"
+      },
+      {
+        "id": "zap",
+        "name": "Zap!",
+        "types": "Psychic + Lightning",
+        "photoId": "base1-package-deck-zap",
+        "photoContext": "Packaging specimen; printing unverified.",
+        "featuredHolo": "Mewtwo",
+        "featuredCardNumber": 10,
+        "cardCount": 60,
+        "sourceId": "wizards-zap"
+      }
+    ],
+    "themesNote": "Each 60-card theme deck included its featured holo, a coin, ten damage counters and an advanced rulebook.",
+    "themesSourceId": "wizards-themes",
+    "timeline": [
+      {
+        "date": "1999-01-05",
+        "label": "January 5, 1999",
+        "title": "The announcement",
+        "text": "Wizards introduces the Starter Set first, with booster packs and theme decks to follow shortly. Its suggested starter price is $7.99.",
+        "sourceIds": [
+          "wizards-launch"
+        ]
+      },
+      {
+        "date": "1999-01-09",
+        "label": "January 9–10, 1999",
+        "title": "A launch worth showing up for",
+        "text": "Five Puget Sound Wizards stores celebrate from noon to 6 PM. The later February report identifies January 9 as the nationwide launch.",
+        "sourceIds": [
+          "wizards-launch",
+          "wizards-success"
+        ]
+      },
+      {
+        "date": "1999-02-03",
+        "label": "February 3, 1999",
+        "title": "The demand becomes the story",
+        "text": "Wizards reports that Electronics Boutique had presold 50,000 boosters before the first decks shipped. Advance orders do not establish December pack deliveries.",
+        "sourceIds": [
+          "wizards-success"
+        ]
+      }
+    ],
+    "retailNote": "Wizards named U.S. and Canadian retailers including Babbages, Electronics Boutique, FAO Schwarz, Spencer Gifts and Target. Its February update also named Software Etc.",
+    "retailSourceIds": [
+      "wizards-launch",
+      "wizards-success"
+    ],
+    "archiveFiles": [
+      {
+        "filename": "19990310a",
+        "printedDate": "January 5, 1999",
+        "sourceId": "wizards-launch"
+      },
+      {
+        "filename": "19990204c",
+        "printedDate": "February 3, 1999",
+        "sourceId": "wizards-success"
+      }
+    ],
+    "unknownRegionalShipping": "No publisher shipping ledger has been established here for first-edition deliveries by store or region. Pokémon's broader history places the TCG in Europe in 1999; it does not supply an exact UK first-edition release date.",
+    "regionalSourceId": "pokemon-history",
+    "sources": [
+      {
+        "id": "wizards-starter",
+        "label": "Original Starter Set description",
+        "url": "https://web.archive.org/web/19990508221901/http://www.wizards.com:80/Pokemon/Starter.html"
+      },
+      {
+        "id": "wizards-themes",
+        "label": "Original theme-deck description",
+        "url": "https://web.archive.org/web/19991129040148id_/http://www.wizards.com/pokemon/Preconstructed.asp"
+      },
+      {
+        "id": "wizards-blackout",
+        "label": "Blackout's original 60-card list",
+        "url": "https://web.archive.org/web/19991128033510id_/http://www.wizards.com/pokemon/Blackout_list.asp"
+      },
+      {
+        "id": "wizards-brushfire",
+        "label": "Brushfire's original 60-card list",
+        "url": "https://web.archive.org/web/19991128083713id_/http://www.wizards.com/pokemon/Brushfire_list.asp"
+      },
+      {
+        "id": "wizards-overgrowth",
+        "label": "Overgrowth's original 60-card list",
+        "url": "https://web.archive.org/web/19991129004544id_/http://www.wizards.com/pokemon/Overgrowth_list.asp"
+      },
+      {
+        "id": "wizards-zap",
+        "label": "Zap!'s original 60-card list",
+        "url": "https://web.archive.org/web/20000302080747id_/http://www.wizards.com/pokemon/Zap_list.asp"
+      },
+      {
+        "id": "wizards-booster",
+        "label": "Original eleven-card booster specification",
+        "url": "https://web.archive.org/web/19991128072255/http://www.wizards.com:80/pokemon/Booster.asp"
+      },
+      {
+        "id": "wizards-faq",
+        "label": "Wizards FAQ, updated September 30, 1999",
+        "url": "https://web.archive.org/web/19991128144500/http://www.wizards.com:80/pokemon/faq.asp"
+      },
+      {
+        "id": "heritage-three-art",
+        "label": "Heritage's complete three-art pack group",
+        "url": "https://comics.ha.com/itm/memorabilia/trading-cards/pokemon-1st-edition-base-set-sealed-booster-packs-group-of-3-wizards-of-the-coast-1999-/a/7457-36128.s"
+      },
+      {
+        "id": "heritage-box",
+        "label": "Heritage's 36-pack first-edition display",
+        "url": "https://comics.ha.com/itm/memorabilia/trading-cards/pokemon-1st-edition-base-set-sealed-booster-box-wizards-of-the-coast-1999-/a/7459-36071.s?ic4=GalleryView-Thumbnail-071515"
+      },
+      {
+        "id": "wizards-launch",
+        "label": "January 5 announcement",
+        "publishedDate": "1999-01-05",
+        "archiveFilename": "19990310a",
+        "url": "https://web.archive.org/web/20001004062951/http://www.wizards.com/news/pressrelease.asp?19990310a"
+      },
+      {
+        "id": "wizards-success",
+        "label": "February 3 report",
+        "publishedDate": "1999-02-03",
+        "archiveFilename": "19990204c",
+        "url": "https://web.archive.org/web/19991127163932/http://www.wizards.com:80/news/pressrelease.asp?19990204c"
+      },
+      {
+        "id": "pokemon-history",
+        "label": "Pokémon's official company history",
+        "url": "https://corporate.pokemon.com/en-gb/about/"
+      }
+    ],
+    "recordUrl": "https://www.satoshifinds.org/blog/english-1st-edition-base-set#release-story"
+  },
+  "sealedProductGuide": {
+    "version": 1,
+    "reviewedAt": "2026-12-03",
+    "recordAnchor": "sealed-inspection",
+    "weightAnchor": "pack-weights",
+    "scope": "English Base Set packaging inspection, with first-edition objects separated from adjacent wrapper formats. Recommendations do not authenticate an object from photographs.",
+    "boxSpecimens": [
+      {
+        "photoId": "base1-package-booster-box-face",
+        "title": "The printed box face",
+        "observation": "Look for readable panels and edition printing. The seller’s business card remains part of this original photograph.",
+        "specimen": "Marketplace specimen A"
+      },
+      {
+        "photoId": "base1-package-booster-box-detail",
+        "title": "The wrap and corners",
+        "observation": "Use an angled view to study film, folds and the box beneath. Ask for closer photographs of the exact object.",
+        "specimen": "Marketplace specimen B"
+      }
+    ],
+    "boxInspection": {
+      "faces": [
+        "Front",
+        "Back",
+        "Left",
+        "Right",
+        "Top",
+        "Bottom"
+      ],
+      "focus": [
+        "Wrap seams",
+        "Corner folds",
+        "Tears and holes"
+      ],
+      "specimenScope": "The inline photographs depict different sellers’ boxes. They are not additional faces of one authenticated specimen. Heritage’s linked auction boxes are separate objects again.",
+      "sourceIds": [
+        "heritage-box-2026",
+        "heritage-box-2024"
+      ],
+      "unknowns": [
+        "No verified universal shrinkwrap-logo rule",
+        "No verified factory seam or perforation pattern",
+        "No verified original first-edition box dimensions or sealed-box weight tolerance"
+      ]
+    },
+    "packPhoto": {
+      "photoId": "base1-package-unlimited-charizard-catalog",
+      "label": "Unlimited · hanging-wrapper example",
+      "observedFeatures": [
+        "Punched hanging hole",
+        "Long top crimp",
+        "Short bottom crimp",
+        "Upper red banner",
+        "No edition circle"
+      ],
+      "scope": "This catalog photograph illustrates an Unlimited hanging wrapper. It is not a true first-edition wrapper, a verified Shadowless-content pack or one of the weighed Heritage specimens."
+    },
+    "packInspection": {
+      "views": [
+        "Full front",
+        "Full reverse",
+        "Top crimp",
+        "Bottom crimp",
+        "Rear seam",
+        "Corners"
+      ],
+      "sourceIds": [
+        "psa-pack-guide",
+        "psa-pack-grading",
+        "psa-pack-standards"
+      ],
+      "gradeScope": "Pack authentication examines originality and seal integrity; the pack grade describes packaging condition, not grades of hidden cards.",
+      "holeNuance": "PSA’s foil/plastic PSA 9 criteria can allow minor crimp holes and side vent holes when eye appeal is not adversely affected. A small hole alone is not a universal resealing verdict."
+    },
+    "terms": [
+      {
+        "term": "Long pack",
+        "meaning": "A hanging format with a punched hole in the top crimp. Read the whole wrapper to identify its printing."
+      },
+      {
+        "term": "Long or short crimp",
+        "meaning": "The sealed ends and their crimp lines. PSA’s Shadowless examples have no first-edition mark; the long variety has more tightly spaced lines."
+      },
+      {
+        "term": "Edition",
+        "meaning": "The wrapper’s printing identity. Check banner position and edition markings separately from the hanging format and sealed ends."
+      }
+    ],
+    "referencePhotos": [
+      {
+        "id": "first-edition",
+        "name": "True first edition",
+        "cue": "Lower red banner · edition circle",
+        "sourceId": "psa-pack-guide",
+        "url": "https://images.ctfassets.net/l40e281thfxr/2BEI2GCunw6uo1CsUyo8N5/2086fbe6f5522c265b3b6e2edb572161/1999_Base_1st_Edition.jpg?fm=webp&q=80",
+        "width": 1600,
+        "height": 1200,
+        "embeddingPermissionEstablished": false
+      },
+      {
+        "id": "shadowless-long",
+        "name": "Shadowless long crimp",
+        "cue": "Closer crimp lines · no edition mark",
+        "sourceId": "psa-pack-guide",
+        "url": "https://images.ctfassets.net/l40e281thfxr/5VgTtGKxHpEgd4zMxp8IX5/cf61d51b6766836fc6c758004a7bf41b/1999_Base_Long_Crimp.jpg?fm=webp&q=80",
+        "width": 1600,
+        "height": 1200,
+        "embeddingPermissionEstablished": false
+      },
+      {
+        "id": "shadowless-short",
+        "name": "Shadowless short crimp",
+        "cue": "Wider crimp lines · no edition mark",
+        "sourceId": "psa-pack-guide",
+        "url": "https://images.ctfassets.net/l40e281thfxr/6nRhyoRTLKZ4r4GSPVvIr9/6fe2268da2bde50ad83831e44cdad889/1999_Base_Short_Crimp.jpg?fm=webp&q=80",
+        "width": 1600,
+        "height": 1200,
+        "embeddingPermissionEstablished": false
+      }
+    ],
+    "weightObservations": [
+      {
+        "id": "heritage-7459-36066",
+        "artwork": "Blastoise",
+        "format": "Loose booster",
+        "edition": "English first edition",
+        "grams": 20.44,
+        "reportedWeight": "20.44 g",
+        "recordDate": "2026-09-18",
+        "dateLabel": "September 18, 2026",
+        "sourceId": "heritage-weight-2044",
+        "lot": "7459-36066",
+        "scope": "One catalogued pack. No opened holo outcome recorded."
+      },
+      {
+        "id": "heritage-7457-36128-charizard",
+        "artwork": "Charizard",
+        "format": "Loose booster",
+        "edition": "English first edition",
+        "grams": 20.69,
+        "reportedWeight": "20.69 g",
+        "recordDate": "2026-03-27",
+        "dateLabel": "March 27, 2026",
+        "sourceId": "heritage-three-art",
+        "lot": "7457-36128",
+        "scope": "One of the three packs in the same auction group. No opened holo outcome recorded."
+      },
+      {
+        "id": "heritage-7457-36128-blastoise",
+        "artwork": "Blastoise",
+        "format": "Loose booster",
+        "edition": "English first edition",
+        "grams": 20.7,
+        "reportedWeight": "20.7 g",
+        "recordDate": "2026-03-27",
+        "dateLabel": "March 27, 2026",
+        "sourceId": "heritage-three-art",
+        "lot": "7457-36128",
+        "scope": "One of the three packs in the same auction group. Original reported decimal precision retained; no opened holo outcome recorded."
+      },
+      {
+        "id": "heritage-7457-36128-venusaur",
+        "artwork": "Venusaur",
+        "format": "Loose booster",
+        "edition": "English first edition",
+        "grams": 20.69,
+        "reportedWeight": "20.69 g",
+        "recordDate": "2026-03-27",
+        "dateLabel": "March 27, 2026",
+        "sourceId": "heritage-three-art",
+        "lot": "7457-36128",
+        "scope": "One of the three packs in the same auction group. No opened holo outcome recorded."
+      },
+      {
+        "id": "heritage-7457-36125",
+        "artwork": "Venusaur",
+        "format": "Loose booster",
+        "edition": "English first edition",
+        "grams": 21.33,
+        "reportedWeight": "21.33 g",
+        "recordDate": "2026-03-27",
+        "dateLabel": "March 27, 2026",
+        "sourceId": "heritage-weight-2133",
+        "lot": "7457-36125",
+        "scope": "A separate catalogued pack. No opened holo outcome recorded."
+      }
+    ],
+    "blisterObservation": {
+      "artwork": "Charizard",
+      "format": "Blister",
+      "edition": "English first edition",
+      "grams": 33.09,
+      "reportedWeight": "33.09 g",
+      "recordDate": "2026-03-27",
+      "dateLabel": "March 27, 2026",
+      "sourceId": "heritage-blister",
+      "lot": "7457-36129",
+      "scope": "Outer blister packaging is part of this different object. Do not compare this measurement directly with a loose booster."
+    },
+    "weightPlot": {
+      "minimumGrams": 20.4,
+      "maximumGrams": 21.4,
+      "scope": "Axis limits chosen only to display the five selected catalogue observations. They are not manufacturing limits, an accepted weight range or a heavy/light classification."
+    },
+    "measurementScope": {
+      "measuredBy": "Heritage catalogue records; not independently measured by Satoshi Finds",
+      "sampleKind": "Five selected loose-pack observations from three auction lots",
+      "openedOutcomesEstablished": false,
+      "universalHoloThresholdEstablished": false,
+      "limitations": [
+        "No universal 21 g cutoff is established",
+        "No accepted factory weight range or authentication tolerance is established",
+        "These records do not establish holo contents or card grades",
+        "The eBay photographs depict different objects from the measured Heritage lots"
+      ],
+      "recommendedRecord": [
+        "Show the entire weighed object and the readout together.",
+        "State whether a sleeve, holder or outer blister is included.",
+        "Record units, scale model and calibration information.",
+        "Preserve the original reported precision; display resolution alone does not establish accuracy.",
+        "Treat unweighed as a claim about known handling, not proof of an object’s entire history."
+      ]
+    },
+    "sources": [
+      {
+        "id": "heritage-box-2026",
+        "label": "Heritage: first-edition booster box, lot 7459-36071",
+        "url": "https://comics.ha.com/itm/memorabilia/trading-cards/pokemon-1st-edition-base-set-sealed-booster-box-wizards-of-the-coast-1999-/a/7459-36071.s",
+        "scope": "A separate documented auction object and its original photographs; the description does not authenticate the marketplace specimens pictured here."
+      },
+      {
+        "id": "heritage-box-2024",
+        "label": "Heritage: first-edition booster box, lot 7362-36059",
+        "url": "https://comics.ha.com/itm/memorabilia/trading-cards/pokemon-1st-edition-base-set-sealed-booster-box-wizards-of-the-coast-1999-/a/7362-36059.s",
+        "scope": "Another documented first-edition box, with object-specific shrinkwrap and condition observations."
+      },
+      {
+        "id": "psa-pack-guide",
+        "label": "PSA Pokémon Pack Variation Guide",
+        "url": "https://www.psacard.com/info/tcg-pack-guide/pokemon",
+        "scope": "Wrapper classifications, crimp comparisons and the separate hanging long-pack format."
+      },
+      {
+        "id": "psa-pack-grading",
+        "label": "PSA unopened pack grading",
+        "url": "https://www.psacard.com/services/unopenedpackgrading",
+        "scope": "Originality, seal integrity and the limits of descriptions of opaque unopened material."
+      },
+      {
+        "id": "psa-pack-standards",
+        "label": "PSA pack grading standards",
+        "url": "https://www.psacard.com/gradingstandards?type=packs",
+        "scope": "Foil/plastic pack condition criteria, including small crimp and vent holes in PSA 9 criteria."
+      },
+      {
+        "id": "heritage-weight-2044",
+        "label": "Heritage lot 7459-36066",
+        "url": "https://comics.ha.com/itm/memorabilia/trading-cards/pokemon-1st-edition-base-set-sealed-booster-pack-wizards-of-the-coast-1999-2044-grams/a/7459-36066.s?ic4=GalleryView-Thumbnail-071515",
+        "date": "2026-09-18",
+        "scope": "Blastoise loose booster, reported at 20.44 g."
+      },
+      {
+        "id": "heritage-three-art",
+        "label": "Heritage lot 7457-36128",
+        "url": "https://comics.ha.com/itm/memorabilia/trading-cards/pokemon-1st-edition-base-set-sealed-booster-packs-group-of-3-wizards-of-the-coast-1999-/a/7457-36128.s",
+        "date": "2026-03-27",
+        "scope": "Charizard 20.69 g, Blastoise 20.7 g and Venusaur 20.69 g; three packs in one catalogue group."
+      },
+      {
+        "id": "heritage-weight-2133",
+        "label": "Heritage lot 7457-36125",
+        "url": "https://comics.ha.com/itm/memorabilia/trading-cards/pokemon-1st-edition-base-set-sealed-booster-pack-wizards-of-the-coast-1999-2133-grams/a/7457-36125.s?ic16=ViewItem-BrowseTabs-Auction-Archive-ThisAuction-120115",
+        "date": "2026-03-27",
+        "scope": "Venusaur loose booster, reported at 21.33 g."
+      },
+      {
+        "id": "heritage-blister",
+        "label": "Heritage lot 7457-36129",
+        "url": "https://comics.ha.com/itm/memorabilia/trading-cards/pokemon-1st-edition-base-set-sealed-blister-booster-pack-wizards-of-the-coast-1999-3309-grams/a/7457-36129.s",
+        "date": "2026-03-27",
+        "scope": "Charizard blister, reported at 33.09 g; distinct packaging format."
+      }
+    ],
+    "recordUrl": "https://www.satoshifinds.org/blog/english-1st-edition-base-set#sealed-inspection",
+    "weightRecordUrl": "https://www.satoshifinds.org/blog/english-1st-edition-base-set#pack-weights"
   }
 }

@@ -34,6 +34,8 @@ export type BlogPost = {
   /** Share card (social preview) overrides; see docs/NEWS-ARTICLES.md. */
   shareTitle?: string;
   shareImage?: string;
+  shareLayout?: "cover";
+  sharePhotoLabel?: string;
   shareStat?: string;
   shareStatLabel?: string;
   giftAges: string[];
@@ -147,6 +149,8 @@ function readPostFile(file: string): BlogPost {
     heroAlt,
     shareTitle: optionalString(record, "shareTitle", name),
     shareImage: optionalString(record, "shareImage", name),
+    shareLayout: record.shareLayout === "cover" ? "cover" : undefined,
+    sharePhotoLabel: optionalString(record, "sharePhotoLabel", name),
     shareStat: optionalString(record, "shareStat", name),
     shareStatLabel: optionalString(record, "shareStatLabel", name),
     giftAges,

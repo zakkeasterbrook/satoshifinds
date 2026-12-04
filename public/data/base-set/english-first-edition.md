@@ -244,6 +244,108 @@ Heritage documents a foil-wrapper sheet with all three artworks and erroneous ed
 
 Unverified: Exact black-triangle manufacturing date; Black-triangle production total; Universal pack-weight threshold for a holo; Guaranteed hidden printing from wrapper features alone; Guaranteed artwork ratio per booster box.
 
+### The 1999 retail family
+
+The original English Base Set retail family. Packaging photographs illustrate product designs; they do not establish the printing, completeness or seal history of an individual offer.
+
+A starter to learn together. Four decks to find your style. Three booster artworks to catch your eye. This is the retail family that brought Base Set to the table.
+
+The two-player Starter Set taught the game with two 30-card decks. Wizards named a first-edition Machamp as its holographic card and supplied the guides and counters to start playing.
+
+[Original starter specification](https://web.archive.org/web/19990508221901/http://www.wizards.com:80/Pokemon/Starter.html).
+
+| Theme deck | Types | Featured holo | Cards | Original source |
+| --- | --- | --- | ---: | --- |
+| Blackout | Fighting + Water | Hitmonchan 7/102 | 60 | [Deck list](https://web.archive.org/web/19991128033510id_/http://www.wizards.com/pokemon/Blackout_list.asp) |
+| Brushfire | Fire + Grass | Ninetales 12/102 | 60 | [Deck list](https://web.archive.org/web/19991128083713id_/http://www.wizards.com/pokemon/Brushfire_list.asp) |
+| Overgrowth | Grass + Water | Gyarados 6/102 | 60 | [Deck list](https://web.archive.org/web/19991129004544id_/http://www.wizards.com/pokemon/Overgrowth_list.asp) |
+| Zap! | Psychic + Lightning | Mewtwo 10/102 | 60 | [Deck list](https://web.archive.org/web/20000302080747id_/http://www.wizards.com/pokemon/Zap_list.asp) |
+
+Each 60-card theme deck included its featured holo, a coin, ten damage counters and an advanced rulebook.
+
+Three wrappers, one randomized booster format. The Pokémon outside does not promise the card inside.
+
+**January 5, 1999 — The announcement.** Wizards introduces the Starter Set first, with booster packs and theme decks to follow shortly. Its suggested starter price is $7.99. [January 5 announcement](https://web.archive.org/web/20001004062951/http://www.wizards.com/news/pressrelease.asp?19990310a).
+
+**January 9–10, 1999 — A launch worth showing up for.** Five Puget Sound Wizards stores celebrate from noon to 6 PM. The later February report identifies January 9 as the nationwide launch. [January 5 announcement](https://web.archive.org/web/20001004062951/http://www.wizards.com/news/pressrelease.asp?19990310a) · [February 3 report](https://web.archive.org/web/19991127163932/http://www.wizards.com:80/news/pressrelease.asp?19990204c).
+
+**February 3, 1999 — The demand becomes the story.** Wizards reports that Electronics Boutique had presold 50,000 boosters before the first decks shipped. Advance orders do not establish December pack deliveries. [February 3 report](https://web.archive.org/web/19991127163932/http://www.wizards.com:80/news/pressrelease.asp?19990204c).
+
+Wizards named U.S. and Canadian retailers including Babbages, Electronics Boutique, FAO Schwarz, Spencer Gifts and Target. Its February update also named Software Etc.
+
+No publisher shipping ledger has been established here for first-edition deliveries by store or region. Pokémon's broader history places the TCG in Europe in 1999; it does not supply an exact UK first-edition release date.
+
+The archive filenames `19990310a` (January 5, 1999) and `19990204c` (February 3, 1999) are identifiers; the dates in parentheses are the printed release dates.
+
+[Open the retail-family exhibit](https://www.satoshifinds.org/blog/english-1st-edition-base-set#release-story).
+
+### Box wrapping, pack seals and crimps
+
+English Base Set packaging inspection, with first-edition objects separated from adjacent wrapper formats. Recommendations do not authenticate an object from photographs.
+
+The inline photographs depict different sellers’ boxes. They are not additional faces of one authenticated specimen. Heritage’s linked auction boxes are separate objects again.
+
+A box survey should cover: Front, Back, Left, Right, Top, Bottom. Inspection details: Wrap seams, Corner folds, Tears and holes.
+
+Not established by the reviewed evidence: No verified universal shrinkwrap-logo rule; No verified factory seam or perforation pattern; No verified original first-edition box dimensions or sealed-box weight tolerance.
+
+**Long pack.** A hanging format with a punched hole in the top crimp. Read the whole wrapper to identify its printing.
+
+**Long or short crimp.** The sealed ends and their crimp lines. PSA’s Shadowless examples have no first-edition mark; the long variety has more tightly spaced lines.
+
+**Edition.** The wrapper’s printing identity. Check banner position and edition markings separately from the hanging format and sealed ends.
+
+Pack authentication examines originality and seal integrity; the pack grade describes packaging condition, not grades of hidden cards.
+
+PSA’s foil/plastic PSA 9 criteria can allow minor crimp holes and side vent holes when eye appeal is not adversely affected. A small hole alone is not a universal resealing verdict.
+
+[True first edition — original PSA photograph](https://images.ctfassets.net/l40e281thfxr/2BEI2GCunw6uo1CsUyo8N5/2086fbe6f5522c265b3b6e2edb572161/1999_Base_1st_Edition.jpg?fm=webp&q=80). Lower red banner · edition circle. External reference; embedding permission is not established.
+
+[Shadowless long crimp — original PSA photograph](https://images.ctfassets.net/l40e281thfxr/5VgTtGKxHpEgd4zMxp8IX5/cf61d51b6766836fc6c758004a7bf41b/1999_Base_Long_Crimp.jpg?fm=webp&q=80). Closer crimp lines · no edition mark. External reference; embedding permission is not established.
+
+[Shadowless short crimp — original PSA photograph](https://images.ctfassets.net/l40e281thfxr/6nRhyoRTLKZ4r4GSPVvIr9/6fe2268da2bde50ad83831e44cdad889/1999_Base_Short_Crimp.jpg?fm=webp&q=80). Wider crimp lines · no edition mark. External reference; embedding permission is not established.
+
+### Dated pack-weight observations
+
+Five selected loose-pack observations from three auction lots. Heritage catalogue records; not independently measured by Satoshi Finds.
+
+| Artwork | Format | Reported weight | Record date | Original record |
+| --- | --- | ---: | --- | --- |
+| Blastoise | Loose booster | 20.44 g | 2026-09-18 | [7459-36066](https://comics.ha.com/itm/memorabilia/trading-cards/pokemon-1st-edition-base-set-sealed-booster-pack-wizards-of-the-coast-1999-2044-grams/a/7459-36066.s?ic4=GalleryView-Thumbnail-071515) |
+| Charizard | Loose booster | 20.69 g | 2026-03-27 | [7457-36128](https://comics.ha.com/itm/memorabilia/trading-cards/pokemon-1st-edition-base-set-sealed-booster-packs-group-of-3-wizards-of-the-coast-1999-/a/7457-36128.s) |
+| Blastoise | Loose booster | 20.7 g | 2026-03-27 | [7457-36128](https://comics.ha.com/itm/memorabilia/trading-cards/pokemon-1st-edition-base-set-sealed-booster-packs-group-of-3-wizards-of-the-coast-1999-/a/7457-36128.s) |
+| Venusaur | Loose booster | 20.69 g | 2026-03-27 | [7457-36128](https://comics.ha.com/itm/memorabilia/trading-cards/pokemon-1st-edition-base-set-sealed-booster-packs-group-of-3-wizards-of-the-coast-1999-/a/7457-36128.s) |
+| Venusaur | Loose booster | 21.33 g | 2026-03-27 | [7457-36125](https://comics.ha.com/itm/memorabilia/trading-cards/pokemon-1st-edition-base-set-sealed-booster-pack-wizards-of-the-coast-1999-2133-grams/a/7457-36125.s?ic16=ViewItem-BrowseTabs-Auction-Archive-ThisAuction-120115) |
+
+**Separate format: Charizard blister, 33.09 g.** Outer blister packaging is part of this different object. Do not compare this measurement directly with a loose booster. [March 27, 2026, lot 7457-36129](https://comics.ha.com/itm/memorabilia/trading-cards/pokemon-1st-edition-base-set-sealed-blister-booster-pack-wizards-of-the-coast-1999-3309-grams/a/7457-36129.s).
+
+- No universal 21 g cutoff is established.
+- No accepted factory weight range or authentication tolerance is established.
+- These records do not establish holo contents or card grades.
+- The eBay photographs depict different objects from the measured Heritage lots.
+
+For a useful measurement record:
+
+- Show the entire weighed object and the readout together.
+- State whether a sleeve, holder or outer blister is included.
+- Record units, scale model and calibration information.
+- Preserve the original reported precision; display resolution alone does not establish accuracy.
+- Treat unweighed as a claim about known handling, not proof of an object’s entire history.
+
+[Open the sealed-product guide](https://www.satoshifinds.org/blog/english-1st-edition-base-set#sealed-inspection) · [Inspect the dated weight records](https://www.satoshifinds.org/blog/english-1st-edition-base-set#pack-weights).
+
+Sources:
+
+- [Heritage: first-edition booster box, lot 7459-36071](https://comics.ha.com/itm/memorabilia/trading-cards/pokemon-1st-edition-base-set-sealed-booster-box-wizards-of-the-coast-1999-/a/7459-36071.s) — A separate documented auction object and its original photographs; the description does not authenticate the marketplace specimens pictured here.
+- [Heritage: first-edition booster box, lot 7362-36059](https://comics.ha.com/itm/memorabilia/trading-cards/pokemon-1st-edition-base-set-sealed-booster-box-wizards-of-the-coast-1999-/a/7362-36059.s) — Another documented first-edition box, with object-specific shrinkwrap and condition observations.
+- [PSA Pokémon Pack Variation Guide](https://www.psacard.com/info/tcg-pack-guide/pokemon) — Wrapper classifications, crimp comparisons and the separate hanging long-pack format.
+- [PSA unopened pack grading](https://www.psacard.com/services/unopenedpackgrading) — Originality, seal integrity and the limits of descriptions of opaque unopened material.
+- [PSA pack grading standards](https://www.psacard.com/gradingstandards?type=packs) — Foil/plastic pack condition criteria, including small crimp and vent holes in PSA 9 criteria.
+- [Heritage lot 7459-36066](https://comics.ha.com/itm/memorabilia/trading-cards/pokemon-1st-edition-base-set-sealed-booster-pack-wizards-of-the-coast-1999-2044-grams/a/7459-36066.s?ic4=GalleryView-Thumbnail-071515) — Blastoise loose booster, reported at 20.44 g.
+- [Heritage lot 7457-36128](https://comics.ha.com/itm/memorabilia/trading-cards/pokemon-1st-edition-base-set-sealed-booster-packs-group-of-3-wizards-of-the-coast-1999-/a/7457-36128.s) — Charizard 20.69 g, Blastoise 20.7 g and Venusaur 20.69 g; three packs in one catalogue group.
+- [Heritage lot 7457-36125](https://comics.ha.com/itm/memorabilia/trading-cards/pokemon-1st-edition-base-set-sealed-booster-pack-wizards-of-the-coast-1999-2133-grams/a/7457-36125.s?ic16=ViewItem-BrowseTabs-Auction-Archive-ThisAuction-120115) — Venusaur loose booster, reported at 21.33 g.
+- [Heritage lot 7457-36129](https://comics.ha.com/itm/memorabilia/trading-cards/pokemon-1st-edition-base-set-sealed-blister-booster-pack-wizards-of-the-coast-1999-3309-grams/a/7457-36129.s) — Charizard blister, reported at 33.09 g; distinct packaging format.
+
 ### 1/102 — Alakazam
 
 Move damage before it becomes a Knock Out. Alakazam can redistribute damage across your own Pokémon while still offering a damaging attack.

@@ -133,10 +133,42 @@ function StatCard({ spec }: { spec: ShareSpec }) {
   );
 }
 
+function PhotographicCover({ spec, photo }: { spec: ShareSpec; photo: Loaded }) {
+  return <div style={{ display: "flex", width: "100%", height: "100%", background: "linear-gradient(130deg, #071426, #102b43)", color: "#f5f8fa", fontFamily: "Inter", position: "relative" }}>
+    <div style={{ display: "flex", flexDirection: "column", position: "absolute", left: 44, top: 42, width: 365, height: 544, justifyContent: "space-between" }}>
+      <div style={{ display: "flex", fontSize: 20, letterSpacing: 2, fontWeight: 600, color: "#9fd5ec" }}>SATOSHI FINDS</div>
+      <div style={{ display: "flex", flexDirection: "column", gap: 22 }}>
+        <div style={{ display: "flex", fontSize: 16, letterSpacing: 1.5, lineHeight: 1.5, color: "#9fd5ec" }}>THE COLLECTOR’S MUSEUM</div>
+        <div style={{ display: "flex", fontSize: 61, fontWeight: 800, lineHeight: 1.04, letterSpacing: -2 }}>{spec.title}</div>
+      </div>
+      <div style={{ display: "flex", fontSize: 17, color: "#c1d5e2" }}>satoshifinds.org</div>
+    </div>
+    <div style={{ display: "flex", position: "absolute", left: 439, top: 57, width: 720, height: 480, alignItems: "center", justifyContent: "center", border: "1px solid #557289", borderRadius: 18, overflow: "hidden", background: "#071426" }}>
+      {/* A complete licensed photograph, with no synthetic product details. */}
+      {/* eslint-disable-next-line @next/next/no-img-element */}
+      <img src={photo.src} width={photo.width} height={photo.height} alt="" />
+    </div>
+    <div style={{ display: "flex", flexDirection: "column", position: "absolute", left: 439, top: 551, width: 720, gap: 9 }}>
+      <div style={{ display: "flex", fontSize: 17, fontWeight: 600, color: "#dcecf5" }}>{spec.photoLabel}</div>
+      <div style={{ display: "flex", fontSize: 14, color: "#adc6d6" }}>{spec.credit}</div>
+      <div style={{ display: "flex", fontSize: 12, color: "#adc6d6" }}>{/CC BY-SA/.test(spec.credit) ? "Share graphic: CC BY-SA 4.0 · creativecommons.org/licenses/by-sa/4.0" : "Photograph attribution and license: see the article."}</div>
+    </div>
+  </div>;
+}
+
 /** Render a card to a JPEG Response (1200x630, ~100-250 KB). Used at build time by the /share routes. */
 export async function renderShareCard(spec: ShareSpec): Promise<Response> {
+  if (spec.layout === "cover" && !spec.credit) {
+    const file = path.join(process.cwd(), "public", spec.images[0].replace(/^\//, ""));
+    const jpeg = await sharp(await readFile(file)).resize({ ...SHARE_SIZE, fit: "contain", background: "#04142d" }).jpeg({ quality: 90, mozjpeg: true, chromaSubsampling: "4:4:4" }).toBuffer();
+    return new Response(new Uint8Array(jpeg), {
+      headers: { "Content-Type": "image/jpeg", "Cache-Control": "public, max-age=3600, s-maxage=86400, stale-while-revalidate=604800" },
+    });
+  }
   let element;
-  if (spec.layout === "photo") {
+  if (spec.layout === "cover") {
+    element = <PhotographicCover spec={spec} photo={await loadImage(spec.images[0], { width: 720, height: 480, mode: "inside" })} />;
+  } else if (spec.layout === "photo") {
     const imgs = spec.images || [];
     const fan = imgs.length > 1;
     const panel = await Promise.all(imgs.map((s: string) => (fan ? loadImage(s, { width: 300, height: 420, mode: "inside" }) : loadImage(s, { width: 640, height: 630, mode: "cover" }))));

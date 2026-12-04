@@ -8,11 +8,12 @@ author: "Satoshi Finds"
 category: "pokemon"
 tags: ["Pokémon", "Base Set", "1st Edition", "Vintage Pokémon", "Collecting", "Graded cards"]
 keywords: ["English 1st Edition Base Set", "Pokemon Base Set 102 cards", "1st edition Pokemon identification", "Base Set errors and variants", "Base Set PSA population", "first edition Pokemon booster box", "1999 Pokemon Base Set values"]
-heroImage: "/images/blog/english-1st-edition-base-set/museum-hero.png"
-heroAlt: "Original Satoshi Finds graphic: 1999, English first-edition Pokémon Base Set, and 102 points representing the numbered collection."
-shareTitle: "English 1st Edition Base Set: A collector’s museum"
-shareStat: "102"
-shareStatLabel: "NUMBERED CARDS"
+heroImage: "/images/blog/english-1st-edition-base-set/base-set-pack-artworks-gage-skidmore.jpg"
+heroAlt: "Real Charizard, Blastoise and Venusaur Base Set booster wrappers in a dealer display. These photographed top-banner wrappers are Unlimited examples, shown to explain the first-edition distinction."
+shareTitle: "English 1st Edition Base Set"
+shareImage: "/images/blog/english-1st-edition-base-set/base-set-pack-artworks-gage-skidmore.jpg"
+shareLayout: "cover"
+sharePhotoLabel: "Unlimited Base Set wrappers · printing reference"
 draft: false
 ---
 

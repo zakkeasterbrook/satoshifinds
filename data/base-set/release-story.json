@@ -1,0 +1,181 @@
+{
+  "version": 1,
+  "reviewedAt": "2026-12-03",
+  "recordAnchor": "release-story",
+  "scope": "The original English Base Set retail family. Packaging photographs illustrate product designs; they do not establish the printing, completeness or seal history of an individual offer.",
+  "eyebrow": "At the shop counter · 1999",
+  "title": "Before the grail, there was a game.",
+  "introduction": "A starter to learn together. Four decks to find your style. Three booster artworks to catch your eye. This is the retail family that brought Base Set to the table.",
+  "starter": {
+    "photoId": "base1-package-starter-set-catalog",
+    "contentsPhotoId": "base1-package-starter-set-contents",
+    "photoContext": "Catalog photograph. Its retail sticker does not establish the original price or card printing.",
+    "title": "Two seats at the table.",
+    "description": "The two-player Starter Set taught the game with two 30-card decks. Wizards named a first-edition Machamp as its holographic card and supplied the guides and counters to start playing.",
+    "contents": [
+      { "quantity": "2 × 30", "label": "cards in the teaching decks" },
+      { "quantity": "1", "label": "Machamp holographic card" },
+      { "quantity": "10", "label": "damage counters" },
+      { "quantity": "2", "label": "guides: starter and advanced" }
+    ],
+    "sourceId": "wizards-starter",
+    "contentsNote": "An opened example lets you see the carton, card stacks and printed materials together. Its pictured contents are a separate specimen, not an inventory of the catalog photograph."
+  },
+  "boosters": {
+    "cardsPerPack": 11,
+    "packsPerBox": 36,
+    "artworks": ["Charizard", "Blastoise", "Venusaur"],
+    "artworkNote": "Three wrappers, one randomized booster format. The Pokémon outside does not promise the card inside.",
+    "sourceIds": ["wizards-booster", "wizards-faq", "heritage-three-art", "heritage-box"]
+  },
+  "themes": [
+    {
+      "id": "blackout",
+      "name": "Blackout",
+      "types": "Fighting + Water",
+      "photoId": "base1-package-deck-blackout",
+      "photoContext": "Box-only specimen.",
+      "featuredHolo": "Hitmonchan",
+      "featuredCardNumber": 7,
+      "cardCount": 60,
+      "sourceId": "wizards-blackout"
+    },
+    {
+      "id": "brushfire",
+      "name": "Brushfire",
+      "types": "Fire + Grass",
+      "photoId": "base1-package-deck-brushfire",
+      "photoContext": "Packaging specimen; check contents.",
+      "featuredHolo": "Ninetales",
+      "featuredCardNumber": 12,
+      "cardCount": 60,
+      "sourceId": "wizards-brushfire"
+    },
+    {
+      "id": "overgrowth",
+      "name": "Overgrowth",
+      "types": "Grass + Water",
+      "photoId": "base1-package-deck-overgrowth",
+      "photoContext": "Box inside an outer hanging enclosure.",
+      "featuredHolo": "Gyarados",
+      "featuredCardNumber": 6,
+      "cardCount": 60,
+      "sourceId": "wizards-overgrowth"
+    },
+    {
+      "id": "zap",
+      "name": "Zap!",
+      "types": "Psychic + Lightning",
+      "photoId": "base1-package-deck-zap",
+      "photoContext": "Packaging specimen; printing unverified.",
+      "featuredHolo": "Mewtwo",
+      "featuredCardNumber": 10,
+      "cardCount": 60,
+      "sourceId": "wizards-zap"
+    }
+  ],
+  "themesNote": "Each 60-card theme deck included its featured holo, a coin, ten damage counters and an advanced rulebook.",
+  "themesSourceId": "wizards-themes",
+  "timeline": [
+    {
+      "date": "1999-01-05",
+      "label": "January 5, 1999",
+      "title": "The announcement",
+      "text": "Wizards introduces the Starter Set first, with booster packs and theme decks to follow shortly. Its suggested starter price is $7.99.",
+      "sourceIds": ["wizards-launch"]
+    },
+    {
+      "date": "1999-01-09",
+      "label": "January 9–10, 1999",
+      "title": "A launch worth showing up for",
+      "text": "Five Puget Sound Wizards stores celebrate from noon to 6 PM. The later February report identifies January 9 as the nationwide launch.",
+      "sourceIds": ["wizards-launch", "wizards-success"]
+    },
+    {
+      "date": "1999-02-03",
+      "label": "February 3, 1999",
+      "title": "The demand becomes the story",
+      "text": "Wizards reports that Electronics Boutique had presold 50,000 boosters before the first decks shipped. Advance orders do not establish December pack deliveries.",
+      "sourceIds": ["wizards-success"]
+    }
+  ],
+  "retailNote": "Wizards named U.S. and Canadian retailers including Babbages, Electronics Boutique, FAO Schwarz, Spencer Gifts and Target. Its February update also named Software Etc.",
+  "retailSourceIds": ["wizards-launch", "wizards-success"],
+  "archiveFiles": [
+    { "filename": "19990310a", "printedDate": "January 5, 1999", "sourceId": "wizards-launch" },
+    { "filename": "19990204c", "printedDate": "February 3, 1999", "sourceId": "wizards-success" }
+  ],
+  "unknownRegionalShipping": "No publisher shipping ledger has been established here for first-edition deliveries by store or region. Pokémon's broader history places the TCG in Europe in 1999; it does not supply an exact UK first-edition release date.",
+  "regionalSourceId": "pokemon-history",
+  "sources": [
+    {
+      "id": "wizards-starter",
+      "label": "Original Starter Set description",
+      "url": "https://web.archive.org/web/19990508221901/http://www.wizards.com:80/Pokemon/Starter.html"
+    },
+    {
+      "id": "wizards-themes",
+      "label": "Original theme-deck description",
+      "url": "https://web.archive.org/web/19991129040148id_/http://www.wizards.com/pokemon/Preconstructed.asp"
+    },
+    {
+      "id": "wizards-blackout",
+      "label": "Blackout's original 60-card list",
+      "url": "https://web.archive.org/web/19991128033510id_/http://www.wizards.com/pokemon/Blackout_list.asp"
+    },
+    {
+      "id": "wizards-brushfire",
+      "label": "Brushfire's original 60-card list",
+      "url": "https://web.archive.org/web/19991128083713id_/http://www.wizards.com/pokemon/Brushfire_list.asp"
+    },
+    {
+      "id": "wizards-overgrowth",
+      "label": "Overgrowth's original 60-card list",
+      "url": "https://web.archive.org/web/19991129004544id_/http://www.wizards.com/pokemon/Overgrowth_list.asp"
+    },
+    {
+      "id": "wizards-zap",
+      "label": "Zap!'s original 60-card list",
+      "url": "https://web.archive.org/web/20000302080747id_/http://www.wizards.com/pokemon/Zap_list.asp"
+    },
+    {
+      "id": "wizards-booster",
+      "label": "Original eleven-card booster specification",
+      "url": "https://web.archive.org/web/19991128072255/http://www.wizards.com:80/pokemon/Booster.asp"
+    },
+    {
+      "id": "wizards-faq",
+      "label": "Wizards FAQ, updated September 30, 1999",
+      "url": "https://web.archive.org/web/19991128144500/http://www.wizards.com:80/pokemon/faq.asp"
+    },
+    {
+      "id": "heritage-three-art",
+      "label": "Heritage's complete three-art pack group",
+      "url": "https://comics.ha.com/itm/memorabilia/trading-cards/pokemon-1st-edition-base-set-sealed-booster-packs-group-of-3-wizards-of-the-coast-1999-/a/7457-36128.s"
+    },
+    {
+      "id": "heritage-box",
+      "label": "Heritage's 36-pack first-edition display",
+      "url": "https://comics.ha.com/itm/memorabilia/trading-cards/pokemon-1st-edition-base-set-sealed-booster-box-wizards-of-the-coast-1999-/a/7459-36071.s?ic4=GalleryView-Thumbnail-071515"
+    },
+    {
+      "id": "wizards-launch",
+      "label": "January 5 announcement",
+      "publishedDate": "1999-01-05",
+      "archiveFilename": "19990310a",
+      "url": "https://web.archive.org/web/20001004062951/http://www.wizards.com/news/pressrelease.asp?19990310a"
+    },
+    {
+      "id": "wizards-success",
+      "label": "February 3 report",
+      "publishedDate": "1999-02-03",
+      "archiveFilename": "19990204c",
+      "url": "https://web.archive.org/web/19991127163932/http://www.wizards.com:80/news/pressrelease.asp?19990204c"
+    },
+    {
+      "id": "pokemon-history",
+      "label": "Pokémon's official company history",
+      "url": "https://corporate.pokemon.com/en-gb/about/"
+    }
+  ]
+}

@@ -21,7 +21,7 @@
   justify-content: center;
   height: var(--product-photo-height, 16rem);
   min-width: 0;
-  padding: 1rem;
+  padding: var(--product-photo-padding, 1rem);
   background: #fff;
 }
 
@@ -72,6 +72,22 @@
   text-underline-offset: 0.2em;
 }
 
+.sourceDetails summary {
+  min-height: 2.75rem;
+  padding: 0.625rem 0;
+  cursor: pointer;
+  font-weight: 700;
+}
+
+.sourceDetails p {
+  margin: 0 0 0.75rem;
+}
+
+.sourceDetails summary:focus-visible {
+  outline: 3px solid #a45630;
+  outline-offset: 3px;
+}
+
 .figure .disclosure {
   margin: 0 0 0.75rem;
   color: var(--muted);
@@ -90,6 +106,6 @@
 
 @media (max-width: 380px) {
   .frame {
-    padding: 0.75rem;
+    padding: var(--product-photo-padding, 0.75rem);
   }
 }

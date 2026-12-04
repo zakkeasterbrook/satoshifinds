@@ -32,7 +32,7 @@
     { "id": "rare", "name": "Rare slot", "plural": "rare slot", "symbol": "★", "count": 1, "note": "A non-holo rare or a holo rare; the holo replaces the non-holo rare", "confidence": "documented retrospective composition", "asOf": "2026-12-03", "sourceIds": ["psa-composition"] }
   ],
   "photos": {
-    "box": "base1-package-booster-box-sealed",
+    "box": "base1-package-booster-box-three-quarter",
     "boxDetails": ["base1-package-booster-box-face", "base1-package-booster-box-detail"],
     "packs": [
       { "photoId": "base1-package-pack-charizard", "name": "Charizard", "note": "The photographed scale is not a contents guarantee." },

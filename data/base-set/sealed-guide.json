@@ -1,0 +1,253 @@
+{
+  "version": 1,
+  "reviewedAt": "2026-12-03",
+  "recordAnchor": "sealed-inspection",
+  "weightAnchor": "pack-weights",
+  "scope": "English Base Set packaging inspection, with first-edition objects separated from adjacent wrapper formats. Recommendations do not authenticate an object from photographs.",
+  "boxSpecimens": [
+    {
+      "photoId": "base1-package-booster-box-face",
+      "title": "The printed box face",
+      "observation": "Look for readable panels and edition printing. The seller’s business card remains part of this original photograph.",
+      "specimen": "Marketplace specimen A"
+    },
+    {
+      "photoId": "base1-package-booster-box-detail",
+      "title": "The wrap and corners",
+      "observation": "Use an angled view to study film, folds and the box beneath. Ask for closer photographs of the exact object.",
+      "specimen": "Marketplace specimen B"
+    }
+  ],
+  "boxInspection": {
+    "faces": ["Front", "Back", "Left", "Right", "Top", "Bottom"],
+    "focus": ["Wrap seams", "Corner folds", "Tears and holes"],
+    "specimenScope": "The inline photographs depict different sellers’ boxes. They are not additional faces of one authenticated specimen. Heritage’s linked auction boxes are separate objects again.",
+    "sourceIds": ["heritage-box-2026", "heritage-box-2024"],
+    "unknowns": [
+      "No verified universal shrinkwrap-logo rule",
+      "No verified factory seam or perforation pattern",
+      "No verified original first-edition box dimensions or sealed-box weight tolerance"
+    ]
+  },
+  "packPhoto": {
+    "photoId": "base1-package-unlimited-charizard-catalog",
+    "label": "Unlimited · hanging-wrapper example",
+    "observedFeatures": ["Punched hanging hole", "Long top crimp", "Short bottom crimp", "Upper red banner", "No edition circle"],
+    "scope": "This catalog photograph illustrates an Unlimited hanging wrapper. It is not a true first-edition wrapper, a verified Shadowless-content pack or one of the weighed Heritage specimens."
+  },
+  "packInspection": {
+    "views": ["Full front", "Full reverse", "Top crimp", "Bottom crimp", "Rear seam", "Corners"],
+    "sourceIds": ["psa-pack-guide", "psa-pack-grading", "psa-pack-standards"],
+    "gradeScope": "Pack authentication examines originality and seal integrity; the pack grade describes packaging condition, not grades of hidden cards.",
+    "holeNuance": "PSA’s foil/plastic PSA 9 criteria can allow minor crimp holes and side vent holes when eye appeal is not adversely affected. A small hole alone is not a universal resealing verdict."
+  },
+  "terms": [
+    {
+      "term": "Long pack",
+      "meaning": "A hanging format with a punched hole in the top crimp. Read the whole wrapper to identify its printing."
+    },
+    {
+      "term": "Long or short crimp",
+      "meaning": "The sealed ends and their crimp lines. PSA’s Shadowless examples have no first-edition mark; the long variety has more tightly spaced lines."
+    },
+    {
+      "term": "Edition",
+      "meaning": "The wrapper’s printing identity. Check banner position and edition markings separately from the hanging format and sealed ends."
+    }
+  ],
+  "referencePhotos": [
+    {
+      "id": "first-edition",
+      "name": "True first edition",
+      "cue": "Lower red banner · edition circle",
+      "sourceId": "psa-pack-guide",
+      "url": "https://images.ctfassets.net/l40e281thfxr/2BEI2GCunw6uo1CsUyo8N5/2086fbe6f5522c265b3b6e2edb572161/1999_Base_1st_Edition.jpg?fm=webp&q=80",
+      "width": 1600,
+      "height": 1200,
+      "embeddingPermissionEstablished": false
+    },
+    {
+      "id": "shadowless-long",
+      "name": "Shadowless long crimp",
+      "cue": "Closer crimp lines · no edition mark",
+      "sourceId": "psa-pack-guide",
+      "url": "https://images.ctfassets.net/l40e281thfxr/5VgTtGKxHpEgd4zMxp8IX5/cf61d51b6766836fc6c758004a7bf41b/1999_Base_Long_Crimp.jpg?fm=webp&q=80",
+      "width": 1600,
+      "height": 1200,
+      "embeddingPermissionEstablished": false
+    },
+    {
+      "id": "shadowless-short",
+      "name": "Shadowless short crimp",
+      "cue": "Wider crimp lines · no edition mark",
+      "sourceId": "psa-pack-guide",
+      "url": "https://images.ctfassets.net/l40e281thfxr/6nRhyoRTLKZ4r4GSPVvIr9/6fe2268da2bde50ad83831e44cdad889/1999_Base_Short_Crimp.jpg?fm=webp&q=80",
+      "width": 1600,
+      "height": 1200,
+      "embeddingPermissionEstablished": false
+    }
+  ],
+  "weightObservations": [
+    {
+      "id": "heritage-7459-36066",
+      "artwork": "Blastoise",
+      "format": "Loose booster",
+      "edition": "English first edition",
+      "grams": 20.44,
+      "reportedWeight": "20.44 g",
+      "recordDate": "2026-09-18",
+      "dateLabel": "September 18, 2026",
+      "sourceId": "heritage-weight-2044",
+      "lot": "7459-36066",
+      "scope": "One catalogued pack. No opened holo outcome recorded."
+    },
+    {
+      "id": "heritage-7457-36128-charizard",
+      "artwork": "Charizard",
+      "format": "Loose booster",
+      "edition": "English first edition",
+      "grams": 20.69,
+      "reportedWeight": "20.69 g",
+      "recordDate": "2026-03-27",
+      "dateLabel": "March 27, 2026",
+      "sourceId": "heritage-three-art",
+      "lot": "7457-36128",
+      "scope": "One of the three packs in the same auction group. No opened holo outcome recorded."
+    },
+    {
+      "id": "heritage-7457-36128-blastoise",
+      "artwork": "Blastoise",
+      "format": "Loose booster",
+      "edition": "English first edition",
+      "grams": 20.7,
+      "reportedWeight": "20.7 g",
+      "recordDate": "2026-03-27",
+      "dateLabel": "March 27, 2026",
+      "sourceId": "heritage-three-art",
+      "lot": "7457-36128",
+      "scope": "One of the three packs in the same auction group. Original reported decimal precision retained; no opened holo outcome recorded."
+    },
+    {
+      "id": "heritage-7457-36128-venusaur",
+      "artwork": "Venusaur",
+      "format": "Loose booster",
+      "edition": "English first edition",
+      "grams": 20.69,
+      "reportedWeight": "20.69 g",
+      "recordDate": "2026-03-27",
+      "dateLabel": "March 27, 2026",
+      "sourceId": "heritage-three-art",
+      "lot": "7457-36128",
+      "scope": "One of the three packs in the same auction group. No opened holo outcome recorded."
+    },
+    {
+      "id": "heritage-7457-36125",
+      "artwork": "Venusaur",
+      "format": "Loose booster",
+      "edition": "English first edition",
+      "grams": 21.33,
+      "reportedWeight": "21.33 g",
+      "recordDate": "2026-03-27",
+      "dateLabel": "March 27, 2026",
+      "sourceId": "heritage-weight-2133",
+      "lot": "7457-36125",
+      "scope": "A separate catalogued pack. No opened holo outcome recorded."
+    }
+  ],
+  "blisterObservation": {
+    "artwork": "Charizard",
+    "format": "Blister",
+    "edition": "English first edition",
+    "grams": 33.09,
+    "reportedWeight": "33.09 g",
+    "recordDate": "2026-03-27",
+    "dateLabel": "March 27, 2026",
+    "sourceId": "heritage-blister",
+    "lot": "7457-36129",
+    "scope": "Outer blister packaging is part of this different object. Do not compare this measurement directly with a loose booster."
+  },
+  "weightPlot": {
+    "minimumGrams": 20.4,
+    "maximumGrams": 21.4,
+    "scope": "Axis limits chosen only to display the five selected catalogue observations. They are not manufacturing limits, an accepted weight range or a heavy/light classification."
+  },
+  "measurementScope": {
+    "measuredBy": "Heritage catalogue records; not independently measured by Satoshi Finds",
+    "sampleKind": "Five selected loose-pack observations from three auction lots",
+    "openedOutcomesEstablished": false,
+    "universalHoloThresholdEstablished": false,
+    "limitations": [
+      "No universal 21 g cutoff is established",
+      "No accepted factory weight range or authentication tolerance is established",
+      "These records do not establish holo contents or card grades",
+      "The eBay photographs depict different objects from the measured Heritage lots"
+    ],
+    "recommendedRecord": [
+      "Show the entire weighed object and the readout together.",
+      "State whether a sleeve, holder or outer blister is included.",
+      "Record units, scale model and calibration information.",
+      "Preserve the original reported precision; display resolution alone does not establish accuracy.",
+      "Treat unweighed as a claim about known handling, not proof of an object’s entire history."
+    ]
+  },
+  "sources": [
+    {
+      "id": "heritage-box-2026",
+      "label": "Heritage: first-edition booster box, lot 7459-36071",
+      "url": "https://comics.ha.com/itm/memorabilia/trading-cards/pokemon-1st-edition-base-set-sealed-booster-box-wizards-of-the-coast-1999-/a/7459-36071.s",
+      "scope": "A separate documented auction object and its original photographs; the description does not authenticate the marketplace specimens pictured here."
+    },
+    {
+      "id": "heritage-box-2024",
+      "label": "Heritage: first-edition booster box, lot 7362-36059",
+      "url": "https://comics.ha.com/itm/memorabilia/trading-cards/pokemon-1st-edition-base-set-sealed-booster-box-wizards-of-the-coast-1999-/a/7362-36059.s",
+      "scope": "Another documented first-edition box, with object-specific shrinkwrap and condition observations."
+    },
+    {
+      "id": "psa-pack-guide",
+      "label": "PSA Pokémon Pack Variation Guide",
+      "url": "https://www.psacard.com/info/tcg-pack-guide/pokemon",
+      "scope": "Wrapper classifications, crimp comparisons and the separate hanging long-pack format."
+    },
+    {
+      "id": "psa-pack-grading",
+      "label": "PSA unopened pack grading",
+      "url": "https://www.psacard.com/services/unopenedpackgrading",
+      "scope": "Originality, seal integrity and the limits of descriptions of opaque unopened material."
+    },
+    {
+      "id": "psa-pack-standards",
+      "label": "PSA pack grading standards",
+      "url": "https://www.psacard.com/gradingstandards?type=packs",
+      "scope": "Foil/plastic pack condition criteria, including small crimp and vent holes in PSA 9 criteria."
+    },
+    {
+      "id": "heritage-weight-2044",
+      "label": "Heritage lot 7459-36066",
+      "url": "https://comics.ha.com/itm/memorabilia/trading-cards/pokemon-1st-edition-base-set-sealed-booster-pack-wizards-of-the-coast-1999-2044-grams/a/7459-36066.s?ic4=GalleryView-Thumbnail-071515",
+      "date": "2026-09-18",
+      "scope": "Blastoise loose booster, reported at 20.44 g."
+    },
+    {
+      "id": "heritage-three-art",
+      "label": "Heritage lot 7457-36128",
+      "url": "https://comics.ha.com/itm/memorabilia/trading-cards/pokemon-1st-edition-base-set-sealed-booster-packs-group-of-3-wizards-of-the-coast-1999-/a/7457-36128.s",
+      "date": "2026-03-27",
+      "scope": "Charizard 20.69 g, Blastoise 20.7 g and Venusaur 20.69 g; three packs in one catalogue group."
+    },
+    {
+      "id": "heritage-weight-2133",
+      "label": "Heritage lot 7457-36125",
+      "url": "https://comics.ha.com/itm/memorabilia/trading-cards/pokemon-1st-edition-base-set-sealed-booster-pack-wizards-of-the-coast-1999-2133-grams/a/7457-36125.s?ic16=ViewItem-BrowseTabs-Auction-Archive-ThisAuction-120115",
+      "date": "2026-03-27",
+      "scope": "Venusaur loose booster, reported at 21.33 g."
+    },
+    {
+      "id": "heritage-blister",
+      "label": "Heritage lot 7457-36129",
+      "url": "https://comics.ha.com/itm/memorabilia/trading-cards/pokemon-1st-edition-base-set-sealed-blister-booster-pack-wizards-of-the-coast-1999-3309-grams/a/7457-36129.s",
+      "date": "2026-03-27",
+      "scope": "Charizard blister, reported at 33.09 g; distinct packaging format."
+    }
+  ]
+}

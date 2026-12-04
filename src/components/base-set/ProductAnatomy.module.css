@@ -169,3 +169,10 @@
   .packSource, .packCell { color: #183e31; }
   .readCard { display: none; }
 }
+
+/* Thirty-six wrappers remain a compact visual count on phones. */
+@media (max-width: 480px) {
+  .packGrid { grid-template-columns: repeat(6, minmax(0, 1fr)); gap: .5rem .35rem; }
+  .packCell > span { font-size: .875rem; }
+  .anatomy .boxPhoto { --product-photo-height: 16rem; }
+}
