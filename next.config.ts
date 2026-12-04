@@ -12,6 +12,7 @@ const config: NextConfig = {
   // URLs through the existing /share-image function instead.
   async redirects() {
     return [
+      { source: "/before-the-booster", destination: "/carddass", permanent: true },
       // Slashless /archive/pikachu resolves relative links against /archive/.
       { source: "/archive/downloads/:path*", destination: "/archive/pikachu/downloads/:path*", permanent: true },
       { source: "/archive/timelines/:path*", destination: "/archive/pikachu/timelines/:path*", permanent: true },

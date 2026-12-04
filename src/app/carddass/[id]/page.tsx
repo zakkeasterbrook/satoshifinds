@@ -8,6 +8,7 @@ import EbayLink from "../../../components/EbayLink";
 import RelatedStories from "../../../components/RelatedStories";
 import RelatedCards from "../../../components/RelatedCards";
 import JsonLd from "../../../components/JsonLd";
+import { site } from "../../../lib/site";
 import { pageMetadata } from "../../../lib/page-metadata";
 import { carddassRecordDescription, carddassRecordHeading } from "../../../lib/record-seo.mjs";
 import { breadcrumbJsonLd, creativeWorkJsonLd } from "../../../lib/structured-data";
@@ -58,6 +59,7 @@ export default async function CardPage({ params }: { params: Promise<{ id: strin
   if (!card) notFound();
   const regular = "prism" in card;
   const description = carddassRecordDescription(card);
+  const bookPage = `${site.boosterPdf}#page=${card.page}`;
   const images = regular
     ? [`/archive/carddass/fronts/${card.id}-green.png`, `/archive/carddass/fronts/${card.id}-red.png`]
     : [card.front];
@@ -67,6 +69,8 @@ export default async function CardPage({ params }: { params: Promise<{ id: strin
       <JsonLd
         data={creativeWorkJsonLd({
           name: carddassRecordHeading(card),
+          subjectName: card.title,
+          sources: [bookPage],
           description,
           image: images,
           url: `/carddass/${card.id}`,
@@ -113,6 +117,7 @@ export default async function CardPage({ params }: { params: Promise<{ id: strin
         <h2>The other side of the story.</h2>
         <p>Turn the card over to inspect its reverse. The illustrated book places the original photograph beside an English interpretation and records the card’s place in the release.</p>
         <Link className="button primary" href={`/carddass/read?page=${card.page}`}>Read page {card.page} in the book ↗</Link>
+        <p className="fine-print">Catalog record by <Link href="/about">Satoshi Finds</Link>. Reference: <a href={bookPage}><i>Before the Booster</i>, page {card.page} (PDF)</a>.</p>
         <p className="fine-print">Front images: PokeBoon JAPAN. Reverse photographs: JapanPokeDB; Card lists 1 and 2 use the original checklist listing credited on book page 236. These are reference photographs, not paired images of one physical specimen. Source resolution varies.</p>
       </section>
       <EbayLink query={`${card.title} 1996 Bandai Carddass Pokemon`} />

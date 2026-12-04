@@ -10,7 +10,7 @@ import SharePage from "../../../components/SharePage";
 import EbayLink from "../../../components/EbayLink";
 import JsonLd from "../../../components/JsonLd";
 import { pageMetadata } from "../../../lib/page-metadata";
-import { pikachuRecordDescription, pikachuRecordHeading } from "../../../lib/record-seo.mjs";
+import { pikachuRecordDescription, pikachuRecordHeading, pikachuRecordSources } from "../../../lib/record-seo.mjs";
 import { breadcrumbJsonLd, creativeWorkJsonLd } from "../../../lib/structured-data";
 import "../../pikachu-timeline.css";
 
@@ -61,6 +61,8 @@ export default async function SpecimenPage({ params }: { params: Promise<{ id: s
       <JsonLd
         data={creativeWorkJsonLd({
           name: pikachuRecordHeading(card),
+          subjectName: card.title,
+          sources: pikachuRecordSources(card),
           description: pikachuRecordDescription(card),
           image: card.image,
           url: `/pikachu/${card.id}`,
@@ -94,6 +96,7 @@ export default async function SpecimenPage({ params }: { params: Promise<{ id: s
           <EbayLink query={`${card.title} ${card.year} Pokemon card`} />
           <SharePage key={card.id} title={card.title} path={`/pikachu/${card.id}`} compact />
           <PikachuHistory card={card} />
+          <p className="fine-print">Catalog record by <Link href="/about">Satoshi Finds</Link>.</p>
           <div className="pc-contribute">
             <p className="kicker">HELP IMPROVE THIS RECORD</p>
             <h2>Have another piece of the story?</h2>

@@ -24,6 +24,7 @@ export function pikachuRecordHeading(card: {
   note?: string;
   variants?: string[];
 }): string;
+export function pikachuRecordSources(card: { sources?: string[]; back?: { sources?: string[] } | null }): string[];
 export function pikachuRecordDescription(card: {
   id?: string;
   title?: string;

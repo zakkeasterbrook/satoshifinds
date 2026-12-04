@@ -61,13 +61,30 @@ export function publisherOrganization() {
   });
 }
 
-/** Documented collectible records, not product listings. Do not add offers unless a real offer exists. */
+function citationUrls(sources: string[] = []) {
+  return [...new Set(sources.map(absolute))];
+}
+
+function articleAuthor(name: string) {
+  if (name === site.name) {
+    return { "@type": "Organization", "@id": organizationId(), name, url: absolute("/about") };
+  }
+  if (name === site.author) {
+    const url = absolute("/about#satoshi");
+    return { "@type": "Person", "@id": url, name, url };
+  }
+  return { "@type": "Person", name };
+}
+
+/** The catalog record is an editorial work. Its subject is the published card. */
 export function creativeWorkJsonLd(input: {
   name: string;
   description?: string;
   image?: string | string[];
   url: string;
+  subjectName: string;
   brand?: string;
+  sources?: string[];
   category?: string;
   sku?: string;
 }) {
@@ -75,11 +92,19 @@ export function creativeWorkJsonLd(input: {
   return compact({
     "@context": "https://schema.org",
     "@type": "CreativeWork",
+    "@id": `${absolute(input.url)}#record`,
+    mainEntityOfPage: absolute(input.url),
     name: input.name,
     description: input.description,
     image: images.length === 1 ? images[0] : images.length ? images : undefined,
     url: absolute(input.url),
-    creator: input.brand ? { "@type": "Organization", name: input.brand } : undefined,
+    creator: { "@type": "Organization", "@id": organizationId(), name: site.name },
+    about: compact({
+      "@type": input.brand ? "CreativeWork" : "Thing",
+      name: input.subjectName,
+      creator: input.brand ? { "@type": "Organization", name: input.brand } : undefined,
+    }),
+    citation: citationUrls(input.sources),
     genre: input.category,
     identifier: input.sku,
     isPartOf: { "@id": webSiteId() },
@@ -96,6 +121,7 @@ export function articleJsonLd(input: {
   type?: "Article" | "BlogPosting";
   keywords?: string;
   authorName?: string;
+  sources?: string[];
   wordCount?: number;
   articleSection?: string;
 }) {
@@ -113,7 +139,8 @@ export function articleJsonLd(input: {
     mainEntityOfPage: { "@type": "WebPage", "@id": url },
     isPartOf: { "@id": webSiteId() },
     inLanguage: "en-US",
-    author: { "@type": "Person", name: input.authorName || site.author, url: site.x },
+    author: articleAuthor(input.authorName || site.author),
+    citation: citationUrls(input.sources),
     publisher: publisherOrganization(),
     keywords: input.keywords,
     wordCount: input.wordCount,

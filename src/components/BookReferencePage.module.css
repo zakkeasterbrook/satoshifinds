@@ -1,0 +1,19 @@
+.reference { padding-block: clamp(2rem, 5vw, 5rem); }
+.crumb, .edition, .reference figcaption { color: var(--muted); font-size: .94rem; line-height: 1.6; }
+.reference a:not(:global(.button)) { text-decoration: underline; text-underline-offset: .17em; }
+.reference h1 { max-width: 20ch; margin: 1.3rem 0; font-size: clamp(2.5rem, 5.5vw, 5rem); line-height: 1.04; }
+.summary { max-width: 64ch; font-size: clamp(1.13rem, 1.9vw, 1.45rem); line-height: 1.55; }
+.edition { margin-top: 1rem; }
+.spread { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); align-items: start; gap: clamp(1.5rem, 5vw, 5rem); margin-block: 2.6rem; }
+.spread figure { margin: 0; }
+.spread img { display: block; width: 100%; height: auto; }
+.reference figcaption { margin-top: .75rem; }
+.reference h2 { font-size: clamp(1.45rem, 2.2vw, 2rem); margin: 0 0 .65rem; line-height: 1.18; }
+.notes section + section { margin-top: 1.8rem; }
+.notes p, .notes li, .citation p { font-size: 1.05rem; line-height: 1.65; }
+.notes ul { margin: .5rem 0; padding-left: 1.3rem; }
+.notes li + li { margin-top: .35rem; }
+.citation { border-top: 1px solid var(--line); padding-top: 2rem; }
+.citation p { max-width: 75ch; overflow-wrap: anywhere; }
+.actions { display: flex; align-items: center; flex-wrap: wrap; gap: 1rem; margin-top: 1.25rem; }
+@media (max-width: 48rem) { .spread { grid-template-columns: 1fr; } }
