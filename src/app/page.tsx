@@ -7,11 +7,14 @@ import HomeShoppingPicks from "../components/HomeShoppingPicks";
 import DecemberGiftDesk from "../components/DecemberGiftDesk";
 import HomeBaseSetDisplay from "../components/base-set/HomeBaseSetDisplay";
 import ArrowUpRight from "../components/base-set/ArrowUpRight";
+import { Arrow } from "../components/Icons";
+import { CategoryTiles, FeaturedStory, NewsStrip, PostGrid } from "../components/BlogEditorial";
 import { getVisibleBlogPosts } from "../lib/blog";
+import { getEditorialLayout } from "../lib/blog-editorial.mjs";
+import { getTopicTiles } from "../lib/topic-tiles";
 import { cards, coverageLabel } from "../lib/pikachu";
 import { defaultTitle, pageMetadata } from "../lib/page-metadata";
 import { getProjects } from "../lib/projects";
-import { displayDate } from "../lib/reports";
 import { isDecemberInNewYork } from "../lib/gifts.mjs";
 import book from "../data/carddass/book.json";
 import carddass from "../data/carddass/catalog.json";
@@ -27,14 +30,12 @@ export const metadata: Metadata = pageMetadata({
 
 export default function Home() {
   const posts = getVisibleBlogPosts();
+  // Same publish helper as /blog: drafts and future-dated posts stay hidden in production.
+  const { featured, news, rest } = getEditorialLayout(posts);
+  const latestPosts = rest.slice(0, 6);
+  const topicTiles = getTopicTiles();
   const museumPost = posts.find((post) => post.slug === "english-1st-edition-base-set");
   const seasonalGifts = isDecemberInNewYork();
-  const featuredPost = posts.find((post) => post.slug === (seasonalGifts ? "pokemon-gifts-for-kids-2026" : "best-binders-for-vintage-pokemon-cards")) || posts[0];
-  const readingSlugs = ["tcg-release-news-december-2026", "best-binders-for-vintage-pokemon-cards", "how-to-buy-pokemon-cards-from-japan-with-buyee"];
-  const recentPosts = [...readingSlugs.flatMap((slug) => {
-    const post = posts.find((item) => item.slug === slug && item.slug !== featuredPost?.slug);
-    return post ? [post] : [];
-  }), ...posts.filter((post) => post.slug !== featuredPost?.slug && !readingSlugs.includes(post.slug))].slice(0, 3);
   const collectorPaths = [
     {
       href: "/collections", title: "Identify the find.",
@@ -75,7 +76,7 @@ export default function Home() {
           </div>
         </aside>
       )}
-      <section className={`${styles.container} ${styles.hero}`} aria-labelledby="home-title">
+      <section className={`${styles.container} ${styles.hero} ${featured ? styles.heroWithStory : ""}`} aria-labelledby="home-title">
         <div className={styles.heroCopy}>
           <Link className={styles.instagramGuide} href="/start/instagram"><strong>From Instagram?</strong> Find the guide behind the post.</Link>
           <p className={styles.eyebrow}>INDEPENDENT COLLECTIBLE RESEARCH</p>
@@ -103,6 +104,12 @@ export default function Home() {
           <figcaption><span>Explore the images, sources, and qualifications in each record.</span><b aria-hidden="true">s.</b></figcaption>
         </figure>
       </section>
+      {featured && (
+        <div className={styles.editorialLead}>
+          <FeaturedStory post={featured} eyebrow="Top story" priority={false} />
+        </div>
+      )}
+      <NewsStrip posts={news} headingId="home-market-news-title" />
       {seasonalGifts && <DecemberGiftDesk placement="home" />}
       {museumPost && <section className={styles.museumFeature} aria-labelledby="base-set-museum-title">
         <div className={`${styles.container} ${styles.museumFeatureInner}`}>
@@ -125,6 +132,7 @@ export default function Home() {
           <Link href="/blog"><strong>{posts.length}</strong><span>Published collecting guides &amp; posts</span></Link>
         </div>
       </section>
+      <CategoryTiles tiles={topicTiles} heading="Explore the collections" headingId="home-topics-title" />
       <section className={`${styles.container} ${styles.section}`} aria-labelledby="start-title">
         <div className={styles.sectionHeading}><div><p className={styles.eyebrow}>THE COLLECTOR’S DESK</p><h2 id="start-title">A better place to start.</h2></div><p>Find the context before you commit to the card.</p></div>
         <div className={styles.pathGrid}>
@@ -171,18 +179,16 @@ export default function Home() {
           <p className={styles.toolNote}>Free to use. Enter your own numbers. No account required.</p>
         </div>
       </section>
-      {featuredPost && (
-        <section className={`${styles.container} ${styles.section}`} aria-labelledby="reading-title">
-          <div className={styles.sectionHeading}><div><p className={styles.eyebrow}>FROM THE RESEARCH DESK</p><h2 id="reading-title">Worth a closer read.</h2></div><Link className={styles.inlineLink} href="/blog">Browse all {posts.length} posts</Link></div>
-          <div className={styles.readingGrid}>
-            <article className={styles.featuredArticle}>
-              <DiscoveryPostImage post={featuredPost} href={`/blog/${featuredPost.slug}`} sizes="(max-width: 700px) calc(100vw - 40px), 600px" />
-              <div className={styles.featuredArticleCopy}><p className={styles.articleMeta}><time dateTime={featuredPost.date}>{displayDate(featuredPost.date)}</time><span>{featuredPost.minutes} min read</span></p><h3><Link href={`/blog/${featuredPost.slug}`}>{featuredPost.title}</Link></h3><p>{featuredPost.description}</p><Link className={styles.inlineLink} href={`/blog/${featuredPost.slug}`}>Read the full guide</Link></div>
-            </article>
-            <div className={styles.recentList}>{recentPosts.map((post) => <article className={styles.recentArticle} key={post.slug}><DiscoveryPostImage post={post} href={`/blog/${post.slug}`} className={styles.recentImage} sizes="(max-width: 430px) calc(100vw - 40px), (max-width: 700px) 32vw, 180px" /><div className={styles.recentCopy}><p className={styles.articleMeta}><time dateTime={post.date}>{displayDate(post.date)}</time><span>{post.minutes} min read</span></p><h3><Link href={`/blog/${post.slug}`}>{post.title}</Link></h3><p>{post.description}</p><Link className={styles.inlineLink} href={`/blog/${post.slug}`}>Read the guide</Link></div></article>)}</div>
-          </div>
-        </section>
-      )}
+      <PostGrid
+        posts={latestPosts}
+        heading="Latest from the blog"
+        headingId="home-latest-posts-title"
+        eyebrow="New and noteworthy"
+      >
+        <Link className={styles.inlineLink} href="/blog">
+          All posts <Arrow />
+        </Link>
+      </PostGrid>
       <section className={`${styles.container} ${styles.standard}`} aria-labelledby="standards-title">
         <div><p className={styles.eyebrow}>RARE FINDS. REAL HISTORY.</p><h2 id="standards-title">The evidence stays<br />with the story.</h2></div>
         <div className={styles.standardCopy}><p>Sources you can open. Dates attached to changing figures. Image references identified as references. A clear distinction between what an object shows and what we infer.</p><p>See something we missed? A better scan, original packaging, or a contemporary advertisement can improve the record.</p><div className={styles.actions}><Link className={styles.secondaryButton} href="/about#contribute">Contribute a source</Link><Link className={styles.inlineLink} href="/support">Support the research</Link></div></div>

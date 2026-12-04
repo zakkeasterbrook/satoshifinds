@@ -76,13 +76,22 @@ function TagChips({ tags }: { tags: string[] }) {
   );
 }
 
-export function FeaturedStory({ post, eyebrow = "Featured story" }: { post: BlogPost; eyebrow?: string }) {
+export function FeaturedStory({
+  post,
+  eyebrow = "Featured story",
+  priority = true,
+}: {
+  post: BlogPost;
+  eyebrow?: string;
+  /** Set false on the homepage, where the archive hero already has the LCP image. */
+  priority?: boolean;
+}) {
   return (
     <section className={`${styles.featured} wrap`} aria-labelledby="featured-story-title">
       <article className={styles.featuredCard}>
         <PostMedia
           post={post}
-          priority
+          priority={priority}
           className={styles.featuredMedia}
           sizes="(max-width: 900px) calc(100vw - 40px), 640px"
         />
