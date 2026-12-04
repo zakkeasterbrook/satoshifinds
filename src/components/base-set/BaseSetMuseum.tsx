@@ -24,6 +24,7 @@ import AmbientElements from "./AmbientElements";
 import CardBackExhibit from "./CardBackExhibit";
 import CardColorGuide from "./CardColorGuide";
 import BuyingDesk from "./BuyingDesk";
+import ShoppingPicks from "../ShoppingPicks";
 import { CollectionScopeSidebar, CollectorNotes } from "./CollectorFieldNotes";
 import { getResearchGraphics, ResearchGraphic } from "./ResearchGraphics";
 import { getVisualExhibits, HoloProfiles, InlinePhotoExhibit, TrainerProfiles } from "./VisualExhibits";
@@ -320,6 +321,7 @@ export default function BaseSetMuseum({ post, shareUrl, shareImage }: { post: Bl
       </header>
 
       <ReadingRail chapters={chapters} />
+      <div className="wrap"><ShoppingPicks ids={["ultra-pro-toploaders", "eclipse-binder"]} placement="base-set-museum-protection" title="Keep your own collection safe." description="Compare holders and albums for compatible raw cards. Check the actual card and sleeve dimensions; these are not grading-slab holders." /></div>
 
       <div className={styles.productEntrance}><ReleaseStory /></div>
 

@@ -159,6 +159,47 @@ export function getShoppingPicks(ids: readonly string[]): ShoppingPick[] {
 type PostShoppingPicks = { ids: readonly string[]; title: string; description: string };
 
 const postPicks: Record<string, PostShoppingPicks> = {
+  "no-rarity-japanese-base-set-pokemon-cards": {
+    ids: ["eclipse-binder", "ultra-pro-toploaders"],
+    title: "Protect the cards you identify.",
+    description: "After confirming the printing and condition, choose storage for the actual card dimensions. These products are for compatible standard-size raw cards, not grading slabs.",
+  },
+  "how-to-read-psa-population-reports": {
+    ids: ["one-touch-x", "eclipse-binder"],
+    title: "Keep raw cards protected while you research.",
+    description: "Population results cannot guarantee a grade. These are options for compatible raw cards, not PSA slabs; compare the holder and sleeve dimensions first.",
+  },
+  "how-to-value-pokemon-cards-ebay-sold-listings": {
+    ids: ["ultra-pro-toploaders", "eclipse-binder"],
+    title: "Plan the storage cost as well as the purchase.",
+    description: "Compare total delivered prices and account for compatible protection for newly purchased raw cards.",
+  },
+  "how-to-verify-psa-graded-pokemon-cards-before-buying": {
+    ids: ["bcw-sleeves", "ultra-pro-toploaders"],
+    title: "Buying raw cards as well?",
+    description: "These are raw-card protection options, not slab sleeves. For graded cards, check the slab dimensions and compare dedicated graded-card storage in our shop.",
+  },
+  "1996-bandai-carddass-pokemon-collectors-guide": {
+    ids: ["bcw-z-folio", "bcw-sleeves"],
+    title: "Preserve the original collection.",
+    description: "Compare albums and soft sleeves; measure the actual vintage Carddass card first rather than assuming a standard pocket fits.",
+  },
+  "how-to-spot-fake-vintage-pokemon-cards": {
+    ids: ["ultra-pro-toploaders", "eclipse-binder"],
+    title: "Protect authenticated raw cards.",
+    description: "Once you have assessed authenticity and condition, store compatible cards in appropriate holders. These supplies cannot authenticate a card.",
+  },
+  "how-to-store-vintage-pokemon-cards": {
+    ids: ["bcw-sleeves", "bcw-z-folio", "ultra-pro-toploaders"],
+    title: "Build a compatible storage setup.",
+    description: "Compare soft sleeves, an album and rigid holders; confirm fit and use the storage approach suited to your cards.",
+  },
+  "pokemon-30th-celebration-gift-guide-2026": {
+    ids: ["anniversary-binder", "battle-academy", "eclipse-binder"],
+    title: "Choose the right collecting gift.",
+    description: "Compare the anniversary collection, a ready-to-play game and a practical album. Confirm current contents, price and delivery.",
+  },
+
   "pokemon-gifts-for-kids-2026": {
     ids: ["battle-academy", "anniversary-binder", "eclipse-binder"],
     title: "Start with what they enjoy.",

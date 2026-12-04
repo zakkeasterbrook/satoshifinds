@@ -3,6 +3,8 @@ import Link from "next/link";
 import { Arrow } from "./Icons";
 import JsonLd from "./JsonLd";
 import DiscoveryPostImage from "./DiscoveryPostImage";
+import DecemberGiftDesk from "./DecemberGiftDesk";
+import { isDecemberInNewYork } from "../lib/gifts.mjs";
 import { getVisibleBlogPost } from "../lib/blog";
 import { cards, coverageLabel } from "../lib/pikachu";
 import { site } from "../lib/site";
@@ -100,7 +102,10 @@ export default function SocialStart() {
         <p className={styles.eyebrow}>THE SATOSHI FINDS RESEARCH DESK</p>
         <h1>A closer look<br /><em>starts here.</em></h1>
         <p className={styles.deck}>Find the research behind the post. Explore the original images, follow the sources, and get to know what you collect.</p>
+      <Link className={styles.museumAction} href="/blog/english-1st-edition-base-set">Enter the Base Set museum</Link>
       </header>
+
+      {isDecemberInNewYork() && <DecemberGiftDesk placement="social-start" />}
 
       <section className={styles.museum} aria-labelledby="start-base-set-title">
         <figure>

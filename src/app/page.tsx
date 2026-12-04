@@ -4,6 +4,7 @@ import Image from "next/image";
 import EmailSignup from "../components/EmailSignup";
 import DiscoveryPostImage from "../components/DiscoveryPostImage";
 import HomeShoppingPicks from "../components/HomeShoppingPicks";
+import DecemberGiftDesk from "../components/DecemberGiftDesk";
 import HomeBaseSetDisplay from "../components/base-set/HomeBaseSetDisplay";
 import ArrowUpRight from "../components/base-set/ArrowUpRight";
 import { getVisibleBlogPosts } from "../lib/blog";
@@ -102,6 +103,7 @@ export default function Home() {
           <figcaption><span>Explore the images, sources, and qualifications in each record.</span><b aria-hidden="true">s.</b></figcaption>
         </figure>
       </section>
+      {seasonalGifts && <DecemberGiftDesk placement="home" />}
       {museumPost && <section className={styles.museumFeature} aria-labelledby="base-set-museum-title">
         <div className={`${styles.container} ${styles.museumFeatureInner}`}>
           <div className={styles.museumFeatureCopy}>
