@@ -82,7 +82,7 @@ function nativeDimensions(photoId: string): CSSProperties | undefined {
 
 function PhotoDisclosure({ dark = false }: { dark?: boolean }) {
   return <p className={`${styles.disclosure}${dark ? ` ${styles.darkDisclosure}` : ""}`}>
-    Photographs link to their matching eBay sources. We may earn a commission from qualifying purchases.{" "}
+    Photographs link to matching eBay sources or clearly labeled searches. We may earn a commission from qualifying purchases.{" "}
     <Link href="/affiliate-disclosure">Affiliate details</Link>.
   </p>;
 }
@@ -149,7 +149,7 @@ export function HeroCardStage() {
       placement={`${PLACEMENT}-hero-${specimen.photoId}`}
       hero
     />)}</div>
-    <p className={styles.stageFootnote}>Original catalog photographs · English first-edition designs · Each image opens its matching source</p>
+    <p className={styles.stageFootnote}>Original catalog photographs · English first-edition designs · Images open matching sources or listing searches</p>
   </div>;
 }
 

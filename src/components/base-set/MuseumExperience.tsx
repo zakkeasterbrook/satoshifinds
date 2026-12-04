@@ -14,6 +14,7 @@ export type MuseumObject = {
   alt: string;
   caption: string;
   sourceLabel: string;
+  search?: boolean;
   link: { href: string; rel: string };
 };
 
@@ -27,12 +28,12 @@ const views: Array<{ id: View; label: string }> = [
 function Specimen({ object }: { object: MuseumObject }) {
   const name = object.kind === "pack" ? object.name.replace(/\s+pack$/i, "") : object.name;
   return <figure className={styles.object} data-kind={object.kind} data-object={object.id} data-product-photo={object.id}>
-    <a className={styles.objectLink} href={object.link.href} rel={object.link.rel} target="_blank" aria-label={`Inspect source: ${object.name} on eBay (opens in a new tab)`} data-product-id={object.id} data-placement={`base-set-display-${object.id}`} data-growth="product_photo" style={{ "--source-width": `${object.width}px`, "--source-height": `${object.height}px` } as CSSProperties}>
+    <a className={styles.objectLink} href={object.link.href} rel={object.link.rel} target="_blank" aria-label={`${object.search ? "Compare listings for" : "Inspect source:"} ${object.name} on eBay (opens in a new tab)`} data-product-id={object.id} data-placement={`base-set-display-${object.id}`} data-growth="product_photo" style={{ "--source-width": `${object.width}px`, "--source-height": `${object.height}px` } as CSSProperties}>
       <span className={styles.photoFrame}>
         {/* eslint-disable-next-line @next/next/no-img-element */}
         <img src={object.src} width={object.width} height={object.height} alt={object.alt} loading={object.kind === "card" ? "lazy" : "eager"} fetchPriority={object.kind === "box" ? "high" : undefined} decoding="async" />
       </span>
-      <span className={styles.objectCaption}><strong>{name}</strong>{object.kind === "card" ? <span className={styles.objectNumber}>{object.label}</span> : null}<span className={styles.inspect}>eBay source</span></span>
+      <span className={styles.objectCaption}><strong>{name}</strong>{object.kind === "card" ? <span className={styles.objectNumber}>{object.label}</span> : null}<span className={styles.inspect}>{object.search ? "Compare eBay listings" : "eBay source"}</span></span>
     </a>
   </figure>;
 }

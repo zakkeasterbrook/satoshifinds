@@ -31,7 +31,8 @@ export default function ProductPhoto({
   if (!photo) return null;
   const shopping = productPhotoLink(photo, placement);
   const productName = name || photo.name || `${photo.brand} ${photo.model}`;
-  const destinationLabel = linkLabel || photo.destinationLabel || "View this product on eBay";
+  const destinationLabel = photo.catalogSearchQuery ? (photo.destinationLabel || "Compare matching listings on eBay") : (linkLabel || photo.destinationLabel || "View this product on eBay");
+  const creditLabel = photo.catalogSearchQuery ? "Compare matching listings (reference catalog photo)" : photo.sourceKind === "ebay-catalog" ? "eBay catalog photo" : "eBay listing photo";
 
   return (
     <figure
@@ -70,7 +71,7 @@ export default function ProductPhoto({
         <span className={styles.destination}>{destinationLabel}</span>
       </a>
       <figcaption className={styles.caption}>
-        {captionMode === "details" ? <details className={styles.sourceDetails}><summary>Photo details</summary><p>{photo.caption}{" "}<a href={shopping.href} target="_blank" rel={shopping.rel} data-product-id={photo.id} data-placement={placement} data-growth="product_photo_credit">{photo.sourceKind === "ebay-catalog" ? "eBay catalog photo" : "eBay listing photo"}</a>.</p></details> : <><span>{photo.caption}</span>{" "}
+        {captionMode === "details" ? <details className={styles.sourceDetails}><summary>Photo details</summary><p>{photo.caption}{" "}<a href={shopping.href} target="_blank" rel={shopping.rel} data-product-id={photo.id} data-placement={placement} data-growth="product_photo_credit">{creditLabel}</a>.</p></details> : <><span>{photo.caption}</span>{" "}
         <a
           href={shopping.href}
           target="_blank"
@@ -79,7 +80,7 @@ export default function ProductPhoto({
           data-placement={placement}
           data-growth="product_photo_credit"
         >
-          {photo.sourceKind === "ebay-catalog" ? "eBay catalog photo" : "eBay listing photo"}
+          {creditLabel}
         </a>.</>}
       </figcaption>
     </figure>

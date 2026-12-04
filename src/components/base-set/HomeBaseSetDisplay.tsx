@@ -20,7 +20,7 @@ export default function HomeBaseSetDisplay() {
           if (!photo) return null;
           const source = productPhotoLink(photo, "home-base-set-display");
           return <figure key={object.id} className={styles.object} data-kind={object.kind} data-product-photo={photo.id}>
-            <a href={source.href} rel={source.rel} target="_blank" aria-label={`Inspect the eBay source photograph: ${object.name} (opens in a new tab)`}>
+            <a href={source.href} rel={source.rel} target="_blank" aria-label={`${photo.catalogSearchQuery ? "Compare matching eBay listings:" : "Inspect the eBay source photograph:"} ${object.name} (opens in a new tab)`}>
               <Image src={photo.src} alt={photo.alt} width={photo.width} height={photo.height} unoptimized loading="lazy" />
             </a>
             <figcaption><span>{object.name}</span><strong>{object.label}</strong></figcaption>
@@ -29,6 +29,6 @@ export default function HomeBaseSetDisplay() {
       </div>
       <div className={styles.equation} aria-label="36 packs times 11 cards equals 396 cards in the original retail box"><span>36 <small>packs</small></span><b>×</b><span>11 <small>cards</small></span><b>=</b><span>396 <small>cards</small></span></div>
     </div>
-    <p className={styles.credit}>Original eBay partner photographs, linked to their sources. The box is offered as sealed; its contents are not independently verified. We may earn a commission from qualifying purchases. <Link href="/affiliate-disclosure">Details</Link>.</p>
+    <p className={styles.credit}>Original eBay partner photographs, linked to their sources or clearly identified matching searches. The box is offered as sealed; its contents are not independently verified. We may earn a commission from qualifying purchases. <Link href="/affiliate-disclosure">Details</Link>.</p>
   </div>;
 }

@@ -6,6 +6,7 @@ export type MuseumPhoto = {
   height: number;
   alt: string;
   caption: string;
+  search?: boolean;
   link: MuseumLink;
 };
 

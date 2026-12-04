@@ -1,5 +1,5 @@
 import registry from "../../data/product-photos.json";
-import { buildAffiliateLink, withEbayPlacement } from "./affiliates";
+import { buildAffiliateLink, ebayLink, withEbayPlacement } from "./affiliates";
 import { approvedProductPhotoRecords } from "./product-photos-core.mjs";
 
 export type ProductPhotoSourceKind = "ebay-catalog" | "ebay-tool-listing";
@@ -15,6 +15,7 @@ export type ProductPhotoRecord = {
   alt: string;
   caption: string;
   destinationLabel?: string;
+  catalogSearchQuery?: string;
   destinationUrl: string;
   sourceUrl: string;
   epid?: string;
@@ -60,8 +61,14 @@ export function getProductPhotos(ids: readonly string[]): ProductPhotoRecord[] {
 }
 
 export function productPhotoLink(photo: ProductPhotoRecord, placement: string) {
+  // A catalog can surface an unrelated or incorrectly classified seller offer.
+  // Preserve the original catalog/photo provenance; use a labeled edition-specific
+  // search only for reviewed catalog records. Tool-listing images retain their exact listing.
+  const result = photo.sourceKind === "ebay-catalog" && photo.catalogSearchQuery
+    ? ebayLink(photo.catalogSearchQuery)
+    : buildAffiliateLink("ebay", photo.destinationUrl);
   return withEbayPlacement(
-    buildAffiliateLink("ebay", photo.destinationUrl),
+    result,
     `product-photo-${placement}-${photo.id}`,
   );
 }

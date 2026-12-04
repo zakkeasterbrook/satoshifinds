@@ -27,11 +27,11 @@ function CardPhoto({ card, large = false }: { card: MuseumCard; large?: boolean 
     <p>{failed ? "The source image is temporarily unavailable." : "The linked record contains the full card metadata."}</p>
     <a href={card.referenceUrl} target="_blank" rel="noopener noreferrer">Full card metadata (TCGdex)</a>
   </div>;
-  return <a className={`${styles.catalogPhoto} ${large ? styles.largePhoto : ""}`} style={{ "--photo-native-width": `${photo.width}px`, "--photo-native-height": `${photo.height}px` } as CSSProperties} href={photo.link.href} target="_blank" rel={photo.link.rel} data-growth="product_photo" data-product-id={`base1-first-${pad(card.number)}`} data-placement="base-set-museum" aria-label={`View the ${card.name} ${card.number}/102 pictured offer on eBay (opens in a new tab)`}>
+  return <a className={`${styles.catalogPhoto} ${large ? styles.largePhoto : ""}`} style={{ "--photo-native-width": `${photo.width}px`, "--photo-native-height": `${photo.height}px` } as CSSProperties} href={photo.link.href} target="_blank" rel={photo.link.rel} data-growth="product_photo" data-product-id={`base1-first-${pad(card.number)}`} data-placement="base-set-museum" aria-label={`${photo.search ? "Compare listings for" : "View the pictured offer for"} ${card.name} ${card.number}/102 on eBay (opens in a new tab)`}>
     {/* The unmodified partner photo always links to its own pictured offer. */}
     {/* eslint-disable-next-line @next/next/no-img-element */}
     <img src={photo.src} alt={photo.alt} width={photo.width} height={photo.height} loading="lazy" decoding="async" onError={() => setFailedSource(photo.src)} />
-    <span>View this card on eBay</span>
+    <span>{photo.search ? "Compare matching cards on eBay" : "View this card on eBay"}</span>
   </a>;
 }
 
@@ -108,7 +108,7 @@ export default function CardCatalog({ cards }: { cards: MuseumCard[] }) {
       <div><p className={styles.eyebrow}>THE COLLECTION ROOM</p><h3>Find your next favorite.</h3></div>
       <div className={styles.collectionMeter}><strong>{owned.length}<span> / 102</span></strong><span>in your checklist</span><progress max={102} value={owned.length} aria-label={`${owned.length} of 102 cards marked owned`} /></div>
     </div>
-    <p className={styles.catalogNotice}>Partner photos link to the exact eBay listing or catalog page that supplied them. We may earn a commission from qualifying purchases. A photograph does not authenticate an individual seller’s card. <a href="/affiliate-disclosure">Affiliate details</a>.</p>
+    <p className={styles.catalogNotice}>Partner photos link to their exact eBay listing or catalog page, or to a clearly labeled matching search when the catalog is unreliable. We may earn a commission from qualifying purchases. A photograph does not authenticate an individual seller’s card. <a href="/affiliate-disclosure">Affiliate details</a>.</p>
     <div className={styles.filters}>
       <label className={styles.searchField}>Search the collection<input type="search" value={query} onChange={(event) => { setQuery(event.target.value); setLimit(24); }} placeholder="Card name, number, artist…" /></label>
       <label>Card group<select value={group} onChange={(event) => { setGroup(event.target.value); setLimit(24); }}><option value="all">All 102 cards</option><option value="holos">16 holo Pokémon</option><option value="rare">Non-holo rares</option><option value="uncommon">Uncommon</option><option value="common">Common</option><option value="pokemon">All Pokémon</option><option value="trainer">Trainers</option><option value="energy">Energy</option></select></label>

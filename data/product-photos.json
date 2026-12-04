@@ -1792,7 +1792,7 @@
       "width": 777,
       "height": 1069,
       "alt": "eBay catalog photograph of Charizard 4/102 from English 1st Edition Base Set, with the Edition 1 stamp visible.",
-      "caption": "Charizard 4/102 · English 1st Edition, shadowless. Catalog reference photograph; check each seller’s actual card, edition, condition and price.",
+      "caption": "Charizard 4/102 · English 1st Edition, shadowless. Original eBay catalog reference photograph (ePID 17043371438). The catalog’s featured offer was observed to be unrelated; this photo now opens an edition-specific listing search, not the pictured specimen. Verify the actual seller photographs, stamp, condition and authenticity.",
       "destinationUrl": "https://www.ebay.com/p/17043371438",
       "sourceUrl": "https://www.ebay.com/p/17043371438",
       "epid": "17043371438",
@@ -1814,7 +1814,9 @@
       "imageBytes": 324070,
       "originalLocalPath": "/workspace/scratch/8044c9bd8ea0/ebay-stock-check/4-17043371438-0.jpeg",
       "changes": "None. Original eBay-hosted image; proportional display with object-fit: contain.",
-      "subjectNote": "Product and card artwork remain the property of their respective rights holders. Image used only as directly linked eBay Partner Network catalog product content."
+      "subjectNote": "Product and card artwork remain the property of their respective rights holders. Image used only as directly linked eBay Partner Network catalog product content.",
+      "catalogSearchQuery": "Pokemon Charizard 4/102 1st edition shadowless -proxy -replica -reprint -keychain -custom -fake -metal",
+      "destinationLabel": "Compare 1st Edition Shadowless Charizard on eBay"
     },
     {
       "id": "base1-first-005",

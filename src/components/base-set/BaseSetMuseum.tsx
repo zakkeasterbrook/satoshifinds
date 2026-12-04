@@ -109,8 +109,8 @@ function MuseumProse({ content, affiliateUrls, placement }: { content: string; a
 function buildCards(): MuseumCard[] {
   return cardData.map((card) => {
     const number = String(card.number).padStart(3, "0");
-    const query = `Pokemon 1999 Base Set 1st Edition ${card.name} ${card.number}/102 English${card.number === 8 ? " Shadowless" : ""}`;
     const photo = getProductPhoto(card.photoId);
+    const query = photo?.catalogSearchQuery || `Pokemon 1999 Base Set 1st Edition ${card.name} ${card.number}/102 English${card.number === 8 ? " Shadowless" : ""}`;
     return {
       number: card.number,
       name: card.name,
@@ -141,6 +141,7 @@ function buildCards(): MuseumCard[] {
         height: photo.height,
         alt: photo.alt,
         caption: photo.caption,
+        search: Boolean(photo.catalogSearchQuery),
         link: productPhotoLink(photo, `${PLACEMENT}-card-${number}`),
       } : undefined,
     };
@@ -166,7 +167,8 @@ function buildDisplayObjects(): MuseumObject[] {
       height: photo.height,
       alt: photo.alt,
       caption: photo.caption,
-      sourceLabel: photo.sourceKind === "ebay-catalog" ? "eBay catalog photo" : "eBay listing photo",
+      sourceLabel: photo.catalogSearchQuery ? "Compare matching eBay listings (catalog reference photograph)" : photo.sourceKind === "ebay-catalog" ? "eBay catalog photo" : "eBay listing photo",
+      search: Boolean(photo.catalogSearchQuery),
       link: productPhotoLink(photo, `base-set-display-${specimen.id}`),
     }] : [];
   });

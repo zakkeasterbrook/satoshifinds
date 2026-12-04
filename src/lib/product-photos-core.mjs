@@ -76,6 +76,9 @@ export function productPhotoRecordProblems(photo, label = photo?.id || "Unnamed 
   const destination = ebayIdentity(photo.destinationUrl);
   const source = ebayIdentity(photo.sourceUrl);
   const kind = photo.sourceKind ?? "ebay-catalog";
+  if (photo.catalogSearchQuery !== undefined && (kind !== "ebay-catalog" || !text(photo.catalogSearchQuery) || photo.catalogSearchQuery.length > 250)) {
+    fail("catalogSearchQuery must be a concise keyword search for a reviewed catalog photo, never a tool-listing photo.");
+  }
   if (kind === "ebay-catalog") {
     if (!text(photo.epid) || !DIGITS.test(photo.epid)) fail("catalog photos need the observed numeric epid.");
     if (destination?.kind !== "p" || destination.id !== photo.epid) fail("destinationUrl must be the exact canonical eBay /p/<epid> page, without tracking parameters.");
