@@ -12,7 +12,7 @@ export default function EmailSignup({
 }) {
   const form = emailForm();
   return (
-    <section className="email-signup wrap" aria-label="Follow Satoshi Finds">
+    <section id="newsletter" className="email-signup wrap" aria-label="Follow Satoshi Finds">
       <div>
         <p className="kicker">THE NEXT GOOD FIND</p>
         <h2>{form ? heading : "Keep finding more."}</h2>
