@@ -2,7 +2,7 @@ const site = "https://www.satoshifinds.org";
 const privacy = site + "/privacy";
 const illustration = site + "/before-the-booster/social-card.png";
 const subject = "You’re subscribed. Here are your two free Satoshi Finds books.";
-const intro = "Thanks for subscribing to Satoshi Finds. Here are the two illustrated books you asked for. I’ve marked a favorite page in each so you can go straight to the cards.";
+const intro = "Thanks for subscribing to Satoshi Finds. I picked two illustrated books from the archive to welcome you. I’ve marked a favorite page in each so you can go straight to the cards.";
 const books = [
   {
     title: "Before the Booster",
@@ -24,7 +24,7 @@ const books = [
   },
 ];
 const preheader = "Start on page 7 with Pikachu or page 12 with Bandai’s four-for-¥100 vending machine.";
-const footerText = "You received this email because you requested these books when you signed up for Satoshi Finds.";
+const footerText = "You’re receiving this one-time welcome because you signed up for Satoshi Finds email updates.";
 const previewText = "Your email will include a private unsubscribe link.";
 
 function removalLink(unsubscribeUrl) {
