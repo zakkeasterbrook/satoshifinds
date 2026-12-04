@@ -23,6 +23,7 @@ export async function buildSearchIndex(): Promise<SearchIndexResponse> {
       {type:"tool" as const,id:"tool:buying-guides",title:"Pokémon card buying guides",href:"/buying-guides",subtitle:"Protection, binders, gifts and collecting decisions",q:"buy shop sleeves supplies"},
       {type:"tool" as const,id:"tool:shop",title:"Shop collector picks",href:"/shop",subtitle:"Product photos, retailer comparisons and buying guides",q:"shop buy gifts pokemon one piece sleeves holders grading binders storage supplies battle academy"},
     ],
+    makeSearchEntry({type:"checklist",id:"checklist:luffy-files",title:"The Luffy Files · Monkey D. Luffy card archive",href:"/luffy-files",subtitle:"Vintage Bandai, promos and modern One Piece card printings",q:"luffey ruffy monkey d luffy one piece scans carddass hyper battle panini bandai manga gear 5 jump festa luffytaro"}),
     ...getCardSearchIndex(),
     ...posts,
     ...(await loadChecklistSearchEntries()),

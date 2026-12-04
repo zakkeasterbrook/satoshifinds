@@ -61,10 +61,10 @@ export const HUBS: Record<CollectionCategory, HubDefinition> = {
     path: "/one-piece",
     name: "One Piece",
     subtitle: "Follow the story.",
-    description: "Explore the 1999 Bandai Carddass Hyper Battle vending set and early promos. Open a card record to compare the photographed details, then follow the sources behind its release.",
+    description: "Explore The Luffy Files, the original 1999 Bandai Carddass vending set, and early giveaways. Open a card record to compare the printed details and trace its release.",
     upcoming: "One Piece reports are coming to Satoshi Finds. Published research will appear here, with a dedicated page for each documented story.",
     metaTitle: "One Piece Collectible Research",
-    metaDescription: "Explore 1999 Bandai One Piece Carddass Hyper Battle, 52 documented card records, the illustrated research book and modern One Piece gift guides.",
+    metaDescription: "Explore The Luffy Files, the 1999 Bandai Hyper Battle card archive, illustrated research books, event promos and modern One Piece card guides.",
   },
   spongebob: {
     id: "spongebob",

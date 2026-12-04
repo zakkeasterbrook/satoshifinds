@@ -37,6 +37,7 @@ export default function ResearchReferenceIndex() {
           </li>
         ))}
       </ul>
+      <p style={{marginTop:"1rem"}}><Link className="text-link" href="/luffy-files">Explore The Luffy Files · complete documented index →</Link></p>
     </section>
   );
 }

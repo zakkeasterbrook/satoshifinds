@@ -2,6 +2,11 @@ import type { NextConfig } from "next";
 
 const config: NextConfig = {
   devIndicators: false,
+  outputFileTracingIncludes: {
+    "/luffy-files/browse": ["./data/luffy/*.json"],
+    "/luffy-files/cards/*": ["./data/luffy/*.json"],
+    "/sitemap.xml": ["./data/luffy/*.json"],
+  },
   images: {
     // Local files under public/ (including /archive and /_projects) are eligible.
     // remotePatterns is omitted because no next/image src is a remote URL.
