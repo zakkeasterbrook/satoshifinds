@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-02",
+  "checked": "2026-12-04",
   "products": [
     {
       "id": "battle-academy-2024",
@@ -162,7 +162,7 @@
       "shortName": "30th Celebration Binder Collection",
       "kind": "storage",
       "bestFor": "A collector who needs a binder",
-      "summary": "A themed binder plus five packs combines opening and organizing. Its listed US street date is December 4; check preorder and shipping terms.",
+      "summary": "A themed binder plus five packs combines opening and organizing. Pokémon lists a US launch of December 4, 2026; confirm current stock and dispatch terms.",
       "contents": [
         "One themed nine-pocket binder",
         "Five 30th Celebration booster packs"
@@ -171,14 +171,14 @@
       "readyToPlay": false,
       "releaseDate": "2026-12-04",
       "releaseRegion": "US",
-      "releaseSource": "https://www.target.com/p/-/A-1010892074",
+      "releaseSource": "https://www.pokemon.com/us/pokemon-tcg/product-gallery/30th-celebration-binder-collection",
       "officialUrl": "https://www.pokemon.com/us/pokemon-tcg/product-gallery/30th-celebration-binder-collection",
       "sourceUrls": [
-        "https://www.pokemon.com/uk/pokemon-tcg/product-gallery/30th-celebration-binder-collection",
-        "https://www.target.com/p/-/A-1010892074"
+        "https://www.pokemon.com/us/pokemon-tcg/product-gallery/30th-celebration-binder-collection",
+        "https://www.pokemon.com/uk/pokemon-tcg/product-gallery/30th-celebration-binder-collection"
       ],
       "ebayQuery": "Pokemon \"30th Celebration\" \"Binder Collection\" sealed English",
-      "watchFor": "As checked December 2, the US street date is still ahead. Confirm whether the offer is a preorder and whether it includes both the binder and five packs.",
+      "watchFor": "As checked December 4, Pokémon's official US launch date is December 4, 2026. Confirm whether the seller has stock ready to dispatch and whether the offer includes both the binder and five packs.",
       "image": null
     },
     {
@@ -196,13 +196,13 @@
       ],
       "packCount": 0,
       "readyToPlay": true,
-      "releaseDate": "2026-11-13",
+      "releaseDate": "2026-12-11",
       "releaseRegion": "US",
       "releaseSource": "https://www.pokemon.com/us/pokemon-tcg/product-gallery/mega-greninja-ex-league-battle-deck",
       "officialUrl": "https://www.pokemon.com/us/pokemon-tcg/product-gallery/mega-greninja-ex-league-battle-deck",
       "sourceUrls": [
         "https://www.pokemon.com/us/pokemon-tcg/product-gallery/mega-greninja-ex-league-battle-deck",
-        "https://www.pokemon.com/us/news/check-out-every-pokemon-tcg-product-release-in-november-2026"
+        "https://www.pokemon.com/us/news/check-out-every-pokemon-tcg-product-release-for-december-2026"
       ],
       "ebayQuery": "Pokemon \"Mega Greninja ex\" \"League Battle Deck\" sealed English -code",
       "watchFor": "Choose the complete sealed deck, not a single card or a code-only offer. This is aimed at players who already understand the game.",

@@ -5,7 +5,7 @@ seoTitle: "Pokémon 30th Celebration Gift Guide for Christmas 2026"
 seoDescription: "Compare Pokémon 30th Celebration gifts by packs, promos and extras. Check editions, total cost and the Binder Collection's December 4 US street date."
 shareTitle: "Which 30th Celebration gift fits?"
 date: "2026-12-02"
-updated: "2026-12-02"
+updated: "2026-12-04"
 author: "Satoshi Finds"
 category: "pokemon"
 tags: ["Pokémon", "Gift guide", "Christmas", "30th Celebration", "Buying guide"]
@@ -17,7 +17,7 @@ heroAlt: "General shop display of sealed Pokémon booster packs and boxes; the p
 
 Choose a 30th Celebration gift by what the recipient will enjoy: opening packs, receiving a favorite character, using new accessories, or filling a binder. The largest box does not automatically make the best present.
 
-This guide compares six products using their published contents. **Product information was checked December 2, 2026, for US shoppers.** The Binder Collection's listed US street date is **December 4**, so check whether an offer is a preorder. No price, stock level or Christmas arrival date is promised here.
+This guide compares six products using their published contents. **Product information was checked December 4, 2026, for US shoppers.** Pokémon lists a US launch of **December 4, 2026** for the Binder Collection; confirm whether a seller has stock ready to dispatch. No price, stock level or Christmas arrival date is promised here.
 
 For someone learning the game, start with our [Pokémon gifts for kids guide](/blog/pokemon-gifts-for-kids-2026). The products below contain packs and extras; none supplies a complete ready-to-play deck.
 
@@ -100,15 +100,15 @@ You cannot buy one and a half sealed bundles, so use that last figure only to un
 
 *Keep the present personal: decide which contents the recipient will use before paying for a larger package.*
 
-## Binder Collection: useful storage, with a later US date
+## Binder Collection: useful storage, with a December 4 US launch
 
 ```gift-product
 id: 30th-binder-collection
 ```
 
-[Target's US listing](https://www.target.com/p/-/A-1010892074) gives a **December 4, 2026 street date**. That is two days after this guide's research date. A visible order button before then does not establish that a seller has released stock ready to dispatch.
+Pokémon's official [Binder Collection product page](https://www.pokemon.com/us/pokemon-tcg/product-gallery/30th-celebration-binder-collection) lists a US launch of **December 4, 2026**, at the Pokémon Center and where Pokémon TCG products are sold. A visible order button does not establish that a seller has stock ready to dispatch.
 
-Read whether you are buying a preorder, when it is expected to ship, and what the cancellation terms say. After the street date, continue checking actual inventory and delivery estimates. For a gift with a firm deadline, use our [last-minute Pokémon gift options](/blog/last-minute-pokemon-gifts-2026) if the shipment is uncertain.
+Read the listing's stock or preorder status, when it is expected to ship, and what the cancellation terms say. Continue checking actual inventory and delivery estimates. For a gift with a firm deadline, use our [last-minute Pokémon gift options](/blog/last-minute-pokemon-gifts-2026) if the shipment is uncertain.
 
 Also confirm that the offer includes both the binder and packs. “Nine-pocket” describes the page layout; it does not, by itself, tell you the binder's total capacity.
 
@@ -139,7 +139,7 @@ It includes packs and accessories, but no complete ready-to-play deck. Choose a 
 
 ### Is the Binder Collection already released in the US?
 
-As of this guide's December 2, 2026 check, its listed US street date is December 4. Confirm the seller's current status before placing an order.
+Pokémon's official product page, checked December 4, 2026, lists a US launch of December 4. That does not confirm that every seller has stock ready to dispatch. Check the listing's current status and delivery estimate before placing an order.
 
 ### Where should I start if I do not know their favorite Pokémon?
 

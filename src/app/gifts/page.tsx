@@ -76,7 +76,7 @@ export default function GiftsPage() {
           <Link className={styles.textLink} href="/blog/last-minute-pokemon-gifts-2026">Need a last-minute gift?</Link>
           <Link className={styles.textLink} href="/shop">Browse all gifts and collector supplies</Link>
         </div>
-        <p className={styles.checked}>US product facts checked <time dateTime={giftProducts.checked}>December 2, 2026</time>. Check current prices and delivery before buying.</p>
+        <p className={styles.checked}>US product facts checked <time dateTime={giftProducts.checked}>December 4, 2026</time>. Check current prices and delivery before buying.</p>
       </div>
       <figure className={styles.heroPhoto}>
         <Image src={hero.file} alt={hero.alt} width={900} height={680} unoptimized preload />
