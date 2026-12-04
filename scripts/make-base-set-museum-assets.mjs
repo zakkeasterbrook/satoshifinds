@@ -12,6 +12,26 @@ import sharp from 'sharp';
 const slug = 'english-1st-edition-base-set';
 const checked = '2026-12-03';
 const canonical = `https://www.satoshifinds.org/blog/${slug}`;
+// The original diagrams remain supplementary; regeneration must preserve the photographic opener.
+const recommendedCover = {
+  "name": "base-set-photographic-share-cover",
+  "status": "recommended",
+  "url": "https://www.satoshifinds.org/share/blog/english-1st-edition-base-set/card.jpg",
+  "width": 1200,
+  "height": 630,
+  "format": "image/jpeg",
+  "photographFile": "/images/blog/english-1st-edition-base-set/base-set-pack-artworks-gage-skidmore.jpg",
+  "photographUrl": "https://www.satoshifinds.org/images/blog/english-1st-edition-base-set/base-set-pack-artworks-gage-skidmore.jpg",
+  "photographAuthor": "Gage Skidmore",
+  "sourceUrl": "https://www.flickr.com/photos/gageskidmore/55285351709/",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "alt": "Real Charizard, Blastoise and Venusaur Base Set booster wrappers in a dealer display. These are Unlimited top-banner wrappers; the guide compares them with first-edition examples.",
+  "printingScope": "Unlimited top-banner Base Set wrappers; the article compares them with first-edition examples.",
+  "publicationCopy": "content/social/english-1st-edition-base-set/x-thread.json, post 1",
+  "usage": "Opening attachment and article share preview. Keep photographer, source, license, change disclosure and Unlimited printing label with the cover."
+};
+
 const palette = {
   forest: '#112c22', ivory: '#f6f2e8', gold: '#e1c97c', sage: '#a8bfb0',
   muted: '#6b8374', line: '#42614e', paleLine: '#c8cec0', blue: '#91b5c4',
@@ -391,13 +411,16 @@ await fs.writeFile(ledgerPath, `${JSON.stringify(ledger, null, 2)}\n`);
 
 await fs.mkdir(`content/social/${slug}`, { recursive: true });
 await fs.writeFile(`content/social/${slug}/assets.json`, `${JSON.stringify({
-  title: 'English first-edition Base Set: original museum and social assets',
+  title: 'English first-edition Base Set: photographic cover and supporting graphics',
   canonical, checked, author: 'Satoshi Finds', license: 'Original work by Satoshi Finds',
+  licenseScope: 'The assets array contains original Satoshi Finds graphics. The recommended cover has its own photograph credit and license below.',
+  recommendedCover,
   assets: assets.map(asset => ({
     name: asset.name, title: asset.title, width: asset.width, height: asset.height,
     png: `/${asset.directory.replace(/^public\//, '')}/${asset.name}.png`,
     svg: `/${asset.directory.replace(/^public\//, '')}/${asset.name}.svg`,
     alt: asset.alt, caption: asset.caption, sources: asset.sources,
+    usage: asset.name === 'museum-hero' ? 'archival-title-card' : 'optional-supporting-graphic',
   })),
 }, null, 2)}\n`);
 console.log(`Created ${assets.length} original designs (${ledgerEntries.length} files): 4 editorial exhibits and 8 social slides.`);

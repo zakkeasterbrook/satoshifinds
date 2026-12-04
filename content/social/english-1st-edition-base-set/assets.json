@@ -1,5 +1,5 @@
 {
-  "title": "English first-edition Base Set: original museum and social assets",
+  "title": "English first-edition Base Set: photographic cover and supporting graphics",
   "canonical": "https://www.satoshifinds.org/blog/english-1st-edition-base-set",
   "checked": "2026-12-03",
   "author": "Satoshi Finds",
@@ -17,7 +17,8 @@
       "sources": [
         "https://corporate.pokemon.co.jp/en/aboutus/history/",
         "https://web.archive.org/web/19990508221901id_/http://www.wizards.com:80/Pokemon/base_checklist.html"
-      ]
+      ],
+      "usage": "archival-title-card"
     },
     {
       "name": "printing-families",
@@ -31,7 +32,8 @@
       "sources": [
         "https://www.cgcgrading.com/news/articles/pokemon-first-editions-3RuIuDcH5mM8koeRHgmzrx/",
         "https://www.psacard.com/psasetregistry/tcg/famous-figures/pokemon-machamp-master-set/composition/22158"
-      ]
+      ],
+      "usage": "optional-supporting-graphic"
     },
     {
       "name": "set-composition",
@@ -44,7 +46,8 @@
       "caption": "Original count and chart by Satoshi Finds, reconciled with Wizards of the Coast’s official checklist. Categories and rarity groups are separate views of the same 102 numbers.",
       "sources": [
         "https://web.archive.org/web/19990508221901id_/http://www.wizards.com:80/Pokemon/base_checklist.html"
-      ]
+      ],
+      "usage": "optional-supporting-graphic"
     },
     {
       "name": "artist-index",
@@ -58,7 +61,8 @@
       "sources": [
         "https://api.tcgdex.net/v2/en/sets/base1",
         "https://www.satoshifinds.org/blog/english-1st-edition-base-set#card-index"
-      ]
+      ],
+      "usage": "optional-supporting-graphic"
     },
     {
       "name": "slide-01-origin",
@@ -72,7 +76,8 @@
       "sources": [
         "https://corporate.pokemon.co.jp/en/aboutus/history/",
         "https://web.archive.org/web/19990508221901id_/http://www.wizards.com:80/Pokemon/base_checklist.html"
-      ]
+      ],
+      "usage": "optional-supporting-graphic"
     },
     {
       "name": "slide-02-102-cards",
@@ -85,7 +90,8 @@
       "caption": "Original social graphic and checklist counts by Satoshi Finds, reconciled with Wizards of the Coast’s official checklist.",
       "sources": [
         "https://web.archive.org/web/19990508221901id_/http://www.wizards.com:80/Pokemon/base_checklist.html"
-      ]
+      ],
+      "usage": "optional-supporting-graphic"
     },
     {
       "name": "slide-03-edition",
@@ -99,7 +105,8 @@
       "sources": [
         "https://www.cgcgrading.com/news/articles/pokemon-first-editions-3RuIuDcH5mM8koeRHgmzrx/",
         "https://www.psacard.com/psasetregistry/tcg/famous-figures/pokemon-machamp-master-set/composition/22158"
-      ]
+      ],
+      "usage": "optional-supporting-graphic"
     },
     {
       "name": "slide-04-machamp",
@@ -113,7 +120,8 @@
       "sources": [
         "https://web.archive.org/web/19990508221901/http://www.wizards.com:80/Pokemon/Starter.html",
         "https://www.psacard.com/psasetregistry/tcg/famous-figures/pokemon-machamp-master-set/composition/22158"
-      ]
+      ],
+      "usage": "optional-supporting-graphic"
     },
     {
       "name": "slide-05-products",
@@ -128,7 +136,8 @@
         "https://web.archive.org/web/19991128072255id_/http://www.wizards.com:80/pokemon/Booster.asp",
         "https://comics.ha.com/itm/memorabilia/trading-cards/pokemon-1st-edition-base-set-sealed-booster-box-wizards-of-the-coast-1999-/a/7459-36071.s",
         "https://web.archive.org/web/19991129040148id_/http://www.wizards.com/pokemon/Preconstructed.asp"
-      ]
+      ],
+      "usage": "optional-supporting-graphic"
     },
     {
       "name": "slide-06-market",
@@ -142,7 +151,8 @@
       "sources": [
         "https://www.psacard.com/pop/57801",
         "https://www.satoshifinds.org/blog/english-1st-edition-base-set"
-      ]
+      ],
+      "usage": "optional-supporting-graphic"
     },
     {
       "name": "slide-07-authenticity",
@@ -156,7 +166,8 @@
       "sources": [
         "https://www.psacard.com/cert",
         "https://www.psacard.com/services/psasecurityabuyersguide/"
-      ]
+      ],
+      "usage": "optional-supporting-graphic"
     },
     {
       "name": "slide-08-explore",
@@ -169,7 +180,27 @@
       "caption": "Original Satoshi Finds social artwork for the independent English first-edition Base Set museum.",
       "sources": [
         "https://www.satoshifinds.org/blog/english-1st-edition-base-set"
-      ]
+      ],
+      "usage": "optional-supporting-graphic"
     }
-  ]
+  ],
+  "licenseScope": "The assets array contains original Satoshi Finds graphics. The recommended cover has its own photograph credit and license below.",
+  "recommendedCover": {
+    "name": "base-set-photographic-share-cover",
+    "status": "recommended",
+    "url": "https://www.satoshifinds.org/share/blog/english-1st-edition-base-set/card.jpg",
+    "width": 1200,
+    "height": 630,
+    "format": "image/jpeg",
+    "photographFile": "/images/blog/english-1st-edition-base-set/base-set-pack-artworks-gage-skidmore.jpg",
+    "photographUrl": "https://www.satoshifinds.org/images/blog/english-1st-edition-base-set/base-set-pack-artworks-gage-skidmore.jpg",
+    "photographAuthor": "Gage Skidmore",
+    "sourceUrl": "https://www.flickr.com/photos/gageskidmore/55285351709/",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "alt": "Real Charizard, Blastoise and Venusaur Base Set booster wrappers in a dealer display. These are Unlimited top-banner wrappers; the guide compares them with first-edition examples.",
+    "printingScope": "Unlimited top-banner Base Set wrappers; the article compares them with first-edition examples.",
+    "publicationCopy": "content/social/english-1st-edition-base-set/x-thread.json, post 1",
+    "usage": "Opening attachment and article share preview. Keep photographer, source, license, change disclosure and Unlimited printing label with the cover."
+  }
 }

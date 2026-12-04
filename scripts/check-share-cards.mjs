@@ -23,7 +23,7 @@ for (const name of fs.readdirSync(dir)) {
   if ("problem" in spec) { failures.push(`${name}: ${spec.problem}.`); continue; }
   spec.images.forEach((f) => photoOk(f, name));
   if (data.shareImage && !/\.jpe?g$/i.test(data.shareImage)) failures.push(`${name}: shareImage must be a ledgered JPEG.`);
-  if (data.shareLayout && data.shareLayout !== "cover") failures.push(`${name}: unsupported shareLayout.`);
+  if (data.shareLayout && !["cover", "photograph"].includes(data.shareLayout)) failures.push(`${name}: unsupported shareLayout.`);
   if (spec.layout === "stat" && !spec.stat.label) failures.push(`${name}: shareStat needs a shareStatLabel saying what the number is.`);
   if (spec.title.length > 90) failures.push(`${name}: share headline is ${spec.title.length} characters; set a shorter shareTitle.`);
 }

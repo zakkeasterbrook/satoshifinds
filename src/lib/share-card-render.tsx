@@ -156,6 +156,32 @@ function PhotographicCover({ spec, photo }: { spec: ShareSpec; photo: Loaded }) 
   </div>;
 }
 
+function PhotographCard({ spec, photo }: { spec: ShareSpec; photo: Loaded }) {
+  const compactUrl = (url: string) => url.replace(/^https?:\/\/(?:www\.)?/, "").replace(/\/$/, "");
+  // Keep the actual pack artwork prominent at phone-feed sizes. This is a
+  // photographic crop; no package artwork, stamps or other details are generated.
+  return <div style={{ display: "flex", width: "100%", height: "100%", background: "#091426", color: "#f7fafc", fontFamily: "Inter", position: "relative" }}>
+    <div style={{ display: "flex", position: "absolute", left: 28, right: 28, top: 0, height: 80, alignItems: "center", justifyContent: "space-between" }}>
+      <div style={{ display: "flex", fontSize: 43, fontWeight: 800, letterSpacing: -1.4 }}>{spec.title}</div>
+      <div style={{ display: "flex", fontSize: 22, fontWeight: 600, color: "#b5e6fa" }}>satoshifinds.org</div>
+    </div>
+    <div style={{ display: "flex", position: "absolute", left: 0, top: 80, width: 1200, height: 480, overflow: "hidden" }}>
+      {/* eslint-disable-next-line @next/next/no-img-element */}
+      <img src={photo.src} width={photo.width} height={photo.height} alt="" style={{ position: "absolute", left: (1200 - photo.width) / 2, top: Math.round((480 - photo.height) * .68) }} />
+    </div>
+    <div style={{ display: "flex", flexDirection: "column", position: "absolute", left: 24, right: 24, top: 571, gap: 10 }}>
+      <div style={{ display: "flex", justifyContent: "space-between", alignItems: "center", fontSize: 18 }}>
+        <span style={{ fontWeight: 600 }}>{spec.photoLabel}</span>
+        <span style={{ color: "#c8dbe7" }}>{spec.credit}</span>
+      </div>
+      <div style={{ display: "flex", justifyContent: "space-between", fontSize: 14, color: "#b5cbd9" }}>
+        <span>Source: {compactUrl(spec.sourceUrl || "")}</span>
+        <span>Share graphic: {compactUrl(spec.licenseUrl || "")}</span>
+      </div>
+    </div>
+  </div>;
+}
+
 /** Render a card to a JPEG Response (1200x630, ~100-250 KB). Used at build time by the /share routes. */
 export async function renderShareCard(spec: ShareSpec): Promise<Response> {
   if (spec.layout === "cover" && !spec.credit) {
@@ -166,7 +192,9 @@ export async function renderShareCard(spec: ShareSpec): Promise<Response> {
     });
   }
   let element;
-  if (spec.layout === "cover") {
+  if (spec.layout === "photograph") {
+    element = <PhotographCard spec={spec} photo={await loadImage(spec.images[0], { width: 1200, height: 1200, mode: "inside" })} />;
+  } else if (spec.layout === "cover") {
     element = <PhotographicCover spec={spec} photo={await loadImage(spec.images[0], { width: 720, height: 480, mode: "inside" })} />;
   } else if (spec.layout === "photo") {
     const imgs = spec.images || [];

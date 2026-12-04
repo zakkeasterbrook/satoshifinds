@@ -3,7 +3,7 @@
 **Brand:** Satoshi Finds  
 **Research edition:** December 3, 2026  
 **Article:** [English first-edition Base Set: the collector’s museum](https://www.satoshifinds.org/blog/english-1st-edition-base-set)  
-**Status:** Copy and original artwork prepared for review. No posts have been published or scheduled.
+**Status:** Updated publishing reference. The recommended opening post uses real pack photography and links directly to the guide; check existing published attachments separately.
 
 ## The creative idea
 
@@ -11,13 +11,19 @@
 
 The launch begins with the experience of collecting, then rewards a closer look. It introduces the full numbered set, explains an important printing distinction, follows the cards into their original products, and gives readers a practical way to examine sale evidence and authenticity claims. The destination is an independent collector’s museum with its research attached.
 
-Use the eight portrait slides in order. Each is an original 1080 × 1350 PNG with a matching SVG source. The design uses forest green, warm ivory, gold, large serif type and precise geometric data. None of the assets contains card artwork, seller photographs, partner product images or a Pokémon logo. All numerical constellations contain exactly 102 points.
+Open with the [photograph-led share cover](https://www.satoshifinds.org/share/blog/english-1st-edition-base-set/card.jpg), showing real Charizard, Blastoise and Venusaur Base Set wrappers. The article link belongs in the first post.
+
+**Opening-image alt text:** Real Charizard, Blastoise and Venusaur Base Set booster wrappers in a dealer display. These are Unlimited top-banner wrappers; the guide compares them with first-edition examples.
+
+**Photo credit and scope:** Photo “Pokemon packs” by Gage Skidmore, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/), [via Flickr](https://www.flickr.com/photos/gageskidmore/55285351709/). These are Unlimited wrappers, shown as printing references. The share cover crops and resizes the photograph, then adds a title and printing label; retain its source credit and ShareAlike notice. The [source photograph](https://www.satoshifinds.org/images/blog/english-1st-edition-base-set/base-set-pack-artworks-gage-skidmore.jpg) is available separately.
+
+The eight original 1080 × 1350 portrait slides are optional supporting graphics, each with a matching SVG source. They use forest green, ivory, gold, serif type and geometric data. These supplementary diagrams contain no card artwork, seller photographs, partner product images or Pokémon logo. All numerical constellations contain exactly 102 points. The original `museum-hero.png` title card is archival and should not replace the photographic cover.
 
 The artwork and captions belong together: the short slides introduce distinctions that the article explains fully. On-slide market guidance is labelled with the research date. It contains no price prediction or return claim.
 
 ## Files and accessible descriptions
 
-The PNG exports are in `public/images/social/english-1st-edition-base-set/`. Source SVGs use the same names. The machine-readable [asset manifest](assets.json) includes dimensions, captions, alternative text and source URLs for all twelve designs, including the four article graphics.
+The supplementary PNG exports are in `public/images/social/english-1st-edition-base-set/`. Source SVGs use the same names. The machine-readable [asset manifest](assets.json) identifies the recommended photographic cover separately from the twelve retained original designs and records their dimensions, captions, alternative text and sources.
 
 | Slide | PNG filename | Alternative text |
 |---|---|---|
@@ -34,7 +40,8 @@ The PNG exports are in `public/images/social/english-1st-edition-base-set/`. Sou
 
 | File under `public/images/blog/english-1st-edition-base-set/` | Export | Intended placement |
 |---|---|---|
-| `museum-hero.png` | 1200 × 630 | Article hero and direct share artwork |
+| `base-set-pack-artworks-gage-skidmore.jpg` | 1600 × 1067 | Current article photograph; source for the photographic share cover |
+| `museum-hero.png` | 1200 × 630 | Archival title card; not an opening or share-preview recommendation |
 | `printing-families.png` | 1400 × 900 | Printing identification section |
 | `set-composition.png` | 1400 × 900 | Complete checklist introduction |
 | `artist-index.png` | 1400 × 900 | Artist credits and visual history |
@@ -76,13 +83,18 @@ The guide contains affiliate links; qualifying purchases may support Satoshi Fin
 
 ## X launch thread
 
-Use the text blocks as individual posts in order. Attach the matching slide to each post where the publishing workflow supports it. Each block is under 280 characters; source notes appear below and in the article. The final post includes the destination and the affiliate disclosure.
+Use the text blocks as individual posts in order. Attach the photographic cover to the first post; the diagrams are optional supporting attachments for later posts. Each copy block is under 280 characters with the literal URL. The first and final posts include the article link and affiliate disclosure. Source notes and attachment instructions stay outside the post copy.
 
 ### 1/8
 
-Before the price charts, there were packs to open. Decks to build. And cards you never forgot.
+Charizard. Blastoise. Venusaur. The packs that started a collecting obsession.
 
-English Base Set arrived in the US in January 1999. This is a closer look at the first-edition world. 🧵
+Explore the 102-card Base Set, original packaging and first-edition details:
+https://www.satoshifinds.org/blog/english-1st-edition-base-set
+
+Guide includes affiliate links.
+
+**Attach:** [photograph-led share cover](https://www.satoshifinds.org/share/blog/english-1st-edition-base-set/card.jpg). Use the opening-image alt text and credit above; attachment instructions are not part of the post copy.
 
 ### 2/8
 
@@ -145,14 +157,14 @@ The guide contains affiliate links; qualifying purchases may support Satoshi Fin
 
 **Working title:** Before the price charts: English first-edition Base Set  
 **Target runtime:** Approximately 85 seconds with a measured delivery and short pauses  
-**Format:** Original graphic sequence with voiceover and manually checked captions  
+**Format:** Photographic opening, optional explanatory graphics, voiceover and manually checked captions
 **End card:** SatoshiFinds.org; link the full canonical article in the description
 
 ### Voiceover and shot plan
 
 | Time | Spoken copy | Visual direction |
 |---|---|---|
-| 0–9 sec | Before Base Set was an auction headline, it was a pack in your hand, a deck on the table, and a card you never forgot. | Slide 1. Slow reveal of “1999”; keep the opening words visible as captions. |
+| 0–9 sec | Before Base Set was an auction headline, it was a pack in your hand, a deck on the table, and a card you never forgot. | Show the real-pack photograph with its Unlimited printing label and photographer credit. Keep the opening words visible as captions. |
 | 9–19 sec | English Base Set arrived in the United States in January 1999. Its numbered checklist holds 102 cards: 69 Pokémon, 26 Trainers and seven Energy. | Slide 2. Reveal the three category totals, then the 102-point grid. |
 | 19–30 sec | To understand first edition, begin with the printing. On English Base Set Pokémon cards, look for the edition stamp and the early shadowless frame. | Slide 3. Highlight the first-edition row without reproducing a real card or stamp. |
 | 30–41 sec | Then meet the exception: Machamp. It came through starter products, and later shadowed copies can carry the stamp too. The exact version matters. | Slide 4. Hold “The stamp is only the start.” |
@@ -202,7 +214,7 @@ Original graphics by Satoshi Finds. Independent collector’s research.
 
 **Destination:** https://www.satoshifinds.org/blog/english-1st-edition-base-set
 
-Use slide 2 or slide 8 as the original portrait artwork, with its matching alternative text above.
+Use the photographic cover with its opening-image alternative text and photographer credit. Slides 2 and 8 are optional explanatory follow-ups, rather than replacements for the real photograph.
 
 ## Source notes and editorial boundaries
 

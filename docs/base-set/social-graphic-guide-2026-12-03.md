@@ -1,22 +1,33 @@
 # English 1st Edition Base Set: social graphic guide
 
-Prepared December 3, 2026. Draft copy and image instructions only; nothing has been scheduled or published.
+Publishing reference updated December 3, 2026. Use the photograph-led cover and linked opening post below. This file does not record the status of already published posts.
 
 **Landing page:** https://www.satoshifinds.org/blog/english-1st-edition-base-set
 
-Use the original 1999 title card for the opening post; it remains the article's social preview artwork. The live article now opens with an interactive arrangement of sourced box, pack and card photographs. The nine supporting graphics are original typography and diagrams; none reproduces card artwork, PSA holders or certificate photographs. Use the full images without cropping away qualifications. Each tall graphic has a text transcript and source links on the landing page.
+Lead with the [real-pack photograph cover](https://www.satoshifinds.org/share/blog/english-1st-edition-base-set/card.jpg) and put the article link in the opening post. The live article opens with sourced box, pack and card photographs. The old `museum-hero.png` title card is retained only as an archival asset; do not use it as the opening attachment or substitute it for the photographic link preview.
+
+The nine typography and diagram graphics below are optional supporting explanations. Use them where they clarify a detail after the photograph-led opener. Each tall graphic has a text transcript and source links on the landing page; preserve its qualifications.
 
 ## Ready-to-use X thread
 
 Paste only the blockquoted copy as the post. Image annotations and character counts stay outside the post. Counts below include the full literal URL; X may count its shortened URL differently. Add the supplied alt text when uploading each image.
 
-### 1. 1999 title card
+### 1. The real packs
 
-> 102 numbers. One Pikachu complication. A tiny stamp with a big story. Our English 1st Edition Base Set reference follows the cards, packaging, variants and evidence. Start here:
+> Charizard. Blastoise. Venusaur. The packs that started a collecting obsession.
+>
+> Explore the 102-card Base Set, original packaging and first-edition details:
 > https://www.satoshifinds.org/blog/english-1st-edition-base-set
-> The guide includes affiliate links.
+>
+> Guide includes affiliate links.
 
-**Attach:** [museum-hero.png](https://www.satoshifinds.org/images/blog/english-1st-edition-base-set/museum-hero.png) · **Copy length:** 276 characters.
+**Attach:** [photograph-led share cover](https://www.satoshifinds.org/share/blog/english-1st-edition-base-set/card.jpg) · 1200 × 630 JPEG.
+
+**Alternative text:** Real Charizard, Blastoise and Venusaur Base Set booster wrappers in a dealer display. These are Unlimited top-banner wrappers; the guide compares them with first-edition examples.
+
+**Photograph and scope:** Photo “Pokemon packs” by Gage Skidmore, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/), [via Flickr](https://www.flickr.com/photos/gageskidmore/55285351709/). These are Unlimited wrappers, shown as printing references. The share cover crops and resizes the photograph, then adds a title and printing label; retain its source credit and ShareAlike notice. The [source photograph](https://www.satoshifinds.org/images/blog/english-1st-edition-base-set/base-set-pack-artworks-gage-skidmore.jpg) is also available at 1600 × 1067.
+
+**Copy length:** 252 characters with the literal URL. X applies its own shortened-link count. The article link belongs in this first post even when attaching media.
 
 ### 2. The path to English Base Set
 
@@ -78,9 +89,19 @@ Paste only the blockquoted copy as the post. Image annotations and character cou
 
 Use these descriptions as the upload alt text. The image names match the thread above. Source links below preserve the reviewed records; a graphic is not a fresh price quote or live data feed.
 
-### museum-hero
+### Photographic opening cover
 
-**Purpose:** Establish the 1999 setting with the article's social preview artwork. The live entrance uses an interactive photographic display.
+**Purpose:** Show the actual Base Set pack artwork immediately and invite readers into the complete guide.
+
+**Image:** [Current share cover](https://www.satoshifinds.org/share/blog/english-1st-edition-base-set/card.jpg)
+
+**Alt text:** Real Charizard, Blastoise and Venusaur Base Set booster wrappers in a dealer display. These are Unlimited top-banner wrappers; the guide compares them with first-edition examples.
+
+**Keep with the image:** Photo “Pokemon packs” by Gage Skidmore, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/), [via Flickr](https://www.flickr.com/photos/gageskidmore/55285351709/). These are Unlimited wrappers, shown as printing references. The share cover crops and resizes the photograph, then adds a title and printing label; retain its source credit and ShareAlike notice.
+
+### museum-hero — archival
+
+**Purpose:** Preserve the original 1999 title-card design as a historical asset. It is not the current social preview or the recommended opening attachment.
 
 **Alt text:** Original Satoshi Finds graphic: 1999, English first-edition Pokémon Base Set, and 102 points representing the numbered collection.
 

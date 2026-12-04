@@ -43,6 +43,7 @@ export function creditLine(entry) {
  * Card spec for a blog post.
  * Frontmatter (all optional): shareTitle, shareImage (a ledgered JPEG), shareLayout, shareStat, shareStatLabel.
  * An explicit cover layout uses a complete original cover or a licensed photograph with its credit and context; partner photos are excluded.
+ * The photograph layout makes a licensed editorial photo the main subject, with a compact heading and attribution.
  * Photo card = shareImage, else a JPEG heroImage. Otherwise a "stat" card from shareStat (charts and graphics are not photos).
  * Returns { problem } when neither exists, so `npm run check` can fail the build before a gray card ships.
  */
@@ -51,6 +52,17 @@ export function postShareSpec(post, ledger) {
   const kicker = shareKicker(post.tags);
   const stat = post.shareStat ? { value: String(post.shareStat), label: String(post.shareStatLabel || "") } : undefined;
   const photo = post.shareImage || (post.heroImage && PHOTO.test(post.heroImage) ? post.heroImage : undefined);
+  if (post.shareLayout === "photograph") {
+    const entry = ledger.get(photo);
+    if (!photo || !["third-party", "owner-scan"].includes(entry?.kind) || !entry.source_url || !entry.license_url) return { problem: "photograph layout requires a ledgered editorial photograph with source and licence URLs" };
+    return {
+      layout: "photograph", title, kicker, images: [photo],
+      credit: creditLine(entry).replace(/, (?:cropped|resized)$/, "") + ", cropped",
+      photoLabel: post.sharePhotoLabel || "",
+      sourceUrl: entry.source_url, licenseUrl: entry.license_url,
+      alt: post.heroAlt || title, ledgered: true,
+    };
+  }
   if (post.shareLayout === "cover") {
     const entry = ledger.get(photo);
     if (!photo || !["original", "third-party", "owner-scan"].includes(entry?.kind)) return { problem: "cover layout requires a licensed, ledgered JPEG shareImage or heroImage" };

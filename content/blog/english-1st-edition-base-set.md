@@ -12,7 +12,7 @@ heroImage: "/images/blog/english-1st-edition-base-set/base-set-pack-artworks-gag
 heroAlt: "Real Charizard, Blastoise and Venusaur Base Set booster wrappers in a dealer display. These photographed top-banner wrappers are Unlimited examples, shown to explain the first-edition distinction."
 shareTitle: "English 1st Edition Base Set"
 shareImage: "/images/blog/english-1st-edition-base-set/base-set-pack-artworks-gage-skidmore.jpg"
-shareLayout: "cover"
+shareLayout: "photograph"
 sharePhotoLabel: "Unlimited Base Set wrappers · printing reference"
 draft: false
 ---
