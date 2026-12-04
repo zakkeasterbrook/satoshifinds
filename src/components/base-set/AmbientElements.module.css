@@ -8,21 +8,20 @@
 .ambient[data-theme="squirtle"] .water,
 :global(.base-set-starter[data-starter="squirtle"]) .ambient:not([data-theme]) .water { display: block; }
 
-/* The fixed layer only paints the outer gutters, never the central reading area. */
+/* A viewport scene follows the reader. Sparse particles travel beside the text;
+   corner scenery stays visible instead of being clipped to a 3px edge strip. */
 .ambient[data-variant="edges"] {
-  --edge-width: var(--museum-ambient-gutter, clamp(14px, 3.2vw, 42px));
-  position: fixed; z-index: 45; opacity: .7;
-  mask-image: linear-gradient(90deg, #000 0, #000 3px, transparent var(--edge-width), transparent calc(100% - var(--edge-width)), #000 calc(100% - 3px), #000 100%);
-  -webkit-mask-image: linear-gradient(90deg, #000 0, #000 3px, transparent var(--edge-width), transparent calc(100% - var(--edge-width)), #000 calc(100% - 3px), #000 100%);
+  position: fixed; z-index: 45; opacity: .82;
 }
+.ambient[data-variant="edges"] :is(.fireGlow, .waterGlow, .grassGlow) { display: none; }
 :global(.base-set-starter[data-entrance-open="true"]) .ambient[data-variant="edges"] { visibility: hidden; }
-.ambient[data-variant="hero"] { opacity: .72; }
+.ambient[data-variant="hero"] { opacity: .86; }
 .ambient[data-variant="choice"] { --scene-scale: .68; opacity: 1; }
 
 /* FIRE — red-orange tongues, hot cores, and slowly rising embers. */
 .fireGlow { position: absolute; inset: 0; background: radial-gradient(ellipse at 0 100%, #ff481f80 0, #ff321b20 30%, transparent 60%), radial-gradient(ellipse at 100% 80%, #ff381b60, transparent 55%); }
 .flameBank { position: absolute; display: block; width: 230px; height: 360px; bottom: -26px; left: -18px; transform-origin: bottom left; }
-.flameBank[data-side="right"] { left: auto; right: -18px; transform: scaleX(-1); }
+.flameBank[data-side="right"] { left: auto; right: -18px; transform: translateX(100%) scaleX(-1); }
 .flame { position: absolute; display: block; left: var(--x); bottom: 0; width: calc(var(--size) * var(--scene-scale, 1)); height: calc(var(--size) * 2.7 * var(--scene-scale, 1)); transform-origin: 50% 100%; opacity: .72; animation: flameSway var(--duration) ease-in-out var(--delay) infinite alternate; }
 .flame svg { display: block; width: 100%; height: 100%; overflow: visible; }
 .flameOuter { fill: #ff4a20; }
@@ -31,32 +30,40 @@
 .flameCore { fill: #ffb04f; opacity: .9; }
 .ember { position: absolute; display: block; left: var(--x); top: 90%; width: 4px; height: 9px; border-radius: 60% 20% 60% 30%; background: #ff6136; box-shadow: 0 0 8px #ff3c2466; opacity: .6; animation: emberRise var(--duration) linear var(--delay) infinite; }
 .ember:nth-child(even) { width: 3px; height: 5px; background: #ffb066; }
-.ambient[data-variant="edges"] .flameBank { bottom: -15px; }
+.ambient[data-variant="edges"] .flameBank { --scene-scale: .72; bottom: -28px; opacity: .5; }
 .ambient[data-variant="hero"] .flameBank { top: clamp(80px, 22vh, 220px); bottom: auto; }
 .ambient[data-variant="hero"] .ember { top: min(92vh, 720px); }
-.ambient[data-variant="edges"] .ember:nth-child(odd) { left: 8px; }
-.ambient[data-variant="edges"] .ember:nth-child(even) { left: auto; right: 10px; }
+.ambient[data-variant="edges"] .ember { top: 100%; animation-name: pageParticleRise; }
+.ambient[data-variant="edges"] .ember:nth-child(odd) { --page-drift: 38px; left: 12px; }
+.ambient[data-variant="edges"] .ember:nth-child(even) { --page-drift: -38px; left: auto; right: 12px; }
 
 /* WATER — broad blue waves, expanding elliptical ripples, and clear bubbles. */
 .waterGlow { position: absolute; inset: 0; background: radial-gradient(ellipse at 0 85%, #008efc50, transparent 60%), radial-gradient(ellipse at 95% 40%, #00bdff36, transparent 60%); }
-.wave { position: absolute; display: block; width: 200%; height: 180px; left: -50%; bottom: -60px; color: #087cff; opacity: .26; animation: waterDrift 16s ease-in-out infinite alternate; }
+.wave { position: absolute; display: block; width: 200%; height: 180px; left: -50%; bottom: -60px; color: #087cff; opacity: .26; animation: waterDrift 8s ease-in-out infinite alternate; }
 .wave svg { display: block; width: 100%; height: 100%; fill: currentColor; }
-.wave[data-layer="1"] { bottom: -90px; color: #13c5ff; opacity: .24; animation-duration: 21s; animation-delay: -9s; animation-direction: alternate-reverse; }
-.wave[data-layer="2"] { bottom: -120px; color: #63dcff; opacity: .27; animation-duration: 13s; animation-delay: -5s; }
+.wave[data-layer="1"] { bottom: -90px; color: #13c5ff; opacity: .24; animation-duration: 11s; animation-delay: -6s; animation-direction: alternate-reverse; }
+.wave[data-layer="2"] { bottom: -120px; color: #63dcff; opacity: .27; animation-duration: 7s; animation-delay: -5s; }
 .ripple { position: absolute; display: block; width: 260px; aspect-ratio: 2.8; left: -80px; top: 52%; border: 2px solid #65d9ff; border-radius: 50%; opacity: .28; transform: scale(.7); animation: rippleSpread 9s ease-out -3s infinite; }
 .ripple::after { content: ""; position: absolute; inset: 12px; border: 1px solid #63baff; border-radius: inherit; }
 .ripple[data-ring="1"] { left: auto; right: -60px; top: 17%; width: 380px; animation-delay: -6s; }
 .ripple[data-ring="2"] { left: auto; right: 2%; top: 77%; width: 290px; animation-delay: -1s; }
 .bubble { position: absolute; display: block; left: var(--x); top: 100%; width: var(--size); aspect-ratio: 1; border: 1px solid #65dbffb3; border-radius: 50%; background: radial-gradient(circle at 28% 23%, #f1fdff90 0 5%, #8eefff24 13%, #027af509 55%, #34bfff40); box-shadow: inset -2px -3px 5px #0283ff25; animation: bubbleRise var(--duration) ease-in var(--delay) infinite; }
-.ambient[data-variant="edges"] .bubble:nth-child(odd) { left: 4px; }
-.ambient[data-variant="edges"] .bubble:nth-child(even) { left: auto; right: 3px; }
+.ambient[data-variant="edges"] .wave { height: 120px; bottom: -55px; opacity: .14; }
+.ambient[data-variant="edges"] .wave[data-layer="1"] { bottom: -75px; }
+.ambient[data-variant="edges"] .wave[data-layer="2"] { bottom: -90px; }
+.ambient[data-variant="edges"] .ripple { top: auto; bottom: 80px; width: 160px; left: -90px; }
+.ambient[data-variant="edges"] .ripple[data-ring="1"] { left: auto; right: -90px; bottom: 30%; }
+.ambient[data-variant="edges"] .ripple[data-ring="2"] { display: none; }
+.ambient[data-variant="edges"] .bubble { border-color: #168bffb3; animation-name: pageParticleRise; }
+.ambient[data-variant="edges"] .bubble:nth-child(odd) { --page-drift: 30px; left: 10px; }
+.ambient[data-variant="edges"] .bubble:nth-child(even) { --page-drift: -30px; left: auto; right: 10px; }
 .ambient[data-variant="hero"] .bubble { top: min(92vh, 720px); }
 
 /* GRASS — recognisable leaf silhouettes and living blades, without a particle fog. */
 .grassGlow { position: absolute; inset: 0; background: radial-gradient(ellipse at 3% 85%, #42be363f, transparent 60%), radial-gradient(ellipse at 96% 20%, #8de43e30, transparent 60%); }
 .grassBed { position: absolute; display: block; left: -8px; bottom: -20px; width: 175px; height: 240px; transform-origin: bottom left; }
-.grassBed[data-side="right"] { left: auto; right: -8px; transform: scaleX(-1); }
-.blade { position: absolute; display: block; bottom: 0; left: calc(var(--blade) * 23px); width: calc(14px + var(--blade) * 2px); height: calc(100px + var(--blade) * 18px); border-radius: 100% 0 0 0; background: linear-gradient(180deg, #8ee442, #199a4c 85%); transform-origin: bottom center; transform: rotate(-18deg); opacity: .6; animation: grassSway calc(5s + var(--blade) * .5s) ease-in-out calc(var(--blade) * -.7s) infinite alternate; }
+.grassBed[data-side="right"] { left: auto; right: -8px; transform: translateX(100%) scaleX(-1); }
+.blade { position: absolute; display: block; bottom: 0; left: calc(var(--blade) * 23px); width: calc(14px + var(--blade) * 2px); height: calc(100px + var(--blade) * 18px); border-radius: 100% 0 0 0; background: linear-gradient(180deg, #8ee442, #199a4c 85%); transform-origin: bottom center; transform: rotate(-18deg); opacity: .6; animation: grassSway calc(2.6s + var(--blade) * .3s) ease-in-out calc(var(--blade) * -.7s) infinite alternate; }
 .blade:nth-child(even) { background: linear-gradient(180deg, #b1ed55, #35b03f 75%); height: calc(90px + var(--blade) * 13px); }
 .leaf { position: absolute; display: block; left: var(--x); top: var(--y); width: calc(var(--size) * 1.15); height: calc(var(--size) * 1.6); opacity: .4; transform: rotate(-30deg); animation: leafDrift var(--duration) ease-in-out var(--delay) infinite alternate; }
 .leaf svg { width: 100%; height: 100%; display: block; }
@@ -64,8 +71,14 @@
 .leaf:nth-child(even) .leafFill { fill: #3bc951; }
 .leafVein { fill: none; stroke: #205e2e; stroke-width: 1.8; stroke-linecap: round; opacity: .55; }
 .pollen { position: absolute; display: block; left: var(--x); top: var(--y); width: 3px; height: 3px; border-radius: 50%; background: #b6f381; opacity: .4; animation: leafDrift calc(var(--duration) * 1.4) ease-in-out var(--delay) infinite alternate-reverse; }
-.ambient[data-variant="edges"] .leaf:nth-child(odd) { left: -2px; }
-.ambient[data-variant="edges"] .leaf:nth-child(even) { left: auto; right: 0; }
+.ambient[data-variant="edges"] .grassBed { bottom: -30px; opacity: .46; transform: scale(.62); }
+.ambient[data-variant="edges"] .grassBed[data-side="right"] { transform: translateX(100%) scale(-.62, .62); transform-origin: bottom left; }
+.ambient[data-variant="edges"] .leaf { top: -40px; animation-name: pageLeafFall; animation-timing-function: linear; animation-direction: normal; }
+.ambient[data-variant="edges"] .leaf:nth-child(odd) { --page-drift: clamp(30px, 5vw, 65px); left: 5px; }
+.ambient[data-variant="edges"] .leaf:nth-child(even) { --page-drift: clamp(-65px, -5vw, -30px); left: auto; right: 5px; }
+.ambient[data-variant="edges"] .leafFill { fill: #40b646; }
+.ambient[data-variant="edges"] .leaf:nth-child(even) .leafFill { fill: #2d9942; }
+.ambient[data-variant="edges"] .pollen { opacity: .24; background: #3ca343; }
 .ambient[data-variant="hero"] .grassBed { top: clamp(180px, 38vh, 360px); bottom: auto; }
 
 /* Small selection panels use the same living elements as the chosen page. */
@@ -77,29 +90,46 @@
 .ambient[data-variant="choice"] .wave[data-layer="2"] { bottom: -110px; }
 .ambient[data-variant="choice"] .ripple { width: 200px; top: 70%; }
 .ambient[data-variant="choice"] .grassBed { transform: scale(.7); transform-origin: bottom left; }
-.ambient[data-variant="choice"] .grassBed[data-side="right"] { transform: scale(-.7, .7); transform-origin: bottom right; }
+.ambient[data-variant="choice"] .grassBed[data-side="right"] { transform: translateX(100%) scale(-.7, .7); transform-origin: bottom left; }
 .ambient[data-variant="choice"] .leaf { opacity: .65; }
 
-@keyframes flameSway { from { transform: rotate(calc(var(--lean) - 5deg)) scaleX(.91) scaleY(.86); opacity: .6; } to { transform: rotate(calc(var(--lean) + 5deg)) scaleX(1.07) scaleY(1.08); opacity: .86; } }
+@keyframes flameSway { from { transform: rotate(calc(var(--lean) - 7deg)) scaleX(.86) scaleY(.76); opacity: .6; } to { transform: rotate(calc(var(--lean) + 7deg)) scaleX(1.1) scaleY(1.12); opacity: .9; } }
 @keyframes emberRise { 0% { transform: translate3d(0, 20px, 0) rotate(-15deg); opacity: 0; } 15% { opacity: .65; } 75% { opacity: .45; } 100% { transform: translate3d(var(--drift), -75vh, 0) rotate(35deg); opacity: 0; } }
 @keyframes waterDrift { from { transform: translate3d(-5%, 0, 0) rotate(-2deg); } to { transform: translate3d(9%, 14px, 0) rotate(2deg); } }
 @keyframes rippleSpread { 0% { transform: scale(.45); opacity: .08; } 20% { opacity: .32; } 100% { transform: scale(1.3); opacity: 0; } }
 @keyframes bubbleRise { 0% { transform: translate3d(0, 20px, 0); opacity: 0; } 15% { opacity: .7; } 80% { opacity: .4; } 100% { transform: translate3d(var(--drift), -90vh, 0); opacity: 0; } }
-@keyframes grassSway { from { transform: rotate(-17deg) skewX(-3deg); } to { transform: rotate(4deg) skewX(3deg); } }
-@keyframes leafDrift { from { transform: translate3d(-10px, -14px, 0) rotate(-35deg); } to { transform: translate3d(var(--drift), 30px, 0) rotate(35deg); } }
+@keyframes grassSway { from { transform: rotate(-22deg) skewX(-5deg); } to { transform: rotate(8deg) skewX(5deg); } }
+@keyframes leafDrift { from { transform: translate3d(-16px, -22px, 0) rotate(-45deg); } to { transform: translate3d(var(--drift), 44px, 0) rotate(50deg); } }
+@keyframes pageLeafFall {
+  0% { transform: translate3d(0, -5vh, 0) rotate(-40deg); opacity: 0; }
+  12% { opacity: .55; }
+  50% { transform: translate3d(var(--page-drift), 50vh, 0) rotate(35deg); }
+  85% { opacity: .42; }
+  100% { transform: translate3d(0, 110vh, 0) rotate(125deg); opacity: 0; }
+}
+@keyframes pageParticleRise {
+  0% { transform: translate3d(0, 20px, 0); opacity: 0; }
+  15% { opacity: .66; }
+  70% { opacity: .5; }
+  100% { transform: translate3d(var(--page-drift), -110vh, 0); opacity: 0; }
+}
 
 .ambient *, .ambient *::before, .ambient *::after { animation-play-state: var(--museum-effects-play-state, paused); }
 
 @media (max-width: 700px) {
-  .ambient[data-variant="hero"] { --scene-scale: .8; opacity: .58; }
-  .ambient[data-variant="edges"] { --edge-width: 16px; opacity: .65; }
-  .ambient[data-variant="edges"] .flameBank { --scene-scale: .75; }
+  .ambient[data-variant="hero"] { --scene-scale: .8; opacity: .8; }
+  .ambient[data-variant="edges"] { opacity: .78; }
+  .ambient[data-variant="edges"] .flameBank { --scene-scale: .55; opacity: .48; }
+  .ambient[data-variant="edges"] .grassBed { transform: scale(.5); }
+  .ambient[data-variant="edges"] .grassBed[data-side="right"] { transform: translateX(100%) scale(-.5, .5); }
   .ambient[data-variant="choice"] { --scene-scale: .45; }
   .ambient[data-variant="choice"] .flameBank { bottom: -25px; }
   .ambient[data-variant="choice"] .flameBank[data-side="right"] { display: none; }
   .ambient[data-variant="choice"] .grassBed { transform: scale(.5); }
   .ambient[data-variant="choice"] .grassBed[data-side="right"] { display: none; }
-  .flame:nth-child(n+5), .ember:nth-child(n+9), .bubble:nth-child(n+12), .leaf:nth-child(n+9), .pollen { display: none; }
+  .flame:nth-child(n+5),
+  .ambient [data-particle="6"], .ambient [data-particle="7"], .ambient [data-particle="8"], .ambient [data-particle="9"],
+  .pollen[data-particle="3"], .pollen[data-particle="4"], .pollen[data-particle="5"] { display: none; }
   .wave[data-layer="2"], .ripple[data-ring="2"] { display: none; }
 }
 

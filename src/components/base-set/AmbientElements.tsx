@@ -3,19 +3,19 @@ import type { StarterId } from "./StarterExperience";
 import styles from "./AmbientElements.module.css";
 
 const FLAMES = [
-  { x: 0, size: 76, speed: 4.2, delay: -1.6, lean: -9 },
-  { x: 17, size: 115, speed: 5.1, delay: -3.2, lean: 6 },
-  { x: 41, size: 68, speed: 3.8, delay: -2.1, lean: -5 },
-  { x: 63, size: 94, speed: 4.7, delay: -.8, lean: 12 },
-  { x: 89, size: 52, speed: 4.1, delay: -2.7, lean: -8 },
-  { x: 115, size: 72, speed: 5.4, delay: -4.4, lean: 6 },
+  { x: 0, size: 76, speed: 2.4, delay: -1.6, lean: -9 },
+  { x: 17, size: 115, speed: 3.1, delay: -2.2, lean: 6 },
+  { x: 41, size: 68, speed: 2.8, delay: -2.1, lean: -5 },
+  { x: 63, size: 94, speed: 2.7, delay: -.8, lean: 12 },
+  { x: 89, size: 52, speed: 3.1, delay: -2.7, lean: -8 },
+  { x: 115, size: 72, speed: 3.4, delay: -1.4, lean: 6 },
 ];
 const PARTICLES = Array.from({ length: 10 }, (_, index) => ({
   x: 4 + ((index * 29) % 91),
   y: 7 + ((index * 31) % 80),
   size: 8 + ((index * 7) % 22),
   delay: -(index * 1.9),
-  speed: 11 + ((index * 3) % 9),
+  speed: 8 + ((index * 3) % 7),
   drift: index % 2 ? -24 : 29,
 }));
 
@@ -38,13 +38,13 @@ function Leaf() {
   return <svg viewBox="0 0 40 60" focusable="false"><path className={styles.leafFill} d="M34 3C4 7-4 25 9 44c5 7 12 10 15 10 19-17 15-37 10-51Z" /><path className={styles.leafVein} d="M9 59 29 14M17 38 8 26m14 0 12-2" /></svg>;
 }
 
-/** Decorative CSS-only scenery. A hero instance belongs behind positioned, readable hero content. */
+/** CSS-only scenery: the fixed scene remains visible while the collection scrolls beneath it. */
 export default function AmbientElements({ variant = "edges", theme }: { variant?: "edges" | "hero" | "choice"; theme?: StarterId }) {
   return <span className={styles.ambient} data-variant={variant} data-theme={theme} aria-hidden="true">
     {!theme || theme === "charmander" ? <span className={`${styles.world} ${styles.fire}`}>
       <span className={styles.fireGlow} />
       <FlameBank side="left" /><FlameBank side="right" />
-      {PARTICLES.map((particle, index) => <span key={index} className={styles.ember} style={particleStyle(particle)} />)}
+      {PARTICLES.map((particle, index) => <span key={index} className={styles.ember} data-particle={index} style={particleStyle(particle)} />)}
     </span> : null}
     {!theme || theme === "squirtle" ? <span className={`${styles.world} ${styles.water}`}>
       <span className={styles.waterGlow} />
@@ -52,13 +52,13 @@ export default function AmbientElements({ variant = "edges", theme }: { variant?
         <svg viewBox="0 0 1440 220" preserveAspectRatio="none" focusable="false"><path d="M0 105C120 35 240 35 360 105s240 70 360 0 240-70 360 0 240 70 360 0V220H0Z" /></svg>
       </span>)}
       {[0, 1, 2].map((index) => <span key={index} className={styles.ripple} data-ring={index} />)}
-      {PARTICLES.map((particle, index) => <span key={index} className={styles.bubble} style={particleStyle(particle)} />)}
+      {PARTICLES.map((particle, index) => <span key={index} className={styles.bubble} data-particle={index} style={particleStyle(particle)} />)}
     </span> : null}
     {!theme || theme === "bulbasaur" ? <span className={`${styles.world} ${styles.grass}`}>
       <span className={styles.grassGlow} />
       {["left", "right"].map((side) => <span key={side} className={styles.grassBed} data-side={side}>{[0, 1, 2, 3, 4, 5].map((index) => <span key={index} className={styles.blade} style={{ "--blade": index } as CSSProperties} />)}</span>)}
-      {PARTICLES.map((particle, index) => <span key={index} className={styles.leaf} style={particleStyle(particle)}><Leaf /></span>)}
-      {PARTICLES.slice(0, 6).map((particle, index) => <span key={index} className={styles.pollen} style={particleStyle(particle)} />)}
+      {PARTICLES.map((particle, index) => <span key={index} className={styles.leaf} data-particle={index} style={particleStyle(particle)}><Leaf /></span>)}
+      {PARTICLES.slice(0, 6).map((particle, index) => <span key={index} className={styles.pollen} data-particle={index} style={particleStyle(particle)} />)}
     </span> : null}
   </span>;
 }

@@ -37,7 +37,7 @@ function Specimen({ object }: { object: MuseumObject }) {
   </figure>;
 }
 
-/** A complete release overview: source photographs never move, crop or recolor. */
+/** Gently floating display frames keep each complete source photograph intact. */
 export default function MuseumExperience({ objects }: { objects: MuseumObject[] }) {
   const [view, setView] = useState<View>("products");
   const [light, setLight] = useState(true);
@@ -67,6 +67,7 @@ export default function MuseumExperience({ objects }: { objects: MuseumObject[] 
   };
   const moveLight = (event: PointerEvent<HTMLDivElement>) => {
     if (!light || reducedMotion.current || event.pointerType !== "mouse" || !display.current) return;
+    if (display.current.closest('[data-effects-paused="true"]')) return;
     const bounds = display.current.getBoundingClientRect();
     const x = Math.max(0, Math.min(1, (event.clientX - bounds.left) / bounds.width));
     const y = Math.max(0, Math.min(1, (event.clientY - bounds.top) / bounds.height));

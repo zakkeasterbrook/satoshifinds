@@ -143,7 +143,7 @@ export default function StarterExperience({ children, media = EMPTY_MEDIA, start
     data-effects-paused={effectsPaused ? "true" : "false"}
     style={{ "--museum-scene": image ? `url(${JSON.stringify(image)})` : "none", "--museum-effects-play-state": effectsPaused ? "paused" : "running" } as CSSProperties}
   >
-    <AmbientElements variant="edges" />
+    <AmbientElements variant="edges" theme={starter} />
     <p className={styles.srOnly} role="status" aria-live="polite">{announcement}</p>
 
     {ready ? <div className={styles.themeDock} role="group" aria-label="Starter and ambient effects">
