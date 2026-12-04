@@ -47,6 +47,9 @@ export default async function ObjectPage({ params }: { params: Promise<{ slug: s
       meta: [item.number && `No. ${item.number}`, item.tags[0]].filter(Boolean).join(" · ") || project.category,
     }));
   const images = [card.front, card.back].filter(Boolean);
+  const listingQuery = slug === "1999-bandai-one-piece"
+    ? ["One Piece Carddass Hyper Battle", card.number, card.part === "first-stage" && "First Stage", card.title.split(" · ")[1]].filter(Boolean).join(" ")
+    : `${card.title} ${project.title}`;
 
   return (
     <main id="content" className="wrap object-page">
@@ -89,7 +92,7 @@ export default async function ObjectPage({ params }: { params: Promise<{ slug: s
             <div className="object-tags">{card.tags.map((tag) => <span className="small-tag" key={tag}>{tag}</span>)}</div>
           )}
           <Link className="button primary" href={`/research/${slug}`}>Read the full report ↗</Link>
-          <EbayLink query={`${card.title} ${project.title}`} />
+          <EbayLink query={listingQuery} />
         </div>
       </div>
       {card.content && <div className="project-object-prose"><ProjectMarkdown content={card.content} slug={slug} /></div>}
