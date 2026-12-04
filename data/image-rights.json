@@ -559,13 +559,14 @@
       "source_url": "",
       "license": "Original work by Satoshi Finds",
       "license_url": "",
-      "checked": "2026-12-02",
-      "sha256": "e2b4f61e71d18a7e3515a19d4c3397ce1a158a063fdda93be21852424c4fee33",
+      "checked": "2026-12-04",
+      "sha256": "33bc679c4ce9378bda076104b9d9f549e19f4ecc2463bc2a0c23d2ec1595177a",
       "changes": "none",
-      "alt": "Timeline from December 2026 to April 2027: Dec 4 30th Celebration ex Tins and Binder Collection; Dec 18 One Piece ST-37, ST-38 and sleeves; Jan 23 Flowing Fists prereleases; Jan 29 EB-06; Feb 4 Flowing Fists in TCG Live; Feb 6 Flowing Fists retail; Mar 5 OP-19; Apr 23 PEB-01.",
+      "alt": "Timeline from December 2026 to April 2027: Dec 4 30th Celebration ex Tins and Binder Collection; Dec 11 Mega Greninja ex League Battle Deck; Dec 18 One Piece ST-37, ST-38 and sleeves; Jan 23 Flowing Fists prereleases; Jan 29 EB-06; Feb 4 Flowing Fists in TCG Live; Feb 6 Flowing Fists retail; Mar 5 OP-19; Apr 23 PEB-01.",
       "caption": "Original timeline by Satoshi Finds, drawn from the release dates and sources in this article. Dates can move; check the publisher's page.",
       "subject_note": "Original diagram or chart drawn from scratch by Satoshi Finds. Contains no card art, logos or third-party images.",
       "data_sources": [
+        "https://www.pokemon.com/us/pokemon-tcg/product-gallery/mega-greninja-ex-league-battle-deck",
         "https://en.onepiece-cardgame.com/products/"
       ]
     },

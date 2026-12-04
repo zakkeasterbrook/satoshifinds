@@ -4,14 +4,14 @@ description: "Dated Pokémon TCG and One Piece Card Game releases from December 
 seoTitle: "Pokémon & One Piece TCG Releases: December 2026"
 seoDescription: "Pokémon TCG and One Piece Card Game releases from December 2026 into 2027, with dates, MSRPs and contents from official pages."
 date: "2026-12-02"
-updated: "2026-12-02"
+updated: "2026-12-04"
 author: "Satoshi"
 tags: ["Pokémon", "One Piece", "Release news", "Market news"]
 keywords: ["pokemon tcg december 2026 releases", "flowing fists release date", "30th celebration binder collection", "one piece op-19 release date", "one piece starter deck st-38"]
 heroImage: "/images/blog/tcg-release-news-december-2026/mega-tokyo-poke-mon-center-wares-2.jpg"
 heroAlt: "Store shelves stocked with Pokémon plush toys and products inside the Pokémon Center Mega Tokyo"
 ---
-**Short version.** The 30th Celebration ex Tins ($21.99) and Binder Collection ($31.99) are reported for **December 4** in the US by ICv2. Pokémon's **Mega Evolution—Flowing Fists is dated Saturday, February 6, 2027**, with Prerelease events starting January 23. Bandai lists One Piece Illustration Boxes Vol.9 and Vol.10 for December 4 generally, with an explicit **December 11 US exception**; its two starter decks follow on December 18. **EB-06 East Blue is dated January 29 and OP-19 March 5**, with the first Premium Extra Booster on April 23, 2027. This is a selected release calendar, not a claim to list every remaining product. Publisher sources and secondary reports are distinguished below; all dates were checked December 2, 2026 and can change.
+**Short version.** The 30th Celebration ex Tins ($21.99) and Binder Collection ($31.99) are reported for **December 4** in the US by ICv2. Pokémon's [Mega Greninja ex League Battle Deck](https://www.pokemon.com/us/pokemon-tcg/product-gallery/mega-greninja-ex-league-battle-deck) is listed for a US launch of **December 11, 2026**. Pokémon's **Mega Evolution—Flowing Fists is dated Saturday, February 6, 2027**, with Prerelease events starting January 23. Bandai lists One Piece Illustration Boxes Vol.9 and Vol.10 for December 4 generally, with an explicit **December 11 US exception**; its two starter decks follow on December 18. **EB-06 East Blue is dated January 29 and OP-19 March 5**, with the first Premium Extra Booster on April 23, 2027. This is a selected release calendar, not a claim to list every remaining product. Publisher sources and secondary reports are distinguished below; dates were checked December 2, 2026, and the Mega Greninja ex League Battle Deck date was rechecked December 4, 2026. Dates can change.
 
 ## Pokémon: December 4 and the 30th Celebration wrap-up
 
@@ -31,7 +31,7 @@ ids: 30th-sylveon-tin, 30th-greninja-tin, 30th-binder-collection
 title: Match the anniversary product
 ```
 
-**A date to correct: Mega Greninja ex League Battle Deck.** Pokémon's [US product page](https://www.pokemon.com/us/pokemon-tcg/product-gallery/mega-greninja-ex-league-battle-deck) and its [official November roundup](https://www.pokemon.com/us/pokemon-news/check-out-every-pokemon-tcg-product-release-in-november-2026) both list **November 13, 2026**. A December roundup cited in our earlier version placed it alongside December products. We use the publisher's product-specific date, and have corrected our gift guide accordingly.
+**Mega Greninja ex League Battle Deck, December 11.** Pokémon's [US product page](https://www.pokemon.com/us/pokemon-tcg/product-gallery/mega-greninja-ex-league-battle-deck), checked December 4, 2026, lists a US launch of **December 11, 2026**. Pokémon's [December 2026 product release news](https://www.pokemon.com/us/news/check-out-every-pokemon-tcg-product-release-for-december-2026), also checked that day, lists the same date ("Available December 11, 2026"). An earlier version of this article cited the product page and Pokémon's November 2026 release roundup as listing November 13, 2026. As of December 4, the product page and the December roundup both give December 11, and the [November roundup](https://www.pokemon.com/us/pokemon-news/check-out-every-pokemon-tcg-product-release-in-november-2026) no longer includes the deck. We follow the current product page. The deck is not already out in the US on the date of this update, and it is a separate product from the 30th Celebration Greninja ex tin or box.
 
 **What is in a 30th Celebration pack.** Polkastarter, citing The Pokémon Company's June 1 media alert, says each pack has five foil cards, a foil Basic Energy and a Pokémon TCG Live code card, with one of 30 foil Pikachu cards in every pack. That is a secondary summary of the alert; we did not open the alert itself. Our [RGB Mew PSA 10 population update](/blog/rgb-mew-psa-10-population-december-2026) follows the three 30th Celebration RGB Mews as a dated look at populations and prices.
 
@@ -43,7 +43,7 @@ The Lab TCG's page for the Binder Collection, using TCGplayer data as of Decembe
 
 The Pokémon Company International's [November 19 media alert](https://press.pokemon.com/en/MEDIA-ALERT-Z-Mega-Evolution-Pokemon-to-Debut-in-New-Pokemon-Trading-C) dates retail availability to Saturday, February 6, 2027, and says later expansions will also release on Saturdays. It introduces Z Mega Evolution Pokémon, including **Mega Lucario Z**, Mega Garchomp Z and Mega Absol Z; Mega Glimmora is also named. The announced lineup includes five Mega Evolution Pokémon ex, four other Pokémon ex, 11 illustration rares, 17 ultra rares across Pokémon, Trainers and Special Energy, and six special illustration rares across Pokémon and Supporters.
 
-![Timeline from December 2026 to April 2027: Dec 4 30th Celebration ex Tins and Binder Collection; Dec 18 One Piece ST-37, ST-38 and sleeves; Jan 23 Flowing Fists prereleases; Jan 29 EB-06; Feb 4 Flowing Fists in TCG Live; Feb 6 Flowing Fists retail; Mar 5 OP-19; Apr 23 PEB-01.](/images/blog/tcg-release-news-december-2026/release-calendar-dec-2026-apr-2027.svg)
+![Timeline from December 2026 to April 2027: Dec 4 30th Celebration ex Tins and Binder Collection; Dec 11 Mega Greninja ex League Battle Deck; Dec 18 One Piece ST-37, ST-38 and sleeves; Jan 23 Flowing Fists prereleases; Jan 29 EB-06; Feb 4 Flowing Fists in TCG Live; Feb 6 Flowing Fists retail; Mar 5 OP-19; Apr 23 PEB-01.](/images/blog/tcg-release-news-december-2026/release-calendar-dec-2026-apr-2027.svg)
 
 ```youtube
 id: d1w-iYEx3Zc
@@ -111,12 +111,15 @@ To compare reported marketplace sales, browse [sold One Piece Illustration Box l
 
 ## Sources
 
-**Corrections and source upgrade, December 2, 2026:** added Bandai's US December 11 exception for Illustration Boxes, verified both starter decks directly at $16.99, and corrected the Mega Greninja League Battle Deck to its official November 13 date. Removed the claim that December 4 covers every remaining Pokémon release.
+**Corrections and source upgrade, December 2, 2026:** added Bandai's US December 11 exception for Illustration Boxes, verified both starter decks directly at $16.99, and at that time aligned the Mega Greninja League Battle Deck with a November 13 date then cited from official pages. Removed the claim that December 4 covers every remaining Pokémon release.
 
-All pages read December 2, 2026.
+**Correction, December 4, 2026:** Pokémon's US product page and its December 2026 product release news now list the Mega Greninja ex League Battle Deck for December 11, 2026, not November 13. The short version, the product note, the release timeline and the sources list in this article have been updated to match.
+
+Pages read December 2, 2026, except the Mega Greninja ex League Battle Deck product page and Pokémon's December 2026 product release news, which were rechecked December 4, 2026. The November 2026 release roundup was also rechecked December 4 and no longer includes the deck.
 
 - Pokémon, Mega Greninja League Battle Deck: https://www.pokemon.com/us/pokemon-tcg/product-gallery/mega-greninja-ex-league-battle-deck
-- Pokémon, official November 2026 release roundup: https://www.pokemon.com/us/pokemon-news/check-out-every-pokemon-tcg-product-release-in-november-2026
+- Pokémon, official December 2026 release news: https://www.pokemon.com/us/news/check-out-every-pokemon-tcg-product-release-for-december-2026
+- Pokémon, official November 2026 release roundup (rechecked December 4, 2026; the deck is no longer listed): https://www.pokemon.com/us/pokemon-news/check-out-every-pokemon-tcg-product-release-in-november-2026
 - Bandai, Illustration Box Vol.9 and Vol.10: https://en.onepiece-cardgame.com/products/ib09.html and https://en.onepiece-cardgame.com/products/ib10.html
 - Bandai, ST-37 and ST-38: https://en.onepiece-cardgame.com/products/st37.html and https://en.onepiece-cardgame.com/products/st38.html
 - Bandai, PEB-01: https://en.onepiece-cardgame.com/products/peb01.html
