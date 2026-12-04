@@ -17,6 +17,7 @@ export const monetization = {
 };
 
 export type EmailForm = {
+  native?: boolean;
   providerName?: string;
   action: string;
   method: "get" | "post";
@@ -34,6 +35,11 @@ function isButtondownUsername(value: string) {
 export function emailForm(): EmailForm | null {
   const m = monetization;
   switch (m.emailProvider) {
+    case "":
+    case "vercel":
+      return process.env.BLOB_READ_WRITE_TOKEN || process.env.BLOB_STORE_ID
+        ? { native: true, providerName: "Satoshi Finds", action: "/api/newsletter", method: "post", field: "email", hidden: {} }
+        : null;
     case "buttondown":
       return isButtondownUsername(m.buttondownUsername)
         ? { providerName: "Buttondown", action: `https://buttondown.com/api/emails/embed-subscribe/${encodeURIComponent(m.buttondownUsername)}`, method: "post", field: "email", hidden: { embed: "1" } }

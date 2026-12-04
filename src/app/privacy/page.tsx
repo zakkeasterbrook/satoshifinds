@@ -5,7 +5,7 @@ import { pageMetadata } from "../../lib/page-metadata";
 
 export const metadata: Metadata = pageMetadata({
   title: "Privacy Policy",
-  description: "What Satoshi Finds collects, which third parties are involved (eBay, Google AdSense, Buttondown), and your choices.",
+  description: "What Satoshi Finds collects, which third parties are involved (Vercel, eBay, and Google AdSense), and your choices.",
   path: "/privacy",
 });
 
@@ -19,7 +19,7 @@ export default function Privacy() {
       <h2>What we collect</h2>
       <p>We do not run accounts or logins. The website host (Vercel) keeps standard server logs such as IP address, browser, and pages requested, for security and reliability.</p>
       <h2>Email signup</h2>
-      <p>{email ? `If you subscribe, your email address is submitted directly to ${email.providerName || "the configured email provider"} to complete registration and receive Satoshi Finds updates. The form also includes the page and topic where you subscribed. You can unsubscribe from the emails. We do not sell your address.` : "Email signup is not currently enabled. The site links to X and RSS so you can follow updates without submitting an email address here."}</p>
+      <p>{email?.native ? "When you subscribe, Satoshi Finds saves your email address, the signup date, the section you signed up from, and a record of your request in private storage on Vercel. We use your address for occasional collector research and guide updates. Save the private removal link after signing up, or contact us to request removal. We do not sell your address." : email ? `If you subscribe, your email address is submitted directly to ${email.providerName || "the configured email provider"} to complete registration and receive Satoshi Finds updates. The form also includes the page and topic where you subscribed. You can unsubscribe from the emails. We do not sell your address.` : "Email signup is not currently enabled. The site links to X and RSS so you can follow updates without submitting an email address here."}</p>
       <h2>Collector tools and site measurement</h2>
       <p>Population and purchase-cost calculations run in your browser. Their inputs are not uploaded to us, saved to an account, or included in analytics. A CSV download or copied estimate is created on your device.</p>
       <p>We use Vercel Web Analytics and Speed Insights to understand page use and performance. When custom-event measurement is enabled, shopping clicks record the merchant and action type, an editorial product identifier and a static placement label. Other actions record page paths and, for sponsored links, merchant domains. These labels do not identify you. We do not record calculator inputs, search terms or email addresses. Our analytics integration removes query strings and fragments and respects the browser’s Do Not Track setting.</p>
@@ -38,7 +38,7 @@ export default function Privacy() {
         <li>Leave optional eBay photo advertisements off, or hide a panel after loading it.</li>
         <li>Block or clear cookies in your browser settings.</li>
         <li>Use a browser extension or setting that blocks ads or tracking.</li>
-        <li>Unsubscribe from the mailing list with the link in any email.</li>
+        <li>Use your private removal link or contact Satoshi Finds to leave the mailing list.</li>
       </ul>
       <h2>Contact</h2>
       <p>Questions about privacy? Reach out on <a href="https://x.com/satoshifinds" target="_blank" rel="noopener noreferrer">X (@satoshifinds)</a>.</p>

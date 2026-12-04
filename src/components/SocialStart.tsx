@@ -3,6 +3,7 @@ import Link from "next/link";
 import { Arrow } from "./Icons";
 import JsonLd from "./JsonLd";
 import DiscoveryPostImage from "./DiscoveryPostImage";
+import EmailSignup from "./EmailSignup";
 import DecemberGiftDesk from "./DecemberGiftDesk";
 import { isDecemberInNewYork } from "../lib/gifts.mjs";
 import { getVisibleBlogPost } from "../lib/blog";
@@ -191,6 +192,8 @@ export default function SocialStart() {
           <Link href="/about#contribute">Contribute a source <Arrow /></Link>
         </div>
       </section>
+
+      <EmailSignup heading="Get the next collector guide" tag="start" />
 
       <nav className={styles.social} aria-label="Satoshi Finds social profiles and research feed">
         <span>@satoshifinds</span>
