@@ -8,6 +8,13 @@ const retryInterval = 15 * 60_000;
 const safeRetryWindow = 23 * 60 * 60_000;
 const cursorPath = "newsletter-jobs/welcome-cursor.json";
 const batchSize = 15;
+// Resend messages and unrecognized error names can include recipient or request data.
+const providerErrors = new Set([
+  "validation_error", "missing_api_key", "restricted_api_key", "suspended_api_key",
+  "invalid_permission", "missing_required_field", "invalid_idempotency_key",
+  "concurrent_idempotent_requests", "invalid_idempotent_request", "rate_limit_exceeded",
+  "daily_quota_exceeded", "monthly_quota_exceeded", "application_error", "internal_server_error",
+]);
 
 type Welcome =
   | { status: "pending"; firstAttemptAt?: number; retryAfter?: number; requestBody?: string }
@@ -55,6 +62,7 @@ function renderRequest(subscriber: Subscriber) {
 }
 
 export async function deliverWelcome(path: string, expectedCode?: string) {
+  let stage = "read-subscriber";
   try {
     const current = await readJson<Subscriber>(path);
     if (!current || (expectedCode && current.value.unsubscribeCode !== expectedCode)) return "removed";
@@ -66,34 +74,46 @@ export async function deliverWelcome(path: string, expectedCode?: string) {
 
     const now = Date.now();
     if (welcome.firstAttemptAt !== undefined && now - welcome.firstAttemptAt >= safeRetryWindow) {
+      stage = "record-expired-attempt";
       await writeJson(path, { ...subscriber, welcome: { status: "review", reason: "retry-window-expired" } }, current.etag);
       return "review";
     }
     if (welcome.retryAfter && now < welcome.retryAfter) return "deferred";
 
     // Freeze the exact body including sender and unsubscribe URL across deployments and retries.
+    stage = "render-email";
     const requestBody = welcome.requestBody || renderRequest(subscriber);
     const attempt: Welcome = {
       status: "pending", firstAttemptAt: welcome.firstAttemptAt ?? now,
       retryAfter: now + retryInterval, requestBody,
     };
+    stage = "claim-attempt";
     const claimed = await writeJson(path, { ...subscriber, welcome: attempt }, current.etag);
+    stage = "verify-claim";
     const live = await readJson<Subscriber>(path);
-    if (!live || live.etag !== claimed.etag) return "changed";
+    if (!live || live.etag !== claimed.etag) {
+      console.warn("Newsletter welcome", { stage, reason: live ? "record-changed" : "record-removed" });
+      return "changed";
+    }
 
     const key = createHash("sha256").update(subscriber.unsubscribeCode).digest("hex");
+    stage = "send-to-resend";
     const response = await fetch("https://api.resend.com/emails", {
       method: "POST", redirect: "error", cache: "no-store", signal: AbortSignal.timeout(6000),
       headers: { Authorization: "Bearer " + process.env.RESEND_API_KEY, "Content-Type": "application/json", "Idempotency-Key": "sf-welcome/" + key },
       body: requestBody,
     });
     const result = await response.json().catch(() => ({}));
-    if (response.ok && typeof result.id === "string" && result.id) {
+    if (response.ok && typeof result?.id === "string" && result.id) {
       const accepted: Welcome = { status: "accepted", providerId: result.id, acceptedAt: new Date().toISOString() };
+      stage = "record-acceptance";
       await writeJson(path, { ...subscriber, welcome: accepted }, claimed.etag);
       return "accepted";
     }
-    if (response.status === 409 && result.name === "invalid_idempotent_request") {
+    const reason = response.ok ? "missing-provider-id" : providerErrors.has(result?.name) ? result.name : "unrecognized-provider-error";
+    console.warn("Newsletter welcome", { stage, httpStatus: response.status, reason });
+    stage = "record-rejection";
+    if (response.status === 409 && result?.name === "invalid_idempotent_request") {
       await writeJson(path, { ...subscriber, welcome: { status: "review", reason: "payload-mismatch" } }, claimed.etag);
       return "review";
     }
@@ -104,7 +124,12 @@ export async function deliverWelcome(path: string, expectedCode?: string) {
     }
     return "deferred";
   } catch (error) {
-    if (error instanceof BlobNotFoundError || error instanceof BlobPreconditionFailedError) return "changed";
+    if (error instanceof BlobNotFoundError || error instanceof BlobPreconditionFailedError) {
+      console.warn("Newsletter welcome", { stage, reason: error instanceof BlobNotFoundError ? "record-removed" : "record-changed" });
+      return "changed";
+    }
+    const timeout = error instanceof Error && error.name === "TimeoutError";
+    console.warn("Newsletter welcome", { stage, reason: timeout ? "timeout" : "request-failed" });
     // The original record is durable. The scheduled pass retries and keeps recipient data out of logs.
     return "deferred";
   }

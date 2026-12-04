@@ -8,6 +8,7 @@ const records = new Map();
 let revision = 0;
 let beforePut;
 let beforeDelete;
+let beforeGet;
 let pageCursors;
 function readValue(path) { return JSON.parse(records.get(path).body); }
 function change(path, update) {
@@ -28,6 +29,7 @@ mock.module("@vercel/blob", { exports: {
   async get(path, { access, useCache }) {
     assert.equal(access, "private");
     assert.equal(useCache, false);
+    beforeGet?.(path);
     const entry = records.get(path);
     if (!entry) return null;
     return { statusCode: 200, stream: new Response(entry.body).body, blob: { etag: entry.etag } };
@@ -54,7 +56,7 @@ const oldEnv = { VERCEL_ENV: process.env.VERCEL_ENV, NEWSLETTER_FROM_EMAIL: proc
 let requests, sent;
 beforeEach(() => {
   records.clear(); revision = 0; requests = []; sent = new Map(); pageCursors = [];
-  beforePut = undefined; beforeDelete = undefined;
+  beforePut = undefined; beforeDelete = undefined; beforeGet = undefined;
   process.env.VERCEL_ENV = "production"; process.env.RESEND_API_KEY = "test-only";
   delete process.env.NEWSLETTER_FROM_EMAIL;
   globalThis.fetch = async (url, options) => {
@@ -132,6 +134,38 @@ test("an unresolved send past the idempotency window goes to review", async () =
   assert.equal(await deliverWelcome(path, code), "review");
   assert.equal(readValue(path).welcome.reason, "retry-window-expired");
   assert.equal(requests.length, 0);
+});
+
+test("a changed claim is diagnosed before the provider is contacted", async t => {
+  const warnings = t.mock.method(console, "warn", () => {});
+  const { path, code } = (await subscribe("qa@example.org", "home")).delivery;
+  beforeGet = () => {
+    if (readValue(path).welcome.firstAttemptAt) {
+      change(path, row => ({ ...row, note: "concurrent update" }));
+    }
+  };
+  assert.equal(await deliverWelcome(path, code), "changed");
+  assert.equal(requests.length, 0);
+  assert.deepEqual(warnings.mock.calls[0].arguments, [
+    "Newsletter welcome", { stage: "verify-claim", reason: "record-changed" },
+  ]);
+});
+
+test("provider diagnostics distinguish rejections and timeouts without logging raw errors", async t => {
+  const warnings = t.mock.method(console, "warn", () => {});
+  for (const [index, [response, expected]] of [
+    [Response.json({ name: "validation_error", message: "private@example.org" }, { status: 403 }), { httpStatus: 403, reason: "validation_error" }],
+    [Response.json({ name: "private@example.org", message: "private" }, { status: 400 }), { httpStatus: 400, reason: "unrecognized-provider-error" }],
+    [Response.json(null), { httpStatus: 200, reason: "missing-provider-id" }],
+    [new DOMException("private@example.org", "TimeoutError"), { reason: "timeout" }],
+  ].entries()) {
+    const { path, code } = (await subscribe("qa" + index + "@example.org", "home")).delivery;
+    globalThis.fetch = async () => { if (response instanceof Error) throw response; return response; };
+    assert.equal(await deliverWelcome(path, code), "deferred");
+    assert.deepEqual(warnings.mock.calls[index].arguments, [
+      "Newsletter welcome", { stage: "send-to-resend", ...expected },
+    ]);
+  }
 });
 
 test("unsubscribed rows stay deleted and a new signup has a new delivery identity", async () => {
