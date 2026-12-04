@@ -1,0 +1,141 @@
+import { createHash } from "node:crypto";
+import { BlobNotFoundError, BlobPreconditionFailedError, get, list, put } from "@vercel/blob";
+import { buildWelcomeEmail } from "./welcome-email.mjs";
+
+const origin = "https://www.satoshifinds.org";
+const retryInterval = 15 * 60_000;
+// Resend retains idempotency keys for 24 hours. Leave room for network/clock skew.
+const safeRetryWindow = 23 * 60 * 60_000;
+const cursorPath = "newsletter-jobs/welcome-cursor.json";
+const batchSize = 15;
+
+type Welcome =
+  | { status: "pending"; firstAttemptAt?: number; retryAfter?: number; requestBody?: string }
+  | { status: "accepted"; providerId: string; acceptedAt: string }
+  | { status: "review"; reason: "retry-window-expired" | "payload-mismatch" };
+type Subscriber = {
+  email: string;
+  signedUpAt: string;
+  unsubscribeCode: string;
+  welcome?: Welcome;
+};
+
+function canSend() {
+  return process.env.VERCEL_ENV === "production" && Boolean(process.env.RESEND_API_KEY?.trim());
+}
+
+async function readJson<T>(path: string) {
+  try {
+    const blob = await get(path, { access: "private", useCache: false });
+    if (blob?.statusCode !== 200) return null;
+    const value = await new Response(blob.stream).json() as T;
+    return { value, etag: blob.blob.etag };
+  } catch (error) {
+    if (error instanceof BlobNotFoundError) return null;
+    throw error;
+  }
+}
+
+function writeJson(path: string, value: unknown, etag?: string) {
+  return put(path, JSON.stringify(value), {
+    access: "private", contentType: "application/json", cacheControlMaxAge: 0,
+    addRandomSuffix: false, ...(etag ? { ifMatch: etag } : { allowOverwrite: false }),
+  });
+}
+
+function renderRequest(subscriber: Subscriber) {
+  const unsubscribeUrl = origin + "/api/newsletter/unsubscribe?code=" + subscriber.unsubscribeCode;
+  const { subject, html, text } = buildWelcomeEmail({ unsubscribeUrl, now: new Date(subscriber.signedUpAt) });
+  const address = process.env.NEWSLETTER_FROM_EMAIL?.trim() || "welcome@satoshifinds.org";
+  return JSON.stringify({
+    from: "Satoshi from Satoshi Finds <" + address + ">",
+    to: [subscriber.email], subject, html, text,
+    headers: { "List-Unsubscribe": "<" + unsubscribeUrl + ">", "List-Unsubscribe-Post": "List-Unsubscribe=One-Click" },
+  });
+}
+
+export async function deliverWelcome(path: string, expectedCode?: string) {
+  try {
+    const current = await readJson<Subscriber>(path);
+    if (!current || (expectedCode && current.value.unsubscribeCode !== expectedCode)) return "removed";
+    const subscriber = current.value;
+    const welcome = subscriber.welcome;
+    if (!welcome) return "legacy";
+    if (welcome.status !== "pending") return welcome.status;
+    if (!canSend()) return "awaitingSender";
+
+    const now = Date.now();
+    if (welcome.firstAttemptAt !== undefined && now - welcome.firstAttemptAt >= safeRetryWindow) {
+      await writeJson(path, { ...subscriber, welcome: { status: "review", reason: "retry-window-expired" } }, current.etag);
+      return "review";
+    }
+    if (welcome.retryAfter && now < welcome.retryAfter) return "deferred";
+
+    // Freeze the exact body including sender and unsubscribe URL across deployments and retries.
+    const requestBody = welcome.requestBody || renderRequest(subscriber);
+    const attempt: Welcome = {
+      status: "pending", firstAttemptAt: welcome.firstAttemptAt ?? now,
+      retryAfter: now + retryInterval, requestBody,
+    };
+    const claimed = await writeJson(path, { ...subscriber, welcome: attempt }, current.etag);
+    const live = await readJson<Subscriber>(path);
+    if (!live || live.etag !== claimed.etag) return "changed";
+
+    const key = createHash("sha256").update(subscriber.unsubscribeCode).digest("hex");
+    const response = await fetch("https://api.resend.com/emails", {
+      method: "POST", redirect: "error", cache: "no-store", signal: AbortSignal.timeout(6000),
+      headers: { Authorization: "Bearer " + process.env.RESEND_API_KEY, "Content-Type": "application/json", "Idempotency-Key": "sf-welcome/" + key },
+      body: requestBody,
+    });
+    const result = await response.json().catch(() => ({}));
+    if (response.ok && typeof result.id === "string" && result.id) {
+      const accepted: Welcome = { status: "accepted", providerId: result.id, acceptedAt: new Date().toISOString() };
+      await writeJson(path, { ...subscriber, welcome: accepted }, claimed.etag);
+      return "accepted";
+    }
+    if (response.status === 409 && result.name === "invalid_idempotent_request") {
+      await writeJson(path, { ...subscriber, welcome: { status: "review", reason: "payload-mismatch" } }, claimed.etag);
+      return "review";
+    }
+    // A rejected authorization or unverified domain never accepted this request. If this is
+    // the first attempt, allow configuration to be corrected before freezing the next send.
+    if (welcome.firstAttemptAt === undefined && (response.status === 401 || response.status === 403)) {
+      await writeJson(path, { ...subscriber, welcome: { status: "pending", retryAfter: now + retryInterval } }, claimed.etag);
+    }
+    return "deferred";
+  } catch (error) {
+    if (error instanceof BlobNotFoundError || error instanceof BlobPreconditionFailedError) return "changed";
+    // The original record is durable. The scheduled pass retries and keeps recipient data out of logs.
+    return "deferred";
+  }
+}
+
+export async function retryWelcomeBatch() {
+  const cursor = await readJson<{ next?: string }>(cursorPath);
+  const pageOptions = { prefix: "subscribers/", limit: batchSize };
+  let page;
+  try {
+    page = await list({ ...pageOptions, cursor: cursor?.value.next });
+  } catch (error) {
+    if (!cursor?.value.next) throw error;
+    // If a stored cursor has expired, re-enter the listing at the beginning.
+    page = await list(pageOptions);
+  }
+  const counts: Record<string, number> = {};
+  for (const blob of page.blobs) {
+    if (!/^subscribers\/[a-f0-9]{64}\.json$/.test(blob.pathname)) continue;
+    const status = await deliverWelcome(blob.pathname);
+    counts[status] = (counts[status] || 0) + 1;
+  }
+  // CAS keeps overlapping cron invocations from setting the sweep back to an older page.
+  const next = page.hasMore ? page.cursor : undefined;
+  if (cursor || next) {
+    try {
+      await writeJson(cursorPath, { next }, cursor?.etag);
+    } catch (error) {
+      if (cursor && !(error instanceof BlobPreconditionFailedError)) throw error;
+      if (!cursor && !await readJson(cursorPath)) throw error;
+    }
+  }
+  return { senderConfigured: canSend(), scanned: page.blobs.length, morePages: Boolean(next), counts };
+}

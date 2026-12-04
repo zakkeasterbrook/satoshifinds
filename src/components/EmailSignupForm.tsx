@@ -36,6 +36,7 @@ export default function EmailSignupForm({ form, tag }: { form: EmailForm; tag?: 
   if (result) return (
     <div className="email-form" role="status">
       <strong>{result.message}</strong>
+      <Link className="button primary" href="/newsletter/welcome">Open your two free reads</Link>
       {result.removal && <small>For a new signup, save <a href={result.removal} rel="noreferrer">your private removal link</a>. If you signed up before, your original link still works.</small>}
     </div>
   );
@@ -48,9 +49,9 @@ export default function EmailSignupForm({ form, tag }: { form: EmailForm; tag?: 
       <input type="hidden" name="tag" value={sourceTag} />
       {form.native ? <label hidden>Leave this field empty<input type="text" name="website" tabIndex={-1} autoComplete="off" /></label>
         : <input type="hidden" name="metadata__referrer" value={pathname} />}
-      <button className="button primary" type="submit" disabled={pending}>{pending ? "Saving…" : "Subscribe"}</button>
+      <button className="button primary" type="submit" disabled={pending}>{pending ? "Saving…" : form.native ? "Subscribe and get the books" : "Subscribe"}</button>
       {error && <span role="alert">{error}</span>}
-      <small id={id + "-hint"}>{form.native ? "Get occasional Satoshi Finds emails. Unsubscribe anytime." : `Continue to ${form.providerName || "our email provider"} to complete your subscription. You can unsubscribe at any time.`} <Link href="/privacy">Privacy policy</Link>.</small>
+      <small id={id + "-hint"}>{form.native ? "Both books are also available on the next screen. Unsubscribe anytime." : `Continue to ${form.providerName || "our email provider"} to complete your subscription. You can unsubscribe at any time.`} <Link href="/privacy">Privacy policy</Link>.</small>
     </form>
   );
 }

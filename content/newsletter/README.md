@@ -1,6 +1,8 @@
 # Satoshi Finds newsletter: plan
 
-Status: **plan and issue-one draft only.** Nothing here sends mail. The site's signup form stays disabled until an email provider is configured (see "Setup" below), and every send needs the owner's approval.
+The website stores newsletter signups in the project's private Vercel Blob store. New subscribers request a one-time confirmation with two free books. The live template at `/newsletter/welcome` has a public preview. Delivery uses a verified Resend sender and a private unsubscribe link for each signup. A repeat signup keeps the original subscription.
+
+The rest of this document describes editorial issues. The weekly newsletter and issue-one draft require separate owner approval.
 
 Working title: **The Satoshi Finds Weekly** (owner to confirm the name).
 
@@ -63,7 +65,7 @@ These apply to every issue and to any post drawn from it.
 
 ## Setup the owner needs to decide or provide
 
-- **Email provider: Buttondown.** The owner has chosen Buttondown. The site already supports it through `NEXT_PUBLIC_EMAIL_PROVIDER=buttondown` (see `.env.local.example` and `src/lib/monetization.ts`). Until that env var is set in production, the signup box still shows "The mailing list is not open yet."
+- **Signup and welcome delivery.** The native form uses the private Vercel store, the production Resend API key and a verified sender. Configure server-only values in Vercel and redeploy to activate them. Buttondown remains available as an alternative hosted signup.
 - **Mailing address.** Commercial email normally needs a valid physical mailing address in the footer. Enter it only in Buttondown's account settings. Do not write the real address into this repository, a draft, or a pull request. In git, use only the placeholder `[Mailing address: set in Buttondown account settings]`.
 - **Opt-in.** Recommend double opt-in and one-click unsubscribe (the signup form copy already promises one-click unsubscribe).
 - **eBay links in email.** The issue draft uses `{{EBAY:search terms}}` placeholders, the same convention as the blog posts. **Those placeholders must be converted to real eBay Partner Network affiliate URLs before the email is sent.** Buttondown will not resolve them, and the `/blog` renderer does not run on newsletter drafts. Use the same query-string format as the site's `ebayLink` helper (`campid` 5339268282).
@@ -72,5 +74,4 @@ These apply to every issue and to any post drawn from it.
 ## Open items
 
 - Name of the newsletter.
-- Whether the first send is a "welcome and best of" issue instead of issue one.
 - Whether the Monday 7:30 slot works for the audience (revisit after four sends).

@@ -1,3 +1,5 @@
+import { after } from "next/server";
+import { deliverWelcome } from "../../../lib/newsletter-welcome-delivery";
 import { emailForm } from "../../../lib/monetization";
 import { normalizeEmail, privatePage, readForm, subscribe, subscriptionMessage, temporaryError } from "../../../lib/newsletter";
 
@@ -24,7 +26,8 @@ export async function POST(request: Request) {
   const reply = (message: string, status: number, removal?: string) => {
     if (json) return Response.json({ message, removal }, { status, headers: { "Cache-Control": "no-store" } });
     const manage = removal ? `<p>For a new signup, save <a href="${removal}">your private removal link</a>. If you signed up before, your original link still works.</p>` : "";
-    return privatePage(status === 200 ? "Email updates" : "Try your signup again", `<p>${message}</p>${manage}`, status);
+    const reads = status === 200 ? '<p><a href="/newsletter/welcome">Open your two free reads</a></p>' : "";
+    return privatePage(status === 200 ? "Email updates" : "Try your signup again", `<p>${message}</p>${reads}${manage}`, status);
   };
   if (!emailForm()?.native) return reply("Email signup is unavailable here.", 503);
   try {
@@ -35,7 +38,14 @@ export async function POST(request: Request) {
     if (!email) return reply("Enter a valid email address and try again.", 400);
     if (tooManyRequests(request)) return reply("Please wait a minute and try again.", 429);
     const topic = data.get("tag") || "";
-    const removal = await subscribe(email, topicNames.has(topic) ? topic : "site");
+    const { removal, delivery } = await subscribe(email, topicNames.has(topic) ? topic : "site");
+    if (delivery && process.env.VERCEL_ENV === "production" && process.env.RESEND_API_KEY) {
+      try {
+        after(async () => { await deliverWelcome(delivery.path, delivery.code); });
+      } catch {
+        // The signup is already saved. Cron will pick up its pending welcome.
+      }
+    }
     return reply(subscriptionMessage, 200, removal);
   } catch {
     return reply(temporaryError, 503);

@@ -10,8 +10,12 @@ export function GET(request: Request) {
 
 export async function POST(request: Request) {
   try {
-    const data = await readForm(request);
-    const code = data?.get("code") || "";
+    const queryCode = new URL(request.url).searchParams.get("code") || "";
+    const oneClick = validRemovalCode(queryCode);
+    const data = await readForm(request, oneClick);
+    const code = oneClick
+      ? (data?.get("List-Unsubscribe") === "One-Click" ? queryCode : "")
+      : data?.get("code") || "";
     if (!validRemovalCode(code)) return privatePage("Check your removal link", "<p>Open the full link and try again.</p>", 400);
     const removed = await unsubscribe(code);
     return removed
