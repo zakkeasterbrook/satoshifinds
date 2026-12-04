@@ -203,7 +203,7 @@ function timeline({ post, name, title, subtitle, start, end, ticks, events, sour
 // ---- 6. Holiday shipping cutoffs 2026 --------------------------------------------------------
 timeline({
   post: "last-minute-pokemon-gifts-2026", name: "holiday-shipping-cutoffs-2026",
-  title: "Last days to ship for Christmas 2026", subtitle: "USPS: lower 48, arrival before Dec 25. FedEx: arrival by Dec 24. Read December 2, 2026.",
+  title: "Last days to ship for Christmas 2026", subtitle: "USPS: lower 48, arrival before Dec 25. FedEx: arrival by Dec 24. Rechecked December 4, 2026.",
   start: "2026-12-15", end: "2026-12-26",
   ticks: [["2026-12-15", "Dec 15"], ["2026-12-17", "Dec 17"], ["2026-12-19", "Dec 19"], ["2026-12-21", "Dec 21"], ["2026-12-23", "Dec 23"], ["2026-12-25", "Dec 25"]],
   events: [
@@ -217,7 +217,7 @@ timeline({
   ],
   source: "Sources: USPS holiday shipping dates, FedEx 2026 peak last-day-to-ship PDF, UPS holiday schedule, as linked in this article.",
   alt: "Timeline of 2026 holiday shipping cutoffs: USPS Ground Advantage and First-Class Dec 17, Priority Mail Dec 18, Priority Mail Express Dec 19; FedEx Express Saver Dec 21, 2Day Dec 22, Priority and Standard Overnight Dec 23; UPS closed Dec 25.",
-  caption: "Original timeline by Satoshi Finds, drawn from the carrier pages linked in this article (read December 2, 2026). Check the carrier before you ship.",
+  caption: "Original timeline by Satoshi Finds, drawn from the carrier pages linked in this article (rechecked December 4, 2026). Check the carrier before you ship.",
   data_sources: ["https://www.usps.com/holiday/holiday-shipping-dates.htm", "https://www.fedex.com/content/dam/fedex/us-united-states/services/2026_Peak_Last_Day_to_ship.pdf", "https://www.ups.com/us/en/support/shipping-support/shipping-services/holiday-shipping-schedule"],
 });
 
