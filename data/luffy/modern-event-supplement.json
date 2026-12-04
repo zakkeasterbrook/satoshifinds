@@ -1,0 +1,67 @@
+[
+  {
+    "id": "op-en-st01-001-super-pre-release",
+    "name": "Monkey.D.Luffy",
+    "series": "ONE PIECE CARD GAME",
+    "set": "Super Pre-Release Straw Hat Crew starter deck [ST-01 PRE]",
+    "number": "ST01-001",
+    "language": "English",
+    "year": 2022,
+    "era": "Modern Card Game",
+    "kind": "Leader",
+    "source": "https://en.onepiece-cardgame.com/events/2022/officialevents/super_pre-release.php",
+    "scan": "https://tcgplayer-cdn.tcgplayer.com/product/412113_original.jpg",
+    "variant": "Super Pre-Release first edition",
+    "stats": "Rarity L · Life 5 · Power 5000 · Red · Block 1",
+    "detail": "Printed traits: Supernovas/Straw Hat Crew.",
+    "sources": [
+      "https://en.onepiece-cardgame.com/products/decks/st01-04_pre.php",
+      "https://tcg.directory/card/412113/monkeydluffy-001"
+    ],
+    "date": "2022-09-30",
+    "note": "The Leader has a dedicated illustration and first-edition gold marking. Bandai offered this pre-release deck at participating English-language stores before the regular English launch."
+  },
+  {
+    "id": "op-en-st01-012-super-pre-release",
+    "name": "Monkey.D.Luffy",
+    "series": "ONE PIECE CARD GAME",
+    "set": "Super Pre-Release Straw Hat Crew starter deck [ST-01 PRE]",
+    "number": "ST01-012",
+    "language": "English",
+    "year": 2022,
+    "era": "Modern Card Game",
+    "kind": "Character",
+    "source": "https://en.onepiece-cardgame.com/events/2022/officialevents/super_pre-release.php",
+    "scan": "https://tcgplayer-cdn.tcgplayer.com/product/418873_original.jpg",
+    "variant": "Super Pre-Release first edition",
+    "stats": "Rarity SR · Cost 5 · Power 6000 · Red · Block 1",
+    "detail": "Printed traits: Supernovas/Straw Hat Crew.",
+    "sources": [
+      "https://en.onepiece-cardgame.com/products/decks/st01-04_pre.php",
+      "https://tcg.directory/card/418873/monkeydluffy-012"
+    ],
+    "date": "2022-09-30",
+    "note": "The starter’s Super Rare Luffy Character also came in the pre-release edition. Check the first-edition marking on the card front and the printed ST01-012 number when comparing it with the regular retail card."
+  },
+  {
+    "id": "op-en-st01-001-serial-prize",
+    "name": "Monkey.D.Luffy",
+    "series": "ONE PIECE CARD GAME",
+    "set": "Deck Limited Battles / Championship regional prize",
+    "number": "ST01-001",
+    "language": "English",
+    "year": 2022,
+    "era": "Modern Card Game",
+    "kind": "Promo leader",
+    "source": "https://en.onepiece-cardgame.com/events/2022/officialevents/deck_limited_battles.php#SerialLuffy",
+    "scan": "https://en.onepiece-cardgame.com/images/events/2023/officialevents/treasure_cup_february/card_04.png",
+    "variant": "Serial-numbered tournament prize",
+    "stats": "Rarity L · Life 5 · Power 5000 · Red · Block 1",
+    "detail": "Printed traits: Supernovas/Straw Hat Crew.",
+    "sources": [
+      "https://en.onepiece-cardgame.com/events/2023/championship/online_regional_wave1.php#prize-10"
+    ],
+    "date": "2022-10-29",
+    "note": "Bandai lists this individually numbered Luffy for the champion and runner-up of its 2022 Deck Limited Battles. Its March 2023 regional prize list identifies the card as ST01-001. The date shown is the opening of the documented 2022 event window."
+  }
+]

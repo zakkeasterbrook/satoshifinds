@@ -1,0 +1,62 @@
+[
+  {
+    "id": "op-fr-st30-016-p1",
+    "name": "Prêt à te battre, Luffy ?! Moi ? Toujours !",
+    "series": "ONE PIECE CARD GAME",
+    "set": "-LUFFY ET ACE-[ST-30]",
+    "number": "ST30-016",
+    "language": "French",
+    "year": 2026,
+    "era": "Modern Card Game",
+    "kind": "Event",
+    "source": "https://fr.onepiece-cardgame.com/cardlist/?search=true&freewords=ST30-016#ST30-016_p1",
+    "scan": "https://fr.onepiece-cardgame.com/images/cardlist/card/ST30-016_p1.webp",
+    "variant": "ST30-016_p1",
+    "stats": "Rarity C · Cost 1 · Red · Block 5",
+    "detail": "Printed traits: Équipage de Barbe Blanche/Équipage de Chapeau de paille.",
+    "sources": [
+      "https://fr.onepiece-cardgame.com/products/st30.html"
+    ],
+    "date": "2026-06-12"
+  },
+  {
+    "id": "op-fr-st31-004",
+    "name": "Monkey D. Luffy",
+    "series": "ONE PIECE CARD GAME",
+    "set": "DECK POUR DÉBUTANT -ROUGE Monkey D. Luffy- [ST-31]",
+    "number": "ST31-004",
+    "language": "French",
+    "year": 2026,
+    "era": "Modern Card Game",
+    "kind": "Character",
+    "source": "https://fr.onepiece-cardgame.com/cardlist/?search=true&freewords=ST31-004#ST31-004",
+    "scan": "https://fr.onepiece-cardgame.com/images/cardlist/card/ST31-004.webp",
+    "variant": "ST31-004",
+    "stats": "Rarity SR · Cost 7 · Power 9000 · Red · Block 5",
+    "detail": "Printed traits: Quatre Empereurs/Équipage de Chapeau de paille.",
+    "sources": [
+      "https://fr.onepiece-cardgame.com/products/st31.html"
+    ],
+    "date": "2026-07-31"
+  },
+  {
+    "id": "op-fr-st31-004-p1",
+    "name": "Monkey D. Luffy",
+    "series": "ONE PIECE CARD GAME",
+    "set": "BOOSTER -LES GUERRIERS LES PLUS PUISSANTS AU MONDE- [OP-17]",
+    "number": "ST31-004",
+    "language": "French",
+    "year": 2026,
+    "era": "Modern Card Game",
+    "kind": "Character",
+    "source": "https://fr.onepiece-cardgame.com/cardlist/?search=true&freewords=ST31-004#ST31-004_p1",
+    "scan": "https://fr.onepiece-cardgame.com/images/cardlist/card/ST31-004_p1.webp",
+    "variant": "ST31-004_p1",
+    "stats": "Rarity SP CARD · Cost 7 · Power 9000 · Red · Block 5",
+    "detail": "Printed traits: Quatre Empereurs/Équipage de Chapeau de paille.",
+    "sources": [
+      "https://fr.onepiece-cardgame.com/products/boosters/op17/"
+    ],
+    "date": "2026-08-28"
+  }
+]

@@ -7,7 +7,7 @@
     "build": "npm run check && next build && node scripts/check-seo-html.mjs && node scripts/check-runtime-bundles.mjs",
     "start": "next start",
     "new-report": "node scripts/new-report.mjs",
-    "check": "npm run prepare-content && node scripts/check-project.mjs && node scripts/check-blog.mjs && node scripts/check-share-cards.mjs && npm run images:check && node scripts/check-base-set-visuals.mjs && node --test scripts/record-seo.test.mjs && node scripts/check-seo.mjs",
+    "check": "npm run prepare-content && node scripts/check-project.mjs && node scripts/check-luffy.mjs && node scripts/check-blog.mjs && node scripts/check-share-cards.mjs && npm run images:check && node scripts/check-base-set-visuals.mjs && node --test scripts/record-seo.test.mjs && node scripts/check-seo.mjs",
     "typecheck": "tsc --noEmit",
     "new-story": "node scripts/new-report.mjs",
     "prepare-content": "node scripts/prepare-content.mjs",

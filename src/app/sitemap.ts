@@ -4,6 +4,7 @@ import { getVisibleBlogPosts, getVisibleTags, isIndexableTag } from "../lib/blog
 import { indexableHubPaths } from "../lib/categories";
 import { getChecklistSets } from "../lib/checklists";
 import { getGiftGuidePosts } from "../lib/gifts.mjs";
+import { files as luffyFiles, researchDate as luffyDate } from "../lib/luffy";
 import { cards, marketing } from "../lib/pikachu";
 import { getProjects } from "../lib/projects";
 import { isIndexableCount } from "../lib/record-seo.mjs";
@@ -132,6 +133,8 @@ export default function sitemap(): MetadataRoute.Sitemap {
     { path: "/shop", lastModified: latestDate(shoppingPickDate, giftProductDate, sourceLastModified("src/app/shop", "src/lib/shop-products.ts", "src/components/ShopExplorer.tsx", "src/components/ShopExplorer.module.css")) },
     { path: "/stories", lastModified: latestPostDate(reports) },
     { path: "/collections", lastModified: latestDate(projectDate, sourceLastModified("src/app/collections/page.tsx", "src/components/ResearchReferenceIndex.tsx")) },
+    { path: "/luffy-files", lastModified: parseContentDate(luffyDate) },
+    { path: "/luffy-files/browse", lastModified: parseContentDate(luffyDate) },
     { path: "/pikachu", lastModified: pikachuDate },
     { path: "/carddass", lastModified: latestDate(carddassDate, studyDate) },
     { path: "/carddass/catalog", lastModified: carddassDate },
@@ -162,6 +165,8 @@ export default function sitemap(): MetadataRoute.Sitemap {
   for (const page of [pikachuIdentification, ...onePieceReferences]) {
     entries.push(entry(origin, bookReferencePath(page), referenceDate));
   }
+
+  for (const slug of luffyFiles().keys()) entries.push(entry(origin, "/luffy-files/cards/" + slug, luffyDate));
 
   for (const set of getChecklistSets()) {
     entries.push(entry(origin, `/checklists/${encodeURIComponent(set.slug)}`, sourceLastModified(...checklistSource(set.slug))));
