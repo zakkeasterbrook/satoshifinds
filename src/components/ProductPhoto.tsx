@@ -1,5 +1,6 @@
 import Image from "next/image";
 import Link from "next/link";
+import { buildAffiliateLink, withEbayPlacement } from "../lib/affiliates";
 import { getProductPhoto, productPhotoLink } from "../lib/product-photos";
 import styles from "./ProductPhoto.module.css";
 
@@ -32,7 +33,10 @@ export default function ProductPhoto({
   const shopping = productPhotoLink(photo, placement);
   const productName = name || photo.name || `${photo.brand} ${photo.model}`;
   const destinationLabel = photo.catalogSearchQuery ? (photo.destinationLabel || "Compare matching listings on eBay") : (linkLabel || photo.destinationLabel || "View this product on eBay");
-  const creditLabel = photo.catalogSearchQuery ? "Compare matching listings (reference catalog photo)" : photo.sourceKind === "ebay-catalog" ? "eBay catalog photo" : "eBay listing photo";
+  const credit = photo.catalogSearchQuery
+    ? withEbayPlacement(buildAffiliateLink("ebay", photo.sourceUrl), `photo-credit-${placement}-${photo.id}`)
+    : shopping;
+  const creditLabel = photo.sourceKind === "ebay-catalog" ? "eBay catalog photo" : "eBay listing photo";
 
   return (
     <figure
@@ -71,11 +75,11 @@ export default function ProductPhoto({
         <span className={styles.destination}>{destinationLabel}</span>
       </a>
       <figcaption className={styles.caption}>
-        {captionMode === "details" ? <details className={styles.sourceDetails}><summary>Photo details</summary><p>{photo.caption}{" "}<a href={shopping.href} target="_blank" rel={shopping.rel} data-product-id={photo.id} data-placement={placement} data-growth="product_photo_credit">{creditLabel}</a>.</p></details> : <><span>{photo.caption}</span>{" "}
+        {captionMode === "details" ? <details className={styles.sourceDetails}><summary>Photo details</summary><p>{photo.caption}{" "}<a href={credit.href} target="_blank" rel={credit.rel} data-product-id={photo.id} data-placement={placement} data-growth="product_photo_credit">{creditLabel}</a>.</p></details> : <><span>{photo.caption}</span>{" "}
         <a
-          href={shopping.href}
+          href={credit.href}
           target="_blank"
-          rel={shopping.rel}
+          rel={credit.rel}
           data-product-id={photo.id}
           data-placement={placement}
           data-growth="product_photo_credit"

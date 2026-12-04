@@ -1287,6 +1287,29 @@
       "height": 900
     },
     {
+      "file": "/images/blog/population/same-pop-three.jpg",
+      "kind": "original",
+      "post": "how-to-read-psa-population-reports",
+      "title": "Same Pop 3. Different context. Hypothetical census examples",
+      "author": "Satoshi Finds",
+      "author_url": "https://www.satoshifinds.org",
+      "source_url": "",
+      "license": "Original work by Satoshi Finds",
+      "license_url": "",
+      "checked": "2026-12-04",
+      "changes": "JPEG export of the 1600 × 900 original PNG for social publishing.",
+      "subject_note": "Original mathematical illustration and research framework. Contains no card art, logos or third-party imagery. All example figures are hypothetical.",
+      "alt": "Two hypothetical PSA 10 census examples: 3 of 12 results is 25 percent; 3 of 600 is 0.5 percent. Neither figure gives a print run or a grading probability.",
+      "caption": "Original arithmetic illustration by Satoshi Finds. All counts are hypothetical and do not describe actual cards or live population data.",
+      "sha256": "e13898d0e1fe4f8ade12abc46578add7ca5410b6022be0ee3604aafce2ba18a4",
+      "data_sources": [
+        "https://www.psacard.com/articles/articleview/3631/market-report-population-perspective",
+        "https://www.psacard.com/Pop/Search"
+      ],
+      "width": 1600,
+      "height": 900
+    },
+    {
       "file": "/images/blog/population/four-counts.svg",
       "kind": "original",
       "post": "how-to-read-psa-population-reports",

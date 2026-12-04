@@ -22,7 +22,7 @@ export type BuyingDeskPath = {
 
 type BuyingDeskProps = {
   paths: BuyingDeskPath[];
-  cards: Array<{ number: number; name: string }>;
+  cards: Array<{ number: number; name: string; catalogSearchQuery?: string }>;
 };
 
 type GradeChoice = "any" | "PSA 8" | "PSA 9" | "PSA 10" | "CGC";
@@ -78,6 +78,9 @@ export default function BuyingDesk({ paths, cards }: BuyingDeskProps) {
   const selection = isCard
     ? `${selectedCard ? `${selectedCard.name} · ${selectedCard.number}/102` : "All 102 card names"}${selectedCard?.number === 8 ? " · Shadowless" : ""}${active.id === "graded-card" ? ` · ${grade === "any" ? "any grade or grader" : grade === "CGC" ? "CGC, any grade" : grade}` : " · raw"}`
     : active.id === "complete-set" ? `${setSize}-card collecting target` : active.title;
+  const productId = isCard && selectedCard ? `base1-first-${String(selectedCard.number).padStart(3, "0")}` : `base-set-${active.id}`;
+  const placement = `base-set-desk-${active.id}`;
+  const showCategoryOffers = !(isCard && (selectedCard || (active.id === "graded-card" && grade !== "any")));
   const noticeId = `${controlId}-offers-notice`;
   const panelId = `${controlId}-path`;
 
@@ -137,8 +140,8 @@ export default function BuyingDesk({ paths, cards }: BuyingDeskProps) {
       <div className={styles.searchArea}>
         <p className={styles.selection} aria-live="polite" aria-atomic="true"><span>Search target</span>{selection}</p>
         <div className={styles.actions}>
-          <a className={styles.primary} href={buyHref} rel={externalRel(active.buy.rel)} target="_blank" aria-label={`Browse current eBay listings: ${selection} (opens in a new tab)`}>Browse current listings</a>
-          <a className={styles.secondary} href={soldHref} rel={externalRel(active.sold.rel)} target="_blank" aria-label={`Review sold eBay listings: ${selection} (opens in a new tab)`}>Review sold listings</a>
+          <a className={styles.primary} href={buyHref} data-growth="product_search" data-product-id={productId} data-placement={placement} rel={externalRel(active.buy.rel)} target="_blank" aria-label={`Browse current eBay listings: ${selection} (opens in a new tab)`}>{isCard && selectedCard ? `Compare ${selectedCard.name} ${selectedCard.number}/102 on eBay` : "Browse current listings"}</a>
+          <a className={styles.secondary} href={soldHref} data-growth="product_sold_search" data-product-id={productId} data-placement={placement} rel={externalRel(active.sold.rel)} target="_blank" aria-label={`Review sold eBay listings: ${selection} (opens in a new tab)`}>Review sold listings</a>
           <Link className={styles.costLink} href="/tools/buying-cost">Calculate the full buying cost</Link>
         </div>
         <p className={styles.searchNote}>You complete any purchase on eBay, under the listing’s terms. Search results can include other printings, replicas and mismatched items. Compare the actual card or packaging before treating a result as a match. Accepted Best Offer prices may be hidden in public sold results.</p>
@@ -162,7 +165,7 @@ export default function BuyingDesk({ paths, cards }: BuyingDeskProps) {
       </nav>
     </div>
 
-    <div className={`${ebayStyles.section} ${styles.liveFeed}`}>
+    {showCategoryOffers && <div className={`${ebayStyles.section} ${styles.liveFeed}`}>
       <header className={styles.feedHeader}>
         <p className={styles.eyebrow}>Current offers supplied by eBay</p>
         <h4>{feedLabels[active.id] ?? active.title}</h4>
@@ -180,7 +183,7 @@ export default function BuyingDesk({ paths, cards }: BuyingDeskProps) {
         noticeId={noticeId}
       />
       <p className={styles.feedNotice} id={noticeId}>eBay supplies current offers when these ads load. Availability can change; use the search above if a listing has ended.</p>
-    </div>
+    </div>}
 
     <details className={styles.routeDirectory}>
       <summary>All five buying routes</summary>

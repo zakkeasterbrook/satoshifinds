@@ -9,10 +9,11 @@ const eventsEnabled = process.env.NEXT_PUBLIC_GROWTH_EVENTS_ENABLED === "true";
 const knownEvents = new Set([
   "follow", "rss", "marketplace_active", "marketplace_sold", "download", "newsletter_submit",
 ]);
-const productActions = new Set(["product_photo", "product_photo_credit", "product_view", "product_search"]);
+const productActions = new Set(["product_photo", "product_photo_credit", "product_view", "product_search", "product_sold_search"]);
 const productEvents: Record<string, string> = {
   "ebay:product_photo": "Collector shop_ebay_photo",
   "ebay:product_photo_credit": "Collector shop_ebay_photo_credit",
+  "ebay:product_sold_search": "Collector shop_ebay_sold_search",
   "ebay:product_search": "Collector shop_ebay_search",
   "amazon:product_view": "Collector shop_amazon_product",
   "amazon:product_search": "Collector shop_amazon_search",

@@ -4,6 +4,7 @@ seoTitle: "Pokémon 1st Edition Base Set: All 102 Cards"
 description: "Explore all 102 English 1st Edition Base Set cards, the 1999 launch, original packs and decks, printing errors, PSA populations, sales and fakes."
 seoDescription: "Explore all 102 English 1st Edition Pokémon Base Set cards, real booster pack photos, Shadowless and Unlimited differences, PSA populations and sales."
 date: "2026-12-03"
+updated: "2026-12-04"
 author: "Satoshi Finds"
 category: "pokemon"
 tags: ["Pokémon", "Base Set", "1st Edition", "Vintage Pokémon", "Collecting", "Graded cards"]
@@ -89,6 +90,12 @@ The art-frame comparison is useful for Pokémon. Trainer and Energy cards requir
 Keep the language restriction in mind. English Base Set's early layout is a particular historical situation. Other languages used different printing arrangements. A German or Italian card cannot be rejected simply because it has a stamp and a shadow; that combination must be judged against the appropriate language and issue. [Bulbapedia's language distinction](https://bulbapedia.bulbagarden.net/wiki/1st_Edition_%28TCG%29)
 
 An identification tool can help you reach the right category. It cannot prove that the physical card is genuine. Counterfeiters can reproduce a layout or add a stamp to a real card. “Consistent with the first-edition design” and “authenticated as a genuine first-edition card” are different conclusions.
+
+### Which Charizard is numbered 4/102?
+
+Ask for one straight-on photo that includes the bottom-right card number, the stamp area below the artwork at left, and the right edge of the picture frame. An English first-edition Base Set Charizard has the Edition 1 stamp and the early flat frame. An unstamped Shadowless Charizard shares that frame. The 2021 *Celebrations* Charizard even repeats the number and artwork. Its Pikachu 25th-anniversary logo gives away the later release. [CGC’s printing guide](https://www.cgccards.com/news/article/10262/pokemon-first-editions/) · [Pokémon’s Celebrations announcement](https://press.pokemon.com/en/The-Pokemon-Company-International-Unveils-the-Pokemon-Trading-Card-Gam)
+
+If the photo crops out one of those details, ask to see it before choosing a price comparison. For a graded card, use the [slab inspection guide](/blog/how-to-verify-psa-graded-pokemon-cards-before-buying) to compare the photographed card with the certification record.
 
 ### The Machamp exception
 
@@ -598,6 +605,8 @@ For paper-based collections, the Library of Congress recommends stable storage m
 Grading addresses the condition of a particular object. Centering, corners, edges and surface all matter. Read the grading company's definitions rather than translating “looks perfect to me” into a promised result. PSA also distinguishes trimming, restoration, recoloring and other alterations from ordinary numerically graded cards. Do not clean or improve a collectible experimentally before submitting it. [PSA grading standards](https://www.psacard.com/gradingstandards)
 
 Choose grading because it suits the object and your collecting purpose. Authentication, consistent cataloging and protected display are different goals from chasing a particular number on a label. Decide which problem you are actually trying to solve before paying for a service.
+
+For a binder collection, compare [albums and compatible binder pages](/shop?category=binders-storage). For a single raw holo, the [sleeves and holders comparison](/shop?category=sleeves-holders) shows which products go around the card and which go around an existing holder.
 
 ### A practical storage and submission plan
 

@@ -31,7 +31,7 @@ function Specimen({ object }: { object: MuseumObject }) {
     <a className={styles.objectLink} href={object.link.href} rel={object.link.rel} target="_blank" aria-label={`${object.search ? "Compare listings for" : "Inspect source:"} ${object.name} on eBay (opens in a new tab)`} data-product-id={object.id} data-placement={`base-set-display-${object.id}`} data-growth="product_photo" style={{ "--source-width": `${object.width}px`, "--source-height": `${object.height}px` } as CSSProperties}>
       <span className={styles.photoFrame}>
         {/* eslint-disable-next-line @next/next/no-img-element */}
-        <img src={object.src} width={object.width} height={object.height} alt={object.alt} loading={object.kind === "card" ? "lazy" : "eager"} fetchPriority={object.kind === "box" ? "high" : undefined} decoding="async" />
+        <img src={object.src} width={object.width} height={object.height} alt={object.alt} loading="lazy" decoding="async" />
       </span>
       <span className={styles.objectCaption}><strong>{name}</strong>{object.kind === "card" ? <span className={styles.objectNumber}>{object.label}</span> : null}<span className={styles.inspect}>{object.search ? "Compare eBay listings" : "eBay source"}</span></span>
     </a>

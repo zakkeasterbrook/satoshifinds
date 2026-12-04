@@ -100,3 +100,14 @@ test("each of the five evergreen routes produces both current and sold eBay sear
     assert.equal(current.searchParams.has("LH_Sold"), false);
   }
 });
+
+test("the reviewed Charizard target is retained when switching card and grade controls", () => {
+  const registry = JSON.parse(fs.readFileSync(new URL("../data/product-photos.json", import.meta.url), "utf8"));
+  const { catalogSearchQuery } = registry.photos.find(photo => photo.id === "base1-first-004");
+  const card = { number: 4, name: "Charizard", catalogSearchQuery };
+  assert.match(catalogSearchQuery, /4\/102.*1st edition shadowless/i);
+  assert.match(catalogSearchQuery, /-celebrations/);
+  for (const [route, suffix] of [["raw-card", "raw"], ["graded-card", "PSA 9"]]) {
+    assert.equal(buildBuyingDeskQuery(paths[route], { card, grade: "PSA 9" }), `${catalogSearchQuery} ${suffix}`);
+  }
+});
