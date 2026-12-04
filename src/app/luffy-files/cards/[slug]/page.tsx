@@ -5,10 +5,11 @@ import PrintingPreview from "../../../../components/luffy/PrintingPreview";
 import CopyCitation from "../../../../components/CopyCitation";
 import EbayLink from "../../../../components/EbayLink";
 import JsonLd from "../../../../components/JsonLd";
-import { dateLabel, distinct, fileName, files, type LuffyFile, type LuffyRecord, researchDate } from "../../../../lib/luffy";
+import { dateLabel, distinct, fileName, files, recordUrl, type LuffyFile, type LuffyRecord, researchDate } from "../../../../lib/luffy";
 import { pageMetadata } from "../../../../lib/page-metadata";
 import { organizationId, breadcrumbJsonLd } from "../../../../lib/structured-data";
 import { siteOrigin } from "../../../../lib/site";
+import { xShareIntent } from "../../../../lib/x-share";
 import styles from "../../../../components/luffy/Luffy.module.css";
 
 type Props = {params:Promise<{slug:string}>};
@@ -39,6 +40,8 @@ function Source({url,label}:{url:string;label:string}) {
   return <a href={url} target={url.startsWith("https://")?"_blank":undefined} rel={url.startsWith("https://")?"noopener noreferrer":undefined}>{label} ↗</a>;
 }
 function Record({r}:{r:LuffyRecord}) {
+  const shareTitle = [r.number !== "Number unlisted" ? r.number : null, r.language, r.set, r.variant, r.name].filter(Boolean).join(" · ");
+  const shareUrl = xShareIntent(shareTitle, new URL(recordUrl(r), siteOrigin()).href);
   const imageLabel = r.scan?.includes("tcgplayer") ? "Open TCGplayer catalog image" : r.era === "Modern Card Game" ? "Open publisher card image" : "Open source image";
   return <section className={styles.record} id={r.id}><p className={styles.label}>{r.language} · {r.kind}</p><h3>{r.set}</h3>
     <dl><div><dt>Printed number</dt><dd>{r.number}</dd></div><div><dt>Card name</dt><dd>{r.name}</dd></div><div><dt>Release or date evidence</dt><dd>{dateLabel(r)}</dd></div>
@@ -50,7 +53,8 @@ function Record({r}:{r:LuffyRecord}) {
       {r.localScan && r.scan && r.localScan !== r.scan && <Source url={r.scan} label="Additional source image"/>}
       {(r.localBack||r.back) && <Source url={(r.localBack||r.back)!} label="Open reverse"/>}<Source url={r.source} label="Source record"/>
       {distinct(r.sources||[]).filter(x=>x!==r.source&&x!==r.scan).map(url=><Source key={url} url={url} label={url.startsWith("/")?"Archive evidence":new URL(url).hostname.replace(/^www\./,"")}/>)}
-      <a href={"#"+r.id} aria-label={"Permalink for "+r.id}>Link to this record</a></div>
+      <a href={"#"+r.id} aria-label={"Permalink for "+r.id}>Link to this record</a>
+      <a href={shareUrl} target="_blank" rel="noopener noreferrer nofollow">Share this printing on X</a></div>
   </section>;
 }
 export default async function CardFile({params}:Props) {
