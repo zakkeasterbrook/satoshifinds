@@ -6,7 +6,6 @@ export function xShareIntent(title: string, url: string) {
   const characters = Array.from(title.trim());
   const summary = characters.length <= 110 ? title.trim() : characters.slice(0, 109).join("").trimEnd() + "…";
   const intent = new URL("https://x.com/intent/post");
-  intent.searchParams.set("text", summary + "\n\nvia @satoshifinds");
-  intent.searchParams.set("url", url);
+  intent.searchParams.set("text", summary + "\n\n" + url + "\n\nvia @satoshifinds");
   return intent.href;
 }
