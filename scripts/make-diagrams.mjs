@@ -225,10 +225,11 @@ timeline({
 timeline({
   post: "tcg-release-news-december-2026", name: "release-calendar-dec-2026-apr-2027",
   title: "Pokémon and One Piece: dated releases, Dec 2026 to Apr 2027", subtitle: "English releases. Green = Pokémon TCG, orange = One Piece Card Game.",
-  start: "2026-12-01", end: "2027-04-30", H: 640,
+  start: "2026-12-01", end: "2027-04-30", H: 680,
   ticks: [["2026-12-01", "Dec"], ["2027-01-01", "Jan"], ["2027-02-01", "Feb"], ["2027-03-01", "Mar"], ["2027-04-01", "Apr"]],
   events: [
     { date: "2026-12-04", label: "Dec 4", text: "30th Celebration ex Tins and Binder Collection", color: C.green, bold: true },
+    { date: "2026-12-11", label: "Dec 11", text: "Mega Greninja ex League Battle Deck", color: C.green, bold: true },
     { date: "2026-12-18", label: "Dec 18", text: "Starter Decks ST-37 and ST-38; Official Card Sleeves 17", color: C.accent },
     { date: "2027-01-23", label: "Jan 23", text: "Flowing Fists prerelease events begin", color: C.green },
     { date: "2027-01-29", label: "Jan 29", text: "Extra Booster East Blue (EB-06)", color: C.accent },
@@ -237,10 +238,10 @@ timeline({
     { date: "2027-03-05", label: "Mar 5", text: "Booster Pack Come In, World (OP-19)", color: C.accent, bold: true },
     { date: "2027-04-23", label: "Apr 23", text: "Premium Extra Booster (PEB-01)", color: C.accent },
   ],
-  source: "Sources: Pokémon press release and ICv2 (Pokémon); Bandai's English One Piece Card Game products page (One Piece). Read Dec 2, 2026.",
-  alt: "Timeline from December 2026 to April 2027: Dec 4 30th Celebration ex Tins and Binder Collection; Dec 18 One Piece ST-37, ST-38 and sleeves; Jan 23 Flowing Fists prereleases; Jan 29 EB-06; Feb 4 Flowing Fists in TCG Live; Feb 6 Flowing Fists retail; Mar 5 OP-19; Apr 23 PEB-01.",
+  source: "Sources: Pokémon US product pages, press release and ICv2 (Pokémon); Bandai's English One Piece Card Game products page (One Piece). Mega Greninja ex League Battle Deck date rechecked Dec 4, 2026; other dates read Dec 2, 2026.",
+  alt: "Timeline from December 2026 to April 2027: Dec 4 30th Celebration ex Tins and Binder Collection; Dec 11 Mega Greninja ex League Battle Deck; Dec 18 One Piece ST-37, ST-38 and sleeves; Jan 23 Flowing Fists prereleases; Jan 29 EB-06; Feb 4 Flowing Fists in TCG Live; Feb 6 Flowing Fists retail; Mar 5 OP-19; Apr 23 PEB-01.",
   caption: "Original timeline by Satoshi Finds, drawn from the release dates and sources in this article. Dates can move; check the publisher's page.",
-  data_sources: ["https://en.onepiece-cardgame.com/products/"],
+  data_sources: ["https://www.pokemon.com/us/pokemon-tcg/product-gallery/mega-greninja-ex-league-battle-deck", "https://en.onepiece-cardgame.com/products/"],
 });
 
 // ---- 8. Fake-card red flags (also used as the post's hero, so it gets a PNG) ------------------
