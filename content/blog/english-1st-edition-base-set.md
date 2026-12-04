@@ -1,8 +1,8 @@
 ---
 title: "English 1st Edition Base Set: The collection that started it all"
-seoTitle: "English 1st Edition Base Set: Complete Guide"
+seoTitle: "Pokémon 1st Edition Base Set: All 102 Cards"
 description: "Explore all 102 English 1st Edition Base Set cards, the 1999 launch, original packs and decks, printing errors, PSA populations, sales and fakes."
-seoDescription: "Explore all 102 English 1st Edition Base Set cards, the 1999 launch, original packs and decks, printing errors, PSA populations, sales and fakes."
+seoDescription: "Explore all 102 English 1st Edition Pokémon Base Set cards, real booster pack photos, Shadowless and Unlimited differences, PSA populations and sales."
 date: "2026-12-03"
 author: "Satoshi Finds"
 category: "pokemon"
