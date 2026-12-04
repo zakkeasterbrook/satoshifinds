@@ -32,8 +32,8 @@ const onePieceBook: ReferenceBook = {
 export const pikachuIdentification: BookReference = {
   book: pokemonBook,
   number: 7,
-  title: "How to identify Bandai’s 1996 Pikachu No. 025",
-  description: "Pikachu’s 025 is its species number. Page 7 of Before the Booster shows where to find it and how the two circular charts and Bandai maker line help identify the reverse.",
+  title: "Identify Bandai’s 1996 Pikachu No. 025",
+  description: "Page 7 of Before the Booster shows Pikachu’s species number 025 on the front and two circular charts and the Bandai maker line on the reverse.",
   scan: {
     path: "/archive/carddass/pages/007.webp", width: 1548, height: 2189,
     alt: "Page 7 pairs a red Pikachu front bearing 025 with a reverse showing two circular charts. The photographs show different copies.",
@@ -55,7 +55,7 @@ export const onePieceReferences: BookReference[] = [
   {
     book: onePieceBook,
     number: 12,
-    title: "How Bandai sold the first 1999 One Piece cards",
+    title: "Bandai’s 1999 One Piece vending display",
     description: "Bandai’s November 1999 First Stage vending display offered four cards for ¥100. Its printed checklist advertised 42 designs, including six prism designs.",
     scan: {
       path: "/_projects/1999-bandai-one-piece/assets/pages/012.webp", width: 1500, height: 2000,
