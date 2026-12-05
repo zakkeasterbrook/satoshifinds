@@ -95,3 +95,44 @@
   .feature h2 { font-size:1.75rem; }
   .intro h1 { font-size:2.9rem; }
 }
+
+.feed { margin-bottom: 36px; scroll-margin-top: 90px; }
+.feed .sectionHeading { padding-bottom: 6px; }
+.feedIntro, .feedCopy > p { color: var(--muted); font-size: 1rem; line-height: 1.65; }
+.feedIntro { max-width: 37rem; margin-bottom: 18px; }
+.feedList { border-top: 1px solid var(--line); }
+.feedFind { display: flex; align-items: flex-start; gap: clamp(1rem,4vw,2rem); padding-block: 23px; border-bottom: 1px solid var(--line); scroll-margin-top: 90px; }
+.feedFind figure { flex: 0 0 min(29%,210px); min-width: 0; margin: 0; }
+.feedPhoto { position: relative; aspect-ratio: 4 / 5; overflow: hidden; background: #eeeade; }
+.feedPhoto img { object-fit: contain; }
+.feedFind figcaption { margin-top: 7px; font-size: .75rem; color: var(--muted); line-height: 1.45; overflow-wrap: anywhere; }
+.feedFind figcaption a, .feedRecord { text-decoration: underline; }
+.feedCopy { min-width: 0; }
+.feedCopy h3 { font: clamp(1.4rem,4vw,1.9rem)/1.14 Georgia,serif; letter-spacing: -.025em; }
+.feedCopy h3 a:hover { text-decoration: underline; }
+.feedCopy > p { margin-top: .6rem; }
+.feedRecord { display: inline-flex; align-items: center; gap: .45rem; min-height: 44px; font-weight: 700; }
+.postLinks { display: flex; flex-wrap: wrap; gap: .45rem; list-style: none; padding: 0; margin: .45rem 0 0; }
+.postLinks a { display: flex; flex-direction: column; justify-content: center; min-height: 44px; padding: .35rem .7rem; border: 1px solid var(--line); line-height: 1.4; }
+.postLinks a:hover { border-color: var(--green); }
+.postLinks span { font-size: .83rem; font-weight: 700; }
+.postLinks time { font-size: .75rem; color: var(--muted); }
+@media(max-width: 540px) {
+  .feedFind { flex-direction: column; }
+  .feedFind figure { width: 100%; }
+  .feedPhoto { aspect-ratio: 4 / 3; }
+}
+.months, .postActions { display: flex; flex-wrap: wrap; gap: 0 1rem; }
+.months { margin-block: .5rem 1.15rem; }
+.months a, .postActions a { display: inline-flex; align-items: center; min-height: 44px; font-size: .85rem; text-decoration: underline; }
+.months a[aria-current="page"] { font-weight: 700; color: var(--green); }
+.postTitle { font: clamp(1.35rem, 4vw, 1.85rem)/1.2 Georgia,serif; letter-spacing: -.025em; overflow-wrap: anywhere; }
+.postByline { margin-bottom: .5rem; font-size: .8rem; color: var(--muted); }
+.postByline a, .caption a { text-decoration: underline; }
+.caption { white-space: pre-line; overflow-wrap: anywhere; }
+.feedFind:target { outline: 2px solid var(--green); outline-offset: 5px; }
+.compareFind { margin: .8rem 0; padding: .75rem 1rem; border-left: 3px solid var(--green); background: #f3f1e8; }
+.compareFind p { font-size: .85rem; line-height: 1.55; }
+.compareFind p + p { margin-top: .35rem; }
+.compareFind a { text-decoration: underline; }
+.compareFind > a { min-height: 44px; display: inline-flex; align-items: center; color: var(--green); font-size: .9rem; font-weight: 700; }

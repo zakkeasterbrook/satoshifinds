@@ -4,6 +4,7 @@ import { Arrow } from "./Icons";
 import JsonLd from "./JsonLd";
 import DiscoveryPostImage from "./DiscoveryPostImage";
 import EmailSignup from "./EmailSignup";
+import SocialPostArchive from "./SocialPostArchive";
 import DecemberGiftDesk from "./DecemberGiftDesk";
 import { isDecemberInNewYork } from "../lib/gifts.mjs";
 import { getVisibleBlogPost } from "../lib/blog";
@@ -104,6 +105,7 @@ export default function SocialStart() {
         <h1>A closer look<br /><em>starts here.</em></h1>
         <p className={styles.deck}>Find the research behind the post. Explore the original images, follow the sources, and get to know what you collect.</p>
         <div className={styles.featureActions}>
+          <Link className={styles.museumAction} href="#social-posts">Find a social post</Link>
           <Link className={styles.museumAction} href="/luffy-files">The Luffy Files</Link>
           <Link className={styles.museumAction} href="/blog/english-1st-edition-base-set">Enter the Base Set museum</Link>
         </div>
@@ -113,6 +115,8 @@ export default function SocialStart() {
           <Link href="/research/1999-bandai-one-piece/pages/23">Compare the two 1999 Luffy cards</Link>
         </nav>
       </header>
+
+      <SocialPostArchive />
 
       {isDecemberInNewYork() && <DecemberGiftDesk placement="social-start" />}
 
@@ -205,6 +209,7 @@ export default function SocialStart() {
 
       <nav className={styles.social} aria-label="Satoshi Finds social profiles and research feed">
         <span>@satoshifinds</span>
+        <a href={site.facebook} target="_blank" rel="noopener noreferrer" data-growth="follow">Facebook <Arrow diagonal /></a>
         <a href={site.instagram} target="_blank" rel="noopener noreferrer" data-growth="follow">Instagram <Arrow diagonal /></a>
         <a href={site.x} target="_blank" rel="noopener noreferrer" data-growth="follow">X <Arrow diagonal /></a>
         <a href="/feed.xml" data-growth="rss">RSS feed <Arrow /></a>

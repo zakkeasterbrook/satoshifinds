@@ -5,6 +5,7 @@ export const site = {
   author: "Satoshi",
   description: "Independent research into collectibles, rare finds, and the history worth preserving. Cards, games, toys, pop culture, and whatever the next discovery brings.",
   x: "https://x.com/satoshifinds",
+  facebook: "https://www.facebook.com/satoshifinds/",
   instagram: "https://www.instagram.com/satoshifinds/",
   // Leave optional destinations empty until you have real accounts/URLs.
   newsletter: process.env.NEXT_PUBLIC_NEWSLETTER_URL || "",
