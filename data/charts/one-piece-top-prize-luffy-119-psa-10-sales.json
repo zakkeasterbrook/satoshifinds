@@ -1,0 +1,45 @@
+{
+ "post": "trophy-prize-cards-pokemon-one-piece-records",
+ "name": "one-piece-top-prize-luffy-119-psa-10-sales",
+ "type": "line",
+ "title": "Luffy #119 Official Event Top Prize, PSA 10",
+ "subtitle": "Every sale Courtyard recorded in the past year (eBay).",
+ "unit": "usd",
+ "points": [
+  {
+   "x": "Oct 1",
+   "y": 10600
+  },
+  {
+   "x": "Oct 11",
+   "y": 8600
+  },
+  {
+   "x": "Nov 4",
+   "y": 7100
+  },
+  {
+   "x": "Nov 11",
+   "y": 7000
+  },
+  {
+   "x": "Nov 15",
+   "y": 6900
+  },
+  {
+   "x": "Nov 19",
+   "y": 6155
+  },
+  {
+   "x": "Nov 19",
+   "y": 6588
+  }
+ ],
+ "source": "Source: Courtyard price guide, #119 Monkey D. Luffy Official Event Top Prize, read December 4, 2026.",
+ "note": "Seven different copies, 2026. A falling run of sales, not a forecast.",
+ "alt": "Line chart of seven PSA 10 sales of the One Piece #119 Luffy Official Event Top Prize card in 2026: $10,600 Oct 1, $8,600 Oct 11, $7,100 Nov 4, $7,000 Nov 11, $6,900 Nov 15, $6,155 and $6,588 Nov 19.",
+ "caption": "Original chart by Satoshi Finds, drawn from the figures and sources in this article.",
+ "data_sources": [
+  "https://courtyard.io/prices/one-piece/2026-one-piece-promos-psa/monkey-d-luffy-official-event-top-prize-119"
+ ]
+}

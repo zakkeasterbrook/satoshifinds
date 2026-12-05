@@ -1,0 +1,46 @@
+{
+ "post": "trophy-prize-cards-pokemon-one-piece-records",
+ "name": "prize-cards-never-in-a-pack-2026-sales",
+ "type": "bar",
+ "title": "Never in a pack: prize cards sold in 2026",
+ "subtitle": "Public sales, prices with buyer's premium where the house reports it.",
+ "unit": "usd",
+ "bars": [
+  {
+   "label": "Pokémon Snap contest Squirtle (1999)",
+   "sublabel": "CGC 9, Goldin, Nov 29–30",
+   "value": 2440000
+  },
+  {
+   "label": "Pikachu Illustrator (1998)",
+   "sublabel": "TAG 8, Goldin, Nov 30",
+   "value": 1830012
+  },
+  {
+   "label": "Secret Super Battle No. 2 Trainer (1999)",
+   "sublabel": "PSA 10, Goldin, Nov 30",
+   "value": 1586000
+  },
+  {
+   "label": "One Piece Chinese World Championship Luffy trophy (2024)",
+   "sublabel": "Goldin, Aug 10",
+   "value": 713700,
+   "highlight": true
+  },
+  {
+   "label": "Pokémon Victory Proof (2022)",
+   "sublabel": "PSA 10, eBay, reported Nov 29",
+   "value": 265100
+  }
+ ],
+ "source": "Sources: Goldin results (via our Goldin Fall TCG Elite report), ICv2 (Aug 11, 2026), 130 Point on X (Nov 29, 2026).",
+ "note": "The PSA 10 Pikachu Illustrator sold for $16,492,000 in February (Guinness) and would not fit on this scale.",
+ "alt": "Bar chart of 2026 prize-card sales: Pokémon Snap contest Squirtle CGC 9 $2,440,000; Pikachu Illustrator TAG 8 $1,830,012; Secret Super Battle No. 2 Trainer PSA 10 $1,586,000; One Piece Chinese World Championship Luffy trophy $713,700; Pokémon Victory Proof PSA 10 $265,100.",
+ "caption": "Original chart by Satoshi Finds, drawn from the figures and sources in this article.",
+ "data_sources": [
+  "https://www.satoshifinds.org/blog/goldin-fall-tcg-elite-2026-results",
+  "https://icv2.com/articles/news/view/63087/goldin-summer-tcg-elite-auction-rakes-over-18-million",
+  "https://x.com/130Point/status/2127169290982097116"
+ ],
+ "png": true
+}

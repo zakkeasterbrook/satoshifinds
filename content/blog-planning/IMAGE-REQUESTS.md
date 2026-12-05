@@ -21,3 +21,24 @@ Owner scans are credited in Media's format: `Owner scan: "<item>" — scan/photo
 **Hero images:** none set. A hero image should be an owner scan or an owned photo (for example a slab on a plain background), credited as above.
 
 **Before adding any of these:** get owner approval, log the asset in the rights log, download the file into `public/images/blog/<slug>/` (no hotlinking); put the credit line directly under the image in the post.
+
+---
+
+# Image requests: timely and viral batch (December 4, 2026)
+
+Ten draft posts. Each already has a licensed photo (CC0, CC BY, CC BY-SA or Public Domain, ledgered in `data/image-rights.json`) or an original Satoshi Finds chart as hero, plus at least two inline images. No publisher artwork, auction-house photos, X images or product renders are used. The items below would make the posts and the Instagram carousels stronger, but each needs a photo we can license or the owner's own photo.
+
+| # | Post | Image wanted | Why not used | Who could supply it |
+| --- | --- | --- | --- | --- |
+| 1 | star-wars-50th-anniversary-funko-pop-exclusives-guide | Photo of a boxed Pop! with an Octane5 sticker, close enough to show the QR and code (blur the code) | Funko product photos and Lucasfilm character art are copyrighted; no licensed photo found | Owner photo of a Pop they own (owner approval needed for character art) |
+| 2 | star-wars-50th-anniversary-funko-pop-exclusives-guide | A generic shelf of boxed vinyl figures (no single character as subject) | None found on Commons that met the policy in the time available | Commons search, or owner photo |
+| 3 | fake-psa-slabs-ebay-authenticity-guarantee-buyer-guide | Close-ups of a genuine PSA label: the Lighthouse hologram, the back under UV light, the case edge | Need a physical slab; researcher photos on X are not licensed | Owner photo of an owned slab (a non-Pokémon card avoids the artwork question) |
+| 4 | fake-psa-slabs-ebay-authenticity-guarantee-buyer-guide | Side-by-side of a genuine and a fake label | Only available from researchers' and PSA's own photos | @renoipgp or PSA, with written permission and owner approval |
+| 5 | one-piece-imu-volume-116-collector-guide | Tokyo Tower lit purple on Dec 3 | Event photos on X and news sites are not licensed | A CC-licensed upload to Commons later, or a photographer's written permission |
+| 6 | one-piece-imu-volume-116-collector-guide | Japanese Volume 116 colophon page (printing line) | Book page is Shueisha's copyright | Owner photo of an owned copy, cropped to the printing line (owner approval) |
+| 7 | super-mario-bros-cib-record-heritage-video-game-auction-2026 | Matte vs gloss sticker on an NES box | Heritage lot photos are barred; box art is Nintendo's | Owner photo of an owned box, cropped to the sticker |
+| 8 | raimi-spider-man-lego-sets-2027-collector-guide | Photo of a built LEGO Studios Spider-Man set from 2002 | Minifigure and set designs are LEGO's; none found under a usable licence | Owner photo, or a CC BY-SA Commons upload |
+| 9 | trophy-prize-cards-pokemon-one-piece-records | A tournament prize card in its display | Goldin and Alt photos are barred; card art is copyrighted | Owner approval plus the auction house's written permission |
+| 10 | fortnite-rarest-items-pirate-token-odds-peely-card | A Fortnite game screenshot of the Pirate Token | Game screenshots are Epic's copyright | Not requested; the chart carries the post |
+| 11 | 1977-topps-star-wars-master-set-goldin-collector-guide | Coloured borders of the five 1977 series side by side, cropped to the borders | Card art is Lucasfilm's; Goldin's photos are barred | Owner scans of owned cards, cropped (owner approval) |
+| 12 | psa-bulk-vs-cgc-bulk-grading-cost-december-2026 | A grading submission laid out: sleeves, semi-rigid holders, a packed box | None licensed in the time available | Owner photo (no card art needed, or face-down cards) |

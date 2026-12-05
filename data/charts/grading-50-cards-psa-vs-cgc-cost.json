@@ -1,0 +1,40 @@
+{
+ "post": "psa-bulk-vs-cgc-bulk-grading-cost-december-2026",
+ "name": "grading-50-cards-psa-vs-cgc-cost",
+ "type": "bar",
+ "title": "What it costs to grade 50 cards, December 2026",
+ "subtitle": "Grading fees only, at each company's cheapest tiers. Shipping, membership and tax not included.",
+ "unit": "usd",
+ "bars": [
+  {
+   "label": "CGC Bulk",
+   "sublabel": "$17 a card, 25-card minimum, ~150 working days",
+   "value": 850
+  },
+  {
+   "label": "CGC Economy",
+   "sublabel": "$20 a card, ~90 working days",
+   "value": 1000
+  },
+  {
+   "label": "PSA Bulk (Collectors Club)",
+   "sublabel": "$31.99 a card, 15 to 50 cards, 90–110 business days",
+   "value": 1599.5,
+   "highlight": true
+  },
+  {
+   "label": "PSA, next tier up",
+   "sublabel": "$39.99 a card, 75–85 business days",
+   "value": 1999.5
+  }
+ ],
+ "source": "Source: PSA pricing page and CGC Cards services and fees page, read December 4, 2026.",
+ "note": "Our arithmetic: fee per card × 50. Turnaround times are each company's estimates, not guarantees.",
+ "alt": "Bar chart of grading fees for 50 cards: CGC Bulk $850, CGC Economy $1,000, PSA Bulk for Collectors Club members $1,599.50, PSA's next tier $1,999.50.",
+ "caption": "Original chart by Satoshi Finds, drawn from PSA's and CGC's published fees.",
+ "data_sources": [
+  "https://www.psacard.com/pricing",
+  "https://www.cgccards.com/submit/services-fees/"
+ ],
+ "png": true
+}

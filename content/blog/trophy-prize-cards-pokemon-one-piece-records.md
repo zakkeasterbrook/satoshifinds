@@ -1,0 +1,117 @@
+---
+title: "Never in a pack: the Pokémon and One Piece trophy cards that sold for six and seven figures in 2026"
+description: "Prize and trophy cards are given to tournament winners and contest entrants, never sold in packs. The 2026 sales, from a $713,700 One Piece Luffy trophy to a $2.44M Snap Squirtle, and how to check one."
+seoTitle: "Trophy and Prize Card Sales of 2026 | Satoshi Finds"
+seoDescription: "Pokémon and One Piece trophy cards sold for six and seven figures in 2026: a $713,700 Luffy trophy, a $265,100 Victory Proof and more, with sources."
+date: "2026-12-12"
+updated: "2026-12-12"
+suggestedPublishDate: "2026-12-12"
+draft: true
+author: "Satoshi"
+category: "pokemon"
+tags: ["Pokémon", "One Piece", "Japanese promos", "Auction results", "Market news", "Graded cards"]
+keywords: ["one piece trophy card", "pokemon trophy cards", "luffy trophy card sold", "victory proof pokemon card", "most expensive one piece card"]
+shareTitle: "Trophy cards that were never in a pack"
+shareStat: "$713,700"
+shareStatLabel: "One Piece championship Luffy trophy card, Goldin, Aug 2026"
+heroImage: "/images/blog/trophy-prize-cards-pokemon-one-piece-records/prize-cards-never-in-a-pack-2026-sales.png"
+heroAlt: "Bar chart of 2026 prize-card sales, from a $2.44M Pokémon Snap Squirtle to a $265,100 Victory Proof"
+---
+**Short version.** The most expensive cards in both Pokémon and One Piece were never sold in packs. They were **prizes**: handed to tournament winners or contest entrants in tiny numbers. In 2026, a **One Piece Chinese World Championship 1st-place Luffy trophy card sold for $713,700** at Goldin (ICv2), a **PSA 10 Pokémon Victory Proof sold for $265,100** on eBay (130 Point), and Goldin's November sale had a **Pokémon Snap contest Squirtle at $2,440,000**. The PSA 10 **Pikachu Illustrator**, a 1998 contest prize, set the record for any trading card at **$16,492,000** in February (Guinness). If you are looking at a cheaper prize card, the One Piece **Official Event Top Prize Luffy #119** has fallen from **$10,600 to about $6,500** in PSA 10 since October.
+
+## What is a trophy or prize card?
+
+A card the publisher gives out instead of selling. Some go to tournament winners, some to contest entrants, some to event finishers. Because they were never in packs, the count is fixed and small. That is the whole appeal, and also the risk: there are fewer genuine copies to compare a fake against.
+
+## Which prize cards sold for the most in 2026?
+
+![Bar chart of 2026 prize-card sales: Pokémon Snap contest Squirtle CGC 9 $2,440,000; Pikachu Illustrator TAG 8 $1,830,012; Secret Super Battle No. 2 Trainer PSA 10 $1,586,000; One Piece Chinese World Championship Luffy trophy $713,700; Pokémon Victory Proof PSA 10 $265,100](/images/blog/trophy-prize-cards-pokemon-one-piece-records/prize-cards-never-in-a-pack-2026-sales.svg)
+
+| Card | Grade | Price | Where, when |
+| --- | --- | --- | --- |
+| Pikachu Illustrator (1998 CoroCoro contest prize) | PSA 10 | $16,492,000 | Goldin, Feb 2026 (Guinness) |
+| Pokémon Snap contest Squirtle (1999) | CGC 9 | $2,440,000 | Goldin, Nov 29–30 |
+| Pikachu Illustrator | TAG 8 | $1,830,012 | Goldin, Nov 30 |
+| Secret Super Battle No. 2 Trainer (1999) | PSA 10 | $1,586,000 | Goldin, Nov 30 |
+| One Piece 2024 Chinese Year One World Championship 1st-place Luffy trophy | not stated | $713,700 | Goldin, Aug 2026 (ICv2) |
+| Pokémon 2022 Victory Proof | PSA 10 | $265,100 | eBay, Nov 29 (130 Point) |
+
+The Goldin November results are covered in full in our [Goldin Fall TCG Elite report](/blog/goldin-fall-tcg-elite-2026-results), including Goldin's 22% buyer's premium.
+
+## What is the $713,700 One Piece trophy card?
+
+ICv2 reported on August 11, 2026 that the **1st-place trophy card from the 2024 Chinese Year One World Championship**, a Luffy card in an **8 × 8-inch display** and described as **one of one**, sold for **$713,700 including buyer's premium** at Goldin's Summer TCG Elite auction, which ICv2 says brought in **over $18 million**. As far as we can find, that is the highest public price for a One Piece card.
+
+Alux, a list site, reports two other big One Piece prize sales: a **Korean serialized Luffy numbered 001/077 at $440,420** (May 2026) and a **2023 World Championship gold Luffy in CGC Pristine 10 at $315,600** (Alt, December 4, 2025). We could not open the original sale records for either, so treat both as reported.
+
+```x-post
+url: https://x.com/130Point/status/2127169290982097116
+author: 130 Point
+handle: 130Point
+date: 2026-11-29
+text: $265,100 for a Pokémon trophy card. 2022 Victory Proof, awarded to Champions League finalists in Japan. Never available in packs. PSA 10, 35 bids. Sold on eBay. Full sales data free on 130 Point.
+```
+
+## What about prize cards you can actually afford?
+
+The One Piece **#119 Monkey D. Luffy "Official Event Top Prize"** is a 2026 promo given at official events. Courtyard's price guide lists these PSA 10 sales, all on eBay:
+
+![Line chart of seven PSA 10 sales of the One Piece #119 Luffy Official Event Top Prize card in 2026, falling from $10,600 on Oct 1 to $6,155 and $6,588 on Nov 19](/images/blog/trophy-prize-cards-pokemon-one-piece-records/one-piece-top-prize-luffy-119-psa-10-sales.svg)
+
+| Date (2026) | PSA 10 price |
+| --- | --- |
+| Oct 1 | $10,600 |
+| Oct 11 | $8,600 |
+| Nov 4 | $7,100 |
+| Nov 11 | $7,000 |
+| Nov 15 | $6,900 |
+| Nov 19 | $6,155 and $6,588 |
+
+Courtyard also lists a **PSA 8 at $2,760**. Prices have come down as more copies were graded. That is what happened, not a forecast. Check [eBay sold results]({{EBAY_SOLD:One Piece Luffy Official Event Top Prize 119 PSA 10}}) for the latest; [current listings]({{EBAY:One Piece Luffy Official Event Top Prize 119}}) are asking prices, not sales.
+
+Our [Luffy Files](/luffy-files) archive lists Luffy printings by number if you need to tell promos apart.
+
+![The Hong Kong Gold Cup trophy on display, an ornate gold cup](/images/blog/trophy-prize-cards-pokemon-one-piece-records/hong-kong-gold-cup-trophy-20260301.jpg)
+
+## How do you check a trophy card before buying?
+
+Prize cards are faked because the genuine count is small and the prices are high.
+
+1. **Buy graded, from a major grader, and verify the cert.** Then compare the card with the grader's images. Our [PSA verification guide](/blog/how-to-verify-psa-graded-pokemon-cards-before-buying) shows how.
+2. **Check the label too.** This month, a researcher reported fake PSA labels using real cert numbers on both Pokémon and One Piece slabs. See our [fake slab guide](/blog/fake-psa-slabs-ebay-authenticity-guarantee-buyer-guide).
+3. **Ask for provenance.** Who won it, at which event, and how it got to the seller. A real winner's card often has a story you can check against event results.
+4. **Be careful with "trophy" in a listing title.** Some cards are called trophies loosely. For example, the 2009 Flying Pikachu that sometimes turns up in "trophy" lists is a set card (Goldin titles it Rising Rivals holo #113), not a prize.
+5. **Store it properly.** A big-ticket slab deserves a [UV-resistant display case]({{AFFILIATE:ULTRAPRO:https://ultrapro.com/products/graded-card-box-for-toploaders-one-touch}}); our [display case guide](/blog/best-display-cases-for-graded-pokemon-cards) compares options.
+
+```youtube
+id: gWpJ2gJ_cgQ
+caption: Ken Goldin on the $16.49 million PSA 10 Pikachu Illustrator, the record prize card.
+```
+
+## Trophy card FAQ
+
+**What is the most expensive trading card ever sold?** The PSA 10 Pikachu Illustrator at $16,492,000 in February 2026, per Guinness World Records.
+
+**What is the most expensive One Piece card?** The highest public sale we could verify is the $713,700 Chinese World Championship Luffy trophy, per ICv2.
+
+**What is a Victory Proof?** Per 130 Point, a 2022 Pokémon card awarded to Champions League finalists in Japan, never sold in packs.
+
+**Are trophy cards a good buy?** We do not give buying advice. The prices above are past sales, and thin markets can move a lot on one sale.
+
+## What we could not verify
+
+- **The Korean 001/077 Luffy and the CGC 10 gold Luffy sales**, reported by Alux only.
+- **The grade of the $713,700 Luffy trophy.** ICv2 does not state one.
+- **How many #119 Top Prize Luffy cards were given out.**
+
+## Sources
+
+All pages read December 4, 2026.
+
+1. ICv2, Goldin Summer TCG Elite auction (Aug 11, 2026): https://icv2.com/articles/news/view/63087/goldin-summer-tcg-elite-auction-rakes-over-18-million
+2. Alux, most expensive One Piece cards (reported figures): https://www.alux.com/most-expensive-one-piece-cards/
+3. Courtyard, #119 Monkey D. Luffy Official Event Top Prize: https://courtyard.io/prices/one-piece/2026-one-piece-promos-psa/monkey-d-luffy-official-event-top-prize-119
+4. 130 Point on X, Victory Proof sale: https://x.com/130Point/status/2127169290982097116
+5. Guinness World Records, most expensive Pokémon card sold at auction: https://www.guinnessworldrecords.com/world-records/452634-most-expensive-pokemon-trading-card-sold-at-auction
+6. Satoshi Finds, Goldin Fall TCG Elite results (Goldin lot pages cited there): https://www.satoshifinds.org/blog/goldin-fall-tcg-elite-2026-results
+7. Goldin, 2009 Rising Rivals Flying Pikachu lot page: https://goldin.co/item/2009-pokemon-platinum-rising-rivals-holo-113-flying-pikachu-psa-gem-mtljcf9
