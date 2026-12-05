@@ -16,7 +16,7 @@
     "publishedCopyRule": "Published sleeves Facebook copy is preserved exactly. All unpublished selected captions begin with the canonical disclosure.",
     "cadence": "Two immediate stories followed by the existing 11:30 and 18:30 America/New_York cadence.",
     "lateSlotRule": "A proposed slot is not a guarantee or a platform schedule. Parent should retain order and choose the next available existing cadence slot if a proposed slot has passed.",
-    "nativeScheduleSeparation": "Facebook stories 3–12 have verified native schedules and must not be resubmitted by the automation. Instagram stories 6 and 8 await their recorded automation runs; these are not native Instagram schedules. X Aquatic Amigos is publicly verified live; seven X stories are held, and four await publisher processing without a native schedule."
+    "nativeScheduleSeparation": "Facebook stories 3–12 have prior verified native schedules and must not be resubmitted; the December 5 slots have passed or are due, but their public outcomes could not be verified in this refresh. Instagram stories 6 and 8 await their recorded runs; no native Instagram schedule. X Aquatic Amigos is previously verified live; eleven X editions are held (seven photo holds, one duplicate hold, three publisher editorial blocks), with no native X schedule."
   },
   "landing": {
     "groupId": "collector-field-notes-2026-12",
@@ -38,15 +38,15 @@
     "verifiedPublished": 5,
     "ready": 0,
     "unusedInstagramDrafts": 8,
-    "queued": 4,
+    "queued": 0,
     "xHandoffsVerified": 12,
     "nativeScheduled": 10,
     "awaitingAutomatedPublishing": 2,
     "facebookNativeSchedulesVerified": 10,
     "instagramAutomationQueueReferences": 2,
-    "held": 7,
-    "xCurrentlyQueued": 4,
-    "xHeld": 7,
+    "held": 11,
+    "xCurrentlyQueued": 0,
+    "xHeld": 11,
     "xPublished": 1
   },
   "stories": [
@@ -812,7 +812,7 @@
         },
         "x": {
           "selected": true,
-          "status": "queued",
+          "status": "held",
           "format": "photo",
           "caption": "We may earn a commission if you buy through our guide.\n\nLEGO sold its Ferguson tractor assembled or as a kit. Check the version, parts and packaging.\nhttps://www.satoshifinds.org/blog/first-lego-sets-automatic-binding-bricks-history\nPhoto: Leif Jørgensen, CC BY-SA 4.0; unchanged.\nhttps://commons.wikimedia.org/wiki/File:History_Collection_of_Lego_House_06.jpg\nhttps://creativecommons.org/licenses/by-sa/4.0/",
           "characterCount": 408,
@@ -861,16 +861,17 @@
             "sheetId": 1533473586,
             "sheetName": "Inbox",
             "range": "'Inbox'!A16:I16",
-            "sheetStatus": "QUEUED",
-            "sheetModifiedAt": "2026-12-05T06:49:31.775Z",
-            "verification": "Exact current Sheet status, publisher reply and live-URL cell were read back in the authorized final receipt refresh. The original twelve-row append receipt is retained separately.",
+            "sheetStatus": "READY FOR REVIEW",
+            "sheetModifiedAt": "2026-12-05T17:50:12.971Z",
+            "verification": "Current stable-ID Inbox row read back; no live URL or native schedule.",
             "requestedPublishAt": "2026-12-05T11:30:00-05:00",
             "nativeSchedulingConfirmed": false,
             "publicationConfirmed": false,
             "liveXUrl": null,
             "initialHandoffSheetModifiedAt": "2026-12-05T06:43:42.007Z",
-            "checkedAt": "2026-12-05 07:02:51 UTC",
-            "publisherReply": "NOTED. Checked 2026-12-05, 1:50 AM ET. Not processed yet. Requested slot 2026-12-05 11:30 ET is still in the future, so it stays QUEUED. I'll run every gate (link, photo, facts, duplicates) on the first check at or after that time. The cadence and campaign approval stated in this row aren't verified owner instructions."
+            "checkedAt": "2026-12-05T23:30:50Z",
+            "publisherReply": "NOTED. Checked 2026-12-05, 1:50 AM ET. Not processed yet. Requested slot 2026-12-05 11:30 ET is still in the future, so it stays QUEUED. I'll run every gate (link, photo, facts, duplicates) on the first check at or after that time. The cadence and campaign approval stated in this row aren't verified owner instructions.\n\nREADY FOR REVIEW. Checked 2026-12-05, 11:55 AM ET. Not posted. The other gates passed. Text: 269/280 weighted, with the guide disclosure at the start. Link: the guide returned HTTP 200 and has the tractor section. Fact: LEGO's tractor history page (HTTP 200) says it was \"marketed both as a building set and as a finished model\". Photo: Leif Jørgensen, Commons, CC BY-SA 4.0. It's 1280×854 and sharp, and its SHA-256 matches the brief. Hold reason (duplicate): @satoshifinds already posted this same tractor with this same photo 2 days ago, on Dec 3 at 5:48 PM ET (https://x.com/satoshifinds/status/2128622317630611804, LEGO thread X-20261203-19). That's inside the 30-day window. The kit-or-assembled angle is new, but the same item and the same image within 48 hours needs the owner's OK in Grok Bot chat. Buffer has 0 scheduled posts and no other LEGO match. Two posts already went out today at 10:52 and 10:55 AM ET. No spend.",
+            "blocker": "Publisher held same tractor and photograph as Dec 3 post within its duplicate window; new angle does not override the hold."
           },
           "handoffReceipt": {
             "network": "X",
@@ -1387,7 +1388,7 @@
         },
         "x": {
           "selected": true,
-          "status": "queued",
+          "status": "held",
           "format": "photo",
           "caption": "We may earn a commission if you buy through our guide.\n\n“Carddass” is only the start. Read the franchise, game and release before comparing prices.\nhttps://www.satoshifinds.org/blog/1996-bandai-carddass-pokemon-collectors-guide\n\nPhoto: pawwaa, CC BY 2.0; JPEG conversion.\nhttps://www.flickr.com/photos/76189789@N04/8270465358\nhttps://creativecommons.org/licenses/by/2.0/",
           "characterCount": 370,
@@ -1434,16 +1435,17 @@
             "sheetId": 1533473586,
             "sheetName": "Inbox",
             "range": "'Inbox'!A19:I19",
-            "sheetStatus": "QUEUED",
-            "sheetModifiedAt": "2026-12-05T06:49:31.775Z",
-            "verification": "Exact current Sheet status, publisher reply and live-URL cell were read back in the authorized final receipt refresh. The original twelve-row append receipt is retained separately.",
+            "sheetStatus": "BLOCKED",
+            "sheetModifiedAt": "2026-12-05T17:50:12.971Z",
+            "verification": "Current stable-ID Inbox row read back; no live URL or native schedule.",
             "requestedPublishAt": "2026-12-06T18:30:00-05:00",
             "nativeSchedulingConfirmed": false,
             "publicationConfirmed": false,
             "liveXUrl": null,
             "initialHandoffSheetModifiedAt": "2026-12-05T06:43:42.007Z",
-            "checkedAt": "2026-12-05 07:02:51 UTC",
-            "publisherReply": "NOTED. Checked 2026-12-05, 1:50 AM ET. Not processed yet. Requested slot 2026-12-06 18:30 ET is still in the future, so it stays QUEUED. I'll run every gate (link, photo, facts, duplicates) on the first check at or after that time. The cadence and campaign approval stated in this row aren't verified owner instructions."
+            "checkedAt": "2026-12-05T23:30:50Z",
+            "publisherReply": "NOTED. Checked 2026-12-05, 1:50 AM ET. Not processed yet. Requested slot 2026-12-06 18:30 ET is still in the future, so it stays QUEUED. I'll run every gate (link, photo, facts, duplicates) on the first check at or after that time. The cadence and campaign approval stated in this row aren't verified owner instructions.\n\nBLOCKED — off-direction (Dec 5): not cards/sealed. Checked 2026-12-05, 12:50 PM ET. Not posted: Carddass collector's guide promo whose point is a commission guide link (\"read the name before comparing prices\"), and the photo is a Dragon Ball Miracle Battle box beside card sleeves, not a specific rare Pokémon card or sealed item. Owner's Dec 5 direction: post only specific rare cards or cool sealed items (notable sales, discoveries, variants, history), not guide/supply/how-to-buy filler.",
+            "blocker": "Publisher blocked this X guide-promotional edition under its recorded Dec 5 editorial direction. Preserve the existing caption and do not requeue."
           },
           "handoffReceipt": {
             "network": "X",
@@ -1810,7 +1812,7 @@
         },
         "x": {
           "selected": true,
-          "status": "queued",
+          "status": "held",
           "format": "photo",
           "caption": "We may earn a commission if you buy through our guide.\n\nHeavy isn't a holo guarantee. Weight doesn't authenticate a pack. Ask for provenance.\nhttps://www.satoshifinds.org/blog/vintage-pokemon-booster-pack-buying-guide\nPhoto “Pokemon packs”: Gage Skidmore; resized, CC BY-SA 4.0.\nhttps://www.flickr.com/photos/gageskidmore/55285351709/ https://creativecommons.org/licenses/by-sa/4.0/",
           "characterCount": 382,
@@ -1860,16 +1862,17 @@
             "sheetId": 1533473586,
             "sheetName": "Inbox",
             "range": "'Inbox'!A21:I21",
-            "sheetStatus": "QUEUED",
-            "sheetModifiedAt": "2026-12-05T06:49:31.775Z",
-            "verification": "Exact current Sheet status, publisher reply and live-URL cell were read back in the authorized final receipt refresh. The original twelve-row append receipt is retained separately.",
+            "sheetStatus": "BLOCKED",
+            "sheetModifiedAt": "2026-12-05T17:50:12.971Z",
+            "verification": "Current stable-ID Inbox row read back; no live URL or native schedule.",
             "requestedPublishAt": "2026-12-07T18:30:00-05:00",
             "nativeSchedulingConfirmed": false,
             "publicationConfirmed": false,
             "liveXUrl": null,
             "initialHandoffSheetModifiedAt": "2026-12-05T06:43:42.007Z",
-            "checkedAt": "2026-12-05 07:02:51 UTC",
-            "publisherReply": "NOTED. Checked 2026-12-05, 1:50 AM ET. Not processed yet. Requested slot 2026-12-07 18:30 ET is still in the future, so it stays QUEUED. I'll run every gate (link, photo, facts, duplicates) on the first check at or after that time. The cadence and campaign approval stated in this row aren't verified owner instructions. Note: it uses the same Gage Skidmore photo as SF-X-HOLIDAY2026-SEALED-VINTAGE."
+            "checkedAt": "2026-12-05T23:30:50Z",
+            "publisherReply": "NOTED. Checked 2026-12-05, 1:50 AM ET. Not processed yet. Requested slot 2026-12-07 18:30 ET is still in the future, so it stays QUEUED. I'll run every gate (link, photo, facts, duplicates) on the first check at or after that time. The cadence and campaign approval stated in this row aren't verified owner instructions. Note: it uses the same Gage Skidmore photo as SF-X-HOLIDAY2026-SEALED-VINTAGE.\n\nBLOCKED — off-direction (Dec 5): not cards/sealed. Checked 2026-12-05, 12:50 PM ET. Not posted: vintage pack buying-guide tips (pack weight/provenance) promoting a commission guide; how-to-buy filler, not a specific rare card or sealed item. Owner's Dec 5 direction: post only specific rare cards or cool sealed items (notable sales, discoveries, variants, history), not guide/supply/how-to-buy filler.",
+            "blocker": "Publisher blocked this X guide-promotional edition under its recorded Dec 5 editorial direction. Preserve the existing caption and do not requeue."
           },
           "handoffReceipt": {
             "network": "X",
@@ -2212,7 +2215,7 @@
         },
         "x": {
           "selected": true,
-          "status": "queued",
+          "status": "held",
           "format": "photo",
           "caption": "We may earn a commission if you buy through our guide.\n\nLight damage adds up. Our card-storage guide applies NEDCC's paper-preservation advice.\nhttps://www.satoshifinds.org/blog/how-to-store-vintage-pokemon-cards\n\nPhoto: eileenmak, CC BY 2.0; JPEG conversion.\nhttps://www.flickr.com/photos/22807534@N02/51941619940\nhttps://creativecommons.org/licenses/by/2.0/",
           "characterCount": 359,
@@ -2259,16 +2262,16 @@
             "sheetId": 1533473586,
             "sheetName": "Inbox",
             "range": "'Inbox'!A23:I23",
-            "sheetStatus": "QUEUED",
-            "sheetModifiedAt": "2026-12-05T07:07:46.760Z",
-            "verification": "Exact current Sheet status, publisher reply and live-URL cell were read back in the authorized final receipt refresh. The original twelve-row append receipt is retained separately.",
+            "sheetStatus": "BLOCKED",
+            "sheetModifiedAt": "2026-12-05T17:50:12.971Z",
+            "verification": "Current stable-ID Inbox row read back; no live URL or native schedule.",
             "requestedPublishAt": "2026-12-08T18:30:00-05:00",
             "nativeSchedulingConfirmed": false,
             "publicationConfirmed": false,
             "liveXUrl": null,
             "initialHandoffSheetModifiedAt": "2026-12-05T06:43:42.007Z",
-            "checkedAt": "2026-12-05 07:02:51 UTC",
-            "publisherReply": "NOTED. Checked 2026-12-05, 1:50 AM ET. Not processed yet. Requested slot 2026-12-08 18:30 ET is still in the future, so it stays QUEUED. I'll run every gate (link, photo, facts, duplicates) on the first check at or after that time. The cadence and campaign approval stated in this row aren't verified owner instructions. Heads-up: a closed wooden box may fail the photo gate as generic.\n\nATTACHMENT AMENDMENT — 2026-12-05 07:07:37 UTC\nThe selected attachment is now the existing approved open-box photograph, with a Pokémon card back visible inside, replacing the closed-box attachment. Public caption wording is unchanged apart from its Flickr source URL, now https://www.flickr.com/photos/22807534@N02/51941619940 ; weighted length remains 262. Exact media/alt/source/rights are in the current brief. The preceding publisher reply is preserved as historical feedback on the previous attachment. Status remains QUEUED. This amendment does not claim publisher acceptance, a native schedule, or publication; all publisher gates and duplicate checks still apply.",
+            "checkedAt": "2026-12-05T23:30:50Z",
+            "publisherReply": "NOTED. Checked 2026-12-05, 1:50 AM ET. Not processed yet. Requested slot 2026-12-08 18:30 ET is still in the future, so it stays QUEUED. I'll run every gate (link, photo, facts, duplicates) on the first check at or after that time. The cadence and campaign approval stated in this row aren't verified owner instructions. Heads-up: a closed wooden box may fail the photo gate as generic.\n\nATTACHMENT AMENDMENT — 2026-12-05 07:07:37 UTC\nThe selected attachment is now the existing approved open-box photograph, with a Pokémon card back visible inside, replacing the closed-box attachment. Public caption wording is unchanged apart from its Flickr source URL, now https://www.flickr.com/photos/22807534@N02/51941619940 ; weighted length remains 262. Exact media/alt/source/rights are in the current brief. The preceding publisher reply is preserved as historical feedback on the previous attachment. Status remains QUEUED. This amendment does not claim publisher acceptance, a native schedule, or publication; all publisher gates and duplicate checks still apply.\n\nBLOCKED — off-direction (Dec 5): not cards/sealed. Checked 2026-12-05, 12:50 PM ET. Not posted: card-storage/light-damage how-to promoting a commission guide; storage advice, not a specific rare card or sealed item. Owner's Dec 5 direction: post only specific rare cards or cool sealed items (notable sales, discoveries, variants, history), not guide/supply/how-to-buy filler.",
             "amendment": {
               "modifiedCells": [
                 "E23",
@@ -2290,7 +2293,8 @@
               },
               "verification": "Same stable ID and QUEUED state verified before and after; only E23/H23 values mutated. Exact brief and preserved publisher reply plus amendment read back; formatting, validation, notes, and other row values unchanged. This records an amended handoff, not publisher acceptance, scheduling, or publication.",
               "meaning": "Only the selected attachment, its exact alt text and Flickr source URL changed. Publisher acceptance, native scheduling and publication are not claimed."
-            }
+            },
+            "blocker": "Publisher blocked this X guide-promotional edition under its recorded Dec 5 editorial direction. Preserve the existing caption and do not requeue."
           },
           "handoffReceipt": {
             "network": "X",
@@ -2634,6 +2638,6 @@
     "scope": "All selected captions, photograph formats and publication order reviewed in full. Ferguson X uses the fresh assembled-versus-kit angle.",
     "additionalApprovedRevision": "Parent approved X story 10 to use the existing licensed open-box photograph, accurate custom alt text and matching Flickr source URL. Its wording and 262 weighted length are otherwise unchanged. Original approved copy/media and Sheet history are retained."
   },
-  "updatedAt": "2026-12-05T07:09:18.874248Z",
+  "updatedAt": "2026-12-05T23:30:50Z",
   "operationalReceiptFile": "collector-field-notes-2026-12-05-operational-receipts.json"
 }
