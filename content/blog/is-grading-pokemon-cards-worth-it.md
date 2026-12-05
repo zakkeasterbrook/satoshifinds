@@ -134,6 +134,8 @@ For a concrete search exercise, compare [1999 Base Set Unlimited Pikachu 58/102 
 
 Use the [slab verification checklist](/blog/how-to-verify-psa-graded-pokemon-cards-before-buying) before purchasing. Buying an existing grade removes uncertainty about what grade is displayed; you still need to assess the particular item, seller and transaction terms.
 
+If you are buying a present rather than submitting a card, compare the [PSA 7, 8, 9 and 10 Pokémon gift guide](/blog/psa-7-vs-8-vs-9-vs-10-pokemon-gifts) for condition and label differences, or use the [eight vintage Pokémon Christmas gift picks](/blog/vintage-pokemon-christmas-gifts) for specific printings and dated sales. Check the actual seller's delivery estimate rather than relying on a grading turnaround estimate.
+
 ## Before you submit
 
 Confirm the exact issue is eligible, save its condition photographs, complete the cost worksheet and read the grader's current packing instructions. PSA's [shipping guide](https://www.psacard.com/info/shipguide) specifies clear penny sleeves and semi-rigid holders, with cards arranged in submission order. Use the current guide and your own submission paperwork for the complete requirements.
