@@ -1,3 +1,4 @@
+import { socialMonths } from "../lib/social-posts";
 import type { MetadataRoute } from "next";
 
 import { getVisibleBlogPosts, getVisibleTags, isIndexableTag } from "../lib/blog";
@@ -124,7 +125,8 @@ export default function sitemap(): MetadataRoute.Sitemap {
 
   const pages: Array<{ path: string; lastModified?: Date }> = [
     { path: "/", lastModified: latestDate(shoppingPickDate, sourceLastModified("src/app/page.tsx", "src/components/HomeShoppingPicks.tsx", "src/components/HomeShoppingPicks.module.css")) },
-    { path: "/start", lastModified: sourceLastModified("src/app/start/page.tsx", "src/components/SocialStart.tsx") },
+    { path: "/start", lastModified: sourceLastModified("src/app/start/page.tsx", "src/components/SocialStart.tsx", "src/data/social-posts.json") },
+    ...socialMonths.map((month) => ({ path: `/start/posts/${month}`, lastModified: sourceLastModified("src/data/social-posts.json") })),
     { path: "/tools", lastModified: sourceLastModified("src/app/tools/page.tsx") },
     { path: "/tools/population", lastModified: sourceLastModified("src/app/tools/population/page.tsx", "src/lib/population-math.mjs") },
     { path: "/tools/buying-cost", lastModified: sourceLastModified("src/app/tools/buying-cost/page.tsx", "src/lib/buying-cost.mjs") },

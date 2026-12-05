@@ -37,7 +37,7 @@ export function siteJsonLd() {
         name: site.name,
         url: origin,
         logo: logoImageObject(),
-        sameAs: [site.x, site.instagram],
+        sameAs: [site.x, site.instagram, site.facebook],
       }),
       compact({
         "@type": "WebSite",
