@@ -1,0 +1,303 @@
+[
+  {
+    "id": "pokemon",
+    "title": "Pokémon cards",
+    "img": "/archive/pikachu/thumbs/P001.webp",
+    "credit": "Pikachu chip, P001",
+    "items": [
+      {
+        "label": "Pikachu Chip Shooter",
+        "href": "/pikachu/P001",
+        "summary": "The round No. 025 chip peeled off sheet four of Bandai’s Jumbo Carddass release."
+      },
+      {
+        "label": "KFC Dragonite",
+        "href": "/research/1998-kfc-pokemon",
+        "summary": "See the seven designs, their shared Pikachu back and the Kids’ Meal booklet that explains the game.",
+        "credit": "1998 KFC cards and booklet via Bulbagarden Archives. Editorial comparison by Satoshi Finds."
+      },
+      {
+        "label": "Red and green Pikachu",
+        "href": "/carddass/025",
+        "summary": "Compare the two fronts with the No. 025 reverse before looking up sales.",
+        "credit": "Reverse photograph from the JapanPokeDB red gallery, credited in the catalog.",
+        "sources": [
+          {
+            "label": "How to compare sold listings",
+            "href": "/blog/how-to-value-pokemon-cards-ebay-sold-listings"
+          }
+        ]
+      },
+      {
+        "label": "Pokémon Snap prize Pikachu",
+        "href": "/pikachu/P070",
+        "summary": "The card’s photo credit identifies Mina Akuhara’s winning Nintendo 64 close-up."
+      },
+      {
+        "label": "Kyushu No. 1 Trainer",
+        "href": "/pikachu/P101",
+        "summary": "The inscription records the winner’s placement and region in the summer 2000 event."
+      },
+      {
+        "label": "The English card back",
+        "href": "/blog/english-1st-edition-base-set#pack-art",
+        "summary": "See the card back and three Unlimited pack artworks. The photographs show separate examples.",
+        "credit": "Card scan by L. Nahar, M. S. Islam, M. Awrangjeb and R. Verhoeve, panel 4(d), extracted under CC BY 4.0. Wrapper photo by Gage Skidmore, CC BY-SA 4.0.",
+        "sources": [
+          {
+            "label": "Original card-corner study",
+            "href": "https://doi.org/10.1016/j.compind.2024.104187"
+          },
+          {
+            "label": "Wrapper photograph",
+            "href": "https://www.flickr.com/photos/gageskidmore/55285351709/"
+          },
+          {
+            "label": "CC BY 4.0",
+            "href": "https://creativecommons.org/licenses/by/4.0/"
+          },
+          {
+            "label": "CC BY-SA 4.0",
+            "href": "https://creativecommons.org/licenses/by-sa/4.0/"
+          }
+        ]
+      },
+      {
+        "label": "Three Base Set pack artworks",
+        "href": "/blog/english-1st-edition-base-set#pack-art",
+        "summary": "Find Charizard, Blastoise and Venusaur on the front row of a dealer’s Unlimited pack display.",
+        "credit": "Gage Skidmore, Pokémon packs, CC BY-SA 4.0. Full frame resized.",
+        "sources": [
+          {
+            "label": "Original photograph",
+            "href": "https://www.flickr.com/photos/gageskidmore/55285351709/"
+          },
+          {
+            "label": "CC BY-SA 4.0",
+            "href": "https://creativecommons.org/licenses/by-sa/4.0/"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "one-piece",
+    "title": "One Piece cards",
+    "img": "/_projects/1999-bandai-one-piece/assets/scans/c01_psa_front.webp",
+    "credit": "C01 Luffy, PSA specimen 148671360",
+    "items": [
+      {
+        "label": "Pandaman’s first-turn rule",
+        "href": "/research/1999-bandai-one-piece/cards/c-j3",
+        "summary": "Inspect both sides of Bandai’s C-J3 and read what a player must reveal to keep Pandaman on the field.",
+        "credit": "Front and reverse from MKA-Japan, eBay listing 800499965743.",
+        "sources": [
+          {
+            "label": "Original listing",
+            "href": "https://www.ebay.com/itm/800499965743"
+          }
+        ]
+      },
+      {
+        "label": "Luffy’s movie ticket promo",
+        "href": "/research/1999-bandai-one-piece/cards/s-t1",
+        "summary": "The S-T1 card has a 1999 imprint. The film event opened in March 2000.",
+        "credit": "Front and reverse from Yahoo! Flea Market, listing z551066956.",
+        "sources": [
+          {
+            "label": "Original listing",
+            "href": "https://paypayfleamarket.yahoo.co.jp/item/z551066956"
+          }
+        ]
+      },
+      {
+        "label": "C01 prism Luffy",
+        "href": "/luffy-files/cards/hb-c01-tcgset1",
+        "summary": "Compare the front and back of PSA specimen 148671360 and check what a population count tells you.",
+        "credit": "PSA specimen photographs for certificate 148671360, credited on the research plate.",
+        "sources": [
+          {
+            "label": "Population calculator",
+            "href": "/tools/population"
+          },
+          {
+            "label": "Specimen certificate",
+            "href": "https://www.psacard.com/cert/148671360"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "games-toys",
+    "title": "Games and toys",
+    "img": "/images/blog/first-lego-sets-automatic-binding-bricks-history/kiddicraft-vs-lego-brick-johnnysworld.jpg",
+    "credit": "Kiddicraft and LEGO bricks, JohnnysWorld (CC0)",
+    "items": [
+      {
+        "label": "Tiger’s German Pokédex",
+        "href": "https://commons.wikimedia.org/wiki/File:Pokedex-German.jpg",
+        "summary": "See the German-language electronic Pokédex, its buttons and display in the original photograph.",
+        "credit": "Grandy02, Pokedex-German, CC BY-SA 3.0. The source photograph includes blurred label details.",
+        "sources": [
+          {
+            "label": "CC BY-SA 3.0",
+            "href": "https://creativecommons.org/licenses/by-sa/3.0/"
+          }
+        ]
+      },
+      {
+        "label": "The Nagoya vending machine",
+        "href": "/blog/1996-bandai-carddass-pokemon-collectors-guide",
+        "summary": "Compare the 2023 Nagoya vending-machine photograph with the earlier Bandai Carddass releases.",
+        "credit": "KKPCW (Kyu3), Pokémon Trading Card Vending machine, CC BY-SA 4.0. Resized.",
+        "sources": [
+          {
+            "label": "Nagoya machine photograph",
+            "href": "https://commons.wikimedia.org/wiki/File:Pok%C3%A9mon_Trading_Card_Vending_machine.jpg"
+          },
+          {
+            "label": "CC BY-SA 4.0",
+            "href": "https://creativecommons.org/licenses/by-sa/4.0/"
+          }
+        ]
+      },
+      {
+        "label": "Nintendo e-Reader",
+        "href": "https://commons.wikimedia.org/wiki/File:Nintendo_Card_eReader.jpg",
+        "summary": "Look at the Game Boy Advance, its attached reader and the spread of printed e-Cards.",
+        "credit": "Flipperwald Gespud, Nintendo Card eReader, CC BY-SA 3.0. Composition retained.",
+        "sources": [
+          {
+            "label": "CC BY-SA 3.0",
+            "href": "https://creativecommons.org/licenses/by-sa/3.0/"
+          }
+        ]
+      },
+      {
+        "label": "LEGO’s wooden trains",
+        "href": "/blog/first-lego-sets-automatic-binding-bricks-history",
+        "summary": "Follow the wooden trains, an early Automatic Binding Bricks house and the changing brick underside.",
+        "credit": "Wooden trains by Leif Jørgensen and ABB house by Chartep, both CC BY-SA 4.0. Brick comparison by JohnnysWorld, CC0.",
+        "sources": [
+          {
+            "label": "Wooden trains",
+            "href": "https://commons.wikimedia.org/wiki/File:History_Collection_of_Lego_House_03.jpg"
+          },
+          {
+            "label": "Automatic Binding Bricks",
+            "href": "https://commons.wikimedia.org/wiki/File:ABB_bricks_B.jpg"
+          },
+          {
+            "label": "Brick comparison",
+            "href": "https://commons.wikimedia.org/wiki/File:Kiddicraft_Lego_Comparison_Detail.jpg"
+          },
+          {
+            "label": "CC BY-SA 4.0",
+            "href": "https://creativecommons.org/licenses/by-sa/4.0/"
+          },
+          {
+            "label": "CC0",
+            "href": "https://creativecommons.org/publicdomain/zero/1.0/"
+          }
+        ]
+      },
+      {
+        "label": "Kiddicraft and LEGO bricks",
+        "href": "/blog/first-lego-sets-automatic-binding-bricks-history",
+        "summary": "The hollow, slotted and tube-backed bricks show three different construction details.",
+        "credit": "JohnnysWorld, Kiddicraft Lego Comparison Detail, CC0.",
+        "sources": [
+          {
+            "label": "Original photograph",
+            "href": "https://commons.wikimedia.org/wiki/File:Kiddicraft_Lego_Comparison_Detail.jpg"
+          },
+          {
+            "label": "CC0",
+            "href": "https://creativecommons.org/publicdomain/zero/1.0/"
+          }
+        ]
+      },
+      {
+        "label": "Gold and Silver cartridge backs",
+        "href": "https://commons.wikimedia.org/wiki/File:Pok%C3%A9mon_Gold_and_Silver.jpg",
+        "summary": "Look at both Game Boy cartridge shells in the original photograph.",
+        "credit": "Artistosteles, Pokémon Gold and Silver, CC BY-SA 4.0.",
+        "sources": [
+          {
+            "label": "CC BY-SA 4.0",
+            "href": "https://creativecommons.org/licenses/by-sa/4.0/"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "buying-storage",
+    "title": "Buying and storage",
+    "img": "/images/blog/pokemon-gifts-for-kids-2026/pokemon-cards-and-sets.jpg",
+    "credit": "Pokémon shop display, Fernando Martello (CC BY-SA 4.0)",
+    "items": [
+      {
+        "label": "Sleeves and magnetic holders",
+        "href": "/blog/what-size-one-touch-for-pokemon-cards",
+        "summary": "Compare a flexible sleeve with the packaged 55pt ONE-TOUCH holder and check the fit for your card.",
+        "credit": "Sleeved playing card by Lord Belbury, CC BY-SA 4.0. Ultra PRO holder photograph by shop8447, CC0.",
+        "sources": [
+          {
+            "label": "Sleeve photograph",
+            "href": "https://commons.wikimedia.org/wiki/File:Sleeved_playing_card.jpg"
+          },
+          {
+            "label": "Holder photograph",
+            "href": "https://www.flickr.com/photos/185514373@N06/49062632027/"
+          },
+          {
+            "label": "CC BY-SA 4.0",
+            "href": "https://creativecommons.org/licenses/by-sa/4.0/"
+          },
+          {
+            "label": "CC0",
+            "href": "https://creativecommons.org/publicdomain/zero/1.0/"
+          }
+        ]
+      },
+      {
+        "label": "The wooden Poké Ball box",
+        "href": "/blog/how-to-store-vintage-pokemon-cards",
+        "summary": "See the inlaid lid and interior, then compare the fit with the holders you use.",
+        "credit": "eileenmak, Pokemon cards box, outside and inside photographs, CC BY 2.0. Resized.",
+        "sources": [
+          {
+            "label": "Closed box",
+            "href": "https://www.flickr.com/photos/22807534@N02/51941088323/"
+          },
+          {
+            "label": "Open box",
+            "href": "https://www.flickr.com/photos/22807534@N02/51941619940/"
+          },
+          {
+            "label": "CC BY 2.0",
+            "href": "https://creativecommons.org/licenses/by/2.0/"
+          }
+        ]
+      },
+      {
+        "label": "Pokémon Christmas gifts",
+        "href": "/gifts",
+        "summary": "Choose a first deck, packs to open or a collector gift, with photographs of the products.",
+        "credit": "Store display by Fernando Martello, Pokemon cards and sets, CC BY-SA 4.0.",
+        "sources": [
+          {
+            "label": "Original store photograph",
+            "href": "https://commons.wikimedia.org/wiki/File:Pokemon_cards_and_sets.jpg"
+          },
+          {
+            "label": "CC BY-SA 4.0",
+            "href": "https://creativecommons.org/licenses/by-sa/4.0/"
+          }
+        ]
+      }
+    ]
+  }
+]
