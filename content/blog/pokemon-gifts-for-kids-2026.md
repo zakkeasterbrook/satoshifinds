@@ -151,6 +151,12 @@ Enter the two checkout totals in our [30th Celebration price-per-pack calculator
 
 **Buy a single card when the exact Pokémon or artwork matters.** Ask for a photo or the card number so you can match the version, language and condition. A child asking for one Pikachu card may not mean every Pikachu card. Compare [Pikachu singles on eBay]({{EBAY:Pokemon Pikachu single card English}}) or [TCGplayer]({{AFFILIATE:TCGPLAYER}}), and read our [sold-price comparison guide](/blog/how-to-value-pokemon-cards-ebay-sold-listings) before paying a premium. For an expensive graded card, use the [PSA slab checklist](/blog/how-to-verify-psa-graded-pokemon-cards-before-buying).
 
+### When the gift is one special graded card
+
+If the child wants a card to display, ask for the exact card and whether they care about the grade on the label. Our [vintage Pokémon Christmas gift guide](/blog/vintage-pokemon-christmas-gifts) helps you build a shortlist; the [PSA 7, 8, 9 and 10 buying guide](/blog/psa-7-vs-8-vs-9-vs-10-pokemon-gifts) explains how to compare the condition labels and the actual copies before choosing a gift.
+
+For an older sealed pack, use the separate [vintage booster-pack buying guide](/blog/vintage-pokemon-booster-pack-buying-guide). Decide with the recipient whether the present is the unopened pack or the experience of opening it before spending a collector's budget.
+
 ## Storage gifts: check what fits
 
 A binder or sleeves can solve a real problem for a child whose cards are loose in a drawer. The [ECLIPSE 9-Pocket PRO-BINDER]({{AFFILIATE:ULTRAPRO:https://ultrapro.com/products/eclipse-9-pocket-pro-binder-jet-black}}) has built-in side-loading pockets; Ultra PRO states a capacity of 360 cards in its Deck Protector sleeves. Separate [3-hole binder pages]({{AFFILIATE:ULTRAPRO:https://ultrapro.com/products/platinum-series-9-pocket-pages-25ct-for-standard-size-cards}}) belong in a compatible ring binder, not in that fixed-page product.

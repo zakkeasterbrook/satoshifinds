@@ -32,8 +32,8 @@ export default function DecemberGiftDesk({ placement }: { placement: string }) {
     <section className={`wrap ${styles.section}`} aria-labelledby={headingId}>
       <header className={styles.header}>
         <div><p className={styles.eyebrow}>DECEMBER GIFT DESK</p><h2 id={headingId}>What kind of Pokémon gift would they enjoy?</h2>
-          <p className={styles.intro}>Start with <Link href="/blog/pokemon-gifts-for-kids-2026">the guide for kids</Link> or <Link href="/blog/pokemon-gifts-for-adult-collectors">the guide for adult collectors</Link>. If they want packs, compare the contents and the delivered price before choosing a box.</p></div>
-        <Link href="/gifts" className={styles.browse}>Explore all Christmas gifts</Link>
+          <p className={styles.intro}>Start with <Link href="/blog/vintage-pokemon-christmas-gifts">vintage cards and graded Christmas gifts</Link>, <Link href="/blog/pokemon-gifts-for-kids-2026">the guide for kids</Link> or <Link href="/blog/pokemon-gifts-for-adult-collectors">the guide for adult collectors</Link>. Match the card, edition and grade, or compare the contents and delivered price of a sealed box.</p></div>
+        <Link href="/blog/vintage-pokemon-christmas-gifts" className={styles.browse}>Explore vintage Christmas gifts</Link>
       </header>
       {(hasEbay || hasAmazon) && <p className={styles.disclosure}>{hasAmazon ? "As an Amazon Associate I earn from qualifying purchases. " : ""}{hasEbay ? "We may earn a commission from purchases through our eBay links. " : ""}<Link href="/affiliate-disclosure">How our links work</Link>.</p>}
       <p className={styles.swipe}>Swipe to compare three gift ideas.</p>

@@ -5,6 +5,7 @@ import Link from "next/link";
 import GiftProductCard from "../../components/GiftProductCard";
 import JsonLd from "../../components/JsonLd";
 import PackPriceComparison from "../../components/PackPriceComparison";
+import VintageGiftShelf from "../../components/VintageGiftShelf";
 import styles from "../../components/GiftGuide.module.css";
 import { getVisibleBlogPosts, type BlogPost } from "../../lib/blog";
 import { getGiftGuidePosts } from "../../lib/gifts.mjs";
@@ -17,7 +18,7 @@ import giftProducts from "../../../data/gift-products.json";
 export const revalidate = 3600;
 
 const title = "Pokémon Christmas Gifts for Kids & Adults";
-const description = "Choose a first Pokémon game, a pack-opening gift or the exact card an adult collector wants. Compare delivered prices per pack and find free gift ideas.";
+const description = "Find Pokémon Christmas gifts for kids and adult collectors: vintage cards, PSA 7–10 comparisons, sealed packs, beginner games and practical buying guides.";
 export const metadata: Metadata = pageMetadata({ title, description, path: "/gifts" });
 
 const anniversaryIds = ["30th-mini-tin", "30th-booster-bundle", "30th-sylveon-box", "30th-greninja-box", "30th-elite-trainer-box", "30th-binder-collection"];
@@ -26,8 +27,10 @@ const hero = imageRights.images.find((image) => image.file === "/images/blog/pok
 const adultGuide = "/blog/pokemon-gifts-for-adult-collectors";
 const packOptions = giftProducts.products.filter((item) => anniversaryIds.includes(item.id) && item.packCount > 0)
   .map((item) => ({ id: item.id, name: item.shortName.replace(/^30th Celebration /, ""), packs: item.packCount }));
-const guideOrder = ["pokemon-gifts-for-kids-2026", "pokemon-gifts-for-adult-collectors", "pokemon-30th-celebration-gift-guide-2026", "last-minute-pokemon-gifts-2026"];
+const guideOrder = ["vintage-pokemon-christmas-gifts", "psa-7-vs-8-vs-9-vs-10-pokemon-gifts", "vintage-pokemon-booster-pack-buying-guide", "pokemon-gifts-for-kids-2026", "pokemon-gifts-for-adult-collectors", "pokemon-30th-celebration-gift-guide-2026", "last-minute-pokemon-gifts-2026"];
 const faqs = [
+  { question: "Is a PSA 7, 8 or 9 Pokémon card a good Christmas gift?", answer: "It can be, especially for a vintage card the recipient wants. PSA 7 is Near Mint, PSA 8 is Near Mint–Mint and PSA 9 is Mint. PSA 10 is Gem Mint, but the highest grade is not essential for a thoughtful gift. Match the exact printing, inspect the offered card and compare sales for the same grade. Our vintage gift picks show dated examples and explain the editions." },
+  { question: "Should I choose a graded card or a vintage sealed pack for a collector?", answer: "Choose an identified graded card when they want a particular Pokémon or printing. A vintage pack suits someone who values the sealed packaging or knowingly wants an opening experience with unknown contents. Ask whether they intend to keep it sealed. Compare edition, artwork, condition and provenance; a pack's grade or weight does not guarantee a particular card inside. Our vintage pack guide includes dated sales and a discussion of a $1,200–$1,500 budget." },
   { question: "What is a good Pokémon gift for a beginner?", answer: "For someone who wants to learn to play, start by comparing Battle Academy. The 2024 edition includes three complete decks, a board and tutorials. Booster packs and Elite Trainer Boxes do not provide a complete ready-to-play deck." },
   { question: "Which 30th Celebration gift should I compare first?", answer: "For a small pack-opening gift, compare the two-pack Mini Tin. For packs alone, compare the six-pack Booster Bundle. For a Sylveon or Greninja fan, consider the matching ex Box. The standard Elite Trainer Box adds sleeves and storage to nine packs." },
   { question: "What can I give a Pokémon collector who already has a lot of cards?", answer: "Ask for a photo of one empty binder pocket and a reference picture of the card that belongs there. Match the language, number, artwork and finish before comparing offers. If they prefer to pick their own copy, give them a trip to a local card shop together." },
@@ -73,9 +76,10 @@ export default function GiftsPage() {
       <div className={styles.heroCopy}>
         <p className={styles.eyebrow}>THE CHRISTMAS EDIT / 2026</p>
         <h1 id="gift-title">Pokémon gifts for<br /><em>Christmas 2026.</em></h1>
-        <p className={styles.deck}>Would they rather play a game with you, open packs together, or fill one empty pocket in their binder? Start with what they enjoy.</p>
+        <p className={styles.deck}>A vintage favorite in a graded holder, a sealed pack with history, or a first game together. Start with what they enjoy, then compare the exact card, edition and grade.</p>
         <div className={styles.actions}>
-          <Link className={styles.primary} href="/blog/pokemon-gifts-for-kids-2026">Choose a gift for a child</Link>
+          <a className={styles.primary} href="#vintage-gifts">Compare vintage and graded gifts</a>
+          <Link className={styles.textLink} href="/blog/pokemon-gifts-for-kids-2026">Choose a gift for a child</Link>
           <Link className={styles.textLink} href={adultGuide}>Choose for an adult collector</Link>
           <Link className={styles.textLink} href="/blog/last-minute-pokemon-gifts-2026">Need a last-minute gift?</Link>
         </div>
@@ -88,11 +92,14 @@ export default function GiftsPage() {
     </section>
 
     <nav className={`wrap ${styles.chooser}`} aria-label="Choose a Pokémon gift">
+      <a href="#vintage-gifts"><span>THE VINTAGE FAN</span><strong>Choose a vintage favorite.</strong><small>Real card photos, exact editions and PSA grades</small></a>
       <a href="#play"><span>THE PLAYER</span><strong>Give them a game.</strong><small>Ready-to-play decks and beginner options</small></a>
       <a href="#30th-celebration"><span>THE PACK OPENER</span><strong>Give them a surprise.</strong><small>Compare tins, bundles and boxes</small></a>
       <Link href={adultGuide}><span>THE COLLECTOR</span><strong>Fill a binder gap.</strong><small>Match the exact card, printing and condition</small></Link>
       <a href="#price-per-pack"><span>THE GIFT GIVER</span><strong>Compare two offers.</strong><small>Work out what each pack costs</small></a>
     </nav>
+
+    <VintageGiftShelf />
 
     <section className={`wrap ${styles.section}`} id="ages" aria-labelledby="recipient-title">
       <div className={styles.sectionHead}><div><p className={styles.eyebrow}>A GIFT THAT FITS THE PERSON</p><h2 id="recipient-title">Ask one good question.</h2></div></div>

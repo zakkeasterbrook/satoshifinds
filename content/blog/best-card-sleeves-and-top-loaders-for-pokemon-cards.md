@@ -11,6 +11,8 @@ heroAlt: "A single playing card inside a clear plastic sleeve on a wooden table"
 ---
 **Short version.** Put every card you care about in a soft polypropylene sleeve first, then add a rigid or semi-rigid holder only when you need to carry, ship or display it. Both BCW and Ultra PRO make solid, inexpensive versions of each layer. The one real trade-off is rigid PVC: it is fine for short-term handling, but conservation sources say it can degrade into an acid over time, so it is a poor choice for decades-long storage. Below is what each maker states about its own products, with prices and dates so you can check them.
 
+Buying protection alongside a Christmas present? Choose the card and the way the recipient wants to keep it first. Our [vintage Pokémon gift guide](/blog/vintage-pokemon-christmas-gifts) helps with the card choice, while the [graded-card gift guide](/blog/psa-7-vs-8-vs-9-vs-10-pokemon-gifts) explains the labels you may encounter. Bring the dimensions of the card or its existing holder to the comparisons below so the accessories fit the gift.
+
 ## First, the size you are buying for
 
 A standard trading card is 2½ × 3½ inches (63.5 × 88.9 mm), according to [Ultra PRO's toploader page](https://ultrapro.com/products/3-inch-x-4-inch-clear-regular-toploaders-25ct-for-standard-size-cards). Every product below is built around that size, so check the listed *interior* dimensions rather than the pack name. Thicker items need a thicker holder, covered below.

@@ -40,11 +40,15 @@ Open the red and green examples side by side, then turn them over in the archive
 
 If the only red examples within budget have creases the recipient would dislike, put a photograph of their *own* green card into a holiday note and plan a trip to look for its partner together. If you find a suitable copy, compare it with other red fronts in similar condition. [Compare sold red Pikachu No. 025 listings]({{EBAY_SOLD:1996 Bandai Carddass Pokemon Pikachu 025 red Japanese}}) · [Browse available red Pikachu No. 025 listings]({{EBAY:1996 Bandai Carddass Pokemon Pikachu 025 red Japanese}})
 
+If their wish list is broader than one missing card, start with our [vintage Pokémon Christmas gift shortlist](/blog/vintage-pokemon-christmas-gifts). Use it to agree on the character and exact printing, then compare [PSA 7, 8, 9 and 10 and the other grading labels](/blog/psa-7-vs-8-vs-9-vs-10-pokemon-gifts) before deciding how much of the gift budget to spend on condition.
+
 ## For someone who wants packs, choose the opening experience
 
 A collector who likes surprises may be delighted to open the **30th Celebration Booster Bundle** with you. It contains six anniversary packs. Pokémon says each of these packs contains one of 30 Pikachu designs. You can promise six packs to open together. Which Pikachu designs appear, and whether any repeat, are part of the surprise. Someone hunting a particular one of the 30 can give you that card's number instead. [Pokémon's Booster Bundle contents](https://www.pokemon.com/us/pokemon-tcg/product-gallery/30th-celebration-booster-bundle) · [Compare anniversary boxes and their contents](/blog/pokemon-30th-celebration-gift-guide-2026)
 
 If the recipient saves sealed boxes, ask which edition they collect and leave it sealed for them. For a mailed gift, check the retailer's delivery estimate for your ZIP code and allow room for protective shipping around the display box. If you're both opening it immediately, packaging pride may be a much smaller part of what you're paying for.
+
+For a vintage pack, our [sealed booster-pack buying guide](/blog/vintage-pokemon-booster-pack-buying-guide) walks through the listing details, provenance questions and price comparisons to investigate. Ask whether they want to preserve the wrapper and seal or open the pack together, then choose the exact set and artwork around that answer.
 
 ## What works if you don't know their wish list?
 

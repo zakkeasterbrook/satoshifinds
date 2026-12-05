@@ -22,6 +22,8 @@ You have found a database record. You still need to connect that record to the o
 
 This guide gives you a practical way to organize those checks. It cannot authenticate a particular card remotely. The useful outcome is a documented buying decision, with unresolved questions visible before you pay.
 
+Still choosing which card or grade to buy? Start with our [vintage Pokémon gift shortlist](/blog/vintage-pokemon-christmas-gifts) and [PSA 7, 8, 9 and 10 comparison](/blog/psa-7-vs-8-vs-9-vs-10-pokemon-gifts). Once you have an exact candidate, use the checks below on the actual listing before you pay.
+
 ## Start with an independent certification check
 
 Open [PSA's certification page](https://www.psacard.com/cert) yourself and enter the number. Use the official site, even when a seller has supplied a screenshot of a successful result.

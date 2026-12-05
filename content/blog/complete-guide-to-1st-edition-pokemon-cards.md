@@ -20,6 +20,8 @@ For the complete English set, enter our [English 1st Edition Base Set museum](/b
 
 It is the opening piece of our series on 1st Edition and special-edition Pokémon. It deliberately does not repeat our other guides. For counterfeits and altered cards, read [how to spot fake vintage Pokémon cards](/blog/how-to-spot-fake-vintage-pokemon-cards). For Japanese promos such as the Pikachu Illustrator, see the [vintage Japanese Pokémon promo price guide](/blog/vintage-japanese-pokemon-promo-price-guide). For the 1996 Bandai vending cards that came before the card game, see our [Carddass collector's guide](/blog/1996-bandai-carddass-pokemon-collectors-guide).
 
+Shopping for a present? Our [vintage Pokémon Christmas gift guide](/blog/vintage-pokemon-christmas-gifts) turns the printing details into a buying shortlist, and the [PSA 7, 8, 9 and 10 comparison](/blog/psa-7-vs-8-vs-9-vs-10-pokemon-gifts) helps you choose a condition level. If the gift is an unopened pack, read the [vintage booster-pack buying guide](/blog/vintage-pokemon-booster-pack-buying-guide) alongside this card-identification reference.
+
 ## Contents
 
 1. What "1st Edition" means

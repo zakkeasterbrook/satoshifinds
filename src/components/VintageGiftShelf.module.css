@@ -1,0 +1,64 @@
+.section { padding-block: 62px 12px; color: var(--ink); }
+.header { display: flex; align-items: end; justify-content: space-between; gap: 28px; margin-bottom: 24px; }
+.eyebrow { margin: 0 0 16px; color: #405a47; font-size: .875rem; font-weight: 700; letter-spacing: .12em; }
+.header h2 { margin: 0; font: clamp(2.2rem, 3.6vw, 3.3rem)/1.1 Georgia, serif; letter-spacing: -.025em; }
+.intro { max-width: 42em; margin: 20px 0 0; color: #4a5c49; font-size: 1.05rem; line-height: 1.7; }
+.guideLinks { display: grid; gap: 12px; max-width: 19rem; flex-shrink: 0; }
+.guideLinks a, .packActions a, .searchNote a, .disclosure a { color: #294e3b; text-underline-offset: 4px; }
+.guideLinks a { font-size: 1rem; font-weight: 600; line-height: 1.6; }
+.disclosure, .photoNote, .searchNote { color: #4a5c49; font-size: .875rem; line-height: 1.7; }
+.disclosure { margin: 0 0 12px; }
+.photoNote { max-width: 72em; margin: 0 0 24px; padding: 15px 18px; border-left: 3px solid #8da388; background: #eef1e6; }
+.grid { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 20px; }
+.card { min-width: 0; display: flex; flex-direction: column; border: 1px solid #cbd4c2; background: #fcfaf3; }
+.cardHeader { padding: 23px 20px 0; }
+.card h3 { margin: 0 0 12px; font: 1.55rem/1.2 Georgia, serif; letter-spacing: -.015em; }
+.identity { margin: 0 0 18px; font-size: .875rem; color: #4a5c49; line-height: 1.6; }
+.photo { --product-photo-height: 16rem; --product-photo-padding: .75rem; margin-inline: 20px; }
+.cardBody { display: flex; flex: 1; flex-direction: column; padding: 0 20px 23px; }
+.reason { margin: 0 0 20px; color: #405344; font-size: 1rem; line-height: 1.7; }
+.priceReference { margin-top: auto; padding-block: 15px; border-block: 1px solid #d8dfcf; }
+.referenceLabel { margin: 0 0 5px; color: #405a47; font-size: .875rem; font-weight: 600; line-height: 1.5; }
+.referencePrice { margin: 0 0 8px; color: #284b38; font: 1.8rem/1.25 Georgia, serif; }
+.referencePrice span { font: .875rem/1.5 var(--font-sans, sans-serif); }
+.referenceDetails { margin: 0; font-size: .875rem; line-height: 1.65; color: #53624d; }
+.referenceDetails a { color: #294e3b; text-underline-offset: 3px; }
+.gradeOptions { padding-top: 18px; }
+.gradeControl { display: grid; gap: 8px; }
+.gradeControl label { font-size: .875rem; font-weight: 700; color: #304c39; line-height: 1.5; }
+.gradeControl select { width: 100%; min-height: 48px; box-sizing: border-box; padding: 10px; border: 1px solid #7b8a7b; border-radius: 3px; background: #fff; color: #223b2c; font: inherit; font-size: 1rem; }
+.gradeNote { min-height: 5.1em; margin: 12px 0; color: #53624d; font-size: .875rem; line-height: 1.7; }
+.gradeActions { display: grid; gap: 9px; }
+.gradeActions a { display: flex; min-height: 46px; align-items: center; justify-content: center; padding: 10px 12px; border: 1px solid #234e3c; border-radius: 3px; color: #234e3c; background: #fff; text-align: center; text-decoration: none; font-size: 1rem; font-weight: 700; line-height: 1.5; }
+.gradeActions a:first-child { background: #234e3c; color: #fffdf3; }
+.gradeActions a:hover { text-decoration: underline; text-underline-offset: 3px; }
+.gradeActions a:first-child:hover { background: #163d2c; }
+.searchNote { max-width: 75em; margin: 22px 0 0; }
+.packPath { display: grid; grid-template-columns: minmax(220px, .65fr) minmax(0, 1.35fr); gap: 36px; align-items: center; border: 1px solid #cbd4c2; margin-top: 34px; padding: 28px; background: #e9eddf; }
+.packPhoto { min-width: 0; }
+.packPhoto .photo { margin: 0; --product-photo-height: 17rem; }
+.packCopy h3 { margin: 0; font: clamp(1.8rem, 2.6vw, 2.4rem)/1.15 Georgia, serif; letter-spacing: -.02em; }
+.packCopy > p:not(.eyebrow) { font-size: 1rem; color: #405344; line-height: 1.7; }
+.packCopy > .packNote { font-size: .875rem; }
+.packGuide { display: inline-flex; align-items: center; justify-content: center; min-height: 48px; padding: 12px 18px; border: 1px solid #234e3c; border-radius: 3px; background: #234e3c; color: #fffdf3; font-size: 1rem; font-weight: 700; line-height: 1.5; text-align: center; text-decoration: none; }
+.packGuide:hover { background: #163d2c; }
+.packActions { display: flex; flex-wrap: wrap; gap: 12px 22px; margin-top: 18px; }
+.packActions a { min-height: 44px; display: inline-flex; align-items: center; font-size: 1rem; line-height: 1.5; }
+.section a:focus-visible, .gradeControl select:focus-visible { outline: 3px solid #a65935; outline-offset: 4px; }
+@media (max-width: 1150px) {
+  .grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 24px; }
+  .photo { --product-photo-height: 18rem; }
+}
+@media (max-width: 800px) {
+  .section { padding-top: 44px; }
+  .header { flex-direction: column; align-items: flex-start; }
+  .guideLinks { max-width: none; }
+  .packPath { grid-template-columns: minmax(180px, .75fr) minmax(0, 1.25fr); gap: 24px; padding: 22px; }
+}
+@media (max-width: 600px) {
+  .grid { grid-template-columns: 1fr; }
+  .cardHeader { padding-top: 22px; }
+  .gradeNote { min-height: 0; }
+  .packPath { grid-template-columns: 1fr; gap: 20px; }
+  .packGuide { width: 100%; box-sizing: border-box; }
+}
