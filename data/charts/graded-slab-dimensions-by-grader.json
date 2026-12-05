@@ -1,0 +1,44 @@
+{
+ "post": "best-way-to-display-graded-sports-cards",
+ "name": "graded-slab-dimensions-by-grader",
+ "type": "bar",
+ "png": true,
+ "title": "How wide is a graded slab? Standard holders by grader",
+ "subtitle": "Measured width of standard slabs in mm (sublabel: height × width × thickness), per PreGradeCards.",
+ "unit": "mm",
+ "bars": [
+  {
+   "label": "SGC",
+   "sublabel": "138.5 × 86.25 × 8.5 mm",
+   "value": 86.25,
+   "highlight": true
+  },
+  {
+   "label": "BGS",
+   "sublabel": "130.75 × 83 × 8.5 mm",
+   "value": 83
+  },
+  {
+   "label": "PSA",
+   "sublabel": "135.75 × 80.25 × 6.25 mm",
+   "value": 80.25
+  },
+  {
+   "label": "CGC",
+   "sublabel": "135 × 80.25 × 7.5 mm",
+   "value": 80.25
+  },
+  {
+   "label": "TAG",
+   "sublabel": "134.75 × 80 × 7.25 mm",
+   "value": 80
+  }
+ ],
+ "source": "Source: PreGradeCards caliper measurements, published Nov 5, 2026; read Dec 4, 2026.",
+ "note": "A display cut for PSA width won't take SGC or BGS.",
+ "alt": "Bar chart of measured standard slab widths by grader, per PreGradeCards (Nov 5, 2026): SGC 86.25 mm, BGS 83 mm, PSA 80.25 mm, CGC 80.25 mm, TAG 80 mm.",
+ "caption": "Original chart by Satoshi Finds, drawn from the measurements described in this article.",
+ "data_sources": [
+  "https://pregradecards.com/blog/graded-slab-dimensions-2026-psa-bgs-cgc-sgc-tag-fit-guide"
+ ]
+}

@@ -1,0 +1,66 @@
+{
+ "post": "1952-topps-baseball-cards-price-guide",
+ "name": "1952-topps-stars-psa-2",
+ "type": "bar",
+ "png": true,
+ "title": "1952 Topps stars in PSA 2: what they sell for",
+ "subtitle": "Median of up to five recent PSA 2 eBay sold rows, via PriceCharting (read Dec 4, 2026).",
+ "unit": "usd",
+ "bars": [
+  {
+   "label": "Jackie Robinson #312",
+   "sublabel": "High number",
+   "value": 15504.97,
+   "highlight": true
+  },
+  {
+   "label": "Ed Mathews #407",
+   "sublabel": "High number, last card",
+   "value": 5129.99
+  },
+  {
+   "label": "Willie Mays #261",
+   "sublabel": "Series 5",
+   "value": 4999.99
+  },
+  {
+   "label": "Roy Campanella #314",
+   "sublabel": "High number",
+   "value": 1700
+  },
+  {
+   "label": "Pee Wee Reese #333",
+   "sublabel": "High number",
+   "value": 1225
+  },
+  {
+   "label": "Yogi Berra #191",
+   "sublabel": "Series 4",
+   "value": 355
+  },
+  {
+   "label": "Andy Pafko #1",
+   "sublabel": "Card #1",
+   "value": 230
+  },
+  {
+   "label": "Duke Snider #37",
+   "sublabel": "Series 1",
+   "value": 125
+  }
+ ],
+ "source": "Source: eBay sold rows on PriceCharting's 1952 Topps card pages, read Dec 4, 2026.",
+ "note": "PSA 2 (Good). Most sales 2026; Reese sales Apr 2025–Apr 2026. Mantle #311 is in a separate guide.",
+ "alt": "Bar chart of median PSA 2 eBay sold prices for 1952 Topps stars to December 4, 2026: Jackie Robinson #312 $15,505, Ed Mathews #407 $5,130, Willie Mays #261 $5,000, Roy Campanella #314 $1,700, Pee Wee Reese #333 $1,225, Yogi Berra #191 $355, Andy Pafko #1 $230, Duke Snider #37 $125.",
+ "caption": "Original chart by Satoshi Finds, drawn from the dated eBay sold rows described in this article.",
+ "data_sources": [
+  "https://www.pricecharting.com/game/baseball-cards-1952-topps/jackie-robinson-312",
+  "https://www.pricecharting.com/game/baseball-cards-1952-topps/ed-mathews-407",
+  "https://www.pricecharting.com/game/baseball-cards-1952-topps/willie-mays-261",
+  "https://www.pricecharting.com/game/baseball-cards-1952-topps/roy-campanella-314",
+  "https://www.pricecharting.com/game/baseball-cards-1952-topps/pee-wee-reese-333",
+  "https://www.pricecharting.com/game/baseball-cards-1952-topps/yogi-berra-191",
+  "https://www.pricecharting.com/game/baseball-cards-1952-topps/andy-pafko-1",
+  "https://www.pricecharting.com/game/baseball-cards-1952-topps/duke-snider-37"
+ ]
+}

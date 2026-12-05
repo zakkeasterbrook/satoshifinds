@@ -95,3 +95,22 @@ Written December 4, 2026. Each post in this batch ships with **two original char
 | E26 | buy-one-piece-cards-from-japan | A Japanese and an English copy of the same One Piece card side by side | Owner photo | Need the cards | Owner (photo) |
 
 **Video embeds** in this batch are YouTube embeds recorded in `data/videos.json`; no video files are hosted.
+
+# Image requests: evergreen pipeline, batch 4 (Feb 6 to Feb 23, 2027 drafts)
+
+Written December 4, 2026. Each post in this batch ships with **two original charts** (rendered with `node scripts/make-charts.mjs <name>` from `data/charts/*.json`, logged in `data/image-rights.json`), so none of the posts needs these to publish. Numbered E27–E36, continuing batch 3. Same rules: owner photos/scans or CC0/CC BY/CC BY-SA only, no scraped listing or auction photos, no publisher/manufacturer art without written permission, credit line under the image. Blur cert numbers in any slab photo.
+
+| # | Post | Image wanted | Candidate source | Why not used | Who to ask |
+| --- | --- | --- | --- | --- | --- |
+| E27 | japanese-vs-english-one-piece-cards | A Japanese and an English copy of the same later-set card (e.g. OP05 or OP06), fronts side by side | Owner photo | Need the cards | Owner (photo) |
+| E28 | most-valuable-one-piece-cards | Any graded One Piece manga rare in its slab, label visible, cert blurred | Owner photo | Need the card | Owner (photo) |
+| E29 | 1952-topps-baseball-cards-price-guide | A low-number and a high-number 1952 Topps common side by side, backs showing card numbers | Owner scan | Need the cards; card design is Topps | Owner (scan) |
+| E30 | 1952-topps-mickey-mantle | Type 1 vs Type 2 detail crops (signature "e", logo border) from an owner copy or a CC-licensed photo | Owner photo or CC search | No licensed close-ups found; CGC's photos are CGC's | Owner (photo) |
+| E31 | modern-vs-vintage-pokemon-cards | A Base Set Unlimited holo next to a modern card numbered past its set total, bottom edges visible | Owner photo | Need the cards; art is © Pokémon/Nintendo | Owner (photo) |
+| E32 | 1980-topps-rickey-henderson-rookie-card-psa-7 | A PSA 7 1980 Topps Henderson #482 in its slab, cert blurred | Owner photo | Need the card | Owner (photo) |
+| E33 | tmnt-playmates-1988-figures-price-guide | A 1988 10-back card back, cropped to the figure lineup and the country-of-origin line | Owner photo | Need a carded figure | Owner (photo) |
+| E34 | best-way-to-display-graded-sports-cards | A PSA, an SGC and a BGS slab side by side on a ruler, showing the width difference | Owner photo | Need the slabs | Owner (photo) |
+| E35 | best-sleeves-for-one-piece-cards | A One Piece card shown bare, in a Perfect Fit inner, in a penny sleeve and in a toploader | Owner photo | Need the supplies | Owner (photo) |
+| E36 | transformers-g1-optimus-prime-1984-value | Early vs revised accessories (rounded vs angular fist, silver vs black rocket), or a CC-licensed toy photo | Owner photo or Wikimedia Commons search | Need the parts; TFWiki photos are not ours to reuse | Owner (photo) |
+
+**Video embeds** in this batch are YouTube embeds recorded in `data/videos.json`; no video files are hosted.
