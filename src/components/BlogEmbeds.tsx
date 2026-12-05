@@ -40,18 +40,21 @@ export function YouTube({ id, caption }: { id: string; caption: string }) {
   );
 }
 
-// Static card for an X post: the quoted text, who posted it and a link. No X script is loaded.
+// Live X embed: blockquote.twitter-tweet is upgraded by widgets.js (see XWidgets).
+// The static card stays inside the blockquote as the no-JS / RSS fallback.
 export function XPost({ url, author, handle, date, text }: Record<string, string>) {
   return (
-    <span className={styles.xpost}>
-      <span className={styles.xpostHead}>
-        <b>{author}</b> <span>@{handle}</span> · <span>{date}</span>
+    <blockquote className={`twitter-tweet ${styles.xpostEmbed}`} data-dnt="true" data-theme="light">
+      <span className={styles.xpost}>
+        <span className={styles.xpostHead}>
+          <b>{author}</b> <span>@{handle}</span> · <span>{date}</span>
+        </span>
+        <p className={styles.xpostText}>{text}</p>
+        <a className={styles.xpostLink} href={url} target="_blank" rel="noopener noreferrer">
+          View the post on X →
+        </a>
       </span>
-      <span className={styles.xpostText}>{text}</span>
-      <a className={styles.xpostLink} href={url} target="_blank" rel="noopener noreferrer">
-        View the post on X →
-      </a>
-    </span>
+    </blockquote>
   );
 }
 
