@@ -1,0 +1,19 @@
+{
+ "post": "1977-topps-star-wars-cards-price-guide",
+ "name": "1977-star-wars-luke-grade-ladder",
+ "type": "bar",
+ "title": "1977 Topps #1 Luke Skywalker: the price of each PSA grade",
+ "subtitle": "Median of the five most recent eBay sold rows per grade, recorded by PriceCharting (read Dec 4, 2026).",
+ "unit": "usd",
+ "bars": [
+  {"label": "Ungraded", "sublabel": "Dec 3–Dec 4, 2026", "value": 125.49},
+  {"label": "PSA 7", "sublabel": "Nov 5–Nov 30, 2026", "value": 2075},
+  {"label": "PSA 8", "sublabel": "Oct 16–Nov 24, 2026", "value": 6300},
+  {"label": "PSA 9", "sublabel": "Oct 25, 2025–Aug 5, 2026", "value": 13500, "highlight": true}
+ ],
+ "source": "Source: eBay sold rows on PriceCharting's Luke Skywalker #1 page, read December 4, 2026.",
+ "note": "No PSA 10 sale appears in the table. The PSA 9 rows span ten months.",
+ "alt": "Bar chart of median eBay sold prices for the 1977 Topps Star Wars #1 Luke Skywalker card: ungraded $125, PSA 7 $2,075, PSA 8 $6,300, PSA 9 $13,500.",
+ "caption": "Original chart by Satoshi Finds, drawn from the dated eBay sold rows listed in this article.",
+ "data_sources": ["https://www.pricecharting.com/game/star-wars-1977-topps/luke-skywalker-1"]
+}

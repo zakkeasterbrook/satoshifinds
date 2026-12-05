@@ -1,0 +1,27 @@
+{
+ "post": "1977-topps-star-wars-cards-price-guide",
+ "name": "1977-star-wars-psa-8-key-cards",
+ "type": "bar",
+ "png": true,
+ "title": "1977 Topps Star Wars: what the key cards sell for in PSA 8",
+ "subtitle": "Median of the five most recent PSA 8 eBay sold rows per card, recorded by PriceCharting (read Dec 4, 2026).",
+ "unit": "usd",
+ "bars": [
+  {"label": "#1 Luke Skywalker", "sublabel": "Oct 16–Nov 24", "value": 6300, "highlight": true},
+  {"label": "#7 The Villainous Darth Vader", "sublabel": "Sep 21–Nov 23", "value": 2861.57},
+  {"label": "#5 Princess Leia Organa", "sublabel": "Sep 17–Nov 26", "value": 1025},
+  {"label": "#4 Space Pirate Han Solo", "sublabel": "Oct 13–Nov 9", "value": 999.99},
+  {"label": "#207 C-3PO (Anthony Daniels)", "sublabel": "Sep 14–Nov 20", "value": 375}
+ ],
+ "source": "Source: eBay sold rows on PriceCharting's 1977 Topps Star Wars card pages, read December 4, 2026.",
+ "note": "Past sales, not valuations or forecasts. The #207 rows mostly do not say which version they are.",
+ "alt": "Bar chart of median PSA 8 eBay sold prices for 1977 Topps Star Wars cards to December 4, 2026: Luke Skywalker #1 $6,300, Darth Vader #7 $2,862, Princess Leia #5 $1,025, Han Solo #4 $1,000, C-3PO #207 $375.",
+ "caption": "Original chart by Satoshi Finds, drawn from the dated eBay sold rows listed in this article.",
+ "data_sources": [
+  "https://www.pricecharting.com/game/star-wars-1977-topps/luke-skywalker-1",
+  "https://www.pricecharting.com/game/star-wars-1977-topps/the-villainous-darth-vader-7",
+  "https://www.pricecharting.com/game/star-wars-1977-topps/princess-leia-organa-5",
+  "https://www.pricecharting.com/game/star-wars-1977-topps/space-pirate-han-solo-4",
+  "https://www.pricecharting.com/game/star-wars-1977-topps/c-3po-anthony-daniels-207"
+ ]
+}
