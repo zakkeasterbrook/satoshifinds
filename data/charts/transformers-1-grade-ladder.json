@@ -1,0 +1,22 @@
+{
+ "post": "transformers-1-1984-marvel-comic-value",
+ "name": "transformers-1-grade-ladder",
+ "type": "bar",
+ "png": true,
+ "title": "The Transformers #1 (Marvel, 1984): median eBay sale by grade",
+ "subtitle": "Median of the five most recent eBay sold rows per grade band, recorded by PriceCharting (read Dec 4, 2026). Later printings excluded.",
+ "unit": "usd",
+ "bars": [
+  {"label": "Raw (ungraded)", "sublabel": "Nov 29–Dec 4, 2026", "value": 49.99},
+  {"label": "CGC 4.0–4.5", "sublabel": "Dec 2025–Dec 2026", "value": 80},
+  {"label": "CGC 6.0–6.5", "sublabel": "Apr–Dec 2026", "value": 64.78},
+  {"label": "CGC 8.0–8.5", "sublabel": "Oct 11–Nov 22, 2026", "value": 140},
+  {"label": "CGC 9.2", "sublabel": "Aug 14–Nov 13, 2026", "value": 216.81},
+  {"label": "CGC 9.8", "sublabel": "all Nov 1, 2026", "value": 1195, "highlight": true}
+ ],
+ "source": "Source: eBay sold rows on PriceCharting's The Transformers #1 (1984) page, read December 4, 2026.",
+ "note": "Past sales, not valuations or forecasts. The five 9.8 sales were on one day; see the article.",
+ "alt": "Bar chart of median eBay sold prices for The Transformers #1 (Marvel, 1984) to December 4, 2026: raw $50, CGC 4.0 to 4.5 $80, CGC 6.0 to 6.5 $65, CGC 8.0 to 8.5 $140, CGC 9.2 $217, CGC 9.8 $1,195.",
+ "caption": "Original chart by Satoshi Finds, drawn from the dated eBay sold rows listed in this article.",
+ "data_sources": ["https://www.pricecharting.com/game/comic-books-transformers/the-transformers-1-1984"]
+}

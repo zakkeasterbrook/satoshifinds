@@ -1,0 +1,23 @@
+{
+ "post": "tmnt-1-first-print-value",
+ "name": "tmnt-1-cgc-85-spread",
+ "type": "bar",
+ "title": "Same comic, same grade band, very different prices",
+ "subtitle": "Every eBay sale of a first-print TMNT #1 in CGC 8.0 or 8.5 recorded by PriceCharting from Oct 2025 to Dec 4, 2026.",
+ "unit": "usd",
+ "bars": [
+  {"label": "Oct 27, 2025", "sublabel": "CGC 8.5", "value": 9966},
+  {"label": "Dec 27, 2025", "sublabel": "CGC 8.5", "value": 5500},
+  {"label": "Jan 17, 2026", "sublabel": "CGC 8.5", "value": 5316},
+  {"label": "Feb 9, 2026", "sublabel": "CGC 8.0", "value": 11995},
+  {"label": "Mar 6, 2026", "sublabel": "CGC 8.5", "value": 13350},
+  {"label": "Jul 18, 2026", "sublabel": "CGC 8.5", "value": 12500},
+  {"label": "Aug 29, 2026", "sublabel": "CGC 8.5", "value": 13400},
+  {"label": "Nov 27, 2026", "sublabel": "CGC 8.5", "value": 12495, "highlight": true}
+ ],
+ "source": "Source: eBay sold rows on PriceCharting's TMNT #1 (1984) page, read December 4, 2026. Titles name the first printing or no printing.",
+ "note": "We could not open the listings to confirm the printing of the two lowest sales.",
+ "alt": "Bar chart of eight eBay sales of first-print TMNT #1 in CGC 8.0 or 8.5 between October 2025 and November 2026, ranging from $5,316 to $13,400; the most recent, November 27, 2026, was $12,495.",
+ "caption": "Original chart by Satoshi Finds, drawn from the dated eBay sold rows listed in this article.",
+ "data_sources": ["https://www.pricecharting.com/game/comic-books-teenage-mutant-ninja-turtles/teenage-mutant-ninja-turtles-1-1984"]
+}

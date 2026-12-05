@@ -1,0 +1,19 @@
+{
+ "post": "how-to-prepare-pokemon-cards-for-grading",
+ "name": "grading-holder-sizes",
+ "type": "bar",
+ "png": true,
+ "title": "Packing for PSA: the holder PSA asks for is bigger than a top loader",
+ "subtitle": "Height in inches. PSA requires semi-rigid holders of 3 5/16 x 4 7/8 in for standard cards and says not to use toploaders.",
+ "unit": "in",
+ "bars": [
+  {"label": "Standard card", "sublabel": "2.5 x 3.5 in", "value": 3.5},
+  {"label": "3 x 4 in top loader", "sublabel": "PSA: do not use", "value": 4},
+  {"label": "PSA-required semi-rigid", "sublabel": "3 5/16 x 4 7/8 in", "value": 4.875, "highlight": true}
+ ],
+ "source": "Sources: PSA Shipping Guide (psacard.com/info/shipguide); BCW 3x4 top loader; Ultra PRO card size. Read December 4, 2026.",
+ "note": "Always check the grader's current instructions before you ship.",
+ "alt": "Bar chart of heights: a standard card is 3.5 inches tall, a 3 by 4 inch top loader 4 inches, and the semi-rigid holder PSA requires 4 7/8 inches (3 5/16 by 4 7/8 inches). PSA says not to use toploaders.",
+ "caption": "Original chart by Satoshi Finds from PSA's shipping guide and maker specifications.",
+ "data_sources": ["https://www.psacard.com/info/shipguide","https://www.bcwsupplies.com/3x4-topload-card-holder","https://ultrapro.com/products/card-grading-submission-combo-pack"]
+}

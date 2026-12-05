@@ -1,0 +1,18 @@
+{
+ "post": "transformers-1-1984-marvel-comic-value",
+ "name": "1980s-key-comics-cgc-92",
+ "type": "bar",
+ "title": "Three 1980s debuts in CGC 9.2",
+ "subtitle": "Median of recent eBay sold rows in CGC 9.2 (TMNT #1: one 2026 sale), recorded by PriceCharting, read Dec 4, 2026.",
+ "unit": "usd",
+ "bars": [
+  {"label": "The Transformers #1", "sublabel": "Marvel, Sept 1984", "value": 216.81},
+  {"label": "Amazing Spider-Man #300", "sublabel": "Marvel, May 1988 (direct)", "value": 600},
+  {"label": "TMNT #1, first print", "sublabel": "Mirage, May 1984 (one sale)", "value": 20000, "highlight": true}
+ ],
+ "source": "Source: eBay sold rows on PriceCharting's pages for each comic, read December 4, 2026. See our guides to each.",
+ "note": "Different print runs and distribution explain most of the gap; see the article.",
+ "alt": "Bar chart of CGC 9.2 eBay prices: The Transformers #1 (1984) median $217, Amazing Spider-Man #300 (1988, direct edition) median $600, Teenage Mutant Ninja Turtles #1 first print (1984) one sale at $20,000.",
+ "caption": "Original chart by Satoshi Finds, drawn from the dated eBay sold rows in this article and our ASM #300 and TMNT #1 guides.",
+ "data_sources": ["https://www.pricecharting.com/game/comic-books-transformers/the-transformers-1-1984","https://www.pricecharting.com/game/comic-books-amazing-spider-man/amazing-spider-man-300-1988","https://www.pricecharting.com/game/comic-books-teenage-mutant-ninja-turtles/teenage-mutant-ninja-turtles-1-1984"]
+}

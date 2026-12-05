@@ -1,0 +1,22 @@
+{
+ "post": "amazing-spider-man-300-value",
+ "name": "asm-300-direct-vs-newsstand",
+ "type": "bar",
+ "png": true,
+ "title": "Amazing Spider-Man #300: direct vs newsstand, by grade",
+ "subtitle": "Median of the five most recent eBay sold rows per edition and grade, recorded by PriceCharting (read Dec 4, 2026), rounded.",
+ "unit": "usd",
+ "bars": [
+  {"label": "Raw, direct", "sublabel": "Nov 30–Dec 3, 2026", "value": 410},
+  {"label": "Raw, newsstand", "sublabel": "Nov 25–Dec 3, 2026", "value": 349.99},
+  {"label": "CGC 9.2, direct", "sublabel": "Nov 15–Nov 30, 2026", "value": 600},
+  {"label": "CGC 9.2, newsstand", "sublabel": "Nov 4–Dec 3, 2026", "value": 730},
+  {"label": "CGC 9.8, direct", "sublabel": "Nov 22–Dec 3, 2026", "value": 3100},
+  {"label": "CGC 9.8, newsstand", "sublabel": "Sep 2025–Nov 2026", "value": 8500, "highlight": true}
+ ],
+ "source": "Source: eBay sold rows on PriceCharting's ASM #300 and ASM #300 [Newsstand] pages, read December 4, 2026.",
+ "note": "Past sales, not valuations or forecasts. Raw condition varies widely; compare raw copies with care.",
+ "alt": "Bar chart of median eBay sold prices for Amazing Spider-Man #300 to December 4, 2026: raw direct $410, raw newsstand $350, CGC 9.2 direct $600, CGC 9.2 newsstand $730, CGC 9.8 direct $3,100, CGC 9.8 newsstand $8,500.",
+ "caption": "Original chart by Satoshi Finds, drawn from the dated eBay sold rows listed in this article.",
+ "data_sources": ["https://www.pricecharting.com/game/comic-books-amazing-spider-man/amazing-spider-man-300-1988","https://www.pricecharting.com/game/comic-books-amazing-spider-man/amazing-spider-man-newsstand-300-1988"]
+}

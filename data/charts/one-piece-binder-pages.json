@@ -1,0 +1,19 @@
+{
+ "post": "one-piece-card-binder",
+ "name": "one-piece-binder-pages",
+ "type": "bar",
+ "title": "How many 9-pocket pages come in each binder",
+ "subtitle": "Pages included, per each maker's product page (read Dec 4, 2026).",
+ "unit": "pages",
+ "bars": [
+  {"label": "Bandai Official Binder vol.1", "sublabel": "June 2026", "value": 10},
+  {"label": "PREMIUM BANDAI Binder Set", "sublabel": "Dec 2022", "value": 15},
+  {"label": "Vault X Exo-Tec Zip", "sublabel": "double-sided, 360 cards", "value": 20, "highlight": true},
+  {"label": "Ultra PRO Zippered Premium", "sublabel": "180 cards", "value": 20, "highlight": true}
+ ],
+ "source": "Sources: en.onepiece-cardgame.com; us.vaultx.com; ultrapro.com. Read December 4, 2026.",
+ "note": "Vault X says its pages are double-sided (360 cards). Ultra PRO states 180 cards. Bandai does not state capacity.",
+ "alt": "Bar chart of 9-pocket pages included: Bandai Official vol.1 10, PREMIUM BANDAI set 15, Vault X Exo-Tec Zip 20, Ultra PRO Zippered Premium 20.",
+ "caption": "Original chart by Satoshi Finds from each maker's product page.",
+ "data_sources": ["https://en.onepiece-cardgame.com/products/9poket-binder001.html","https://en.onepiece-cardgame.com/products/other/binder001.php","https://us.vaultx.com/products/9-pocket-exo-tec-zip-binder","https://ultrapro.com/products/9-pocket-zippered-premium-pro-binder"]
+}

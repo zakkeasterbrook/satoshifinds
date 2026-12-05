@@ -1,0 +1,22 @@
+{
+ "post": "pokemon-red-blue-yellow-price-guide",
+ "name": "pokemon-gen1-games-sealed-median",
+ "type": "bar",
+ "title": "Factory-sealed, ungraded: median eBay sold price",
+ "subtitle": "Most recent sealed, ungraded rows on PriceCharting's 'new' tab (March to November 2026), read Dec 4, 2026.",
+ "unit": "usd",
+ "bars": [
+  {"label": "Pokémon Red", "sublabel": "5 rows, Mar–Oct 2026", "value": 4000.0},
+  {"label": "Pokémon Blue", "sublabel": "4 rows, May–Oct 2026", "value": 3124.98},
+  {"label": "Pokémon Yellow", "sublabel": "5 rows, Sep–Nov 2026", "value": 1400.0, "highlight": true}
+ ],
+ "source": "Source: eBay sold rows on PriceCharting, read December 4, 2026. Rows titled as graded, PAL, Spanish or reproduction were excluded.",
+ "note": "Sealed copies sell rarely, so each median rests on a handful of sales months apart.",
+ "alt": "Bar chart of median eBay sold prices for factory-sealed, ungraded copies: Pokémon Red $4,000 (five rows), Pokémon Blue $3,124.98 (four rows), Pokémon Yellow $1,400 (five rows).",
+ "caption": "Original chart by Satoshi Finds, drawn from the dated eBay sold rows listed in this article.",
+ "data_sources": [
+  "https://www.pricecharting.com/game/gameboy/pokemon-red",
+  "https://www.pricecharting.com/game/gameboy/pokemon-blue",
+  "https://www.pricecharting.com/game/gameboy/pokemon-yellow"
+ ]
+}

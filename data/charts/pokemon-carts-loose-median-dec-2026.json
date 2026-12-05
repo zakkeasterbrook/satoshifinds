@@ -1,0 +1,35 @@
+{
+ "post": "how-to-spot-fake-pokemon-game-boy-cartridges",
+ "name": "pokemon-carts-loose-median-dec-2026",
+ "type": "bar",
+ "png": true,
+ "title": "What loose Pokémon carts sold for: the price a fake undercuts",
+ "subtitle": "Median of the 10 most recent cartridge-only eBay sold rows per game, Nov 28 to Dec 4, 2026, rounded to the dollar.",
+ "unit": "usd",
+ "bars": [
+  {"label": "Pokémon Red", "sublabel": "Game Boy", "value": 50},
+  {"label": "Pokémon Blue", "sublabel": "Game Boy", "value": 48},
+  {"label": "Pokémon Yellow", "sublabel": "Game Boy", "value": 67},
+  {"label": "Pokémon Gold", "sublabel": "Game Boy Color", "value": 55},
+  {"label": "Pokémon Silver", "sublabel": "Game Boy Color", "value": 45},
+  {"label": "Pokémon Crystal", "sublabel": "Game Boy Color", "value": 185, "highlight": true},
+  {"label": "Pokémon Ruby", "sublabel": "Game Boy Advance", "value": 80},
+  {"label": "Pokémon FireRed", "sublabel": "Game Boy Advance", "value": 100},
+  {"label": "Pokémon Emerald", "sublabel": "Game Boy Advance", "value": 192, "highlight": true}
+ ],
+ "source": "Source: eBay sold rows recorded on PriceCharting's game pages, read December 4, 2026.",
+ "note": "Titles say 'authentic'; PriceCharting does not verify that. Medians are past sales, not valuations.",
+ "alt": "Bar chart of median eBay sold prices for cartridge-only Pokémon games, 10 sales each, November 28 to December 4, 2026: Red $50, Blue $48, Yellow $67, Gold $55, Silver $45, Crystal $185, Ruby $80, FireRed $100, Emerald $192.",
+ "caption": "Original chart by Satoshi Finds, drawn from the dated eBay sold rows described in this article.",
+ "data_sources": [
+  "https://www.pricecharting.com/game/gameboy/pokemon-red",
+  "https://www.pricecharting.com/game/gameboy/pokemon-blue",
+  "https://www.pricecharting.com/game/gameboy/pokemon-yellow",
+  "https://www.pricecharting.com/game/gameboy-color/pokemon-gold",
+  "https://www.pricecharting.com/game/gameboy-color/pokemon-silver",
+  "https://www.pricecharting.com/game/gameboy-color/pokemon-crystal",
+  "https://www.pricecharting.com/game/gameboy-advance/pokemon-ruby",
+  "https://www.pricecharting.com/game/gameboy-advance/pokemon-firered",
+  "https://www.pricecharting.com/game/gameboy-advance/pokemon-emerald"
+ ]
+}

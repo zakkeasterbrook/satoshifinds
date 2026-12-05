@@ -1,0 +1,22 @@
+{
+ "post": "lego-10179-ucs-millennium-falcon-value",
+ "name": "lego-falcon-10179-vs-75192",
+ "type": "bar",
+ "png": true,
+ "title": "LEGO UCS Millennium Falcon: 2007's 10179 vs 2017's 75192",
+ "subtitle": "US list price (Brickset) and median of the five most recent eBay sales by condition (PriceCharting, read Dec 4, 2026), rounded.",
+ "unit": "usd",
+ "bars": [
+  {"label": "10179, list price (2007)", "sublabel": "Brickset RRP", "value": 499.99},
+  {"label": "10179, used complete", "sublabel": "Apr 28–Nov 15, 2026", "value": 1399},
+  {"label": "10179, new / sealed", "sublabel": "Sep 9–Nov 12, 2026", "value": 2200, "highlight": true},
+  {"label": "75192, list price (2017)", "sublabel": "Brickset RRP", "value": 849.99},
+  {"label": "75192, used complete", "sublabel": "Nov 23–Dec 2, 2026", "value": 625},
+  {"label": "75192, new / sealed", "sublabel": "Dec 2–Dec 4, 2026", "value": 890}
+ ],
+ "source": "Sources: Brickset set pages; eBay sold rows on PriceCharting's 10179 and 75192 pages. Read December 4, 2026.",
+ "note": "List prices are not adjusted for inflation. Past sales, not valuations or forecasts.",
+ "alt": "Bar chart: LEGO 10179 listed at $499.99 in 2007; used complete copies sold for a $1,399 median and sealed copies $2,200 on eBay in 2026. LEGO 75192 listed at $849.99; used complete $625 and sealed $890.",
+ "caption": "Original chart by Satoshi Finds from Brickset list prices and the dated eBay sold rows listed in this article.",
+ "data_sources": ["https://brickset.com/sets/10179-1/Ultimate-Collector-s-Millennium-Falcon","https://brickset.com/sets/75192-1/Millennium-Falcon","https://www.pricecharting.com/game/lego-star-wars/millennium-falcon-10179","https://www.pricecharting.com/game/lego-star-wars/millennium-falcon-75192"]
+}

@@ -1,0 +1,25 @@
+{
+ "post": "base-set-charizard-price-guide",
+ "name": "base-set-charizard-print-premium",
+ "type": "bar",
+ "title": "Same grade, three prints: what the print adds",
+ "subtitle": "Median of the five most recent PSA 7 and PSA 8 eBay sold rows for each Base Set Charizard print (read Dec 4, 2026).",
+ "unit": "usd",
+ "bars": [
+  {"label": "Unlimited, PSA 7", "sublabel": "Nov 30–Dec 4", "value": 700},
+  {"label": "Shadowless, PSA 7", "sublabel": "Nov 9–Nov 28", "value": 3700},
+  {"label": "1st Edition, PSA 7", "sublabel": "Nov 8–Nov 26", "value": 25000, "highlight": true},
+  {"label": "Unlimited, PSA 8", "sublabel": "Nov 29–Dec 4", "value": 1325},
+  {"label": "Shadowless, PSA 8", "sublabel": "Nov 3–Nov 25", "value": 6500},
+  {"label": "1st Edition, PSA 8", "sublabel": "Sep 22–Nov 17", "value": 40500, "highlight": true}
+ ],
+ "source": "Source: eBay sold rows on PriceCharting's three Base Set Charizard pages, read December 4, 2026.",
+ "note": "One German-language 1st Edition PSA 8 row was removed as a different card.",
+ "alt": "Bar chart comparing median eBay sold prices at the same grade. PSA 7: Unlimited $700, Shadowless $3,700, 1st Edition $25,000. PSA 8: Unlimited $1,325, Shadowless $6,500, 1st Edition $40,500.",
+ "caption": "Original chart by Satoshi Finds, drawn from the dated eBay sold rows listed in this article.",
+ "data_sources": [
+  "https://www.pricecharting.com/game/pokemon-base-set/charizard-4",
+  "https://www.pricecharting.com/game/pokemon-base-set/charizard-shadowless-4",
+  "https://www.pricecharting.com/game/pokemon-base-set/charizard-1st-edition-4"
+ ]
+}

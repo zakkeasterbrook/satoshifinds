@@ -1,0 +1,26 @@
+{
+ "post": "pokemon-red-blue-yellow-price-guide",
+ "name": "pokemon-gen1-games-loose-vs-cib",
+ "type": "bar",
+ "png": true,
+ "title": "Pokémon Red, Blue and Yellow: cartridge only vs complete in box",
+ "subtitle": "Median of the five most recent matching eBay sold rows, recorded by PriceCharting (read Dec 4, 2026).",
+ "unit": "usd",
+ "bars": [
+  {"label": "Pokémon Red", "sublabel": "cartridge only", "value": 49.99},
+  {"label": "Pokémon Blue", "sublabel": "cartridge only", "value": 49.99},
+  {"label": "Pokémon Yellow", "sublabel": "cartridge only", "value": 74.99},
+  {"label": "Pokémon Red", "sublabel": "complete in box", "value": 350.0, "highlight": true},
+  {"label": "Pokémon Blue", "sublabel": "complete in box", "value": 399.99, "highlight": true},
+  {"label": "Pokémon Yellow", "sublabel": "complete in box", "value": 315.0, "highlight": true}
+ ],
+ "source": "Source: eBay sold rows on PriceCharting's Pokémon Red, Blue and Yellow pages, read December 4, 2026.",
+ "note": "Medians of five rows each, not price predictions. Condition varies by listing.",
+ "alt": "Bar chart of median eBay sold prices to December 4, 2026. Cartridge only: Pokémon Red $49.99, Blue $49.99, Yellow $74.99. Complete in box: Red $350, Blue $399.99, Yellow $315.",
+ "caption": "Original chart by Satoshi Finds, drawn from the dated eBay sold rows listed in this article.",
+ "data_sources": [
+  "https://www.pricecharting.com/game/gameboy/pokemon-red",
+  "https://www.pricecharting.com/game/gameboy/pokemon-blue",
+  "https://www.pricecharting.com/game/gameboy/pokemon-yellow"
+ ]
+}

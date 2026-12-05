@@ -1,0 +1,21 @@
+{
+ "post": "amazing-spider-man-300-value",
+ "name": "asm-300-slabdata-ratio",
+ "type": "bar",
+ "title": "Why newsstand 9.8s cost more: how few turned up",
+ "subtitle": "CGC-graded ASM #300 copies seen on eBay by slabdata.com on three dates (Jan 2016, Aug 2018, May 2020), by edition.",
+ "unit": "copies",
+ "bars": [
+  {"label": "CGC 9.8, direct", "value": 38},
+  {"label": "CGC 9.8, newsstand", "value": 1, "highlight": true},
+  {"label": "CGC 9.6, direct", "value": 106},
+  {"label": "CGC 9.6, newsstand", "value": 5, "highlight": true},
+  {"label": "CGC 9.4, direct", "value": 99},
+  {"label": "CGC 9.4, newsstand", "value": 18, "highlight": true}
+ ],
+ "source": "Source: slabdata.com, 'Amazing Spider-Man #300 Direct and Newsstand' (Greg Holland, May 18, 2020). Sample of 506 copies.",
+ "note": "A sample of eBay listings, not a census. CGC's census did not separate the editions as of May 2020.",
+ "alt": "Bar chart from a slabdata.com sample of 506 CGC-graded ASM #300 copies on eBay: at CGC 9.8, 38 direct and 1 newsstand; at 9.6, 106 direct and 5 newsstand; at 9.4, 99 direct and 18 newsstand.",
+ "caption": "Original chart by Satoshi Finds from slabdata.com's published counts.",
+ "data_sources": ["https://www.slabdata.com/blog/2020/amazing-spider-man-300/"]
+}

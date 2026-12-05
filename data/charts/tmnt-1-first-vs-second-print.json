@@ -1,0 +1,52 @@
+{
+ "post": "tmnt-1-first-print-value",
+ "name": "tmnt-1-first-vs-second-print",
+ "type": "bar",
+ "png": true,
+ "title": "TMNT #1 (1984): first print vs second print, by CGC grade",
+ "subtitle": "Median of the five most recent eBay sold rows per print and grade band (one sale at 9.2), recorded by PriceCharting, read Dec 4, 2026.",
+ "unit": "usd",
+ "bars": [
+  {
+   "label": "2nd print, CGC 6.0–6.5",
+   "sublabel": "Oct 2025–Nov 2026",
+   "value": 1499.99
+  },
+  {
+   "label": "1st print, CGC 6.0–6.5",
+   "sublabel": "Dec 2025–Nov 2026",
+   "value": 5988,
+   "highlight": true
+  },
+  {
+   "label": "2nd print, CGC 8.0–8.5",
+   "sublabel": "May–Nov 2026",
+   "value": 1950
+  },
+  {
+   "label": "1st print, CGC 8.0–8.5",
+   "sublabel": "Feb–Nov 2026",
+   "value": 12500,
+   "highlight": true
+  },
+  {
+   "label": "2nd print, CGC 9.2",
+   "sublabel": "Apr–Nov 2026",
+   "value": 3000
+  },
+  {
+   "label": "1st print, CGC 9.2",
+   "sublabel": "one sale, Sep 20, 2026",
+   "value": 20000,
+   "highlight": true
+  }
+ ],
+ "source": "Source: eBay sold rows on PriceCharting's TMNT #1 (1984) and TMNT #1 2nd Printing pages, read December 4, 2026.",
+ "note": "Past sales, not valuations or forecasts. The 1st print 9.2 bar is a single sale.",
+ "alt": "Bar chart of median eBay sold prices for Teenage Mutant Ninja Turtles #1 (1984): CGC 6.0 to 6.5, second print $1,500 and first print $5,988; CGC 8.0 to 8.5, second print $1,950 and first print $12,500; CGC 9.2, second print $3,000 and first print $20,000 (one sale).",
+ "caption": "Original chart by Satoshi Finds, drawn from the dated eBay sold rows listed in this article.",
+ "data_sources": [
+  "https://www.pricecharting.com/game/comic-books-teenage-mutant-ninja-turtles/teenage-mutant-ninja-turtles-1-1984",
+  "https://www.pricecharting.com/game/comic-books-teenage-mutant-ninja-turtles/teenage-mutant-ninja-turtles-2nd-printing-1-1984"
+ ]
+}

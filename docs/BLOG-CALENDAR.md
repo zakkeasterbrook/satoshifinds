@@ -1,10 +1,98 @@
-# Blog calendar: 19 December 2026 – 28 February 2027
+# Blog calendar: 7 December 2026 – 6 March 2027
 
 **Internal planning document, not for publication.** It lives in `docs/` rather than `content/blog/` because the blog check treats every other `.md` file in `content/blog/` as a post.
 
 Written 2026-12-02. Revised later the same day after Growth’s keyword check on the first version of this calendar (the check used Google Autocomplete, Google Trends, and Bing SERP; there is no paid SEO tool, so demand ratings are qualitative). Dates are proposals. Future-dated posts stay hidden until 00:00 America/New_York on their date.
 
 Do not invent prices, fees or sold comps when writing any of these posts. If a figure cannot be verified that week, cut it.
+
+## 13-week evergreen pipeline: Mon Dec 7, 2026 to Sat Mar 6, 2027 (added Dec 4, 2026)
+
+**Read this section first; it supersedes the per-week proposals further down where they differ.** Written by Content on December 4, 2026 at the owner's request for "3 months scheduled and ready to deploy at any time". Every evergreen post is written in full, committed with `draft: true` and its planned `date`, and stays hidden until the owner approves it (drafts 404 in production). X and Instagram copy for each post lives in `content/x/<slug>.md` and `content/instagram/<slug>.md` and is **never posted or scheduled** without the owner's OK.
+
+**Cadence.** Evergreen on **Mon / Wed / Sat** (plus Tue/Thu before the series starts and after it ends). **Tue / Thu** belong to the 1st Edition series (`content/blog-planning/SERIES-PLAN.md`) from Jan 5 to Feb 16; its Dec 22 and Dec 29 pieces were already published on Dec 2, so those two Tuesdays are free for overflow. **Fridays are TIMELY**: reserved for the parallel news/sales/listings batch (current records, viral sales, live listings), which is written close to the date. About 5 posts a week.
+
+**Money ranking.** eBay Partner Network rate card (read Dec 4, 2026, [PDF](https://secureir.ebaystatic.com/cr/v/c1/EPN/Rate%20Card.pdf)): Collectibles, including Toys, Hobbies and Games, **3%**; Books, Comics and Magazines **3%**; Video Games and Consoles **2%**; all other **4%**; every category capped at **$550** per item. High-ticket keys (Charizard, comics, sealed LEGO) earn most per click; gear posts earn through BCW, Ultra PRO, Amazon and TCGplayer (rates in the tier table below). Planning tiers only, not forecasts.
+
+**Category mix (13 weeks).** Pokémon cards, Pokémon video games, One Piece, sports, Star Wars (cards, LEGO, Kenner), Spider-Man and Marvel, TMNT, Transformers, LEGO, obscure Pokémon promos. **Format mix.** Price guides, fakes and authentication guides, buyer's guides, how-tos, history-led value pieces, gear comparisons.
+
+**Do not duplicate the timely batch's topics:** Spider-Man LEGO, Fortnite Pirate Token, One Piece Vol. 116, PSA gold Mega cards, fake PSA slabs, the Super Mario CIB record, One Piece trophy cards, Star Wars Funko, the 2026 record-sales roundup.
+
+**Timely batch, as merged in PR #80 (Dec 4):** drafts dated Dec 5 (Fortnite Pirate Token; One Piece Vol. 116), Dec 6 (fake PSA slabs), Dec 7 (PSA vs CGC bulk cost), Dec 8 (Super Mario CIB record), Dec 9 (1977 Topps Star Wars master set at Goldin), Dec 10 (Star Wars 50th Funko), Dec 12 (trophy prize cards), Dec 14 (Raimi Spider-Man LEGO), Dec 20 (2026 record sales). So the first two weeks carry two posts on some days; the owner can stagger them when approving. The Friday TIMELY rows below are the plan from Dec 18 on.
+
+Status key: **DRAFT** = written and committed hidden; **next** = next batch; **planned** = topic and slug reserved; **TIMELY** = other worker; **series** = SERIES-PLAN.
+
+| Wk | Date | Slot | Slug / topic | Cat. | Money angle | Status |
+| --- | --- | --- | --- | --- | --- | --- |
+| 1 | Mon Dec 7 | Evergreen | `pokemon-red-blue-yellow-price-guide` | other (games) | eBay 2% games; Amazon box protectors | DRAFT |
+| 1 | Tue Dec 8 | Evergreen | `how-to-spot-fake-pokemon-game-boy-cartridges` | other (games) | eBay 2%; Amazon tri-wing driver | DRAFT |
+| 1 | Wed Dec 9 | Evergreen | `base-set-charizard-price-guide` (Growth's Dec 11 row, moved) | pokemon | eBay 3% on 4-6 figure keys; UP/BCW | DRAFT |
+| 1 | Thu Dec 10 | TIMELY | `star-wars-50th-anniversary-funko-pop-exclusives-guide` (timely batch) | | | TIMELY |
+| 1 | Fri Dec 11 | TIMELY | (parallel batch) | | | TIMELY |
+| 1 | Sat Dec 12 | Evergreen | `one-piece-card-binder` (moved up from Jan 13; Trends 13/37/88) | one-piece | Ultra PRO, Amazon (Vault X), eBay | DRAFT |
+| 2 | Mon Dec 14 | Evergreen | `amazing-spider-man-300-value` | other (comics) | eBay 3% comics; BCW bags/boards | DRAFT |
+| 2 | Tue Dec 15 | Evergreen | `tmnt-1-first-print-value` | other (comics) | eBay 3% on a $12k+ key; BCW | DRAFT |
+| 2 | Wed Dec 16 | Evergreen | `lego-10179-ucs-millennium-falcon-value` | other (LEGO) | eBay 3% on $2k sealed; Amazon 75192 | DRAFT |
+| 2 | Thu Dec 17 | Evergreen | `transformers-1-1984-marvel-comic-value` | other (comics) | eBay 3%; BCW | DRAFT |
+| 2 | Fri Dec 18 | TIMELY | (parallel batch) | | | TIMELY |
+| 2 | Sat Dec 19 | Evergreen | `how-to-prepare-pokemon-cards-for-grading` | pokemon | Ultra PRO PSA kit, sleeves | DRAFT |
+| 3 | Mon Dec 21 | Evergreen | Pokémon Snap cards value (Growth row) `pokemon-snap-cards-value` | pokemon | eBay 3% | next |
+| 3 | Tue Dec 22 | Evergreen (overflow) | `1977-topps-star-wars-cards-price-guide` (moved from Dec 10 so it does not land the day after the timely Goldin master-set post; links to it) | other | eBay 3%; BCW/UP | DRAFT |
+| 3 | Wed Dec 23 | Evergreen | Shadowless, how to tell (Growth row) `shadowless-pokemon-cards-how-to-tell` | pokemon | eBay 3%; links Charizard guide | next |
+| 3 | Sat Dec 26 | Evergreen | Pokémon Gold, Silver and Crystal price guide `pokemon-gold-silver-crystal-price-guide` (replaces "is it worth grading", already covered by `is-grading-pokemon-cards-worth-it`) | other (games) | eBay 2%; data already pulled | next |
+| 4 | Mon Dec 28 | Evergreen | KFC Pokémon cards (Growth row) `kfc-pokemon-cards-value` | pokemon | eBay 3% (obscure promo) | next |
+| 4 | Tue Dec 29 | Overflow | (series piece already live) | | | free |
+| 4 | Wed Dec 30 | Evergreen | `yahoo-auction-japan-pokemon` | pokemon | Buyee, eBay | next |
+| 4 | Thu Dec 31 | series | Pikachu Illustrator | pokemon | | series |
+| 4 | Sat Jan 2 | Evergreen | 1990 Marvel Universe Series 1 cards price guide `1990-marvel-universe-cards-price-guide` (replaces ONE-TOUCH, already live) | other | eBay 3%; BCW | next |
+| 5 | Mon Jan 4 | Evergreen | `how-to-ship-pokemon-cards` | pokemon | BCW/UP mailers, top loaders | next |
+| 5 | Tue Jan 5 | series | Trophy cards | | | series |
+| 5 | Wed Jan 6 | Evergreen | `old-pokemon-cards-worth-money` | pokemon | eBay 3% | next |
+| 5 | Thu Jan 7 | series | Prerelease and Staff stamps | | | series |
+| 5 | Fri Jan 8 | TIMELY | | | | TIMELY |
+| 5 | Sat Jan 9 | Evergreen | `japanese-vs-english-pokemon-cards` | pokemon | Buyee, eBay | next |
+| 6 | Mon Jan 11 | Evergreen | `best-cheap-vintage-pokemon-cards` | pokemon | eBay 3% | next |
+| 6 | Wed Jan 13 | Evergreen | Vintage Kenner Star Wars figures price guide (1978 12-backs) `vintage-kenner-star-wars-figures-price-guide` | other | eBay 3% | planned |
+| 6 | Fri Jan 15 | TIMELY | | | | TIMELY |
+| 6 | Sat Jan 16 | Evergreen | One Piece Romance Dawn set list (OP-01) | one-piece | TCGplayer, eBay | planned |
+| 7 | Mon Jan 18 | Evergreen | One Piece manga rare | one-piece | eBay 3% | planned |
+| 7 | Wed Jan 20 | Evergreen | How to spot fake One Piece cards | one-piece | eBay; BCW | planned |
+| 7 | Fri Jan 22 | TIMELY | | | | TIMELY |
+| 7 | Sat Jan 23 | Evergreen | Under $300: 1989 Upper Deck Ken Griffey Jr. #1, PSA 8 | sports-cards | eBay 3% | planned |
+| 8 | Mon Jan 25 | Evergreen | What is a rookie card | sports-cards | eBay | planned |
+| 8 | Wed Jan 27 | Evergreen | PSA vs SGC for sports cards | sports-cards | supplies | planned |
+| 8 | Fri Jan 29 | TIMELY | | | | TIMELY |
+| 8 | Sat Jan 30 | Evergreen | How to store sports cards | sports-cards | BCW/UP/Amazon | planned |
+| 9 | Mon Feb 1 | Evergreen | Pokémon promo cards worth money | pokemon | eBay 3% | planned |
+| 9 | Wed Feb 3 | Evergreen | Buy One Piece cards from Japan | one-piece | Buyee | planned |
+| 9 | Fri Feb 5 | TIMELY | | | | TIMELY |
+| 9 | Sat Feb 6 | Evergreen | Japanese vs English One Piece cards | one-piece | Buyee, TCGplayer | planned |
+| 10 | Mon Feb 8 | Evergreen | Most valuable One Piece cards | one-piece | eBay 3% | planned |
+| 10 | Wed Feb 10 | Evergreen | 1952 Topps baseball price guide | sports-cards | eBay 3% | planned |
+| 10 | Fri Feb 12 | TIMELY | | | | TIMELY |
+| 10 | Sat Feb 13 | Evergreen | 1952 Topps Mickey Mantle | sports-cards | eBay 3% (capped $550) | planned |
+| 11 | Mon Feb 15 | Evergreen | Modern vs vintage Pokémon cards | pokemon | eBay | planned |
+| 11 | Wed Feb 17 | Evergreen | Under $300: 1980 Topps Rickey Henderson #482, PSA 7 | sports-cards | eBay 3% | planned |
+| 11 | Thu Feb 18 | Evergreen | Playmates TMNT 1988 figures price guide `tmnt-playmates-1988-figures-price-guide` | other | eBay 3% | planned |
+| 11 | Fri Feb 19 | TIMELY | | | | TIMELY |
+| 11 | Sat Feb 20 | Evergreen | Best way to display graded sports cards | sports-cards | UP/BCW/Amazon | planned |
+| 12 | Mon Feb 22 | Evergreen | Best sleeves for One Piece cards (replaces the generic sleeves row; the Pokémon sleeves guide is already live) | one-piece | UP/BCW/Amazon | planned |
+| 12 | Tue Feb 23 | Evergreen | Transformers G1 1984 Optimus Prime toy: price guide and reproduction parts `transformers-g1-optimus-prime-1984-value` | other | eBay 3% | planned |
+| 12 | Wed Feb 24 | Evergreen | Under $300: Base Set Unlimited Venusaur 15/102, raw | pokemon | eBay 3% | planned |
+| 12 | Thu Feb 25 | Evergreen | Most valuable retired LEGO Star Wars UCS sets, by eBay sales `retired-lego-star-wars-ucs-sets-value` | other (LEGO) | eBay 3% | planned |
+| 12 | Fri Feb 26 | TIMELY | | | | TIMELY |
+| 12 | Sat Feb 27 | Evergreen | Under $300: Japanese Romance Dawn Nami OP01-016, PSA 10 | one-piece | eBay 3% | planned |
+| 13 | Mon Mar 1 | Evergreen | Pokémon Ruby, Sapphire, FireRed, LeafGreen and Emerald price guide `pokemon-gba-games-price-guide` | other (games) | eBay 2% | planned |
+| 13 | Tue Mar 2 | Evergreen | 1986 Fleer Michael Jordan rookie: how to spot reprints and fakes | sports-cards | eBay 3% (capped) | planned |
+| 13 | Wed Mar 3 | Evergreen | How to spot reproduction vintage Kenner Star Wars figures and weapons | other | eBay 3% | planned |
+| 13 | Thu Mar 4 | Evergreen | Spider-Man #1 (1990, McFarlane) value: every cover variant | other (comics) | eBay 3% | planned |
+| 13 | Fri Mar 5 | TIMELY | | | | TIMELY |
+| 13 | Sat Mar 6 | Evergreen | 1999 Burger King Pokémon gold cards value (obscure) | pokemon | eBay 3% | planned |
+
+**X rule (owner):** no plain Pokémon-card posts on X. Pokémon-card articles get an X angle on fakes, grading, history or games, or are marked "site only" in their `content/x/` file.
+
+**Web Dev notes (code, not content):** consider topic hubs for **Retro games**, **Star Wars**, **Comics** and **LEGO** in `src/lib/blog-topics.mjs`; this batch tags posts "Retro games", "Star Wars", "Comics", "LEGO", "Spider-Man", "TMNT" and "Transformers" so the hubs can be wired without touching posts. The `content/instagram/` folder is new; nothing renders it.
+
 
 ## Frontmatter conventions (PRs #17 and #18, now on main)
 

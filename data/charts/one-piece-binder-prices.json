@@ -1,0 +1,20 @@
+{
+ "post": "one-piece-card-binder",
+ "name": "one-piece-binder-prices",
+ "type": "bar",
+ "png": true,
+ "title": "One Piece card binders: list price and what's in the box",
+ "subtitle": "Manufacturer list prices in US dollars, from each maker's product page (read Dec 4, 2026), rounded to the dollar.",
+ "unit": "usd",
+ "bars": [
+  {"label": "Bandai Official Binder vol.1", "sublabel": "10 pages + 10 DON!! cards · June 2026", "value": 35, "highlight": true},
+  {"label": "PREMIUM BANDAI Binder Set", "sublabel": "15 pages + 1 OP-01 pack · Dec 2022", "value": 28},
+  {"label": "Vault X Exo-Tec Zip", "sublabel": "20 pages · holds 360 cards", "value": 29.99},
+  {"label": "Ultra PRO Zippered Premium", "sublabel": "20 pages · holds 180 cards", "value": 28.99}
+ ],
+ "source": "Sources: en.onepiece-cardgame.com product pages; us.vaultx.com; ultrapro.com. Read December 4, 2026.",
+ "note": "List prices (MSRP), not what resellers charge. Bandai does not state card capacity for its binders.",
+ "alt": "Bar chart of list prices for four 9-pocket binders: Bandai Official 9 Pocket Binder vol.1 $35 with 10 pages and 10 DON!! cards; PREMIUM BANDAI 9-Pocket Binder Set $28 with 15 pages and an OP-01 pack; Vault X Exo-Tec Zip $29.99, holds 360 cards; Ultra PRO Zippered Premium PRO-BINDER $28.99, holds 180 cards.",
+ "caption": "Original chart by Satoshi Finds from each maker's product page.",
+ "data_sources": ["https://en.onepiece-cardgame.com/products/9poket-binder001.html","https://en.onepiece-cardgame.com/products/other/binder001.php","https://us.vaultx.com/products/9-pocket-exo-tec-zip-binder","https://ultrapro.com/products/9-pocket-zippered-premium-pro-binder"]
+}
