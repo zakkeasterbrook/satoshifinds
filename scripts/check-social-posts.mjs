@@ -16,7 +16,7 @@ for (const find of finds) {
   assert.ok(find.id && find.title && find.posts.length && !ids.has(find.id), `Invalid or duplicate find: ${find.id}`);
   ids.add(find.id);
   if (find.record) assert.match(find.record, /^\/(?!\/)/, `Invalid archive record: ${find.record}`);
-  for (const image of [find.image, find.detailImage].filter(Boolean)) {
+  for (const image of [find.image, find.detailImage, ...find.posts.map((post) => post.image)].filter(Boolean)) {
     if (image.src.startsWith("/")) {
       assert.ok(fs.existsSync(path.join("public", image.src)), `Missing social image: ${image.src}`);
     } else {

@@ -129,6 +129,9 @@
 .postTitle { font: clamp(1.35rem, 4vw, 1.85rem)/1.2 Georgia,serif; letter-spacing: -.025em; overflow-wrap: anywhere; }
 .postByline { margin-bottom: .5rem; font-size: .8rem; color: var(--muted); }
 .postByline a, .caption a { text-decoration: underline; }
+.shoppingNote { font-size: .85rem; line-height: 1.55; }
+.shoppingNote a { text-decoration: underline; }
+.correction { padding: .65rem .85rem; border-left: 3px solid var(--green); background: #f3f1e8; }
 .caption { white-space: pre-line; overflow-wrap: anywhere; }
 .feedFind:target { outline: 2px solid var(--green); outline-offset: 5px; }
 .compareFind { margin: .8rem 0; padding: .75rem 1rem; border-left: 3px solid var(--green); background: #f3f1e8; }

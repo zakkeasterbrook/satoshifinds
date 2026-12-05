@@ -1,5 +1,7 @@
 import entries from "../data/social-posts.json";
 
+type SocialPhoto = { src: string; alt: string; credit: string; source?: string };
+
 export type Publication = {
   network: string;
   url: string;
@@ -7,6 +9,8 @@ export type Publication = {
   publishedAt?: string;
   label?: string;
   caption?: string;
+  correction?: string;
+  image?: SocialPhoto;
   media?: { type: string; url: string; alt?: string }[];
   quotedPost?: string;
 };
@@ -17,10 +21,11 @@ export type SocialFind = {
   summary: string;
   record?: string;
   featured?: boolean;
+  shoppingGuide?: boolean;
   comparison?: { query: string; label: string; note: string };
   sources?: { label: string; url: string }[];
-  image?: { src: string; alt: string; credit: string; source?: string };
-  detailImage?: { src: string; alt: string; credit: string; source?: string };
+  image?: SocialPhoto;
+  detailImage?: SocialPhoto;
   posts: Publication[];
 };
 
