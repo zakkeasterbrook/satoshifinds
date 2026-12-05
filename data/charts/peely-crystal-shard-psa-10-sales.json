@@ -1,0 +1,45 @@
+{
+ "post": "fortnite-rarest-items-pirate-token-odds-peely-card",
+ "name": "peely-crystal-shard-psa-10-sales",
+ "type": "line",
+ "title": "Peely Crystal Shard #233, PSA 10: every recorded sale",
+ "subtitle": "2019 Panini Fortnite. eBay sales as recorded by Courtyard.",
+ "unit": "usd",
+ "points": [
+  {
+   "x": "Jan 2024",
+   "y": 7000
+  },
+  {
+   "x": "Jun 2024",
+   "y": 6300
+  },
+  {
+   "x": "Mar 2025",
+   "y": 4850
+  },
+  {
+   "x": "Jun 2025",
+   "y": 5100
+  },
+  {
+   "x": "Aug 2026",
+   "y": 14000
+  },
+  {
+   "x": "Sep 2026",
+   "y": 8800
+  },
+  {
+   "x": "Nov 2026",
+   "y": 27500
+  }
+ ],
+ "source": "Source: Courtyard price guide for 2019 Panini Fortnite #233 Peely Crystal Shard, read December 4, 2026.",
+ "note": "Seven sales over three years. Different copies, so this is not one card's history.",
+ "alt": "Line chart of seven PSA 10 Peely Crystal Shard sales: $7,000 (Jan 2024), $6,300 (Jun 2024), $4,850 (Mar 2025), $5,100 (Jun 2025), $14,000 (Aug 2026), $8,800 (Sep 2026), $27,500 (Nov 2026).",
+ "caption": "Original chart by Satoshi Finds, drawn from the figures and sources in this article.",
+ "data_sources": [
+  "https://courtyard.io/prices/non-sport/2019-panini-fortnite/peely-crystal-shard-233"
+ ]
+}

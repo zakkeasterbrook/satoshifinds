@@ -1,0 +1,52 @@
+{
+ "post": "biggest-collectibles-sales-of-2026",
+ "name": "hobby-records-2026-under-5-million",
+ "type": "bar",
+ "title": "2026's hobby records below $5 million",
+ "subtitle": "Games, cards and comics, prices with premium where reported.",
+ "unit": "usd",
+ "bars": [
+  {
+   "label": "Super Mario Bros., sealed, PSA 9.6 A++",
+   "sublabel": "Heritage, June",
+   "value": 3000000
+  },
+  {
+   "label": "Pokémon Snap contest Squirtle, CGC 9",
+   "sublabel": "Goldin, Nov",
+   "value": 2440000
+  },
+  {
+   "label": "Pikachu Illustrator, TAG 8",
+   "sublabel": "Goldin, Nov",
+   "value": 1830012
+  },
+  {
+   "label": "1952 Topps Mickey Mantle, SGC 7",
+   "sublabel": "Heritage, Nov (reported)",
+   "value": 1006500
+  },
+  {
+   "label": "One Piece Chinese championship Luffy trophy",
+   "sublabel": "Goldin, Aug",
+   "value": 713700,
+   "highlight": true
+  },
+  {
+   "label": "1977 Topps Luke Skywalker #1, PSA 10",
+   "sublabel": "Heritage, May",
+   "value": 687500
+  }
+ ],
+ "source": "Sources: Heritage via Intelligent Collector, Goldin, ICv2, Pop Won (citing Sports Illustrated and Card Ladder), read December 4, 2026.",
+ "note": "Each is a record for its own card or category, as the seller or trade press scoped it.",
+ "alt": "Bar chart of 2026 hobby records under $5 million: sealed Super Mario Bros. $3,000,000; Snap Squirtle CGC 9 $2,440,000; Pikachu Illustrator TAG 8 $1,830,012; 1952 Topps Mantle SGC 7 $1,006,500; One Piece trophy Luffy $713,700; 1977 Topps Luke PSA 10 $687,500.",
+ "caption": "Original chart by Satoshi Finds, drawn from the figures and sources in this article.",
+ "data_sources": [
+  "https://intelligentcollector.com/sealed-copy-of-super-mario-bros-sells-for-record-3-million-at-heritage-auctions/",
+  "https://www.satoshifinds.org/blog/goldin-fall-tcg-elite-2026-results",
+  "https://popwon.com/sports-card-auction-results-nov-24-2026/",
+  "https://icv2.com/articles/news/view/63087/goldin-summer-tcg-elite-auction-rakes-over-18-million",
+  "https://intelligentcollector.com/luke-skywalker-psa-10-687500-heritage-star-wars-day-auctions-36-million/"
+ ]
+}

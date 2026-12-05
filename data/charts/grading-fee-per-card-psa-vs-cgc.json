@@ -1,0 +1,49 @@
+{
+ "post": "psa-bulk-vs-cgc-bulk-grading-cost-december-2026",
+ "name": "grading-fee-per-card-psa-vs-cgc",
+ "type": "bar",
+ "title": "Grading fee per card, cheapest tiers",
+ "subtitle": "PSA and CGC published prices, December 4, 2026, with each tier's maximum card value.",
+ "unit": "usd",
+ "bars": [
+  {
+   "label": "CGC Bulk",
+   "sublabel": "cards up to $500",
+   "value": 17
+  },
+  {
+   "label": "CGC Economy",
+   "sublabel": "up to $1,000",
+   "value": 20
+  },
+  {
+   "label": "PSA Bulk (Collectors Club)",
+   "sublabel": "insured up to $500",
+   "value": 31.99,
+   "highlight": true
+  },
+  {
+   "label": "PSA $39.99 tier",
+   "sublabel": "insured up to $500",
+   "value": 39.99
+  },
+  {
+   "label": "CGC Standard",
+   "sublabel": "up to $3,000",
+   "value": 55
+  },
+  {
+   "label": "PSA $59.99 tier",
+   "sublabel": "insured up to $1,000",
+   "value": 59.99
+  }
+ ],
+ "source": "Source: PSA pricing page and CGC Cards services and fees page, read December 4, 2026.",
+ "note": "PSA Bulk needs a paid Collectors Club membership, not included here.",
+ "alt": "Bar chart of grading fees per card: CGC Bulk $17, CGC Economy $20, PSA Bulk $31.99, PSA $39.99 tier, CGC Standard $55, PSA $59.99 tier.",
+ "caption": "Original chart by Satoshi Finds, drawn from PSA's and CGC's published fees.",
+ "data_sources": [
+  "https://www.psacard.com/pricing",
+  "https://www.cgccards.com/submit/services-fees/"
+ ]
+}

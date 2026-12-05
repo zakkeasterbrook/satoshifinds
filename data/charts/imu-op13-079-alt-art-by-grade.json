@@ -1,0 +1,38 @@
+{
+ "post": "one-piece-imu-volume-116-collector-guide",
+ "name": "imu-op13-079-alt-art-by-grade",
+ "type": "bar",
+ "title": "Imu alternate-art leader OP13-079: price by grade",
+ "subtitle": "English, Carrying On His Will (OP-13). PriceCharting market estimates.",
+ "unit": "usd",
+ "bars": [
+  {
+   "label": "Ungraded",
+   "value": 22.32
+  },
+  {
+   "label": "Grade 9",
+   "value": 33.71
+  },
+  {
+   "label": "PSA 10",
+   "value": 63.75,
+   "highlight": true
+  },
+  {
+   "label": "TAG 10",
+   "value": 120.0
+  },
+  {
+   "label": "BGS 10",
+   "value": 499.0
+  }
+ ],
+ "source": "Source: PriceCharting, Imu [Alternate Art] OP13-079, read December 4, 2026.",
+ "note": "PriceCharting's algorithm estimates, built from completed sales. Thin grades (BGS 10) rest on very few sales.",
+ "alt": "Bar chart of PriceCharting estimates for the English Imu alternate-art leader OP13-079: ungraded $22.32, grade 9 $33.71, PSA 10 $63.75, TAG 10 $120, BGS 10 $499.",
+ "caption": "Original chart by Satoshi Finds, drawn from the figures and sources in this article.",
+ "data_sources": [
+  "https://www.pricecharting.com/game/one-piece-carrying-on-his-will/imu-alternate-art-op13-079"
+ ]
+}

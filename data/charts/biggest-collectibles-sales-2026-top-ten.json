@@ -1,0 +1,72 @@
+{
+ "post": "biggest-collectibles-sales-of-2026",
+ "name": "biggest-collectibles-sales-2026-top-ten",
+ "type": "bar",
+ "title": "The ten biggest collectibles sales of 2026 we could verify",
+ "subtitle": "Through December 4, 2026. Auction prices include buyer's premium where reported.",
+ "unit": "usd",
+ "bars": [
+  {
+   "label": "Pikachu Illustrator, PSA 10",
+   "sublabel": "Goldin, Feb",
+   "value": 16492000,
+   "highlight": true
+  },
+  {
+   "label": "Action Comics #1, CGC 9.0",
+   "sublabel": "private sale, Jan",
+   "value": 15000000
+  },
+  {
+   "label": "David Gilmour's 'Black Strat'",
+   "sublabel": "Christie's, Mar",
+   "value": 14550000
+  },
+  {
+   "label": "Jordan 1998 Finals Game 2 jersey",
+   "sublabel": "Hunt Auctions, Sept",
+   "value": 14000000
+  },
+  {
+   "label": "Jordan 1998 Finals Game 3 jersey",
+   "sublabel": "JOOPITER, Sept",
+   "value": 12260000
+  },
+  {
+   "label": "Ohtani Back to Back Gold Logoman auto",
+   "sublabel": "July",
+   "value": 11000000
+  },
+  {
+   "label": "Cooper Flagg debut patch auto 1/1",
+   "sublabel": "Sept",
+   "value": 8040000
+  },
+  {
+   "label": "Kobe/LeBron Exquisite Dual Logoman 1/1",
+   "sublabel": "Sept",
+   "value": 6501840
+  },
+  {
+   "label": "Honus Wagner T206 Piedmont",
+   "sublabel": "Aug",
+   "value": 5856000
+  },
+  {
+   "label": "Aaron Judge 2013 Bowman Chrome Superfractor",
+   "sublabel": "Mar",
+   "value": 5200000
+  }
+ ],
+ "source": "Sources: Guinness World Records, CGC, Rolling Stone, Bleacher Report (Oct 15, 2026), read December 4, 2026.",
+ "note": "Jordan, Ohtani, Flagg, Kobe/LeBron, Wagner and Judge figures are as listed by Bleacher Report.",
+ "alt": "Bar chart of the ten biggest verified collectibles sales of 2026: Pikachu Illustrator PSA 10 $16.49M; Action Comics #1 CGC 9.0 $15M; Black Strat guitar $14.55M; Jordan Game 2 jersey $14M; Jordan Game 3 jersey $12.26M; Ohtani Gold Logoman $11M; Cooper Flagg 1/1 $8.04M; Kobe/LeBron Dual Logoman $6.50M; Honus Wagner T206 Piedmont $5.86M; Aaron Judge Superfractor $5.2M.",
+ "caption": "Original chart by Satoshi Finds, drawn from the figures and sources in this article.",
+ "data_sources": [
+  "https://www.guinnessworldrecords.com/world-records/452634-most-expensive-pokemon-trading-card-sold-at-auction",
+  "https://www.cgcgrading.com/news/articles/action-comics-superman-record-6qZRvkTFzJ8mfQgWMX0SjP/",
+  "https://www.rollingstone.com/music/music-news/david-gilmour-black-strat-sells-14-million-auction-1235529794/",
+  "https://bleacherreport.com/articles/25510173-10-most-expensive-sports-card-and-memorabilia-sales-2026"
+ ],
+ "png": true
+}

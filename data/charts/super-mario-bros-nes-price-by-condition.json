@@ -1,0 +1,38 @@
+{
+ "post": "super-mario-bros-cib-record-heritage-video-game-auction-2026",
+ "name": "super-mario-bros-nes-price-by-condition",
+ "type": "bar",
+ "title": "What an ordinary Super Mario Bros. sells for",
+ "subtitle": "NES, PriceCharting market estimates by condition, all variants pooled.",
+ "unit": "usd",
+ "bars": [
+  {
+   "label": "Cartridge only",
+   "value": 15.0
+  },
+  {
+   "label": "Complete in box",
+   "value": 259.75
+  },
+  {
+   "label": "Graded, complete in box",
+   "value": 1031.24
+  },
+  {
+   "label": "New (sealed)",
+   "value": 5100.0
+  },
+  {
+   "label": "Graded, sealed",
+   "value": 12616.25,
+   "highlight": true
+  }
+ ],
+ "source": "Source: PriceCharting, Super Mario Bros (NES), read December 4, 2026.",
+ "note": "Pooled estimates. Early variants (matte sticker, gloss sticker, 'hangtab') sell for far more; check the variant before you compare.",
+ "alt": "Bar chart of PriceCharting estimates for Super Mario Bros. on NES: cartridge only $15, complete in box $259.75, graded complete in box $1,031.24, new $5,100, graded sealed $12,616.25.",
+ "caption": "Original chart by Satoshi Finds, drawn from the figures and sources in this article.",
+ "data_sources": [
+  "https://www.pricecharting.com/game/nes/super-mario-bros"
+ ]
+}

@@ -1,0 +1,44 @@
+{
+ "post": "fortnite-rarest-items-pirate-token-odds-peely-card",
+ "name": "pirate-token-chance-by-chests-opened",
+ "type": "bar",
+ "title": "Your chance of at least one Pirate Token",
+ "subtitle": "At Epic's stated 1-in-137,500 odds per chest, normal matches, no boosts.",
+ "unit": "pct",
+ "bars": [
+  {
+   "label": "10,000 chests",
+   "value": 7.0,
+   "highlight": false
+  },
+  {
+   "label": "50,000 chests",
+   "value": 30.5,
+   "highlight": false
+  },
+  {
+   "label": "137,500 chests",
+   "value": 63.2,
+   "highlight": true
+  },
+  {
+   "label": "196,880 chests (Typical Gamer, per Beebom)",
+   "value": 76.1,
+   "highlight": true
+  },
+  {
+   "label": "650,000 chests",
+   "value": 99.1,
+   "highlight": false
+  }
+ ],
+ "source": "Source: our arithmetic, 1 − (1 − 1/137,500)^chests, using the odds Epic confirmed (reported by VICE, November 2026).",
+ "note": "Opening 137,500 chests gives about a 63% chance, not a guarantee. Squad sharing and boosts change the real numbers.",
+ "alt": "Bar chart of the chance of finding at least one Fortnite Pirate Token at 1-in-137,500 odds: 10,000 chests 7.0%, 50,000 chests 30.5%, 137,500 chests 63.2%, 196,880 chests 76.1%, 650,000 chests 99.1%.",
+ "caption": "Original chart by Satoshi Finds, drawn from the figures and sources in this article.",
+ "data_sources": [
+  "https://www.vice.com/en/article/fortnite-pirate-token-drop-rates/",
+  "https://beebom.com/typical-gamer-gets-fortnite-pirate-token-after-200k-chests/"
+ ],
+ "png": true
+}

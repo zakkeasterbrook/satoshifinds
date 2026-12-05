@@ -1,0 +1,56 @@
+{
+ "post": "one-piece-tcg-release-calendar-december-2026-april-2027",
+ "name": "one-piece-tcg-releases-dec-2026-apr-2027-msrp",
+ "type": "bar",
+ "title": "One Piece Card Game, Dec 2026 to Apr 2027: list prices",
+ "subtitle": "US MSRP from Bandai's official product pages. Packs are priced per pack.",
+ "unit": "usd",
+ "bars": [
+  {
+   "label": "Illustration Box Vol. 9 / Vol. 10",
+   "sublabel": "US Dec 11, 2026",
+   "value": 22.99,
+   "highlight": true
+  },
+  {
+   "label": "Starter Deck ST-37 / ST-38",
+   "sublabel": "Dec 18, 2026",
+   "value": 16.99
+  },
+  {
+   "label": "Official Card Sleeves 17",
+   "sublabel": "Dec 18, 2026",
+   "value": 10.0
+  },
+  {
+   "label": "Extra Booster EB-06 East Blue, per pack",
+   "sublabel": "Jan 29, 2027",
+   "value": 4.99
+  },
+  {
+   "label": "Booster OP-19 Come In, World, per pack",
+   "sublabel": "Mar 5, 2027",
+   "value": 4.99
+  },
+  {
+   "label": "Premium Extra Booster PEB-01, per 16-card pack",
+   "sublabel": "Apr 23, 2027",
+   "value": 7.99
+  }
+ ],
+ "source": "Source: en.onepiece-cardgame.com product pages, read December 4, 2026.",
+ "note": "Japanese release dates can differ. Retail and resale prices often sit above MSRP at launch.",
+ "alt": "Bar chart of US list prices for upcoming One Piece Card Game products: Illustration Box Vol. 9 or 10 $22.99 (US Dec 11, 2026); ST-37 or ST-38 starter deck $16.99 (Dec 18); Official Card Sleeves 17 $10 (Dec 18); EB-06 pack $4.99 (Jan 29, 2027); OP-19 pack $4.99 (Mar 5, 2027); PEB-01 16-card pack $7.99 (Apr 23, 2027).",
+ "caption": "Original chart by Satoshi Finds, drawn from the figures and sources in this article.",
+ "data_sources": [
+  "https://en.onepiece-cardgame.com/products/ib09.html",
+  "https://en.onepiece-cardgame.com/products/ib10.html",
+  "https://en.onepiece-cardgame.com/products/st37.html",
+  "https://en.onepiece-cardgame.com/products/st38.html",
+  "https://en.onepiece-cardgame.com/products/",
+  "https://en.onepiece-cardgame.com/products/eb06.html",
+  "https://en.onepiece-cardgame.com/products/op19.html",
+  "https://en.onepiece-cardgame.com/products/peb01.html"
+ ],
+ "png": true
+}
