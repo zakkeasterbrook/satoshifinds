@@ -30,14 +30,14 @@ The card photographs below are **ungraded catalog examples for identifying the p
 
 | Gift idea | Exact printing and grade | Selected reported sales | Why we would consider it |
 | --- | --- | --- | --- |
-| Charmander | 1999 Base Set #46/102, Unlimited, nonholo, PSA 8 | $35 on Dec. 2; $39 on Dec. 1 | An accessible original-era starter |
-| Pikachu | 1999 Base Set #58/102, Yellow Cheeks, Unlimited, PSA 8 | $55 on Nov. 19; $38.74 on Nov. 16 | A familiar character around a modest budget |
-| 1st Edition Pikachu | 1999 Jungle #60/64, nonholo, PSA 8 | $63.55 and $78 on Nov. 30 | A vintage 1st Edition without a Base Set price |
-| Lapras | 1999 Fossil #10/62, Unlimited, holo, PSA 8 | $82 on Nov. 19; $111.25 on Nov. 21 | A vintage holo for someone who wants shine |
-| Gengar | 1999 Fossil #20/62, Unlimited, nonholo, PSA 8 | $100 on Nov. 23; $127.50 on Nov. 25 | A recognizable favorite with a specific finish |
-| 1st Edition Pikachu, higher grade | 1999 Jungle #60/64, nonholo, PSA 9 | $183.58 on Nov. 30; $220 on Dec. 1 | A condition upgrade to compare with the PSA 8 |
-| Dark Charizard | 2000 Team Rocket #21/82, Unlimited, nonholo, PSA 8 | $150.69 on Nov. 8; $169.95 on Nov. 1 | Vintage Charizard artwork at a lower entry point |
-| Base Set Charizard | 1999 Base Set #4/102, Unlimited, holo, PSA 7 | $650 on Nov. 20; $725 on Nov. 21 | A substantial gift for the fan of the original artwork |
+| [Charmander](#1-base-set-charmander-46-102-unlimited-psa-8) | 1999 Base Set #46/102, Unlimited, nonholo, PSA 8 | $35 on Dec. 2; $39 on Dec. 1 | An accessible original-era starter |
+| [Pikachu](#2-base-set-pikachu-58-102-yellow-cheeks-unlimited-psa-8) | 1999 Base Set #58/102, Yellow Cheeks, Unlimited, PSA 8 | $55 on Nov. 19; $38.74 on Nov. 16 | A familiar character around a modest budget |
+| [1st Edition Pikachu](#3-jungle-pikachu-60-64-1st-edition-psa-8) | 1999 Jungle #60/64, nonholo, PSA 8 | $63.55 and $78 on Nov. 30 | A vintage 1st Edition without a Base Set price |
+| [Lapras](#4-fossil-lapras-10-62-unlimited-holo-psa-8) | 1999 Fossil #10/62, Unlimited, holo, PSA 8 | $82 on Nov. 19; $111.25 on Nov. 21 | A vintage holo for someone who wants shine |
+| [Gengar](#5-fossil-gengar-20-62-unlimited-nonholo-psa-8) | 1999 Fossil #20/62, Unlimited, nonholo, PSA 8 | $100 on Nov. 23; $127.50 on Nov. 25 | A recognizable favorite with a specific finish |
+| [1st Edition Pikachu, higher grade](#6-jungle-pikachu-60-64-1st-edition-psa-9) | 1999 Jungle #60/64, nonholo, PSA 9 | $183.58 on Nov. 30; $220 on Dec. 1 | A condition upgrade to compare with the PSA 8 |
+| [Dark Charizard](#7-team-rocket-dark-charizard-21-82-unlimited-nonholo-psa-8) | 2000 Team Rocket #21/82, Unlimited, nonholo, PSA 8 | $150.69 on Nov. 8; $169.95 on Nov. 1 | Vintage Charizard artwork at a lower entry point |
+| [Base Set Charizard](#8-base-set-charizard-4-102-unlimited-holo-psa-7) | 1999 Base Set #4/102, Unlimited, holo, PSA 7 | $650 on Nov. 20; $725 on Nov. 21 | A substantial gift for the fan of the original artwork |
 
 ## Around $50: original-era favorites
 

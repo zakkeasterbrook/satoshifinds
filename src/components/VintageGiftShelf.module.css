@@ -6,6 +6,14 @@
 .guideLinks { display: grid; gap: 12px; max-width: 19rem; flex-shrink: 0; }
 .guideLinks a, .packActions a, .searchNote a, .disclosure a { color: #294e3b; text-underline-offset: 4px; }
 .guideLinks a { font-size: 1rem; font-weight: 600; line-height: 1.6; }
+.quickLinks { margin: 0 0 24px; }
+.quickLinks > p { margin: 0 0 10px; color: #405a47; font-size: .875rem; font-weight: 700; }
+.quickLinks ul { display: flex; flex-wrap: wrap; gap: 10px; list-style: none; margin: 0; padding: 0; }
+.quickLinks li { min-width: 0; }
+.quickLinks a { display: flex; align-items: center; min-height: 44px; height: 100%; padding: 10px 14px; border: 1px solid #b8c7b1; border-radius: 3px; background: #f6f8ef; color: #294e3b; font-size: 1rem; font-weight: 600; line-height: 1.45; text-decoration: none; }
+.quickLinks a:hover { background: #e5eddc; text-decoration: underline; text-underline-offset: 4px; }
+.section .card[id], .section .packPath[id] { scroll-margin-top: 8rem; }
+.section .card:focus-visible, .section .packPath:focus-visible { outline: 3px solid #a65935; outline-offset: 4px; }
 .disclosure, .photoNote, .searchNote { color: #4a5c49; font-size: .875rem; line-height: 1.7; }
 .disclosure { margin: 0 0 12px; }
 .photoNote { max-width: 72em; margin: 0 0 24px; padding: 15px 18px; border-left: 3px solid #8da388; background: #eef1e6; }
@@ -56,6 +64,8 @@
   .packPath { grid-template-columns: minmax(180px, .75fr) minmax(0, 1.25fr); gap: 24px; padding: 22px; }
 }
 @media (max-width: 600px) {
+  .quickLinks ul { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px; }
+  .quickLinks a { padding: 10px 12px; }
   .grid { grid-template-columns: 1fr; }
   .cardHeader { padding-top: 22px; }
   .gradeNote { min-height: 0; }

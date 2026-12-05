@@ -30,16 +30,26 @@ export default function VintageGiftShelf({ placement = "gifts-vintage-2026" }: {
       </div>
     </header>
 
+    <nav className={styles.quickLinks} aria-label="Jump to a vintage gift">
+      <p>Jump to a favorite</p>
+      <ul>
+        {cards.map(({ card }) => <li key={card.id}>
+          <a href={`#${card.id}`} aria-label={`Jump to ${card.name}: ${card.identity}`}>{card.name}</a>
+        </li>)}
+        <li><a href="#vintage-sealed-packs">Sealed vintage packs</a></li>
+      </ul>
+    </nav>
+
     {hasAffiliate && <p className={styles.disclosure}>We may earn a commission from purchases through our eBay links. <Link href="/affiliate-disclosure">How our links work</Link>.</p>}
     <p className={styles.photoNote}><strong>Photo guide:</strong> the four card photos are ungraded catalog references to identify the artwork and printing. They do not show the graded copies for sale. Use each grade selector for graded listings.</p>
 
     <div className={styles.grid}>
-      {cards.map(({ card, options }) => <article key={card.id} className={styles.card} aria-label={card.name}>
+      {cards.map(({ card, options }) => <article key={card.id} id={card.id} className={styles.card} aria-label={`${card.name}: ${card.identity}`} tabIndex={-1}>
         <header className={styles.cardHeader}>
           <h3>{card.name}</h3>
           <p className={styles.identity}>{card.identity}</p>
         </header>
-        <ProductPhoto id={card.id} placement={placement} className={styles.photo} captionMode="details" showDisclosure={false} />
+        <ProductPhoto id={card.id} placement={placement} className={styles.photo} captionMode="details" showDisclosure={false} linkLabel="View ungraded catalog reference on eBay" />
         <div className={styles.cardBody}>
           <p className={styles.reason}>{card.reason}</p>
           <div className={styles.priceReference}>
@@ -54,7 +64,7 @@ export default function VintageGiftShelf({ placement = "gifts-vintage-2026" }: {
 
     <p className={styles.searchNote}>These searches can include mismatched editions, grades or misleading titles. Match the actual card and holder, check its certification, and inspect the seller’s photographs. Sold filters can hide an accepted Best Offer amount. <Link href="/blog/how-to-verify-psa-graded-pokemon-cards-before-buying">Use the buying checklist</Link>.</p>
 
-    <article className={styles.packPath} aria-labelledby="sealed-gift-title">
+    <article className={styles.packPath} id="vintage-sealed-packs" aria-labelledby="sealed-gift-title" tabIndex={-1}>
       <div className={styles.packPhoto}>
         <ProductPhoto id={vintagePackGift.id} placement={`${placement}-sealed`} className={styles.photo} captionMode="details" showDisclosure={false} />
       </div>
