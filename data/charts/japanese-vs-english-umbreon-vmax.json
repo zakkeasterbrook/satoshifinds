@@ -1,0 +1,40 @@
+{
+ "post": "japanese-vs-english-pokemon-cards",
+ "name": "japanese-vs-english-umbreon-vmax",
+ "type": "bar",
+ "title": "A modern example: Umbreon VMAX alternate art",
+ "subtitle": "Evolving Skies #215 (English) vs Eevee Heroes #095 (Japanese). Median of five most recent eBay sales, PriceCharting, read Dec 4, 2026.",
+ "unit": "usd",
+ "bars": [
+  {
+   "label": "English, raw",
+   "sublabel": "Nov 22–30, 2026",
+   "value": 1411.74
+  },
+  {
+   "label": "Japanese, raw",
+   "sublabel": "May 8–Jul 28, 2026 (older)",
+   "value": 2000,
+   "highlight": true
+  },
+  {
+   "label": "English, PSA 10",
+   "sublabel": "Dec 3–4, 2026",
+   "value": 3200
+  },
+  {
+   "label": "Japanese, PSA 10",
+   "sublabel": "Nov 15–23, 2026",
+   "value": 3999.99,
+   "highlight": true
+  }
+ ],
+ "source": "Source: eBay sold rows on PriceCharting's Umbreon VMAX #215 (Evolving Skies) and Umbreon VMAX #95 (Japanese Eevee Heroes) pages, read December 4, 2026.",
+ "note": "The Japanese raw median uses the five most recent raw sales PriceCharting recorded, May to July 2026; it is older than the others.",
+ "alt": "Bar chart of median eBay sales: Umbreon VMAX alternate art, English Evolving Skies raw $1,412 and PSA 10 $3,200; Japanese Eevee Heroes raw $2,000 (May to July 2026) and PSA 10 $4,000.",
+ "caption": "Original chart by Satoshi Finds, drawn from the dated sales listed in this article.",
+ "data_sources": [
+  "https://www.pricecharting.com/game/pokemon-evolving-skies/umbreon-vmax-215",
+  "https://www.pricecharting.com/game/pokemon-japanese-eevee-heroes/umbreon-vmax-95"
+ ]
+}

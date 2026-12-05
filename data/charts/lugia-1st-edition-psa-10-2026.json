@@ -1,0 +1,40 @@
+{
+ "post": "neo-genesis-lugia-price-guide",
+ "name": "lugia-1st-edition-psa-10-2026",
+ "type": "bar",
+ "title": "1st Edition Lugia in PSA 10: how the record moved in 2026",
+ "subtitle": "Public sales reported in 2026, in date order.",
+ "unit": "usd",
+ "bars": [
+  {
+   "label": "April 2026",
+   "sublabel": "Goldin",
+   "value": 146400
+  },
+  {
+   "label": "June 2026",
+   "sublabel": "ALT",
+   "value": 205794
+  },
+  {
+   "label": "Aug 31, 2026",
+   "sublabel": "Fanatics Collect Weekly",
+   "value": 360000
+  },
+  {
+   "label": "Sep 24, 2026",
+   "sublabel": "Alt, as recorded by CardIndex",
+   "value": 654000,
+   "highlight": true
+  }
+ ],
+ "source": "Sources: ComicBook.com (Sep 6, 2026) for the April, June and August sales; Fanatics Collect lot page (Aug 31, 2026); CardIndex sale record (Sep 24, 2026).",
+ "note": "We could not open the original Goldin and ALT records for the April and June sales; those figures are as reported by ComicBook.com.",
+ "alt": "Bar chart of reported 2026 sales of 1st Edition Neo Genesis Lugia in PSA 10: $146,400 at Goldin in April; $205,794 at ALT in June; $360,000 at Fanatics Collect on August 31; and $654,000 at Alt on September 24 as recorded by CardIndex.",
+ "caption": "Original chart by Satoshi Finds, drawn from the dated sales listed in this article.",
+ "data_sources": [
+  "https://comicbook.com/collectibles/news/two-neo-genesis-pokemon-card-grails-annihilate-records-combine-for-nearly-700k-at-auction/",
+  "https://www.fanaticscollect.com/weekly/c115df5c-9b5e-11f1-8139-0a58a9feac02/2000-pokemon-neo-genesis-1st-edition-holo-lugia-9-psa-10-gem-mint",
+  "https://www.cardindex.co/listing/04edf95e-53f2-4380-9c05-f4bacaa687a9"
+ ]
+}

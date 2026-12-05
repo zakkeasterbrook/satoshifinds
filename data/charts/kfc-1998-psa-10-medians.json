@@ -1,0 +1,54 @@
+{
+ "post": "kfc-pokemon-cards-value",
+ "name": "kfc-1998-psa-10-medians",
+ "type": "bar",
+ "png": true,
+ "title": "1998 KFC Pokémon cards in PSA 10",
+ "subtitle": "Median of the five most recent PSA 10 eBay sales per card, recorded by PriceCharting, read Dec 4, 2026.",
+ "unit": "usd",
+ "bars": [
+  {
+   "label": "Ivysaur",
+   "sublabel": "Sep–Nov 2026",
+   "value": 400
+  },
+  {
+   "label": "Scyther",
+   "sublabel": "Oct–Nov 2026",
+   "value": 500
+  },
+  {
+   "label": "Onix",
+   "sublabel": "Oct–Dec 2026",
+   "value": 579.26
+  },
+  {
+   "label": "Dragonite",
+   "sublabel": "Sep–Dec 2026",
+   "value": 1225
+  },
+  {
+   "label": "Snorlax",
+   "sublabel": "Oct–Dec 2026",
+   "value": 1250
+  },
+  {
+   "label": "Pikachu",
+   "sublabel": "Oct–Dec 2026",
+   "value": 1850
+  },
+  {
+   "label": "Charizard",
+   "sublabel": "Nov 19–Dec 2, 2026",
+   "value": 3000,
+   "highlight": true
+  }
+ ],
+ "source": "Source: PSA 10 eBay sold rows on PriceCharting's Pokemon 1998 KFC pages, read December 4, 2026.",
+ "alt": "Bar chart of median PSA 10 eBay sales of 1998 KFC Pokémon to December 4, 2026: Ivysaur $400, Scyther $500, Onix $579, Dragonite $1,225, Snorlax $1,250, Pikachu $1,850, Charizard $3,000.",
+ "caption": "Original chart by Satoshi Finds, drawn from the dated sales listed in this article.",
+ "data_sources": [
+  "https://www.pricecharting.com/game/pokemon-1998-kfc/charizard-6",
+  "https://www.pricecharting.com/game/pokemon-1998-kfc/pikachu-25"
+ ]
+}

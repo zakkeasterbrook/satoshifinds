@@ -1,0 +1,53 @@
+{
+ "post": "1990-marvel-universe-cards-price-guide",
+ "name": "marvel-universe-1990-raw-vs-psa-10",
+ "type": "bar",
+ "title": "Raw vs PSA 10: the 1990 Marvel Universe grading gap",
+ "subtitle": "Median of the five most recent eBay sales, raw and PSA 10, recorded by PriceCharting, read Dec 4, 2026.",
+ "unit": "usd",
+ "bars": [
+  {
+   "label": "Stan Lee #161, raw",
+   "value": 5.99
+  },
+  {
+   "label": "Stan Lee #161, PSA 10",
+   "value": 490,
+   "highlight": true
+  },
+  {
+   "label": "Venom #73, raw",
+   "value": 6
+  },
+  {
+   "label": "Venom #73, PSA 10",
+   "value": 520,
+   "highlight": true
+  },
+  {
+   "label": "Spider-Man #29, raw",
+   "value": 8.59
+  },
+  {
+   "label": "Spider-Man #29, PSA 10",
+   "value": 2100,
+   "highlight": true
+  },
+  {
+   "label": "Doctor Doom #60, raw",
+   "value": 28
+  },
+  {
+   "label": "Doctor Doom #60, PSA 10",
+   "value": 900,
+   "highlight": true
+  }
+ ],
+ "source": "Source: eBay sold rows on PriceCharting's 1990 Marvel Universe pages, read December 4, 2026.",
+ "alt": "Bar chart of median eBay sales to December 4, 2026, raw vs PSA 10: Stan Lee $6 vs $490; Venom $6 vs $520; Spider-Man #29 $9 vs $2,100; Doctor Doom #60 $28 vs $900.",
+ "caption": "Original chart by Satoshi Finds, drawn from the dated sales listed in this article.",
+ "data_sources": [
+  "https://www.pricecharting.com/game/marvel-1990-universe/spider-man-29",
+  "https://www.pricecharting.com/game/marvel-1990-universe/venom-73"
+ ]
+}

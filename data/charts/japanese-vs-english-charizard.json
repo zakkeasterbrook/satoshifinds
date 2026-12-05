@@ -1,0 +1,52 @@
+{
+ "post": "japanese-vs-english-pokemon-cards",
+ "name": "japanese-vs-english-charizard",
+ "type": "bar",
+ "png": true,
+ "title": "Same Pokémon, two languages: Base Set Charizard",
+ "subtitle": "1996 Japanese Base Set Charizard vs 1999 English Base Set Unlimited Charizard. Median of five most recent eBay sales, PriceCharting, read Dec 4, 2026.",
+ "unit": "usd",
+ "bars": [
+  {
+   "label": "Japanese, raw",
+   "sublabel": "Dec 1–4, 2026",
+   "value": 260,
+   "highlight": true
+  },
+  {
+   "label": "English Unlimited, raw",
+   "sublabel": "Dec 4, 2026",
+   "value": 320
+  },
+  {
+   "label": "Japanese, PSA 9",
+   "sublabel": "Nov 12–29, 2026",
+   "value": 2567,
+   "highlight": true
+  },
+  {
+   "label": "English Unlimited, PSA 9",
+   "sublabel": "Nov 29–Dec 4, 2026",
+   "value": 3100
+  },
+  {
+   "label": "Japanese, PSA 10",
+   "sublabel": "Sep 28–Nov 4, 2026",
+   "value": 29000,
+   "highlight": true
+  },
+  {
+   "label": "English Unlimited, PSA 10",
+   "sublabel": "Sep 9–Dec 4, 2026",
+   "value": 32600
+  }
+ ],
+ "source": "Source: eBay sold rows on PriceCharting's Charizard #6 (Pokemon Japanese Expansion Pack) and Charizard #4 (Base Set) pages, read December 4, 2026. No Rarity, 1st Edition and Shadowless excluded.",
+ "note": "Each PSA 10 median includes one very low row ($4,585 Japanese, $2,500 English) that we flag as an outlier.",
+ "alt": "Bar chart of median eBay sales to December 4, 2026: Japanese Base Set Charizard raw $260, PSA 9 $2,567, PSA 10 $29,000; English Base Set Unlimited Charizard raw $320, PSA 9 $3,100, PSA 10 $32,600.",
+ "caption": "Original chart by Satoshi Finds, drawn from the dated sales listed in this article.",
+ "data_sources": [
+  "https://www.pricecharting.com/game/pokemon-japanese-expansion-pack/charizard-6",
+  "https://www.pricecharting.com/game/pokemon-base-set/charizard-4"
+ ]
+}

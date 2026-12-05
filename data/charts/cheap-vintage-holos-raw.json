@@ -1,0 +1,64 @@
+{
+ "post": "best-cheap-vintage-pokemon-cards",
+ "name": "cheap-vintage-holos-raw",
+ "type": "bar",
+ "png": true,
+ "title": "Vintage WOTC holos you can still buy for about $25 or less, raw",
+ "subtitle": "Median of the five most recent ungraded eBay sales, recorded by PriceCharting, read Dec 4, 2026.",
+ "unit": "usd",
+ "bars": [
+  {
+   "label": "Jungle Vaporeon #12",
+   "value": 9.99
+  },
+  {
+   "label": "Neo Genesis Kingdra #8",
+   "value": 10
+  },
+  {
+   "label": "Fossil Lapras #10",
+   "value": 10.57
+  },
+  {
+   "label": "Base Set Hitmonchan #7",
+   "value": 11
+  },
+  {
+   "label": "Base Set Machamp 1st Edition #8",
+   "value": 12,
+   "highlight": true
+  },
+  {
+   "label": "Base Set Ninetales #12",
+   "value": 13.88
+  },
+  {
+   "label": "Jungle Scyther #10",
+   "value": 15.5
+  },
+  {
+   "label": "Base Set Gyarados #6",
+   "value": 19.99
+  },
+  {
+   "label": "Fossil Zapdos #15",
+   "value": 21
+  },
+  {
+   "label": "Base Set Mewtwo #10",
+   "value": 25
+  },
+  {
+   "label": "Team Rocket Dark Gyarados #8",
+   "value": 27
+  }
+ ],
+ "source": "Source: ungraded eBay sold rows on PriceCharting's card pages, read December 4, 2026. 1st Edition (except Machamp), Shadowless, reprints and lots excluded.",
+ "note": "Ungraded copies vary in condition; a median is not a price for a near-mint copy.",
+ "alt": "Bar chart of median ungraded eBay sales to December 4, 2026: Jungle Vaporeon $10, Neo Genesis Kingdra $10, Fossil Lapras $11, Base Set Hitmonchan $11, 1st Edition Machamp $12, Ninetales $14, Jungle Scyther $16, Gyarados $20, Fossil Zapdos $21, Mewtwo $25, Dark Gyarados $27.",
+ "caption": "Original chart by Satoshi Finds, drawn from the dated sales listed in this article.",
+ "data_sources": [
+  "https://www.pricecharting.com/game/pokemon-base-set/hitmonchan-7",
+  "https://www.pricecharting.com/game/pokemon-jungle/vaporeon-12"
+ ]
+}

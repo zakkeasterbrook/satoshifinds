@@ -1,0 +1,37 @@
+{
+ "post": "yahoo-auction-japan-pokemon",
+ "name": "yahoo-search-narrowing",
+ "type": "bar",
+ "title": "Narrowing a Yahoo! Auctions search: how many results are left",
+ "subtitle": "Closed listings in the last 180 days for each query, as displayed on December 4, 2026.",
+ "unit": "count",
+ "bars": [
+  {
+   "label": "旧裏 リザードン",
+   "sublabel": "old-back Charizard",
+   "value": 1941
+  },
+  {
+   "label": "旧裏 リザードン PSA",
+   "sublabel": "+ PSA",
+   "value": 288
+  },
+  {
+   "label": "旧裏 リザードン PSA10",
+   "sublabel": "+ PSA10",
+   "value": 59
+  },
+  {
+   "label": "マークなし リザードン",
+   "sublabel": "No Rarity Charizard",
+   "value": 9,
+   "highlight": true
+  }
+ ],
+ "source": "Source: Yahoo! Auctions closed search, result counts as displayed for each query on December 4, 2026.",
+ "alt": "Bar chart of closed Yahoo! Auctions listings in 180 days by query on December 4, 2026: old-back Charizard 1,941; adding PSA 288; adding PSA10 59; No Rarity Charizard 9.",
+ "caption": "Original chart by Satoshi Finds, drawn from the dated sales listed in this article.",
+ "data_sources": [
+  "https://auctions.yahoo.co.jp/closedsearch/closedsearch"
+ ]
+}

@@ -1,0 +1,54 @@
+{
+ "post": "pokemon-snap-cards-value",
+ "name": "snap-cards-you-can-buy",
+ "type": "bar",
+ "title": "The Snap cards normal collectors can buy",
+ "subtitle": "Median of the five most recent eBay sales of each, recorded by PriceCharting, read Dec 4, 2026.",
+ "unit": "usd",
+ "bars": [
+  {
+   "label": "Blockbuster smart card: Jigglypuff",
+   "sublabel": "raw · Sep 1–28, 2026",
+   "value": 24
+  },
+  {
+   "label": "Blockbuster smart card: Squirtle",
+   "sublabel": "raw · Sep 10–Nov 6, 2026",
+   "value": 38
+  },
+  {
+   "label": "Blockbuster smart card: Pikachu",
+   "sublabel": "raw · Oct 19–Dec 1, 2026",
+   "value": 41
+  },
+  {
+   "label": "Blockbuster smart card: Charmander",
+   "sublabel": "raw · Sep 9–Oct 22, 2026",
+   "value": 42
+  },
+  {
+   "label": "Blockbuster smart card: Bulbasaur",
+   "sublabel": "raw · Sep 8–Dec 3, 2026",
+   "value": 52.77
+  },
+  {
+   "label": "Trainers Magazine Snap Pikachu",
+   "sublabel": "raw · Oct 16–Nov 18, 2026",
+   "value": 329.99
+  },
+  {
+   "label": "Trainers Magazine Snap Pikachu",
+   "sublabel": "PSA 9 · Sep 5–Oct 26, 2026",
+   "value": 2600,
+   "highlight": true
+  }
+ ],
+ "source": "Source: eBay sold rows on PriceCharting's Pokemon Snap Blockbuster Video and Snap Pikachu #25 pages, read Dec 4, 2026.",
+ "note": "Single cards only: three-card lots excluded. The Bulbasaur median's five sales include one at $338 that we flag as an outlier.",
+ "alt": "Bar chart of median eBay sold prices to December 4, 2026: Blockbuster Pokémon Snap smart cards Jigglypuff $24, Squirtle $38, Pikachu $41, Charmander $42, Bulbasaur $53; Trainers Magazine Snap Pikachu raw $330 and PSA 9 $2,600.",
+ "caption": "Original chart by Satoshi Finds, drawn from the dated sales listed in this article.",
+ "data_sources": [
+  "https://www.pricecharting.com/game/pokemon-snap-blockbuster-video/pikachu",
+  "https://www.pricecharting.com/game/pokemon-japanese-promo/snap-pikachu-25"
+ ]
+}

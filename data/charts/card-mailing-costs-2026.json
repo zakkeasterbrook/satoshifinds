@@ -1,0 +1,44 @@
+{
+ "post": "how-to-ship-pokemon-cards",
+ "name": "card-mailing-costs-2026",
+ "type": "bar",
+ "png": true,
+ "title": "What it costs to mail one card in a plain envelope (US)",
+ "subtitle": "eBay standard envelope rates (eBay help page) and USPS stamped-letter prices (Notice 123, effective July 12, 2026), read Dec 4, 2026.",
+ "unit": "cents",
+ "bars": [
+  {
+   "label": "eBay standard envelope, 1 oz",
+   "sublabel": "tracked",
+   "value": 82
+  },
+  {
+   "label": "eBay standard envelope, 2 oz",
+   "sublabel": "tracked",
+   "value": 111
+  },
+  {
+   "label": "eBay standard envelope, 3 oz",
+   "sublabel": "tracked",
+   "value": 140
+  },
+  {
+   "label": "USPS stamped letter, 1 oz",
+   "sublabel": "no tracking",
+   "value": 82
+  },
+  {
+   "label": "Stamped letter + surcharge",
+   "sublabel": "49¢ nonmachinable fee · no tracking",
+   "value": 131,
+   "highlight": true
+  }
+ ],
+ "source": "Sources: eBay, 'eBay standard envelope' help page; USPS Notice 123 price list effective July 12, 2026 (stamped letter $0.82 for 1 oz; $0.49 nonmachinable surcharge).",
+ "alt": "Bar chart of mailing costs read December 4, 2026: eBay standard envelope 82 cents at 1 ounce, $1.11 at 2 ounces, $1.40 at 3 ounces; USPS stamped letter 82 cents at 1 ounce, or $1.31 with the 49-cent nonmachinable surcharge.",
+ "caption": "Original chart by Satoshi Finds, drawn from the dated sales listed in this article.",
+ "data_sources": [
+  "https://www.ebay.com/help/selling/shipping-items/setting-shipping-options/ebay-standard-envelope?id=5308",
+  "https://pe.usps.com/resources/PriceChange/July%202026%20Price%20Change%20-%20Notice123%20PDF%20-%207.2.26.pdf"
+ ]
+}

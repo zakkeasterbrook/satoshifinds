@@ -1,0 +1,65 @@
+{
+ "post": "1990-marvel-universe-cards-price-guide",
+ "name": "marvel-universe-1990-psa-9",
+ "type": "bar",
+ "png": true,
+ "title": "1990 Marvel Universe: what key cards sell for in PSA 9",
+ "subtitle": "Median of the five most recent PSA 9 eBay sales per card, recorded by PriceCharting, read Dec 4, 2026.",
+ "unit": "usd",
+ "bars": [
+  {
+   "label": "Thanos #79",
+   "value": 45
+  },
+  {
+   "label": "Stan Lee #161",
+   "value": 59.79
+  },
+  {
+   "label": "Venom #73",
+   "value": 60
+  },
+  {
+   "label": "Captain America #1",
+   "value": 60
+  },
+  {
+   "label": "Wolverine #10",
+   "value": 110
+  },
+  {
+   "label": "Spider-Man #2",
+   "value": 115
+  },
+  {
+   "label": "Spider-Man #29",
+   "value": 127.5
+  },
+  {
+   "label": "Doctor Doom #60",
+   "value": 275
+  },
+  {
+   "label": "Silver Surfer hologram MH3",
+   "value": 370,
+   "highlight": true
+  },
+  {
+   "label": "Wolverine hologram MH4",
+   "value": 385,
+   "highlight": true
+  },
+  {
+   "label": "Cosmic Spider-Man hologram MH1",
+   "value": 808,
+   "highlight": true
+  }
+ ],
+ "source": "Source: PSA 9 eBay sold rows on PriceCharting's 1990 Marvel Universe pages, read December 4, 2026. Diamond Preview and promo versions excluded.",
+ "alt": "Bar chart of median PSA 9 eBay sales of 1990 Marvel Universe cards to December 4, 2026: Thanos $45, Stan Lee $60, Venom $60, Captain America $60, Wolverine #10 $110, Spider-Man #2 $115, Spider-Man #29 $128, Doctor Doom #60 $275, Silver Surfer hologram $370, Wolverine hologram $385, Cosmic Spider-Man hologram $808.",
+ "caption": "Original chart by Satoshi Finds, drawn from the dated sales listed in this article.",
+ "data_sources": [
+  "https://www.pricecharting.com/game/marvel-1990-universe/cosmic-spider-man-hologram-mh1",
+  "https://www.pricecharting.com/game/marvel-1990-universe/stan-lee-mr-marvel-161"
+ ]
+}

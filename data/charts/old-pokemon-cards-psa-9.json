@@ -1,0 +1,59 @@
+{
+ "post": "old-pokemon-cards-worth-money",
+ "name": "old-pokemon-cards-psa-9",
+ "type": "bar",
+ "title": "The same cards in PSA 9",
+ "subtitle": "Median of the five most recent PSA 9 eBay sales, recorded by PriceCharting, read Dec 4, 2026.",
+ "unit": "usd",
+ "bars": [
+  {
+   "label": "Base Set Pikachu #58",
+   "value": 80.84
+  },
+  {
+   "label": "Jungle Snorlax #11",
+   "value": 600
+  },
+  {
+   "label": "Base Set Venusaur #15",
+   "value": 610
+  },
+  {
+   "label": "Base Set Blastoise #2",
+   "value": 910
+  },
+  {
+   "label": "Team Rocket Dark Charizard #4",
+   "value": 1150
+  },
+  {
+   "label": "Fossil Gengar #5",
+   "value": 1330.6
+  },
+  {
+   "label": "Gym Heroes Sabrina's Gengar #14",
+   "value": 2550
+  },
+  {
+   "label": "Base Set Charizard #4",
+   "value": 3100
+  },
+  {
+   "label": "Neo Genesis Lugia #9",
+   "value": 4000
+  },
+  {
+   "label": "Neo Genesis Typhlosion #17",
+   "value": 5000,
+   "highlight": true
+  }
+ ],
+ "source": "Source: PSA 9 eBay sold rows on PriceCharting's card pages, read December 4, 2026.",
+ "note": "Typhlosion's five PSA 9 sales ranged from $2,125 to $5,100.",
+ "alt": "Bar chart of median PSA 9 eBay sales to December 4, 2026: Base Set Pikachu $81; Jungle Snorlax $600; Venusaur $610; Blastoise $910; Dark Charizard $1,150; Fossil Gengar $1,331; Sabrina's Gengar $2,550; Base Set Charizard $3,100; Neo Genesis Lugia $4,000; Neo Genesis Typhlosion $5,000.",
+ "caption": "Original chart by Satoshi Finds, drawn from the dated sales listed in this article.",
+ "data_sources": [
+  "https://www.pricecharting.com/game/pokemon-neo-genesis/typhlosion-17",
+  "https://www.pricecharting.com/game/pokemon-base-set/pikachu-58"
+ ]
+}

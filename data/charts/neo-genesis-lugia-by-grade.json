@@ -1,0 +1,51 @@
+{
+ "post": "neo-genesis-lugia-price-guide",
+ "name": "neo-genesis-lugia-by-grade",
+ "type": "bar",
+ "png": true,
+ "title": "Neo Genesis Lugia #9: Unlimited vs 1st Edition, by grade",
+ "subtitle": "Median of the five most recent eBay sales per row, recorded by PriceCharting, read Dec 4, 2026.",
+ "unit": "usd",
+ "bars": [
+  {
+   "label": "Unlimited, raw",
+   "sublabel": "Dec 1–3, 2026",
+   "value": 235
+  },
+  {
+   "label": "Unlimited, PSA 8",
+   "sublabel": "Nov 19–30, 2026",
+   "value": 2225
+  },
+  {
+   "label": "Unlimited, PSA 9",
+   "sublabel": "Oct 17–Nov 20, 2026",
+   "value": 4000
+  },
+  {
+   "label": "1st Edition, raw",
+   "sublabel": "Nov 17–26, 2026",
+   "value": 1100,
+   "highlight": true
+  },
+  {
+   "label": "1st Edition, PSA 8",
+   "sublabel": "Nov 22–30, 2026",
+   "value": 5399.99,
+   "highlight": true
+  },
+  {
+   "label": "1st Edition, PSA 9",
+   "sublabel": "Oct 15–Nov 16, 2026",
+   "value": 14500,
+   "highlight": true
+  }
+ ],
+ "source": "Source: eBay sold rows on PriceCharting's Lugia #9 and Lugia [1st Edition] #9 (Neo Genesis) pages, read December 4, 2026.",
+ "alt": "Bar chart of median eBay sold prices for Neo Genesis Lugia to December 4, 2026: Unlimited raw $235, PSA 8 $2,225, PSA 9 $4,000; 1st Edition raw $1,100, PSA 8 $5,400, PSA 9 $14,500.",
+ "caption": "Original chart by Satoshi Finds, drawn from the dated sales listed in this article.",
+ "data_sources": [
+  "https://www.pricecharting.com/game/pokemon-neo-genesis/lugia-9",
+  "https://www.pricecharting.com/game/pokemon-neo-genesis/lugia-1st-edition-9"
+ ]
+}

@@ -1,0 +1,61 @@
+{
+ "post": "kfc-pokemon-cards-value",
+ "name": "kfc-1998-vs-2021-raw",
+ "type": "bar",
+ "title": "Ungraded KFC Pokémon cards: 1998 USA vs 2021 Indonesia",
+ "subtitle": "Median of the five most recent ungraded eBay sales per card, recorded by PriceCharting, read Dec 4, 2026.",
+ "unit": "usd",
+ "bars": [
+  {
+   "label": "2021 Eevee 186/SM-P",
+   "sublabel": "Indonesia",
+   "value": 7.5
+  },
+  {
+   "label": "2021 Mewtwo 184/SM-P",
+   "sublabel": "Indonesia",
+   "value": 20.5
+  },
+  {
+   "label": "2021 Charizard 181/SM-P",
+   "sublabel": "Indonesia",
+   "value": 45
+  },
+  {
+   "label": "2021 Pikachu 16/S-P",
+   "sublabel": "Indonesia",
+   "value": 52
+  },
+  {
+   "label": "1998 Scyther",
+   "sublabel": "USA",
+   "value": 20.5,
+   "highlight": true
+  },
+  {
+   "label": "1998 Dragonite",
+   "sublabel": "USA",
+   "value": 51,
+   "highlight": true
+  },
+  {
+   "label": "1998 Pikachu",
+   "sublabel": "USA",
+   "value": 152.5,
+   "highlight": true
+  },
+  {
+   "label": "1998 Charizard",
+   "sublabel": "USA",
+   "value": 159.99,
+   "highlight": true
+  }
+ ],
+ "source": "Source: ungraded eBay sold rows on PriceCharting's Pokemon 1998 KFC and Pokemon Promo [KFC] pages, read December 4, 2026. Lots and graded copies excluded.",
+ "alt": "Bar chart of median ungraded eBay sales to December 4, 2026: 2021 Indonesian KFC promos Eevee $8, Mewtwo $21, Charizard $45, Pikachu $52; 1998 US KFC cards Scyther $21, Dragonite $51, Pikachu $153, Charizard $160.",
+ "caption": "Original chart by Satoshi Finds, drawn from the dated sales listed in this article.",
+ "data_sources": [
+  "https://www.pricecharting.com/game/pokemon-promo/pikachu-kfc-16s-p",
+  "https://www.pricecharting.com/game/pokemon-1998-kfc/charizard-6"
+ ]
+}
