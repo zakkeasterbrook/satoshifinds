@@ -1,5 +1,91 @@
 [
   {
+    "id": "pokemon-christmas-gifts-2026",
+    "title": "Three guides for a Pokémon Christmas gift",
+    "summary": "Find all three December gift guides: eight vintage graded picks, PSA 7–10 and premium labels explained, and vintage sealed packs. Compare the exact printing, condition and dated sales before choosing a gift.",
+    "record": "/gifts#guides",
+    "featured": true,
+    "shoppingGuide": true,
+    "image": {
+      "src": "/images/blog/best-binders-for-vintage-pokemon-cards/pokemon-cards.jpg",
+      "alt": "An open black zip case holding sleeved Pokémon cards, beside colorful deck boxes on a table.",
+      "credit": "“Pokemon Cards” by StevenGroves · CC BY 2.0 · re-encoded as JPEG; full scene retained. Collection context, not the graded copies for sale.",
+      "source": "https://www.flickr.com/photos/8271947@N05/4902461620"
+    },
+    "sources": [
+      {
+        "label": "Vintage Pokémon Christmas Gifts: 8 Graded Cards to Compare",
+        "url": "/blog/vintage-pokemon-christmas-gifts"
+      },
+      {
+        "label": "PSA 7 vs 8 vs 9 vs 10 Pokémon Cards: Gift Buying Guide",
+        "url": "/blog/psa-7-vs-8-vs-9-vs-10-pokemon-gifts"
+      },
+      {
+        "label": "Vintage Pokémon Booster Packs: A Christmas Buying Guide",
+        "url": "/blog/vintage-pokemon-booster-pack-buying-guide"
+      },
+      {
+        "label": "Original collecting photograph",
+        "url": "https://www.flickr.com/photos/8271947@N05/4902461620"
+      },
+      {
+        "label": "Photograph licence (CC BY 2.0)",
+        "url": "https://creativecommons.org/licenses/by/2.0/"
+      }
+    ],
+    "posts": [
+      {
+        "network": "Instagram",
+        "url": "https://www.instagram.com/p/DgjdROoDNW1/",
+        "date": "2026-12-04",
+        "publishedAt": "2026-12-05T04:48:38Z",
+        "label": "Three-guide carousel",
+        "correction": "The website in our Instagram bio opens the homepage. Choose “From Instagram?” and then “Pokémon Christmas gifts · December 2026” for all three guides. The homepage links “Find a Pokémon Christmas gift” and “See the full gift guide” also open the gift hub.",
+        "media": [
+          {
+            "type": "photo",
+            "url": "https://www.satoshifinds.org/share/blog/vintage-pokemon-christmas-gifts/card.jpg?v=17669fd55f",
+            "alt": "Satoshi Finds cover titled “Vintage Pokémon Christmas Gifts: 8 Graded Cards to Compare,” beside a photograph of an open card case and colorful storage boxes. Collection context, not the graded cards priced in the guide."
+          },
+          {
+            "type": "photo",
+            "url": "https://www.satoshifinds.org/share/blog/psa-7-vs-8-vs-9-vs-10-pokemon-gifts/card.jpg?v=36b2762168",
+            "alt": "Satoshi Finds cover titled “PSA 7 vs 8 vs 9 vs 10 Pokémon Cards: Gift Buying Guide,” with a photograph of loose Pokémon cards. The photograph shows a collection, not examples of the stated grades."
+          },
+          {
+            "type": "photo",
+            "url": "https://www.satoshifinds.org/share/blog/vintage-pokemon-booster-pack-buying-guide/card.jpg?v=5652c80971",
+            "alt": "Satoshi Finds cover titled “Vintage Pokémon Booster Packs: A Christmas Buying Guide,” beside Base Set Unlimited Charizard and Venusaur wrappers in a dealer display. The photograph is packaging context, not an authenticated offer or the cited auction lots."
+          }
+        ]
+      },
+      {
+        "network": "Facebook",
+        "url": "https://www.facebook.com/satoshifinds/posts/pfbid0255faVz17615mbcb9LpyLRHeTfWN1PHPncWscRwKJZ4HtJKjMQ1dsh5QH73xs9N1Xl",
+        "date": "2026-12-04",
+        "label": "Three-guide roundup",
+        "media": [
+          {
+            "type": "photo",
+            "url": "https://www.satoshifinds.org/share/blog/vintage-pokemon-christmas-gifts/card.jpg?v=17669fd55f",
+            "alt": "Satoshi Finds cover titled “Vintage Pokémon Christmas Gifts: 8 Graded Cards to Compare,” beside a photograph of an open card case and colorful storage boxes. Collection context, not the graded cards priced in the guide."
+          },
+          {
+            "type": "photo",
+            "url": "https://www.satoshifinds.org/share/blog/psa-7-vs-8-vs-9-vs-10-pokemon-gifts/card.jpg?v=36b2762168",
+            "alt": "Satoshi Finds cover titled “PSA 7 vs 8 vs 9 vs 10 Pokémon Cards: Gift Buying Guide,” with a photograph of loose Pokémon cards. The photograph shows a collection, not examples of the stated grades."
+          },
+          {
+            "type": "photo",
+            "url": "https://www.satoshifinds.org/share/blog/vintage-pokemon-booster-pack-buying-guide/card.jpg?v=5652c80971",
+            "alt": "Satoshi Finds cover titled “Vintage Pokémon Booster Packs: A Christmas Buying Guide,” beside Base Set Unlimited Charizard and Venusaur wrappers in a dealer display. The photograph is packaging context, not an authenticated offer or the cited auction lots."
+          }
+        ]
+      }
+    ]
+  },
+  {
     "id": "one-card-four-grading-fees",
     "title": "What does it cost to grade one card?",
     "summary": "Our December 4 comparison follows one eligible $100 card through PSA, TAG, CGC and Beckett. Compare the base fee with the estimated turnaround, then try the calculator for your own submission.",

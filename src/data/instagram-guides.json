@@ -1,5 +1,39 @@
 [
   {
+    "id": "christmas-2026",
+    "title": "Pokémon Christmas gifts · December 2026",
+    "img": "/images/blog/best-binders-for-vintage-pokemon-cards/pokemon-cards.jpg",
+    "credit": "“Pokemon Cards” by StevenGroves · CC BY 2.0 · re-encoded as JPEG; full scene retained. Collection context, not the graded copies for sale.",
+    "items": [
+      {
+        "label": "Vintage Pokémon Christmas Gifts: 8 Graded Cards to Compare",
+        "href": "/blog/vintage-pokemon-christmas-gifts",
+        "summary": "Compare eight graded gift picks by exact printing, PSA grade and selected dated sales, from Pikachu and Charmander to vintage Charizard.",
+        "credit": "Group photograph: “Pokemon Cards” by StevenGroves, CC BY 2.0. Re-encoded as JPEG; metadata removed.",
+        "sources": [
+          {
+            "label": "Original collecting photograph",
+            "href": "https://www.flickr.com/photos/8271947@N05/4902461620"
+          },
+          {
+            "label": "Photograph licence (CC BY 2.0)",
+            "href": "https://creativecommons.org/licenses/by/2.0/"
+          }
+        ]
+      },
+      {
+        "label": "PSA 7 vs 8 vs 9 vs 10 Pokémon Cards: Gift Buying Guide",
+        "href": "/blog/psa-7-vs-8-vs-9-vs-10-pokemon-gifts",
+        "summary": "Understand PSA 7, 8, 9 and 10, Beckett Black Label, CGC Pristine and legacy Perfect 10 before choosing a graded gift."
+      },
+      {
+        "label": "Vintage Pokémon Booster Packs: A Christmas Buying Guide",
+        "href": "/blog/vintage-pokemon-booster-pack-buying-guide",
+        "summary": "Check vintage pack editions, weights, seals and condition, with documented sales and a discussion of a $1,200–$1,500 gift budget."
+      }
+    ]
+  },
+  {
     "id": "pokemon",
     "title": "Pokémon cards",
     "img": "/archive/pikachu/thumbs/P001.webp",
