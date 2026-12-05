@@ -3,6 +3,11 @@ import videoLedger from "../../data/videos.json";
 import styles from "./Blog.module.css";
 import GiftProductCard from "./GiftProductCard";
 import ProductGallery from "./ProductGallery";
+import dynamic from "next/dynamic";
+import GradingRateTable from "./GradingRateTable";
+import gradingStyles from "./GradingComparison.module.css";
+
+const GradingEstimator = dynamic(() => import("./GradingEstimator"));
 
 type Video = { id: string; title: string; channel: string; channel_url: string };
 const videos = new Map((videoLedger.videos as Video[]).map((v) => [v.id, v]));
@@ -56,6 +61,17 @@ export function embedFromPre(node?: HastNode, placement = "blog") {
   const code = node?.children?.find((c) => c.tagName === "code");
   const cls = code?.properties?.className;
   const lang = Array.isArray(cls) ? String(cls.find((c) => String(c).startsWith("language-")) || "") : "";
+  if (lang === "language-grading-short") return (
+    <figure className={gradingStyles.short}>
+      <video controls playsInline preload="none" poster="/social/grading/grading-comparison-4x5.jpg" aria-label="U.S. card grading prices for a single $100 card">
+        <source src="/social/grading/grading-costs-short.mp4" type="video/mp4" />
+        <track default kind="captions" src="/social/grading/grading-costs-short.vtt" srcLang="en" label="English" />
+      </video>
+      <figcaption>One $100 card, four grading quotes. A 31-second Satoshi Finds video featuring Casey Johnston’s photograph. <a href="/social/grading/grading-costs-short.mp4">Download the video</a> · <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a></figcaption>
+    </figure>
+  );
+  if (lang === "language-grading-estimator") return <GradingEstimator />;
+  if (lang === "language-grading-rates") return <GradingRateTable name={textOf(code).trim()} />;
   if (lang === "language-gift-product") {
     const d = parseBlock(textOf(code)) as Record<string, string>;
     return <GiftProductCard id={d.id} placement={placement} compact />;

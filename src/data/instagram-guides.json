@@ -239,6 +239,11 @@
     "credit": "Pokémon shop display, Fernando Martello (CC BY-SA 4.0)",
     "items": [
       {
+        "label": "Card grading prices",
+        "href": "/blog/psa-vs-cgc-vs-tag-grading-pokemon-cards",
+        "summary": "Compare PSA, TAG, CGC and Beckett fees, turnaround and value limits, then price your own batch."
+      },
+      {
         "label": "Sleeves and magnetic holders",
         "href": "/blog/what-size-one-touch-for-pokemon-cards",
         "summary": "Compare a flexible sleeve with the packaged 55pt ONE-TOUCH holder and check the fit for your card.",

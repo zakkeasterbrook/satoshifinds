@@ -83,6 +83,7 @@ export default function ToolsPage(){return <main id="content" className={`wrap $
   <JsonLd data={collectionPageJsonLd({name:"Satoshi Finds collector tools",url:"/tools",items:tools})}/>
   <nav className={styles.crumbs} aria-label="Breadcrumb"><Link href="/">Home</Link><span>/</span><span>Collector tools</span></nav>
   <header className={styles.intro}><p className={styles.eyebrow}>THE COLLECTOR’S WORKBENCH</p><h1>Better questions.<br/>Better decisions.</h1><p>Useful calculations, visible assumptions, and records you can check. Bring your curiosity—and the actual figures.</p>
+    <p><Link href="/blog/psa-vs-cgc-vs-tag-grading-pokemon-cards#estimate-your-grading-fees">Estimate card grading fees</Link> for PSA, TAG, CGC and Beckett using your card value, quantity and timing.</p>
     <p>Comparing Pokémon 30th Celebration boxes? <Link href="/gifts#price-per-pack">Calculate the price per booster pack</Link> for two offers using their checkout totals.</p>
   </header>
   <div className={visualStyles.grid}>

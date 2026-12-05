@@ -30,7 +30,7 @@ export default function Home() {
   const museumPost = posts.find((post) => post.slug === "english-1st-edition-base-set");
   const seasonalGifts = isDecemberInNewYork();
   const featuredPost = posts.find((post) => post.slug === (seasonalGifts ? "pokemon-gifts-for-kids-2026" : "best-binders-for-vintage-pokemon-cards")) || posts[0];
-  const readingSlugs = ["tcg-release-news-december-2026", "best-binders-for-vintage-pokemon-cards", "how-to-buy-pokemon-cards-from-japan-with-buyee"];
+  const readingSlugs = ["psa-vs-cgc-vs-tag-grading-pokemon-cards", "tcg-release-news-december-2026", "best-binders-for-vintage-pokemon-cards", "how-to-buy-pokemon-cards-from-japan-with-buyee"];
   const recentPosts = [...readingSlugs.flatMap((slug) => {
     const post = posts.find((item) => item.slug === slug && item.slug !== featuredPost?.slug);
     return post ? [post] : [];

@@ -1,0 +1,25 @@
+.estimator { padding:clamp(16px,4vw,30px); background:#173e30; border-radius:7px; color:#fbf9ef; margin:1rem 0 2rem; }
+.controls,.results { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:14px; }
+.controls label { display:grid; gap:5px; font:600 .88rem/1.4 Arial,sans-serif; }
+.controls input,.controls select { width:100%; min-width:0; min-height:44px; color:#182f23; background:#fffdf7; border:1px solid #b6c2ae; border-radius:4px; padding:8px; font-size:1rem; }
+.checkbox { display:flex; align-items:center; gap:.6rem; margin:16px 0; font:500 .95rem/1.5 Arial,sans-serif; }
+.checkbox input { width:18px; height:18px; }
+.results { gap:1px; background:#a5b9a2; border:1px solid #a5b9a2; }
+.result { display:grid; align-content:start; gap:5px; padding:14px; background:#f8f7ec; color:#203b2b; font:normal .9rem/1.45 Arial,sans-serif; overflow-wrap:anywhere; }
+.result strong { font:normal clamp(1.6rem,4vw,2.3rem)/1.15 Georgia,serif; }
+.grader { font-weight:700; letter-spacing:.035em; }
+.estimator .note { margin:16px 0 0; color:#e0e9db; font:normal .86rem/1.55 Arial,sans-serif; }
+.sheet { margin:1rem 0 1.5rem; }
+.tableScroll { max-width:100%; overflow-x:auto; }
+.sheet table { width:100%; border-collapse:collapse; margin:0; font:normal .94rem/1.5 Arial,sans-serif; }
+.sheet caption { text-align:left; font:600 .88rem/1.5 Arial,sans-serif; color:var(--green); padding:0 0 .6rem; }
+.sheet th,.sheet td { padding:.65rem .6rem; text-align:left; border-bottom:1px solid var(--line); }
+.sheet thead th { background:#e9ecdf; color:#284633; }
+.sheet tbody th { font-weight:600; }
+.sheet small { display:block; font-size:.78rem; font-weight:400; }
+.source { display:inline-block; margin-top:.6rem; font:600 .88rem/1.5 Arial,sans-serif; }
+@media(max-width:540px) { .controls {grid-template-columns:1fr;} .result {padding:11px;} .sheet th,.sheet td {padding:.5rem .35rem;} }
+
+.short { display:grid; justify-items:start; margin:1.2rem 0; gap:.65rem; }
+.short video { display:block; width:min(100%, 300px); height:auto; aspect-ratio:9/16; object-fit:contain; background:#16392d; border-radius:6px; }
+.short figcaption { max-width:42ch; font:normal .85rem/1.5 Arial,sans-serif; }
