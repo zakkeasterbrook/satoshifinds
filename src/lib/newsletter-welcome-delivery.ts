@@ -57,6 +57,7 @@ function renderRequest(subscriber: Subscriber) {
   const address = process.env.NEWSLETTER_FROM_EMAIL?.trim() || "welcome@satoshifinds.org";
   return JSON.stringify({
     from: "Satoshi from Satoshi Finds <" + address + ">",
+    reply_to: "Satoshi@satoshifinds.org",
     to: [subscriber.email], subject, html, text,
     headers: { "List-Unsubscribe": "<" + unsubscribeUrl + ">", "List-Unsubscribe-Post": "List-Unsubscribe=One-Click" },
   });
