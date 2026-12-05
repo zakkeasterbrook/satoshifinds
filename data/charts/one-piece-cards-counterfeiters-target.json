@@ -1,0 +1,54 @@
+{
+ "post": "how-to-spot-fake-one-piece-cards",
+ "name": "one-piece-cards-counterfeiters-target",
+ "type": "bar",
+ "png": true,
+ "title": "Why fakes pay: what genuine One Piece cards sell for",
+ "subtitle": "Ungraded English cards. Median of five recent eBay sales, via PriceCharting (read Dec 4, 2026).",
+ "unit": "usd",
+ "bars": [
+  {
+   "label": "Luffy OP05-119 manga",
+   "sublabel": "May 8–Nov 12, 2026",
+   "value": 7100,
+   "highlight": true
+  },
+  {
+   "label": "Zoro OP06-118 manga",
+   "sublabel": "Oct 10–Nov 8, 2026",
+   "value": 2500
+  },
+  {
+   "label": "Shanks OP01-120 manga",
+   "sublabel": "Jul 15–Nov 13, 2026",
+   "value": 1825
+  },
+  {
+   "label": "Luffy OP01-003 leader AA",
+   "sublabel": "Oct 30–Dec 1, 2026",
+   "value": 750
+  },
+  {
+   "label": "Law OP01-002 leader AA",
+   "sublabel": "Oct 17–Nov 22, 2026",
+   "value": 430
+  },
+  {
+   "label": "Zoro OP01-001 leader AA",
+   "sublabel": "Oct 19–Nov 27, 2026",
+   "value": 427.69
+  }
+ ],
+ "source": "Source: eBay sold rows on PriceCharting's English One Piece card pages, read December 4, 2026.",
+ "note": "Genuine copies only. This is not a list of known fakes. CGC's 2024 alert concerned the OP05-119.",
+ "alt": "Bar chart of median ungraded eBay sold prices for genuine English One Piece cards to December 4, 2026: Luffy OP05-119 manga $7,100, Zoro OP06-118 manga $2,500, Shanks OP01-120 manga $1,825, Luffy OP01-003 leader alternate art $750, Law OP01-002 leader alternate art $430, Zoro OP01-001 leader alternate art $428.",
+ "caption": "Original chart by Satoshi Finds, drawn from the dated eBay sold rows described in this article.",
+ "data_sources": [
+  "https://www.pricecharting.com/game/one-piece-awakening-of-the-new-era/monkeydluffy-alternate-art-manga-op05-119",
+  "https://www.pricecharting.com/game/one-piece-wings-of-the-captain/roronoa-zoro-alternate-art-manga-op06-118",
+  "https://www.pricecharting.com/game/one-piece-romance-dawn/shanks-manga-alternate-art-op01-120",
+  "https://www.pricecharting.com/game/one-piece-romance-dawn/monkeydluffy-alt-art-op01-003",
+  "https://www.pricecharting.com/game/one-piece-romance-dawn/trafalgar-law-alternate-art-op01-002",
+  "https://www.pricecharting.com/game/one-piece-romance-dawn/roronoa-zoro-alternate-art-op01-001"
+ ]
+}

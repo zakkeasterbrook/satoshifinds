@@ -1,0 +1,42 @@
+{
+ "post": "1989-upper-deck-ken-griffey-jr-rookie-card-psa-8",
+ "name": "griffey-1989-rookies-psa-8",
+ "type": "bar",
+ "title": "Ken Griffey Jr.'s 1989 rookie cards in PSA 8",
+ "subtitle": "Median of the five most recent PSA 8 eBay sold rows, via PriceCharting (read Dec 4, 2026).",
+ "unit": "usd",
+ "bars": [
+  {
+   "label": "1989 Upper Deck #1",
+   "value": 150,
+   "highlight": true
+  },
+  {
+   "label": "1989 Topps Traded #41T",
+   "value": 24.99
+  },
+  {
+   "label": "1989 Bowman #220",
+   "value": 22.5
+  },
+  {
+   "label": "1989 Fleer #548",
+   "value": 21.05
+  },
+  {
+   "label": "1989 Donruss #33",
+   "value": 19.99
+  }
+ ],
+ "source": "Source: eBay sold rows on PriceCharting's pages for each card, read December 4, 2026.",
+ "note": "Sales from November 7 to December 4, 2026.",
+ "alt": "Bar chart of median PSA 8 eBay sold prices for 1989 Ken Griffey Jr. rookie cards to December 4, 2026: Upper Deck #1 $150, Topps Traded #41T $25, Bowman #220 $22.50, Fleer #548 $21, Donruss #33 $20.",
+ "caption": "Original chart by Satoshi Finds, drawn from the dated eBay sold rows described in this article.",
+ "data_sources": [
+  "https://www.pricecharting.com/game/baseball-cards-1989-upper-deck/ken-griffey-jr-1",
+  "https://www.pricecharting.com/game/baseball-cards-1989-topps-traded/ken-griffey-jr-41t",
+  "https://www.pricecharting.com/game/baseball-cards-1989-bowman/ken-griffey-jr-220",
+  "https://www.pricecharting.com/game/baseball-cards-1989-fleer/ken-griffey-jr-548",
+  "https://www.pricecharting.com/game/baseball-cards-1989-donruss/ken-griffey-jr-33"
+ ]
+}

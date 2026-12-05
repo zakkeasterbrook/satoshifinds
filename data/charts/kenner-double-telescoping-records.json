@@ -1,0 +1,53 @@
+{
+ "post": "vintage-kenner-star-wars-figures-price-guide",
+ "name": "kenner-double-telescoping-records",
+ "type": "bar",
+ "title": "Double-telescoping lightsaber figures: the six-figure tier",
+ "subtitle": "Carded 1978 Kenner figures with the DT saber, public auction results.",
+ "unit": "usd",
+ "bars": [
+  {
+   "label": "Luke, 12 Back-C, AFA 90",
+   "sublabel": "LCG · Aug 24, 2025",
+   "value": 161457.6,
+   "highlight": true
+  },
+  {
+   "label": "Darth Vader, 12 Back-A, AFA 80",
+   "sublabel": "Hake's · May 15, 2025",
+   "value": 130095
+  },
+  {
+   "label": "Ben Kenobi, 12 Back-A, AFA 85",
+   "sublabel": "Hake's · Jan 22, 2025",
+   "value": 105182
+  },
+  {
+   "label": "Luke, 12 Back-C, AFA 90",
+   "sublabel": "LCG · Jun 12, 2022",
+   "value": 100251.6
+  },
+  {
+   "label": "Luke, 12 Back-C, AFA 85",
+   "sublabel": "LCG · Mar 8, 2026",
+   "value": 50131.2
+  },
+  {
+   "label": "Luke, 12-back, AFA 75+",
+   "sublabel": "LCG · Nov 15, 2026",
+   "value": 11395.2
+  }
+ ],
+ "source": "Sources: LCG Auctions lots 2381, 296, 2811, 3427; Hake's via ArtDaily and Overstreet. Read Dec 4, 2026.",
+ "note": "One sale per bar. Grade drives the price within the same figure.",
+ "alt": "Bar chart of public auction results for carded double-telescoping 1978 Kenner figures: Luke AFA 90 $161,458 (LCG Aug 2025), Vader AFA 80 $130,095 (Hake's May 2025), Ben Kenobi AFA 85 $105,182 (Hake's Jan 2025), Luke AFA 90 $100,252 (LCG Jun 2022), Luke Back-C AFA 85 $50,131 (LCG Mar 2026), Luke AFA 75+ $11,395 (LCG Nov 2026).",
+ "caption": "Original chart by Satoshi Finds, drawn from the dated auction results listed in this article.",
+ "data_sources": [
+  "https://auction.lcgauctions.com/bids/bidplace?itemid=2381",
+  "https://artdaily.com/news/182080/Hake-s-May-15-Sale-of-Jeff-Jacob-Action-Figure-Collection-Part-II-clears--1-2M",
+  "https://www.overstreetaccess.com/hakes-sells-jeff-jacob-collection-part-i-for-1-45m-sets-multiple-records/",
+  "https://auction.lcgauctions.com/bids/bidplace?itemid=296",
+  "https://auction.lcgauctions.com/bids/bidplace?itemid=2811",
+  "https://auction.lcgauctions.com/bids/bidplace?itemid=3427"
+ ]
+}

@@ -1,0 +1,78 @@
+{
+ "post": "one-piece-romance-dawn-set-list",
+ "name": "romance-dawn-english-chase-cards",
+ "type": "bar",
+ "png": true,
+ "title": "Romance Dawn (OP-01): what the English chase cards sell for",
+ "subtitle": "Ungraded English cards. Median of five recent eBay sales, via PriceCharting (read Dec 4, 2026).",
+ "unit": "usd",
+ "bars": [
+  {
+   "label": "Shanks OP01-120 manga",
+   "sublabel": "Jul 15–Nov 13, 2026",
+   "value": 1825,
+   "highlight": true
+  },
+  {
+   "label": "Luffy OP01-003 leader AA",
+   "sublabel": "Oct 30–Dec 1, 2026",
+   "value": 750
+  },
+  {
+   "label": "Law OP01-002 leader AA",
+   "sublabel": "Oct 17–Nov 22, 2026",
+   "value": 430
+  },
+  {
+   "label": "Nami OP01-016 AA",
+   "sublabel": "Sep 4–Oct 14, 2026",
+   "value": 429
+  },
+  {
+   "label": "Zoro OP01-001 leader AA",
+   "sublabel": "Oct 19–Nov 27, 2026",
+   "value": 427.69
+  },
+  {
+   "label": "Zoro OP01-025 SR AA",
+   "sublabel": "Oct 23–Nov 26, 2026",
+   "value": 250
+  },
+  {
+   "label": "Luffy OP01-024 SR AA",
+   "sublabel": "Oct 24–Nov 25, 2026",
+   "value": 199.99
+  },
+  {
+   "label": "Kaido OP01-061 leader AA",
+   "sublabel": "Nov 5–Nov 27, 2026",
+   "value": 122
+  },
+  {
+   "label": "Yamato OP01-121 AA",
+   "sublabel": "Oct 18–Nov 23, 2026",
+   "value": 95
+  },
+  {
+   "label": "Shanks OP01-120 AA",
+   "sublabel": "Oct 11–Nov 22, 2026",
+   "value": 69.99
+  }
+ ],
+ "source": "Source: eBay sold rows on PriceCharting's English Romance Dawn card pages, read December 4, 2026.",
+ "note": "AA = alternate art. Japanese, reprint, lot and outlier rows excluded. Not a forecast.",
+ "alt": "Bar chart of median eBay sold prices for ungraded English Romance Dawn chase cards to December 4, 2026: Shanks manga OP01-120 $1,825, Luffy leader alternate art $750, Law leader alternate art $430, Nami alternate art $429, Zoro leader alternate art $428, Zoro Super Rare alternate art $250, Luffy Super Rare alternate art $200, Kaido leader alternate art $122, Yamato alternate art $95, Shanks alternate art $70.",
+ "caption": "Original chart by Satoshi Finds, drawn from the dated eBay sold rows described in this article.",
+ "data_sources": [
+  "https://www.pricecharting.com/game/one-piece-romance-dawn/shanks-manga-alternate-art-op01-120",
+  "https://www.pricecharting.com/game/one-piece-romance-dawn/monkeydluffy-alt-art-op01-003",
+  "https://www.pricecharting.com/game/one-piece-romance-dawn/trafalgar-law-alternate-art-op01-002",
+  "https://www.pricecharting.com/game/one-piece-romance-dawn/nami-alternate-art-op01-016",
+  "https://www.pricecharting.com/game/one-piece-romance-dawn/roronoa-zoro-alternate-art-op01-001",
+  "https://www.pricecharting.com/game/one-piece-romance-dawn/roronoa-zoro-alternate-art-op01-025",
+  "https://www.pricecharting.com/game/one-piece-romance-dawn/monkeydluffy-alternate-art-op01-024",
+  "https://www.pricecharting.com/game/one-piece-romance-dawn/kaido-alternate-art-op01-061",
+  "https://www.pricecharting.com/game/one-piece-romance-dawn/yamato-alternate-art-op01-121",
+  "https://www.pricecharting.com/game/one-piece-romance-dawn/shanks-alternate-art-op01-120"
+ ]
+}

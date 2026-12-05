@@ -1,0 +1,90 @@
+{
+ "post": "one-piece-manga-rare",
+ "name": "one-piece-manga-rares-english-raw",
+ "type": "bar",
+ "png": true,
+ "title": "One Piece manga rares: English, ungraded",
+ "subtitle": "Median of the five most recent eBay sold rows, via PriceCharting (read Dec 4, 2026).",
+ "unit": "usd",
+ "bars": [
+  {
+   "label": "Luffy OP13-118 red foil",
+   "sublabel": "Dec 2025–Oct 2026",
+   "value": 12000
+  },
+  {
+   "label": "Luffy OP05-119",
+   "sublabel": "May 8–Nov 12, 2026",
+   "value": 7100,
+   "highlight": true
+  },
+  {
+   "label": "Luffy OP09-119",
+   "sublabel": "Jul 12–Nov 25, 2026",
+   "value": 2700
+  },
+  {
+   "label": "Zoro OP06-118",
+   "sublabel": "Oct 10–Nov 8, 2026",
+   "value": 2500
+  },
+  {
+   "label": "Luffy OP13-118",
+   "sublabel": "Oct 19–Nov 26, 2026",
+   "value": 1900
+  },
+  {
+   "label": "Shanks OP01-120",
+   "sublabel": "Jul 15–Nov 13, 2026",
+   "value": 1825
+  },
+  {
+   "label": "Nami OP01-016 (PRB-01)",
+   "sublabel": "Jul 1–Aug 9, 2026",
+   "value": 1650
+  },
+  {
+   "label": "Hancock OP07-051",
+   "sublabel": "Oct 10–Nov 27, 2026",
+   "value": 1200
+  },
+  {
+   "label": "Shanks OP17-022",
+   "sublabel": "Nov 13–Dec 1, 2026",
+   "value": 975
+  },
+  {
+   "label": "Mihawk OP14-119",
+   "sublabel": "Oct 16–Dec 1, 2026",
+   "value": 510
+  },
+  {
+   "label": "Law OP10-119",
+   "sublabel": "Oct 27–Nov 30, 2026",
+   "value": 500
+  },
+  {
+   "label": "Rayleigh OP08-118",
+   "sublabel": "Oct 10–Nov 29, 2026",
+   "value": 431.86
+  }
+ ],
+ "source": "Source: eBay sold rows on PriceCharting's English manga rare pages, read December 4, 2026.",
+ "note": "Japanese, PRB reprint, lot and outlier rows excluded. A snapshot, not a forecast.",
+ "alt": "Bar chart of median ungraded eBay sold prices for English One Piece manga rares to December 4, 2026: Luffy OP13-118 red $12,000, Luffy OP05-119 $7,100, Luffy OP09-119 $2,700, Zoro OP06-118 $2,500, Luffy OP13-118 $1,900, Shanks OP01-120 $1,825, Nami OP01-016 $1,650, Hancock OP07-051 $1,200, Shanks OP17-022 $975, Mihawk OP14-119 $510, Law OP10-119 $500, Rayleigh OP08-118 $432.",
+ "caption": "Original chart by Satoshi Finds, drawn from the dated eBay sold rows described in this article.",
+ "data_sources": [
+  "https://www.pricecharting.com/game/one-piece-carrying-on-his-will/monkeydluffy-red-manga-op13-118",
+  "https://www.pricecharting.com/game/one-piece-awakening-of-the-new-era/monkeydluffy-alternate-art-manga-op05-119",
+  "https://www.pricecharting.com/game/one-piece-emperors-in-the-new-world/monkeydluffy-manga-op09-119",
+  "https://www.pricecharting.com/game/one-piece-wings-of-the-captain/roronoa-zoro-alternate-art-manga-op06-118",
+  "https://www.pricecharting.com/game/one-piece-carrying-on-his-will/monkeydluffy-manga-op13-118",
+  "https://www.pricecharting.com/game/one-piece-romance-dawn/shanks-manga-alternate-art-op01-120",
+  "https://www.pricecharting.com/game/one-piece-romance-dawn/nami-manga-op01-016",
+  "https://www.pricecharting.com/game/one-piece-500-years-in-the-future/boa-hancock-alternate-art-manga-op07-051",
+  "https://www.pricecharting.com/game/one-piece-world%27s-strongest-warriors/shanks-manga-op17-022",
+  "https://www.pricecharting.com/game/one-piece-azure-sea%27s-seven/dracule-mihawk-manga-op14-119",
+  "https://www.pricecharting.com/game/one-piece-royal-blood/trafalgar-law-manga-op10-119",
+  "https://www.pricecharting.com/game/one-piece-two-legends/silvers-rayleigh-manga-op08-118"
+ ]
+}

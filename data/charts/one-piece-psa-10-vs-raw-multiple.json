@@ -1,0 +1,47 @@
+{
+ "post": "how-to-spot-fake-one-piece-cards",
+ "name": "one-piece-psa-10-vs-raw-multiple",
+ "type": "bar",
+ "title": "What a PSA 10 slab adds: price multiple over ungraded",
+ "subtitle": "PSA 10 median ÷ ungraded median, English cards, eBay sales via PriceCharting (read Dec 4, 2026).",
+ "unit": "times",
+ "bars": [
+  {
+   "label": "Shanks OP01-120 manga",
+   "sublabel": "$4,863 vs $1,825",
+   "value": 2.7,
+   "highlight": true
+  },
+  {
+   "label": "Luffy OP05-119 manga",
+   "sublabel": "$15,000 vs $7,100",
+   "value": 2.1
+  },
+  {
+   "label": "Zoro OP01-001 leader AA",
+   "sublabel": "$912 vs $428",
+   "value": 2.1
+  },
+  {
+   "label": "Law OP01-002 leader AA",
+   "sublabel": "$900 vs $430",
+   "value": 2.1
+  },
+  {
+   "label": "Zoro OP06-118 manga",
+   "sublabel": "$3,831 vs $2,500",
+   "value": 1.5
+  }
+ ],
+ "source": "Source: eBay sold rows on PriceCharting's English card pages, read Dec 4, 2026. Medians of five sales.",
+ "note": "Rounded to one decimal. Sale dates for each median are in the article's table.",
+ "alt": "Bar chart of how many times the PSA 10 median exceeds the ungraded median for English One Piece cards to December 4, 2026: Shanks OP01-120 manga 2.7 times, Luffy OP05-119 manga 2.1 times, Zoro OP01-001 leader alternate art 2.1 times, Law OP01-002 leader alternate art 2.1 times, Zoro OP06-118 manga 1.5 times.",
+ "caption": "Original chart by Satoshi Finds, drawn from the dated eBay sold rows described in this article.",
+ "data_sources": [
+  "https://www.pricecharting.com/game/one-piece-romance-dawn/shanks-manga-alternate-art-op01-120",
+  "https://www.pricecharting.com/game/one-piece-awakening-of-the-new-era/monkeydluffy-alternate-art-manga-op05-119",
+  "https://www.pricecharting.com/game/one-piece-romance-dawn/roronoa-zoro-alternate-art-op01-001",
+  "https://www.pricecharting.com/game/one-piece-romance-dawn/trafalgar-law-alternate-art-op01-002",
+  "https://www.pricecharting.com/game/one-piece-wings-of-the-captain/roronoa-zoro-alternate-art-manga-op06-118"
+ ]
+}

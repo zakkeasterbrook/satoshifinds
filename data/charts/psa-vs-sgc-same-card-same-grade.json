@@ -1,0 +1,26 @@
+{
+ "post": "psa-vs-sgc-for-sports-cards",
+ "name": "psa-vs-sgc-same-card-same-grade",
+ "type": "bar",
+ "png": true,
+ "title": "Same card, same grade: PSA vs SGC on eBay",
+ "subtitle": "PSA: median of five sales. SGC: median of the 2–3 sales found. Via PriceCharting, read Dec 4, 2026.",
+ "unit": "usd",
+ "bars": [
+  {"label": "'87 Fleer Jordan 9 · PSA", "sublabel": "Nov 13–30, 2026", "value": 3300, "highlight": true},
+  {"label": "'87 Fleer Jordan 9 · SGC", "sublabel": "2 sales, Nov 11–12, 2026", "value": 1932.12},
+  {"label": "'87 Fleer Jordan 8 · PSA", "sublabel": "Nov 24–29, 2026", "value": 950, "highlight": true},
+  {"label": "'87 Fleer Jordan 8 · SGC", "sublabel": "2 sales, Nov 17–21, 2026", "value": 851.81},
+  {"label": "'89 UD Griffey 9 · PSA", "sublabel": "Oct 30–Dec 2, 2026", "value": 446, "highlight": true},
+  {"label": "'89 UD Griffey 9 · SGC", "sublabel": "2 sales, Sep 21–Oct 2, 2026", "value": 320},
+  {"label": "'89 UD Griffey 8 · PSA", "sublabel": "Nov 7–20, 2026", "value": 150, "highlight": true},
+  {"label": "'89 UD Griffey 8 · SGC", "sublabel": "3 sales, Oct 7–Nov 26, 2026", "value": 140},
+  {"label": "'89 Donruss Griffey 9 · PSA", "sublabel": "Nov 13–26, 2026", "value": 69.99, "highlight": true},
+  {"label": "'89 Donruss Griffey 9 · SGC", "sublabel": "2 sales, Aug 24–30, 2026", "value": 47.5}
+ ],
+ "source": "Source: eBay sold rows on PriceCharting's card pages, read Dec 4, 2026.",
+ "note": "Small SGC samples; some SGC sales are older than the PSA ones.",
+ "alt": "Bar chart of eBay sold prices for the same sports cards in PSA and SGC holders at the same grade to December 4, 2026: 1987 Fleer Jordan grade 9 PSA $3,300 vs SGC $1,932; 1987 Fleer Jordan grade 8 PSA $950 vs SGC $852; 1989 Upper Deck Griffey grade 9 PSA $446 vs SGC $320; Griffey grade 8 PSA $150 vs SGC $140; 1989 Donruss Griffey grade 9 PSA $70 vs SGC $48.",
+ "caption": "Original chart by Satoshi Finds, drawn from the dated eBay sold rows listed in this article.",
+ "data_sources": ["https://www.pricecharting.com/game/basketball-cards-1987-fleer/michael-jordan-59", "https://www.pricecharting.com/game/baseball-cards-1989-upper-deck/ken-griffey-jr-1", "https://www.pricecharting.com/game/baseball-cards-1989-donruss/ken-griffey-jr-33"]
+}

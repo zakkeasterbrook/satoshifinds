@@ -76,3 +76,22 @@ Written December 4, 2026. Each post in this batch ships with **two original char
 | E16 | best-cheap-vintage-pokemon-cards | 1st Edition Base Set Machamp, cropped to the stamp and the drop shadow | Owner scan | Need the card | Owner (scan) |
 
 **Video embeds** in this batch are YouTube embeds recorded in `data/videos.json` by `node scripts/verify-videos.mjs`; no video files are hosted.
+
+# Image requests: evergreen pipeline, batch 3 (Jan 13 to Feb 3, 2027 drafts)
+
+Written December 4, 2026. Each post in this batch ships with **two original charts** (rendered with `node scripts/make-charts.mjs <name>` from `data/charts/*.json`, logged in `data/image-rights.json`), so none of the posts needs these to publish. Numbered E17–E26, continuing batch 2. Same rules: owner photos/scans or CC0/CC BY/CC BY-SA only, no scraped listing or auction photos, no publisher/manufacturer art without written permission, credit line under the image.
+
+| # | Post | Image wanted | Candidate source | Why not used | Who to ask |
+| --- | --- | --- | --- | --- | --- |
+| E17 | vintage-kenner-star-wars-figures-price-guide | Back of a 1978 Kenner 12-back card showing the figure lineup, ideally a Back-A next to a Back-C | Owner photo; CC-licensed photo on Commons if one exists | Auction-house photos are theirs; none licensed found | Owner (photo); Commons search |
+| E18 | one-piece-romance-dawn-set-list | A Romance Dawn (OP-01) booster pack or box, front | Owner photo | Need the item; package art is © Bandai/Eiichiro Oda | Owner (photo) |
+| E19 | one-piece-manga-rare | A manga rare next to the alternate art with the same card number, cropped to show the black-and-white panel | Owner scan | Need the cards; card art is © Bandai/Eiichiro Oda | Owner (scan) |
+| E20 | how-to-spot-fake-one-piece-cards | Close-up of a genuine card's authenticity stamp and card-back color under a loupe | Owner macro photo of a genuine card | Need the card; CGC's photos are CGC's | Owner (photo) |
+| E21 | 1989-upper-deck-ken-griffey-jr-rookie-card-psa-8 | A PSA 8 1989 Upper Deck Griffey #1 in its slab, label visible, cert number blurred | Owner photo | Need the card | Owner (photo) |
+| E22 | what-is-a-rookie-card | Close-up of a post-2006 "ROOKIE CARD" (RC) logo on a base card | Owner scan | Need the card; logo is MLB/Topps | Owner (scan) |
+| E23 | psa-vs-sgc-for-sports-cards | A PSA slab and an SGC slab side by side, labels with cert numbers blurred | Owner photo | Need both slabs | Owner (photo) |
+| E24 | how-to-store-sports-cards | A thick relic card next to a coin stack and the matching BCW top loader | Owner photo | Need the supplies | Owner (photo) |
+| E25 | pokemon-promo-cards-worth-money | A Black Star promo card cropped to the star promo symbol and number | Owner scan | Need the card; card art is © Pokémon/Nintendo | Owner (scan) |
+| E26 | buy-one-piece-cards-from-japan | A Japanese and an English copy of the same One Piece card side by side | Owner photo | Need the cards | Owner (photo) |
+
+**Video embeds** in this batch are YouTube embeds recorded in `data/videos.json`; no video files are hosted.

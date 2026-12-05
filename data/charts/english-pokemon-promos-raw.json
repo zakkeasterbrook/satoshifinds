@@ -1,0 +1,27 @@
+{
+ "post": "pokemon-promo-cards-worth-money",
+ "name": "english-pokemon-promos-raw",
+ "type": "bar",
+ "png": true,
+ "title": "English Pokémon promos: what they sell for ungraded",
+ "subtitle": "Median of the five most recent eBay sold rows, via PriceCharting (read Dec 4, 2026).",
+ "unit": "usd",
+ "bars": [
+  {"label": "Lucky Stadium #41", "sublabel": "Pokémon Center NY, 2001", "value": 1525, "highlight": true},
+  {"label": "Pikachu #1, 1st Edition", "sublabel": "1st Ed. Jungle packs, 1999", "value": 1000},
+  {"label": "Van Gogh Pikachu SVP 085", "sublabel": "Van Gogh Museum, 2023", "value": 675},
+  {"label": "Special Delivery Bidoof", "sublabel": "Bidoof Day campaign", "value": 575},
+  {"label": "Special Delivery Pikachu", "sublabel": "Pokémon Center Canada launch", "value": 310},
+  {"label": "Birthday Pikachu #24", "sublabel": "League Create-a-Card, 2001", "value": 267.94},
+  {"label": "Charizard SM158", "sublabel": "Team Up prerelease", "value": 122.63},
+  {"label": "Ancient Mew", "sublabel": "Movie ticket, first week, 2000", "value": 85.5},
+  {"label": "Gengar SWSH241", "sublabel": "Lost Origin prerelease", "value": 32.5},
+  {"label": "Pikachu #1", "sublabel": "Pokémon League, 1999", "value": 19},
+  {"label": "McDonald's 2021 Pikachu holo", "sublabel": "Happy Meals, 2021", "value": 7.99}
+ ],
+ "source": "Source: eBay sold rows on PriceCharting's promo card pages, read Dec 4, 2026.",
+ "note": "Ungraded. Most sales Nov–Dec 2026; 1st Edition Pikachu Jun–Oct 2026. Not a forecast.",
+ "alt": "Bar chart of median ungraded eBay sold prices for English Pokémon promo cards to December 4, 2026: Lucky Stadium #41 $1,525, 1st Edition Pikachu #1 $1,000, Van Gogh Pikachu $675, Special Delivery Bidoof $575, Special Delivery Pikachu $310, Birthday Pikachu #24 $268, Charizard SM158 $123, Ancient Mew $86, Gengar SWSH241 $33, Pikachu #1 $19, McDonald's 2021 Pikachu holo $8.",
+ "caption": "Original chart by Satoshi Finds, drawn from the dated eBay sold rows described in this article.",
+ "data_sources": ["https://www.pricecharting.com/game/pokemon-promo/lucky-stadium-41", "https://www.pricecharting.com/game/pokemon-promo/pikachu-1st-edition-error-1", "https://www.pricecharting.com/game/pokemon-promo/pikachu-with-grey-felt-hat-85", "https://www.pricecharting.com/game/pokemon-promo/special-delivery-bidoof-swsh177", "https://www.pricecharting.com/game/pokemon-promo/special-delivery-pikachu-swsh074", "https://www.pricecharting.com/game/pokemon-promo/birthday-pikachu-24", "https://www.pricecharting.com/game/pokemon-promo/charizard-sm158", "https://www.pricecharting.com/game/pokemon-promo/ancient-mew", "https://www.pricecharting.com/game/pokemon-promo/gengar-swsh241", "https://www.pricecharting.com/game/pokemon-promo/pikachu-1", "https://www.pricecharting.com/game/pokemon-mcdonalds-2021/pikachu-holo-25"]
+}

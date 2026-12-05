@@ -1,0 +1,23 @@
+{
+ "post": "one-piece-romance-dawn-set-list",
+ "name": "romance-dawn-rarity-counts",
+ "type": "bar",
+ "title": "Romance Dawn (OP-01): 121 cards, and the parallels on top",
+ "subtitle": "Card types by rarity, as Bandai's product pages list them.",
+ "unit": "cards",
+ "bars": [
+  {"label": "Common", "value": 45},
+  {"label": "Uncommon", "value": 30},
+  {"label": "Rare", "value": 26},
+  {"label": "Super Rare", "value": 10},
+  {"label": "Leader", "value": 8},
+  {"label": "Secret Rare", "value": 2},
+  {"label": "Parallel versions", "sublabel": "Japanese product page", "value": 27, "highlight": true},
+  {"label": "Box-topper parallels", "sublabel": "1 per box, at random", "value": 6, "highlight": true}
+ ],
+ "source": "Sources: Bandai One Piece Card Game English and Japanese OP-01 product pages, read December 4, 2026.",
+ "note": "The six rarities add up to 121 card types. Parallels and box toppers are extra versions of those cards.",
+ "alt": "Bar chart of the Romance Dawn OP-01 card count by rarity from Bandai's product pages: Common 45, Uncommon 30, Rare 26, Super Rare 10, Leader 8, Secret Rare 2, plus 27 parallel versions and 6 box-topper parallel types.",
+ "caption": "Original chart by Satoshi Finds, drawn from Bandai's published card counts.",
+ "data_sources": ["https://en.onepiece-cardgame.com/products/boosters/op01.php", "https://www.onepiece-cardgame.com/products/boosters/op01.php"]
+}
