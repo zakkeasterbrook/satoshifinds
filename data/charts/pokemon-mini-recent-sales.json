@@ -1,0 +1,22 @@
+{
+ "post": "pokemon-mini-25th-anniversary",
+ "name": "pokemon-mini-recent-sales",
+ "type": "bar",
+ "title": "Pokémon mini: recent recorded sales",
+ "subtitle": "Single sales tracked by PriceCharting, 2026. Thin market: 1–2 sales a year per item.",
+ "unit": "usd",
+ "bars": [
+  {"label": "Pichu Bros. mini, complete (Jan 13)", "value": 1200, "highlight": true},
+  {"label": "Togepi's Great Adventure, complete (Jan 29)", "value": 1198.54},
+  {"label": "Pichu Bros. mini, complete (Sept 25)", "value": 680},
+  {"label": "Purple console, new (Apr 7)", "value": 630},
+  {"label": "Togepi's Great Adventure, loose (May 2)", "value": 570},
+  {"label": "Purple console, complete (Feb 28)", "value": 536.64},
+  {"label": "Blue console, loose with Party mini (May 5)", "value": 132.17}
+ ],
+ "source": "Source: PriceCharting sold listings, Pokémon mini category, read December 5, 2026.",
+ "note": "Each bar is one sale, not an average. Prices are past sales, not predictions.",
+ "alt": "Bar chart of single recorded Pokémon mini sales in 2026 per PriceCharting: Pichu Bros. mini complete $1,200 and $680; Togepi's Great Adventure complete $1,198.54 and loose $570; purple console new $630 and complete $536.64; blue console loose $132.17.",
+ "caption": "Original chart by Satoshi Finds, drawn from the figures and sources in this article.",
+ "data_sources": ["https://www.pricecharting.com/game/pokemon-mini/pichu-bros-mini", "https://www.pricecharting.com/game/pokemon-mini/togepi%27s-great-adventure", "https://www.pricecharting.com/game/pokemon-mini/pokemon-mini-console-purple", "https://www.pricecharting.com/game/pokemon-mini/pokemon-mini-console-blue"]
+}

@@ -50,7 +50,7 @@ The cosmetics that went with the crossover have now left the shop. Beebom lists 
 
 ## Why did a Peely card sell for $27,500?
 
-Fortnite also has physical cards: Panini made a Fortnite trading card set in 2019, and the **Peely Crystal Shard #233** is a parallel from it. On November 27 a **PSA 10 sold for $27,500 on eBay**, in PSA's own eBay store, per PSA. 130 Point reported the sale on X: a Best Offer accepted on a copy listed at $50,000. 130 Point also said **25 of 56 graded copies are PSA 10s**. PSA's own account called the sale a record for the card and the **fifth-highest Fortnite card sale ever**.
+Fortnite also has physical cards: Panini made a Fortnite trading card set in 2019, and the **Peely Crystal Shard #233** is a parallel from it. On November 27 a **PSA 10 sold for $27,500 on eBay**, in PSA's own eBay store, per PSA. 130 Point reported the sale on X: a Best Offer accepted on a copy listed at $50,000. 130 Point also said **25 of 56 graded copies are PSA 10s**. PSA's own account called the sale a record for the card and the **fifth-highest Fortnite card sale ever**. The game itself is collectible too: a sealed 2017 Fortnite disc in PSA 10 sold for $55,000 (see [sealed Fortnite disc prices](/blog/sealed-fortnite-2017-disc-auction-prices)).
 
 ```x-post
 url: https://x.com/130Point/status/2126476992543703176

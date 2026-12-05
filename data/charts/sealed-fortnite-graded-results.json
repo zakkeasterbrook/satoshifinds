@@ -1,0 +1,22 @@
+{
+ "post": "sealed-fortnite-2017-disc-auction-prices",
+ "name": "sealed-fortnite-graded-results",
+ "type": "bar",
+ "png": true,
+ "title": "Sealed 2017 Fortnite discs: graded auction results",
+ "subtitle": "Selected single sales, prices including buyer's premium.",
+ "unit": "usd",
+ "bars": [
+  {"label": "PS4, PSA 10 A++ (Heritage, Aug 29, 2026)", "value": 55000, "highlight": true},
+  {"label": "Xbox One, WATA 10 A++ (Nov 22, 2025)", "value": 42500},
+  {"label": "PS4, PSA 9.8 A++ (Heritage, Sept 10, 2026)", "value": 7500},
+  {"label": "Xbox One, PSA 9.8 A++ (Heritage, Sept 10, 2026)", "value": 6250},
+  {"label": "Xbox One, PSA 9.8 A++ (Heritage, Dec 1, 2026)", "value": 4750},
+  {"label": "Xbox One, WATA 9.4 B+ (Heritage, Dec 1, 2026)", "value": 1031}
+ ],
+ "source": "Sources: PriceCharting sold listings linking Heritage lots; What The Slab; The Games Market. Read December 5, 2026.",
+ "note": "Each bar is one sale. Past sales, not predictions.",
+ "alt": "Bar chart of sealed 2017 Fortnite graded results: PS4 PSA 10 A++ $55,000 at Heritage, Aug 29, 2026; Xbox One WATA 10 A++ $42,500, Nov 22, 2025; PS4 PSA 9.8 $7,500 and Xbox One PSA 9.8 $6,250 at Heritage on Sept 10, 2026; Xbox One PSA 9.8 $4,750 and WATA 9.4 B+ $1,031 at Heritage on Dec 1, 2026.",
+ "caption": "Original chart by Satoshi Finds, drawn from the figures and sources in this article.",
+ "data_sources": ["https://www.pricecharting.com/game/playstation-4/fortnite", "https://www.pricecharting.com/game/xbox-one/fortnite", "https://whattheslab.com/retro-game-auction-market-report/", "https://www.thegamesmarket.com/en-us/magazine/grading/the-modern-enters-the-display-case"]
+}

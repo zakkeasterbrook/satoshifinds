@@ -25,6 +25,9 @@ Do not invent prices, fees or sold comps when writing any of these posts. If a f
 | `mego-green-goblin-1975a-card-value` | new pitch article, live Dec 5 (wave 2) |
 | `lcg-fall-2026-g1-transformers-auction-results` | new pitch article, live Dec 5 (wave 2) |
 | `tri-logo-general-madine-star-wars` | new pitch article, live Dec 5 (wave 2) |
+| `g1-transformers-patents-takara` | new pitch article, live Dec 5 (wave 3) |
+| `pokemon-mini-25th-anniversary` | new pitch article, live Dec 5 (wave 3) |
+| `sealed-fortnite-2017-disc-auction-prices` | new pitch article, live Dec 5 (wave 3) |
 
 ## Feature-first schedule (Part A, reworked December 5, 2026)
 

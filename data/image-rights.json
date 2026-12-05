@@ -7540,6 +7540,126 @@
       "data_sources": [
         "https://www.trilogo.info/features/general-madine/"
       ]
+    },
+    {
+      "file": "/images/blog/g1-transformers-patents-takara/us-4516948-truck-and-robot.jpg",
+      "kind": "third-party",
+      "post": "g1-transformers-patents-takara",
+      "title": "US Patent 4,516,948, Figs. 1 and 5",
+      "author": "Hiroyuki Obara",
+      "author_url": "",
+      "source_url": "https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/4516948",
+      "license": "Public Domain",
+      "license_url": "https://commons.wikimedia.org/wiki/Template:PD-US-patent",
+      "checked": "2026-12-05",
+      "sha256": "329ead62605706a00c9410112ee19bf145806929fcb6dba79a179ccc6b22c111",
+      "changes": "cropped from the patent sheet, despeckled and resized; Fig. 1 and Fig. 5 placed side by side",
+      "caption": "Figs. 1 and 5 of US Patent 4,516,948 by Hiroyuki Obara for Takara Co., Ltd. (granted May 14, 1985), the toy sold as Optimus Prime. US patent drawing, Public Domain, via the USPTO.",
+      "subject_note": "Public domain: US patent drawing published without a copyright notice (USPTO). Transformers is a trademark of Hasbro; shown for editorial identification.",
+      "alt": "Patent drawings from US 4,516,948: Fig. 1 shows a cab-over truck towing a box trailer, and Fig. 5 shows the cab reconfigured into the robot later sold as Optimus Prime"
+    },
+    {
+      "file": "/images/blog/g1-transformers-patents-takara/us-4571201-figs12-13-gun-robot.png",
+      "kind": "third-party",
+      "post": "g1-transformers-patents-takara",
+      "title": "US Patent 4,571,201, Figs. 12 and 13",
+      "author": "Takashi Matsuda",
+      "author_url": "",
+      "source_url": "https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/4571201",
+      "license": "Public Domain",
+      "license_url": "https://commons.wikimedia.org/wiki/Template:PD-US-patent",
+      "checked": "2026-12-05",
+      "sha256": "0124c83cf1f6bb0f0a8a548188e4c2d7982f329dc92c429c2457af3dba37263d",
+      "changes": "cropped from the patent sheet, despeckled and resized",
+      "caption": "Figs. 12 and 13 of US Patent 4,571,201 by Takashi Matsuda for Takara Co., Ltd. (granted Feb 18, 1986), the toy sold as Megatron. US patent drawing, Public Domain, via the USPTO.",
+      "subject_note": "Public domain: US patent drawing published without a copyright notice (USPTO). Transformers is a trademark of Hasbro; shown for editorial identification.",
+      "alt": "Patent drawings from US 4,571,201: Fig. 12 shows the robot holding the gun barrel as a cannon, and Fig. 13 shows the toy in its pistol form"
+    },
+    {
+      "file": "/images/blog/pokemon-mini-25th-anniversary/poke-mon-mini-system.jpg",
+      "kind": "third-party",
+      "post": "pokemon-mini-25th-anniversary",
+      "title": "Pokémon mini system",
+      "author": "Sesu Prime",
+      "author_url": "",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Pok%C3%A9mon_mini_system.jpg",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "checked": "2026-12-05",
+      "sha256": "0b2e1430408521f4932146335551dc78602905cc613e72f23232c6d5d94016bb",
+      "changes": "none",
+      "caption": "A blue Pokémon mini. Photo \"Pokémon mini system\" by Sesu Prime, CC BY-SA 3.0, via Wikimedia Commons. The licence covers the photograph only; Pokémon mini is © Nintendo.",
+      "subject_note": "Photo licence covers the photograph only. Any card or packaging artwork shown remains © its rights holders and is shown small, for editorial identification.",
+      "alt": "A translucent blue Pokémon mini handheld with a round screen bezel, blue D-pad and blue A and B buttons"
+    },
+    {
+      "file": "/images/blog/pokemon-mini-25th-anniversary/pokemon-mini-recent-sales.svg",
+      "kind": "original",
+      "post": "pokemon-mini-25th-anniversary",
+      "title": "Pokémon mini: recent recorded sales",
+      "author": "Satoshi Finds",
+      "author_url": "https://satoshifinds.org",
+      "source_url": "",
+      "license": "Original work by Satoshi Finds",
+      "license_url": "",
+      "checked": "2026-12-05",
+      "sha256": "cc691c5fafbd78373c4790b7a4b3acc0e600539ba48d4cd036f2fad59ede534a",
+      "changes": "none",
+      "alt": "Bar chart of single recorded Pokémon mini sales in 2026 per PriceCharting: Pichu Bros. mini complete $1,200 and $680; Togepi's Great Adventure complete $1,198.54 and loose $570; purple console new $630 and complete $536.64; blue console loose $132.17.",
+      "caption": "Original chart by Satoshi Finds, drawn from the figures and sources in this article.",
+      "subject_note": "Original diagram or chart drawn from scratch by Satoshi Finds. Contains no card art, logos or third-party images.",
+      "data_sources": [
+        "https://www.pricecharting.com/game/pokemon-mini/pichu-bros-mini",
+        "https://www.pricecharting.com/game/pokemon-mini/togepi%27s-great-adventure",
+        "https://www.pricecharting.com/game/pokemon-mini/pokemon-mini-console-purple",
+        "https://www.pricecharting.com/game/pokemon-mini/pokemon-mini-console-blue"
+      ]
+    },
+    {
+      "file": "/images/blog/sealed-fortnite-2017-disc-auction-prices/sealed-fortnite-graded-results.svg",
+      "kind": "original",
+      "post": "sealed-fortnite-2017-disc-auction-prices",
+      "title": "Sealed 2017 Fortnite discs: graded auction results",
+      "author": "Satoshi Finds",
+      "author_url": "https://satoshifinds.org",
+      "source_url": "",
+      "license": "Original work by Satoshi Finds",
+      "license_url": "",
+      "checked": "2026-12-05",
+      "sha256": "733a01811c1f50c403f82a692d3f6d7adc6ba33886f8bb16edfc0c76d1235a5e",
+      "changes": "none",
+      "alt": "Bar chart of sealed 2017 Fortnite graded results: PS4 PSA 10 A++ $55,000 at Heritage, Aug 29, 2026; Xbox One WATA 10 A++ $42,500, Nov 22, 2025; PS4 PSA 9.8 $7,500 and Xbox One PSA 9.8 $6,250 at Heritage on Sept 10, 2026; Xbox One PSA 9.8 $4,750 and WATA 9.4 B+ $1,031 at Heritage on Dec 1, 2026.",
+      "caption": "Original chart by Satoshi Finds, drawn from the figures and sources in this article.",
+      "subject_note": "Original diagram or chart drawn from scratch by Satoshi Finds. Contains no card art, logos or third-party images.",
+      "data_sources": [
+        "https://www.pricecharting.com/game/playstation-4/fortnite",
+        "https://www.pricecharting.com/game/xbox-one/fortnite",
+        "https://whattheslab.com/retro-game-auction-market-report/",
+        "https://www.thegamesmarket.com/en-us/magazine/grading/the-modern-enters-the-display-case"
+      ]
+    },
+    {
+      "file": "/images/blog/sealed-fortnite-2017-disc-auction-prices/sealed-fortnite-graded-results.png",
+      "kind": "original",
+      "post": "sealed-fortnite-2017-disc-auction-prices",
+      "title": "Sealed 2017 Fortnite discs: graded auction results",
+      "author": "Satoshi Finds",
+      "author_url": "https://satoshifinds.org",
+      "source_url": "",
+      "license": "Original work by Satoshi Finds",
+      "license_url": "",
+      "checked": "2026-12-05",
+      "sha256": "6550ca6bd6b924fc5f8f6ea69975642af0fdbf0439ce2a21756560cb8f828104",
+      "changes": "none",
+      "alt": "Bar chart of sealed 2017 Fortnite graded results: PS4 PSA 10 A++ $55,000 at Heritage, Aug 29, 2026; Xbox One WATA 10 A++ $42,500, Nov 22, 2025; PS4 PSA 9.8 $7,500 and Xbox One PSA 9.8 $6,250 at Heritage on Sept 10, 2026; Xbox One PSA 9.8 $4,750 and WATA 9.4 B+ $1,031 at Heritage on Dec 1, 2026.",
+      "caption": "Original chart by Satoshi Finds, drawn from the figures and sources in this article.",
+      "subject_note": "Original diagram or chart drawn from scratch by Satoshi Finds. Contains no card art, logos or third-party images.",
+      "data_sources": [
+        "https://www.pricecharting.com/game/playstation-4/fortnite",
+        "https://www.pricecharting.com/game/xbox-one/fortnite",
+        "https://whattheslab.com/retro-game-auction-market-report/",
+        "https://www.thegamesmarket.com/en-us/magazine/grading/the-modern-enters-the-display-case"
+      ]
     }
   ]
 }
