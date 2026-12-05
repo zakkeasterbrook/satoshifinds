@@ -1,0 +1,53 @@
+{
+  "preparedAt": "2026-12-05T05:52:29.437Z",
+  "publicationStatus": "awaiting_channel_connection",
+  "channel": {
+    "name": "Satoshi Finds",
+    "handle": "@satoshifinds",
+    "id": "UCsBpHWBUIUHppGXOFcKsnlQ",
+    "url": "https://www.youtube.com/channel/UCsBpHWBUIUHppGXOFcKsnlQ"
+  },
+  "settings": {
+    "privacy_status": "public",
+    "made_for_kids": false,
+    "category_id": "27",
+    "youtubeLicense": "Standard YouTube license, with the actual CC BY-SA 4.0 adaptation license stated explicitly in each description."
+  },
+  "profileLinkFollowup": {
+    "position": 3,
+    "label": "Base Set museum",
+    "url": "https://www.satoshifinds.org/blog/english-1st-edition-base-set?utm_source=youtube&utm_medium=organic_social&utm_campaign=base_set_museum",
+    "note": "Keep the grading guide first and the main site second. The Base Set video ends with a link-in-bio instruction."
+  },
+  "videos": [
+    {
+      "topic": "base-set",
+      "publicationStatus": "not_uploaded",
+      "publishedUrl": null,
+      "title": "Which 1999 Pokémon Base Set pack would you pick?",
+      "description": "We may earn a commission if you buy through shopping links in our guide.\n\nCharizard, Blastoise or Venusaur? These real Unlimited Base Set wrappers are part of our English Base Set museum. Compare their top banner with the first-edition wrapper and explore the original products. Open our channel profile for the Satoshi Finds website.\n\nhttps://www.satoshifinds.org/blog/english-1st-edition-base-set?utm_source=youtube&utm_medium=organic_social&utm_campaign=base_set_museum\n\nPhoto by Gage Skidmore, https://www.flickr.com/photos/gageskidmore/55285351709/. Cropped and panned by Satoshi Finds. Video adaptation and original synthesized ambient soundtrack by Satoshi Finds. Photo and adaptation licensed under CC BY-SA 4.0, https://creativecommons.org/licenses/by-sa/4.0/.",
+      "video_url": "https://www.satoshifinds.org/social/base-set/satoshifinds-base-set-reel.mp4",
+      "repositoryAsset": "public/social/base-set/satoshifinds-base-set-reel.mp4",
+      "repositoryRights": "public/social/base-set/base-set-reel-rights.json",
+      "sha256": "b52d46d12858e14fd94bd04b764eca4e25237c1ea755e884ba625a1ff3fffab5",
+      "durationSeconds": 20,
+      "width": 1080,
+      "height": 1920
+    },
+    {
+      "topic": "grading",
+      "publicationStatus": "not_uploaded",
+      "publishedUrl": null,
+      "title": "One card, four grading fees — PSA, TAG, CGC & Beckett",
+      "description": "We may earn a commission if you buy through shopping links in our guide.\n\nOne eligible $100 card. Four U.S. grading fees. Compare the fee, turnaround and card minimum before you submit. This 31-second comparison uses official rates checked December 4, 2026. Shipping, insurance, tax and optional services can change your total.\n\nThe grading guide and calculator are linked first on our channel profile.\nhttps://www.satoshifinds.org/blog/psa-vs-cgc-vs-tag-grading-pokemon-cards?utm_source=youtube&utm_medium=organic_social&utm_campaign=grading_comparison\n\nOpening photograph by Casey Johnston (StewieJo), Wikimedia Commons, https://commons.wikimedia.org/wiki/File:Shohei_Ohtani_2018_Topps_Future_Stars_FS-5_Black_parallel_misidentification_comparison.png . Cropped from three PSA holders to two. Layout, writing, animation and original synthesized chimes by Satoshi Finds. Photo and video adaptation licensed under CC BY-SA 4.0, https://creativecommons.org/licenses/by-sa/4.0/.",
+      "video_url": "https://www.satoshifinds.org/social/grading/grading-costs-short.mp4",
+      "repositoryAsset": "public/social/grading/grading-costs-short.mp4",
+      "repositoryRights": "public/social/grading/grading-costs-short-rights.json",
+      "repositoryCaptions": "public/social/grading/grading-costs-short.vtt",
+      "sha256": "125e2585cfd9aec81a23aba49ace5cbbe0ad7ab6728cd85a48b53fb73331bacb",
+      "durationSeconds": 31,
+      "width": 720,
+      "height": 1280
+    }
+  ]
+}
