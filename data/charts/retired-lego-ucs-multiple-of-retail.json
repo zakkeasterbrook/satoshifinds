@@ -1,0 +1,70 @@
+{
+ "post": "retired-lego-star-wars-ucs-sets-value",
+ "name": "retired-lego-ucs-multiple-of-retail",
+ "type": "bar",
+ "png": false,
+ "title": "Retired UCS sets: sealed price vs original retail",
+ "subtitle": "Sealed eBay median divided by original US retail price (Brickset).",
+ "unit": "times",
+ "bars": [
+  {
+   "label": "Naboo Starfighter",
+   "sublabel": "$39.99 in 2002",
+   "value": 55.0,
+   "highlight": true
+  },
+  {
+   "label": "Darth Maul",
+   "sublabel": "$149.99",
+   "value": 18.3
+  },
+  {
+   "label": "Death Star II",
+   "sublabel": "$269.99",
+   "value": 11.4
+  },
+  {
+   "label": "Blockade Runner",
+   "sublabel": "$200",
+   "value": 9.9
+  },
+  {
+   "label": "Snowspeeder",
+   "sublabel": "$130",
+   "value": 9.6
+  },
+  {
+   "label": "Vader's TIE",
+   "sublabel": "$99.99",
+   "value": 8.0
+  },
+  {
+   "label": "X-wing 7191",
+   "sublabel": "$150",
+   "value": 7.3
+  },
+  {
+   "label": "Falcon 10179",
+   "sublabel": "$499.99",
+   "value": 4.2
+  },
+  {
+   "label": "Star Destroyer 75252",
+   "sublabel": "$699.99",
+   "value": 1.6
+  },
+  {
+   "label": "R2-D2",
+   "sublabel": "$179.99",
+   "value": 0.96
+  }
+ ],
+ "source": "Sources: PriceCharting eBay sold rows (read Dec 4, 2026); Brickset retail prices (read Dec 5, 2026).",
+ "note": "Retail prices not adjusted for inflation.",
+ "alt": "Bar chart of sealed eBay median divided by original US retail price for selected retired LEGO Star Wars UCS sets, to December 4, 2026: Naboo Starfighter 55.0x, Darth Maul 18.3x, Death Star II 11.4x, Rebel Blockade Runner 9.9x, Rebel Snowspeeder 9.6x, Vader's TIE Advanced 8.0x, X-wing 7.3x, Millennium Falcon 10179 4.2x, Imperial Star Destroyer 75252 1.6x, R2-D2 0.96x.",
+ "caption": "Original chart by Satoshi Finds, drawn from the dated eBay sold rows and Brickset retail prices described in this article.",
+ "data_sources": [
+  "https://www.pricecharting.com/category/lego-star-wars",
+  "https://brickset.com/sets/theme-Star-Wars/subtheme-Ultimate-Collector-Series"
+ ]
+}

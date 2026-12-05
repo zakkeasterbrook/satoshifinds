@@ -1,0 +1,41 @@
+{
+ "post": "japanese-nami-op01-016-alt-art-psa-10",
+ "name": "nami-op01-016-psa-10-by-version",
+ "type": "bar",
+ "png": true,
+ "title": "Nami OP01-016 in PSA 10: which version?",
+ "subtitle": "eBay sold prices, PSA 10, via PriceCharting (read Dec 4, 2026). Median where three or more sales.",
+ "unit": "usd",
+ "bars": [
+  {
+   "label": "Japanese AA",
+   "sublabel": "Romance Dawn, 5 sales",
+   "value": 100,
+   "highlight": true
+  },
+  {
+   "label": "English AA",
+   "sublabel": "\"errata\", 2 sales avg",
+   "value": 508
+  },
+  {
+   "label": "Japanese manga",
+   "sublabel": "PRB-01, 4 sales",
+   "value": 715
+  },
+  {
+   "label": "English AA",
+   "sublabel": "\"pre-errata\", 3 sales",
+   "value": 1233
+  }
+ ],
+ "source": "Source: eBay sold rows on PriceCharting's Nami OP01-016 pages, read Dec 4, 2026.",
+ "note": "Sales Nov 17–Dec 2, 2026. Pre-errata and errata are sellers' labels.",
+ "alt": "Bar chart of PSA 10 eBay sold prices for Nami OP01-016 versions to December 2, 2026: Japanese alternate art $100, English alternate art (errata) $508, Japanese PRB-01 manga $715, English alternate art (pre-errata) $1,233.",
+ "caption": "Original chart by Satoshi Finds, drawn from the dated eBay sold rows described in this article.",
+ "data_sources": [
+  "https://www.pricecharting.com/game/one-piece-japanese-romance-dawn/nami-alternate-art-op01-016",
+  "https://www.pricecharting.com/game/one-piece-romance-dawn/nami-alternate-art-op01-016",
+  "https://www.pricecharting.com/game/one-piece-japanese-romance-dawn/nami-manga-op01-016"
+ ]
+}

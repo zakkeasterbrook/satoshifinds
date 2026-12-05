@@ -1,0 +1,54 @@
+{
+ "post": "base-set-venusaur-15-102-value",
+ "name": "venusaur-printings-raw-price",
+ "type": "bar",
+ "png": false,
+ "title": "Raw Venusaur: which printing is it?",
+ "subtitle": "Median raw eBay sold price for each English printing with the Arita art, via PriceCharting (read Dec 4, 2026).",
+ "unit": "usd",
+ "bars": [
+  {
+   "label": "1st Edition",
+   "sublabel": "1999",
+   "value": 989
+  },
+  {
+   "label": "Shadowless",
+   "sublabel": "1999",
+   "value": 177
+  },
+  {
+   "label": "Unlimited",
+   "sublabel": "1999",
+   "value": 67,
+   "highlight": true
+  },
+  {
+   "label": "Base Set 2",
+   "sublabel": "2000, 18/130",
+   "value": 56
+  },
+  {
+   "label": "Legendary Coll.",
+   "sublabel": "2002, 18/110",
+   "value": 54
+  },
+  {
+   "label": "Celebrations",
+   "sublabel": "2021, 15/102",
+   "value": 11
+  }
+ ],
+ "source": "Source: eBay sold rows on PriceCharting's Venusaur pages, read Dec 4, 2026.",
+ "note": "Sales Oct 3–Dec 4, 2026; 13 to 30 sales per printing.",
+ "alt": "Bar chart of median raw eBay prices for English Venusaur printings to December 4, 2026: Base Set 1st Edition $989, Shadowless $177, Unlimited $67, Base Set 2 $56, Legendary Collection $54, Celebrations Classic Collection $11.",
+ "caption": "Original chart by Satoshi Finds, drawn from the dated eBay sold rows described in this article.",
+ "data_sources": [
+  "https://www.pricecharting.com/game/pokemon-base-set/venusaur-15",
+  "https://www.pricecharting.com/game/pokemon-base-set/venusaur-shadowless-15",
+  "https://www.pricecharting.com/game/pokemon-base-set/venusaur-1st-edition-15",
+  "https://www.pricecharting.com/game/pokemon-base-set-2/venusaur-18",
+  "https://www.pricecharting.com/game/pokemon-legendary-collection/venusaur-18",
+  "https://www.pricecharting.com/game/pokemon-celebrations/venusaur-15"
+ ]
+}

@@ -1,0 +1,69 @@
+{
+ "post": "1986-fleer-michael-jordan-rookie-fake-vs-real",
+ "name": "jordan-1986-fleer-price-by-grade",
+ "type": "bar",
+ "png": true,
+ "title": "1986-87 Fleer Michael Jordan #57: price by grade",
+ "subtitle": "Median eBay sold price, raw (12 sales) and PSA 1 to 9 (five most recent each), via SportsCardsPro (read Dec 4, 2026).",
+ "unit": "usd",
+ "bars": [
+  {
+   "label": "Raw",
+   "sublabel": "12 sales",
+   "value": 5075,
+   "highlight": true
+  },
+  {
+   "label": "PSA 1",
+   "sublabel": "",
+   "value": 4650
+  },
+  {
+   "label": "PSA 2",
+   "sublabel": "",
+   "value": 4800
+  },
+  {
+   "label": "PSA 3",
+   "sublabel": "",
+   "value": 5100
+  },
+  {
+   "label": "PSA 4",
+   "sublabel": "",
+   "value": 5493
+  },
+  {
+   "label": "PSA 5",
+   "sublabel": "",
+   "value": 7000
+  },
+  {
+   "label": "PSA 6",
+   "sublabel": "",
+   "value": 7899
+  },
+  {
+   "label": "PSA 7",
+   "sublabel": "",
+   "value": 11250
+  },
+  {
+   "label": "PSA 8",
+   "sublabel": "",
+   "value": 13100
+  },
+  {
+   "label": "PSA 9",
+   "sublabel": "",
+   "value": 43370
+  }
+ ],
+ "source": "Source: eBay sold rows on SportsCardsPro's 1986 Fleer Michael Jordan #57 page, read Dec 4, 2026.",
+ "note": "Sales Oct 10–Dec 4, 2026. Last eBay PSA 10: $355,000, Jul 22, 2026.",
+ "alt": "Bar chart of median eBay sold prices for the 1986-87 Fleer Michael Jordan #57 to December 4, 2026: raw $5,075, PSA 1 $4,650, PSA 2 $4,800, PSA 3 $5,100, PSA 4 $5,493, PSA 5 $7,000, PSA 6 $7,899, PSA 7 $11,250, PSA 8 $13,100, PSA 9 $43,370.",
+ "caption": "Original chart by Satoshi Finds, drawn from the dated eBay sold rows described in this article.",
+ "data_sources": [
+  "https://www.sportscardspro.com/game/basketball-cards-1986-fleer/michael-jordan-57"
+ ]
+}

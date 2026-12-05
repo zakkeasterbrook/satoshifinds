@@ -1,0 +1,48 @@
+{
+ "post": "pokemon-gba-games-price-guide",
+ "name": "pokemon-gba-cib-prices",
+ "type": "bar",
+ "png": false,
+ "title": "Pokémon on Game Boy Advance: complete in box",
+ "subtitle": "Median of the ten most recent eBay sales of each complete US copy, via PriceCharting (read Dec 4, 2026).",
+ "unit": "usd",
+ "bars": [
+  {
+   "label": "Sapphire",
+   "sublabel": "",
+   "value": 312
+  },
+  {
+   "label": "Ruby",
+   "sublabel": "",
+   "value": 316
+  },
+  {
+   "label": "FireRed",
+   "sublabel": "",
+   "value": 333
+  },
+  {
+   "label": "LeafGreen",
+   "sublabel": "",
+   "value": 375
+  },
+  {
+   "label": "Emerald",
+   "sublabel": "",
+   "value": 477,
+   "highlight": true
+  }
+ ],
+ "source": "Source: eBay sold rows on PriceCharting's US Game Boy Advance pages, read Dec 4, 2026.",
+ "note": "Sales Oct 26–Dec 3, 2026. Sealed and graded copies removed.",
+ "alt": "Bar chart of median eBay sold prices for complete-in-box US Pokémon Game Boy Advance games, ten sales each to December 3, 2026: Sapphire $312, Ruby $316, FireRed $333, LeafGreen $375, Emerald $477.",
+ "caption": "Original chart by Satoshi Finds, drawn from the dated eBay sold rows described in this article.",
+ "data_sources": [
+  "https://www.pricecharting.com/game/gameboy-advance/pokemon-ruby",
+  "https://www.pricecharting.com/game/gameboy-advance/pokemon-sapphire",
+  "https://www.pricecharting.com/game/gameboy-advance/pokemon-emerald",
+  "https://www.pricecharting.com/game/gameboy-advance/pokemon-firered",
+  "https://www.pricecharting.com/game/gameboy-advance/pokemon-leafgreen-version"
+ ]
+}

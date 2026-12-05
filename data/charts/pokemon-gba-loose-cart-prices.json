@@ -1,0 +1,48 @@
+{
+ "post": "pokemon-gba-games-price-guide",
+ "name": "pokemon-gba-loose-cart-prices",
+ "type": "bar",
+ "png": true,
+ "title": "Pokémon on Game Boy Advance: loose cart prices",
+ "subtitle": "Median of the ten most recent eBay sales of each loose US cartridge, via PriceCharting (read Dec 4, 2026).",
+ "unit": "usd",
+ "bars": [
+  {
+   "label": "Sapphire",
+   "sublabel": "2003",
+   "value": 75
+  },
+  {
+   "label": "Ruby",
+   "sublabel": "2003",
+   "value": 78
+  },
+  {
+   "label": "LeafGreen",
+   "sublabel": "2004",
+   "value": 93
+  },
+  {
+   "label": "FireRed",
+   "sublabel": "2004",
+   "value": 100
+  },
+  {
+   "label": "Emerald",
+   "sublabel": "2005",
+   "value": 190,
+   "highlight": true
+  }
+ ],
+ "source": "Source: eBay sold rows on PriceCharting's US Game Boy Advance pages, read Dec 4, 2026.",
+ "note": "Sales Nov 26–Dec 4, 2026. Reproductions, lots and non-US copies removed.",
+ "alt": "Bar chart of median eBay sold prices for loose US Pokémon Game Boy Advance cartridges, ten sales each to December 4, 2026: Sapphire $75, Ruby $78, LeafGreen $93, FireRed $100, Emerald $190.",
+ "caption": "Original chart by Satoshi Finds, drawn from the dated eBay sold rows described in this article.",
+ "data_sources": [
+  "https://www.pricecharting.com/game/gameboy-advance/pokemon-ruby",
+  "https://www.pricecharting.com/game/gameboy-advance/pokemon-sapphire",
+  "https://www.pricecharting.com/game/gameboy-advance/pokemon-emerald",
+  "https://www.pricecharting.com/game/gameboy-advance/pokemon-firered",
+  "https://www.pricecharting.com/game/gameboy-advance/pokemon-leafgreen-version"
+ ]
+}

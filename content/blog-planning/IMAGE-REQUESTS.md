@@ -114,3 +114,15 @@ Written December 4, 2026. Each post in this batch ships with **two original char
 | E36 | transformers-g1-optimus-prime-1984-value | Early vs revised accessories (rounded vs angular fist, silver vs black rocket), or a CC-licensed toy photo | Owner photo or Wikimedia Commons search | Need the parts; TFWiki photos are not ours to reuse | Owner (photo) |
 
 **Video embeds** in this batch are YouTube embeds recorded in `data/videos.json`; no video files are hosted.
+
+# Image requests: evergreen pipeline, batch 5 (Dec 24, 2026 to Mar 6, 2027 drafts)
+
+Written December 5, 2026. Each post in this batch ships with **two original charts** (rendered with `node scripts/make-charts.mjs <name>` from `data/charts/*.json`, logged in `data/image-rights.json`), so none of the posts needs these to publish. Numbering continues from batch 4.
+
+| # | Post | Image wanted | Candidate source | Why not used | Who to ask |
+| --- | --- | --- | --- | --- | --- |
+| E37 | base-set-venusaur-15-102-value | Base Set Unlimited and 2021 Celebrations Venusaur side by side, the anniversary stamp and the art-box drop shadow visible | Owner photo | Need the cards; art is © Pokémon/Nintendo | Owner (photo) |
+| E38 | retired-lego-star-wars-ucs-sets-value | A sealed retired UCS box, or a built UCS set on a shelf | Owner photo or Wikimedia Commons search | Box art is LEGO's; no licensed photo found | Owner (photo) |
+| E39 | japanese-nami-op01-016-alt-art-psa-10 | The PSA label of a Japanese Nami OP01-016 alt art, set line and variety visible, cert blurred | Owner photo | Need the card | Owner (photo) |
+| E40 | pokemon-gba-games-price-guide | The back of a genuine Ruby or Emerald cart with the battery visible through the shell | Owner photo | Need the cart; Game Verifying's photos are theirs | Owner (photo) |
+| E41 | 1986-fleer-michael-jordan-rookie-fake-vs-real | Loupe close-ups of the Fleer Premier logo and the "27.2" on the back of a graded copy, or a licensed comparison image | Owner photo, or ask CGC for permission to use its alert images | CGC's and BBC Emporium's images are theirs | Owner (photo) or CGC (permission) |

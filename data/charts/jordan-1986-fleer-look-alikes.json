@@ -1,0 +1,51 @@
+{
+ "post": "1986-fleer-michael-jordan-rookie-fake-vs-real",
+ "name": "jordan-1986-fleer-look-alikes",
+ "type": "bar",
+ "png": false,
+ "title": "The 1986 Fleer Jordan and its look-alikes",
+ "subtitle": "eBay sold medians, via SportsCardsPro (read Dec 4, 2026).",
+ "unit": "usd",
+ "bars": [
+  {
+   "label": "1996 Decade of Exc.",
+   "sublabel": "#4, raw",
+   "value": 60
+  },
+  {
+   "label": "1996 Decade of Exc.",
+   "sublabel": "#4, PSA 10",
+   "value": 550
+  },
+  {
+   "label": "1986-87 sticker",
+   "sublabel": "#8, raw",
+   "value": 920
+  },
+  {
+   "label": "1986-87 sticker",
+   "sublabel": "#8, PSA 8",
+   "value": 2900
+  },
+  {
+   "label": "1986-87 rookie",
+   "sublabel": "#57, raw",
+   "value": 5075,
+   "highlight": true
+  },
+  {
+   "label": "1986-87 rookie",
+   "sublabel": "#57, PSA 8",
+   "value": 13100
+  }
+ ],
+ "source": "Source: eBay sold rows on SportsCardsPro, read Dec 4, 2026.",
+ "note": "Sales Oct 30–Dec 4, 2026; five to 12 sales each.",
+ "alt": "Bar chart of eBay sold prices for the 1986-87 Fleer Michael Jordan #57 and its look-alikes to December 4, 2026: 1996 Fleer Decade of Excellence #4 raw $60, Decade of Excellence PSA 10 $550, 1986-87 Fleer sticker #8 raw $920, sticker PSA 8 $2,900, #57 raw $5,075, #57 PSA 8 $13,100.",
+ "caption": "Original chart by Satoshi Finds, drawn from the dated eBay sold rows described in this article.",
+ "data_sources": [
+  "https://www.sportscardspro.com/game/basketball-cards-1986-fleer/michael-jordan-57",
+  "https://www.sportscardspro.com/game/basketball-cards-1996-fleer-decade-of-excellence/michael-jordan-4",
+  "https://www.sportscardspro.com/game/basketball-cards-1986-fleer-sticker/michael-jordan-8"
+ ]
+}

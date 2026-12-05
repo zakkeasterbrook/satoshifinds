@@ -1,0 +1,70 @@
+{
+ "post": "retired-lego-star-wars-ucs-sets-value",
+ "name": "retired-lego-ucs-sealed-top-10",
+ "type": "bar",
+ "png": true,
+ "title": "Retired LEGO Star Wars UCS: the top 10, sealed",
+ "subtitle": "Median of the eight most recent sealed eBay sales per set, via PriceCharting (read Dec 4, 2026).",
+ "unit": "usd",
+ "bars": [
+  {
+   "label": "Death Star II",
+   "sublabel": "10143, 2005",
+   "value": 3074,
+   "highlight": true
+  },
+  {
+   "label": "Darth Maul",
+   "sublabel": "10018, 2001",
+   "value": 2747
+  },
+  {
+   "label": "Naboo Starfighter",
+   "sublabel": "10026, 2002",
+   "value": 2200
+  },
+  {
+   "label": "Millennium Falcon",
+   "sublabel": "10179, 2007",
+   "value": 2100
+  },
+  {
+   "label": "Blockade Runner",
+   "sublabel": "10019, 2001",
+   "value": 1975
+  },
+  {
+   "label": "Imperial Shuttle",
+   "sublabel": "10212, 2010",
+   "value": 1600
+  },
+  {
+   "label": "Snowspeeder",
+   "sublabel": "10129, 2003",
+   "value": 1250
+  },
+  {
+   "label": "Super Star Destroyer",
+   "sublabel": "10221, 2011",
+   "value": 1249
+  },
+  {
+   "label": "Star Destroyer",
+   "sublabel": "10030, 2002",
+   "value": 1150
+  },
+  {
+   "label": "Star Destroyer",
+   "sublabel": "75252, 2019",
+   "value": 1120
+  }
+ ],
+ "source": "Source: eBay sold rows on PriceCharting's LEGO Star Wars pages, read Dec 4, 2026.",
+ "note": "Of 21 retired UCS sets we checked. Most sales mid to late 2026.",
+ "alt": "Bar chart of median sealed eBay sold prices for the ten most valuable retired LEGO Star Wars UCS sets in our sample, to December 4, 2026: Death Star II $3,074, Darth Maul $2,747, Naboo Starfighter $2,200, Millennium Falcon 10179 $2,100, Rebel Blockade Runner $1,975, Imperial Shuttle $1,600, Rebel Snowspeeder $1,250, Super Star Destroyer $1,249, Imperial Star Destroyer 10030 $1,150, Imperial Star Destroyer 75252 $1,120.",
+ "caption": "Original chart by Satoshi Finds, drawn from the dated eBay sold rows and Brickset retail prices described in this article.",
+ "data_sources": [
+  "https://www.pricecharting.com/category/lego-star-wars",
+  "https://brickset.com/sets/theme-Star-Wars/subtheme-Ultimate-Collector-Series"
+ ]
+}

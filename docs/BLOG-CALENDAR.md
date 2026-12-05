@@ -39,9 +39,10 @@ Status key: **DRAFT** = written and committed hidden; **next** = next batch; **p
 | 3 | Mon Dec 21 | Evergreen | Pokémon Snap cards value (Growth row) `pokemon-snap-cards-value` | pokemon | eBay 3%; BCW | DRAFT |
 | 3 | Tue Dec 22 | Evergreen (overflow) | `1977-topps-star-wars-cards-price-guide` (moved from Dec 10 so it does not land the day after the timely Goldin master-set post; links to it) | other | eBay 3%; BCW/UP | DRAFT |
 | 3 | Wed Dec 23 | Evergreen | Neo Genesis Lugia price guide `neo-genesis-lugia-price-guide` (replaces Growth's Shadowless row: Shadowless identification is already covered by the live cornerstone `complete-guide-to-1st-edition-pokemon-cards` and the Dec 9 Charizard guide, and the keyword note further down says not to publish a third identification piece) | pokemon | eBay 3% on 4-6 figure keys; UP/BCW | DRAFT |
+| 3 | Thu Dec 24 | Evergreen (overflow, new) | Nintendo 64 games price guide: the most valuable N64 games, loose, boxed and sealed `nintendo-64-games-price-guide` (added Dec 5 for the retro-games X direction; Christmas Eve, when new and returning N64 owners search) | other (games) | eBay 2% games; Amazon cases | next |
 | 3 | Sat Dec 26 | Evergreen | Pokémon Gold, Silver and Crystal price guide `pokemon-gold-silver-crystal-price-guide` (replaces "is it worth grading", already covered by `is-grading-pokemon-cards-worth-it`) | other (games) | eBay 2% | DRAFT |
 | 4 | Mon Dec 28 | Evergreen | KFC Pokémon cards (Growth row) `kfc-pokemon-cards-value` | pokemon | eBay 3% (obscure promo); UP/BCW | DRAFT |
-| 4 | Tue Dec 29 | Overflow | (series piece already live) | | | free |
+| 4 | Tue Dec 29 | Evergreen (overflow, new) | Kenner Star Wars Power of the Force (1985) figures price guide: the last 17 and the coins `kenner-power-of-the-force-1985-figures-price-guide` (added Dec 5 for the Star Wars X direction; follows the Jan 13 12-back guide's era) | other | eBay 3% | next |
 | 4 | Wed Dec 30 | Evergreen | `yahoo-auction-japan-pokemon` | pokemon | Buyee | DRAFT |
 | 4 | Thu Dec 31 | series | Pikachu Illustrator | pokemon | | series |
 | 4 | Sat Jan 2 | Evergreen | 1990 Marvel Universe Series 1 cards price guide `1990-marvel-universe-cards-price-guide` (replaces ONE-TOUCH, already live) | other | eBay 3%; UP/BCW | DRAFT |
@@ -78,12 +79,12 @@ Status key: **DRAFT** = written and committed hidden; **next** = next batch; **p
 | 11 | Sat Feb 20 | Evergreen | Best way to display graded sports cards `best-way-to-display-graded-sports-cards` | sports-cards | UP/BCW/Amazon | DRAFT |
 | 12 | Mon Feb 22 | Evergreen | Best sleeves for One Piece cards (replaces the generic sleeves row; the Pokémon sleeves guide is already live) `best-sleeves-for-one-piece-cards` | one-piece | UP/BCW/Amazon | DRAFT |
 | 12 | Tue Feb 23 | Evergreen | Transformers G1 1984 Optimus Prime toy: price guide and reproduction parts `transformers-g1-optimus-prime-1984-value` | other | eBay 3% | DRAFT |
-| 12 | Wed Feb 24 | Evergreen | Under $300: Base Set Unlimited Venusaur 15/102, raw | pokemon | eBay 3% | next |
-| 12 | Thu Feb 25 | Evergreen | Most valuable retired LEGO Star Wars UCS sets, by eBay sales `retired-lego-star-wars-ucs-sets-value` | other (LEGO) | eBay 3% | next |
+| 12 | Wed Feb 24 | Evergreen | Under $300: Base Set Unlimited Venusaur 15/102, raw `base-set-venusaur-15-102-value` | pokemon | eBay 3% | DRAFT |
+| 12 | Thu Feb 25 | Evergreen | Most valuable retired LEGO Star Wars UCS sets, by eBay sales `retired-lego-star-wars-ucs-sets-value` | other (LEGO) | eBay 3% | DRAFT |
 | 12 | Fri Feb 26 | TIMELY | | | | TIMELY |
-| 12 | Sat Feb 27 | Evergreen | Under $300: Japanese Romance Dawn Nami OP01-016, PSA 10 | one-piece | eBay 3% | next |
-| 13 | Mon Mar 1 | Evergreen | Pokémon Ruby, Sapphire, FireRed, LeafGreen and Emerald price guide `pokemon-gba-games-price-guide` | other (games) | eBay 2% | next |
-| 13 | Tue Mar 2 | Evergreen | 1986 Fleer Michael Jordan rookie: how to spot reprints and fakes | sports-cards | eBay 3% (capped) | next |
+| 12 | Sat Feb 27 | Evergreen | Under $300: Japanese Romance Dawn Nami OP01-016, PSA 10 `japanese-nami-op01-016-alt-art-psa-10` | one-piece | eBay 3% | DRAFT |
+| 13 | Mon Mar 1 | Evergreen | Pokémon Ruby, Sapphire, FireRed, LeafGreen and Emerald price guide `pokemon-gba-games-price-guide` | other (games) | eBay 2% | DRAFT |
+| 13 | Tue Mar 2 | Evergreen | 1986 Fleer Michael Jordan rookie: how to spot reprints and fakes `1986-fleer-michael-jordan-rookie-fake-vs-real` | sports-cards | eBay 3% (capped) | DRAFT |
 | 13 | Wed Mar 3 | Evergreen | How to spot reproduction vintage Kenner Star Wars figures and weapons | other | eBay 3% | next |
 | 13 | Thu Mar 4 | Evergreen | Spider-Man #1 (1990, McFarlane) value: every cover variant | other (comics) | eBay 3% | next |
 | 13 | Fri Mar 5 | TIMELY | | | | TIMELY |
