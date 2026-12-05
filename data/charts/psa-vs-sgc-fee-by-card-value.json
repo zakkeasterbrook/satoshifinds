@@ -1,0 +1,21 @@
+{
+ "post": "psa-vs-sgc-for-sports-cards",
+ "name": "psa-vs-sgc-fee-by-card-value",
+ "type": "bar",
+ "title": "Cheapest grading fee for one card, by what it's worth",
+ "subtitle": "Per-card fee before shipping. PSA read Dec 4, 2026; SGC via RookieDesk and BinderMint.",
+ "unit": "usd",
+ "bars": [
+  {"label": "Card worth $400 · PSA", "sublabel": "Value, 75–85 business days", "value": 39.99, "highlight": true},
+  {"label": "Card worth $400 · SGC", "sublabel": "Standard, 40+ business days", "value": 50},
+  {"label": "Card worth $900 · PSA", "sublabel": "Standard, 60–70 business days", "value": 59.99},
+  {"label": "Card worth $900 · SGC", "sublabel": "Standard, 40+ business days", "value": 50, "highlight": true},
+  {"label": "Card worth $1,200 · PSA", "sublabel": "Priority", "value": 79.99},
+  {"label": "Card worth $1,200 · SGC", "sublabel": "Standard, 40+ business days", "value": 50, "highlight": true}
+ ],
+ "source": "Sources: PSA grading services page; RookieDesk (SGC read Oct 10) and BinderMint (read Nov 9, 2026).",
+ "note": "Highlighted bar = cheaper option at that value. PSA Bulk ($31.99) needs a Club membership and 15 cards.",
+ "alt": "Bar chart of the cheapest published grading fee for one sports card at three card values: worth $400, PSA $39.99 vs SGC $50; worth $900, PSA $59.99 vs SGC $50; worth $1,200, PSA $79.99 vs SGC $50.",
+ "caption": "Original chart by Satoshi Finds, drawn from the published fees cited in this article.",
+ "data_sources": ["https://www.psacard.com/services/tradingcardgrading", "https://www.rookiedesk.com/blog/sgc-grading-fees-2026", "https://bindermint.com/guides/sgc-grading-cost"]
+}

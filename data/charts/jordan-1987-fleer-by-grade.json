@@ -1,0 +1,18 @@
+{
+ "post": "how-to-store-sports-cards",
+ "name": "jordan-1987-fleer-by-grade",
+ "type": "bar",
+ "title": "Why condition matters: 1987 Fleer Michael Jordan #59",
+ "subtitle": "Median of the five most recent eBay sold rows per grade, via PriceCharting (read Dec 4, 2026).",
+ "unit": "usd",
+ "bars": [
+  {"label": "PSA 7", "sublabel": "Nov 28–Dec 4, 2026", "value": 690},
+  {"label": "PSA 8", "sublabel": "Nov 24–Nov 29, 2026", "value": 950},
+  {"label": "PSA 9", "sublabel": "Nov 13–Nov 30, 2026", "value": 3300, "highlight": true}
+ ],
+ "source": "Source: eBay sold rows on PriceCharting's 1987 Fleer Michael Jordan #59 page, read Dec 4, 2026.",
+ "note": "PSA 10 median $35,655 (May 22–Sep 11, 2026) left off so the other bars stay readable.",
+ "alt": "Bar chart of median eBay sold prices for the 1987 Fleer Michael Jordan #59 to December 4, 2026: PSA 7 $690, PSA 8 $950, PSA 9 $3,300.",
+ "caption": "Original chart by Satoshi Finds, drawn from the dated eBay sold rows described in this article.",
+ "data_sources": ["https://www.pricecharting.com/game/basketball-cards-1987-fleer/michael-jordan-59"]
+}

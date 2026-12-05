@@ -1,0 +1,20 @@
+{
+ "post": "vintage-kenner-star-wars-figures-price-guide",
+ "name": "kenner-vader-12-back-by-card-back",
+ "type": "bar",
+ "png": true,
+ "title": "1978 Kenner Darth Vader: the card back changes the price",
+ "subtitle": "Carded 12-back Darth Vader figures sold at LCG Auctions in 2026 (prices include buyer's premium).",
+ "unit": "usd",
+ "bars": [
+  {"label": "12 Back-A, AFA 85", "sublabel": "Nov 15, 2026 · lot 3428", "value": 8562, "highlight": true},
+  {"label": "12 Back-B, AFA 85", "sublabel": "Sep 13, 2026 · lot 3378", "value": 2761.2},
+  {"label": "12 Back-C, AFA 85", "sublabel": "Nov 15, 2026 · lot 3632", "value": 2074.8},
+  {"label": "12 Back-B, AFA 60", "sublabel": "Nov 15, 2026 · lot 3624", "value": 684}
+ ],
+ "source": "Source: LCG Auctions lot pages 3428, 3378, 3632 and 3624, read December 4, 2026.",
+ "note": "One sale per bar. A snapshot of single auction results, not a price guide for every copy.",
+ "alt": "Bar chart of LCG Auctions sold prices for carded 1978 Kenner Darth Vader figures: 12 Back-A AFA 85 $8,562, 12 Back-B AFA 85 $2,761, 12 Back-C AFA 85 $2,075, 12 Back-B AFA 60 $684.",
+ "caption": "Original chart by Satoshi Finds, drawn from the dated auction results listed in this article.",
+ "data_sources": ["https://auction.lcgauctions.com/bids/bidplace?itemid=3428", "https://auction.lcgauctions.com/bids/bidplace?itemid=3378", "https://auction.lcgauctions.com/bids/bidplace?itemid=3632", "https://auction.lcgauctions.com/bids/bidplace?itemid=3624"]
+}

@@ -1,0 +1,25 @@
+{
+ "post": "how-to-store-sports-cards",
+ "name": "top-loader-thickness-guide",
+ "type": "bar",
+ "png": true,
+ "title": "Which top loader? Card thickness in points",
+ "subtitle": "BCW's top loader sizes and the coin stack it uses to gauge each (BCW guide, Jan 30, 2026).",
+ "unit": "pt",
+ "bars": [
+  {"label": "Standard", "sublabel": "base cards, 20–35pt", "value": 35, "highlight": true},
+  {"label": "59pt", "sublabel": "1 dime", "value": 59},
+  {"label": "79pt", "sublabel": "1 quarter", "value": 79},
+  {"label": "108pt", "sublabel": "1 quarter + 1 dime", "value": 108},
+  {"label": "138pt", "sublabel": "2 quarters", "value": 138},
+  {"label": "168pt", "sublabel": "2 quarters + 1 dime", "value": 168},
+  {"label": "197pt", "sublabel": "3 quarters", "value": 197},
+  {"label": "240pt", "sublabel": "4 quarters", "value": 240},
+  {"label": "360pt", "sublabel": "5 quarters", "value": 360}
+ ],
+ "source": "Source: BCW Supplies, \"What Thickness of Toploader Do I Need?\", January 30, 2026. Read Dec 4, 2026.",
+ "note": "Stack coins to match the card's edge, then pick the matching holder.",
+ "alt": "Bar chart of BCW top loader thicknesses in points with the coin stack BCW uses to gauge each: 35pt standard, 59pt one dime, 79pt one quarter, 108pt a quarter and a dime, 138pt two quarters, 168pt two quarters and a dime, 197pt three quarters, 240pt four quarters, 360pt five quarters.",
+ "caption": "Original chart by Satoshi Finds, drawn from BCW's published thickness guide.",
+ "data_sources": ["https://www.bcwsupplies.com/blog/2026/01/30/what-thickness-of-toploader-do-i-need/"]
+}

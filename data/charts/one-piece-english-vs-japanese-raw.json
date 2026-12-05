@@ -1,0 +1,28 @@
+{
+ "post": "buy-one-piece-cards-from-japan",
+ "name": "one-piece-english-vs-japanese-raw",
+ "type": "bar",
+ "png": true,
+ "title": "Romance Dawn: English vs Japanese, ungraded",
+ "subtitle": "Median of the five most recent eBay sold rows, via PriceCharting (read Dec 4, 2026).",
+ "unit": "usd",
+ "bars": [
+  {"label": "Shanks manga · English", "sublabel": "OP01-120", "value": 1825},
+  {"label": "Shanks manga · Japanese", "sublabel": "OP01-120", "value": 990, "highlight": true},
+  {"label": "Luffy leader alt art · English", "sublabel": "OP01-003", "value": 750},
+  {"label": "Luffy leader alt art · Japanese", "sublabel": "OP01-003", "value": 199.99, "highlight": true},
+  {"label": "Zoro leader alt art · English", "sublabel": "OP01-001", "value": 427.69},
+  {"label": "Zoro leader alt art · Japanese", "sublabel": "OP01-001", "value": 140, "highlight": true},
+  {"label": "Nami leader alt art · English", "sublabel": "OP01-016", "value": 429},
+  {"label": "Nami leader alt art · Japanese", "sublabel": "OP01-016", "value": 103, "highlight": true},
+  {"label": "Yamato alt art · English", "sublabel": "OP01-121", "value": 95},
+  {"label": "Yamato alt art · Japanese", "sublabel": "OP01-121", "value": 41, "highlight": true},
+  {"label": "Shanks alt art · English", "sublabel": "OP01-120", "value": 69.99},
+  {"label": "Shanks alt art · Japanese", "sublabel": "OP01-120", "value": 24.99, "highlight": true}
+ ],
+ "source": "Source: eBay sold rows on PriceCharting's English and Japanese Romance Dawn pages, read Dec 4, 2026.",
+ "note": "Ungraded, all sales in 2026 (Jun–Dec). Japanese bars highlighted. Not a forecast.",
+ "alt": "Bar chart of median ungraded eBay sold prices for Romance Dawn cards, English vs Japanese, to December 4, 2026: Shanks manga $1,825 vs $990; Luffy leader alt art $750 vs $200; Zoro leader alt art $428 vs $140; Nami leader alt art $429 vs $103; Yamato alt art $95 vs $41; Shanks alt art $70 vs $25.",
+ "caption": "Original chart by Satoshi Finds, drawn from the dated eBay sold rows described in this article.",
+ "data_sources": ["https://www.pricecharting.com/game/one-piece-romance-dawn/shanks-manga-alternate-art-op01-120", "https://www.pricecharting.com/game/one-piece-japanese-romance-dawn/shanks-manga-alternate-art-op01-120", "https://www.pricecharting.com/game/one-piece-romance-dawn/monkeydluffy-alt-art-op01-003", "https://www.pricecharting.com/game/one-piece-japanese-romance-dawn/monkeydluffy-alt-art-op01-003", "https://www.pricecharting.com/game/one-piece-romance-dawn/roronoa-zoro-alternate-art-op01-001", "https://www.pricecharting.com/game/one-piece-japanese-romance-dawn/roronoa-zoro-alternate-art-op01-001", "https://www.pricecharting.com/game/one-piece-romance-dawn/nami-alternate-art-op01-016", "https://www.pricecharting.com/game/one-piece-japanese-romance-dawn/nami-alternate-art-op01-016", "https://www.pricecharting.com/game/one-piece-romance-dawn/yamato-alternate-art-op01-121", "https://www.pricecharting.com/game/one-piece-japanese-romance-dawn/yamato-alternate-art-op01-121", "https://www.pricecharting.com/game/one-piece-romance-dawn/shanks-alternate-art-op01-120", "https://www.pricecharting.com/game/one-piece-japanese-romance-dawn/shanks-alternate-art-op01-120"]
+}

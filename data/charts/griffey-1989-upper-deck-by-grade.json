@@ -1,0 +1,20 @@
+{
+ "post": "1989-upper-deck-ken-griffey-jr-rookie-card-psa-8",
+ "name": "griffey-1989-upper-deck-by-grade",
+ "type": "bar",
+ "png": true,
+ "title": "1989 Upper Deck #1 Ken Griffey Jr.: price by grade",
+ "subtitle": "Median of the five most recent eBay sold rows per grade, recorded by PriceCharting (read Dec 4, 2026).",
+ "unit": "usd",
+ "bars": [
+  {"label": "Ungraded", "sublabel": "Dec 2–Dec 4, 2026", "value": 106},
+  {"label": "PSA 7", "sublabel": "Nov 1–Dec 1, 2026", "value": 114},
+  {"label": "PSA 8", "sublabel": "Nov 7–Nov 20, 2026", "value": 150, "highlight": true},
+  {"label": "PSA 9", "sublabel": "Oct 30–Dec 2, 2026", "value": 446}
+ ],
+ "source": "Source: eBay sold rows on PriceCharting's 1989 Upper Deck Ken Griffey Jr. #1 page, read December 4, 2026.",
+ "note": "PSA 10 median $5,795 (Jun 4–Aug 31, 2026) left off so the other bars stay readable.",
+ "alt": "Bar chart of median eBay sold prices for the 1989 Upper Deck Ken Griffey Jr. #1 to December 4, 2026: ungraded $106, PSA 7 $114, PSA 8 $150, PSA 9 $446.",
+ "caption": "Original chart by Satoshi Finds, drawn from the dated eBay sold rows listed in this article.",
+ "data_sources": ["https://www.pricecharting.com/game/baseball-cards-1989-upper-deck/ken-griffey-jr-1"]
+}
