@@ -47,6 +47,11 @@ if (fs.existsSync(blogDir)) {
       if (/^https?:/i.test(m[1])) failures.push(`${name}: embeds remote image ${m[1]}. Download a licensed copy instead (no hotlinking).`);
       else if (!byFile.has(m[1])) failures.push(`${name}: embeds ${m[1]} which is not in the image ledger.`);
     }
+    for (const gallery of src.matchAll(/^```photo-gallery\s*\n([\s\S]*?)^```\s*$/gm)) {
+      const files = gallery[1].match(/^files:\s*(.+)$/m)?.[1].split(/[,\s]+/).filter(Boolean) || [];
+      if (!files.length) failures.push(`${name}: photo-gallery needs ledgered files.`);
+      for (const file of files) if (!byFile.has(file)) failures.push(`${name}: photo-gallery image ${file} is not in the image ledger.`);
+    }
     const hero = src.match(/^heroImage:\s*["']?([^"'\n]+)/m);
     if (hero && hero[1].startsWith("/images/blog/") && !byFile.has(hero[1].trim())) failures.push(`${name}: heroImage ${hero[1]} is not in the image ledger.`);
   }

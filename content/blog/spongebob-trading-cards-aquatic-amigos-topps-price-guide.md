@@ -1,6 +1,6 @@
 ---
 title: "SpongeBob trading cards: Aquatic Amigos, Topps Chrome and six months of sold prices"
-description: "From Upper Deck's 2003 Aquatic Amigos game to the 2025 Topps Chrome 25th Anniversary set: the history, our own sealed promo pack, and dated sold prices from June to December 2026."
+description: "From Upper Deck's 2003 Aquatic Amigos game to the 2025 Topps Chrome 25th Anniversary set: the history, our own clear cello pack, and dated sold prices from June to December 2026."
 seoTitle: "SpongeBob Cards Price Guide: Aquatic Amigos & Topps Chrome"
 seoDescription: "SpongeBob card prices, June to Dec 2026: Aquatic Amigos PSA 10s, Topps Chrome boxes from $259.99 to $2,196, and a $58,560 Squidward 1/1. Dated and sourced."
 date: "2026-12-04"
@@ -11,10 +11,10 @@ tags: ["SpongeBob", "Price guide", "Market news", "Topps", "Upper Deck"]
 keywords: ["spongebob trading cards", "spongebob cards value", "aquatic amigos spongebob card price", "topps chrome spongebob price", "topps chrome spongebob hobby box price", "spongebob tcg 2003 upper deck", "spongebob psa 10"]
 shareStat: "$259.99 → $2,196"
 shareStatLabel: "Topps Chrome SpongeBob hobby box: Topps launch price vs Goldin sale, Oct 22, 2026"
-heroImage: "/images/blog/spongebob-trading-cards-aquatic-amigos-topps-price-guide/topps-chrome-spongebob-boxes-launch-vs-2026.png"
-heroAlt: "Bar chart: Topps Chrome SpongeBob hobby box launched at $259.99 and sold for $540 in July and $2,196 in October 2026; the Sapphire box launched at $319.99 and sold for $4,000."
+heroImage: "/images/blog/spongebob-trading-cards-aquatic-amigos-topps-price-guide/aquatic-amigos-clear-cello-front.jpg"
+heroAlt: "The 2003 Upper Deck SpongeBob clear cello pack from Satoshi Finds’ collection, with the AA-042 Squidward card facing out."
 ---
-**Short version.** SpongeBob cards have had a loud 2026. A sealed 2025 Topps Chrome SpongeBob hobby box that Topps sold for **$259.99** on launch day brought **$2,196** at Goldin on October 22, 2026. A one-of-one Squidward "Bold and Brash" SuperFractor sold for **$58,560** in November. The 2003 Upper Deck **Aquatic Amigos** cards came along for the ride: the plain AA-001 SpongeBob common hit **$4,000** in PSA 10 on September 26, then cooled to **$1,175** by November 12. Below is the history of both sets, the sealed Aquatic Amigos promo pack from our own collection, and the dated sales behind every number.
+**Short version.** SpongeBob cards have had a loud 2026. A sealed 2025 Topps Chrome SpongeBob hobby box that Topps sold for **$259.99** on launch day brought **$2,196** at Goldin on October 22, 2026. A one-of-one Squidward "Bold and Brash" SuperFractor sold for **$58,560** in November. The 2003 Upper Deck **Aquatic Amigos** cards came along for the ride: the plain AA-001 SpongeBob common hit **$4,000** in PSA 10 on September 26, then cooled to **$1,175** by November 12. Below is the history of both sets, the unusual Aquatic Amigos cello pack from our own collection, and the dated sales behind every number.
 
 Every price on this page is a completed sale with a date and a source. Asking prices are labeled as asks. Where the data is thin, we say so.
 
@@ -39,6 +39,8 @@ All sources were read on December 4, 2026. PriceCharting and Courtyard list comp
 
 ## A short history of SpongeBob cards
 
+The linked photographs show specific card and packaging examples. We may earn a commission from qualifying purchases through these eBay links. Each photograph opens the offer that supplied it. Read its condition and quantity before comparing it with the dated sales below.
+
 **2001: Kool Stuf.** As our October archive thread noted, SpongeBob appeared in the 2001 Kool Stuf Collector Series, two years before he got a card game of his own.
 
 **2003: Upper Deck's SpongeBob SquarePants Trading Card Game.** Upper Deck launched the game in April 2003 with two products: **Aquatic Amigos** booster packs and **Deep Sea Duel** starter decks. As we laid out in [our October archive thread](https://x.com/satoshifinds/status/2110265851442085963):
@@ -49,21 +51,40 @@ All sources were read on December 4, 2026. PriceCharting and Courtyard list comp
 - Two extra foils sit outside the 100: **AA-000 Super Size** and **AA-101 Changed My Mind**, both listed as "Lost Episode Rare" on [CardGameCollector's checklist](https://www.cardgamecollector.com/spongebob-squarepants-tcg/set-list/aquatic-amigos-booster-pack.html). Counting everything, the checklists reach 129 numbered cards.
 - When we read the PSA Population Report on October 14, 2026, it showed 713 graded Aquatic Amigos cards and 199 PSA 10s. AA-018 SpongeBob, a Super Rare, had only 19 graded copies and 3 PSA 10s. (New to pop reports? Read [how to read PSA population reports](/blog/how-to-read-psa-population-reports).)
 
+```product-gallery
+ids: spongebob-aquatic-amigos-booster-pack, spongebob-aquatic-amigos-booster-blister, spongebob-deep-sea-duel-starter-deck
+title: Aquatic Amigos and Deep Sea Duel packaging
+```
+
+The loose green booster, retail blister and windowed Deep Sea Duel starter illustrate three packaging formats. Look for the product name and the printed card count when checking a listing. The blister photo shows how a booster was presented for retail display.
+
 **2009: Topps SpongeBob SquarePants Premiere Edition.** Topps released its first SpongeBob set on March 10, 2009, according to [Trader Cracks' checklist](https://www.tradercracks.com/2009-topps-spongebob-squarepants-trading-cards-checklist). It had a 90-card base set, five "Real Sponge" cards printed on actual sponge, Create-a-Scene sticker cards, and the set's grail: a Paul Tibbitt sketch card at 1:151 retail packs.
+
+```product-gallery
+ids: spongebob-topps-2009-1
+title: 2009 Topps SpongeBob #1
+```
+
+This Series 1 card shows the 2009 design. Compare the year and set on a listing with the Chrome release below.
 
 **2025: Topps Chrome SpongeBob 25th Anniversary.** Sixteen years later Topps came back with a 200-card Chrome set, released October 1, 2025. Hobby boxes held 12 packs of 5 cards and launched at **$259.99** on [Topps' launch page](https://launches.topps.com/en-US/launch/2025-topps-chrome-spongebob-25th-anniversary-hobby-box). Chases include Doodlebob sketch cards, voice actor autographs, Bikini Bottom VIPs, Squidward's Gallery, SuperFractor 1/1s and the Night Shift Manager variants ([Topps](https://www.topps.com/pages/topps-chrome-spongebob-25th-anniversary)). A **Sapphire Edition** followed on November 7, 2025 at **$319.99**, with four numbered parallels or autographs per box ([Topps launch page](https://launches.topps.com/en-US/launch/2025-topps-chrome-sapphire-spongebob-25th-anniversary-hobby-box)).
 
 **What is "now".** As of December 4, 2026, the Topps 2025 Chrome set is still the newest Topps SpongeBob release. Topps' public [release calendar](https://www.topps.com/release-calendar) lists no new SpongeBob product for December 2026. If a new set is announced, we will add it here.
 
-## Our Aquatic Amigos promo: the sealed clear cello pack
+## Our Aquatic Amigos pack, photographed from four sides
 
-![Sealed clear cellophane pack of 2003 Upper Deck SpongeBob Aquatic Amigos cards with the AA-042 Squidward card facing out](/images/blog/spongebob-trading-cards-aquatic-amigos-topps-price-guide/satoshi-finds-aquatic-amigos-clear-cello-pack.jpg)
+Our opening photograph shows AA-042 Squidward facing out. The three views below show the reverse, corner and edge of the same pack from our collection. Open a photograph at full size to inspect the printing and wrapping. [Front photograph at full size](/images/blog/spongebob-trading-cards-aquatic-amigos-topps-price-guide/aquatic-amigos-clear-cello-front.jpg)
 
-*Our pack, photographed by Satoshi Finds. AA-042 Squidward faces out.*
+```photo-gallery
+files: /images/blog/spongebob-trading-cards-aquatic-amigos-topps-price-guide/aquatic-amigos-clear-cello-back.jpg, /images/blog/spongebob-trading-cards-aquatic-amigos-topps-price-guide/aquatic-amigos-clear-cello-corner.jpg, /images/blog/spongebob-trading-cards-aquatic-amigos-topps-price-guide/aquatic-amigos-clear-cello-edges.jpg
+title: Inspect the back, wrapping and card edges
+```
 
-This is the piece in our collection we are most curious about. It is a **sealed clear cello pack** of 2003 SpongeBob cards, with **AA-042 Squidward** facing out. Retail Aquatic Amigos came in printed green foil with 9 cards. This one is clear and looks like it holds about **14 cards**. That count is our estimate because we have not opened it.
+This is the piece in our collection we are most curious about. It is a **clear cello pack** of 2003 SpongeBob cards, with **AA-042 Squidward** facing out. Retail Aquatic Amigos came in printed green foil with 9 cards. This one is clear and looks like it holds about **14 cards**. That count is our estimate because we have not opened it.
 
-What we know, and what we don't:
+Our September follow-up records a small split in the cello. PSA told us this particular pack could not be accepted for unopened-pack authentication in that condition. The photographs document the example as found. Its production origin is still unresolved. [Our wrapper-condition update](https://x.com/satoshifinds/status/2100956739906437382)
+
+The research record so far
 
 - A collector named promoking shared scans of a separate opened pack on NSU Card Talk. Those fronts have **no "1st Edition" stamp**, and the back he pictured has **no Upper Deck hologram**. Retail cards have both.
 - His 13 scanned cards mix designs from Aquatic Amigos and Deep Sea Duel, including DSD-002 R. Tick Char and DSD-020 Extra Helping.
@@ -73,6 +94,13 @@ What we know, and what we don't:
 We have no sale record for a pack like this, so we are not putting a price on it.
 
 ## Aquatic Amigos prices, June to December 2026
+
+```product-gallery
+ids: spongebob-aquatic-amigos-aa001, spongebob-aquatic-amigos-aa018, spongebob-aquatic-amigos-patrick-aa004, spongebob-aquatic-amigos-supersize-aa000
+title: Four cards behind the Aquatic Amigos price table
+```
+
+AA-001 and AA-018 both feature SpongeBob and have different checklist entries and rarity. Read the AA number before comparing a sale. The pictured Super Size is in a Beckett 9 holder. Match that grade and company to the sales you use.
 
 The short story: Aquatic Amigos PSA 10s rose through the summer, peaked in late September and early October, and fell back in November. Prices for this set are thin. Many cards sell only a few times a year, so one sale can move the "price" a lot.
 
@@ -107,6 +135,13 @@ Want one? Here are [Aquatic Amigos cards on eBay]({{EBAY:spongebob aquatic amigo
 
 ![Bar chart: Topps Chrome SpongeBob hobby box launched at 259.99 dollars, sold for 540 on Jul 13, 2026 and 2,196 on Oct 22, 2026; Sapphire box launched at 319.99 and sold for 4,000 on Oct 1, 2026](/images/blog/spongebob-trading-cards-aquatic-amigos-topps-price-guide/topps-chrome-spongebob-boxes-launch-vs-2026.svg)
 
+```product-gallery
+ids: spongebob-chrome-2025-hobby-box, spongebob-chrome-2025-value-box
+title: Chrome Hobby and Value box packaging
+```
+
+The Hobby and Value boxes have different formats and contents. These photographs let you inspect each box before using the prices below.
+
 **Sealed boxes.**
 
 - **Hobby box:** $259.99 at Topps launch (Oct 1, 2025). It sold for **$540** at Fanatics Collect on July 13, 2026 (22 bids) and **$2,196** at Goldin on October 22, 2026 ($1,800 winning bid, 21 bids). Fanatics' sales history on another hobby box listing also shows **$725** on August 13, 2026. That is about 8.4 times the launch price in roughly a year.
@@ -114,6 +149,13 @@ Want one? Here are [Aquatic Amigos cards on eBay]({{EBAY:spongebob aquatic amigo
 - **Value blaster box:** PriceCharting recorded eBay sales of **$500** (Sep 12), **$589.99** and **$679.99** (Sep 16) and **$679.99** (Sep 28). Its guide value went from $545 at the start of September to $612.49 in November ([PriceCharting](https://www.pricecharting.com/game/2025-topps-chrome-spongebob-squarepants/blaster-box)).
 
 **The base SpongeBob card, #25.**
+
+```product-gallery
+ids: spongebob-chrome-2025-refractor-25, spongebob-sapphire-2025-25, spongebob-sapphire-2025-gary-orange
+title: Check the printing as well as the character
+```
+
+The first two photographs show the #25 Refractor and #25 Sapphire versions of SpongeBob. Gary is an Orange Sapphire example in a PSA 9 holder. The foil pattern, color, card number and certification label all belong in your comparison. The price table below identifies the exact version for each sale.
 
 ![Line chart of PSA 10 sales of 2025 Topps Chrome SpongeBob #25: Jul 10 385 dollars, Aug 13 1,200, Sep 1 1,225, Nov 3 760](/images/blog/spongebob-trading-cards-aquatic-amigos-topps-price-guide/topps-chrome-spongebob-25-psa10-2026.svg)
 

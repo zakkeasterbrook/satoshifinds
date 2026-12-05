@@ -3,6 +3,7 @@ import videoLedger from "../../data/videos.json";
 import styles from "./Blog.module.css";
 import GiftProductCard from "./GiftProductCard";
 import ProductGallery from "./ProductGallery";
+import BlogPhotoGallery from "./BlogPhotoGallery";
 import dynamic from "next/dynamic";
 import GradingRateTable from "./GradingRateTable";
 import gradingStyles from "./GradingComparison.module.css";
@@ -75,6 +76,10 @@ export function embedFromPre(node?: HastNode, placement = "blog") {
   if (lang === "language-gift-product") {
     const d = parseBlock(textOf(code)) as Record<string, string>;
     return <GiftProductCard id={d.id} placement={placement} compact />;
+  }
+  if (lang === "language-photo-gallery") {
+    const data = parseBlock(textOf(code)) as Record<string, string>;
+    return <BlogPhotoGallery files={(data.files || "").split(/[,\s]+/).filter(Boolean)} title={data.title} />;
   }
   if (lang === "language-product-gallery") {
     const d = parseBlock(textOf(code)) as Record<string, string>;

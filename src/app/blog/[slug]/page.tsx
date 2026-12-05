@@ -36,7 +36,7 @@ const ebayPlacements: Record<string, EbayListingsKind> = {
 // Every ledger image in the post body (hero first) for BlogPosting.image.
 const postImages = (post: { heroImage?: string; content: string }) => {
   const files = new Set<string>(post.heroImage ? [post.heroImage] : []);
-  for (const m of post.content.matchAll(/\]\((\/images\/[^)\s]+)/g)) if (heroLedger.has(m[1])) files.add(m[1]);
+  for (const m of post.content.matchAll(/(\/images\/[^),\s]+)/g)) if (heroLedger.has(m[1])) files.add(m[1]);
   return [...files];
 };
 
