@@ -1,0 +1,64 @@
+{
+ "post": "1980-topps-rickey-henderson-rookie-card-psa-7",
+ "name": "henderson-1980-topps-price-by-grade",
+ "type": "bar",
+ "png": true,
+ "title": "1980 Topps Rickey Henderson #482: price by grade",
+ "subtitle": "Median of the five most recent eBay sold rows per grade, via PriceCharting (read Dec 4, 2026).",
+ "unit": "usd",
+ "bars": [
+  {
+   "label": "Ungraded",
+   "sublabel": "",
+   "value": 44
+  },
+  {
+   "label": "PSA 2",
+   "sublabel": "",
+   "value": 57
+  },
+  {
+   "label": "PSA 3",
+   "sublabel": "",
+   "value": 50
+  },
+  {
+   "label": "PSA 4",
+   "sublabel": "",
+   "value": 64
+  },
+  {
+   "label": "PSA 5",
+   "sublabel": "",
+   "value": 85
+  },
+  {
+   "label": "PSA 6",
+   "sublabel": "",
+   "value": 120
+  },
+  {
+   "label": "PSA 7",
+   "sublabel": "Our under-$300 pick",
+   "value": 170,
+   "highlight": true
+  },
+  {
+   "label": "PSA 8",
+   "sublabel": "",
+   "value": 362
+  },
+  {
+   "label": "PSA 9",
+   "sublabel": "",
+   "value": 4014
+  }
+ ],
+ "source": "Source: eBay sold rows on PriceCharting's 1980 Topps Rickey Henderson #482 page, read Dec 4, 2026.",
+ "note": "Sales Oct 25–Dec 5, 2026. PSA 1 left out (erratic). Last eBay PSA 10: $180,100, Feb 16, 2021.",
+ "alt": "Bar chart of median eBay sold prices for the 1980 Topps Rickey Henderson #482 by grade to December 4, 2026: ungraded $44, PSA 2 $57, PSA 3 $50, PSA 4 $64, PSA 5 $85, PSA 6 $120, PSA 7 $170, PSA 8 $362, PSA 9 $4,014.",
+ "caption": "Original chart by Satoshi Finds, drawn from the dated eBay sold rows described in this article.",
+ "data_sources": [
+  "https://www.pricecharting.com/game/baseball-cards-1980-topps/rickey-henderson-482"
+ ]
+}

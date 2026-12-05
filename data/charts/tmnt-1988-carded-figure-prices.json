@@ -1,0 +1,78 @@
+{
+ "post": "tmnt-playmates-1988-figures-price-guide",
+ "name": "tmnt-1988-carded-figure-prices",
+ "type": "bar",
+ "png": true,
+ "title": "1988 Playmates TMNT figures: carded copies on eBay",
+ "subtitle": "Median of recent eBay sales of carded, ungraded copies, via actionfigure411 (read Dec 4, 2026).",
+ "unit": "usd",
+ "bars": [
+  {
+   "label": "Rocksteady",
+   "sublabel": "9 sales",
+   "value": 275.0,
+   "highlight": true
+  },
+  {
+   "label": "Bebop",
+   "sublabel": "11 sales",
+   "value": 249.95
+  },
+  {
+   "label": "Foot Soldier",
+   "sublabel": "11 sales",
+   "value": 195.0
+  },
+  {
+   "label": "Michaelangelo",
+   "sublabel": "11 sales",
+   "value": 159.99
+  },
+  {
+   "label": "Leonardo",
+   "sublabel": "12 sales",
+   "value": 159.5
+  },
+  {
+   "label": "Raphael",
+   "sublabel": "12 sales",
+   "value": 155.0
+  },
+  {
+   "label": "Shredder",
+   "sublabel": "11 sales",
+   "value": 154.5
+  },
+  {
+   "label": "Donatello",
+   "sublabel": "14 sales",
+   "value": 147.5
+  },
+  {
+   "label": "Splinter",
+   "sublabel": "13 sales",
+   "value": 140.0
+  },
+  {
+   "label": "April O'Neil",
+   "sublabel": "14 sales",
+   "value": 52.5
+  }
+ ],
+ "source": "Source: actionfigure411 'items sold' eBay tables for each figure, read Dec 4, 2026.",
+ "note": "Sales Jun–Dec 2026. Mixes first productions and reissues; excludes graded copies and lots.",
+ "alt": "Bar chart of median eBay sold prices for carded, ungraded 1988 Playmates TMNT figures, June to December 2026: Rocksteady $275, Bebop $250, Foot Soldier $195, Michaelangelo $160, Leonardo $159, Raphael $155, Shredder $155, Donatello $147, Splinter $140, April O'Neil $53.",
+ "caption": "Original chart by Satoshi Finds, drawn from the dated eBay sales described in this article.",
+ "data_sources": [
+  "https://www.actionfigure411.com/teenage-mutant-ninja-turtles/playmates/playmates-action-figures/rocksteady-4850.php",
+  "https://www.actionfigure411.com/teenage-mutant-ninja-turtles/playmates/playmates-action-figures/bebop-4844.php",
+  "https://www.actionfigure411.com/teenage-mutant-ninja-turtles/playmates/playmates-action-figures/foot-soldier-4846.php",
+  "https://www.actionfigure411.com/teenage-mutant-ninja-turtles/playmates/playmates-action-figures/michaelangelo-4848.php",
+  "https://www.actionfigure411.com/teenage-mutant-ninja-turtles/playmates/playmates-action-figures/leonardo-4847.php",
+  "https://www.actionfigure411.com/teenage-mutant-ninja-turtles/playmates/playmates-action-figures/raphael-4849.php",
+  "https://www.actionfigure411.com/teenage-mutant-ninja-turtles/playmates/playmates-action-figures/shredder-4851.php",
+  "https://www.actionfigure411.com/teenage-mutant-ninja-turtles/playmates/playmates-action-figures/donatello-4845.php",
+  "https://www.actionfigure411.com/teenage-mutant-ninja-turtles/playmates/playmates-action-figures/splinter-4852.php",
+  "https://www.actionfigure411.com/teenage-mutant-ninja-turtles/playmates/playmates-action-figures/april-oneil-4843.php"
+ ]
+}

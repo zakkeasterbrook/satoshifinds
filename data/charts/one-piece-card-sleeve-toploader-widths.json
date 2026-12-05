@@ -1,0 +1,41 @@
+{
+ "post": "best-sleeves-for-one-piece-cards",
+ "name": "one-piece-card-sleeve-toploader-widths",
+ "type": "bar",
+ "title": "How much room each layer leaves: widths in mm",
+ "subtitle": "Width of a standard card and the sleeves and toploader that go around it, from maker specs.",
+ "unit": "mm",
+ "bars": [
+  {
+   "label": "Standard card",
+   "sublabel": "Ultra PRO: 2.5 × 3.5 in",
+   "value": 63.5,
+   "highlight": true
+  },
+  {
+   "label": "KMC Perfect Fit inner",
+   "sublabel": "KMC: 64 × 89 mm",
+   "value": 64
+  },
+  {
+   "label": "BCW penny sleeve",
+   "sublabel": "Exterior, 2⅝ in",
+   "value": 66.7
+  },
+  {
+   "label": "BCW 3x4 toploader",
+   "sublabel": "Interior, 2¾ in",
+   "value": 69.9
+  }
+ ],
+ "source": "Sources: Ultra PRO, KMC USA (read Dec 4, 2026), BCW (read Dec 2, 2026). Inch figures converted.",
+ "note": "One Piece cards are standard size (about 63 × 88 mm per Card Game Base).",
+ "alt": "Bar chart of widths in millimetres: standard card 63.5 mm (Ultra PRO); KMC Perfect Fit inner sleeve 64 mm; BCW penny sleeve exterior 66.7 mm; BCW 3x4 toploader interior 69.9 mm.",
+ "caption": "Original chart by Satoshi Finds, drawn from the maker specifications described in this article.",
+ "data_sources": [
+  "https://ultrapro.com/products/3-inch-x-4-inch-clear-regular-toploaders-25ct-for-standard-size-cards",
+  "https://www.kmcsleeves.com/products/perfect-fit",
+  "https://www.bcwsupplies.com/card-sleeves",
+  "https://www.bcwsupplies.com/3x4-topload-card-holder"
+ ]
+}

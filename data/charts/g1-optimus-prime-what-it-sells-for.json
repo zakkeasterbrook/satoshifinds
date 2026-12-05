@@ -1,0 +1,52 @@
+{
+ "post": "transformers-g1-optimus-prime-1984-value",
+ "name": "g1-optimus-prime-what-it-sells-for",
+ "type": "bar",
+ "png": true,
+ "title": "1984 G1 Optimus Prime: what it sells for",
+ "subtitle": "eBay sales via actionfigure411 and auction results from Hake's and LCG (read Dec 4, 2026).",
+ "unit": "usd",
+ "bars": [
+  {
+   "label": "Opened, with box",
+   "sublabel": "eBay median, 12 sales",
+   "value": 450,
+   "highlight": true
+  },
+  {
+   "label": "'Metal gray' listing, boxed",
+   "sublabel": "eBay, Nov 9, 2026",
+   "value": 1694.15
+  },
+  {
+   "label": "AFA 75",
+   "sublabel": "eBay, Nov 22, 2026",
+   "value": 5711
+  },
+  {
+   "label": "AFA 80+",
+   "sublabel": "Hake's, Jan 22, 2025",
+   "value": 9086
+  },
+  {
+   "label": "Pepsi variant, AFA 80",
+   "sublabel": "eBay, Sep 28, 2026",
+   "value": 9999.99
+  },
+  {
+   "label": "Pepsi variant, AFA 90",
+   "sublabel": "LCG, June 2026",
+   "value": 23342.4
+  }
+ ],
+ "source": "Sources: actionfigure411 eBay tables; Hake's lot 295133; LCG item 3012. Read Dec 4, 2026.",
+ "note": "Single sales except the boxed median. Hake's price includes buyer's premium.",
+ "alt": "Bar chart of 1984 G1 Optimus Prime sale prices: opened with box, eBay median $450 (Oct to Nov 2026); listing titled metal gray, with box $1,694 (Nov 9, 2026); AFA 75 $5,711 (Nov 22, 2026); Hake's AFA 80+ $9,086 (Jan 2025); Pepsi variant AFA 80 $10,000 (Sep 28, 2026); LCG Pepsi variant AFA 90 $23,342 (June 2026).",
+ "caption": "Original chart by Satoshi Finds, drawn from the dated sales described in this article.",
+ "data_sources": [
+  "https://www.actionfigure411.com/transformers/g1/autobots/optimus-prime-4750.php",
+  "https://www.actionfigure411.com/transformers/g1/autobots/optimus-prime-pepsi-canada-5852.php",
+  "https://payment.hakes.com/Auction/ItemDetail/295133/",
+  "https://auction.lcgauctions.com/bids/bidplace?itemid=3012"
+ ]
+}

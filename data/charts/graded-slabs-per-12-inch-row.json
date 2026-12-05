@@ -1,0 +1,43 @@
+{
+ "post": "best-way-to-display-graded-sports-cards",
+ "name": "graded-slabs-per-12-inch-row",
+ "type": "bar",
+ "title": "Standard slabs per 12-inch row, by grader",
+ "subtitle": "Slabs nested upright in a 12-inch row, per PreGradeCards' measured pitch.",
+ "unit": "slabs",
+ "bars": [
+  {
+   "label": "PSA",
+   "sublabel": "standard holder",
+   "value": 55,
+   "highlight": true
+  },
+  {
+   "label": "TAG",
+   "sublabel": "standard holder",
+   "value": 47
+  },
+  {
+   "label": "CGC",
+   "sublabel": "standard holder",
+   "value": 43
+  },
+  {
+   "label": "SGC",
+   "sublabel": "standard holder",
+   "value": 42
+  },
+  {
+   "label": "BGS",
+   "sublabel": "standard holder",
+   "value": 38
+  }
+ ],
+ "source": "Source: PreGradeCards, published Nov 5, 2026; read Dec 4, 2026.",
+ "note": "Thick holders take far more space.",
+ "alt": "Bar chart of how many standard slabs fit in a 12-inch row when nested, per PreGradeCards (Nov 5, 2026): PSA 55, TAG 47, CGC 43, SGC 42, BGS 38.",
+ "caption": "Original chart by Satoshi Finds, drawn from the measurements described in this article.",
+ "data_sources": [
+  "https://pregradecards.com/blog/graded-slab-dimensions-2026-psa-bgs-cgc-sgc-tag-fit-guide"
+ ]
+}
