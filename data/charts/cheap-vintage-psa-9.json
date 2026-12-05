@@ -1,0 +1,62 @@
+{
+ "post": "best-cheap-vintage-pokemon-cards",
+ "name": "cheap-vintage-psa-9",
+ "type": "bar",
+ "title": "What grading does to a cheap holo: the same cards in PSA 9",
+ "subtitle": "Median of the five most recent PSA 9 eBay sales, recorded by PriceCharting, read Dec 4, 2026.",
+ "unit": "usd",
+ "bars": [
+  {
+   "label": "Dark Gyarados #8",
+   "value": 167.51
+  },
+  {
+   "label": "Hitmonchan #7",
+   "value": 178.5
+  },
+  {
+   "label": "Fossil Zapdos #15",
+   "value": 190
+  },
+  {
+   "label": "Ninetales #12",
+   "value": 199
+  },
+  {
+   "label": "Jungle Scyther #10",
+   "value": 220
+  },
+  {
+   "label": "Fossil Lapras #10",
+   "value": 229.99
+  },
+  {
+   "label": "Machamp 1st Edition #8",
+   "value": 245.55
+  },
+  {
+   "label": "Neo Genesis Kingdra #8",
+   "value": 250
+  },
+  {
+   "label": "Gyarados #6",
+   "value": 302.48
+  },
+  {
+   "label": "Mewtwo #10",
+   "value": 390
+  },
+  {
+   "label": "Jungle Vaporeon #12",
+   "value": 400,
+   "highlight": true
+  }
+ ],
+ "source": "Source: PSA 9 eBay sold rows on PriceCharting's card pages, read December 4, 2026.",
+ "alt": "Bar chart of median PSA 9 eBay sales to December 4, 2026: Dark Gyarados $168, Hitmonchan $179, Fossil Zapdos $190, Ninetales $199, Jungle Scyther $220, Fossil Lapras $230, 1st Edition Machamp $246, Kingdra $250, Gyarados $302, Mewtwo $390, Jungle Vaporeon $400.",
+ "caption": "Original chart by Satoshi Finds, drawn from the dated sales listed in this article.",
+ "data_sources": [
+  "https://www.pricecharting.com/game/pokemon-jungle/vaporeon-12",
+  "https://www.pricecharting.com/game/pokemon-base-set/machamp-1st-edition-8"
+ ]
+}

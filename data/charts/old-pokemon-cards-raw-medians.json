@@ -1,0 +1,61 @@
+{
+ "post": "old-pokemon-cards-worth-money",
+ "name": "old-pokemon-cards-raw-medians",
+ "type": "bar",
+ "png": true,
+ "title": "Old Pokémon cards that still sell for real money, ungraded",
+ "subtitle": "Median of the five most recent ungraded eBay sales (Unlimited prints), recorded by PriceCharting, read Dec 4, 2026.",
+ "unit": "usd",
+ "bars": [
+  {
+   "label": "Base Set Pikachu #58",
+   "sublabel": "for comparison",
+   "value": 2.99
+  },
+  {
+   "label": "Jungle Snorlax #11",
+   "value": 55
+  },
+  {
+   "label": "Base Set Venusaur #15",
+   "value": 67
+  },
+  {
+   "label": "Base Set Blastoise #2",
+   "value": 71
+  },
+  {
+   "label": "Fossil Gengar #5",
+   "value": 104.99
+  },
+  {
+   "label": "Neo Genesis Typhlosion #17",
+   "value": 130
+  },
+  {
+   "label": "Team Rocket Dark Charizard #4",
+   "value": 180
+  },
+  {
+   "label": "Neo Genesis Lugia #9",
+   "value": 235
+  },
+  {
+   "label": "Base Set Charizard #4",
+   "value": 320,
+   "highlight": true
+  },
+  {
+   "label": "Gym Heroes Sabrina's Gengar #14",
+   "value": 475,
+   "highlight": true
+  }
+ ],
+ "source": "Source: ungraded eBay sold rows on PriceCharting's card pages, read December 4, 2026. 1st Edition, Shadowless, reprints and lots excluded.",
+ "alt": "Bar chart of median ungraded eBay sales of Unlimited vintage Pokémon cards to December 4, 2026: Base Set Pikachu $3; Jungle Snorlax $55; Base Set Venusaur $67; Blastoise $71; Fossil Gengar $105; Neo Genesis Typhlosion $130; Dark Charizard $180; Neo Genesis Lugia $235; Base Set Charizard $320; Sabrina's Gengar $475.",
+ "caption": "Original chart by Satoshi Finds, drawn from the dated sales listed in this article.",
+ "data_sources": [
+  "https://www.pricecharting.com/game/pokemon-gym-heroes/sabrina%27s-gengar-14",
+  "https://www.pricecharting.com/game/pokemon-base-set/charizard-4"
+ ]
+}

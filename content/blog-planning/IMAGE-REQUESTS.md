@@ -59,3 +59,20 @@ Written December 4, 2026. Every post in this batch ships with **original charts 
 | E8 | lego-10179-ucs-millennium-falcon-value | Owner photo of a built 10179 or 75192, or the sealed box | Owner photo; LEGO press images only under LEGO's press terms | Need the set | Owner (photo); LEGO press (terms) |
 
 **Video embeds** in this batch are YouTube embeds recorded in `data/videos.json` by `node scripts/verify-videos.mjs`; no video files are hosted.
+
+# Image requests: evergreen pipeline, batch 2 (Dec 21, 2026 to Jan 11, 2027 drafts)
+
+Written December 4, 2026. Each post in this batch ships with **two original charts** (rendered one at a time with `node scripts/make-charts.mjs <name>` from `data/charts/*.json`, logged in `data/image-rights.json`), so none of the posts needs these to publish. They would improve the posts and the Instagram carousels. Numbered E9–E16, continuing batch 1. Same rules: owner photos/scans or CC0/CC BY/CC BY-SA only, no scraped listing or auction photos, no publisher/manufacturer art without written permission, credit line under the image.
+
+| # | Post | Image wanted | Candidate source | Why not used | Who to ask |
+| --- | --- | --- | --- | --- | --- |
+| E9 | pokemon-snap-cards-value | A Blockbuster Pokémon Snap Station kiosk, or the front and back of a Blockbuster Snap smart card | Owner photo of an owned smart card; a CC-licensed kiosk photo on Commons if one exists | WIRED's photos are credited to a third party; none licensed found | Owner (photo); Commons search |
+| E10 | neo-genesis-lugia-price-guide | Close-up of the "Edition 1" stamp area and the light border of a Neo Genesis holo | Owner scan, cropped to the stamp and border | Need the card; card art is © Pokémon/Nintendo | Owner (scan) |
+| E11 | pokemon-gold-silver-crystal-price-guide | Opened genuine Gold/Silver/Crystal cartridge showing the board and coin battery; the Crystal box text that collectors call "Series" | Owner photos | Need the items | Owner (photo) |
+| E12 | kfc-pokemon-cards-value | A 1998 KFC card in hand, or confirmation that the scans already in the `/kfc` archive may be reused in social posts | Owner photo; the archive's own scans if their rights note allows it | Rights for social reuse not confirmed | Owner (photo or rights decision) |
+| E13 | yahoo-auction-japan-pokemon | Screenshot of the Yahoo! Auctions closed-search summary (lowest/average/highest) for one query | Our own screenshot of the public page, with no other users' IDs visible | Page design is Yahoo's; owner decision | Owner (decision) |
+| E14 | how-to-ship-pokemon-cards | Step-by-step packing photos: penny sleeve, top loader with tape, cardboard sandwich, bubble mailer, eBay envelope | Owner photos, hands only, no addresses or labels visible | Need the supplies | Owner (photo) |
+| E15 | japanese-vs-english-pokemon-cards | Back of a vintage Japanese card next to an English back | Owner photo | Need the cards; card backs are © Pokémon/Nintendo | Owner (photo) |
+| E16 | best-cheap-vintage-pokemon-cards | 1st Edition Base Set Machamp, cropped to the stamp and the drop shadow | Owner scan | Need the card | Owner (scan) |
+
+**Video embeds** in this batch are YouTube embeds recorded in `data/videos.json` by `node scripts/verify-videos.mjs`; no video files are hosted.

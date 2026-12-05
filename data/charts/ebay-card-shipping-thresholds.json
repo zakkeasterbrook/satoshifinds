@@ -1,0 +1,38 @@
+{
+ "post": "how-to-ship-pokemon-cards",
+ "name": "ebay-card-shipping-thresholds",
+ "type": "bar",
+ "title": "eBay's dollar lines that change how you ship a card",
+ "subtitle": "From eBay's help and Authenticity Guarantee pages, read Dec 4, 2026.",
+ "unit": "usd",
+ "bars": [
+  {
+   "label": "eBay standard envelope",
+   "sublabel": "items priced up to $20",
+   "value": 20
+  },
+  {
+   "label": "Authenticity Guarantee",
+   "sublabel": "single cards from $200 · checked by PSA",
+   "value": 200
+  },
+  {
+   "label": "Signature confirmation",
+   "sublabel": "order totals of $750 or more",
+   "value": 750,
+   "highlight": true
+  },
+  {
+   "label": "AG signature on delivery",
+   "sublabel": "Authenticity Guarantee cards $1,500+",
+   "value": 1500
+  }
+ ],
+ "source": "Sources: eBay standard envelope help page; eBay Authenticity Guarantee trading cards page; eBay signature confirmation policy. Read December 4, 2026.",
+ "alt": "Bar chart of eBay shipping thresholds read December 4, 2026: eBay standard envelope for items up to $20; Authenticity Guarantee for single cards from $200; signature confirmation required for order totals of $750 or more; signature on Authenticity Guarantee deliveries for cards of $1,500 or more.",
+ "caption": "Original chart by Satoshi Finds, drawn from the dated sales listed in this article.",
+ "data_sources": [
+  "https://www.ebay.com/authenticity-guarantee/tradingcards",
+  "https://www.ebay.com/help/policies/member-behavior-policies/signature-confirmation-policy?id=5154"
+ ]
+}

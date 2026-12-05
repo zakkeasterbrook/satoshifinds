@@ -1,0 +1,52 @@
+{
+ "post": "pokemon-gold-silver-crystal-price-guide",
+ "name": "gsc-loose-vs-cib",
+ "type": "bar",
+ "png": true,
+ "title": "Pokémon Gold, Silver and Crystal: cartridge only vs complete in box",
+ "subtitle": "Median eBay sold prices, North American Game Boy Color copies, recorded by PriceCharting, read Dec 4, 2026.",
+ "unit": "usd",
+ "bars": [
+  {
+   "label": "Silver, cartridge only",
+   "sublabel": "10 sales, Nov 30–Dec 3",
+   "value": 45
+  },
+  {
+   "label": "Gold, cartridge only",
+   "sublabel": "10 sales, Nov 30–Dec 3",
+   "value": 55.48
+  },
+  {
+   "label": "Crystal, cartridge only",
+   "sublabel": "10 sales, Nov 29–Dec 4",
+   "value": 185
+  },
+  {
+   "label": "Gold, complete in box",
+   "sublabel": "5 sales, Nov 26–Dec 1",
+   "value": 305.99,
+   "highlight": true
+  },
+  {
+   "label": "Silver, complete in box",
+   "sublabel": "5 sales, Nov 29–Dec 3",
+   "value": 339.99,
+   "highlight": true
+  },
+  {
+   "label": "Crystal, complete in box",
+   "sublabel": "5 sales, Nov 24–Dec 2",
+   "value": 599.99,
+   "highlight": true
+  }
+ ],
+ "source": "Source: eBay sold rows on PriceCharting's Pokemon Gold, Silver and Crystal (GameBoy Color) pages, read December 4, 2026.",
+ "alt": "Bar chart of median eBay sold prices to December 4, 2026: cartridge only, Silver $45, Gold $55, Crystal $185; complete in box, Gold $306, Silver $340, Crystal $600.",
+ "caption": "Original chart by Satoshi Finds, drawn from the dated sales listed in this article.",
+ "data_sources": [
+  "https://www.pricecharting.com/game/gameboy-color/pokemon-gold",
+  "https://www.pricecharting.com/game/gameboy-color/pokemon-silver",
+  "https://www.pricecharting.com/game/gameboy-color/pokemon-crystal"
+ ]
+}

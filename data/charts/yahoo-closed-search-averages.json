@@ -1,0 +1,49 @@
+{
+ "post": "yahoo-auction-japan-pokemon",
+ "name": "yahoo-closed-search-averages",
+ "type": "bar",
+ "png": true,
+ "title": "Yahoo! Auctions 'closed' averages depend on your search words",
+ "subtitle": "180-day average winning price shown by Yahoo! Auctions' closed-listings search for each query, read Dec 4, 2026.",
+ "unit": "yen",
+ "bars": [
+  {
+   "label": "Old-back Pikachu",
+   "sublabel": "旧裏 ピカチュウ · 4,613 closed listings",
+   "value": 39098
+  },
+  {
+   "label": "Old-back Charizard",
+   "sublabel": "旧裏 リザードン · 1,941 closed listings",
+   "value": 58525
+  },
+  {
+   "label": "Old-back Charizard, PSA",
+   "sublabel": "旧裏 リザードン PSA · 288 closed listings",
+   "value": 102025
+  },
+  {
+   "label": "Sealed 1st-wave packs",
+   "sublabel": "第1弾 拡張パック 未開封 · 109 closed listings",
+   "value": 192405
+  },
+  {
+   "label": "Old-back Charizard, PSA10",
+   "sublabel": "旧裏 リザードン PSA10 · 59 closed listings",
+   "value": 197994
+  },
+  {
+   "label": "No Rarity Charizard",
+   "sublabel": "マークなし リザードン · 9 closed listings",
+   "value": 531138,
+   "highlight": true
+  }
+ ],
+ "source": "Source: Yahoo! Auctions closed search (auctions.yahoo.co.jp/closedsearch), averages as displayed for each query on December 4, 2026.",
+ "note": "Averages mix single cards, lots, sleeves, cases and fakes. They show how search words change the picture, not what a card is worth.",
+ "alt": "Bar chart of Yahoo! Auctions 180-day average winning prices by search query on December 4, 2026: old-back Pikachu ¥39,098 over 4,613 listings; old-back Charizard ¥58,525 over 1,941; old-back Charizard PSA ¥102,025 over 288; sealed first-wave expansion packs ¥192,405 over 109; old-back Charizard PSA10 ¥197,994 over 59; No Rarity Charizard ¥531,138 over 9.",
+ "caption": "Original chart by Satoshi Finds, drawn from the dated sales listed in this article.",
+ "data_sources": [
+  "https://auctions.yahoo.co.jp/closedsearch/closedsearch"
+ ]
+}

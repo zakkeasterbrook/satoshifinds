@@ -1,0 +1,51 @@
+{
+ "post": "pokemon-snap-cards-value",
+ "name": "snap-contest-promo-sales-2026",
+ "type": "bar",
+ "png": true,
+ "title": "1999 Pokémon Snap contest cards: public auction results in 2026",
+ "subtitle": "Final prices with buyer's premium. Five sold at Goldin on Aug 9, 2026; the CGC 9 Squirtle sold at Goldin on Nov 29, 2026.",
+ "unit": "usd",
+ "bars": [
+  {
+   "label": "Articuno, PSA 7",
+   "sublabel": "64 Mario Stadium · Aug 9",
+   "value": 231800
+  },
+  {
+   "label": "Chansey, PSA 7",
+   "sublabel": "64 Mario Stadium · Aug 9",
+   "value": 488500
+  },
+  {
+   "label": "Squirtle, PSA 6",
+   "sublabel": "64 Mario Stadium · Aug 9",
+   "value": 555100
+  },
+  {
+   "label": "Charmander, PSA 8",
+   "sublabel": "64 Mario Stadium · Aug 9",
+   "value": 640500
+  },
+  {
+   "label": "Bulbasaur, PSA 8",
+   "sublabel": "CoroCoro · Aug 9",
+   "value": 809943
+  },
+  {
+   "label": "Squirtle, CGC 9",
+   "sublabel": "64 Mario Stadium · Nov 29",
+   "value": 2440000,
+   "highlight": true
+  }
+ ],
+ "source": "Sources: Comics Beat and ICv2 reports of Goldin's Summer TCG Elite results (Aug 2026); Goldin lot page for the Bulbasaur; ICv2 report of Goldin's Fall TCG Elite results (Dec 2026).",
+ "note": "A Charmander graded 9 was reported sold privately for $2,570,000 on Nov 29, 2026 (announced by Collectr; Wargamer reports it as PSA 9, Game Rant as CGC 9). It was not a public auction and is not charted.",
+ "alt": "Bar chart of 2026 public auction results for 1999 Pokémon Snap contest cards: Articuno PSA 7 $231,800; Chansey PSA 7 $488,500; Squirtle PSA 6 $555,100; Charmander PSA 8 $640,500; Bulbasaur PSA 8 $809,943, all at Goldin on August 9; and a Squirtle CGC 9 at $2,440,000 at Goldin on November 29.",
+ "caption": "Original chart by Satoshi Finds, drawn from the dated sales listed in this article.",
+ "data_sources": [
+  "https://www.comicsbeat.com/goldins-summer-tcg-auction-generates-18-million-plus-in-total-sales/",
+  "https://goldin.co/item/1999-pokemon-japanese-promo-corocoro-best-photo-1-bulbasaurqi4e0",
+  "https://icv2.com/articles/news/view/63988/rare-pokemon-tcg-magic-the-gathering-cards-sell-eye-popping-numbers"
+ ]
+}

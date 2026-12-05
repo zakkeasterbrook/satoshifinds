@@ -1,0 +1,35 @@
+{
+ "post": "pokemon-gold-silver-crystal-price-guide",
+ "name": "gsc-sealed-medians",
+ "type": "bar",
+ "title": "Factory-sealed Gold, Silver and Crystal: ungraded sales",
+ "subtitle": "Median of the five most recent ungraded eBay sales titled sealed, recorded by PriceCharting, read Dec 4, 2026.",
+ "unit": "usd",
+ "bars": [
+  {
+   "label": "Gold, sealed",
+   "sublabel": "Oct 18–Nov 14, 2026 · $1,575–$5,049",
+   "value": 1699.99
+  },
+  {
+   "label": "Crystal, sealed",
+   "sublabel": "Aug 17–Nov 22, 2026 · $1,000–$2,327",
+   "value": 1756.6
+  },
+  {
+   "label": "Silver, sealed",
+   "sublabel": "Aug 6–Oct 30, 2026 · $1,100–$5,000",
+   "value": 3000,
+   "highlight": true
+  }
+ ],
+ "source": "Source: eBay sold rows on PriceCharting's 'New' tab for each game, read December 4, 2026. Rows that were not factory-sealed copies (new-battery carts, cheap 'NEW' multi-game listings, bundles) excluded.",
+ "note": "Wide ranges: one listing of each is not enough to price a copy. Check the seal before trusting any of these.",
+ "alt": "Bar chart of median ungraded sealed eBay sales to December 4, 2026: Pokémon Gold $1,700, Crystal $1,757, Silver $3,000.",
+ "caption": "Original chart by Satoshi Finds, drawn from the dated sales listed in this article.",
+ "data_sources": [
+  "https://www.pricecharting.com/game/gameboy-color/pokemon-gold",
+  "https://www.pricecharting.com/game/gameboy-color/pokemon-silver",
+  "https://www.pricecharting.com/game/gameboy-color/pokemon-crystal"
+ ]
+}
