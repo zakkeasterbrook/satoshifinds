@@ -2,7 +2,7 @@
 title: "One Piece card binder: the official Bandai binders vs Vault X and Ultra PRO, compared"
 description: "Which binder to buy for One Piece TCG cards: Bandai's Official 9 Pocket Binder vol.1, the 2022 PREMIUM BANDAI set, and zip binders from Vault X and Ultra PRO, with each maker's specs and list prices."
 seoTitle: "Best One Piece Card Binder: Official vs Vault X (2026)"
-seoDescription: "Bandai's Official 9 Pocket Binder vol.1 lists at $35 with 10 pages and 10 DON!! cards. How it compares with Vault X and Ultra PRO zip binders, specs sourced."
+seoDescription: "Bandai's Official 9 Pocket Binder vol.1 lists at $35 with 10 pages and 10 DON!! cards. How it compares with Vault X and Ultra PRO zip binders, sourced."
 date: "2026-12-12"
 author: "Satoshi"
 draft: true

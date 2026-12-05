@@ -44,7 +44,7 @@ Past sales, not predictions.
 | 5 | "330 cards · 5 color series · 15¢ packs with a sticker and gum" | Text slide with five colored bars (blue, red, yellow, green, orange) drawn on the brand template; source line "PSA, 2015". |
 | 6 | "Every sale dated. Link in bio" | Brand end card. |
 
-No Lucasfilm or Topps imagery unless IMAGE-REQUESTS.md records a license (request 16).
+No Lucasfilm or Topps imagery unless IMAGE-REQUESTS.md records a license (request 13).
 
 ## Optional Reel (30 seconds)
 

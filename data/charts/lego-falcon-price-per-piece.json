@@ -1,0 +1,19 @@
+{
+ "post": "lego-10179-ucs-millennium-falcon-value",
+ "name": "lego-falcon-price-per-piece",
+ "type": "bar",
+ "title": "Price per piece, then and now",
+ "subtitle": "List price or median sealed eBay sale divided by piece count (Brickset). Our arithmetic, in US cents.",
+ "unit": "¢",
+ "bars": [
+  {"label": "10179 at list price", "sublabel": "$499.99 / 5,197 pieces", "value": 9.6},
+  {"label": "10179 sealed, 2026", "sublabel": "$2,200 / 5,197 pieces", "value": 42.3, "highlight": true},
+  {"label": "75192 at list price", "sublabel": "$849.99 / 7,541 pieces", "value": 11.3},
+  {"label": "75192 sealed, 2026", "sublabel": "$890 / 7,541 pieces", "value": 11.8}
+ ],
+ "source": "Sources: Brickset (pieces, list price); eBay sold rows on PriceCharting (sealed medians). Read December 4, 2026.",
+ "note": "Rounded to a tenth of a cent. Not adjusted for inflation.",
+ "alt": "Bar chart of price per piece: LEGO 10179 at list price 9.6 cents, sealed in 2026 42.3 cents; LEGO 75192 at list price 11.3 cents, sealed in 2026 11.8 cents.",
+ "caption": "Original chart by Satoshi Finds; arithmetic from the sources cited in this article.",
+ "data_sources": ["https://brickset.com/sets/10179-1/Ultimate-Collector-s-Millennium-Falcon","https://brickset.com/sets/75192-1/Millennium-Falcon","https://www.pricecharting.com/game/lego-star-wars/millennium-falcon-10179","https://www.pricecharting.com/game/lego-star-wars/millennium-falcon-75192"]
+}

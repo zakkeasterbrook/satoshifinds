@@ -2,7 +2,7 @@
 title: "How to spot a fake Pokémon Game Boy cartridge: Red, Blue, Gold, Crystal, Emerald and FireRed checked"
 description: "The checks that actually separate real and fake Pokémon Game Boy, Game Boy Color and Game Boy Advance carts, the shortcuts that no longer work, and what genuine loose carts sold for."
 seoTitle: "How to Spot a Fake Pokémon Game Boy Cartridge"
-seoDescription: "Real vs fake Pokémon Red, Gold, Crystal, Emerald and FireRed: shell, label, battery and board checks, the myths to ignore, and Dec 2026 prices of real carts."
+seoDescription: "Real vs fake Pokémon Red, Gold, Crystal, Emerald and FireRed: shell, label, battery and board checks, myths to ignore, and Dec 2026 prices of real carts."
 date: "2026-12-08"
 author: "Satoshi"
 draft: true
