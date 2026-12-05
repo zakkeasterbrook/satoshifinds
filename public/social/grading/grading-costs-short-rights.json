@@ -18,5 +18,9 @@
     "https://www.psacard.com/services/tradingcardgrading",
     "https://taggrading.com/pages/pricing",
     "https://beckett.com/grading"
-  ]
+  ],
+  "archiveThumbnail": {
+    "path": "/social/grading/grading-costs-short-frame.jpg",
+    "sourceFrame": "First frame of the completed video, encoded as JPEG."
+  }
 }

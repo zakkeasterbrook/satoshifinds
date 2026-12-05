@@ -74,7 +74,7 @@ export default async function SocialMonth({ params }: Props) {
                     </li>)}</ul>
                   </details>
                 )}
-                {find.shoppingGuide && <p className={styles.shoppingNote}>Our gift guide includes retailer links. Satoshi Finds may earn a commission if you buy through them. <Link href="/affiliate-disclosure">How our links work</Link>.</p>}
+                {find.shoppingGuide && <p className={styles.shoppingNote}>This guide includes retailer links. Satoshi Finds may earn a commission if you buy through them. <Link href="/affiliate-disclosure">How our links work</Link>.</p>}
                 <div className={styles.postActions}>
                   <a href={post.url} target="_blank" rel="noopener noreferrer">View on {post.network} ↗</a>
                   {find.record && <Link href={find.record}>Open the research</Link>}

@@ -1,5 +1,51 @@
 [
   {
+    "id": "one-card-four-grading-fees",
+    "title": "What does it cost to grade one card?",
+    "summary": "Our December 4 comparison follows one eligible $100 card through PSA, TAG, CGC and Beckett. Compare the base fee with the estimated turnaround, then try the calculator for your own submission.",
+    "record": "/blog/psa-vs-cgc-vs-tag-grading-pokemon-cards",
+    "featured": true,
+    "shoppingGuide": true,
+    "image": {
+      "src": "/social/grading/grading-comparison-4x5.jpg",
+      "alt": "The Satoshi Finds grading guide cover, showing two PSA-graded Shohei Ohtani cards beneath the four services named in the guide.",
+      "credit": "Guide cover uses a crop of a photograph by Casey Johnston (StewieJo) · CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Shohei_Ohtani_2018_Topps_Future_Stars_FS-5_Black_parallel_misidentification_comparison.png"
+    },
+    "sources": [
+      {
+        "label": "Original Ohtani grading-label photograph",
+        "url": "https://commons.wikimedia.org/wiki/File:Shohei_Ohtani_2018_Topps_Future_Stars_FS-5_Black_parallel_misidentification_comparison.png"
+      },
+      {
+        "label": "Photograph and adapted cover license (CC BY-SA 4.0)",
+        "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+      }
+    ],
+    "posts": [
+      {
+        "network": "Instagram",
+        "url": "https://www.instagram.com/reel/DgjPhvpttH1/",
+        "date": "2026-12-04",
+        "publishedAt": "2026-12-05T02:48:56Z",
+        "caption": "One card. Four grading fees. We may earn a commission if you buy through the shopping links in our guide.\n\nSuppose the card you want to send is worth about $100 after grading. On December 4 the one-card U.S. grading fees we found were $20 at CGC Economy, $39.99 at PSA Value, $59.95 at TAG Standard, and $79.95 at Beckett Express. Beckett listed its cheaper Base and Standard tiers as sold out.\n\nThen comes postage. CGC’s return trip for one card at this value is $25, bringing Economy to $45. PSA’s is $19.99, bringing Value to $59.98. You still have to mail the card to the grader.\n\nHave a stack to send? The math changes. Tap the website in our bio, then “From Instagram?” and “Card grading prices” under Buying and storage to try your own numbers.\n\nOpening photo by Casey Johnston (StewieJo), Wikimedia Commons. Crop, animation and music by Satoshi Finds, CC BY-SA 4.0. Source and license in the guide.\n\n#CardGrading #PokemonCards #SportsCards #ShoheiOhtani",
+        "image": {
+          "src": "/social/grading/grading-costs-short-frame.jpg",
+          "alt": "Opening frame of the Satoshi Finds short One card. Four grading fees., showing two PSA holders.",
+          "credit": "Video frame by Satoshi Finds with a crop of Casey Johnston’s (StewieJo) photograph · CC BY-SA 4.0",
+          "source": "https://commons.wikimedia.org/wiki/File:Shohei_Ohtani_2018_Topps_Future_Stars_FS-5_Black_parallel_misidentification_comparison.png"
+        },
+        "media": [
+          {
+            "type": "video",
+            "url": "https://www.satoshifinds.org/social/grading/grading-costs-short.mp4",
+            "alt": "Watch the original 31-second Satoshi Finds comparison of the four U.S. grading fees."
+          }
+        ]
+      }
+    ]
+  },
+  {
     "id": "pokemon-gold-and-silver-cartridge-backs",
     "title": "Pokémon Gold and Silver from the back",
     "summary": "Gold is on the left and Silver is on the right. The flecks in the original Game Boy shells catch the light around the molded lettering and recessed screws.",
