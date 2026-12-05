@@ -14,7 +14,8 @@
 //   ```
 //
 // Video IDs must be in data/videos.json (written by scripts/verify-videos.mjs, which checks each one
-// against YouTube oEmbed). X posts are rendered as a static quote card with a link: no third-party script.
+// against YouTube oEmbed). X posts keep this fence shape; the site renders blockquote.twitter-tweet
+// (upgraded by widgets.js) with the static quote card as the no-JS / RSS fallback.
 
 export const YOUTUBE_ID = /^[A-Za-z0-9_-]{11}$/;
 export const X_POST_URL = /^https:\/\/x\.com\/[A-Za-z0-9_]{1,15}\/status\/\d{5,25}$/;

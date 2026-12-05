@@ -72,7 +72,7 @@ caption: One sentence on why this video helps here (no claims you have not check
 - Run `node scripts/verify-videos.mjs` after adding a block. It checks each id with YouTube oEmbed and records the real title and channel in `data/videos.json`. The build fails on any id that is not in that file.
 - The site renders a privacy-enhanced (`youtube-nocookie.com`), lazy-loaded iframe with the caption and a credit line ("title" by channel on YouTube).
 
-**X posts.** Quote the post exactly (an excerpt is fine; mark cuts with "…") and link it. Rendered as a static card, no X script.
+**X posts.** Quote the post exactly (an excerpt is fine; mark cuts with "…") and link it. The site renders a live X embed (`blockquote.twitter-tweet` plus `platform.twitter.com/widgets.js` on pages that include one) and keeps the quoted text as a no-JS / RSS fallback card.
 ~~~
 ```x-post
 url: https://x.com/GoldinCo/status/2127515540335817213

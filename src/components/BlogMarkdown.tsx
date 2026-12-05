@@ -4,12 +4,14 @@ import Markdown from "react-markdown";
 import remarkGfm from "remark-gfm";
 import { AFFILIATE_REL } from "../lib/affiliates";
 import { getAllBlogPosts } from "../lib/blog";
+import { findEmbeds } from "../lib/blog-embeds.mjs";
 import { internalBlogLinkState } from "../lib/blog-links.mjs";
 import { siteOrigin } from "../lib/site";
 import { markdownHeadings } from "./MarkdownHeadings";
 import imageRights from "../../data/image-rights.json";
 import styles from "./Blog.module.css";
 import { embedFromPre } from "./BlogEmbeds";
+import XWidgets from "./XWidgets";
 
 type LedgerImage = { file: string; alt?: string; caption: string; width?: number; height?: number; source_url?: string; license_url?: string; kind: string };
 const ledger = new Map((imageRights.images as LedgerImage[]).map((entry) => [entry.file, entry]));
@@ -26,6 +28,7 @@ export default function BlogMarkdown({ content, affiliateUrls, placement = "blog
   const origin = siteOrigin();
 
   let disclosed = false;
+  const hasXPosts = findEmbeds(content).some((embed) => embed.kind === "x-post");
   return (
     <div className="article-body">
       <Markdown
@@ -113,6 +116,7 @@ export default function BlogMarkdown({ content, affiliateUrls, placement = "blog
       >
         {content}
       </Markdown>
+      {hasXPosts ? <XWidgets /> : null}
     </div>
   );
 }
