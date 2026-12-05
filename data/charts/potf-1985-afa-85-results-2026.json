@@ -1,0 +1,78 @@
+{
+ "post": "kenner-power-of-the-force-1985-figures-price-guide",
+ "name": "potf-1985-afa-85-results-2026",
+ "type": "bar",
+ "title": "POTF figures in AFA 85, 2026",
+ "subtitle": "Carded 1985 Power of the Force figures graded AFA 85, sold at LCG Auctions in 2026 (buyer's premium included).",
+ "unit": "usd",
+ "bars": [
+  {
+   "label": "Darth Vader",
+   "sublabel": "Jun 28",
+   "value": 1774,
+   "highlight": true
+  },
+  {
+   "label": "AT-ST Driver",
+   "sublabel": "clear bubble, Mar 8",
+   "value": 1718
+  },
+  {
+   "label": "Luke Jedi Knight",
+   "sublabel": "Sep 13",
+   "value": 1562
+  },
+  {
+   "label": "Imperial Gunner",
+   "sublabel": "Sep 13",
+   "value": 882
+  },
+  {
+   "label": "Lando (General Pilot)",
+   "sublabel": "Jun 28",
+   "value": 565
+  },
+  {
+   "label": "Luke Battle Poncho",
+   "sublabel": "Sep 13",
+   "value": 547
+  },
+  {
+   "label": "Warok",
+   "sublabel": "Sep 13",
+   "value": 374
+  },
+  {
+   "label": "Imperial Dignitary",
+   "sublabel": "Mar 8",
+   "value": 341
+  },
+  {
+   "label": "Romba",
+   "sublabel": "Sep 13",
+   "value": 310
+  },
+  {
+   "label": "B-Wing Pilot",
+   "sublabel": "Nov 15",
+   "value": 282
+  }
+ ],
+ "source": "Source: LCG Auctions ended lots, read Dec 5, 2026.",
+ "note": "One sale per bar, all AFA 85 (most with a 'y' for a yellowed bubble).",
+ "alt": "Bar chart of LCG Auctions 2026 sold prices for carded 1985 Power of the Force figures graded AFA 85: Darth Vader $1,774, AT-ST Driver with clear bubble $1,718, Luke Jedi Knight $1,562, Imperial Gunner $882, Lando General Pilot $565, Luke Battle Poncho $547, Warok $374, Imperial Dignitary $341, Romba $310, B-Wing Pilot $282.",
+ "caption": "Original chart by Satoshi Finds, drawn from the dated sales described in this article.",
+ "data_sources": [
+  "https://auction.lcgauctions.com/bids/bidplace?itemid=3202",
+  "https://auction.lcgauctions.com/bids/bidplace?itemid=2930",
+  "https://auction.lcgauctions.com/bids/bidplace?itemid=3396",
+  "https://auction.lcgauctions.com/bids/bidplace?itemid=3398",
+  "https://auction.lcgauctions.com/bids/bidplace?itemid=3204",
+  "https://auction.lcgauctions.com/bids/bidplace?itemid=3397",
+  "https://auction.lcgauctions.com/bids/bidplace?itemid=3401",
+  "https://auction.lcgauctions.com/bids/bidplace?itemid=2927",
+  "https://auction.lcgauctions.com/bids/bidplace?itemid=3400",
+  "https://auction.lcgauctions.com/bids/bidplace?itemid=3646"
+ ],
+ "png": false
+}

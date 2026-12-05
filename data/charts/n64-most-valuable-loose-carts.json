@@ -1,0 +1,66 @@
+{
+ "post": "nintendo-64-games-price-guide",
+ "name": "n64-most-valuable-loose-carts",
+ "type": "bar",
+ "png": true,
+ "title": "The most valuable N64 games, cartridge only",
+ "subtitle": "Median of the ten most recent eBay sales of each loose US cartridge, via PriceCharting (read Dec 4, 2026).",
+ "unit": "usd",
+ "bars": [
+  {
+   "label": "Sculptor's Cut",
+   "sublabel": "ClayFighter",
+   "value": 1400,
+   "highlight": true
+  },
+  {
+   "label": "Bomberman 64",
+   "sublabel": "Second Attack",
+   "value": 320
+  },
+  {
+   "label": "Ogre Battle 64",
+   "sublabel": "",
+   "value": 179
+  },
+  {
+   "label": "Conker's Bad Fur Day",
+   "sublabel": "",
+   "value": 167
+  },
+  {
+   "label": "Majora's Mask",
+   "sublabel": "",
+   "value": 92
+  },
+  {
+   "label": "Pokémon Stadium 2",
+   "sublabel": "",
+   "value": 87
+  },
+  {
+   "label": "Paper Mario",
+   "sublabel": "",
+   "value": 84
+  },
+  {
+   "label": "Harvest Moon 64",
+   "sublabel": "",
+   "value": 65
+  }
+ ],
+ "source": "Source: eBay sold rows on PriceCharting's US Nintendo 64 pages, read Dec 4, 2026.",
+ "note": "Sales Oct 12–Dec 4, 2026. Reproductions, lots, boxed and non-US copies removed; one $29.99 'Sculptor's Cut' left out as a likely repro.",
+ "alt": "Bar chart of median eBay sold prices for loose US Nintendo 64 cartridges to December 4, 2026: ClayFighter Sculptor's Cut $1,400, Bomberman 64 The Second Attack $320, Ogre Battle 64 $179, Conker's Bad Fur Day $167, Majora's Mask $92, Pokémon Stadium 2 $87, Paper Mario $84, Harvest Moon 64 $65.",
+ "caption": "Original chart by Satoshi Finds, drawn from the dated sales described in this article.",
+ "data_sources": [
+  "https://www.pricecharting.com/game/nintendo-64/clay-fighter-sculptors-cut",
+  "https://www.pricecharting.com/game/nintendo-64/bomberman-64-second-attack",
+  "https://www.pricecharting.com/game/nintendo-64/ogre-battle-64-person-of-lordly-caliber",
+  "https://www.pricecharting.com/game/nintendo-64/conker%27s-bad-fur-day",
+  "https://www.pricecharting.com/game/nintendo-64/zelda-majora%27s-mask",
+  "https://www.pricecharting.com/game/nintendo-64/pokemon-stadium-2",
+  "https://www.pricecharting.com/game/nintendo-64/paper-mario",
+  "https://www.pricecharting.com/game/nintendo-64/harvest-moon-64"
+ ]
+}

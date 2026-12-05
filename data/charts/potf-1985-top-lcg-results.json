@@ -1,0 +1,66 @@
+{
+ "post": "kenner-power-of-the-force-1985-figures-price-guide",
+ "name": "potf-1985-top-lcg-results",
+ "type": "bar",
+ "png": true,
+ "title": "Power of the Force: the top carded results",
+ "subtitle": "Carded 1985 Kenner Power of the Force figures, sold prices at LCG Auctions (buyer's premium included).",
+ "unit": "usd",
+ "bars": [
+  {
+   "label": "Yak Face",
+   "sublabel": "AFA 85, Jun 2022",
+   "value": 22206,
+   "highlight": true
+  },
+  {
+   "label": "Yak Face",
+   "sublabel": "AFA 85, Mar 2026",
+   "value": 15168
+  },
+  {
+   "label": "Anakin Skywalker",
+   "sublabel": "AFA 80, Oct 2021",
+   "value": 12860
+  },
+  {
+   "label": "Yak Face",
+   "sublabel": "UKG 80, Oct 2024",
+   "value": 5009
+  },
+  {
+   "label": "AT-AT Driver",
+   "sublabel": "AFA 75, Oct 2024",
+   "value": 4903
+  },
+  {
+   "label": "Anakin Skywalker",
+   "sublabel": "no grade listed, Oct 2024",
+   "value": 3763
+  },
+  {
+   "label": "Gamorrean Guard",
+   "sublabel": "AFA 70, Oct 2024",
+   "value": 3044
+  },
+  {
+   "label": "Nikto (Australia)",
+   "sublabel": "Warok coin, Oct 2024",
+   "value": 2827
+  }
+ ],
+ "source": "Source: LCG Auctions ended lots, read Dec 5, 2026.",
+ "note": "One sale per bar; grades and dates differ, so compare with care.",
+ "alt": "Bar chart of LCG Auctions sold prices for carded 1985 Kenner Power of the Force figures: Yak Face AFA 85 $22,206 (June 2022) and $15,168 (March 2026), Anakin Skywalker AFA 80 $12,860 (October 2021), Yak Face UKG 80 $5,009, AT-AT Driver AFA 75 $4,903, Anakin Skywalker with no grade listed $3,763, Gamorrean Guard AFA 70 $3,044, Nikto with Warok coin $2,827 (all October 2024).",
+ "caption": "Original chart by Satoshi Finds, drawn from the dated sales described in this article.",
+ "data_sources": [
+  "https://auction.lcgauctions.com/bids/bidplace?itemid=302",
+  "https://auction.lcgauctions.com/bids/bidplace?itemid=2823",
+  "https://auction.lcgauctions.com/bids/bidplace?itemid=126",
+  "https://auction.lcgauctions.com/bids/bidplace?itemid=1904",
+  "https://auction.lcgauctions.com/bids/bidplace?itemid=1951",
+  "https://auction.lcgauctions.com/bids/bidplace?itemid=1906",
+  "https://auction.lcgauctions.com/bids/bidplace?itemid=1953",
+  "https://auction.lcgauctions.com/bids/bidplace?itemid=1905"
+ ]
+}

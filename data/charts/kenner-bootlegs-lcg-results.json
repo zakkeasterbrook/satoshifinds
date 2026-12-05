@@ -1,0 +1,72 @@
+{
+ "post": "how-to-spot-reproduction-vintage-kenner-star-wars",
+ "name": "kenner-bootlegs-lcg-results",
+ "type": "bar",
+ "title": "Bootlegs sell as bootlegs",
+ "subtitle": "Unlicensed 1980s–90s Star Wars figures from Hungary, Poland and Mexico, sold at LCG Auctions as bootlegs (buyer's premium included).",
+ "unit": "usd",
+ "bars": [
+  {
+   "label": "Leia",
+   "sublabel": "Hungary, Feb 2025",
+   "value": 1501,
+   "highlight": true
+  },
+  {
+   "label": "Biker Scout",
+   "sublabel": "Hungary, Feb 2025",
+   "value": 1128
+  },
+  {
+   "label": "Han Solo",
+   "sublabel": "Hungary, Feb 2025",
+   "value": 1026
+  },
+  {
+   "label": "Boba Fett",
+   "sublabel": "Poland, CAS 80+, Oct 2021",
+   "value": 880
+  },
+  {
+   "label": "Wicket",
+   "sublabel": "Hungary, AFA 80, Oct 2024",
+   "value": 847
+  },
+  {
+   "label": "Chewbacca",
+   "sublabel": "Hungary, Oct 2024",
+   "value": 847
+  },
+  {
+   "label": "C-3PO",
+   "sublabel": "Hungary, Oct 2024",
+   "value": 770
+  },
+  {
+   "label": "Zuckuss",
+   "sublabel": "Poland, UKG 90, Nov 2026",
+   "value": 334
+  },
+  {
+   "label": "Royal Guard",
+   "sublabel": "Mexico, CAS 85+, Nov 2026",
+   "value": 106
+  }
+ ],
+ "source": "Source: LCG Auctions ended lots, read Dec 5, 2026.",
+ "note": "One sale per bar. A bootleg sold as a bootleg is not a fake; a repro sold as an original is.",
+ "alt": "Bar chart of LCG Auctions sold prices for unlicensed Star Wars bootleg figures: Hungarian Leia $1,501, Biker Scout $1,128 and Han Solo $1,026 (February 2025), Polish Boba Fett $880 (October 2021), Hungarian Wicket and Chewbacca $847 and C-3PO $770 (October 2024), Polish Zuckuss $334 and Mexican Royal Guard $106 (November 2026).",
+ "caption": "Original chart by Satoshi Finds, drawn from the dated sales described in this article.",
+ "data_sources": [
+  "https://auction.lcgauctions.com/bids/bidplace?itemid=2152",
+  "https://auction.lcgauctions.com/bids/bidplace?itemid=2154",
+  "https://auction.lcgauctions.com/bids/bidplace?itemid=2153",
+  "https://auction.lcgauctions.com/bids/bidplace?itemid=152",
+  "https://auction.lcgauctions.com/bids/bidplace?itemid=1887",
+  "https://auction.lcgauctions.com/bids/bidplace?itemid=1889",
+  "https://auction.lcgauctions.com/bids/bidplace?itemid=1888",
+  "https://auction.lcgauctions.com/bids/bidplace?itemid=3668",
+  "https://auction.lcgauctions.com/bids/bidplace?itemid=3666"
+ ],
+ "png": false
+}

@@ -1,0 +1,66 @@
+{
+ "post": "spider-man-1-1990-mcfarlane-variants-value",
+ "name": "spider-man-1-raw-by-variant",
+ "type": "bar",
+ "title": "Spider-Man #1 (1990) ungraded, by cover",
+ "subtitle": "Median of up to twelve recent eBay sales of each ungraded version, via PriceCharting (read Dec 5, 2026).",
+ "unit": "usd",
+ "bars": [
+  {
+   "label": "Green",
+   "sublabel": "direct",
+   "value": 12
+  },
+  {
+   "label": "Silver",
+   "sublabel": "with price",
+   "value": 17
+  },
+  {
+   "label": "Green newsstand",
+   "sublabel": "UPC",
+   "value": 21
+  },
+  {
+   "label": "Bagged green",
+   "sublabel": "",
+   "value": 24
+  },
+  {
+   "label": "Bagged silver",
+   "sublabel": "no price",
+   "value": 29
+  },
+  {
+   "label": "Gold",
+   "sublabel": "2nd printing",
+   "value": 30
+  },
+  {
+   "label": "Gold UPC",
+   "sublabel": "4 sales",
+   "value": 540
+  },
+  {
+   "label": "Platinum",
+   "sublabel": "",
+   "value": 600,
+   "highlight": true
+  }
+ ],
+ "source": "Source: eBay sold rows on PriceCharting's Spider-Man (1990) pages, read Dec 5, 2026.",
+ "note": "Most sales Aug–Dec 2026; Platinum Feb–Oct 2026, Gold UPC Mar 2024–Nov 2026. Graded, signed and lots removed.",
+ "alt": "Bar chart of median eBay sold prices for ungraded Spider-Man #1 (1990) by cover version: Green direct $12, Silver $17, Green newsstand $21, Bagged green $24, Gold 2nd printing $30, Bagged silver $29, Gold UPC $540 (four sales), Platinum $600.",
+ "caption": "Original chart by Satoshi Finds, drawn from the dated sales described in this article.",
+ "data_sources": [
+  "https://www.pricecharting.com/game/comic-books-spider-man/spider-man-1-1990",
+  "https://www.pricecharting.com/game/comic-books-spider-man/spider-man-silver-edition-1-1990",
+  "https://www.pricecharting.com/game/comic-books-spider-man/spider-man-newsstand-1-1990",
+  "https://www.pricecharting.com/game/comic-books-spider-man/spider-man-poly-bagged-edition-1-1990",
+  "https://www.pricecharting.com/game/comic-books-spider-man/spider-man-gold-edition-1-1990",
+  "https://www.pricecharting.com/game/comic-books-spider-man/spider-man-poly-bagged-silver-edition-1-1990",
+  "https://www.pricecharting.com/game/comic-books-spider-man/spider-man-upc-gold-edition-1-1990",
+  "https://www.pricecharting.com/game/comic-books-spider-man/spider-man-platinum-edition-1-1990"
+ ],
+ "png": false
+}

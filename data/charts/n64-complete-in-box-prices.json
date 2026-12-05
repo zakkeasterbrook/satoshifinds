@@ -1,0 +1,66 @@
+{
+ "post": "nintendo-64-games-price-guide",
+ "name": "n64-complete-in-box-prices",
+ "type": "bar",
+ "title": "N64 favorites, complete in box",
+ "subtitle": "Median of the ten most recent eBay sales of each US game with box and manual, via PriceCharting (read Dec 4, 2026).",
+ "unit": "usd",
+ "bars": [
+  {
+   "label": "GoldenEye 007",
+   "sublabel": "",
+   "value": 96
+  },
+  {
+   "label": "Mario Kart 64",
+   "sublabel": "",
+   "value": 106
+  },
+  {
+   "label": "Super Mario 64",
+   "sublabel": "",
+   "value": 113
+  },
+  {
+   "label": "Super Smash Bros.",
+   "sublabel": "",
+   "value": 172
+  },
+  {
+   "label": "Ocarina of Time",
+   "sublabel": "",
+   "value": 197
+  },
+  {
+   "label": "Majora's Mask",
+   "sublabel": "",
+   "value": 272
+  },
+  {
+   "label": "Paper Mario",
+   "sublabel": "",
+   "value": 280
+  },
+  {
+   "label": "Conker's Bad Fur Day",
+   "sublabel": "",
+   "value": 350,
+   "highlight": true
+  }
+ ],
+ "source": "Source: eBay sold rows on PriceCharting's US Nintendo 64 pages, read Dec 4, 2026.",
+ "note": "Sales Oct 15–Dec 4, 2026. Reproductions, lots, Player's Choice, graded and non-US copies removed.",
+ "alt": "Bar chart of median eBay sold prices for complete-in-box US Nintendo 64 games to December 4, 2026: GoldenEye 007 $96, Mario Kart 64 $106, Super Mario 64 $113, Super Smash Bros. $172, Ocarina of Time $197, Majora's Mask $272, Paper Mario $280, Conker's Bad Fur Day $350.",
+ "caption": "Original chart by Satoshi Finds, drawn from the dated sales described in this article.",
+ "data_sources": [
+  "https://www.pricecharting.com/game/nintendo-64/007-goldeneye",
+  "https://www.pricecharting.com/game/nintendo-64/mario-kart-64",
+  "https://www.pricecharting.com/game/nintendo-64/super-mario-64",
+  "https://www.pricecharting.com/game/nintendo-64/super-smash-bros",
+  "https://www.pricecharting.com/game/nintendo-64/zelda-ocarina-of-time",
+  "https://www.pricecharting.com/game/nintendo-64/zelda-majora%27s-mask",
+  "https://www.pricecharting.com/game/nintendo-64/paper-mario",
+  "https://www.pricecharting.com/game/nintendo-64/conker%27s-bad-fur-day"
+ ],
+ "png": false
+}
