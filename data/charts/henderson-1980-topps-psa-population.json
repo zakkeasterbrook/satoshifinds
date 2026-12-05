@@ -1,0 +1,49 @@
+{
+ "post": "1980-topps-rickey-henderson-rookie-card-psa-7",
+ "name": "henderson-1980-topps-psa-population",
+ "type": "bar",
+ "title": "1980 Topps Henderson #482: how many PSA has graded",
+ "subtitle": "PSA population by grade, GemRate data shown on My Card Post, updated Sep 3, 2026.",
+ "unit": "cards",
+ "bars": [
+  {
+   "label": "PSA 5",
+   "sublabel": "",
+   "value": 4956
+  },
+  {
+   "label": "PSA 6",
+   "sublabel": "",
+   "value": 8930
+  },
+  {
+   "label": "PSA 7",
+   "sublabel": "",
+   "value": 12465
+  },
+  {
+   "label": "PSA 8",
+   "sublabel": "",
+   "value": 14135
+  },
+  {
+   "label": "PSA 9",
+   "sublabel": "",
+   "value": 2333,
+   "highlight": true
+  },
+  {
+   "label": "PSA 10",
+   "sublabel": "",
+   "value": 26,
+   "highlight": true
+  }
+ ],
+ "source": "Source: GemRate via My Card Post, updated Sep 3, 2026; read Dec 4, 2026.",
+ "note": "50,161 PSA copies in all grades. Half grades and grades below 5 not shown.",
+ "alt": "Bar chart of the PSA population of the 1980 Topps Rickey Henderson #482 by grade, per GemRate, updated September 3, 2026: PSA 5 4,956; PSA 6 8,930; PSA 7 12,465; PSA 8 14,135; PSA 9 2,333; PSA 10 26.",
+ "caption": "Original chart by Satoshi Finds, drawn from the population data described in this article.",
+ "data_sources": [
+  "https://mycardpost.com/marketplace/baseball/1980-topps-rickey-henderson/994027"
+ ]
+}

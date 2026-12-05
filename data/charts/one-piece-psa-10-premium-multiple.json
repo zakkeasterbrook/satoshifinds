@@ -1,0 +1,65 @@
+{
+ "post": "most-valuable-one-piece-cards",
+ "name": "one-piece-psa-10-premium-multiple",
+ "type": "bar",
+ "title": "How much PSA 10 adds to top One Piece cards",
+ "subtitle": "PSA 10 median divided by ungraded median, eBay sold rows via PriceCharting (read Dec 4, 2026).",
+ "unit": "times",
+ "bars": [
+  {
+   "label": "Chopper EB01-006",
+   "sublabel": "Manga, PRB-01",
+   "value": 4.1,
+   "highlight": true
+  },
+  {
+   "label": "Luffy OP13-118",
+   "sublabel": "Red foil",
+   "value": 2.7
+  },
+  {
+   "label": "Shanks OP01-120",
+   "sublabel": "Manga",
+   "value": 2.7
+  },
+  {
+   "label": "Luffy OP05-119",
+   "sublabel": "Manga",
+   "value": 2.1
+  },
+  {
+   "label": "Boa Hancock OP07-051",
+   "sublabel": "Manga",
+   "value": 1.9
+  },
+  {
+   "label": "Luffy OP09-119",
+   "sublabel": "Manga",
+   "value": 1.7
+  },
+  {
+   "label": "Luffy OP13-118",
+   "sublabel": "Manga, non-red",
+   "value": 1.6
+  },
+  {
+   "label": "Zoro OP06-118",
+   "sublabel": "Manga",
+   "value": 1.5
+  }
+ ],
+ "source": "Source: eBay sold rows on PriceCharting card pages, read Dec 4, 2026.",
+ "note": "Roger and Ace left out: too few or too varied ungraded sales.",
+ "alt": "Bar chart of the PSA 10 median as a multiple of the ungraded median for One Piece cards to December 4, 2026: Chopper EB01-006 PRB-01 4.1x, Shanks OP01-120 2.7x, Luffy OP13-118 red 2.7x, Luffy OP05-119 2.1x, Boa Hancock OP07-051 1.9x, Luffy OP09-119 1.7x, Luffy OP13-118 1.6x, Zoro OP06-118 1.5x.",
+ "caption": "Original chart by Satoshi Finds, drawn from the dated eBay sold rows described in this article.",
+ "data_sources": [
+  "https://www.pricecharting.com/game/one-piece-carrying-on-his-will/monkeydluffy-red-manga-op13-118",
+  "https://www.pricecharting.com/game/one-piece-awakening-of-the-new-era/monkeydluffy-alternate-art-manga-op05-119",
+  "https://www.pricecharting.com/game/one-piece-romance-dawn/shanks-manga-alternate-art-op01-120",
+  "https://www.pricecharting.com/game/one-piece-extra-booster-memorial-collection/tony-tonychopper-manga-prb01-eb01-006",
+  "https://www.pricecharting.com/game/one-piece-emperors-in-the-new-world/monkeydluffy-manga-op09-119",
+  "https://www.pricecharting.com/game/one-piece-wings-of-the-captain/roronoa-zoro-alternate-art-manga-op06-118",
+  "https://www.pricecharting.com/game/one-piece-carrying-on-his-will/monkeydluffy-manga-op13-118",
+  "https://www.pricecharting.com/game/one-piece-500-years-in-the-future/boa-hancock-alternate-art-manga-op07-051"
+ ]
+}

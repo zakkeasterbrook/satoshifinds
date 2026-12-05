@@ -1,0 +1,55 @@
+{
+ "post": "1952-topps-baseball-cards-price-guide",
+ "name": "1952-topps-low-vs-high-number-commons",
+ "type": "bar",
+ "title": "1952 Topps commons: low numbers vs high numbers",
+ "subtitle": "Median of the five most recent ungraded eBay sold rows, via PriceCharting (read Dec 4, 2026).",
+ "unit": "usd",
+ "bars": [
+  {
+   "label": "Maurice McDermott #119",
+   "sublabel": "Series 2",
+   "value": 5
+  },
+  {
+   "label": "Earl Torgeson #97",
+   "sublabel": "Series 2",
+   "value": 8.05
+  },
+  {
+   "label": "George Zuverink #199",
+   "sublabel": "Series 4",
+   "value": 9.57
+  },
+  {
+   "label": "Hal Jeffcoat #341",
+   "sublabel": "Series 6 (high)",
+   "value": 147.25,
+   "highlight": true
+  },
+  {
+   "label": "Ivan Delock #329",
+   "sublabel": "Series 6 (high)",
+   "value": 152.13,
+   "highlight": true
+  },
+  {
+   "label": "Al Benton #374",
+   "sublabel": "Series 6 (high)",
+   "value": 200,
+   "highlight": true
+  }
+ ],
+ "source": "Source: eBay sold rows on PriceCharting's 1952 Topps card pages, read Dec 4, 2026.",
+ "note": "Ungraded. Ordinary players in both groups; the gap is the series.",
+ "alt": "Bar chart of median ungraded eBay sold prices for 1952 Topps commons to December 4, 2026: low numbers Maurice McDermott #119 $5, Earl Torgeson #97 $8.05, George Zuverink #199 $9.57; high numbers Hal Jeffcoat #341 $147.25, Ivan Delock #329 $152.13, Al Benton #374 $200.",
+ "caption": "Original chart by Satoshi Finds, drawn from the dated eBay sold rows described in this article.",
+ "data_sources": [
+  "https://www.pricecharting.com/game/baseball-cards-1952-topps/maurice-mcdermott-119",
+  "https://www.pricecharting.com/game/baseball-cards-1952-topps/earl-torgeson-97",
+  "https://www.pricecharting.com/game/baseball-cards-1952-topps/george-zuverink-199",
+  "https://www.pricecharting.com/game/baseball-cards-1952-topps/hal-jeffcoat-341",
+  "https://www.pricecharting.com/game/baseball-cards-1952-topps/ivan-delock-329",
+  "https://www.pricecharting.com/game/baseball-cards-1952-topps/al-benton-374"
+ ]
+}

@@ -1,0 +1,55 @@
+{
+ "post": "japanese-vs-english-one-piece-cards",
+ "name": "one-piece-raw-english-vs-japanese-later-sets",
+ "type": "bar",
+ "title": "Ungraded One Piece manga rares: English vs Japanese",
+ "subtitle": "Median of five recent ungraded eBay sold rows, via PriceCharting (read Dec 4, 2026).",
+ "unit": "usd",
+ "bars": [
+  {
+   "label": "Luffy OP05-119",
+   "sublabel": "English",
+   "value": 7100
+  },
+  {
+   "label": "Luffy OP05-119",
+   "sublabel": "Japanese",
+   "value": 3480,
+   "highlight": true
+  },
+  {
+   "label": "Zoro OP06-118",
+   "sublabel": "English",
+   "value": 2500
+  },
+  {
+   "label": "Zoro OP06-118",
+   "sublabel": "Japanese",
+   "value": 1750,
+   "highlight": true
+  },
+  {
+   "label": "Rayleigh OP08-118",
+   "sublabel": "English",
+   "value": 431.86
+  },
+  {
+   "label": "Rayleigh OP08-118",
+   "sublabel": "Japanese",
+   "value": 385,
+   "highlight": true
+  }
+ ],
+ "source": "Source: eBay sold rows on PriceCharting card pages, read Dec 4, 2026.",
+ "note": "Sales Apr–Dec 2026. Excludes lots, proxies and two implausibly low rows.",
+ "alt": "Bar chart of median ungraded eBay sold prices, English vs Japanese, to December 4, 2026: Luffy OP05-119 $7,100 vs $3,480; Zoro OP06-118 $2,500 vs $1,750; Rayleigh OP08-118 $432 vs $385.",
+ "caption": "Original chart by Satoshi Finds, drawn from the dated eBay sold rows described in this article.",
+ "data_sources": [
+  "https://www.pricecharting.com/game/one-piece-awakening-of-the-new-era/monkeydluffy-alternate-art-manga-op05-119",
+  "https://www.pricecharting.com/game/one-piece-japanese-awakening-of-the-new-era/monkeydluffy-alternate-art-manga-op05-119",
+  "https://www.pricecharting.com/game/one-piece-wings-of-the-captain/roronoa-zoro-alternate-art-manga-op06-118",
+  "https://www.pricecharting.com/game/one-piece-japanese-wings-of-the-captain/roronoa-zoro-alternate-art-manga-op06-118",
+  "https://www.pricecharting.com/game/one-piece-two-legends/silvers-rayleigh-manga-op08-118",
+  "https://www.pricecharting.com/game/one-piece-japanese-two-legends/silvers-rayleigh-manga-op08-118"
+ ]
+}

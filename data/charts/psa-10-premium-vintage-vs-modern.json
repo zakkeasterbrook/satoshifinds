@@ -1,0 +1,56 @@
+{
+ "post": "modern-vs-vintage-pokemon-cards",
+ "name": "psa-10-premium-vintage-vs-modern",
+ "type": "bar",
+ "png": true,
+ "title": "What a PSA 10 adds: vintage vs modern Pokémon",
+ "subtitle": "PSA 10 eBay median divided by ungraded median, via PriceCharting (read Dec 4, 2026).",
+ "unit": "times",
+ "bars": [
+  {
+   "label": "Base Set Blastoise 2/102",
+   "sublabel": "Vintage, 1999",
+   "value": 170,
+   "highlight": true
+  },
+  {
+   "label": "Base Set Charizard 4/102",
+   "sublabel": "Vintage, 1999",
+   "value": 96,
+   "highlight": true
+  },
+  {
+   "label": "Base Set Venusaur 15/102",
+   "sublabel": "Vintage, 1999",
+   "value": 57,
+   "highlight": true
+  },
+  {
+   "label": "Umbreon ex 161",
+   "sublabel": "Modern, Prismatic Evolutions",
+   "value": 4.6
+  },
+  {
+   "label": "Pikachu ex 238/191",
+   "sublabel": "Modern, Surging Sparks",
+   "value": 3.4
+  },
+  {
+   "label": "Umbreon VMAX 215/203",
+   "sublabel": "Modern, Evolving Skies",
+   "value": 2.3
+  }
+ ],
+ "source": "Source: eBay sold rows on PriceCharting card pages, read Dec 4, 2026.",
+ "note": "Five most recent sales per grade, Sep 9–Dec 4, 2026. Vintage = Base Set Unlimited.",
+ "alt": "Bar chart of the PSA 10 eBay median as a multiple of the ungraded median, to December 4, 2026: vintage Base Set Blastoise 170x, Charizard 96x, Venusaur 57x; modern Umbreon ex 161 4.6x, Pikachu ex 238 3.4x, Umbreon VMAX 215 2.3x.",
+ "caption": "Original chart by Satoshi Finds, drawn from the dated eBay sold rows described in this article.",
+ "data_sources": [
+  "https://www.pricecharting.com/game/pokemon-base-set/charizard-4",
+  "https://www.pricecharting.com/game/pokemon-base-set/blastoise-2",
+  "https://www.pricecharting.com/game/pokemon-base-set/venusaur-15",
+  "https://www.pricecharting.com/game/pokemon-evolving-skies/umbreon-vmax-215",
+  "https://www.pricecharting.com/game/pokemon-prismatic-evolutions/umbreon-ex-161",
+  "https://www.pricecharting.com/game/pokemon-surging-sparks/pikachu-ex-238"
+ ]
+}

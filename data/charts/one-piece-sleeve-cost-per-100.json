@@ -1,0 +1,50 @@
+{
+ "post": "best-sleeves-for-one-piece-cards",
+ "name": "one-piece-sleeve-cost-per-100",
+ "type": "bar",
+ "png": true,
+ "title": "One Piece card sleeves: price per 100",
+ "subtitle": "Maker list prices converted to a price per 100 sleeves (Bandai and KMC read Dec 4; Ultra PRO and BCW Dec 2, 2026).",
+ "unit": "USD",
+ "bars": [
+  {
+   "label": "Bandai Official Card Sleeves 17",
+   "sublabel": "English, 70 for $10",
+   "value": 14.29,
+   "highlight": true
+  },
+  {
+   "label": "Bandai Official Card Sleeves 16",
+   "sublabel": "Japan, 70 for ¥990",
+   "value": 8.78,
+   "highlight": true
+  },
+  {
+   "label": "KMC Perfect Fit (inner)",
+   "sublabel": "100 for $7.99",
+   "value": 7.99
+  },
+  {
+   "label": "Ultra PRO penny sleeves",
+   "sublabel": "100 for $3.99 list",
+   "value": 3.99
+  },
+  {
+   "label": "BCW standard sleeves",
+   "sublabel": "100 for $1.09",
+   "value": 1.09
+  }
+ ],
+ "source": "Sources: Bandai EN and JP product pages, KMC USA, Ultra PRO, BCW. Yen at ECB rate ¥161.05/$ (Dec 4).",
+ "note": "Official Bandai sleeves highlighted. Excludes shipping, tax and proxy fees.",
+ "alt": "Bar chart of price per 100 sleeves: Bandai Official Card Sleeves 17 (English) $14.29; Bandai Official Card Sleeves 16 (Japan) about $8.78; KMC Perfect Fit inner sleeves $7.99; Ultra PRO penny sleeves $3.99; BCW standard penny sleeves $1.09.",
+ "caption": "Original chart by Satoshi Finds, drawn from the maker prices described in this article.",
+ "data_sources": [
+  "https://en.onepiece-cardgame.com/products/sleeve047.html",
+  "https://www.onepiece-cardgame.com/products/sleeve042.html",
+  "https://www.kmcsleeves.com/products/perfect-fit",
+  "https://ultrapro.com/products/100ct-penny-sleeves-2-5-x-3-5-soft-trading-card-protectors",
+  "https://www.bcwsupplies.com/card-sleeves",
+  "https://api.frankfurter.dev/v1/2026-12-04?from=USD&to=JPY"
+ ]
+}

@@ -1,0 +1,82 @@
+{
+ "post": "1952-topps-mickey-mantle",
+ "name": "1952-topps-mantle-psa-1-sales-2026",
+ "type": "bar",
+ "png": true,
+ "title": "1952 Topps Mantle #311 in PSA 1: 2026 eBay sales",
+ "subtitle": "Individual PSA 1 eBay sales in date order, via PriceCharting (read Dec 4, 2026).",
+ "unit": "usd",
+ "bars": [
+  {
+   "label": "Jan 17, 2026",
+   "sublabel": "PSA 1",
+   "value": 45000
+  },
+  {
+   "label": "Feb 12, 2026",
+   "sublabel": "PSA 1",
+   "value": 39000
+  },
+  {
+   "label": "Feb 27, 2026",
+   "sublabel": "PSA 1",
+   "value": 39000
+  },
+  {
+   "label": "Mar 23, 2026",
+   "sublabel": "PSA 1",
+   "value": 28500
+  },
+  {
+   "label": "Apr 30, 2026",
+   "sublabel": "PSA 1",
+   "value": 35000
+  },
+  {
+   "label": "Jun 9, 2026",
+   "sublabel": "PSA 1",
+   "value": 26400
+  },
+  {
+   "label": "Jul 15, 2026",
+   "sublabel": "PSA 1",
+   "value": 39000
+  },
+  {
+   "label": "Jul 28, 2026",
+   "sublabel": "PSA 1",
+   "value": 40000
+  },
+  {
+   "label": "Aug 17, 2026",
+   "sublabel": "PSA 1",
+   "value": 65000,
+   "highlight": true
+  },
+  {
+   "label": "Aug 30, 2026",
+   "sublabel": "PSA 1",
+   "value": 84999.99,
+   "highlight": true
+  },
+  {
+   "label": "Oct 21, 2026",
+   "sublabel": "PSA 1",
+   "value": 49999,
+   "highlight": true
+  },
+  {
+   "label": "Oct 26, 2026",
+   "sublabel": "PSA 1",
+   "value": 88740,
+   "highlight": true
+  }
+ ],
+ "source": "Source: eBay sold rows on PriceCharting's 1952 Topps Mickey Mantle #311 page, read Dec 4, 2026.",
+ "note": "Highlighted: sales from Aug 17 on. Excludes one PSA 1 (MC) sale, Aug 1, $40,000.",
+ "alt": "Bar chart of 2026 eBay sales of the 1952 Topps Mickey Mantle #311 in PSA 1, in date order: Jan 17 $45,000; Feb 12 $39,000; Feb 27 $39,000; Mar 23 $28,500; Apr 30 $35,000; Jun 9 $26,400; Jul 15 $39,000; Jul 28 $40,000; Aug 17 $65,000; Aug 30 $85,000; Oct 21 $49,999; Oct 26 $88,740.",
+ "caption": "Original chart by Satoshi Finds, drawn from the dated eBay sold rows described in this article.",
+ "data_sources": [
+  "https://www.pricecharting.com/game/baseball-cards-1952-topps/mickey-mantle-311"
+ ]
+}

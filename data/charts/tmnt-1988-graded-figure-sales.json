@@ -1,0 +1,59 @@
+{
+ "post": "tmnt-playmates-1988-figures-price-guide",
+ "name": "tmnt-1988-graded-figure-sales",
+ "type": "bar",
+ "title": "Graded 1988 TMNT figures: individual 2026 sales",
+ "subtitle": "Single eBay sales of AFA- and CAS-graded carded figures, via actionfigure411 (read Dec 4, 2026).",
+ "unit": "usd",
+ "bars": [
+  {
+   "label": "Foot Soldier",
+   "sublabel": "AFA 85, Aug 28",
+   "value": 1191.07
+  },
+  {
+   "label": "April O'Neil No Stripes",
+   "sublabel": "AFA 80, Nov 2",
+   "value": 950
+  },
+  {
+   "label": "Raphael, soft head + flyer",
+   "sublabel": "CAS 80, Nov 22",
+   "value": 799.99,
+   "highlight": true
+  },
+  {
+   "label": "Michaelangelo",
+   "sublabel": "AFA U85, Oct 29",
+   "value": 799
+  },
+  {
+   "label": "Splinter",
+   "sublabel": "CAS 85, Aug 28",
+   "value": 647.72
+  },
+  {
+   "label": "Raphael, hard head",
+   "sublabel": "AFA 80, Sep 24",
+   "value": 525,
+   "highlight": true
+  },
+  {
+   "label": "Bebop pink face, soft head",
+   "sublabel": "AFA 75, Oct 28",
+   "value": 338
+  }
+ ],
+ "source": "Source: actionfigure411 'items sold' eBay tables, read Dec 4, 2026.",
+ "note": "One sale each, all 2026. The two Raphaels differ in head, flyer and grader.",
+ "alt": "Bar chart of individual eBay sales of graded 1988 Playmates TMNT figures in 2026: Foot Soldier AFA 85 $1,191 (Aug 28); April O'Neil No Stripes AFA 80 $950 (Nov 2); Raphael soft head with fan club flyer CAS 80 $800 (Nov 22); Michaelangelo AFA U85 $799 (Oct 29); Splinter CAS 85 $648 (Aug 28); Raphael hard head AFA 80 $525 (Sep 24); Bebop AFA 75 soft head $338 (Oct 28).",
+ "caption": "Original chart by Satoshi Finds, drawn from the dated eBay sales described in this article.",
+ "data_sources": [
+  "https://www.actionfigure411.com/teenage-mutant-ninja-turtles/playmates/playmates-action-figures/foot-soldier-4846.php",
+  "https://www.actionfigure411.com/teenage-mutant-ninja-turtles/playmates/playmates-action-figures/april-oneil-4843.php",
+  "https://www.actionfigure411.com/teenage-mutant-ninja-turtles/playmates/playmates-action-figures/raphael-4849.php",
+  "https://www.actionfigure411.com/teenage-mutant-ninja-turtles/playmates/playmates-action-figures/michaelangelo-4848.php",
+  "https://www.actionfigure411.com/teenage-mutant-ninja-turtles/playmates/playmates-action-figures/splinter-4852.php",
+  "https://www.actionfigure411.com/teenage-mutant-ninja-turtles/playmates/playmates-action-figures/bebop-4844.php"
+ ]
+}

@@ -1,0 +1,77 @@
+{
+ "post": "transformers-g1-optimus-prime-1984-value",
+ "name": "g1-optimus-prime-boxed-ebay-sales",
+ "type": "bar",
+ "title": "Opened 1984 Optimus Prime with box: recent eBay sales",
+ "subtitle": "Individual eBay sales in date order, via actionfigure411 (read Dec 4, 2026).",
+ "unit": "usd",
+ "bars": [
+  {
+   "label": "Oct 16, 2026",
+   "sublabel": "",
+   "value": 325.98
+  },
+  {
+   "label": "Oct 18, 2026",
+   "sublabel": "",
+   "value": 753
+  },
+  {
+   "label": "Oct 19, 2026",
+   "sublabel": "",
+   "value": 600
+  },
+  {
+   "label": "Oct 26, 2026",
+   "sublabel": "",
+   "value": 299.99
+  },
+  {
+   "label": "Oct 27, 2026",
+   "sublabel": "",
+   "value": 753
+  },
+  {
+   "label": "Nov 1, 2026",
+   "sublabel": "",
+   "value": 600
+  },
+  {
+   "label": "Nov 9, 2026",
+   "sublabel": "",
+   "value": 450
+  },
+  {
+   "label": "Nov 12, 2026",
+   "sublabel": "",
+   "value": 331
+  },
+  {
+   "label": "Nov 18, 2026",
+   "sublabel": "",
+   "value": 310
+  },
+  {
+   "label": "Nov 22, 2026",
+   "sublabel": "",
+   "value": 450
+  },
+  {
+   "label": "Nov 27, 2026",
+   "sublabel": "",
+   "value": 399.99
+  },
+  {
+   "label": "Nov 29, 2026",
+   "sublabel": "",
+   "value": 621.01
+  }
+ ],
+ "source": "Source: actionfigure411 G1 Optimus Prime 'items sold' table, read Dec 4, 2026.",
+ "note": "Median $450. Excludes graded, early metal-gray and reissue listings.",
+ "alt": "Bar chart of individual eBay sales of opened 1984 G1 Optimus Prime figures with box, October 16 to November 29, 2026, ranging from $299.99 to $753; median $450.",
+ "caption": "Original chart by Satoshi Finds, drawn from the dated eBay sales described in this article.",
+ "data_sources": [
+  "https://www.actionfigure411.com/transformers/g1/autobots/optimus-prime-4750.php"
+ ]
+}

@@ -1,0 +1,64 @@
+{
+ "post": "modern-vs-vintage-pokemon-cards",
+ "name": "raw-vs-psa-10-vintage-vs-modern",
+ "type": "bar",
+ "title": "Ungraded vs PSA 10: two vintage and two modern cards",
+ "subtitle": "Median of the five most recent eBay sold rows per grade, via PriceCharting (read Dec 4, 2026).",
+ "unit": "usd",
+ "bars": [
+  {
+   "label": "Base Set Charizard",
+   "sublabel": "Ungraded",
+   "value": 340
+  },
+  {
+   "label": "Base Set Charizard",
+   "sublabel": "PSA 10",
+   "value": 32600,
+   "highlight": true
+  },
+  {
+   "label": "Base Set Blastoise",
+   "sublabel": "Ungraded",
+   "value": 67
+  },
+  {
+   "label": "Base Set Blastoise",
+   "sublabel": "PSA 10",
+   "value": 11412.49,
+   "highlight": true
+  },
+  {
+   "label": "Umbreon VMAX 215/203",
+   "sublabel": "Ungraded",
+   "value": 1375
+  },
+  {
+   "label": "Umbreon VMAX 215/203",
+   "sublabel": "PSA 10",
+   "value": 3200,
+   "highlight": true
+  },
+  {
+   "label": "Umbreon ex 161",
+   "sublabel": "Ungraded",
+   "value": 849.99
+  },
+  {
+   "label": "Umbreon ex 161",
+   "sublabel": "PSA 10",
+   "value": 3880,
+   "highlight": true
+  }
+ ],
+ "source": "Source: eBay sold rows on PriceCharting card pages, read Dec 4, 2026.",
+ "note": "A modern chase card costs more raw; a vintage holo costs more in PSA 10.",
+ "alt": "Bar chart of median ungraded and PSA 10 eBay sold prices to December 4, 2026: Base Set Charizard $340 raw, $32,600 PSA 10; Base Set Blastoise $67 raw, $11,412 PSA 10; Umbreon VMAX 215 $1,375 raw, $3,200 PSA 10; Umbreon ex 161 $850 raw, $3,880 PSA 10.",
+ "caption": "Original chart by Satoshi Finds, drawn from the dated eBay sold rows described in this article.",
+ "data_sources": [
+  "https://www.pricecharting.com/game/pokemon-base-set/charizard-4",
+  "https://www.pricecharting.com/game/pokemon-base-set/blastoise-2",
+  "https://www.pricecharting.com/game/pokemon-evolving-skies/umbreon-vmax-215",
+  "https://www.pricecharting.com/game/pokemon-prismatic-evolutions/umbreon-ex-161"
+ ]
+}

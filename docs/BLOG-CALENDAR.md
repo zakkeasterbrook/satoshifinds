@@ -66,32 +66,34 @@ Status key: **DRAFT** = written and committed hidden; **next** = next batch; **p
 | 9 | Mon Feb 1 | Evergreen | Pokémon promo cards worth money `pokemon-promo-cards-worth-money` | pokemon | eBay 3% | DRAFT |
 | 9 | Wed Feb 3 | Evergreen | Buy One Piece cards from Japan `buy-one-piece-cards-from-japan` | one-piece | Buyee | DRAFT |
 | 9 | Fri Feb 5 | TIMELY | | | | TIMELY |
-| 9 | Sat Feb 6 | Evergreen | Japanese vs English One Piece cards | one-piece | Buyee, TCGplayer | next |
-| 10 | Mon Feb 8 | Evergreen | Most valuable One Piece cards | one-piece | eBay 3% | next |
-| 10 | Wed Feb 10 | Evergreen | 1952 Topps baseball price guide | sports-cards | eBay 3% | next |
+| 9 | Sat Feb 6 | Evergreen | Japanese vs English One Piece cards `japanese-vs-english-one-piece-cards` | one-piece | Buyee, TCGplayer | DRAFT |
+| 10 | Mon Feb 8 | Evergreen | Most valuable One Piece cards `most-valuable-one-piece-cards` | one-piece | eBay 3% | DRAFT |
+| 10 | Wed Feb 10 | Evergreen | 1952 Topps baseball price guide `1952-topps-baseball-cards-price-guide` | sports-cards | eBay 3% | DRAFT |
 | 10 | Fri Feb 12 | TIMELY | | | | TIMELY |
-| 10 | Sat Feb 13 | Evergreen | 1952 Topps Mickey Mantle | sports-cards | eBay 3% (capped $550) | next |
-| 11 | Mon Feb 15 | Evergreen | Modern vs vintage Pokémon cards | pokemon | eBay | next |
-| 11 | Wed Feb 17 | Evergreen | Under $300: 1980 Topps Rickey Henderson #482, PSA 7 | sports-cards | eBay 3% | next |
-| 11 | Thu Feb 18 | Evergreen | Playmates TMNT 1988 figures price guide `tmnt-playmates-1988-figures-price-guide` | other | eBay 3% | next |
+| 10 | Sat Feb 13 | Evergreen | 1952 Topps Mickey Mantle `1952-topps-mickey-mantle` | sports-cards | eBay 3% (capped $550) | DRAFT |
+| 11 | Mon Feb 15 | Evergreen | Modern vs vintage Pokémon cards `modern-vs-vintage-pokemon-cards` | pokemon | eBay | DRAFT |
+| 11 | Wed Feb 17 | Evergreen | Under $300: 1980 Topps Rickey Henderson #482, PSA 7 `1980-topps-rickey-henderson-rookie-card-psa-7` | sports-cards | eBay 3% | DRAFT |
+| 11 | Thu Feb 18 | Evergreen | Playmates TMNT 1988 figures price guide `tmnt-playmates-1988-figures-price-guide` | other | eBay 3% | DRAFT |
 | 11 | Fri Feb 19 | TIMELY | | | | TIMELY |
-| 11 | Sat Feb 20 | Evergreen | Best way to display graded sports cards | sports-cards | UP/BCW/Amazon | next |
-| 12 | Mon Feb 22 | Evergreen | Best sleeves for One Piece cards (replaces the generic sleeves row; the Pokémon sleeves guide is already live) | one-piece | UP/BCW/Amazon | next |
-| 12 | Tue Feb 23 | Evergreen | Transformers G1 1984 Optimus Prime toy: price guide and reproduction parts `transformers-g1-optimus-prime-1984-value` | other | eBay 3% | next |
-| 12 | Wed Feb 24 | Evergreen | Under $300: Base Set Unlimited Venusaur 15/102, raw | pokemon | eBay 3% | planned |
-| 12 | Thu Feb 25 | Evergreen | Most valuable retired LEGO Star Wars UCS sets, by eBay sales `retired-lego-star-wars-ucs-sets-value` | other (LEGO) | eBay 3% | planned |
+| 11 | Sat Feb 20 | Evergreen | Best way to display graded sports cards `best-way-to-display-graded-sports-cards` | sports-cards | UP/BCW/Amazon | DRAFT |
+| 12 | Mon Feb 22 | Evergreen | Best sleeves for One Piece cards (replaces the generic sleeves row; the Pokémon sleeves guide is already live) `best-sleeves-for-one-piece-cards` | one-piece | UP/BCW/Amazon | DRAFT |
+| 12 | Tue Feb 23 | Evergreen | Transformers G1 1984 Optimus Prime toy: price guide and reproduction parts `transformers-g1-optimus-prime-1984-value` | other | eBay 3% | DRAFT |
+| 12 | Wed Feb 24 | Evergreen | Under $300: Base Set Unlimited Venusaur 15/102, raw | pokemon | eBay 3% | next |
+| 12 | Thu Feb 25 | Evergreen | Most valuable retired LEGO Star Wars UCS sets, by eBay sales `retired-lego-star-wars-ucs-sets-value` | other (LEGO) | eBay 3% | next |
 | 12 | Fri Feb 26 | TIMELY | | | | TIMELY |
-| 12 | Sat Feb 27 | Evergreen | Under $300: Japanese Romance Dawn Nami OP01-016, PSA 10 | one-piece | eBay 3% | planned |
-| 13 | Mon Mar 1 | Evergreen | Pokémon Ruby, Sapphire, FireRed, LeafGreen and Emerald price guide `pokemon-gba-games-price-guide` | other (games) | eBay 2% | planned |
-| 13 | Tue Mar 2 | Evergreen | 1986 Fleer Michael Jordan rookie: how to spot reprints and fakes | sports-cards | eBay 3% (capped) | planned |
-| 13 | Wed Mar 3 | Evergreen | How to spot reproduction vintage Kenner Star Wars figures and weapons | other | eBay 3% | planned |
-| 13 | Thu Mar 4 | Evergreen | Spider-Man #1 (1990, McFarlane) value: every cover variant | other (comics) | eBay 3% | planned |
+| 12 | Sat Feb 27 | Evergreen | Under $300: Japanese Romance Dawn Nami OP01-016, PSA 10 | one-piece | eBay 3% | next |
+| 13 | Mon Mar 1 | Evergreen | Pokémon Ruby, Sapphire, FireRed, LeafGreen and Emerald price guide `pokemon-gba-games-price-guide` | other (games) | eBay 2% | next |
+| 13 | Tue Mar 2 | Evergreen | 1986 Fleer Michael Jordan rookie: how to spot reprints and fakes | sports-cards | eBay 3% (capped) | next |
+| 13 | Wed Mar 3 | Evergreen | How to spot reproduction vintage Kenner Star Wars figures and weapons | other | eBay 3% | next |
+| 13 | Thu Mar 4 | Evergreen | Spider-Man #1 (1990, McFarlane) value: every cover variant | other (comics) | eBay 3% | next |
 | 13 | Fri Mar 5 | TIMELY | | | | TIMELY |
-| 13 | Sat Mar 6 | Evergreen | 1999 Burger King Pokémon gold cards value (obscure) | pokemon | eBay 3% | planned |
+| 13 | Sat Mar 6 | Evergreen | 1999 Burger King Pokémon gold cards value (obscure) | pokemon | eBay 3% | next |
 
 **Batch 2 (Dec 4, 2026):** the ten Dec 21 to Jan 11 rows are written as drafts with X and Instagram packs and two original charts each. Dec 23 is now the Neo Genesis Lugia price guide instead of Growth's Shadowless row (reason in the row). The next ten are marked **next**.
 
 **Batch 3 (Dec 4, 2026):** the ten Jan 13 to Feb 3 rows are written as drafts with X and Instagram packs, two original charts and a YouTube embed each. The Feb 1 promo post keeps Staff stamps to one short section so it does not repeat the Jan 7 series post. The Feb 6 to Feb 23 rows are marked **next**.
+
+**Batch 4 (Dec 4, 2026):** the ten Feb 6 to Feb 23 rows are written as drafts with X and Instagram packs, two original charts and a YouTube embed each. The Feb 22 row uses the slug `best-sleeves-for-one-piece-cards`. The Feb 13 Mantle post says it is not an under-$300 instalment, and the Feb 15 Pokémon post's X pack uses a grading angle. Only eight planned rows remain after Feb 23 (Feb 24 to Mar 6); they are marked **next**, and two more rows are needed to make a full batch of ten.
 
 **X rule (owner):** no plain Pokémon-card posts on X. Pokémon-card articles get an X angle on fakes, grading, history or games, or are marked "site only" in their `content/x/` file.
 
