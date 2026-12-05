@@ -3,7 +3,7 @@ title: "Pokémon Gold, Silver and Crystal price guide: cartridge, complete in bo
 description: "What Pokémon Gold, Silver and Crystal for Game Boy Color sell for as a loose cartridge, complete in box and factory sealed, from dated eBay sales to December 4, 2026, plus the save battery, the Crystal 'Series' box and how to avoid fakes."
 seoTitle: "Pokémon Gold, Silver and Crystal Price Guide (2026)"
 seoDescription: "Crystal cartridges sold for a $185 median on eBay to Dec 4, 2026; Gold $55, Silver $45. Complete-in-box and sealed prices, the save battery, fakes."
-date: "2026-12-26"
+date: "2026-12-21"
 author: "Satoshi"
 draft: true
 category: "other"
@@ -66,7 +66,7 @@ Reproduction cartridges of all three games are sold online. Our [guide to spotti
 2. **Ask for the board.** A photo of the circuit board, with the battery visible, answers both questions at once: genuine, and battery status.
 3. **Pay with protection.** eBay's money-back guarantee covers items not as described; check the listing's return terms.
 
-Once you have a good copy, keep its box out of the light and away from damp. Our [storage guide](/blog/how-to-store-vintage-pokemon-cards) applies to boxes and manuals too. For the generation before, see our [Red, Blue and Yellow price guide](/blog/pokemon-red-blue-yellow-price-guide).
+Once you have a good copy, keep its box out of the light and away from damp. For the generation before, see our [Red, Blue and Yellow price guide](/blog/pokemon-red-blue-yellow-price-guide).
 
 ## What we could not verify
 

@@ -2,7 +2,7 @@
 slug: "1977-topps-star-wars-master-set-goldin-collector-guide"
 url: "https://satoshifinds.org/blog/1977-topps-star-wars-master-set-goldin-collector-guide"
 article: "content/blog/1977-topps-star-wars-master-set-goldin-collector-guide.md"
-articleDate: "2026-12-09"
+articleDate: "2026-12-05"
 status: "ready, not posted"
 ---
 

@@ -3,7 +3,7 @@ title: "1952 Topps Mickey Mantle #311: history, how to identify one, and what it
 description: "The 1952 Topps Mickey Mantle #311: why it is the hobby's most famous card, how to tell Type 1 from Type 2, how to spot a fake, and dated 2026 eBay sales from PSA 1 to PSA 5."
 seoTitle: "1952 Topps Mickey Mantle #311: Value, History and Fakes"
 seoDescription: "1952 Topps Mickey Mantle #311: dated 2026 sales from $26,400 (PSA 1) to $198,000 (PSA 5), the $12.6M record, Type 1 vs Type 2, and how to spot a fake."
-date: "2027-02-13"
+date: "2027-02-01"
 author: "Satoshi"
 draft: true
 category: "sports-cards"
@@ -94,7 +94,6 @@ At this price level, small differences matter:
 - **Qualifiers** such as MC (miscut) or OC (off-center) reduce price; compare the PSA 4 sales above.
 - **Eye appeal.** Sellers advertise "centered" or "appears nicer" for a reason: two PSA 1s can sell thousands of dollars apart.
 
-Protect any graded card with a [graded card box]({{AFFILIATE:ULTRAPRO:https://ultrapro.com/products/graded-card-box-for-toploaders-one-touch}}) or a display that keeps it out of sunlight.
 
 ```youtube
 id: 59HzHK4JHNE

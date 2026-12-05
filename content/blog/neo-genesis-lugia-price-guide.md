@@ -3,7 +3,7 @@ title: "Neo Genesis Lugia price guide: Unlimited vs 1st Edition, by grade, and t
 description: "What Neo Genesis Lugia #9 sells for raw, in PSA 8 and in PSA 9, Unlimited and 1st Edition, from dated eBay sales to December 4, 2026, plus the 2026 PSA 10 record chain from $146,400 to $654,000."
 seoTitle: "Neo Genesis Lugia Price Guide: 1st Edition vs Unlimited"
 seoDescription: "1st Edition Neo Genesis Lugia sold for a $14,500 median in PSA 9 to Dec 4, 2026; Unlimited, $4,000. Raw and PSA 8 prices, the $654,000 PSA 10, sources."
-date: "2026-12-23"
+date: "2027-01-25"
 author: "Satoshi"
 draft: true
 category: "pokemon"
@@ -65,7 +65,6 @@ In the same Fanatics auction, a 1st Edition **Typhlosion #17 in CGC Pristine 10*
 
 Use the table as a rough guide. An Unlimited Lugia that is clean enough for a PSA 9 went from a $235 raw median to $4,000; one that comes back a PSA 8 sold for $2,225. A 1st Edition copy's PSA 8 to PSA 9 jump was about $9,100 in these medians. Whether the fee is worth it depends on condition, which you can judge with our [grading-prep guide](/blog/how-to-prepare-pokemon-cards-for-grading) and the fee maths in [is grading worth it?](/blog/is-grading-pokemon-cards-worth-it).
 
-If you are holding a raw copy while you decide, a penny sleeve and a rigid holder are enough: Ultra PRO [penny sleeves]({{AFFILIATE:ULTRAPRO:https://ultrapro.com/products/100ct-penny-sleeves-2-5-x-3-5-soft-trading-card-protectors}}) and BCW [3x4 toploaders]({{AFFILIATE:BCW:https://www.bcwsupplies.com/3x4-topload-card-holder}}).
 
 ## How do you avoid a fake or a doctored copy?
 

@@ -2,7 +2,7 @@
 slug: "transformers-1-1984-marvel-comic-value"
 url: "https://satoshifinds.org/blog/transformers-1-1984-marvel-comic-value"
 article: "content/blog/transformers-1-1984-marvel-comic-value.md"
-articleDate: "2026-12-17"
+articleDate: "2026-12-05"
 status: "ready, not posted (article live Dec 5, 2026; posting still needs the owner's OK)"
 ---
 

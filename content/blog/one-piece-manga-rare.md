@@ -3,7 +3,7 @@ title: "One Piece manga rare: how to identify one, how it differs from an altern
 description: "What a One Piece manga rare is, how to tell it from the alternate art and the PRB-01 reprint that share its card number, and dated eBay sold prices for the main manga rares to December 4, 2026."
 seoTitle: "One Piece Manga Rare: Identification and Prices (2026)"
 seoDescription: "Shanks OP01-120: $11 as a Secret Rare, $70 as an alt art, $1,825 as the manga rare. How to tell them apart, and dated prices for every key manga rare."
-date: "2027-01-18"
+date: "2026-12-30"
 author: "Satoshi"
 draft: true
 category: "one-piece"
@@ -85,12 +85,6 @@ Ungraded, the gap is similar: the Japanese Luffy OP05-119 sold for a median of *
 2. **Ask for photos of the front, back and bottom edge**, in hand, not stock images.
 3. **Know the fakes.** Counterfeiters target exactly these cards. CGC published [an alert about a fake OP05-119 manga Luffy](https://www.cgcgrading.com/news/articles/counterfeit-card-alert-monkey-d-luffy-alternate-art-manga-rare-2qakR3R3XEyNTo6PynNXRm/) on August 8, 2024; our guide to [spotting fake One Piece cards](/blog/how-to-spot-fake-one-piece-cards) walks through the tells.
 4. **Check slabs** against the grader's certificate lookup before you pay; our guide to [verifying a PSA slab](/blog/how-to-verify-psa-graded-pokemon-cards-before-buying) applies to any card.
-5. **Protect it straight away.** A raw manga rare belongs in a penny sleeve and a magnetic holder.
-
-```product-gallery
-ids: ultra-pro-penny, ultra-pro-one-touch-35pt, ultra-pro-graded-sleeves-100
-title: Protect a raw or graded manga rare
-```
 
 ```youtube
 id: hCti0Kd1VVM

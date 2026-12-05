@@ -3,7 +3,7 @@ title: "Pokémon Ruby, Sapphire, Emerald, FireRed and LeafGreen price guide: loo
 description: "What the five Game Boy Advance Pokémon games sold for on eBay to December 4, 2026, loose, complete in box and sealed; why Emerald costs twice as much; the dry-battery question; and how to avoid fakes."
 seoTitle: "Pokémon GBA Games Price Guide: Emerald, Ruby, FireRed (2026)"
 seoDescription: "Pokémon Emerald loose carts sold for a $190 median on eBay to Nov 29, 2026; Ruby $78, Sapphire $75, FireRed $100, LeafGreen $93. Boxed, sealed, dry batteries and fakes."
-date: "2027-03-01"
+date: "2027-01-09"
 author: "Satoshi"
 draft: true
 category: "other"
@@ -78,7 +78,6 @@ Our full guide is [how to spot fake Pokémon Game Boy cartridges](/blog/how-to-s
 - **Price is a tell.** A "new" Ruby recorded at $24.99 in November, with no other detail, is the kind of listing we left out of the medians, and the kind to avoid.
 - **Ask for photos of the back and the board** through the shell, in good light.
 - **Boxed copies:** check that the box, manual and inserts match the region. For FireRed and LeafGreen, ask whether the Wireless Adapter is included; several listings say it is not.
-- **Protect it.** A loose cart goes in a [cartridge case]({{AFFILIATE:AMAZON:https://www.amazon.com/s?k=gba+cartridge+case}}); a boxed game in a [box protector]({{AFFILIATE:AMAZON:https://www.amazon.com/s?k=gba+box+protector}}).
 
 For the earlier games, see our [Red, Blue and Yellow](/blog/pokemon-red-blue-yellow-price-guide) and [Gold, Silver and Crystal](/blog/pokemon-gold-silver-crystal-price-guide) price guides.
 

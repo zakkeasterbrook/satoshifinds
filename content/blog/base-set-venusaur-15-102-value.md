@@ -3,7 +3,7 @@ title: "Rare cards under $300: Base Set Unlimited Venusaur 15/102, raw, and the 
 description: "What a raw Base Set Unlimited Venusaur 15/102 sells for to December 4, 2026, how it compares with PSA grades, how to tell it from Shadowless, 1st Edition and the 2021 Celebrations reprint, and what to check before you buy."
 seoTitle: "Base Set Venusaur 15/102 Value: Raw and PSA (2026)"
 seoDescription: "Base Set Unlimited Venusaur 15/102 value: raw copies sold for a $67 median on eBay to Dec 4, 2026; PSA 7 $170, PSA 8 $300. How to spot Shadowless, 1st Edition and reprints."
-date: "2027-02-24"
+date: "2027-01-30"
 author: "Satoshi"
 draft: true
 category: "pokemon"
@@ -93,7 +93,6 @@ Print-run details from Bulbapedia's Base Set page; reprint list from Bulbapedia'
 - **The holo surface.** Base Set holos scratch easily. Ask for a photo tilted toward a light.
 - **Slab check.** For a graded copy, look up the cert on the grader's own site, and read our guide to [fake PSA slabs](/blog/fake-psa-slabs-ebay-authenticity-guarantee-buyer-guide).
 
-Store a raw copy in a [penny sleeve]({{AFFILIATE:ULTRAPRO:https://ultrapro.com/products/100ct-penny-sleeves-2-5-x-3-5-soft-trading-card-protectors}}) inside a [3x4 toploader]({{AFFILIATE:ULTRAPRO:https://ultrapro.com/products/3-inch-x-4-inch-clear-regular-toploaders-25ct-for-standard-size-cards}}). If you want the bigger names from the same set, see our [Base Set Charizard price guide](/blog/base-set-charizard-price-guide), and for how grading changes the math on old versus new cards, [modern vs vintage Pokémon cards](/blog/modern-vs-vintage-pokemon-cards).
 
 ```youtube
 id: GnWWJY1si-w

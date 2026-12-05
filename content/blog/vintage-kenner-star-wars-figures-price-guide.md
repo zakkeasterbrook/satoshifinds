@@ -3,7 +3,7 @@ title: "Vintage Kenner Star Wars figures price guide: what 1978 12-backs sell fo
 description: "Dated auction results for carded 1978 Kenner Star Wars 12-back figures, from $300 to $161,457, with how the 12-back, Back-A/B/C and double-telescoping saber variations change the price."
 seoTitle: "Vintage Kenner Star Wars Figures Price Guide (12-Backs)"
 seoDescription: "Same Darth Vader, same AFA 85 grade: $8,562 on a 12 Back-A vs $2,075 on a 12 Back-C at LCG in Nov 2026. Dated 12-back results and the DT saber records."
-date: "2027-01-13"
+date: "2026-12-12"
 author: "Satoshi"
 draft: true
 category: "other"

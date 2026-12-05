@@ -113,14 +113,9 @@ The money in this set is in the art, not the rarity letter: the regular Secret R
 
 The same cards exist in both languages, and the Japanese set came out first (July 2022). Japanese copies sell for less on eBay: the Japanese Luffy OP01-003 leader alternate art sold for a median of **$199.99** ungraded (Sep 21 to Oct 19, 2026) against **$750** for the English one. Our guide to [buying One Piece cards from Japan](/blog/buy-one-piece-cards-from-japan) compares more cards and the cost of importing them.
 
-## Storing and grading Romance Dawn cards
+## Grading and fakes
 
-One Piece cards measure 63 × 88 mm according to [Card Game Base](https://cardgamebase.com/one-piece-card-size-exact-dimensions/), a third-party guide, the same standard size as Pokémon cards, so standard penny sleeves and 3 × 4 inch top loaders fit. Our [One Piece card binder guide](/blog/one-piece-card-binder) covers binders, and the [sleeves and top loaders guide](/blog/best-card-sleeves-and-top-loaders-for-pokemon-cards) compares makers' specs; it is written for Pokémon, and the sizes are the same. Before you grade a $70 alternate art, read [whether grading is worth it](/blog/is-grading-pokemon-cards-worth-it): the arithmetic is identical for One Piece. If you're buying raw cards over $100, see our guide to [spotting fake One Piece cards](/blog/how-to-spot-fake-one-piece-cards).
-
-```product-gallery
-ids: ultra-pro-penny, ultra-pro-toploaders, ultra-pro-one-touch-35pt
-title: Sleeves, top loaders and a magnetic holder
-```
+Before you grade a $70 alternate art, read [whether grading is worth it](/blog/is-grading-pokemon-cards-worth-it): the arithmetic is identical for One Piece. If you're buying raw cards over $100, see our guide to [spotting fake One Piece cards](/blog/how-to-spot-fake-one-piece-cards).
 
 ```youtube
 id: yKdLEiRHWR0

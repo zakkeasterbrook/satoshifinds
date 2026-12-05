@@ -3,7 +3,7 @@ title: "Rare cards under $300: Japanese Romance Dawn Nami OP01-016 alternate art
 description: "Why the Japanese Nami OP01-016 alternate art from Romance Dawn is one of the cheapest PSA 10 chase cards from the first One Piece set, what it and the English versions sold for to December 4, 2026, and how to avoid the look-alikes."
 seoTitle: "Japanese Nami OP01-016 Alt Art PSA 10 Value (2026)"
 seoDescription: "Japanese Nami OP01-016 alt art PSA 10 sold for a $100 median on eBay to Dec 2, 2026, against $1,233 for an English pre-errata copy. Versions, look-alikes and what to check."
-date: "2027-02-27"
+date: "2027-01-18"
 author: "Satoshi"
 draft: true
 category: "one-piece"
@@ -79,9 +79,9 @@ Check the slab's variety line. OPChase notes that PSA labels show only "#016" an
 - **"JAPANESE" and "OP01-ROMANCE DAWN" on the label**, plus "ALTERNATE ART".
 - **The cert number** on PSA's own site, with its images. See our guide to [fake PSA slabs](/blog/fake-psa-slabs-ebay-authenticity-guarantee-buyer-guide).
 - **Raw copies:** fakes of popular alternate arts exist; our guide to [spotting fake One Piece cards](/blog/how-to-spot-fake-one-piece-cards) covers texture, foil and print tells.
-- **Buying from Japan.** Raw Japanese copies are also listed on Japanese marketplaces you can reach through a proxy such as [Buyee]({{AFFILIATE:BUYEE}}); our [guide to buying One Piece cards from Japan](/blog/buy-one-piece-cards-from-japan) covers fees and shipping.
+- **Buying from Japan.** Raw Japanese copies are also listed on Japanese marketplaces you can reach through a proxy such as Buyee; our [guide to buying One Piece cards from Japan](/blog/buy-one-piece-cards-from-japan) covers fees and shipping.
 
-The full set, including the other five Rare parallels, is in our [Romance Dawn set list](/blog/one-piece-romance-dawn-set-list). A slab fits a [graded card box]({{AFFILIATE:ULTRAPRO:https://ultrapro.com/products/graded-card-box-for-toploaders-one-touch}}); raw cards go in [sleeves made for One Piece cards](/blog/best-sleeves-for-one-piece-cards).
+The full set, including the other five Rare parallels, is in our [Romance Dawn set list](/blog/one-piece-romance-dawn-set-list).
 
 ```youtube
 id: GntYJk3OGzw

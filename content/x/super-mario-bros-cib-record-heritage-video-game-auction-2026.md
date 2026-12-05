@@ -2,7 +2,7 @@
 slug: "super-mario-bros-cib-record-heritage-video-game-auction-2026"
 url: "https://satoshifinds.org/blog/super-mario-bros-cib-record-heritage-video-game-auction-2026"
 article: "content/blog/super-mario-bros-cib-record-heritage-video-game-auction-2026.md"
-articleDate: "2026-12-08"
+articleDate: "2026-12-05"
 status: "ready, not posted"
 ---
 

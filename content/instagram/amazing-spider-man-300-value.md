@@ -2,7 +2,7 @@
 slug: "amazing-spider-man-300-value"
 url: "https://satoshifinds.org/blog/amazing-spider-man-300-value"
 article: "content/blog/amazing-spider-man-300-value.md"
-articleDate: "2026-12-14"
+articleDate: "2026-12-05"
 status: "ready, not posted (article live Dec 5, 2026; posting still needs the owner's OK)"
 ---
 

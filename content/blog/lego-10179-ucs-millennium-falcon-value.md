@@ -3,7 +3,7 @@ title: "LEGO 10179 UCS Millennium Falcon value: what the 2007 set sells for seal
 description: "What the original 2007 LEGO Ultimate Collector's Millennium Falcon (10179) sold for on eBay to December 4, 2026, sealed and complete, how it compares with the 2017 UCS Falcon (75192), and what to check before buying."
 seoTitle: "LEGO 10179 UCS Millennium Falcon Value (2026)"
 seoDescription: "The 2007 LEGO 10179 UCS Millennium Falcon listed at $499.99. Sealed copies sold for a $2,200 median on eBay to Dec 4, 2026. Used, sealed, vs 75192."
-date: "2026-12-16"
+date: "2027-01-20"
 author: "Satoshi"
 draft: true
 category: "other"
@@ -70,7 +70,6 @@ The 2017 UCS Millennium Falcon is bigger: LEGO's history page lists **7,541 piec
 
 Two observations, both from these numbers only. A used 75192 sold for less than its list price, and a sealed one for a little more. The 10179, off sale since the end of 2009 per Brickset, sells sealed for about **4.4 times** its 2007 list price (our arithmetic, not adjusted for inflation). Past behavior of one retired set says nothing reliable about how another will behave after retirement.
 
-[LEGO 75192 at Amazon]({{AFFILIATE:AMAZON:https://www.amazon.com/s?k=LEGO+75192+Millennium+Falcon}}) | [Recent eBay sales of sealed LEGO 75192]({{EBAY_SOLD:LEGO 75192 Millennium Falcon sealed}})
 
 ```youtube
 id: r2TYrfIBYVQ

@@ -22,6 +22,71 @@ Do not invent prices, fees or sold comps when writing any of these posts. If a f
 | `pokemon-snap-cards-value` | live Dec 5 |
 | `one-piece-imu-volume-116-collector-guide` | live Dec 5 |
 | `fortnite-rarest-items-pirate-token-odds-peely-card` | live Dec 5 |
+| `mego-green-goblin-1975a-card-value` | new pitch article, live Dec 5 (wave 2) |
+| `lcg-fall-2026-g1-transformers-auction-results` | new pitch article, live Dec 5 (wave 2) |
+| `tri-logo-general-madine-star-wars` | new pitch article, live Dec 5 (wave 2) |
+
+## Feature-first schedule (Part A, reworked December 5, 2026)
+
+**This supersedes the slot tables further down.** On December 5 the owner asked for feature stories about specific rare cards and sealed items first, and for gear and filler to go last. All 29 remaining feature drafts have had their gear and supply affiliate blocks removed. Affiliate links stay only where the featured item is itself the listing. Each draft's `date` now matches its slot below. Every draft stays `draft: true` until the owner approves it. Every price in these drafts was read Dec 2–4, 2026, so each needs a fresh price check on the day it goes live. New pitch articles are published as they are finished and do not take slots.
+
+| Slot | Slug | What it is | Status |
+| --- | --- | --- | --- |
+| Mon Dec 7, 2026 | `transformers-g1-optimus-prime-1984-value` | G1 Optimus Prime 1984 toy: early vs late versions and what it sells for | DRAFT, gear stripped; re-check prices before publishing |
+| Wed Dec 9, 2026 | `tmnt-playmates-1988-figures-price-guide` | The first ten Playmates TMNT figures (1988), carded prices and variants | DRAFT, gear stripped; re-check prices before publishing |
+| Sat Dec 12, 2026 | `vintage-kenner-star-wars-figures-price-guide` | 1978 Kenner 12-backs: why the card back matters | DRAFT, gear stripped; re-check prices before publishing |
+| Mon Dec 14, 2026 | `spider-man-1-1990-mcfarlane-variants-value` | Spider-Man #1 (1990) McFarlane cover variants, raw and CGC 9.8 | DRAFT, gear stripped; re-check prices before publishing |
+| Wed Dec 16, 2026 | `most-valuable-one-piece-cards` | Dated list of the highest One Piece card sales | DRAFT, gear stripped; re-check prices before publishing |
+| Sat Dec 19, 2026 | `biggest-collectibles-sales-of-2026` | Year-end roundup of 2026 record sales (keep in late December) | DRAFT, gear stripped; re-check prices before publishing |
+| Mon Dec 21, 2026 | `pokemon-gold-silver-crystal-price-guide` | Gen 2 Game Boy games: cart, boxed, sealed, graded | DRAFT, gear stripped; re-check prices before publishing |
+| Wed Dec 23, 2026 | `how-to-spot-fake-pokemon-game-boy-cartridges` | Item-level checks for fake Pokémon carts | DRAFT, gear stripped; re-check prices before publishing |
+| Sat Dec 26, 2026 | `kenner-power-of-the-force-1985-figures-price-guide` | POTF 1985 figures: Yak Face, Anakin and the coins | DRAFT, gear stripped; re-check prices before publishing |
+| Mon Dec 28, 2026 | `1990-marvel-universe-cards-price-guide` | 1990 Impel Marvel Universe: holograms, Spider-Man, sealed boxes (fold the Impel pitch in) | DRAFT, gear stripped; re-check prices before publishing |
+| Wed Dec 30, 2026 | `one-piece-manga-rare` | Manga rares: how to identify one and prices | DRAFT, gear stripped; re-check prices before publishing |
+| Sat Jan 2, 2027 | `burger-king-pokemon-gold-cards-1999-value` | 1999 Burger King gold cards: all six, raw and PSA | DRAFT, gear stripped; re-check prices before publishing |
+| Mon Jan 4, 2027 | `kfc-pokemon-cards-value` | 1998 US KFC cards and the 2021 Indonesia promos | DRAFT, gear stripped; re-check prices before publishing |
+| Wed Jan 6, 2027 | `nintendo-64-games-price-guide` | Most valuable N64 games, loose and boxed | DRAFT, gear stripped; re-check prices before publishing |
+| Sat Jan 9, 2027 | `pokemon-gba-games-price-guide` | Ruby/Sapphire/Emerald/FireRed/LeafGreen prices | DRAFT, gear stripped; re-check prices before publishing |
+| Mon Jan 11, 2027 | `1977-topps-star-wars-cards-price-guide` | 1977 Topps singles: Luke, Vader, Leia, Han, C-3PO error | DRAFT, gear stripped; re-check prices before publishing |
+| Wed Jan 13, 2027 | `how-to-spot-reproduction-vintage-kenner-star-wars` | Reproduction Kenner figures and weapons | DRAFT, gear stripped; re-check prices before publishing |
+| Sat Jan 16, 2027 | `one-piece-romance-dawn-set-list` | OP-01 set list, parallels and chase prices | DRAFT, gear stripped; re-check prices before publishing |
+| Mon Jan 18, 2027 | `japanese-nami-op01-016-alt-art-psa-10` | Japanese Nami OP01-016 alt art in PSA 10 | DRAFT, gear stripped; re-check prices before publishing |
+| Wed Jan 20, 2027 | `lego-10179-ucs-millennium-falcon-value` | 2007 LEGO 10179 Falcon, sealed and used | DRAFT, gear stripped; re-check prices before publishing |
+| Sat Jan 23, 2027 | `retired-lego-star-wars-ucs-sets-value` | 21 retired UCS sets ranked by eBay sales | DRAFT, gear stripped; re-check prices before publishing |
+| Mon Jan 25, 2027 | `neo-genesis-lugia-price-guide` | Neo Genesis Lugia by grade (plain Pokémon card: X post needs a history/grading angle or site only) | DRAFT, gear stripped; re-check prices before publishing |
+| Wed Jan 27, 2027 | `base-set-charizard-price-guide` | Base Set Charizard by edition and grade (X: history/fakes angle or site only) | DRAFT, gear stripped; re-check prices before publishing |
+| Sat Jan 30, 2027 | `base-set-venusaur-15-102-value` | Base Venusaur 15/102 and its reprints (X: site only) | DRAFT, gear stripped; re-check prices before publishing |
+| Mon Feb 1, 2027 | `1952-topps-mickey-mantle` | 1952 Topps Mantle #311 history and identification (sports, back of queue) | DRAFT, gear stripped; re-check prices before publishing |
+| Wed Feb 3, 2027 | `1952-topps-baseball-cards-price-guide` | 1952 Topps checklist and high numbers (sports) | DRAFT, gear stripped; re-check prices before publishing |
+| Sat Feb 6, 2027 | `1986-fleer-michael-jordan-rookie-fake-vs-real` | Jordan #57 reprints and fakes (sports; unlink filler drafts before publishing) | DRAFT, gear stripped; re-check prices before publishing |
+| Mon Feb 8, 2027 | `1989-upper-deck-ken-griffey-jr-rookie-card-psa-8` | Griffey #1 in PSA 8 (sports) | DRAFT, gear stripped; re-check prices before publishing |
+| Wed Feb 10, 2027 | `1980-topps-rickey-henderson-rookie-card-psa-7` | Henderson #482 in PSA 7 (sports) | DRAFT, gear stripped; re-check prices before publishing |
+
+### Unscheduled (filler: gear, how-to and generic guides)
+
+These stay as drafts with no slot. Gear affiliate blocks were **not** stripped from them; do that before any of them is scheduled.
+
+- `psa-bulk-vs-cgc-bulk-grading-cost-december-2026`
+- `fake-psa-slabs-ebay-authenticity-guarantee-buyer-guide`
+- `star-wars-50th-anniversary-funko-pop-exclusives-guide`
+- `one-piece-card-binder`
+- `raimi-spider-man-lego-sets-2027-collector-guide`
+- `how-to-prepare-pokemon-cards-for-grading`
+- `yahoo-auction-japan-pokemon`
+- `how-to-ship-pokemon-cards`
+- `old-pokemon-cards-worth-money`
+- `japanese-vs-english-pokemon-cards`
+- `best-cheap-vintage-pokemon-cards`
+- `how-to-spot-fake-one-piece-cards`
+- `what-is-a-rookie-card`
+- `psa-vs-sgc-for-sports-cards`
+- `how-to-store-sports-cards`
+- `pokemon-promo-cards-worth-money`
+- `buy-one-piece-cards-from-japan`
+- `japanese-vs-english-one-piece-cards`
+- `modern-vs-vintage-pokemon-cards`
+- `best-way-to-display-graded-sports-cards`
+- `best-sleeves-for-one-piece-cards`
 
 ## 13-week evergreen pipeline: Mon Dec 7, 2026 to Sat Mar 6, 2027 (added Dec 4, 2026)
 

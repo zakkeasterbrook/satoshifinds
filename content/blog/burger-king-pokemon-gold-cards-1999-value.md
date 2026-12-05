@@ -3,7 +3,7 @@ title: "1999 Burger King Pokémon gold cards value: all six, raw and PSA graded"
 description: "What the six 23-karat gold-plated Burger King Pokémon cards from 1999 sold for on eBay to December 2026, why a PSA 9 Charizard sells for about 45 times a loose one, what came in the box, and the story of the 1999 Poké Ball recall."
 seoTitle: "1999 Burger King Gold Pokémon Cards Value (Charizard PSA 9)"
 seoDescription: "A loose 1999 Burger King gold Charizard sold for a $35 median on eBay to Dec 4, 2026; complete with Poké Ball $69; PSA 9 $1,588. All six gold cards priced."
-date: "2027-03-06"
+date: "2027-01-02"
 author: "Satoshi"
 draft: true
 category: "pokemon"
@@ -72,7 +72,6 @@ The gold cards came in a different Poké Ball with a button, per Bulbapedia. We 
 2. **Look at the gold under light.** Scratches, dents and wear on the plastic cover lower the grade and the price.
 3. **Buy graded for a high-grade Charizard.** At $1,500+ for a PSA 9, check the certificate number on PSA's site; our guide to [verifying PSA-graded cards](/blog/how-to-verify-psa-graded-pokemon-cards-before-buying) shows how.
 4. **Watch out for lots.** Many listings are sets of six or pairs. Divide the price by the number of cards before comparing.
-5. **Display it safely.** A loose gold card needs a [magnetic holder for thick cards]({{AFFILIATE:AMAZON:https://www.amazon.com/s?k=thick+card+magnetic+holder}}); measure the card's thickness first.
 
 For other promos, see our guide to [Pokémon promo cards worth money](/blog/pokemon-promo-cards-worth-money).
 

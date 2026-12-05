@@ -3,7 +3,7 @@ title: "The most valuable retired LEGO Star Wars UCS sets, by eBay sales: 21 set
 description: "What 21 retired LEGO Star Wars Ultimate Collector Series sets sold for sealed on eBay to December 4, 2026, against what they cost new, from a $39.99 Naboo Starfighter now worth $2,200 to the UCS sets that never beat retail."
 seoTitle: "Most Valuable Retired LEGO Star Wars UCS Sets (2026)"
 seoDescription: "Retired LEGO Star Wars UCS sets ranked by sealed eBay sales to Dec 4, 2026: Death Star II $3,074, Darth Maul $2,747, Naboo Starfighter $2,200 (55x retail). All 21 dated."
-date: "2027-02-25"
+date: "2027-01-23"
 author: "Satoshi"
 draft: true
 category: "other"
@@ -66,7 +66,7 @@ Size alone does not decide it. The 187-piece Naboo Starfighter outsells the 4,78
 
 ## A set to watch: the 75192 Millennium Falcon
 
-Brickset lists the current **75192 Millennium Falcon** (2017, 7,541 pieces, **$849.99**) with an exit date of **December 31, 2026**. Brickset's exit dates are its own estimates, not LEGO announcements, and the 75192's long run is the pattern that kept the R2-D2 and Red Five X-wing close to retail. If you want one to build, buying before it leaves shelves is the straightforward route: [75192 on Amazon]({{AFFILIATE:AMAZON:https://www.amazon.com/s?k=lego+75192+millennium+falcon}}).
+Brickset lists the current **75192 Millennium Falcon** (2017, 7,541 pieces, **$849.99**) with an exit date of **December 31, 2026**. Brickset's exit dates are its own estimates, not LEGO announcements, and the 75192's long run is the pattern that kept the R2-D2 and Red Five X-wing close to retail.
 
 ## What to check before you buy a retired set
 
@@ -74,7 +74,6 @@ Brickset lists the current **75192 Millennium Falcon** (2017, 7,541 pieces, **$8
 - **Box condition.** Sellers note dents and shelf wear; "new in dented box" Blockade Runners still sold near the median, but a crushed box is worth asking about.
 - **Completeness of built sets.** Used sets sold for far less (complete, built Darth Maul busts went for $1,050 to $1,650 in 2026) and need the stand, the plaque and the instructions to sell well.
 - **Local pickup only.** Some big UCS boxes sell as local pickup; a Blockade Runner listed for pickup in Los Angeles was recorded at $4,444 in March 2026, far above the others, which is why we use medians.
-- **Ship it boxed and padded.** For storage, a [box protector]({{AFFILIATE:AMAZON:https://www.amazon.com/s?k=lego+box+protector}}) keeps corners sharp.
 
 More LEGO history: the story of LEGO before it was LEGO, in our post on [the first LEGO sets and Automatic Binding Bricks](/blog/first-lego-sets-automatic-binding-bricks-history).
 

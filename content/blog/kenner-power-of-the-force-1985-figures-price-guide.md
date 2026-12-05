@@ -3,7 +3,7 @@ title: "Kenner Power of the Force (1985) figures price guide: Yak Face, Anakin a
 description: "Dated LCG Auctions results for carded 1985 Kenner Star Wars Power of the Force figures, from $66 to $22,206: why Yak Face and Anakin lead, what an AFA 85 figure sells for, and what the coins and clear bubbles do to the price."
 seoTitle: "Kenner Power of the Force 1985 Figures Price Guide (POTF)"
 seoDescription: "A carded POTF Yak Face in AFA 85 sold for $15,168 at LCG Auctions in March 2026. A Darth Vader in AFA 85 sold for $1,774. Dated results for the last Kenner figures."
-date: "2026-12-29"
+date: "2026-12-26"
 author: "Satoshi"
 draft: true
 category: "other"
@@ -87,7 +87,6 @@ Most of these grades carry a **"y"** (as in AFA 85y), which marks a yellowed bub
 2. **Read the grade and the subgrades.** AFA grades the card, bubble and figure separately. A "y" means a yellowed bubble, which is normal for POTF.
 3. **Look for a punched or unpunched hang tab, and price stickers.** LCG's descriptions call out both, and its top Yak Face lots were unpunched with no sticker.
 4. **Ask about loose accessories.** For loose figures, reproduction weapons are common. Our guide to [spotting reproduction vintage Kenner figures and weapons](/blog/how-to-spot-reproduction-vintage-kenner-star-wars) covers the tests.
-5. **Store it flat** in an [acrylic case]({{AFFILIATE:AMAZON:https://www.amazon.com/s?k=vintage+star+wars+carded+figure+acrylic+case}}) away from light.
 
 For the first figures, see our [1978 Kenner 12-back price guide](/blog/vintage-kenner-star-wars-figures-price-guide).
 

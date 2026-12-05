@@ -3,7 +3,7 @@ title: "The biggest collectibles sales of 2026: a $16.49M Pikachu, a $15M Superm
 description: "Every big collectibles sale of 2026 we could verify, from the $16,492,000 PSA 10 Pikachu Illustrator to a $3M sealed Super Mario Bros. and a $713,700 One Piece trophy card. Sources and dates for each."
 seoTitle: "Biggest Collectibles Sales of 2026 | Satoshi Finds"
 seoDescription: "The biggest collectibles sales of 2026, verified: a $16.49M Pikachu Illustrator, $15M Action Comics #1, $14.55M Black Strat and hobby records."
-date: "2026-12-20"
+date: "2026-12-19"
 updated: "2026-12-20"
 suggestedPublishDate: "2026-12-20"
 draft: true
@@ -79,8 +79,7 @@ You will not be bidding on any of these, but the same tools apply at $50 as at $
 1. **Look at the smaller records too.** A PSA 10 Fortnite card sold for $27,500 in November; see our [Fortnite rarities piece](/blog/fortnite-rarest-items-pirate-token-odds-peely-card). And if you are thinking of grading your own cards, run the [PSA Bulk vs CGC Bulk cost math](/blog/psa-bulk-vs-cgc-bulk-grading-cost-december-2026) first.
 2. **Look up sold prices, not asking prices.** Our [eBay sold listings guide](/blog/how-to-value-pokemon-cards-ebay-sold-listings) shows how. [eBay's sold results]({{EBAY_SOLD:PSA 10 Pikachu}}) for a card are the honest number.
 3. **Check the slab.** Fake labels with real cert numbers turned up on eBay this month. Read our [fake PSA slab guide](/blog/fake-psa-slabs-ebay-authenticity-guarantee-buyer-guide) before you buy graded.
-4. **Protect what you own.** A [magnetic one-touch case]({{AFFILIATE:ULTRAPRO:https://ultrapro.com/products/one-touch-x-for-sleeved-cards}}) for raw cards, a [graded card box]({{AFFILIATE:BCW:https://www.bcwsupplies.com/graded-trading-card-box}}) for slabs.
-5. **Shop graded with a guarantee.** eBay's Authenticity Guarantee covers graded cards over $200 for US buyers; browse [graded Pokémon cards with the guarantee]({{EBAY:PSA 10 Pokemon authenticity guarantee}}).
+4. **Shop graded with a guarantee.** eBay's Authenticity Guarantee covers graded cards over $200 for US buyers; browse [graded Pokémon cards with the guarantee]({{EBAY:PSA 10 Pokemon authenticity guarantee}}).
 
 ## Biggest sales of 2026 FAQ
 

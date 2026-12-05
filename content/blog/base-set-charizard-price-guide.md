@@ -3,7 +3,7 @@ title: "Base Set Charizard price guide: Unlimited, Shadowless and 1st Edition, g
 description: "What the 1999 Base Set Charizard #4 sold for on eBay to December 4, 2026, raw and in every common grade, for Unlimited, Shadowless and 1st Edition, with each sale dated."
 seoTitle: "Base Set Charizard Price Guide by Grade (2026)"
 seoDescription: "Base Set Charizard sold for about $340 raw and $32,600 in PSA 10 (Unlimited) on eBay to Dec 4, 2026. Shadowless and 1st Edition by grade, every sale dated."
-date: "2026-12-09"
+date: "2027-01-27"
 author: "Satoshi"
 draft: true
 category: "pokemon"
@@ -107,7 +107,6 @@ So a PSA 8 Unlimited costs about the same as a raw Shadowless, and a PSA 8 Shado
 
 ## How should you protect one?
 
-A raw Charizard worth hundreds of dollars belongs in a penny sleeve and a top loader at minimum; a graded one in a slab sleeve or a case that blocks UV. Our [sleeves and top loaders guide](/blog/best-card-sleeves-and-top-loaders-for-pokemon-cards) and [display case guide](/blog/best-display-cases-for-graded-pokemon-cards) compare makers' specs. For a raw card you plan to grade, follow PSA's packing rules: semi-rigid holders, not top loaders, per [PSA's shipping guide](https://www.psacard.com/info/shipguide). [Ultra PRO's graded card sleeves]({{AFFILIATE:ULTRAPRO:https://ultrapro.com/products/graded-card-resealable-sleeves-100ct}}) and [BCW top loaders]({{AFFILIATE:BCW:https://www.bcwsupplies.com/3x4-topload-card-holder}}) are inexpensive.
 
 ```youtube
 id: JPU2ToBJWRw

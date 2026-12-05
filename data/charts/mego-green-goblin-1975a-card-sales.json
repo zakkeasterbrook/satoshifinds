@@ -1,0 +1,28 @@
+{
+ "post": "mego-green-goblin-1975a-card-value",
+ "name": "mego-green-goblin-1975a-card-sales",
+ "type": "bar",
+ "title": "Mego Green Goblin on the 1975A card: the two graded copies sold",
+ "subtitle": "Both sold at Hake's. Prices include buyer's premium.",
+ "unit": "usd",
+ "bars": [
+  {
+   "label": "AFA 80+, Jul 27, 2022",
+   "value": 76700
+  },
+  {
+   "label": "AFA 80, Nov 18, 2026",
+   "value": 114000,
+   "highlight": true
+  }
+ ],
+ "source": "Sources: Hake's lot page (2022, 18% premium included); Hake's on X, Nov 19, 2026 ($114,000).",
+ "note": "The only two examples AFA had graded when the 2026 lot was catalogued, per Hake's.",
+ "alt": "Bar chart of the two AFA-graded Mego Green Goblin figures on the 1975A card sold at Hake's: AFA 80+ for $76,700 on July 27, 2022, and AFA 80 for $114,000 on November 18, 2026.",
+ "caption": "Original chart by Satoshi Finds, drawn from the figures and sources in this article.",
+ "data_sources": [
+  "https://payment.hakes.com/Auction/ItemDetail/260917/MEGO-WGSH-GREEN-GOBLIN-ON-RARE-1975-A-CARD-AFA-80-NM-POP-1-OF-1",
+  "https://x.com/HakesAuctions/status/2123521844930039850"
+ ],
+ "png": true
+}

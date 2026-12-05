@@ -3,7 +3,7 @@ title: "How to spot a fake Pokémon Game Boy cartridge: Red, Blue, Gold, Crystal
 description: "The checks that actually separate real and fake Pokémon Game Boy, Game Boy Color and Game Boy Advance carts, the shortcuts that no longer work, and what genuine loose carts sold for."
 seoTitle: "How to Spot a Fake Pokémon Game Boy Cartridge"
 seoDescription: "Real vs fake Pokémon Red, Gold, Crystal, Emerald and FireRed: shell, label, battery and board checks, myths to ignore, and Dec 2026 prices of real carts."
-date: "2026-12-08"
+date: "2026-12-23"
 author: "Satoshi"
 draft: true
 category: "other"
@@ -86,7 +86,7 @@ If a listing for a "genuine" Emerald or Crystal is far below those numbers, ask 
 - **Compare against a reference.** Game Verifying and Retro Game Index both link board photos; compare the whole board, not one code.
 - **Ask about the battery.** A replaced battery in Ruby, Sapphire, Emerald, Gold, Silver or Crystal is common and not a sign of a fake, but Retro Game Index notes that a replacement battery or shell "needs explanation".
 - **Pay with buyer protection** and keep the listing photos. If the cart that arrives does not match, you have evidence.
-- **Opening the cart is the surest check**, Game Verifying says. Game Boy Advance carts use a tri-wing screw, per iMore; a [tri-wing screwdriver is inexpensive on Amazon]({{AFFILIATE:AMAZON:https://www.amazon.com/s?k=tri+wing+screwdriver+game+boy+advance}}). Only open a cart you own, and check with the seller first if you are still within a return window.
+- **Opening the cart is the surest check**, Game Verifying says. Game Boy Advance carts use a tri-wing screw, per iMore; a tri-wing screwdriver opens them. Only open a cart you own, and check with the seller first if you are still within a return window.
 
 [Search loose Pokémon Emerald on eBay]({{EBAY:Pokemon Emerald Game Boy Advance authentic}}) | [Pokémon Crystal]({{EBAY:Pokemon Crystal Game Boy Color authentic}}) | [Pokémon Red]({{EBAY:Pokemon Red Game Boy authentic cartridge}})
 

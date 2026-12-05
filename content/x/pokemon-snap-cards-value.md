@@ -2,7 +2,7 @@
 slug: "pokemon-snap-cards-value"
 url: "https://satoshifinds.org/blog/pokemon-snap-cards-value"
 article: "content/blog/pokemon-snap-cards-value.md"
-articleDate: "2026-12-21"
+articleDate: "2026-12-05"
 status: "ready, not posted (article live Dec 5, 2026; posting still needs the owner's OK)"
 ---
 

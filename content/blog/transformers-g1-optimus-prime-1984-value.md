@@ -3,7 +3,7 @@ title: "Transformers G1 Optimus Prime (1984): what the original toy is worth, th
 description: "A price guide to the original 1984 Hasbro Transformers Optimus Prime: dated eBay sales for boxed and graded copies, auction records, how to tell the earliest version from later molds, and how to deal with reproduction parts."
 seoTitle: "1984 G1 Optimus Prime Value: Price Guide and Repro Parts"
 seoDescription: "1984 G1 Optimus Prime value: boxed copies sold for a $450 median on eBay in late 2026; graded copies $5,711 to $23,342. Early vs later molds and repro parts."
-date: "2027-02-23"
+date: "2026-12-07"
 author: "Satoshi"
 draft: true
 category: "other"

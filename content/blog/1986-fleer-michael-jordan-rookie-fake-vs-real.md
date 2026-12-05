@@ -3,7 +3,7 @@ title: "1986 Fleer Michael Jordan rookie #57: how to spot reprints and fakes, an
 description: "The checks CGC, PSA and dealers use to tell a real 1986-87 Fleer Michael Jordan #57 from a counterfeit, the official 1996 reprints and the sticker that get mistaken for it, and dated eBay prices by grade to December 4, 2026."
 seoTitle: "1986 Fleer Jordan Rookie: Fake vs Real, Prices (2026)"
 seoDescription: "How to spot a fake 1986 Fleer Michael Jordan #57: logo, nameplate, print dots, the 1996 Decade of Excellence reprint, fake slabs. Real raw copies sold for a $5,075 median to Dec 2, 2026."
-date: "2027-03-02"
+date: "2027-02-06"
 author: "Satoshi"
 draft: true
 category: "sports-cards"

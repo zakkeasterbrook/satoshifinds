@@ -3,7 +3,7 @@ title: "1952 Topps baseball cards price guide: the checklist, the high numbers, 
 description: "A collector's guide to the 1952 Topps baseball set: the six series and the high-number checklist, why condition is everything, and dated eBay prices for commons and stars from PSA 1 to PSA 5."
 seoTitle: "1952 Topps Baseball Cards Price Guide (2026 Prices)"
 seoDescription: "1952 Topps baseball cards price guide: the 407-card checklist by series, why high numbers 311-407 cost more, and dated eBay prices for commons and stars."
-date: "2027-02-10"
+date: "2027-02-03"
 author: "Satoshi"
 draft: true
 category: "sports-cards"
@@ -87,7 +87,6 @@ Medians of up to five recent PSA-graded eBay sales per cell on PriceCharting, re
 1. **Decide on low or high numbers first.** A full low-number run is affordable in low grade; the high numbers are where the budget goes. PriceCharting's set page put its ungraded guide for a complete set at **$104,397.26** on December 4, 2026, a guide figure rather than a sale.
 2. **Buy stars graded.** For anything over a few hundred dollars, a slab from a major grader takes authenticity out of the question. Look up the certificate number on the grader's site.
 3. **Compare dated sales, not asking prices.** Our guide to [eBay sold listings](/blog/how-to-value-pokemon-cards-ebay-sold-listings) explains how; it is written for Pokémon, but the method is the same.
-4. **Store them flat and sleeved.** See [how to store sports cards](/blog/how-to-store-sports-cards). At 2⅝ × 3¾ inches, 1952 Topps cards are larger than a modern 2½ × 3½ card, so check the listed size before buying sleeves; [BCW's sleeve range]({{AFFILIATE:BCW:https://www.bcwsupplies.com/card-sleeves}}) lists dimensions for each product.
 
 ```youtube
 id: VEZ96X4-lNk

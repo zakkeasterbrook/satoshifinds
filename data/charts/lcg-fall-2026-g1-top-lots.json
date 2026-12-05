@@ -1,0 +1,23 @@
+{
+ "post": "lcg-fall-2026-g1-transformers-auction-results",
+ "name": "lcg-fall-2026-g1-top-lots",
+ "type": "bar",
+ "png": true,
+ "title": "LCG Fall Premier 2026: top sealed G1 Transformers",
+ "subtitle": "Closed November 15, 2026. Prices include buyer's premium.",
+ "unit": "usd",
+ "bars": [
+  {"label": "Devastator gift set, AFA 90", "value": 82853, "highlight": true},
+  {"label": "Megatron, AFA 80", "value": 36695},
+  {"label": "Skywarp w/ rubsign, AFA 85", "value": 16886},
+  {"label": "Motormaster, AFA 85", "value": 14298},
+  {"label": "Sludge, AFA 85", "value": 10486},
+  {"label": "Blurr w/ poster, AFA 80+", "value": 9758},
+  {"label": "Slag, AFA 85", "value": 8666}
+ ],
+ "source": "Source: LCG Auctions lot pages, 2026 Fall Premier Auction, read December 5, 2026. Rounded to the dollar.",
+ "note": "LCG states that prices shown include buyer's premium.",
+ "alt": "Bar chart of the top sealed G1 Transformers at LCG's Fall Premier Auction, closed November 15, 2026: Devastator gift set AFA 90 $82,853; Megatron AFA 80 $36,695; Skywarp AFA 85 $16,886; Motormaster AFA 85 $14,298; Sludge AFA 85 $10,486; Blurr with poster AFA 80+ $9,758; Slag AFA 85 $8,666.",
+ "caption": "Original chart by Satoshi Finds, drawn from the figures and sources in this article.",
+ "data_sources": ["https://auction.lcgauctions.com/bids/bidplace?itemid=3422", "https://auction.lcgauctions.com/bids/bidplace?itemid=3423"]
+}

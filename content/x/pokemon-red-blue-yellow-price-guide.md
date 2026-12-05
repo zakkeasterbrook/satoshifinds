@@ -2,7 +2,7 @@
 slug: "pokemon-red-blue-yellow-price-guide"
 url: "https://satoshifinds.org/blog/pokemon-red-blue-yellow-price-guide"
 article: "content/blog/pokemon-red-blue-yellow-price-guide.md"
-articleDate: "2026-12-07"
+articleDate: "2026-12-05"
 status: "ready, not posted (article live Dec 5, 2026; posting still needs the owner's OK)"
 ---
 

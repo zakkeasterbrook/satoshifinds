@@ -3,7 +3,7 @@ title: "Rare cards under $300: the 1980 Topps Rickey Henderson rookie card #482 
 description: "Why the 1980 Topps Rickey Henderson #482 is the key rookie of its set, what it sells for in every grade to December 4, 2026, how the PSA population is spread, and why the price jumps tenfold between PSA 8 and PSA 9."
 seoTitle: "1980 Topps Rickey Henderson Rookie Card Value (2026)"
 seoDescription: "1980 Topps Rickey Henderson rookie card value: PSA 7 sold for a $170 median on eBay to Dec 4, 2026; PSA 8 $362, PSA 9 $4,014. Every grade dated, plus pop counts."
-date: "2027-02-17"
+date: "2027-02-10"
 author: "Satoshi"
 draft: true
 category: "sports-cards"
@@ -77,7 +77,6 @@ Those numbers explain the price curve. More than **half** of all PSA copies sit 
 - **The cert number.** Look it up on PSA's site and compare the image. See our guide to [fake PSA slabs](/blog/fake-psa-slabs-ebay-authenticity-guarantee-buyer-guide).
 - **PSA vs SGC.** On this card, SGC 9 copies sold for about $2,200 to $2,500, against about $4,000 for PSA 9; our [PSA vs SGC guide](/blog/psa-vs-sgc-for-sports-cards) explains the difference.
 
-Keep it in a [graded card box]({{AFFILIATE:ULTRAPRO:https://ultrapro.com/products/graded-card-box-for-toploaders-one-touch}}) or out of direct sun on a shelf; our guide to [storing sports cards](/blog/how-to-store-sports-cards) covers the rest. If you want the other affordable graded rookie in this series, see the [1989 Upper Deck Ken Griffey Jr.](/blog/1989-upper-deck-ken-griffey-jr-rookie-card-psa-8)
 
 ```youtube
 id: j7AVBwfCZy4

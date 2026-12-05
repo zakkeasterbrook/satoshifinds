@@ -3,7 +3,7 @@ title: "How to spot reproduction vintage Kenner Star Wars figures and weapons"
 description: "Why reproduction weapons, capes and variant figures flood the vintage Kenner Star Wars market, the float, drop and light tests and their limits, and how bootlegs differ from fakes, with dated auction results."
 seoTitle: "How to Spot Reproduction Vintage Kenner Star Wars Weapons"
 seoDescription: "A double-telescoping saber Ben Kenobi sold for $105,182; a regular one in the same grade, $4,554. That gap is why fakes exist. The float, drop and light tests, and their limits."
-date: "2027-03-03"
+date: "2027-01-13"
 author: "Satoshi"
 draft: true
 category: "other"
@@ -75,7 +75,6 @@ The difference is honesty. A bootleg sold as a bootleg is a collectible in its o
 4. **Use the tests together**, and expect exceptions.
 5. **For high-value carded figures, buy graded, with a return policy.** AFA, CAS and UKG grade and case carded figures (all three appear in the results above). Read the label and the subgrades, and ask what the seller knows about the figure's history.
 6. **Keep repros apart.** If you buy repro parts to compare, store them away from your originals.
-7. **Protect what you have.** Loose figures and their weapons store well in [small parts organizers]({{AFFILIATE:AMAZON:https://www.amazon.com/s?k=small+parts+organizer+action+figures}}); carded figures in an [acrylic case]({{AFFILIATE:AMAZON:https://www.amazon.com/s?k=vintage+star+wars+carded+figure+acrylic+case}}).
 
 [Vintage Kenner Star Wars sold results]({{EBAY_SOLD:vintage kenner star wars original weapon}}) | [Current listings]({{EBAY:vintage kenner star wars original weapon}})
 

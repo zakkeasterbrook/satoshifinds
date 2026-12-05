@@ -3,7 +3,7 @@ title: "Rare cards under $300: the 1989 Upper Deck Ken Griffey Jr. rookie card #
 description: "Why the 1989 Upper Deck Ken Griffey Jr. #1 is the card that changed the hobby, what it sells for in every grade to December 4, 2026, and why PSA 8 is the sweet spot under $300."
 seoTitle: "1989 Upper Deck Ken Griffey Jr. Rookie Card: PSA 8 Value"
 seoDescription: "The 1989 Upper Deck Ken Griffey Jr. #1 rookie card sold for a $150 median in PSA 8 on eBay to Dec 4, 2026. Every grade dated, the history, and what to check."
-date: "2027-01-23"
+date: "2027-02-08"
 author: "Satoshi"
 draft: true
 category: "sports-cards"
@@ -81,12 +81,6 @@ Medians of the five most recent eBay sold rows per cell, recorded by PriceCharti
 1. **Check the certificate number** on PSA's site and match the photo to the slab you are buying; our guide to [verifying a PSA slab](/blog/how-to-verify-psa-graded-pokemon-cards-before-buying) shows how.
 2. **Check the back.** The hologram was Upper Deck's anti-counterfeiting feature; ask for a photo of the slab's back.
 3. **Compare like with like.** A PSA 8 sale is a comp for a PSA 8, not for an SGC 8 or a BGS 8.5.
-4. **Store the slab** upright in a graded-card box; our [display cases guide](/blog/best-display-cases-for-graded-pokemon-cards) covers the options.
-
-```product-gallery
-ids: bcw-graded-box, ultra-pro-graded-sleeves-100
-title: Store a graded card
-```
 
 ```youtube
 id: blubWCynnQY

@@ -3,7 +3,7 @@ title: "1977 Topps Star Wars cards: price guide for Luke, Vader, Leia, Han and t
 description: "What the key 1977 Topps Star Wars cards sold for on eBay to December 4, 2026, raw and graded, plus how the five color series work and how to tell the C-3PO error from the corrected card."
 seoTitle: "1977 Topps Star Wars Cards Price Guide (2026)"
 seoDescription: "1977 Topps Star Wars #1 Luke Skywalker sold for a $6,300 median in PSA 8 on eBay to Dec 4, 2026. Vader, Leia, Han and C-3PO error prices by grade, dated."
-date: "2026-12-22"
+date: "2027-01-11"
 author: "Satoshi"
 draft: true
 category: "other"
@@ -85,7 +85,6 @@ PriceCharting groups both versions on one page, and most PSA 7 and PSA 8 titles 
 
 Do the arithmetic before you send one in. A raw Han Solo sold for a median of $9.25; a PSA 8 for about $1,000. That gap looks tempting, but most raw cards do not grade 8: PSA's article quotes a set builder saying that from a box of more than 250 cards, "you're lucky if you can find maybe 10 that will grade high." Price the likely outcome (often a 5 to 7 on a card that has been handled since 1977), not the best one. Our guide to [whether grading is worth it](/blog/is-grading-pokemon-cards-worth-it) walks through the method; it is written for Pokémon cards but the arithmetic is identical. To read how many copies exist at each grade, see [how to read PSA population reports](/blog/how-to-read-psa-population-reports).
 
-**For storage**, a 1977 card is a standard 2.5 × 3.5 inch card and fits standard penny sleeves and 3 × 4 inch top loaders; our [sleeves and top loaders guide](/blog/best-card-sleeves-and-top-loaders-for-pokemon-cards) compares makers' specs. [BCW top loaders]({{AFFILIATE:BCW:https://www.bcwsupplies.com/3x4-topload-card-holder}}) and [Ultra PRO penny sleeves]({{AFFILIATE:ULTRAPRO:https://ultrapro.com/products/100ct-penny-sleeves-2-5-x-3-5-soft-trading-card-protectors}}) are the inexpensive basics.
 
 ```youtube
 id: -n-5W16VZkw

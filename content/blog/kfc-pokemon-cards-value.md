@@ -3,7 +3,7 @@ title: "KFC Pokémon cards value: the 1998 US Kids' Meal cards and the 2021 Indo
 description: "What the seven 1998 KFC Pokémon cards and the eight 2021 KFC Indonesia promos sell for raw, in PSA 9 and in PSA 10, from dated eBay sales to December 4, 2026, with the promotion's history from Nintendo's own press release."
 seoTitle: "KFC Pokémon Cards Value: 1998 USA and 2021 Indonesia"
 seoDescription: "A 1998 KFC Charizard sold for a $3,000 median in PSA 10 on eBay to Dec 4, 2026; raw, $160. Every 1998 and 2021 KFC Pokémon card priced, with sources."
-date: "2026-12-28"
+date: "2027-01-04"
 author: "Satoshi"
 draft: true
 category: "pokemon"
@@ -75,7 +75,6 @@ Source: eBay sold rows on PriceCharting's [Pokemon Promo](https://www.pricechart
 
 1. **Know which KFC set it is.** Listings often just say "KFC Pokémon card". The 1998 cards are numbered with Pokédex numbers (Dragonite is 149, Charizard 6); the 2021 cards are TCG promos with an SM-P or S-P number.
 2. **Check graded copies.** Look up the certification number on the grader's site; our [graded-card verification guide](/blog/how-to-verify-psa-graded-pokemon-cards-before-buying) explains how.
-3. **Protect them.** A penny sleeve and a rigid holder keep corners intact: Ultra PRO [penny sleeves]({{AFFILIATE:ULTRAPRO:https://ultrapro.com/products/100ct-penny-sleeves-2-5-x-3-5-soft-trading-card-protectors}}) and BCW [toploaders]({{AFFILIATE:BCW:https://www.bcwsupplies.com/toploaders}}). Measure a 1998 card before you buy holders; we have not confirmed that it is standard trading-card size.
 
 ## What we could not verify
 

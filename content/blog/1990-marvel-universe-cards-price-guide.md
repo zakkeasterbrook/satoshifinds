@@ -3,7 +3,7 @@ title: "1990 Marvel Universe cards price guide: the holograms, Spider-Man, Stan 
 description: "What the key cards from Impel's 1990 Marvel Universe set sell for raw, in PSA 9 and in PSA 10, from dated eBay sales to December 4, 2026, with the set's history from PSA and what to know before grading."
 seoTitle: "1990 Marvel Universe Cards Price Guide (Impel)"
 seoDescription: "A 1990 Marvel Universe Cosmic Spider-Man hologram sold for an $808 median in PSA 9 to Dec 4, 2026; Spider-Man #29 PSA 10, $2,100. Key cards, sources."
-date: "2027-01-02"
+date: "2026-12-28"
 author: "Satoshi"
 draft: true
 category: "other"
@@ -66,7 +66,7 @@ caption: Seth reviews the 1990 Impel Marvel set card by card, a good way to see 
 
 Only for clean, well-centered copies. The gap between raw and PSA 10 is huge, but the PSA 9 prices are much lower: a Stan Lee went from $5.99 raw to $59.79 in PSA 9 and $490 in PSA 10. If a card grades 9 instead of 10, the grading fee can take most of the gain. Use the checks in our [grading-prep guide](/blog/how-to-prepare-pokemon-cards-for-grading), which apply to any 1990s card: centering, corners, edges and surface under a light. Our [PSA vs CGC vs TAG comparison](/blog/psa-vs-cgc-vs-tag-grading-pokemon-cards) covers the graders.
 
-To keep raw cards safe while you sort them, use penny sleeves and rigid holders: Ultra PRO [penny sleeves]({{AFFILIATE:ULTRAPRO:https://ultrapro.com/products/100ct-penny-sleeves-2-5-x-3-5-soft-trading-card-protectors}}) and BCW [3x4 toploaders]({{AFFILIATE:BCW:https://www.bcwsupplies.com/3x4-topload-card-holder}}). For more Marvel, see our [Amazing Spider-Man #300 value guide](/blog/amazing-spider-man-300-value).
+For more Marvel, see our [Amazing Spider-Man #300 value guide](/blog/amazing-spider-man-300-value).
 
 ## What we could not verify
 

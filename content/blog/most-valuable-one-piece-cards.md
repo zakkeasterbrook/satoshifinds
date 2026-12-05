@@ -3,7 +3,7 @@ title: "The most valuable One Piece cards: a dated list of what actually sold, f
 description: "The most valuable One Piece cards by recorded sales to December 4, 2026: the prize and trophy cards at the top, then the ten pack cards with the highest PSA 10 eBay medians, and how much grading added to each."
 seoTitle: "Most Valuable One Piece Cards (Dated Sales, 2026)"
 seoDescription: "The most valuable One Piece cards by real sales: a $713,700 trophy card, then the red Luffy OP13-118 at $32,000 in PSA 10. Dated list of ten pack cards."
-date: "2027-02-08"
+date: "2026-12-16"
 author: "Satoshi"
 draft: true
 category: "one-piece"
@@ -67,7 +67,6 @@ Divide the PSA 10 median by the ungraded median and you get a rough "grading pre
 - **Not complete.** We checked the cards most often named as One Piece's top sellers. A card we didn't check could belong on the list.
 - **Not permanent.** Prices in this hobby move quickly. Check the dated sales above against today's sold listings before you act on them.
 
-**Protect anything near the top of this list.** A PSA 10 One Piece card belongs in a display or graded box, not loose in a drawer: see [the best display cases for graded cards](/blog/best-display-cases-for-graded-pokemon-cards) or an [Ultra PRO graded card box]({{AFFILIATE:ULTRAPRO:https://ultrapro.com/products/graded-card-box-for-toploaders-one-touch}}).
 
 ```youtube
 id: V3lqF_K7WsQ

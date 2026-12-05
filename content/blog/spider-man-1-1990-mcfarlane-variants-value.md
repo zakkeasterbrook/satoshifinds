@@ -3,7 +3,7 @@ title: "Spider-Man #1 (1990, McFarlane) value: every cover variant, raw and CGC 
 description: "What each version of Todd McFarlane's 1990 Spider-Man #1 sold for on eBay to December 2026, from a $12 green copy to a $3,350 Platinum in CGC 9.8, how to tell the eight versions apart, and why a silver copy is not a Platinum."
 seoTitle: "Spider-Man #1 1990 Value: Every Variant, Platinum to Gold UPC"
 seoDescription: "Spider-Man #1 (1990) Platinum Edition in CGC 9.8 sold for a $3,350 median on eBay to Nov 2026; Gold UPC $1,925; the green cover $100. How to tell all eight versions apart."
-date: "2027-03-04"
+date: "2026-12-14"
 author: "Satoshi"
 draft: true
 category: "other"
@@ -70,7 +70,6 @@ GoCollect warns that some sellers "incorrectly and deliberately" describe the co
 2. **For the Platinum, look at the spine.** Recalled Comics says color breaks along the spine are common because of the cover stock.
 3. **Bagged copies:** a "sealed in bag" copy is a different item from one with the bag removed. Ask which you are buying.
 4. **Compare like with like.** A signed copy, a CBCS copy or a Signature Series label sells on its own scale; we left them out.
-5. **Store it right.** Comics need [current-size bags and boards]({{AFFILIATE:BCW:https://www.bcwsupplies.com/current-comic-book-bag-board}}) and BCW's [comic storage supplies]({{AFFILIATE:BCW:https://www.bcwsupplies.com/comic-supplies}}).
 
 For McFarlane's run before this one, see our [Amazing Spider-Man #300 value guide](/blog/amazing-spider-man-300-value).
 

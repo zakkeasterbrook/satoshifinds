@@ -3,7 +3,7 @@ title: "Nintendo 64 games price guide: the most valuable N64 games, loose and bo
 description: "What the most valuable US Nintendo 64 games sold for on eBay to December 4, 2026, cartridge only and complete in box, from the $1,400 Blockbuster-only ClayFighter: Sculptor's Cut to Conker, Paper Mario and Majora's Mask, plus how to spot a reproduction cart."
 seoTitle: "Nintendo 64 Games Price Guide: Most Valuable N64 Games (2026)"
 seoDescription: "ClayFighter: Sculptor's Cut loose carts sold for a $1,400 median on eBay to Dec 3, 2026. Bomberman 64: The Second Attack $320, Conker $167. Boxed prices and repro checks."
-date: "2026-12-24"
+date: "2027-01-06"
 author: "Satoshi"
 draft: true
 category: "other"
@@ -80,8 +80,7 @@ RetroSnag notes that a replaced save battery on an otherwise genuine board is no
 
 - **Ask for photos of the back label and the board** on anything over about $100.
 - **Check the region.** Japanese N64 carts have a different shell shape and will not fit a US console without an adapter, Game Quest notes. A PAL copy is not a fake, but it is a different (usually cheaper) item.
-- **Boxed copies:** check that the box, manual and any inserts match the game and region. Box protectors are cheap compared with a crushed box.
-- **Protect it.** A loose cart goes in a [cartridge case]({{AFFILIATE:AMAZON:https://www.amazon.com/s?k=n64+cartridge+case}}); a boxed game in a [box protector]({{AFFILIATE:AMAZON:https://www.amazon.com/s?k=n64+box+protector}}).
+- **Boxed copies:** check that the box, manual and any inserts match the game and region.
 
 For handheld Pokémon games, see our [Game Boy Advance Pokémon price guide](/blog/pokemon-gba-games-price-guide).
 

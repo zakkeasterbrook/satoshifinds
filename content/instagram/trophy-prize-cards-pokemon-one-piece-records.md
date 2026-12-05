@@ -2,7 +2,7 @@
 slug: "trophy-prize-cards-pokemon-one-piece-records"
 url: "https://satoshifinds.org/blog/trophy-prize-cards-pokemon-one-piece-records"
 article: "content/blog/trophy-prize-cards-pokemon-one-piece-records.md"
-articleDate: "2026-12-12"
+articleDate: "2026-12-05"
 status: "ready, not posted"
 ---
 

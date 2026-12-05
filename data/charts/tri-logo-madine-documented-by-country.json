@@ -1,0 +1,51 @@
+{
+ "post": "tri-logo-general-madine-star-wars",
+ "name": "tri-logo-madine-documented-by-country",
+ "type": "bar",
+ "png": true,
+ "title": "Carded Tri-Logo General Madines documented, by country",
+ "subtitle": "27 documented in Trilogo.info's count (locations as of 2015).",
+ "unit": "count",
+ "bars": [
+  {
+   "label": "France",
+   "value": 6,
+   "highlight": true
+  },
+  {
+   "label": "UK",
+   "value": 6
+  },
+  {
+   "label": "USA",
+   "value": 5
+  },
+  {
+   "label": "Spain",
+   "value": 4
+  },
+  {
+   "label": "Germany",
+   "value": 3
+  },
+  {
+   "label": "Netherlands",
+   "value": 1
+  },
+  {
+   "label": "Singapore",
+   "value": 1
+  },
+  {
+   "label": "Japan",
+   "value": 1
+  }
+ ],
+ "source": "Source: Trilogo.info, General Madine feature, read December 5, 2026.",
+ "note": "A collector census, not a production figure. Trilogo.info thinks more than 30 exist.",
+ "alt": "Bar chart of 27 documented carded Tri-Logo General Madine figures by country, per Trilogo.info: France 6, UK 6, USA 5, Spain 4, Germany 3, Netherlands 1, Singapore 1, Japan 1.",
+ "caption": "Original chart by Satoshi Finds, drawn from the figures and sources in this article.",
+ "data_sources": [
+  "https://www.trilogo.info/features/general-madine/"
+ ]
+}
