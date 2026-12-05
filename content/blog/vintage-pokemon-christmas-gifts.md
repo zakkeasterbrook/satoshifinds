@@ -141,7 +141,7 @@ title: Identify Base Set Unlimited holo Charizard
 
 PSA reported **$650 through Fanatics Collect fixed-price on November 20, 2026**, **$665 eBay auction on November 21** and **$725 eBay fixed-price that day**. These are selected Unlimited PSA 7 results. [PSA Charizard sales reference](https://www.psacard.com/cert/24010471)
 
-Do not compare this with 1st Edition, Shadowless, Base Set 2, Legendary Collection or anniversary reprints. Use our [Base Set Charizard price guide](/blog/base-set-charizard-price-guide) to understand the wider condition and printing differences.
+Do not compare this with 1st Edition, Shadowless, Base Set 2, Legendary Collection or anniversary reprints. Our [English Base Set reference](/blog/english-1st-edition-base-set) explains the printing details to check before comparing copies.
 
 [Compare available Unlimited Charizard PSA 7 listings]({{EBAY:1999 Pokemon Base Set Charizard 4/102 Unlimited Holo PSA 7}}) · [Compare sold examples]({{EBAY_SOLD:1999 Pokemon Base Set Charizard 4/102 Unlimited Holo PSA 7}})
 
