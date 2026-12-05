@@ -1,0 +1,45 @@
+{
+ "post": "pocket-monsters-blue-corocoro-mail-order",
+ "name": "pocket-monsters-blue-sealed-graded-sales",
+ "type": "bar",
+ "png": true,
+ "title": "Sealed, graded Japanese Pocket Monsters Blue: recent sales",
+ "subtitle": "Price paid as shown by each source. Goldin lots include buyer's premium. Dates in the article.",
+ "unit": "usd",
+ "bars": [
+  {
+   "label": "Goldin, PSA 9.4, mail order",
+   "value": 25010,
+   "highlight": true
+  },
+  {
+   "label": "Goldin, VGA 95",
+   "value": 23180
+  },
+  {
+   "label": "eBay, PSA 9.4 \"first print\"",
+   "value": 10255.55
+  },
+  {
+   "label": "eBay, VGA 85 \"CoroCoro Ver\"",
+   "value": 9800
+  },
+  {
+   "label": "Goldin, CGC 9.6, JAN barcode",
+   "value": 5429
+  },
+  {
+   "label": "eBay, VGA 90 qualified",
+   "value": 3805.5
+  }
+ ],
+ "source": "Source: Goldin lot pages; eBay sold listings as recorded by PriceCharting. Read December 5, 2026.",
+ "note": "Past sales, not predictions. Grader, grade and box version differ between bars.",
+ "alt": "Bar chart of sealed graded Japanese Pocket Monsters Blue sales in 2026: Goldin PSA 9.4 mail order $25,010; Goldin VGA 95 $23,180; eBay PSA 9.4 $10,255.55; eBay VGA 85 $9,800; Goldin CGC 9.6 with JAN barcode $5,429; eBay VGA 90 qualified $3,805.50.",
+ "caption": "Original chart by Satoshi Finds, drawn from the figures and sources in this article.",
+ "data_sources": [
+  "https://goldin.co/item/1996-gb-game-boy-pocket-monsters-blue-jpn-video-game-made-in-japan-maii5tqd",
+  "https://goldin.co/item/1996-game-boy-pocket-monsters-blue-jpn-sealed-video-game-vga-mint-9545uuc",
+  "https://www.pricecharting.com/game/jp-gameboy/pokemon-blue"
+ ]
+}

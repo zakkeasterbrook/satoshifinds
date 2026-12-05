@@ -1,0 +1,24 @@
+{
+ "post": "pokemon-red-blue-yellow-box-variants",
+ "name": "rby-sealed-variant-heritage-results",
+ "type": "bar",
+ "png": true,
+ "title": "Sealed US Pokémon games at Heritage, by box variant",
+ "subtitle": "Heritage's own variant labels. Each bar is one sale; grades differ.",
+ "unit": "usd",
+ "bars": [
+  {"label": "Blue, Solid ESRB, 4th production, PSA 9.8", "value": 32500, "highlight": true},
+  {"label": "Yellow, No ESRB, 2nd production, PSA 9.8", "value": 28750},
+  {"label": "Red, Sandshrew, 1st production, PSA 9.0", "value": 11250},
+  {"label": "Yellow, Solid, 4th production, Wata 9.6", "value": 10625},
+  {"label": "Yellow, No ESRB, 2nd production, Wata 9.4", "value": 5250},
+  {"label": "Red, Rattata, 2nd production, Wata 9.0", "value": 5000},
+  {"label": "Red, Rattata, 2nd production, Wata 9.2", "value": 4750},
+  {"label": "Blue, Sandshrew, 2nd production, Wata 9.4", "value": 4500}
+ ],
+ "source": "Source: Heritage Auctions lot titles and prices via PriceCharting sold records. Read December 5, 2026.",
+ "note": "Past sales, not predictions. Grade, not only variant, drives these prices.",
+ "alt": "Bar chart of sealed US Pokémon game sales at Heritage by box variant: Blue solid ESRB PSA 9.8 $32,500; Yellow no ESRB PSA 9.8 $28,750; Red Sandshrew PSA 9.0 $11,250; Yellow solid ESRB Wata 9.6 $10,625; Yellow no ESRB Wata 9.4 $5,250; Red Rattata Wata 9.0 $5,000 and 9.2 $4,750; Blue Sandshrew Blue text Wata 9.4 $4,500.",
+ "caption": "Original chart by Satoshi Finds, drawn from the figures and sources in this article.",
+ "data_sources": ["https://www.pricecharting.com/game/gameboy/pokemon-red", "https://www.pricecharting.com/game/gameboy/pokemon-blue", "https://www.pricecharting.com/game/gameboy/pokemon-yellow"]
+}

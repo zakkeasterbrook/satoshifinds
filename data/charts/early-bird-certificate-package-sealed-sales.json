@@ -1,0 +1,20 @@
+{
+ "post": "kenner-early-bird-certificate-package-1977",
+ "name": "early-bird-certificate-package-sealed-sales",
+ "type": "bar",
+ "png": true,
+ "title": "Sealed Early Bird Certificate Packages at Hake's",
+ "subtitle": "Prices include Hake's buyer's premium.",
+ "unit": "usd",
+ "bars": [
+  {"label": "AFA 85+ NM+ (Mar 16, 2022)", "value": 20905.59, "highlight": true},
+  {"label": "AFA 90 (July 2025)", "value": 18561},
+  {"label": "AFA 85 NM+ (June 2022)", "value": 14278},
+  {"label": "AFA 80 NM (Jan 22, 2025)", "value": 4543}
+ ],
+ "source": "Sources: Hake's lot page (2022, 2025 AFA 80); Antique Trader; Overstreet Access. Read December 5, 2026.",
+ "note": "Each bar is one sale. The Early Bird Mailer Kit with figures is a different, pricier item.",
+ "alt": "Bar chart of sealed Kenner Early Bird Certificate Packages sold at Hake's: AFA 85+ $20,905.59 in March 2022, AFA 90 $18,561 in July 2025, AFA 85 $14,278 in June 2022, AFA 80 $4,543 in January 2025.",
+ "caption": "Original chart by Satoshi Finds, drawn from the figures and sources in this article.",
+ "data_sources": ["https://www.antiquetrader.com/auctions/boba-fett-action-figure-sets-new-world-record", "https://www.overstreetaccess.com/star-wars-early-bird-display-sets-record-at-hakes/"]
+}

@@ -104,7 +104,7 @@ The rows behind those medians:
 
 ## What does a sealed copy sell for?
 
-Sealed copies are rare and sell a few times a month at most, so these medians rest on sales spread over several months.
+Sealed copies are rare and sell a few times a month at most, so these medians rest on sales spread over several months. Sealed US boxes also come in several print runs that collectors price differently; see our guide to the [Red, Blue and Yellow box variants](/blog/pokemon-red-blue-yellow-box-variants).
 
 ![Bar chart of median eBay sold prices for factory-sealed, ungraded copies: Pokémon Red $4,000 (five rows), Pokémon Blue $3,124.98 (four rows), Pokémon Yellow $1,400 (five rows).](/images/blog/pokemon-red-blue-yellow-price-guide/pokemon-gen1-games-sealed-median.svg)
 

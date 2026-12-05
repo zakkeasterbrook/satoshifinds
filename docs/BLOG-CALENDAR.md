@@ -28,6 +28,10 @@ Do not invent prices, fees or sold comps when writing any of these posts. If a f
 | `g1-transformers-patents-takara` | new pitch article, live Dec 5 (wave 3) |
 | `pokemon-mini-25th-anniversary` | new pitch article, live Dec 5 (wave 3) |
 | `sealed-fortnite-2017-disc-auction-prices` | new pitch article, live Dec 5 (wave 3) |
+| `kenner-early-bird-certificate-package-1977` | new pitch article, live Dec 5 (wave 4) |
+| `pokemon-red-blue-yellow-box-variants` | new pitch article, live Dec 5 (wave 4) |
+| `game-informer-vault-ebay-auction` | new pitch article, live Dec 5 (wave 4) |
+| `pocket-monsters-blue-corocoro-mail-order` | new pitch article, live Dec 5 (wave 4) |
 
 ## Feature-first schedule (Part A, reworked December 5, 2026)
 

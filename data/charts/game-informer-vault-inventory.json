@@ -1,0 +1,19 @@
+{
+ "post": "game-informer-vault-ebay-auction",
+ "name": "game-informer-vault-inventory",
+ "type": "bar",
+ "png": true,
+ "title": "What was in the Game Informer Vault: inventory lines",
+ "subtitle": "Per Game Collecting's analysis of the 14,873-line inventory spreadsheet.",
+ "unit": "count",
+ "bars": [
+  {"label": "Games", "value": 13734, "highlight": true},
+  {"label": "Memorabilia (posters, statues, magazines)", "value": 756},
+  {"label": "Hardware and peripherals", "value": 383}
+ ],
+ "source": "Source: Game Collecting (gamecollecting.app), December 4, 2026. Counts are theirs.",
+ "note": "GameStop's own description says 'more than 14,000 cataloged items'.",
+ "alt": "Bar chart of Game Informer Vault inventory lines per Game Collecting's analysis: 13,734 games, 756 memorabilia items, 383 hardware and peripherals.",
+ "caption": "Original chart by Satoshi Finds, drawn from the figures and sources in this article.",
+ "data_sources": ["https://gamecollecting.app/blog/game-informer-vault-auction"]
+}
