@@ -1,0 +1,41 @@
+{
+ "post": "raimi-spider-man-lego-sets-2027-collector-guide",
+ "name": "lego-spider-man-january-2027-wave-prices",
+ "type": "bar",
+ "title": "LEGO's January 2027 Spider-Man wave, by US price",
+ "subtitle": "LEGO.com list prices, all due January 1, 2027.",
+ "unit": "usd",
+ "bars": [
+  {
+   "label": "67001 Spider-Man vs. Demogoblin",
+   "sublabel": "82 pieces",
+   "value": 9.99
+  },
+  {
+   "label": "67002 Scarlet Spider Mech vs. Lasher",
+   "sublabel": "146 pieces",
+   "value": 14.99
+  },
+  {
+   "label": "67004 Epic Battle: Spider-Man vs. Green Goblin",
+   "sublabel": "240 pieces, 4 minifigures",
+   "value": 29.99,
+   "highlight": true
+  },
+  {
+   "label": "67022 Spider-Man 3 Logo: 2in1",
+   "sublabel": "480 pieces, 1 minifigure",
+   "value": 54.99,
+   "highlight": true
+  }
+ ],
+ "source": "Source: LEGO.com product pages (67004, 67022) and BrickUltra (67001, 67002), read December 4, 2026.",
+ "note": "Prices are list prices before tax. Chart rounds to whole dollars.",
+ "alt": "Bar chart of US list prices for LEGO's January 2027 Spider-Man sets: 67001 $9.99, 67002 $14.99, 67004 Epic Battle Spider-Man vs. Green Goblin $29.99, 67022 Spider-Man 3 Logo $54.99.",
+ "caption": "Original chart by Satoshi Finds, drawn from the figures and sources in this article.",
+ "data_sources": [
+  "https://www.lego.com/en-us/product/epic-battle-spider-man-vs-green-goblin-67004",
+  "https://www.lego.com/en-us/product/spider-man-3-logo-2in1-67022",
+  "https://www.brickultra.com/lego-marvel-spider-man-january-2027-sets/"
+ ]
+}

@@ -1,0 +1,40 @@
+{
+ "post": "1977-topps-star-wars-master-set-goldin-collector-guide",
+ "name": "1977-topps-luke-skywalker-1-by-grade",
+ "type": "bar",
+ "title": "1977 Topps Star Wars #1 Luke Skywalker: price by grade",
+ "subtitle": "PriceCharting market estimates, ungraded to grade 9.5.",
+ "unit": "usd",
+ "bars": [
+  {
+   "label": "Ungraded",
+   "value": 161.14
+  },
+  {
+   "label": "Grade 7",
+   "value": 2087.5
+  },
+  {
+   "label": "Grade 8",
+   "value": 5035.98
+  },
+  {
+   "label": "Grade 9",
+   "value": 17205.0
+  },
+  {
+   "label": "Grade 9.5",
+   "value": 32940.0,
+   "highlight": true
+  }
+ ],
+ "source": "Source: PriceCharting, Luke Skywalker #1 (Star Wars 1977 Topps), read December 4, 2026.",
+ "note": "A PSA 10 sold for $687,500 at Heritage on May 4–5, 2026 (Heritage via Intelligent Collector). It is left off so the other bars stay readable.",
+ "alt": "Bar chart of PriceCharting estimates for the 1977 Topps Star Wars #1 Luke Skywalker card: ungraded $161.14, grade 7 $2,087.50, grade 8 $5,035.98, grade 9 $17,205, grade 9.5 $32,940.",
+ "caption": "Original chart by Satoshi Finds, drawn from the figures and sources in this article.",
+ "data_sources": [
+  "https://www.pricecharting.com/game/star-wars-1977-topps/luke-skywalker-1",
+  "https://intelligentcollector.com/luke-skywalker-psa-10-687500-heritage-star-wars-day-auctions-36-million/"
+ ],
+ "png": true
+}

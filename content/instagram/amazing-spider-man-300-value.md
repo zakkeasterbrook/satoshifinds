@@ -40,7 +40,7 @@ Past sales, not predictions.
 | # | On-slide text | Visual and source |
 | --- | --- | --- |
 | 1 | "Same comic. $3,100 or $8,500?" | Brand title card. No cover art. |
-| 2 | "Barcode = newsstand. Spider-Man head = direct." | Text slide with a simple drawn diagram of a cover's lower-left box (our own graphic, no Marvel art). Source line "slabdata.com". A licensed photo of both corner boxes would help: IMAGE-REQUESTS.md request 15. |
+| 2 | "Barcode = newsstand. Spider-Man head = direct." | Text slide with a simple drawn diagram of a cover's lower-left box (our own graphic, no Marvel art). Source line "slabdata.com". A licensed photo of both corner boxes would help: IMAGE-REQUESTS.md request E6. |
 | 3 | "By grade: raw $410 → 9.2 $600 → 9.8 $3,100 (direct)" | Our chart `public/images/blog/amazing-spider-man-300-value/asm-300-direct-vs-newsstand.png`. Original chart. |
 | 4 | "Newsstand 9.8: $8,500" | Same chart, newsstand 9.8 bar highlighted. |
 | 5 | "38 direct 9.8s vs 1 newsstand 9.8 in a 506-copy sample" | Our chart `asm-300-slabdata-ratio.svg` exported to PNG. Original chart from slabdata.com counts. |

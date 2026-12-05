@@ -59,7 +59,18 @@ export default async function SocialMonth({ params }: Props) {
               </div>
               <h2 className={styles.postTitle}>{find.title}</h2>
               <SourceText text={post.caption?.startsWith(find.title) ? post.caption.slice(find.title.length).trimStart() : (post.caption ?? find.summary)} />
+              {find.detailImage && !post.label && <div className={styles.feedDetail}><PostPhoto image={find.detailImage} /></div>}
               <SocialFindComparison find={find} />
+              {post.media && post.media.length > 0 && (
+                <details className={styles.originalMedia}>
+                  <summary>Original media ({post.media.length})</summary>
+                  <ul>{post.media.map((item, index) => <li key={item.url}>
+                    <a href={item.url} target="_blank" rel="noopener noreferrer">
+                      {item.alt || `${item.type === "photo" ? "Photograph" : "Video"} ${index + 1}`} ↗
+                    </a>
+                  </li>)}</ul>
+                </details>
+              )}
               <div className={styles.postActions}>
                 <a href={post.url} target="_blank" rel="noopener noreferrer">View on {post.network} ↗</a>
                 {find.record && <Link href={find.record}>Open the research</Link>}

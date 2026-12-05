@@ -43,7 +43,7 @@ Past sales, not predictions or financial advice.
 | 2 | "Unlimited, by grade: Raw $340 → PSA 10 $32,600" | Our chart `public/images/blog/base-set-charizard-price-guide/base-set-charizard-unlimited-grade-ladder.png`. Original chart. |
 | 3 | "PSA 9 → PSA 10 is a ~10x step" | Same chart, last two bars highlighted. Original chart. |
 | 4 | "Same grade, three prints: PSA 8 = $1,325 / $6,500 / $40,500" | Our chart `base-set-charizard-print-premium.svg` exported to PNG. Original chart. |
-| 5 | "How to tell: stamp = 1st Edition. No stamp, no shadow = Shadowless. Shadow = Unlimited." | Text slide; source line "CGC, How to Tell if a Pokémon Card is a First Edition". A licensed close-up of the art-box edge would help: IMAGE-REQUESTS.md request 12. Until then, text only. |
+| 5 | "How to tell: stamp = 1st Edition. No stamp, no shadow = Shadowless. Shadow = Unlimited." | Text slide; source line "CGC, How to Tell if a Pokémon Card is a First Edition". A licensed close-up of the art-box edge would help: IMAGE-REQUESTS.md request E3. Until then, text only. |
 | 6 | "A 'PSA 10' sold for $2,500 on Dec 4. Verify the cert." | Text slide; source line "eBay sold row 860201857395 via PriceCharting". |
 | 7 | "Every sale dated. Full guide: link in bio" | Brand end card. |
 

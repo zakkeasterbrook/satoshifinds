@@ -21,7 +21,7 @@ export type ShopProduct = Readonly<{
   officialPhotoUrl?: string;
 }>;
 
-// Amazon destinations remain in shopping-picks.ts. Only its nine existing records are referenced.
+// Keep Amazon destinations in the reviewed shopping picks.
 export const shopProducts: readonly ShopProduct[] = [
   {
     "id": "my-first-battle",
@@ -60,7 +60,8 @@ export const shopProducts: readonly ShopProduct[] = [
     "summary": "A small tin for someone who enjoys opening packs. Compare the artwork and contents of the exact offer.",
     "guideHref": "/blog/pokemon-30th-celebration-gift-guide-2026",
     "guideLabel": "Compare the gift formats",
-    "ebayQuery": "Pokemon \"30th Celebration\" \"Mini Tin\" sealed English -empty"
+    "ebayQuery": "Pokemon \"30th Celebration\" \"Mini Tin\" sealed English -empty",
+    "shoppingPickId": "30th-mini-tin"
   },
   {
     "id": "30th-booster-bundle",
@@ -69,7 +70,8 @@ export const shopProducts: readonly ShopProduct[] = [
     "summary": "A six-pack format for a pack-opening gift. Compare the complete cost and the sealed contents.",
     "guideHref": "/blog/pokemon-30th-celebration-gift-guide-2026",
     "guideLabel": "Compare pack-opening gifts",
-    "ebayQuery": "Pokemon \"30th Celebration\" \"Booster Bundle\" sealed English -empty"
+    "ebayQuery": "Pokemon \"30th Celebration\" \"Booster Bundle\" sealed English -empty",
+    "shoppingPickId": "30th-booster-bundle"
   },
   {
     "id": "30th-binder-collection",

@@ -1,0 +1,42 @@
+{
+ "post": "star-wars-50th-anniversary-funko-pop-exclusives-guide",
+ "name": "star-wars-50th-funko-first-wave-prices",
+ "type": "bar",
+ "title": "Funko's Star Wars 50th anniversary Pops, US list prices",
+ "subtitle": "As listed by Funko and reported by IGN and ASC SW Network, December 4, 2026.",
+ "unit": "usd",
+ "bars": [
+  {
+   "label": "Anakin Skywalker in Pod Racer (Pop! Ride Super Deluxe)",
+   "sublabel": "Funko web exclusive, #318",
+   "value": 34.99,
+   "highlight": true
+  },
+  {
+   "label": "Pop! Moments: Princess Leia & Luke Skywalker",
+   "sublabel": "#879",
+   "value": 34.99
+  },
+  {
+   "label": "Each single Pop (Vader, Leia, Obi-Wan, Han, Luke)",
+   "sublabel": "#880 to #884",
+   "value": 14.99
+  },
+  {
+   "label": "Retailer exclusives (Walmart, Entertainment Earth)",
+   "sublabel": "per IGN",
+   "value": 14.99
+  }
+ ],
+ "source": "Sources: Funko product pages (96982, 95986), IGN (Dec 4, 2026), ASC SW Network (Dec 2026).",
+ "note": "US list prices before tax and shipping. Resale listings are asking prices, not sales.",
+ "alt": "Bar chart of US list prices for Funko's Star Wars 50th anniversary Pops: Anakin in Pod Racer web exclusive $34.99, Leia and Luke Pop! Moment $34.99, single Pops $14.99, retailer exclusives $14.99.",
+ "caption": "Original chart by Satoshi Finds, drawn from the figures and sources in this article.",
+ "data_sources": [
+  "https://funko.com/pop-ride-super-deluxe-anakin-skywalker-in-pod-racer-50th-anniversary/96982.html",
+  "https://funko.com/pop-han-solo-with-blaster-50th-anniversary/95986.html",
+  "https://in.ign.com/funko-pop/278585/funko-unveils-star-wars-50th-anniversary-pop-figures-featuring-classic-characters",
+  "https://ascstarwarsnetwork.com/funko-starts-its-star-wars-50th-anniversary-range-with-podracer-anakin-and-original-trilogy-line-up/"
+ ],
+ "png": true
+}

@@ -41,7 +41,7 @@ Prices are past sales, not predictions.
 | 3 | "Complete in box: $315 to $400. The box is where the money is." | Same chart, CIB bars highlighted. Original chart. |
 | 4 | "Factory sealed, ungraded: Red $4,000 · Blue $3,125 · Yellow $1,400" | Our chart `pokemon-gen1-games-sealed-median.svg` exported to PNG. Original chart. |
 | 5 | "Same grade, different price: 3 Yellow copies at WATA 9.4 sold for $4,349 / $7,750 / $11,999" | Text slide on brand template. |
-| 6 | "Fake check #1: US Red, Blue and Yellow carts are colored. Gray or black = fake." | Text slide. Source line: "Game Verifying, Game Boy guide". A licensed photo of a genuine red cart would help: see IMAGE-REQUESTS.md (request 10). Until then, text only. |
+| 6 | "Fake check #1: US Red, Blue and Yellow carts are colored. Gray or black = fake." | Text slide. Source line: "Game Verifying, Game Boy guide". A licensed photo of a genuine red cart would help: see IMAGE-REQUESTS.md (request E1). Until then, text only. |
 | 7 | "Every sale dated, with eBay item numbers. Full guide: link in bio" | Brand end card. |
 
 No Nintendo or Pokémon box art, screenshots or logos on any slide.

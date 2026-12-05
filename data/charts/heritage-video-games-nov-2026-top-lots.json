@@ -1,0 +1,44 @@
+{
+ "post": "super-mario-bros-cib-record-heritage-video-game-auction-2026",
+ "name": "heritage-video-games-nov-2026-top-lots",
+ "type": "bar",
+ "title": "Heritage Video Games Signature Auction, Nov 20–21, 2026",
+ "subtitle": "Top lots named in Heritage's results release.",
+ "unit": "usd",
+ "bars": [
+  {
+   "label": "Super Mario Bros., sealed, 2nd production",
+   "sublabel": "PSA 8.5, gloss sticker",
+   "value": 131250
+  },
+  {
+   "label": "Zelda: Ocarina of Time, sealed",
+   "sublabel": "PSA 9.8 A++",
+   "value": 121875
+  },
+  {
+   "label": "Super Mario Bros., complete in box, 1st production",
+   "sublabel": "PSA 9.0 CIB, matte sticker",
+   "value": 96875,
+   "highlight": true
+  },
+  {
+   "label": "Chrono Trigger, sealed",
+   "sublabel": "CGC 9.8 A++",
+   "value": 81250
+  },
+  {
+   "label": "Super Mario Bros., sealed, last production",
+   "sublabel": "CGC 9.8 A++",
+   "value": 75000
+  }
+ ],
+ "source": "Source: Heritage Auctions results release as published by Artdaily, read December 4, 2026.",
+ "note": "Heritage's release does not say whether these figures include its 25% buyer's premium.",
+ "alt": "Bar chart of the top lots at Heritage's November 20–21, 2026 video game auction: sealed second-production Super Mario Bros. PSA 8.5 $131,250; sealed Ocarina of Time PSA 9.8 $121,875; complete-in-box first-production Super Mario Bros. PSA 9.0 $96,875; sealed Chrono Trigger CGC 9.8 $81,250; sealed last-production Super Mario Bros. CGC 9.8 $75,000.",
+ "caption": "Original chart by Satoshi Finds, drawn from the figures and sources in this article.",
+ "data_sources": [
+  "https://artdaily.com/news/203573/-96-875-for--Super-Mario-Bros---sets-complete-in-box-game-world-record-at--2-5-million-Heritage-Video-Games-Auction"
+ ],
+ "png": true
+}

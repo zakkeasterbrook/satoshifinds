@@ -1,0 +1,34 @@
+{
+ "post": "1977-topps-star-wars-master-set-goldin-collector-guide",
+ "name": "heritage-star-wars-day-2026-card-records",
+ "type": "bar",
+ "title": "PSA 10 Star Wars card records at Heritage, May 4, 2026",
+ "subtitle": "Prices realized, per Heritage's results release.",
+ "unit": "usd",
+ "bars": [
+  {
+   "label": "1977 Topps #1 Luke Skywalker",
+   "value": 687500,
+   "highlight": true
+  },
+  {
+   "label": "1977 O-Pee-Chee #1 Luke Skywalker",
+   "value": 375000
+  },
+  {
+   "label": "1977 Topps #7 The Villainous Darth Vader",
+   "value": 206250
+  },
+  {
+   "label": "1977 Topps #207 C-3PO (Anthony Daniels) error",
+   "value": 41250
+  }
+ ],
+ "source": "Source: Heritage Auctions results release, via Intelligent Collector (May 6, 2026), read December 4, 2026.",
+ "note": "All four are PSA 10. Heritage calls each a record for its card.",
+ "alt": "Bar chart of PSA 10 Star Wars card prices at Heritage on May 4, 2026: 1977 Topps Luke Skywalker $687,500, 1977 O-Pee-Chee Luke $375,000, 1977 Topps Darth Vader #7 $206,250, C-3PO error #207 $41,250.",
+ "caption": "Original chart by Satoshi Finds, drawn from the figures and sources in this article.",
+ "data_sources": [
+  "https://intelligentcollector.com/luke-skywalker-psa-10-687500-heritage-star-wars-day-auctions-36-million/"
+ ]
+}

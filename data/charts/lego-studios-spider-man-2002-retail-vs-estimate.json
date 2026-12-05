@@ -1,0 +1,35 @@
+{
+ "post": "raimi-spider-man-lego-sets-2027-collector-guide",
+ "name": "lego-studios-spider-man-2002-retail-vs-estimate",
+ "type": "bar",
+ "title": "The 2002 Spider-Man sets: original price vs. today's estimate",
+ "subtitle": "LEGO Studios Spider-Man (2002), new/sealed. BrickEconomy estimates, not sales.",
+ "unit": "usd",
+ "bars": [
+  {
+   "label": "1374 Green Goblin: 2002 retail",
+   "value": 6.99
+  },
+  {
+   "label": "1374 Green Goblin: BrickEconomy estimate",
+   "value": 203.45,
+   "highlight": true
+  },
+  {
+   "label": "1376 Spider-Man Action Studio: 2002 retail",
+   "value": 29.99
+  },
+  {
+   "label": "1376 Spider-Man Action Studio: BrickEconomy estimate",
+   "value": 331.2,
+   "highlight": true
+  }
+ ],
+ "source": "Source: BrickEconomy, LEGO Studios / Spider-Man theme page, read December 4, 2026.",
+ "note": "BrickEconomy's sealed-set estimates, which it marks low accuracy for this subtheme. Used sets are estimated far lower. Past prices say nothing about the new sets.",
+ "alt": "Bar chart: 2002 LEGO 1374 Green Goblin retailed at $6.99 and BrickEconomy estimates a sealed copy at $203.45; 1376 Spider-Man Action Studio retailed at $29.99, estimated at $331.20.",
+ "caption": "Original chart by Satoshi Finds, drawn from the figures and sources in this article.",
+ "data_sources": [
+  "https://www.brickeconomy.com/sets/theme/studios/subtheme/spiderman"
+ ]
+}

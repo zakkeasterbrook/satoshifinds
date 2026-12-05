@@ -2,12 +2,23 @@
   "version": 1,
   "videos": [
     {
+      "id": "_NmrTUXAp3w",
+      "title": "LEGO Marvel Spider-Man 2027 Sets OFFICIALLY Revealed",
+      "channel": "Ashnflash",
+      "channel_url": "https://www.youtube.com/@Ashnflash",
+      "checked": "2026-12-05",
+      "posts": [
+        "raimi-spider-man-lego-sets-2027-collector-guide"
+      ]
+    },
+    {
       "id": "-n-5W16VZkw",
       "title": "Top 25 Most Expensive 1977 Topps Star Wars Cards",
       "channel": "Breakout Cards",
       "channel_url": "https://www.youtube.com/@BreakoutCards",
-      "checked": "2026-12-04",
+      "checked": "2026-12-05",
       "posts": [
+        "1977-topps-star-wars-master-set-goldin-collector-guide",
         "1977-topps-star-wars-cards-price-guide"
       ]
     },
@@ -16,7 +27,7 @@
       "title": "The BEST Acrylic PSA Slab Display Case?  Watch Before Buying",
       "channel": "Family Unboxed",
       "channel_url": "https://www.youtube.com/@familyunboxed",
-      "checked": "2026-12-03",
+      "checked": "2026-12-05",
       "posts": [
         "best-display-cases-for-graded-pokemon-cards"
       ]
@@ -26,7 +37,7 @@
       "title": "Pokémon TCG: 30th Celebration 🎉 | Available Now",
       "channel": "The Official Pokémon YouTube channel",
       "channel_url": "https://www.youtube.com/@pokemon",
-      "checked": "2026-12-03",
+      "checked": "2026-12-05",
       "posts": [
         "pokemon-30th-celebration-gift-guide-2026",
         "tcg-release-news-december-2026"
@@ -37,9 +48,19 @@
       "title": "Japanese Pokémon Promo Guide - Part 1",
       "channel": "PokeJebel",
       "channel_url": "https://www.youtube.com/@PokeJebel",
-      "checked": "2026-12-03",
+      "checked": "2026-12-05",
       "posts": [
         "vintage-japanese-pokemon-promo-price-guide"
+      ]
+    },
+    {
+      "id": "3RJnVUn4mVI",
+      "title": "Why a Tiny Sticker Made This Game Worth $3M",
+      "channel": "Side Scrollers",
+      "channel_url": "https://www.youtube.com/@SideScrollersPodcast",
+      "checked": "2026-12-05",
+      "posts": [
+        "super-mario-bros-cib-record-heritage-video-game-auction-2026"
       ]
     },
     {
@@ -47,7 +68,7 @@
       "title": "Pokémon Trading Card Game Live | Official Trailer",
       "channel": "Pokémon Asia ENG",
       "channel_url": "https://www.youtube.com/@Pok%C3%A9monAsiaENG",
-      "checked": "2026-12-03",
+      "checked": "2026-12-05",
       "posts": [
         "last-minute-pokemon-gifts-2026"
       ]
@@ -57,9 +78,476 @@
       "title": "New PSA Lighthouse Label Unveiled",
       "channel": "PSA Official",
       "channel_url": "https://www.youtube.com/@PSAcard_Official",
-      "checked": "2026-12-03",
+      "checked": "2026-12-05",
       "posts": [
         "how-to-verify-psa-graded-pokemon-cards-before-buying"
+      ]
+    },
+    {
+      "id": "9REP5TD4NEo",
+      "title": "Carddass Cards Explained (First-Ever Pokémon Cards)",
+      "channel": "Sleeve No Card Behind",
+      "channel_url": "https://www.youtube.com/@sleevenocardbehind",
+      "checked": "2026-12-05",
+      "posts": [
+        "1996-bandai-carddass-pokemon-collectors-guide"
+      ]
+    },
+    {
+      "id": "bShkPMt_kdo",
+      "title": "Gold Star Rayquaza Sells For $1,689,700... And Other Insane Pokemon Card Sales",
+      "channel": "AdrianTCG (Pokemon Investing)",
+      "channel_url": "https://www.youtube.com/@AdrianTCG",
+      "checked": "2026-12-05",
+      "posts": [
+        "goldin-fall-tcg-elite-2026-results"
+      ]
+    },
+    {
+      "id": "CeDfPbu-SFk",
+      "title": "What  Makes GOLD STAR Pokemon Cards so SPECIAL?  (A Complete Guide)",
+      "channel": "Pokemon Classics",
+      "channel_url": "https://www.youtube.com/@pokemon_classics",
+      "checked": "2026-12-05",
+      "posts": [
+        "gold-star-pokemon-market-after-296k-charizard-sale"
+      ]
+    },
+    {
+      "id": "d1w-iYEx3Zc",
+      "title": "Flowing Fists OFFICIAL Pokémon Reveal!",
+      "channel": "LuckyHD - Pokemon",
+      "channel_url": "https://www.youtube.com/@LuckyHDPokemon",
+      "checked": "2026-12-05",
+      "posts": [
+        "tcg-release-news-december-2026"
+      ]
+    },
+    {
+      "id": "dxgGG2WyL-g",
+      "title": "I Was SCAMMED To Help You (Signs That A One Piece Card Is FAKE)",
+      "channel": "Kam Collects",
+      "channel_url": "https://www.youtube.com/@kam_collects",
+      "checked": "2026-12-05",
+      "posts": [
+        "best-one-piece-cards-under-300-holiday-gifts-2026"
+      ]
+    },
+    {
+      "id": "EeQNmH4KHYA",
+      "title": "1997 Carddass Pokémon Cards Explained",
+      "channel": "Sleeve No Card Behind",
+      "channel_url": "https://www.youtube.com/@sleevenocardbehind",
+      "checked": "2026-12-05",
+      "posts": [
+        "1996-bandai-carddass-pokemon-collectors-guide"
+      ]
+    },
+    {
+      "id": "EJcWaAnsvlg",
+      "title": "Opening The $200,000 1st Edition Pokemon Box (Rarest In The World)",
+      "channel": "PokeRev",
+      "channel_url": "https://www.youtube.com/@PokeRev",
+      "checked": "2026-12-05",
+      "posts": [
+        "english-1st-edition-base-set"
+      ]
+    },
+    {
+      "id": "eKC5PlYoboE",
+      "title": "Getting Started with the Pokémon TCG",
+      "channel": "The Official Pokémon YouTube channel",
+      "channel_url": "https://www.youtube.com/@pokemon",
+      "checked": "2026-12-05",
+      "posts": [
+        "last-minute-pokemon-gifts-2026",
+        "pokemon-gifts-for-kids-2026"
+      ]
+    },
+    {
+      "id": "gBZxsKqkz3I",
+      "title": "Can you trust the eBay Authenticity Guarantee? (Plus, what to expect.)",
+      "channel": "Cardlines",
+      "channel_url": "https://www.youtube.com/@Cardlines",
+      "checked": "2026-12-05",
+      "posts": [
+        "fake-psa-slabs-ebay-authenticity-guarantee-buyer-guide"
+      ]
+    },
+    {
+      "id": "gs6mQ5J6Q7s",
+      "title": "The CORRECT Way To Store Pokemon Cards in a Binder",
+      "channel": "Deep Pocket Monster",
+      "channel_url": "https://www.youtube.com/@deeppocketmonster",
+      "checked": "2026-12-05",
+      "posts": [
+        "best-binders-for-vintage-pokemon-cards"
+      ]
+    },
+    {
+      "id": "gWpJ2gJ_cgQ",
+      "title": "I Sold Logan Paul's $16.4 Million Pikachu Illustrator | Most Expensive Trading Card World Record",
+      "channel": "Ken Goldin",
+      "channel_url": "https://www.youtube.com/@KenGoldin",
+      "checked": "2026-12-05",
+      "posts": [
+        "biggest-collectibles-sales-of-2026",
+        "goldin-fall-tcg-elite-2026-results",
+        "trophy-prize-cards-pokemon-one-piece-records",
+        "vintage-japanese-pokemon-promo-price-guide"
+      ]
+    },
+    {
+      "id": "HaibmVa-XCU",
+      "title": "『ONE PIECE』116巻発売記念ムービー「世界の王」",
+      "channel": "ONE PIECE公式YouTubeチャンネル",
+      "channel_url": "https://www.youtube.com/@onepieceofficial",
+      "checked": "2026-12-05",
+      "posts": [
+        "one-piece-imu-volume-116-collector-guide"
+      ]
+    },
+    {
+      "id": "HtNvKgU-Za0",
+      "title": "How To Spot Fake Pokémon Cards",
+      "channel": "Insider Tech",
+      "channel_url": "https://www.youtube.com/@InsiderTech",
+      "checked": "2026-12-05",
+      "posts": [
+        "how-to-spot-fake-vintage-pokemon-cards"
+      ]
+    },
+    {
+      "id": "i6hIad20L0U",
+      "title": "ST-37 & ST-38 English Versions Officially Revealed! Hype New Starter Decks! (One Piece TCG News)",
+      "channel": "Wossy Plays",
+      "channel_url": "https://www.youtube.com/@WossyPlays",
+      "checked": "2026-12-05",
+      "posts": [
+        "tcg-release-news-december-2026"
+      ]
+    },
+    {
+      "id": "iFELcl75CiY",
+      "title": "Bricks Before LEGO",
+      "channel": "JANGBRiCKS",
+      "channel_url": "https://www.youtube.com/@JANGBRiCKS",
+      "checked": "2026-12-05",
+      "posts": [
+        "first-lego-sets-automatic-binding-bricks-history"
+      ]
+    },
+    {
+      "id": "j-dmXE09uZg",
+      "title": "How to Choose the Right Pokémon Card Binder for You",
+      "channel": "Vectored Studios",
+      "channel_url": "https://www.youtube.com/@vectoredstudios",
+      "checked": "2026-12-05",
+      "posts": [
+        "best-binders-for-vintage-pokemon-cards"
+      ]
+    },
+    {
+      "id": "JP3YFlGCFyI",
+      "title": "The Best Ways To Protect Your Graded Cards: Reviewing Gradedguard, Slabmags & Dragonscale Slab Cases",
+      "channel": "CardboardP",
+      "channel_url": "https://www.youtube.com/@Cardboard_P",
+      "checked": "2026-12-05",
+      "posts": [
+        "best-display-cases-for-graded-pokemon-cards"
+      ]
+    },
+    {
+      "id": "JPU2ToBJWRw",
+      "title": "Base Set Charizard Explained: 1st Edition, Shadowless, Prices & Fakes!",
+      "channel": "BoosterBros",
+      "channel_url": "https://www.youtube.com/@boosterbroschannel",
+      "checked": "2026-12-05",
+      "posts": [
+        "complete-guide-to-1st-edition-pokemon-cards",
+        "base-set-charizard-price-guide"
+      ]
+    },
+    {
+      "id": "k2CDmYzTzxw",
+      "title": "NEW LEGO® ǀ Marvel Spider-Man 3 Logo: 2in1 set | LEGO Certified Stores Australia & New Zealand",
+      "channel": "LEGO Certified Stores ANZ",
+      "channel_url": "https://www.youtube.com/@LEGOCertifiedStores_ANZ",
+      "checked": "2026-12-05",
+      "posts": [
+        "raimi-spider-man-lego-sets-2027-collector-guide"
+      ]
+    },
+    {
+      "id": "kD6ibQ5pogY",
+      "title": "How to Properly Sleeve a Pokemon Card",
+      "channel": "Gevork’s House of Holidays ",
+      "channel_url": "https://www.youtube.com/@GevorksHouseofHolidays",
+      "checked": "2026-12-05",
+      "posts": [
+        "best-card-sleeves-and-top-loaders-for-pokemon-cards"
+      ]
+    },
+    {
+      "id": "L94h-vGH1KI",
+      "title": "How to buy Pokemon cards from Japan using Buyee",
+      "channel": "TwicebakedJake",
+      "channel_url": "https://www.youtube.com/@TwicebakedJake",
+      "checked": "2026-12-05",
+      "posts": [
+        "how-to-buy-pokemon-cards-from-japan-with-buyee"
+      ]
+    },
+    {
+      "id": "LGwcc9okpCk",
+      "title": "The CORRECT Way to Store & Protect Your Cards",
+      "channel": "Collector's Corner TCG",
+      "channel_url": "https://www.youtube.com/@CollectorsCorner-TCG",
+      "checked": "2026-12-05",
+      "posts": [
+        "how-to-store-vintage-pokemon-cards"
+      ]
+    },
+    {
+      "id": "lpW_z-cGLec",
+      "title": "It's Pokémon TCG Time! Learn the rules in 5 minutes",
+      "channel": "Pokémon Asia ENG",
+      "channel_url": "https://www.youtube.com/@Pok%C3%A9monAsiaENG",
+      "checked": "2026-12-05",
+      "posts": [
+        "pokemon-gifts-for-kids-2026"
+      ]
+    },
+    {
+      "id": "mJmCrIk8Hfs",
+      "title": "RGB Mew Was a Mistake! 3 Cards Ruined 30th Celebration? (Pokemon TCG News)",
+      "channel": "Ptcgradio",
+      "channel_url": "https://www.youtube.com/@Ptcgradio",
+      "checked": "2026-12-05",
+      "posts": [
+        "rgb-mew-psa-10-population-december-2026"
+      ]
+    },
+    {
+      "id": "nT1PwEXLIcY",
+      "title": "I Found the Pirate Token",
+      "channel": "TG Plays",
+      "channel_url": "https://www.youtube.com/@TGplays",
+      "checked": "2026-12-05",
+      "posts": [
+        "fortnite-rarest-items-pirate-token-odds-peely-card"
+      ]
+    },
+    {
+      "id": "nzoYmpLG_yM",
+      "title": "The CORRECT Way to Store Pokémon Cards",
+      "channel": "Deep Pocket Monster",
+      "channel_url": "https://www.youtube.com/@deeppocketmonster",
+      "checked": "2026-12-05",
+      "posts": [
+        "how-to-store-vintage-pokemon-cards"
+      ]
+    },
+    {
+      "id": "OGdR3BuDNGI",
+      "title": "Product Research on Mobile",
+      "channel": "ebay",
+      "channel_url": "https://www.youtube.com/@eBay",
+      "checked": "2026-12-05",
+      "posts": [
+        "how-to-value-pokemon-cards-ebay-sold-listings"
+      ]
+    },
+    {
+      "id": "PK7pb4vA2jU",
+      "title": "How to CORRECTLY use One Touch Ultra Pro Magnetic Case for Pokemon Cards",
+      "channel": "TCG Collector",
+      "channel_url": "https://www.youtube.com/@TCGCollector",
+      "checked": "2026-12-05",
+      "posts": [
+        "what-size-one-touch-for-pokemon-cards"
+      ]
+    },
+    {
+      "id": "Psvdi8bfeQk",
+      "title": "Is the RGB Mew Real? Everything You Need to Know About the RGB Mew 30th Mystery!",
+      "channel": "The Card Science",
+      "channel_url": "https://www.youtube.com/@thecardscience",
+      "checked": "2026-12-05",
+      "posts": [
+        "rgb-mew-psa-10-population-december-2026"
+      ]
+    },
+    {
+      "id": "pwrFN-JunCY",
+      "title": "How to Spot REAL vs FAKE Pokémon Cards!",
+      "channel": "Phillips Collectibles",
+      "channel_url": "https://www.youtube.com/@phillips.collectibles",
+      "checked": "2026-12-05",
+      "posts": [
+        "how-to-spot-fake-vintage-pokemon-cards"
+      ]
+    },
+    {
+      "id": "q2CYGMMm7K0",
+      "title": "6 Top Loader Do's And Don'ts (in 2 minutes)",
+      "channel": "Sleeve No Card Behind",
+      "channel_url": "https://www.youtube.com/@sleevenocardbehind",
+      "checked": "2026-12-05",
+      "posts": [
+        "best-card-sleeves-and-top-loaders-for-pokemon-cards"
+      ]
+    },
+    {
+      "id": "QeY8TZWGjFg",
+      "title": "PSA, Beckett, SGC, CGC or TAG: Who Gets Your Cards?",
+      "channel": "NEO Cards & Comics",
+      "channel_url": "https://www.youtube.com/@NEO_Cards_Comics",
+      "checked": "2026-12-05",
+      "posts": [
+        "psa-vs-cgc-vs-tag-grading-pokemon-cards"
+      ]
+    },
+    {
+      "id": "qr_dTySMl7s",
+      "title": "The Story of LEGO: How It All Started 📖 | LEGO Mini Movie | LEGO",
+      "channel": "LEGO",
+      "channel_url": "https://www.youtube.com/@LEGO",
+      "checked": "2026-12-05",
+      "posts": [
+        "first-lego-sets-automatic-binding-bricks-history"
+      ]
+    },
+    {
+      "id": "s8s7vSSb8Tk",
+      "title": "[OFFICIAL] Learn how to play the ONE PIECE CARD GAME!",
+      "channel": "Official Bandai Card Games Channel",
+      "channel_url": "https://www.youtube.com/@BANDAICARDGAMES",
+      "checked": "2026-12-05",
+      "posts": [
+        "best-one-piece-cards-under-300-holiday-gifts-2026"
+      ]
+    },
+    {
+      "id": "SHi01M9CXsw",
+      "title": "Watch This To Become Smarter Than Grading Companies - No Rarity Base Set Pokemon Card Mislabels",
+      "channel": "Rattle Pokemon",
+      "channel_url": "https://www.youtube.com/@RattlePokemon",
+      "checked": "2026-12-05",
+      "posts": [
+        "no-rarity-japanese-base-set-pokemon-cards"
+      ]
+    },
+    {
+      "id": "TqwDN-njSls",
+      "title": "How to Spot FAKE Nintendo Games - Buyer BEWARE!!",
+      "channel": "MetalJesusRocks",
+      "channel_url": "https://www.youtube.com/@MetalJesusRocks",
+      "checked": "2026-12-05",
+      "posts": [
+        "super-mario-bros-cib-record-heritage-video-game-auction-2026"
+      ]
+    },
+    {
+      "id": "U6AvU1PPDA0",
+      "title": "What are no rarity Japanese Pokemon Cards?",
+      "channel": "jcontra",
+      "channel_url": "https://www.youtube.com/@jcontra",
+      "checked": "2026-12-05",
+      "posts": [
+        "no-rarity-japanese-base-set-pokemon-cards"
+      ]
+    },
+    {
+      "id": "V0WyxPXEzbY",
+      "title": "Funko needs to make THIS change ASAP to their new pop QR stickers!!",
+      "channel": "PopStopNYC",
+      "channel_url": "https://www.youtube.com/@PopStopNYC",
+      "checked": "2026-12-05",
+      "posts": [
+        "star-wars-50th-anniversary-funko-pop-exclusives-guide"
+      ]
+    },
+    {
+      "id": "WhduHJ0MHr0",
+      "title": "Shadowless vs. 1st Edition Explained Easy",
+      "channel": "Sleeve No Card Behind",
+      "channel_url": "https://www.youtube.com/@sleevenocardbehind",
+      "checked": "2026-12-05",
+      "posts": [
+        "complete-guide-to-1st-edition-pokemon-cards"
+      ]
+    },
+    {
+      "id": "WlnN7kmxJtk",
+      "title": "How to Package Cards for PSA Shipping",
+      "channel": "PSA Official",
+      "channel_url": "https://www.youtube.com/@PSAcard_Official",
+      "checked": "2026-12-05",
+      "posts": [
+        "is-grading-pokemon-cards-worth-it",
+        "psa-bulk-vs-cgc-bulk-grading-cost-december-2026",
+        "how-to-prepare-pokemon-cards-for-grading"
+      ]
+    },
+    {
+      "id": "XbSWND3QcQE",
+      "title": "The 2nd Best 1977 Topps Star Wars Set in the WORLD is Going to Auction!",
+      "channel": "Jerry Pittman",
+      "channel_url": "https://www.youtube.com/@JerryPittman",
+      "checked": "2026-12-05",
+      "posts": [
+        "1977-topps-star-wars-master-set-goldin-collector-guide"
+      ]
+    },
+    {
+      "id": "Y0p58R7LHL0",
+      "title": "Ultra Pro 35pt One Touch Magnetic Trading Card Holder Review",
+      "channel": "Questions and Reviews",
+      "channel_url": "https://www.youtube.com/@questionsandreviews",
+      "checked": "2026-12-05",
+      "posts": [
+        "what-size-one-touch-for-pokemon-cards"
+      ]
+    },
+    {
+      "id": "YnCLZVrKIcc",
+      "title": "Everything You Need To Know About Gold Star Charizard | Pokémon TCG Sales & PSA Pop Report Analysis",
+      "channel": "The Analytic Gengar",
+      "channel_url": "https://www.youtube.com/@TheAnalyticGengar",
+      "checked": "2026-12-05",
+      "posts": [
+        "gold-star-pokemon-market-after-296k-charizard-sale"
+      ]
+    },
+    {
+      "id": "ypFBWYszEc8",
+      "title": "Grading the World's Most Expensive Pokémon Card, the Pokémon Illustrator, with TAG Technology",
+      "channel": "TAG",
+      "channel_url": "https://www.youtube.com/@taggrading",
+      "checked": "2026-12-05",
+      "posts": [
+        "psa-vs-cgc-vs-tag-grading-pokemon-cards"
+      ]
+    },
+    {
+      "id": "yve0ZjOjDaE",
+      "title": "HOW TO BUY POKEMON CARDS ONLINE FROM JAPAN; THE MASTER GUIDE",
+      "channel": "haytertcg",
+      "channel_url": "https://www.youtube.com/@haytertcg",
+      "checked": "2026-12-05",
+      "posts": [
+        "how-to-buy-pokemon-cards-from-japan-with-buyee"
+      ]
+    },
+    {
+      "id": "zSIVvaHpr2o",
+      "title": "RECORD-BREAKER: Pokémon card sells for $16.492 MILLION",
+      "channel": "Fox Business Clips",
+      "channel_url": "https://www.youtube.com/@FoxBusinessClips",
+      "checked": "2026-12-05",
+      "posts": [
+        "biggest-collectibles-sales-of-2026"
       ]
     },
     {
@@ -73,16 +561,6 @@
       ]
     },
     {
-      "id": "9REP5TD4NEo",
-      "title": "Carddass Cards Explained (First-Ever Pokémon Cards)",
-      "channel": "Sleeve No Card Behind",
-      "channel_url": "https://www.youtube.com/@sleevenocardbehind",
-      "checked": "2026-12-03",
-      "posts": [
-        "1996-bandai-carddass-pokemon-collectors-guide"
-      ]
-    },
-    {
       "id": "bQpnnVgFnXQ",
       "title": "Transformers Issue no. 1 1984 Marvel Comic Book Review - First Appearance of Optimus Prime",
       "channel": "Emerald Enthusiast",
@@ -90,159 +568,6 @@
       "checked": "2026-12-04",
       "posts": [
         "transformers-1-1984-marvel-comic-value"
-      ]
-    },
-    {
-      "id": "bShkPMt_kdo",
-      "title": "Gold Star Rayquaza Sells For $1,689,700... And Other Insane Pokemon Card Sales",
-      "channel": "AdrianTCG (Pokemon Investing)",
-      "channel_url": "https://www.youtube.com/@AdrianTCG",
-      "checked": "2026-12-03",
-      "posts": [
-        "goldin-fall-tcg-elite-2026-results"
-      ]
-    },
-    {
-      "id": "CeDfPbu-SFk",
-      "title": "What  Makes GOLD STAR Pokemon Cards so SPECIAL?  (A Complete Guide)",
-      "channel": "Pokemon Classics",
-      "channel_url": "https://www.youtube.com/@pokemon_classics",
-      "checked": "2026-12-03",
-      "posts": [
-        "gold-star-pokemon-market-after-296k-charizard-sale"
-      ]
-    },
-    {
-      "id": "d1w-iYEx3Zc",
-      "title": "Flowing Fists OFFICIAL Pokémon Reveal!",
-      "channel": "LuckyHD - Pokemon",
-      "channel_url": "https://www.youtube.com/@LuckyHDPokemon",
-      "checked": "2026-12-03",
-      "posts": [
-        "tcg-release-news-december-2026"
-      ]
-    },
-    {
-      "id": "dxgGG2WyL-g",
-      "title": "I Was SCAMMED To Help You (Signs That A One Piece Card Is FAKE)",
-      "channel": "Kam Collects",
-      "channel_url": "https://www.youtube.com/@kam_collects",
-      "checked": "2026-12-03",
-      "posts": [
-        "best-one-piece-cards-under-300-holiday-gifts-2026"
-      ]
-    },
-    {
-      "id": "EeQNmH4KHYA",
-      "title": "1997 Carddass Pokémon Cards Explained",
-      "channel": "Sleeve No Card Behind",
-      "channel_url": "https://www.youtube.com/@sleevenocardbehind",
-      "checked": "2026-12-03",
-      "posts": [
-        "1996-bandai-carddass-pokemon-collectors-guide"
-      ]
-    },
-    {
-      "id": "EJcWaAnsvlg",
-      "title": "Opening The $200,000 1st Edition Pokemon Box (Rarest In The World)",
-      "channel": "PokeRev",
-      "channel_url": "https://www.youtube.com/@PokeRev",
-      "checked": "2026-12-03",
-      "posts": [
-        "english-1st-edition-base-set"
-      ]
-    },
-    {
-      "id": "eKC5PlYoboE",
-      "title": "Getting Started with the Pokémon TCG",
-      "channel": "The Official Pokémon YouTube channel",
-      "channel_url": "https://www.youtube.com/@pokemon",
-      "checked": "2026-12-03",
-      "posts": [
-        "last-minute-pokemon-gifts-2026",
-        "pokemon-gifts-for-kids-2026"
-      ]
-    },
-    {
-      "id": "gs6mQ5J6Q7s",
-      "title": "The CORRECT Way To Store Pokemon Cards in a Binder",
-      "channel": "Deep Pocket Monster",
-      "channel_url": "https://www.youtube.com/@deeppocketmonster",
-      "checked": "2026-12-03",
-      "posts": [
-        "best-binders-for-vintage-pokemon-cards"
-      ]
-    },
-    {
-      "id": "gWpJ2gJ_cgQ",
-      "title": "I Sold Logan Paul's $16.4 Million Pikachu Illustrator | Most Expensive Trading Card World Record",
-      "channel": "Ken Goldin",
-      "channel_url": "https://www.youtube.com/@KenGoldin",
-      "checked": "2026-12-03",
-      "posts": [
-        "goldin-fall-tcg-elite-2026-results",
-        "vintage-japanese-pokemon-promo-price-guide"
-      ]
-    },
-    {
-      "id": "HtNvKgU-Za0",
-      "title": "How To Spot Fake Pokémon Cards",
-      "channel": "Insider Tech",
-      "channel_url": "https://www.youtube.com/@InsiderTech",
-      "checked": "2026-12-03",
-      "posts": [
-        "how-to-spot-fake-vintage-pokemon-cards"
-      ]
-    },
-    {
-      "id": "i6hIad20L0U",
-      "title": "ST-37 & ST-38 English Versions Officially Revealed! Hype New Starter Decks! (One Piece TCG News)",
-      "channel": "Wossy Plays",
-      "channel_url": "https://www.youtube.com/@WossyPlays",
-      "checked": "2026-12-03",
-      "posts": [
-        "tcg-release-news-december-2026"
-      ]
-    },
-    {
-      "id": "iFELcl75CiY",
-      "title": "Bricks Before LEGO",
-      "channel": "JANGBRiCKS",
-      "channel_url": "https://www.youtube.com/@JANGBRiCKS",
-      "checked": "2026-12-03",
-      "posts": [
-        "first-lego-sets-automatic-binding-bricks-history"
-      ]
-    },
-    {
-      "id": "j-dmXE09uZg",
-      "title": "How to Choose the Right Pokémon Card Binder for You",
-      "channel": "Vectored Studios",
-      "channel_url": "https://www.youtube.com/@vectoredstudios",
-      "checked": "2026-12-03",
-      "posts": [
-        "best-binders-for-vintage-pokemon-cards"
-      ]
-    },
-    {
-      "id": "JP3YFlGCFyI",
-      "title": "The Best Ways To Protect Your Graded Cards: Reviewing Gradedguard, Slabmags & Dragonscale Slab Cases",
-      "channel": "CardboardP",
-      "channel_url": "https://www.youtube.com/@Cardboard_P",
-      "checked": "2026-12-03",
-      "posts": [
-        "best-display-cases-for-graded-pokemon-cards"
-      ]
-    },
-    {
-      "id": "JPU2ToBJWRw",
-      "title": "Base Set Charizard Explained: 1st Edition, Shadowless, Prices & Fakes!",
-      "channel": "BoosterBros",
-      "channel_url": "https://www.youtube.com/@boosterbroschannel",
-      "checked": "2026-12-03",
-      "posts": [
-        "base-set-charizard-price-guide",
-        "complete-guide-to-1st-edition-pokemon-cards"
       ]
     },
     {
@@ -256,126 +581,6 @@
       ]
     },
     {
-      "id": "kD6ibQ5pogY",
-      "title": "How to Properly Sleeve a Pokemon Card",
-      "channel": "Gevork’s House of Holidays ",
-      "channel_url": "https://www.youtube.com/@GevorksHouseofHolidays",
-      "checked": "2026-12-03",
-      "posts": [
-        "best-card-sleeves-and-top-loaders-for-pokemon-cards"
-      ]
-    },
-    {
-      "id": "L94h-vGH1KI",
-      "title": "How to buy Pokemon cards from Japan using Buyee",
-      "channel": "TwicebakedJake",
-      "channel_url": "https://www.youtube.com/@TwicebakedJake",
-      "checked": "2026-12-03",
-      "posts": [
-        "how-to-buy-pokemon-cards-from-japan-with-buyee"
-      ]
-    },
-    {
-      "id": "LGwcc9okpCk",
-      "title": "The CORRECT Way to Store & Protect Your Cards",
-      "channel": "Collector's Corner TCG",
-      "channel_url": "https://www.youtube.com/@CollectorsCorner-TCG",
-      "checked": "2026-12-03",
-      "posts": [
-        "how-to-store-vintage-pokemon-cards"
-      ]
-    },
-    {
-      "id": "lpW_z-cGLec",
-      "title": "It's Pokémon TCG Time! Learn the rules in 5 minutes",
-      "channel": "Pokémon Asia ENG",
-      "channel_url": "https://www.youtube.com/@Pok%C3%A9monAsiaENG",
-      "checked": "2026-12-03",
-      "posts": [
-        "pokemon-gifts-for-kids-2026"
-      ]
-    },
-    {
-      "id": "mJmCrIk8Hfs",
-      "title": "RGB Mew Was a Mistake! 3 Cards Ruined 30th Celebration? (Pokemon TCG News)",
-      "channel": "Ptcgradio",
-      "channel_url": "https://www.youtube.com/@Ptcgradio",
-      "checked": "2026-12-03",
-      "posts": [
-        "rgb-mew-psa-10-population-december-2026"
-      ]
-    },
-    {
-      "id": "nzoYmpLG_yM",
-      "title": "The CORRECT Way to Store Pokémon Cards",
-      "channel": "Deep Pocket Monster",
-      "channel_url": "https://www.youtube.com/@deeppocketmonster",
-      "checked": "2026-12-03",
-      "posts": [
-        "how-to-store-vintage-pokemon-cards"
-      ]
-    },
-    {
-      "id": "OGdR3BuDNGI",
-      "title": "Product Research on Mobile",
-      "channel": "ebay",
-      "channel_url": "https://www.youtube.com/@eBay",
-      "checked": "2026-12-03",
-      "posts": [
-        "how-to-value-pokemon-cards-ebay-sold-listings"
-      ]
-    },
-    {
-      "id": "PK7pb4vA2jU",
-      "title": "How to CORRECTLY use One Touch Ultra Pro Magnetic Case for Pokemon Cards",
-      "channel": "TCG Collector",
-      "channel_url": "https://www.youtube.com/@TCGCollector",
-      "checked": "2026-12-03",
-      "posts": [
-        "what-size-one-touch-for-pokemon-cards"
-      ]
-    },
-    {
-      "id": "Psvdi8bfeQk",
-      "title": "Is the RGB Mew Real? Everything You Need to Know About the RGB Mew 30th Mystery!",
-      "channel": "The Card Science",
-      "channel_url": "https://www.youtube.com/@thecardscience",
-      "checked": "2026-12-03",
-      "posts": [
-        "rgb-mew-psa-10-population-december-2026"
-      ]
-    },
-    {
-      "id": "pwrFN-JunCY",
-      "title": "How to Spot REAL vs FAKE Pokémon Cards!",
-      "channel": "Phillips Collectibles",
-      "channel_url": "https://www.youtube.com/@phillips.collectibles",
-      "checked": "2026-12-03",
-      "posts": [
-        "how-to-spot-fake-vintage-pokemon-cards"
-      ]
-    },
-    {
-      "id": "q2CYGMMm7K0",
-      "title": "6 Top Loader Do's And Don'ts (in 2 minutes)",
-      "channel": "Sleeve No Card Behind",
-      "channel_url": "https://www.youtube.com/@sleevenocardbehind",
-      "checked": "2026-12-03",
-      "posts": [
-        "best-card-sleeves-and-top-loaders-for-pokemon-cards"
-      ]
-    },
-    {
-      "id": "QeY8TZWGjFg",
-      "title": "PSA, Beckett, SGC, CGC or TAG: Who Gets Your Cards?",
-      "channel": "NEO Cards & Comics",
-      "channel_url": "https://www.youtube.com/@NEO_Cards_Comics",
-      "checked": "2026-12-03",
-      "posts": [
-        "psa-vs-cgc-vs-tag-grading-pokemon-cards"
-      ]
-    },
-    {
       "id": "QHIv33wWXEg",
       "title": "How to Tell if Teenage Mutant Ninja Turtles 1 is 1st 2nd or 3rd Print",
       "channel": "I Like Collectibles",
@@ -383,16 +588,6 @@
       "checked": "2026-12-04",
       "posts": [
         "tmnt-1-first-print-value"
-      ]
-    },
-    {
-      "id": "qr_dTySMl7s",
-      "title": "The Story of LEGO: How It All Started 📖 | LEGO Mini Movie | LEGO",
-      "channel": "LEGO",
-      "channel_url": "https://www.youtube.com/@LEGO",
-      "checked": "2026-12-03",
-      "posts": [
-        "first-lego-sets-automatic-binding-bricks-history"
       ]
     },
     {
@@ -416,36 +611,6 @@
       ]
     },
     {
-      "id": "s8s7vSSb8Tk",
-      "title": "[OFFICIAL] Learn how to play the ONE PIECE CARD GAME!",
-      "channel": "Official Bandai Card Games Channel",
-      "channel_url": "https://www.youtube.com/@BANDAICARDGAMES",
-      "checked": "2026-12-03",
-      "posts": [
-        "best-one-piece-cards-under-300-holiday-gifts-2026"
-      ]
-    },
-    {
-      "id": "SHi01M9CXsw",
-      "title": "Watch This To Become Smarter Than Grading Companies - No Rarity Base Set Pokemon Card Mislabels",
-      "channel": "Rattle Pokemon",
-      "channel_url": "https://www.youtube.com/@RattlePokemon",
-      "checked": "2026-12-03",
-      "posts": [
-        "no-rarity-japanese-base-set-pokemon-cards"
-      ]
-    },
-    {
-      "id": "U6AvU1PPDA0",
-      "title": "What are no rarity Japanese Pokemon Cards?",
-      "channel": "jcontra",
-      "channel_url": "https://www.youtube.com/@jcontra",
-      "checked": "2026-12-03",
-      "posts": [
-        "no-rarity-japanese-base-set-pokemon-cards"
-      ]
-    },
-    {
       "id": "W0j8TAmqH7c",
       "title": "Easy Tips When Searching for LEGIT Pokemon GBA Cartridges",
       "channel": "dippydurian",
@@ -453,67 +618,6 @@
       "checked": "2026-12-04",
       "posts": [
         "how-to-spot-fake-pokemon-game-boy-cartridges"
-      ]
-    },
-    {
-      "id": "WhduHJ0MHr0",
-      "title": "Shadowless vs. 1st Edition Explained Easy",
-      "channel": "Sleeve No Card Behind",
-      "channel_url": "https://www.youtube.com/@sleevenocardbehind",
-      "checked": "2026-12-03",
-      "posts": [
-        "complete-guide-to-1st-edition-pokemon-cards"
-      ]
-    },
-    {
-      "id": "WlnN7kmxJtk",
-      "title": "How to Package Cards for PSA Shipping",
-      "channel": "PSA Official",
-      "channel_url": "https://www.youtube.com/@PSAcard_Official",
-      "checked": "2026-12-03",
-      "posts": [
-        "how-to-prepare-pokemon-cards-for-grading",
-        "is-grading-pokemon-cards-worth-it"
-      ]
-    },
-    {
-      "id": "Y0p58R7LHL0",
-      "title": "Ultra Pro 35pt One Touch Magnetic Trading Card Holder Review",
-      "channel": "Questions and Reviews",
-      "channel_url": "https://www.youtube.com/@questionsandreviews",
-      "checked": "2026-12-03",
-      "posts": [
-        "what-size-one-touch-for-pokemon-cards"
-      ]
-    },
-    {
-      "id": "YnCLZVrKIcc",
-      "title": "Everything You Need To Know About Gold Star Charizard | Pokémon TCG Sales & PSA Pop Report Analysis",
-      "channel": "The Analytic Gengar",
-      "channel_url": "https://www.youtube.com/@TheAnalyticGengar",
-      "checked": "2026-12-03",
-      "posts": [
-        "gold-star-pokemon-market-after-296k-charizard-sale"
-      ]
-    },
-    {
-      "id": "ypFBWYszEc8",
-      "title": "Grading the World's Most Expensive Pokémon Card, the Pokémon Illustrator, with TAG Technology",
-      "channel": "TAG",
-      "channel_url": "https://www.youtube.com/@taggrading",
-      "checked": "2026-12-03",
-      "posts": [
-        "psa-vs-cgc-vs-tag-grading-pokemon-cards"
-      ]
-    },
-    {
-      "id": "yve0ZjOjDaE",
-      "title": "HOW TO BUY POKEMON CARDS ONLINE FROM JAPAN; THE MASTER GUIDE",
-      "channel": "haytertcg",
-      "channel_url": "https://www.youtube.com/@haytertcg",
-      "checked": "2026-12-03",
-      "posts": [
-        "how-to-buy-pokemon-cards-from-japan-with-buyee"
       ]
     }
   ]

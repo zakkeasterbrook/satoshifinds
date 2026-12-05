@@ -1,8 +1,10 @@
 import Link from "next/link";
 
 import giftProducts from "../../data/gift-products.json";
-import { ebayLink, withEbayPlacement } from "../lib/affiliates";
+import { buildAffiliateLink, ebayLink, withEbayPlacement } from "../lib/affiliates";
 import { getProductPhoto } from "../lib/product-photos";
+import { getShopProduct } from "../lib/shop-products";
+import { getShoppingPicks } from "../lib/shopping-picks";
 import ProductPhoto from "./ProductPhoto";
 import styles from "./GiftProductCard.module.css";
 
@@ -52,10 +54,14 @@ export default function GiftProductCard({ id, placement = "gifts", compact = fal
 
   const shopping = withEbayPlacement(ebayLink(product.ebayQuery), `${placement}-${product.id}`);
   const photo = getProductPhoto(product.id);
+  const pickId = getShopProduct(id)?.shoppingPickId;
+  const pick = pickId ? getShoppingPicks([pickId])[0] : undefined;
+  const amazon = pick ? buildAffiliateLink("amazon", pick.amazonUrl) : undefined;
   const scheduledAtCheck = product.releaseDate > catalogue.checked;
-  const disclosure = shopping.affiliate ? (
+  const disclosure = shopping.affiliate || amazon?.affiliate ? (
     <p className={styles.disclosure}>
-      We may earn a commission if you buy through these eBay links.{" "}
+      {amazon?.affiliate && "As an Amazon Associate I earn from qualifying purchases. "}
+      {shopping.affiliate && "We may earn a commission if you buy through these eBay links. "}
       <Link href="/affiliate-disclosure">Details</Link>.
     </p>
   ) : null;
@@ -74,13 +80,11 @@ export default function GiftProductCard({ id, placement = "gifts", compact = fal
 
       {photo ? (
         <>
-          {disclosure}
           <ProductPhoto
             id={product.id}
             name={product.name}
             placement={placement}
             className={styles.productPhoto}
-            showDisclosure={false}
           />
         </>
       ) : null}
@@ -127,7 +131,15 @@ export default function GiftProductCard({ id, placement = "gifts", compact = fal
         >
           Compare on eBay
         </a>
-        <p className={styles.searchNote}>Opens a listing search. Check the exact product, seller and delivery estimate.</p>
+        {amazon && pick && (
+          <a className={styles.retailerLink} href={amazon.href} rel={amazon.rel} target="_blank"
+            aria-label={`${pick.amazonLinkType === "product" ? "View" : "Search for"} ${product.shortName} on Amazon (opens in a new tab)`}
+            data-growth={pick.amazonLinkType === "product" ? "product_view" : "product_search"}
+            data-product-id={product.id} data-placement={placement}>
+            {pick.amazonLinkType === "product" ? "View on Amazon" : "Search Amazon"}
+          </a>
+        )}
+        <p className={styles.searchNote}>Compare the exact product, seller and delivery estimate before ordering.</p>
         <a
           className={styles.officialLink}
           href={product.officialUrl}

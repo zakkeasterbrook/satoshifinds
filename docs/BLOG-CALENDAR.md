@@ -18,6 +18,8 @@ Do not invent prices, fees or sold comps when writing any of these posts. If a f
 
 **Do not duplicate the timely batch's topics:** Spider-Man LEGO, Fortnite Pirate Token, One Piece Vol. 116, PSA gold Mega cards, fake PSA slabs, the Super Mario CIB record, One Piece trophy cards, Star Wars Funko, the 2026 record-sales roundup.
 
+**Timely batch, as merged in PR #80 (Dec 4):** drafts dated Dec 5 (Fortnite Pirate Token; One Piece Vol. 116), Dec 6 (fake PSA slabs), Dec 7 (PSA vs CGC bulk cost), Dec 8 (Super Mario CIB record), Dec 9 (1977 Topps Star Wars master set at Goldin), Dec 10 (Star Wars 50th Funko), Dec 12 (trophy prize cards), Dec 14 (Raimi Spider-Man LEGO), Dec 20 (2026 record sales). So the first two weeks carry two posts on some days; the owner can stagger them when approving. The Friday TIMELY rows below are the plan from Dec 18 on.
+
 Status key: **DRAFT** = written and committed hidden; **next** = next batch; **planned** = topic and slug reserved; **TIMELY** = other worker; **series** = SERIES-PLAN.
 
 | Wk | Date | Slot | Slug / topic | Cat. | Money angle | Status |
@@ -25,7 +27,7 @@ Status key: **DRAFT** = written and committed hidden; **next** = next batch; **p
 | 1 | Mon Dec 7 | Evergreen | `pokemon-red-blue-yellow-price-guide` | other (games) | eBay 2% games; Amazon box protectors | DRAFT |
 | 1 | Tue Dec 8 | Evergreen | `how-to-spot-fake-pokemon-game-boy-cartridges` | other (games) | eBay 2%; Amazon tri-wing driver | DRAFT |
 | 1 | Wed Dec 9 | Evergreen | `base-set-charizard-price-guide` (Growth's Dec 11 row, moved) | pokemon | eBay 3% on 4-6 figure keys; UP/BCW | DRAFT |
-| 1 | Thu Dec 10 | Evergreen | `1977-topps-star-wars-cards-price-guide` | other | eBay 3%; BCW/UP | DRAFT |
+| 1 | Thu Dec 10 | TIMELY | `star-wars-50th-anniversary-funko-pop-exclusives-guide` (timely batch) | | | TIMELY |
 | 1 | Fri Dec 11 | TIMELY | (parallel batch) | | | TIMELY |
 | 1 | Sat Dec 12 | Evergreen | `one-piece-card-binder` (moved up from Jan 13; Trends 13/37/88) | one-piece | Ultra PRO, Amazon (Vault X), eBay | DRAFT |
 | 2 | Mon Dec 14 | Evergreen | `amazing-spider-man-300-value` | other (comics) | eBay 3% comics; BCW bags/boards | DRAFT |
@@ -35,7 +37,7 @@ Status key: **DRAFT** = written and committed hidden; **next** = next batch; **p
 | 2 | Fri Dec 18 | TIMELY | (parallel batch) | | | TIMELY |
 | 2 | Sat Dec 19 | Evergreen | `how-to-prepare-pokemon-cards-for-grading` | pokemon | Ultra PRO PSA kit, sleeves | DRAFT |
 | 3 | Mon Dec 21 | Evergreen | Pokémon Snap cards value (Growth row) `pokemon-snap-cards-value` | pokemon | eBay 3% | next |
-| 3 | Tue Dec 22 | Overflow | (series piece already live) | | | free |
+| 3 | Tue Dec 22 | Evergreen (overflow) | `1977-topps-star-wars-cards-price-guide` (moved from Dec 10 so it does not land the day after the timely Goldin master-set post; links to it) | other | eBay 3%; BCW/UP | DRAFT |
 | 3 | Wed Dec 23 | Evergreen | Shadowless, how to tell (Growth row) `shadowless-pokemon-cards-how-to-tell` | pokemon | eBay 3%; links Charizard guide | next |
 | 3 | Sat Dec 26 | Evergreen | Pokémon Gold, Silver and Crystal price guide `pokemon-gold-silver-crystal-price-guide` (replaces "is it worth grading", already covered by `is-grading-pokemon-cards-worth-it`) | other (games) | eBay 2%; data already pulled | next |
 | 4 | Mon Dec 28 | Evergreen | KFC Pokémon cards (Growth row) `kfc-pokemon-cards-value` | pokemon | eBay 3% (obscure promo) | next |

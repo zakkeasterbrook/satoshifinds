@@ -1,6 +1,7 @@
 import Image from "next/image";
 import Link from "next/link";
 import { Arrow } from "./Icons";
+import SocialFindComparison from "./SocialFindComparison";
 import { monthName, postAnchor, postDate, socialFinds, socialMonths, type SocialFind } from "../lib/social-posts";
 import styles from "./SocialStart.module.css";
 
@@ -40,7 +41,7 @@ export default function SocialPostArchive() {
       <p className={styles.feedIntro}>Find the photo you saw on Facebook, Instagram or X. Choose a month for the original posts or explore a find below.</p>
       <ArchiveMonths />
       <div className={styles.feedList}>
-        {socialFinds.filter((find) => find.featured).slice(0, 4).map((find) => {
+        {socialFinds.filter((find) => find.featured).map((find) => {
           const latest = find.posts[0];
           const details = find.record || `/start/posts/${latest.date.slice(0, 7)}#${postAnchor(latest)}`;
           return (
@@ -50,6 +51,7 @@ export default function SocialPostArchive() {
               <h3><Link href={details}>{find.title}</Link></h3>
               <p>{find.summary}</p>
               <Link className={styles.feedRecord} href={details}>{find.record ? "Explore the research" : "Read the collector note"} <Arrow /></Link>
+              <SocialFindComparison find={find} />
               <ul className={styles.postLinks} aria-label={`Published posts about ${find.title}`}>
                 {find.posts.map((post) => (
                   <li key={post.url}>
@@ -62,7 +64,8 @@ export default function SocialPostArchive() {
               </ul>
             </div>
           </article>
-        );})}
+          );
+        })}
       </div>
     </section>
   );

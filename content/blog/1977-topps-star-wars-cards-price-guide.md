@@ -3,7 +3,7 @@ title: "1977 Topps Star Wars cards: price guide for Luke, Vader, Leia, Han and t
 description: "What the key 1977 Topps Star Wars cards sold for on eBay to December 4, 2026, raw and graded, plus how the five color series work and how to tell the C-3PO error from the corrected card."
 seoTitle: "1977 Topps Star Wars Cards Price Guide (2026)"
 seoDescription: "1977 Topps Star Wars #1 Luke Skywalker sold for a $6,300 median in PSA 8 on eBay to Dec 4, 2026. Vader, Leia, Han and C-3PO error prices by grade, dated."
-date: "2026-12-10"
+date: "2026-12-22"
 author: "Satoshi"
 draft: true
 category: "other"
@@ -26,7 +26,7 @@ Topps released its first Star Wars cards in 1977, the year the film opened on Ma
 - **Series 1 is the most sought after**, and card #1, Luke Skywalker, "regularly commands the most".
 - **Condition is the challenge.** Card #1 sat on the edge of the print sheet and on top of collectors' stacks; one veteran collector quoted by PSA said he had "never seen a centered example of card No. 1." Red and green cards are described as the hardest to find in top condition, and wax stains are common in packs.
 
-That is why grade, not the card alone, sets the price. PSA's article also notes there are 18 different 1977 Star Wars card sets on its registry from several countries; this guide covers the U.S. Topps set only.
+That is why grade, not the card alone, sets the price. PSA's article also notes there are 18 different 1977 Star Wars card sets on its registry from several countries; this guide covers the U.S. Topps set only. For the 331-card PSA-graded master set offered at Goldin in December 2026 (314 PSA 10s and both versions of #207), see our [guide to the Goldin master set](/blog/1977-topps-star-wars-master-set-goldin-collector-guide).
 
 ## How were these prices collected?
 

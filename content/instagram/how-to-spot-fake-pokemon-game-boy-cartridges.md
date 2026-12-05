@@ -36,7 +36,7 @@ Save this before your next retro haul. Full guide with sources: link in bio.
 | # | On-slide text | Visual and source |
 | --- | --- | --- |
 | 1 | "Real or fake? 5 Pokémon cart checks that work" | Brand title card. No game art. |
-| 2 | "Red · Blue · Yellow (US): colored shells only. Gray/black = fake." | Text slide; source line "Game Verifying". A licensed photo of genuine Gen 1 carts is wanted (IMAGE-REQUESTS.md, request 11). |
+| 2 | "Red · Blue · Yellow (US): colored shells only. Gray/black = fake." | Text slide; source line "Game Verifying". A licensed photo of genuine Gen 1 carts is wanted (IMAGE-REQUESTS.md, request E2). |
 | 3 | "Gold · Silver: glitter shells, metallic labels." | Text slide. |
 | 4 | "Crystal: translucent glittery blue. Hard to fake." | Text slide. |
 | 5 | "Emerald · Ruby · Sapphire: battery terminals + molded slot at the label's upper right." | Simple original diagram of a cart outline with the slot position marked (to be drawn by Media; no Nintendo marks). Until then, text slide. |

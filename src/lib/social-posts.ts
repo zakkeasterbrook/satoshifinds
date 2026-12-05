@@ -7,6 +7,7 @@ export type Publication = {
   publishedAt?: string;
   label?: string;
   caption?: string;
+  media?: { type: string; url: string; alt?: string }[];
   quotedPost?: string;
 };
 
@@ -19,6 +20,7 @@ export type SocialFind = {
   comparison?: { query: string; label: string; note: string };
   sources?: { label: string; url: string }[];
   image?: { src: string; alt: string; credit: string; source?: string };
+  detailImage?: { src: string; alt: string; credit: string; source?: string };
   posts: Publication[];
 };
 

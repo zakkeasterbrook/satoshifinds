@@ -2,7 +2,7 @@
 slug: "1977-topps-star-wars-cards-price-guide"
 url: "https://satoshifinds.org/blog/1977-topps-star-wars-cards-price-guide"
 article: "content/blog/1977-topps-star-wars-cards-price-guide.md"
-articleDate: "2026-12-10"
+articleDate: "2026-12-22"
 status: "ready, not posted (article is a draft; post only after the owner approves and the article is live)"
 ---
 
@@ -44,7 +44,7 @@ Past sales, not predictions.
 | 5 | "330 cards · 5 color series · 15¢ packs with a sticker and gum" | Text slide with five colored bars (blue, red, yellow, green, orange) drawn on the brand template; source line "PSA, 2015". |
 | 6 | "Every sale dated. Link in bio" | Brand end card. |
 
-No Lucasfilm or Topps imagery unless IMAGE-REQUESTS.md records a license (request 13).
+No Lucasfilm or Topps imagery unless IMAGE-REQUESTS.md records a license (request E4).
 
 ## Optional Reel (30 seconds)
 

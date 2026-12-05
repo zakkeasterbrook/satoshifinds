@@ -43,7 +43,7 @@ Full comparison with every spec sourced: link in bio.
 | 5 | "Pockets: 68 × 97 mm (Vault X). One Piece cards: 63 × 88 mm." | Text slide; source line "Vault X product page; Card Game Base". |
 | 6 | "Every spec sourced. Link in bio" | Brand end card. |
 
-Product photos only if IMAGE-REQUESTS.md records permission from the maker (request 14). Until then, charts and text only.
+Product photos only if IMAGE-REQUESTS.md records permission from the maker (request E5). Until then, charts and text only.
 
 ## Optional Reel (30 seconds)
 

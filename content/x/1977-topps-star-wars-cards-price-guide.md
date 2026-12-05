@@ -2,7 +2,7 @@
 slug: "1977-topps-star-wars-cards-price-guide"
 url: "https://satoshifinds.org/blog/1977-topps-star-wars-cards-price-guide"
 article: "content/blog/1977-topps-star-wars-cards-price-guide.md"
-articleDate: "2026-12-10"
+articleDate: "2026-12-22"
 status: "ready, not posted (article is a draft; post only after the owner approves and the article is live)"
 ---
 

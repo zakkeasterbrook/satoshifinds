@@ -49,7 +49,7 @@ Note: drop #legocollection if the owner prefers to avoid investment framing; the
 | 5 | "Buying used? Ask how 'complete' was checked." | Text slide. |
 | 6 | "Every sale dated. Link in bio" | Brand end card. |
 
-LEGO product photos only with permission logged in IMAGE-REQUESTS.md (request 17).
+LEGO product photos only with permission logged in IMAGE-REQUESTS.md (request E8).
 
 ## Optional Reel (30 seconds)
 

@@ -136,3 +136,12 @@
 .compareFind p + p { margin-top: .35rem; }
 .compareFind a { text-decoration: underline; }
 .compareFind > a { min-height: 44px; display: inline-flex; align-items: center; color: var(--green); font-size: .9rem; font-weight: 700; }
+
+.feedDetail { margin-top: 1rem; }
+.feedDetail figure { width: 100%; max-width: 32rem; }
+.feedDetail .feedPhoto { aspect-ratio: 1200 / 790; }
+
+.originalMedia { margin-top: .8rem; font-size: .88rem; }
+.originalMedia summary { cursor: pointer; }
+.originalMedia ul { list-style: none; padding: .3rem 0; }
+.originalMedia li a { display: inline-block; padding: .4rem 0; text-decoration: underline; }

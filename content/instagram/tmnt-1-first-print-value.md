@@ -41,7 +41,7 @@ Past sales, not predictions.
 | --- | --- | --- |
 | 1 | "3,000 copies. $1,700. 1984." | Brand title card. No cover art. |
 | 2 | "$500 tax refund + $200 savings + $1,000 loan from Uncle Quentin" | Text slide; source line "The Comics Journal, Kevin Eastman interview". |
-| 3 | "First print check: no note top-left inside front cover · different inside-back ad · 7⅜ × 10⅞ in" | Text slide; source line "Mirage Studios printing guide". Licensed inside-cover photos would help: IMAGE-REQUESTS.md request 16. |
+| 3 | "First print check: no note top-left inside front cover · different inside-back ad · 7⅜ × 10⅞ in" | Text slide; source line "Mirage Studios printing guide". Licensed inside-cover photos would help: IMAGE-REQUESTS.md request E7. |
 | 4 | "CGC 8.0–8.5: 1st print $12,500 vs 2nd print $1,950" | Our chart `public/images/blog/tmnt-1-first-print-value/tmnt-1-first-vs-second-print.png`. Original chart. |
 | 5 | "Same grade, $5,316 to $13,400 in 13 months" | Our chart `tmnt-1-cgc-85-spread.svg` exported to PNG. Original chart. |
 | 6 | "Every sale dated. Link in bio" | Brand end card. |
