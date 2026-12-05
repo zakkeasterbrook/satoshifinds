@@ -3,9 +3,10 @@ title: "The Transformers #1 (Marvel, 1984) value: what the first issue sells for
 description: "What Marvel's The Transformers #1 from September 1984 sold for on eBay to December 4, 2026, raw and in every common CGC grade, plus the Canadian price variant and later printings to watch for."
 seoTitle: "Transformers #1 (1984 Marvel) Comic Value by Grade"
 seoDescription: "Marvel's Transformers #1 (Sept 1984) sold for about $50 raw and $1,195 in CGC 9.8 on eBay to Dec 4, 2026. Every grade, Canadian variant, reprints."
-date: "2026-12-17"
+date: "2026-12-05"
+updated: "2026-12-05"
 author: "Satoshi"
-draft: true
+draft: false
 category: "other"
 tags: ["Transformers", "Comics", "Price guide", "Grading", "CGC", "Vintage toys"]
 keywords: ["transformers 1 1984 value", "transformers #1 marvel comic worth", "transformers 1 cgc 9.8", "transformers comic 1984 price", "transformers 1 canadian price variant", "first transformers comic value"]
@@ -72,9 +73,7 @@ id: bQpnnVgFnXQ
 caption: Emerald Enthusiast reviews The Transformers #1 (1984) and its place in Marvel's run.
 ```
 
-## How should you store it?
-
-A raw copy belongs in an acid-free bag with a backing board. BCW sizes its "Current" comic bags and boards for comics 6 ⅞ × 10 ½ inches ([BCW](https://www.bcwsupplies.com/current-comic-book-bag-board)); measure your copy before buying. [BCW Current comic bags and boards]({{AFFILIATE:BCW:https://www.bcwsupplies.com/current-comic-book-bag-board}}) | [BCW comic storage supplies]({{AFFILIATE:BCW:https://www.bcwsupplies.com/comic-supplies}})
+## Checking a graded copy
 
 If you are buying a slab, check the CGC certification number on CGC's website and compare the photos, as in our [guide to verifying graded items](/blog/how-to-verify-psa-graded-pokemon-cards-before-buying).
 
@@ -91,4 +90,3 @@ If you are buying a slab, check the CGC certification number on CGC's website an
 1. [NTFA, "The Transformers Comic Book - The Limited Series"](https://www.ntfa.net/ntfa/comics/marvel/LS.php). Fan archive. Issue #1 cover date September 1984, 75¢, credits; issues #2 to #4 cover dates. Read December 4, 2026.
 2. [PriceCharting, The Transformers #1 (1984)](https://www.pricecharting.com/game/comic-books-transformers/the-transformers-1-1984). eBay sold rows by grade. Read December 4, 2026.
 3. [PriceCharting, The Transformers [Canadian] #1 (1984)](https://www.pricecharting.com/game/comic-books-transformers/the-transformers-canadian-1-1984). eBay sold rows. Read December 4, 2026.
-4. [BCW, "Premade Current Comic Bag and Board"](https://www.bcwsupplies.com/current-comic-book-bag-board). Manufacturer. Current size 6 ⅞ × 10 ½ in. Read December 4, 2026.

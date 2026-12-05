@@ -1,18 +1,20 @@
 ---
 title: "Pokémon Snap cards: what the 1999 photo-contest cards, Blockbuster smart cards and Trainers Magazine Pikachu are worth"
+shareTitle: "Pokémon Snap cards: 1999 contest prizes, the Trainers Pikachu and Blockbuster cards"
 description: "The three kinds of Pokémon Snap card, from the 1999 Japanese photo-contest prizes that sold for up to $2.44 million in 2026 to the Blockbuster smart cards that still sell for about $40, with every sale dated and sourced."
 seoTitle: "Pokémon Snap Cards Value: Contest Cards to Blockbuster"
 seoDescription: "A 1999 Snap contest Squirtle sold for $2.44M at Goldin on Nov 29, 2026. Blockbuster Snap smart cards sell for about $40. Every Snap card, dated sales."
-date: "2026-12-21"
+date: "2026-12-05"
+updated: "2026-12-05"
 author: "Satoshi"
-draft: true
+draft: false
 category: "pokemon"
 tags: ["Pokémon Snap", "Japanese promos", "Japanese", "Auction results", "Price guide", "Grading", "PSA"]
 keywords: ["pokemon snap card value", "pokemon snap contest card", "snap squirtle card", "blockbuster pokemon snap card value", "trainers magazine snap pikachu", "corocoro snap card", "64 mario stadium best photo"]
 shareStat: "$2,440,000"
 shareStatLabel: "A 1999 Pokémon Snap photo-contest Squirtle in CGC 9, sold at Goldin on November 29, 2026"
 heroImage: "/images/blog/pokemon-snap-cards-value/snap-contest-promo-sales-2026.png"
-heroAlt: "Bar chart of 2026 public auction results for 1999 Pokémon Snap contest cards: Articuno PSA 7 $231,800; Chansey PSA 7 $488,500; Squirtle PSA 6 $555,100; Charmander PSA 8 $640,500; Bulbasaur PSA 8 $809,943, all at Goldin on August 9; and a Squirtle CGC 9 at $2,440,000 at Goldin on November 29."
+heroAlt: "Bar chart of 2026 public auction results for 1999 Pokémon Snap contest cards: Articuno PSA 7 $231,800; Chansey PSA 7 $488,000; Squirtle PSA 6 $555,100; Charmander PSA 8 $640,500; Bulbasaur PSA 8 $809,943, all at Goldin on August 9; and a Squirtle CGC 9 at $2,440,000 at Goldin on November 29."
 ---
 **Short version.** "Pokémon Snap card" means three very different things. The **1999 Japanese photo-contest cards**, printed from children's winning *Pokémon Snap* photos in quantities of 15 or 20 per design, are among the most expensive Pokémon cards ever sold: a **CGC 9 Squirtle brought $2,440,000 at Goldin on November 29, 2026**. The **Trainers Magazine Snap Pikachu**, from the same year but far more common, sold for a **$330** median raw and **$2,600** in PSA 9 in recent eBay sales. And the **Blockbuster Video smart cards** that American kids bought for $3 to print Snap stickers sell for about **$24 to $53** raw. Every price below is a dated sale, not a forecast.
 
@@ -29,7 +31,7 @@ Pokumon says entrants printed their photos as stickers on Lawson convenience-sto
 
 ## What have the contest cards sold for?
 
-![Bar chart of 2026 public auction results for 1999 Pokémon Snap contest cards: Articuno PSA 7 $231,800; Chansey PSA 7 $488,500; Squirtle PSA 6 $555,100; Charmander PSA 8 $640,500; Bulbasaur PSA 8 $809,943; Squirtle CGC 9 $2,440,000.](/images/blog/pokemon-snap-cards-value/snap-contest-promo-sales-2026.svg)
+![Bar chart of 2026 public auction results for 1999 Pokémon Snap contest cards: Articuno PSA 7 $231,800; Chansey PSA 7 $488,000; Squirtle PSA 6 $555,100; Charmander PSA 8 $640,500; Bulbasaur PSA 8 $809,943; Squirtle CGC 9 $2,440,000.](/images/blog/pokemon-snap-cards-value/snap-contest-promo-sales-2026.svg)
 
 | Card | Grade | Price (with premium) | Where and when |
 | --- | --- | --- | --- |
@@ -37,8 +39,24 @@ Pokumon says entrants printed their photos as stickers on Lawson convenience-sto
 | **Bulbasaur** (CoroCoro #1) | PSA 8 | **$809,943** | Goldin Summer TCG Elite, Aug 9, 2026, 49 bids ([Goldin lot](https://goldin.co/item/1999-pokemon-japanese-promo-corocoro-best-photo-1-bulbasaurqi4e0)) |
 | **Charmander** | PSA 8 | **$640,500** | Goldin, Aug 9, 2026 ([Comics Beat](https://www.comicsbeat.com/goldins-summer-tcg-auction-generates-18-million-plus-in-total-sales/)) |
 | **Squirtle** | PSA 6 | **$555,100** | Goldin, Aug 9, 2026 (Comics Beat) |
-| **Chansey** | PSA 7 | **$488,500** | Goldin, Aug 9, 2026 (Comics Beat) |
+| **Chansey** | PSA 7 | **$488,000** | Goldin, Aug 9, 2026 ([Goldin on X](https://x.com/GoldinCo/status/2086659576015749436); Comics Beat printed $488,500) |
 | **Articuno** | PSA 7 | **$231,800** | Goldin, Aug 9, 2026 (Comics Beat) |
+
+```x-post
+url: https://x.com/GoldinCo/status/2127270924508365239
+author: Goldin
+handle: GoldinCo
+date: 2026-11-30
+text: This 1999 Pokemon Japanese Promo 64 Mario Stadium Best Photo Contest Squirtle - CGC MINT 9 just sold for a RECORD-BREAKING $2.44 MILLION, the All-Time Highest Public Sale for any Pokemon Snap Card.
+```
+
+```x-post
+url: https://x.com/GoldinCo/status/2086660834177016133
+author: Goldin
+handle: GoldinCo
+date: 2026-08-10
+text: BULBASAUR SALE! Final Sale Price on this 1999 Pokemon Japanese Promo Corocoro Best Photo #1 Snap Bulbasaur: $809,943
+```
 
 Goldin said the CGC 9 Squirtle was the only CGC-graded copy, with ten more across PSA and BGS, none graded above 8. The Bulbasaur lot page said it was one of seven in PSA's census.
 
@@ -69,7 +87,7 @@ In the US, the game came with a different idea. From 1999, Blockbuster Video sto
 
 ![Bar chart of median eBay sold prices to December 4, 2026: Blockbuster Pokémon Snap smart cards Jigglypuff $24, Squirtle $38, Pikachu $41, Charmander $42, Bulbasaur $53; Trainers Magazine Snap Pikachu raw $330 and PSA 9 $2,600.](/images/blog/pokemon-snap-cards-value/snap-cards-you-can-buy.svg)
 
-How we collected the prices: eBay sold rows on PriceCharting's [Pokemon Snap Blockbuster Video](https://www.pricecharting.com/game/pokemon-snap-blockbuster-video/pikachu) pages and its [Snap Pikachu #25](https://www.pricecharting.com/game/pokemon-japanese-promo/snap-pikachu-25) page, read December 4, 2026. We kept the five most recent rows per card and grade, and removed three-card lots.
+How we collected the prices: eBay sold rows on PriceCharting's [Pokemon Snap Blockbuster Video](https://www.pricecharting.com/game/pokemon-snap-blockbuster-video/pikachu) pages and its [Snap Pikachu #25](https://www.pricecharting.com/game/pokemon-japanese-promo/snap-pikachu-25) page, read December 4, 2026 and re-checked December 5, 2026 (no new PSA sales). We kept the five most recent rows per card and grade, and removed three-card lots.
 
 | Blockbuster smart card | Raw median (dates) | PSA 10 median (dates) |
 | --- | --- | --- |
@@ -88,7 +106,6 @@ The Bulbasaur raw rows include one **$338** sale (October 21, 2026) that is far 
 1. **Know which card it is.** A listing that says "Pokémon Snap card" is almost always a Blockbuster smart card or the Trainers Magazine Pikachu, not a contest prize. The contest cards trade at Goldin, Fanatics Collect and Japanese shops, in slabs.
 2. **Check the slab.** For anything graded, look the certification number up on the grader's own site; our [guide to verifying graded cards](/blog/how-to-verify-psa-graded-pokemon-cards-before-buying) shows how.
 3. **Buy Japanese copies with the fees in mind.** The Trainers Magazine Pikachu turns up on Japanese marketplaces; our [Buyee guide](/blog/how-to-buy-pokemon-cards-from-japan-with-buyee) lists the proxy fees. Our [Japanese promo price guide](/blog/vintage-japanese-pokemon-promo-price-guide) covers the other 1990s promos.
-4. **Protect it.** Smart cards are thicker than a trading card; check the fit before you buy a holder. For standard cards, our [sleeves and top loaders guide](/blog/best-card-sleeves-and-top-loaders-for-pokemon-cards) explains sizes, and BCW sells [standard toploaders]({{AFFILIATE:BCW:https://www.bcwsupplies.com/toploaders}}).
 
 ## What we could not verify
 
@@ -103,7 +120,7 @@ The Bulbasaur raw rows include one **$338** sale (October 21, 2026) that is far 
 2. [Fanatics Collect, "Pokémon Promo and Trophy Spotlight: 1999 Japanese Best Photo Snap Cards"](https://www.fanaticscollect.com/definitive-guides/pokemon-promo-and-trophy-spotlight-1999-japanese-best-photo-snap-cards). Auction house guide (April 2024). The ten designs; one complete set believed to exist; Trainers Magazine Pikachu, 445 graded by PSA as of April 10, 2024. Read December 4, 2026.
 3. [ICv2, "Rare 'Pokemon TCG' and 'Magic: The Gathering' Cards Sell for Eye-Popping Numbers"](https://icv2.com/articles/news/view/63988/rare-pokemon-tcg-magic-the-gathering-cards-sell-eye-popping-numbers). Trade news. CGC 9 Squirtle, $2,440,000, 47 bids, Goldin Fall TCG Elite. Read December 4, 2026.
 4. [Goldin, 1999 Pokémon Japanese Promo CoroCoro Best Photo #1 Bulbasaur](https://goldin.co/item/1999-pokemon-japanese-promo-corocoro-best-photo-1-bulbasaurqi4e0). Auction lot. PSA 8, $809,943, 49 bids, Aug 9, 2026; one of seven in PSA's census. Read December 4, 2026.
-5. [Comics Beat, "Goldin's Summer TCG Auction generates $18 million-plus in total sales"](https://www.comicsbeat.com/goldins-summer-tcg-auction-generates-18-million-plus-in-total-sales/). News, citing Goldin. Charmander PSA 8 $640,500, Squirtle PSA 6 $555,100, Chansey PSA 7 $488,500, Articuno PSA 7 $231,800. Read December 4, 2026.
+5. [Comics Beat, "Goldin's Summer TCG Auction generates $18 million-plus in total sales"](https://www.comicsbeat.com/goldins-summer-tcg-auction-generates-18-million-plus-in-total-sales/). News, citing Goldin. Charmander PSA 8 $640,500, Squirtle PSA 6 $555,100, Chansey PSA 7 (printed as $488,500; Goldin's own post says $488,000, which we use), Articuno PSA 7 $231,800. Read December 4, 2026.
 6. [Wargamer, "Pricey Pokémon card with only 15 copies sells for an eye-watering $2.57 million"](https://www.wargamer.com/pokemon-trading-card-game/snap-charmander-sale). News (updated Nov 30, 2026). Reported $2,570,000 private sale via Collectr; PSA 7 at $79,300 in 2023; photographer Tsukasa Hosono. Read December 4, 2026.
 7. [Game Rant, "Rare Pokemon Snap Card Sells For $2.57 Million"](https://gamerant.com/rare-pokemon-snap-charmander-tcg-card-sold-2-million/). News (Nov 30, 2026). Reports the same sale as CGC 9. Read December 4, 2026.
 8. [WIRED, "The Bygone Glory of Blockbuster's 'Pokémon Snap' Station"](https://www.wired.com/story/blockbuster-pokemon-snap-station/). Feature (January 2021). Smart cards at $3; 16 stickers per sheet. Read December 4, 2026.

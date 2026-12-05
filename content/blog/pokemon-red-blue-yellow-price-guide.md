@@ -3,16 +3,17 @@ title: "Pokémon Red, Blue and Yellow price guide: what the Game Boy originals s
 description: "What original Pokémon Red, Blue and Yellow Game Boy games sold for on eBay to December 4, 2026: cartridge only, complete in box, sealed and graded, with every sale dated."
 seoTitle: "Pokémon Red, Blue & Yellow Price Guide (2026)"
 seoDescription: "Original Pokémon Red, Blue and Yellow sold for about $50–$75 loose and $315–$400 boxed on eBay to Dec 4, 2026. Sealed and graded sales, dated and sourced."
-date: "2026-12-07"
+date: "2026-12-05"
+updated: "2026-12-05"
 author: "Satoshi"
-draft: true
+draft: false
 category: "other"
 tags: ["Retro games", "Pokémon", "Price guide", "Buying guide"]
 keywords: ["pokemon red value", "pokemon red price", "pokemon blue value", "pokemon yellow value", "pokemon red complete in box", "sealed pokemon red", "pokemon red wata"]
 shareStat: "$50 to $400"
 shareStatLabel: "Median eBay sold price of original Pokémon Red, Blue and Yellow, cartridge only to complete in box, to Dec 4, 2026"
-heroImage: "/images/blog/pokemon-red-blue-yellow-price-guide/pokemon-gen1-games-loose-vs-cib.png"
-heroAlt: "Bar chart of median eBay sold prices to December 4, 2026. Cartridge only: Pokémon Red $49.99, Blue $49.99, Yellow $74.99. Complete in box: Red $350, Blue $399.99, Yellow $315."
+heroImage: "/images/blog/pokemon-red-blue-yellow-price-guide/pokemonredblueyellowback.jpg"
+heroAlt: "Three original Pokémon Game Boy cartridges, red, blue and yellow, seen from the back"
 ---
 **Short version.** An original North American Pokémon Red, Blue or Yellow cartridge sold on eBay for a median of **about $50 (Red and Blue) to $75 (Yellow)** in the last week of November and first days of December 2026. The same games **complete in box** sold for a median of **$315 to $400**, so the box, manual and inserts are where most of the money is. Factory-sealed copies are a different market: the most recent ungraded sealed sales ran from **$1,000 to $8,600**, and graded sealed copies from about **$2,400 to $30,000**, depending on the grade. Every figure below is a dated eBay sold row recorded by PriceCharting and read on December 4, 2026. It is a snapshot, not a forecast.
 
@@ -28,6 +29,8 @@ All three games were made by GAME FREAK for the original Game Boy, per the press
 - **What we kept.** For each game and condition we kept the five most recent rows whose title matched the condition. We removed rows that were plainly a different item (box only, manual only, reproduction, other-language or PAL copies, multi-game lots). We did **not** remove rows for looking too high or too low.
 - **What the medians mean.** A median of five sales is a quick read of recent prices, not a valuation of your copy. Condition, label wear and whether the save battery works all move the price, and most titles do not describe condition in detail.
 - **Best Offer.** When a listing sells through an accepted Best Offer, the recorded price may be the asking price rather than the amount paid. Our guide to [reading eBay sold listings](/blog/how-to-value-pokemon-cards-ebay-sold-listings) explains the problem; it applies to games as much as cards.
+
+![Bar chart of median eBay sold prices to December 4, 2026. Cartridge only: Pokémon Red $49.99, Blue $49.99, Yellow $74.99. Complete in box: Red $350, Blue $399.99, Yellow $315.](/images/blog/pokemon-red-blue-yellow-price-guide/pokemon-gen1-games-loose-vs-cib.svg)
 
 ## What is a loose Pokémon Red, Blue or Yellow cartridge worth?
 
@@ -59,7 +62,7 @@ The rows behind those medians:
 
 **What moves a loose price.** Read the titles: the cheapest Red row says it "Needs Save Battery", one Blue row says "Does Not Save", and the dearer Yellow rows advertise a "New Save Battery". So many titles mention the save battery that it is clearly the weak point buyers and sellers watch on these 1998 carts, and a copy that cannot keep a save is a different purchase from one that can. Ask the seller whether the battery has been replaced and whether the game was tested by saving and reloading.
 
-**Fakes are the bigger risk at this price.** The [Game Verifying guide](https://gameverifying.com/wiki/cart-based-systems/gameboy/dmg) warns that Pokémon carts are among the most pirated Game Boy games. Before you buy a loose copy, read our guide to [spotting a fake Pokémon Game Boy cartridge](/blog/how-to-spot-fake-pokemon-game-boy-cartridges). The short version: a North American Red, Blue or Yellow cart is colored plastic, never gray or black, and the label art is not the box art.
+**Fakes are the bigger risk at this price.** The [Game Verifying guide](https://gameverifying.com/wiki/cart-based-systems/gameboy/dmg) warns that Pokémon carts are among the most pirated Game Boy games. The short version: a North American Red, Blue or Yellow cart is colored plastic, never gray or black, and the label art is not the box art.
 
 [See recent eBay sales of loose Pokémon Red]({{EBAY_SOLD:Pokemon Red Game Boy authentic cartridge}}) | [Current Pokémon Red listings]({{EBAY:Pokemon Red Game Boy authentic cartridge}})
 
@@ -95,7 +98,7 @@ The rows behind those medians:
 
 **"First print" is a seller's claim here, not ours.** Several Red and Blue titles say "1st print", "first edition" or "Sandshrew". We have not found an official Nintendo or Pokémon Company record of how the North American print runs differ, so we do not treat those words as a verified variant. One change is documented: the [Game Verifying guide to Game Boy carts](https://gameverifying.com/wiki/cart-based-systems/gameboy/dmg) notes that the ESRB "E" logo was revised while Red, Blue and Yellow were in print, so copies carry either the old or the new logo. That alone does not make a copy more or less genuine. If a seller is charging extra for a print claim, ask them what exactly identifies it.
 
-**What to check on a boxed copy.** Ask for photos of all four sides and both flaps of the box, the manual cover, the inserts, and the cartridge label. A matching complete copy should be the same region throughout. Store a boxed game in a clear box protector, not loose on a shelf; [box protectors are inexpensive on Amazon]({{AFFILIATE:AMAZON:https://www.amazon.com/s?k=game+boy+box+protector}}).
+**What to check on a boxed copy.** Ask for photos of all four sides and both flaps of the box, the manual cover, the inserts, and the cartridge label. A matching complete copy should be the same region throughout.
 
 [See recent eBay sales of complete-in-box Pokémon Red]({{EBAY_SOLD:Pokemon Red Game Boy complete in box CIB}}) | [Current complete-in-box listings]({{EBAY:Pokemon Red Blue Yellow Game Boy complete in box CIB}})
 
@@ -154,7 +157,7 @@ Three Yellow copies titled WATA 9.4 sold for **$4,349, $7,750 and $11,999** with
 ## How to buy one without overpaying
 
 1. **Decide which market you are in.** A loose cart to play, a boxed copy to display, and a sealed copy as a collectible are three different prices and three different risks.
-2. **Check the cart before the price.** Use our [fake Pokémon cartridge guide](/blog/how-to-spot-fake-pokemon-game-boy-cartridges) on every loose copy.
+2. **Check the cart before the price.** Check the plastic color and label against the Game Verifying guide on every loose copy.
 3. **Ask about the save battery.** Several of the sold titles above advertise a replaced battery; ask who replaced it and whether the game was tested on a save.
 4. **Compare with the dated rows above, then with eBay's own sold filter.** Prices change, and a listing's asking price is not a sale.
 5. **For sealed or graded copies, pay with protection.** Our guide to [checking a graded item before buying](/blog/how-to-verify-psa-graded-pokemon-cards-before-buying) covers certificate lookups and payment protection; the same habits apply to graded games.

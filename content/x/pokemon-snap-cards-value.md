@@ -3,7 +3,7 @@ slug: "pokemon-snap-cards-value"
 url: "https://satoshifinds.org/blog/pokemon-snap-cards-value"
 article: "content/blog/pokemon-snap-cards-value.md"
 articleDate: "2026-12-21"
-status: "ready, not posted (article is a draft; post only after the owner approves and the article is live)"
+status: "ready, not posted (article live Dec 5, 2026; posting still needs the owner's OK)"
 ---
 
 # X hook: pokemon-snap-cards-value
@@ -29,7 +29,7 @@ Two contests: CoroCoro Comic (Bulbasaur, Pikachu, Poliwag, Magikarp, Gyarados; 2
 
 2/
 ```
-Goldin's Aug 9 auction alone: Bulbasaur PSA 8 $809,943, Charmander PSA 8 $640,500, Squirtle PSA 6 $555,100, Chansey PSA 7 $488,500, Articuno PSA 7 $231,800.
+Goldin's Aug 9 auction alone: Bulbasaur PSA 8 $809,943, Charmander PSA 8 $640,500, Squirtle PSA 6 $555,100, Chansey PSA 7 $488,000, Articuno PSA 7 $231,800.
 ```
 
 3/

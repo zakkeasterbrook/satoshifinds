@@ -3,12 +3,12 @@ title: "Never in a pack: the Pokémon and One Piece trophy cards that sold for s
 description: "Prize and trophy cards are given to tournament winners and contest entrants, never sold in packs. The 2026 sales, from a $713,700 One Piece Luffy trophy to a $2.44M Snap Squirtle, and how to check one."
 seoTitle: "Trophy and Prize Card Sales of 2026 | Satoshi Finds"
 seoDescription: "Pokémon and One Piece trophy cards sold for six and seven figures in 2026: a $713,700 Luffy trophy, a $265,100 Victory Proof and more, with sources."
-date: "2026-12-12"
-updated: "2026-12-12"
+date: "2026-12-05"
+updated: "2026-12-05"
 suggestedPublishDate: "2026-12-12"
-draft: true
+draft: false
 author: "Satoshi"
-category: "pokemon"
+category: "one-piece"
 tags: ["Pokémon", "One Piece", "Japanese promos", "Auction results", "Market news", "Graded cards"]
 keywords: ["one piece trophy card", "pokemon trophy cards", "luffy trophy card sold", "victory proof pokemon card", "most expensive one piece card"]
 shareTitle: "Trophy cards that were never in a pack"
@@ -36,11 +36,27 @@ A card the publisher gives out instead of selling. Some go to tournament winners
 | One Piece 2024 Chinese Year One World Championship 1st-place Luffy trophy | not stated | $713,700 | Goldin, Aug 2026 (ICv2) |
 | Pokémon 2022 Victory Proof | PSA 10 | $265,100 | eBay, Nov 29 (130 Point) |
 
+```x-post
+url: https://x.com/GoldinCo/status/2127545734123717069
+author: Goldin
+handle: GoldinCo
+date: 2026-11-30
+text: ANOTHER MILLION-DOLLAR POKÉMON RECORD! The 1999 Pokémon Japanese Secret Super Battle No. 2 Trainer, graded PSA GEM MT 10, just sold for $1,586,000!
+```
+
 The Goldin November results are covered in full in our [Goldin Fall TCG Elite report](/blog/goldin-fall-tcg-elite-2026-results), including Goldin's 22% buyer's premium.
 
 ## What is the $713,700 One Piece trophy card?
 
 ICv2 reported on August 11, 2026 that the **1st-place trophy card from the 2024 Chinese Year One World Championship**, a Luffy card in an **8 × 8-inch display** and described as **one of one**, sold for **$713,700 including buyer's premium** at Goldin's Summer TCG Elite auction, which ICv2 says brought in **over $18 million**. As far as we can find, that is the highest public price for a One Piece card.
+
+```x-post
+url: https://x.com/GoldinCo/status/2086643707818696764
+author: Goldin
+handle: GoldinCo
+date: 2026-08-10
+text: BREAKING: A NEW RECORD FOR ANY ONE PIECE CARD! Final Sale Price on this 2024 One Piece Chinese Year One World Championship 1st Place Monkey D. Luffy Trophy Card in 8 x 8-Inch Display: $713,700. The All-Time Highest Public Sale for any One Piece Card!
+```
 
 Alux, a list site, reports two other big One Piece prize sales: a **Korean serialized Luffy numbered 001/077 at $440,420** (May 2026) and a **2023 World Championship gold Luffy in CGC Pristine 10 at $315,600** (Alt, December 4, 2025). We could not open the original sale records for either, so treat both as reported.
 
@@ -71,17 +87,15 @@ Courtyard also lists a **PSA 8 at $2,760**. Prices have come down as more copies
 
 Our [Luffy Files](/luffy-files) archive lists Luffy printings by number if you need to tell promos apart.
 
-![The Hong Kong Gold Cup trophy on display, an ornate gold cup](/images/blog/trophy-prize-cards-pokemon-one-piece-records/hong-kong-gold-cup-trophy-20260301.jpg)
 
 ## How do you check a trophy card before buying?
 
 Prize cards are faked because the genuine count is small and the prices are high.
 
 1. **Buy graded, from a major grader, and verify the cert.** Then compare the card with the grader's images. Our [PSA verification guide](/blog/how-to-verify-psa-graded-pokemon-cards-before-buying) shows how.
-2. **Check the label too.** This month, a researcher reported fake PSA labels using real cert numbers on both Pokémon and One Piece slabs. See our [fake slab guide](/blog/fake-psa-slabs-ebay-authenticity-guarantee-buyer-guide).
+2. **Check the label too.** A real cert number does not prove a real holder. Match the card, the label and the slab to the grader's own images for that number.
 3. **Ask for provenance.** Who won it, at which event, and how it got to the seller. A real winner's card often has a story you can check against event results.
 4. **Be careful with "trophy" in a listing title.** Some cards are called trophies loosely. For example, the 2009 Flying Pikachu that sometimes turns up in "trophy" lists is a set card (Goldin titles it Rising Rivals holo #113), not a prize.
-5. **Store it properly.** A big-ticket slab deserves a [UV-resistant display case]({{AFFILIATE:ULTRAPRO:https://ultrapro.com/products/graded-card-box-for-toploaders-one-touch}}); our [display case guide](/blog/best-display-cases-for-graded-pokemon-cards) compares options.
 
 ```youtube
 id: gWpJ2gJ_cgQ
@@ -106,7 +120,7 @@ caption: Ken Goldin on the $16.49 million PSA 10 Pikachu Illustrator, the record
 
 ## Sources
 
-All pages read December 4, 2026.
+All pages read December 4, 2026; the Courtyard #119 sales list re-checked December 5, 2026 (no new sales since November 19).
 
 1. ICv2, Goldin Summer TCG Elite auction (Aug 11, 2026): https://icv2.com/articles/news/view/63087/goldin-summer-tcg-elite-auction-rakes-over-18-million
 2. Alux, most expensive One Piece cards (reported figures): https://www.alux.com/most-expensive-one-piece-cards/

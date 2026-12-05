@@ -3,18 +3,18 @@ title: "A $96,875 record for a complete-in-box Super Mario Bros.: Heritage's $2.
 description: "Heritage's November 2026 video game auction totaled $2,516,830. The record $96,875 complete-in-box Super Mario Bros., the other top lots, what ordinary copies sell for, and how to spot fakes and reseals."
 seoTitle: "Super Mario Bros. CIB Record: $96,875 at Heritage"
 seoDescription: "A PSA 9.0 complete-in-box Super Mario Bros. sold for a record $96,875 at Heritage in Nov 2026. Top lots, everyday prices and how to spot fakes."
-date: "2026-12-08"
-updated: "2026-12-08"
+date: "2026-12-05"
+updated: "2026-12-05"
 suggestedPublishDate: "2026-12-08"
-draft: true
+draft: false
 author: "Satoshi"
 category: "other"
 tags: ["Video games", "Nintendo", "Auction results", "Market news", "Graded cards"]
 keywords: ["super mario bros cib record", "super mario bros heritage auction", "most expensive video game 2026", "super mario bros nes value", "heritage video games auction november 2026"]
 shareStat: "$96,875"
 shareStatLabel: "Record for a complete-in-box video game, Heritage, Nov 2026"
-heroImage: "/images/blog/super-mario-bros-cib-record-heritage-video-game-auction-2026/nintendo-entertainment-system-nes-console-fr.jpg"
-heroAlt: "A Nintendo Entertainment System console with its controller, front view"
+heroImage: "/images/blog/super-mario-bros-cib-record-heritage-video-game-auction-2026/nes-super-mario-bros-cartridge-front.jpg"
+heroAlt: "A North American NES Super Mario Bros. cartridge with its front label"
 ---
 **Short version.** Heritage Auctions' **Video Games Signature Auction on November 20–21, 2026** totaled **$2,516,830**, per Heritage's results release. A **PSA 9.0 complete-in-box, first-production "matte sticker" Super Mario Bros.** sold for **$96,875**, which Heritage called a record for any complete-in-box (opened, with box and manual) video game. The top lot was a **sealed second-production Super Mario Bros. in PSA 8.5 at $131,250**. For scale: in June, a **sealed PSA 9.6 A++ copy sold for $3 million** at Heritage, the most ever paid for a video game. An ordinary loose cartridge is about **$15** on PriceCharting.
 
@@ -60,7 +60,15 @@ caption: Why a tiny sticker on the box can change a Super Mario Bros. copy's val
 
 ## What was the $3 million Mario?
 
-On **June 12–13, 2026**, Heritage sold a **sealed second-production "gloss sticker" Super Mario Bros. graded PSA 9.6 A++** for **$3,000,000**, per Heritage's Intelligent Collector. Heritage called it the most expensive video game ever sold, and one of **three known sealed copies** of that production run. It is in our roundup of the [biggest collectibles sales of 2026](/blog/biggest-collectibles-sales-of-2026).
+On **June 12–13, 2026**, Heritage sold a **sealed second-production "gloss sticker" Super Mario Bros. graded PSA 9.6 A++** for **$3,000,000**, per Heritage's Intelligent Collector. Heritage called it the most expensive video game ever sold, and one of **three known sealed copies** of that production run.
+
+```x-post
+url: https://x.com/HeritageAuction/status/2054566042316198271
+author: Heritage Auctions
+handle: HeritageAuction
+date: 2026-05-13
+text: Two holy grails of video game collecting. The newly-discovered copy of Super Mario Bros., presented in a breathtaking PSA 9.6 A++ grade. Alongside it is this remarkable copy of The Legend of Zelda, sealed and also graded PSA 9.6.
+```
 
 ## How do you spot a fake or resealed NES game?
 
@@ -68,20 +76,16 @@ Reproduction cartridges and resealed boxes exist, and the prices above give peop
 
 - **Compare with a copy you know is genuine.** Label print, screws, the plastic shell and the circuit board inside should all match photos of a verified original. Blurry printing or a label that sits wrong is a reason to stop. The video below walks through real examples.
 - **Do not trust shrink-wrap alone.** A sealed game can be resealed. For anything expensive, buy it already graded by a known grader, and check the cert.
-- **Graded games use cert numbers too.** Our guide to [fake PSA slabs](/blog/fake-psa-slabs-ebay-authenticity-guarantee-buyer-guide) explains why a real number does not prove a real holder.
+- **Graded games use cert numbers too.** A real cert number on its own does not prove a real holder: compare the slab and the game with the grader's own images for that number.
 
 ```youtube
 id: TqwDN-njSls
 caption: MetalJesusRocks on how to spot fake and reproduction retro games.
 ```
 
-## How do you protect a complete-in-box game?
-
-Boxes crush and fade. A [clear protector for NES boxes]({{AFFILIATE:AMAZON:https://www.amazon.com/s?k=NES+box+protector+clear}}) costs a few dollars. Keep it out of direct sunlight. For the cartridge, a [dust sleeve]({{AFFILIATE:AMAZON:https://www.amazon.com/s?k=NES+cartridge+dust+sleeve}}) is enough. If you collect cards as well as games, our [display case guide](/blog/best-display-cases-for-graded-pokemon-cards) covers UV protection for slabs.
-
 ## Super Mario Bros. value FAQ
 
-**What is a loose Super Mario Bros. cartridge worth?** About $15, per PriceCharting's estimate on December 4, 2026.
+**What is a loose Super Mario Bros. cartridge worth?** About $15, per PriceCharting's estimate on December 5, 2026.
 
 **What about complete in box?** PriceCharting estimates $259.75 for a typical complete copy, pooled across variants. Early variants sell for much more.
 
@@ -97,7 +101,7 @@ Boxes crush and fade. A [clear protector for NES boxes]({{AFFILIATE:AMAZON:https
 
 ## Sources
 
-All pages read December 4, 2026.
+All pages read December 4, 2026; PriceCharting re-checked December 5, 2026.
 
 1. Artdaily, Heritage Video Games Auction results release: https://artdaily.com/news/203573/-96-875-for--Super-Mario-Bros---sets-complete-in-box-game-world-record-at--2-5-million-Heritage-Video-Games-Auction
 2. UPI, Super Mario Bros. Heritage auction (Nov 25, 2026): https://www.upi.com/Odd_News/2026/11/25/super-mario-bros-heritage-auctions/8461795632257/

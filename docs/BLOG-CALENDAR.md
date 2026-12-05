@@ -6,6 +6,23 @@ Written 2026-12-02. Revised later the same day after Growth’s keyword check on
 
 Do not invent prices, fees or sold comps when writing any of these posts. If a figure cannot be verified that week, cut it.
 
+## Published December 5, 2026 (owner approval relayed Dec 5, 12:32 PM ET)
+
+**Read this first.** The owner approved publishing the first wave on December 5, 2026. These ten posts went live that day, with `date` and `updated` set to 2026-12-05. First, gear and supply affiliate blocks were removed; affiliate links stay only where the featured card or item is itself the listing. Prices and live data were then re-checked against the cited pages on December 5. Their old slots below are now free and are marked **LIVE Dec 5**.
+
+| Slug | Status |
+| --- | --- |
+| `pokemon-red-blue-yellow-price-guide` | live Dec 5 |
+| `1977-topps-star-wars-master-set-goldin-collector-guide` | live Dec 5 |
+| `super-mario-bros-cib-record-heritage-video-game-auction-2026` | live Dec 5 |
+| `amazing-spider-man-300-value` | live Dec 5 |
+| `tmnt-1-first-print-value` | live Dec 5 |
+| `transformers-1-1984-marvel-comic-value` | live Dec 5 |
+| `trophy-prize-cards-pokemon-one-piece-records` | live Dec 5 |
+| `pokemon-snap-cards-value` | live Dec 5 |
+| `one-piece-imu-volume-116-collector-guide` | live Dec 5 |
+| `fortnite-rarest-items-pirate-token-odds-peely-card` | live Dec 5 |
+
 ## 13-week evergreen pipeline: Mon Dec 7, 2026 to Sat Mar 6, 2027 (added Dec 4, 2026)
 
 **Read this section first; it supersedes the per-week proposals further down where they differ.** Written by Content on December 4, 2026 at the owner's request for "3 months scheduled and ready to deploy at any time". Every evergreen post is written in full, committed with `draft: true` and its planned `date`, and stays hidden until the owner approves it (drafts 404 in production). X and Instagram copy for each post lives in `content/x/<slug>.md` and `content/instagram/<slug>.md` and is **never posted or scheduled** without the owner's OK.
@@ -24,19 +41,19 @@ Status key: **DRAFT** = written and committed hidden; **next** = next batch; **p
 
 | Wk | Date | Slot | Slug / topic | Cat. | Money angle | Status |
 | --- | --- | --- | --- | --- | --- | --- |
-| 1 | Mon Dec 7 | Evergreen | `pokemon-red-blue-yellow-price-guide` | other (games) | eBay 2% games; Amazon box protectors | DRAFT |
+| 1 | Mon Dec 7 | Evergreen | `pokemon-red-blue-yellow-price-guide` | other (games) | eBay 2% games; Amazon box protectors | LIVE Dec 5 (published early; slot free) |
 | 1 | Tue Dec 8 | Evergreen | `how-to-spot-fake-pokemon-game-boy-cartridges` | other (games) | eBay 2%; Amazon tri-wing driver | DRAFT |
 | 1 | Wed Dec 9 | Evergreen | `base-set-charizard-price-guide` (Growth's Dec 11 row, moved) | pokemon | eBay 3% on 4-6 figure keys; UP/BCW | DRAFT |
 | 1 | Thu Dec 10 | TIMELY | `star-wars-50th-anniversary-funko-pop-exclusives-guide` (timely batch) | | | TIMELY |
 | 1 | Fri Dec 11 | TIMELY | (parallel batch) | | | TIMELY |
 | 1 | Sat Dec 12 | Evergreen | `one-piece-card-binder` (moved up from Jan 13; Trends 13/37/88) | one-piece | Ultra PRO, Amazon (Vault X), eBay | DRAFT |
-| 2 | Mon Dec 14 | Evergreen | `amazing-spider-man-300-value` | other (comics) | eBay 3% comics; BCW bags/boards | DRAFT |
-| 2 | Tue Dec 15 | Evergreen | `tmnt-1-first-print-value` | other (comics) | eBay 3% on a $12k+ key; BCW | DRAFT |
+| 2 | Mon Dec 14 | Evergreen | `amazing-spider-man-300-value` | other (comics) | eBay 3% comics; BCW bags/boards | LIVE Dec 5 (published early; slot free) |
+| 2 | Tue Dec 15 | Evergreen | `tmnt-1-first-print-value` | other (comics) | eBay 3% on a $12k+ key; BCW | LIVE Dec 5 (published early; slot free) |
 | 2 | Wed Dec 16 | Evergreen | `lego-10179-ucs-millennium-falcon-value` | other (LEGO) | eBay 3% on $2k sealed; Amazon 75192 | DRAFT |
-| 2 | Thu Dec 17 | Evergreen | `transformers-1-1984-marvel-comic-value` | other (comics) | eBay 3%; BCW | DRAFT |
+| 2 | Thu Dec 17 | Evergreen | `transformers-1-1984-marvel-comic-value` | other (comics) | eBay 3%; BCW | LIVE Dec 5 (published early; slot free) |
 | 2 | Fri Dec 18 | TIMELY | (parallel batch) | | | TIMELY |
 | 2 | Sat Dec 19 | Evergreen | `how-to-prepare-pokemon-cards-for-grading` | pokemon | Ultra PRO PSA kit, sleeves | DRAFT |
-| 3 | Mon Dec 21 | Evergreen | Pokémon Snap cards value (Growth row) `pokemon-snap-cards-value` | pokemon | eBay 3%; BCW | DRAFT |
+| 3 | Mon Dec 21 | Evergreen | Pokémon Snap cards value (Growth row) `pokemon-snap-cards-value` | pokemon | eBay 3%; BCW | LIVE Dec 5 (published early; slot free) |
 | 3 | Tue Dec 22 | Evergreen (overflow) | `1977-topps-star-wars-cards-price-guide` (moved from Dec 10 so it does not land the day after the timely Goldin master-set post; links to it) | other | eBay 3%; BCW/UP | DRAFT |
 | 3 | Wed Dec 23 | Evergreen | Neo Genesis Lugia price guide `neo-genesis-lugia-price-guide` (replaces Growth's Shadowless row: Shadowless identification is already covered by the live cornerstone `complete-guide-to-1st-edition-pokemon-cards` and the Dec 9 Charizard guide, and the keyword note further down says not to publish a third identification piece) | pokemon | eBay 3% on 4-6 figure keys; UP/BCW | DRAFT |
 | 3 | Thu Dec 24 | Evergreen (overflow, new) | Nintendo 64 games price guide: the most valuable N64 games, loose and boxed `nintendo-64-games-price-guide` (added Dec 5 for the retro-games X direction; Christmas Eve, when new and returning N64 owners search) | other (games) | eBay 2% games; Amazon cases | DRAFT |

@@ -6,7 +6,7 @@ seoDescription: "One Piece Volume 116 launched Dec 4, 2026 with Tokyo Tower lit 
 date: "2026-12-05"
 updated: "2026-12-05"
 suggestedPublishDate: "2026-12-05"
-draft: true
+draft: false
 author: "Satoshi"
 category: "one-piece"
 tags: ["One Piece", "Japanese", "Japan", "Price guide", "Release news", "Buyee"]
@@ -16,7 +16,7 @@ shareStatLabel: "One Piece Volume 116 release day in Japan"
 heroImage: "/images/blog/one-piece-imu-volume-116-collector-guide/tokyo-tower-at-night-from-shibuya-stream.jpg"
 heroAlt: "Tokyo Tower lit up at night, seen from Shibuya Stream"
 ---
-**Short version.** **One Piece Volume 116** came out in Japan on **December 4, 2026**. The official site says it collects 11 chapters, through **Chapter 1190**, and has Imu descending on Elbaf. To mark it, **Tokyo Tower turned all purple on December 3** with Imu's giant eye on the main deck. If you want the card that goes with the moment, the English **Imu alternate-art leader (OP13-079)** is cheap: PriceCharting's estimate is **$22.32 ungraded and $63.75 in PSA 10**, with recent TCGplayer sales around **$20 to $21**. Dates, sources and the parts we could not confirm are below.
+**Short version.** **One Piece Volume 116** came out in Japan on **December 4, 2026**. The official site says it collects 11 chapters, through **Chapter 1190**, and has Imu descending on Elbaf. To mark it, **Tokyo Tower turned all purple on December 3** with Imu's giant eye on the main deck. If you want the card that goes with the moment, the English **Imu alternate-art leader (OP13-079)** is cheap: PriceCharting's estimate is **$22.08 ungraded and $64.50 in PSA 10**, with recent TCGplayer sales around **$20 to $21**. Dates, sources and the parts we could not confirm are below.
 
 ## What is in One Piece Volume 116?
 
@@ -52,24 +52,23 @@ The sticker is a free, limited giveaway. If one turns up for sale, it is an even
 
 If you want a release-week copy, buy the Japanese edition now; we found no English release date yet.
 
-1. **A proxy service.** [Buyee]({{AFFILIATE:BUYEE:https://buyee.jp/item/search/query/ONE%20PIECE%20116}}) lets you buy from Japanese stores and auctions and ships to you. Our [vintage Japanese promo price guide](/blog/vintage-japanese-pokemon-promo-price-guide) explains proxy fees for cards; the same costs apply to books.
+1. **A proxy service.** A proxy such as Buyee lets you buy from Japanese stores and auctions and ships to you. Our [vintage Japanese promo price guide](/blog/vintage-japanese-pokemon-promo-price-guide) explains proxy fees for cards; the same costs apply to books.
 2. **eBay sellers in Japan.** Search [Japanese Volume 116 listings]({{EBAY:One Piece Volume 116 Japanese manga}}). They are asking prices, not sales, and shipping often costs more than the book.
 3. **Check the edition.** Look for the publisher (Shueisha), the release date in the colophon at the back, and the printing number. A later printing is the same story but not the release-week copy.
 
-![The interior of an anime and manga bookshop in Japan, shelves of manga volumes](/images/blog/one-piece-imu-volume-116-collector-guide/008-anime-and-manga-bookshop-in-japan-bookstore-in-kyoto-jap.jpg)
 
 ## What does the Imu leader card sell for?
 
-The card most people mean is the **English Imu alternate-art leader, OP13-079**, from **Carrying On His Will (OP-13)**, which PriceCharting dates to **November 7, 2025**. PriceCharting's estimates on December 4, 2026:
+The card most people mean is the **English Imu alternate-art leader, OP13-079**, from **Carrying On His Will (OP-13)**, which PriceCharting dates to **November 7, 2025**. PriceCharting's estimates on December 5, 2026:
 
-![Bar chart of PriceCharting estimates for Imu OP13-079 alternate art: ungraded $22.32, grade 9 $33.71, PSA 10 $63.75, TAG 10 $120, BGS 10 $499](/images/blog/one-piece-imu-volume-116-collector-guide/imu-op13-079-alt-art-by-grade.svg)
+![Bar chart of PriceCharting estimates for Imu OP13-079 alternate art: ungraded $22.08, grade 9 $32.34, PSA 10 $64.50, TAG 10 $120, BGS 10 $499](/images/blog/one-piece-imu-volume-116-collector-guide/imu-op13-079-alt-art-by-grade.svg)
 
 | Condition | PriceCharting estimate |
 | --- | --- |
-| Ungraded | $22.32 |
-| Grade 9 | $33.71 |
+| Ungraded | $22.08 |
+| Grade 9 | $32.34 |
 | CGC 10 | $26.00 |
-| PSA 10 | $63.75 |
+| PSA 10 | $64.50 |
 | TAG 10 | $120.00 |
 | BGS 10 | $499.00 |
 
@@ -79,14 +78,13 @@ Buy a raw copy on [TCGplayer]({{AFFILIATE:TCGPLAYER:https://www.tcgplayer.com/se
 
 ## Is grading an Imu card worth it?
 
-At these prices, usually not for money. A PSA 10 estimate of $63.75 against a raw card around $22 leaves about $40, which grading fees and shipping can take most of. Our guide to [whether grading is worth it](/blog/is-grading-pokemon-cards-worth-it) runs the numbers for Pokémon, and they carry over. Grade it if you want it slabbed for display.
+At these prices, usually not for money. A PSA 10 estimate of $64.50 against a raw card around $22 leaves about $40, which grading fees and shipping can take most of. Our guide to [whether grading is worth it](/blog/is-grading-pokemon-cards-worth-it) runs the numbers for Pokémon, and they carry over. Grade it if you want it slabbed for display.
 
 ## How do you spot a fake or wrong Imu card?
 
 - **Check the set code:** OP13-079 is the English alternate-art leader. Japanese and English versions carry different prices. Our [One Piece gift guide](/blog/best-one-piece-cards-under-300-holiday-gifts-2026) shows how the same number can mean different cards.
 - **Check the finish.** Sellers list this card as a foil leader. A flat, matte or blurry print is a red flag.
-- **Buy from sellers with history.** New accounts selling many "graded" One Piece cards are a pattern researchers have flagged this month (see our [fake PSA slab guide](/blog/fake-psa-slabs-ebay-authenticity-guarantee-buyer-guide)).
-- **Sleeve it.** A [penny sleeve and toploader]({{AFFILIATE:AMAZON:https://www.amazon.com/s?k=Ultra+Pro+3x4+35pt+Toploaders+25}}) keeps a $20 card at $20.
+- **Buy from sellers with history.** A new account selling many graded One Piece cards is a reason to slow down and check every cert number.
 
 ## Imu and Volume 116 FAQ
 
@@ -106,7 +104,7 @@ At these prices, usually not for money. A PSA 10 estimate of $63.75 against a ra
 
 ## Sources
 
-All pages read December 4, 2026.
+All pages read December 4, 2026; PriceCharting re-checked December 5, 2026.
 
 1. One Piece official site, Volume 116 news: https://one-piece.com/news/83484/index.html
 2. Tokyo Tower, Imu Tower event page: https://www.tokyotower.co.jp/event/imutower/

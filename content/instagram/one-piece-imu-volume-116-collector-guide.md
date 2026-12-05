@@ -8,7 +8,7 @@ status: "ready, not posted"
 
 # Instagram pack: One Piece Volume 116 and Imu
 
-Not posted or scheduled anywhere. The article is a draft until the owner approves it. Instagram does not make caption links clickable, so the caption says "link in bio"; point the bio link at the article URL above when this goes out. Every number appears in the article.
+Not posted or scheduled anywhere. The article went live on December 5, 2026; posting still needs the owner's OK. Instagram does not make caption links clickable, so the caption says "link in bio"; point the bio link at the article URL above when this goes out. Every number appears in the article.
 
 ## Caption (723 characters)
 

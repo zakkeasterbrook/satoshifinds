@@ -8,7 +8,7 @@ status: "ready, not posted"
 
 # X hook: Never in a pack: trophy cards
 
-Each post is under 280 characters when a URL counts as 23. Every number below appears in the article, which is a draft (draft: true) until the owner approves it. Do not post or schedule until the article is live and the owner has said yes.
+Each post is under 280 characters when a URL counts as 23. Every number below appears in the article, which went live on December 5, 2026. Nothing here has been posted. Do not post or schedule until the article is live and the owner has said yes.
 
 Angle: One Piece trophy Luffy (Pokémon-card X rule: lead with One Piece).
 

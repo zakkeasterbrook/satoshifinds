@@ -3,7 +3,7 @@ slug: "tmnt-1-first-print-value"
 url: "https://satoshifinds.org/blog/tmnt-1-first-print-value"
 article: "content/blog/tmnt-1-first-print-value.md"
 articleDate: "2026-12-15"
-status: "ready, not posted (article is a draft; post only after the owner approves and the article is live)"
+status: "ready, not posted (article live Dec 5, 2026; posting still needs the owner's OK)"
 ---
 
 # X hook: tmnt-1-first-print-value

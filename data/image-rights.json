@@ -3246,9 +3246,9 @@
       "license": "Original work by Satoshi Finds",
       "license_url": "",
       "checked": "2026-12-05",
-      "sha256": "94116647c58d5f29f1d356352d66d8f73e07f8889ba5ddadf0f23f43195fd65b",
+      "sha256": "d39da61d8a63ef79eb0ce9c185f26babac5a387620a19ab2fb116c40a1c29c69",
       "changes": "none",
-      "alt": "Bar chart of PriceCharting estimates for the English Imu alternate-art leader OP13-079: ungraded $22.32, grade 9 $33.71, PSA 10 $63.75, TAG 10 $120, BGS 10 $499.",
+      "alt": "Bar chart of PriceCharting estimates for the English Imu alternate-art leader OP13-079: ungraded $22.08, grade 9 $32.34, PSA 10 $64.50, TAG 10 $120, BGS 10 $499.",
       "caption": "Original chart by Satoshi Finds, drawn from the figures and sources in this article.",
       "subject_note": "Original diagram or chart drawn from scratch by Satoshi Finds. Contains no card art, logos or third-party images.",
       "data_sources": [
@@ -4492,10 +4492,10 @@
       "source_url": "",
       "license": "Original work by Satoshi Finds",
       "license_url": "",
-      "checked": "2026-12-04",
-      "sha256": "29027bb6d32006238841a70c933531aaa276b78ef331da716a2bacf456bac6c5",
+      "checked": "2026-12-05",
+      "sha256": "efdf6d53181a0d5347a2a07b09099440aa10856014e17cec13b08042e3f191fa",
       "changes": "none",
-      "alt": "Bar chart of 2026 public auction results for 1999 Pokémon Snap contest cards: Articuno PSA 7 $231,800; Chansey PSA 7 $488,500; Squirtle PSA 6 $555,100; Charmander PSA 8 $640,500; Bulbasaur PSA 8 $809,943, all at Goldin on August 9; and a Squirtle CGC 9 at $2,440,000 at Goldin on November 29.",
+      "alt": "Bar chart of 2026 public auction results for 1999 Pokémon Snap contest cards: Articuno PSA 7 $231,800; Chansey PSA 7 $488,000; Squirtle PSA 6 $555,100; Charmander PSA 8 $640,500; Bulbasaur PSA 8 $809,943, all at Goldin on August 9; and a Squirtle CGC 9 at $2,440,000 at Goldin on November 29.",
       "caption": "Original chart by Satoshi Finds, drawn from the dated sales listed in this article.",
       "subject_note": "Original diagram or chart drawn from scratch by Satoshi Finds. Contains no card art, logos or third-party images.",
       "data_sources": [
@@ -4514,10 +4514,10 @@
       "source_url": "",
       "license": "Original work by Satoshi Finds",
       "license_url": "",
-      "checked": "2026-12-04",
-      "sha256": "8de4c65d6d12a6d60c3805f678feaf888ef8a7e1eb5754da077e49d14be8de86",
+      "checked": "2026-12-05",
+      "sha256": "9bd59b8c7ac5a7fe570050761faf4d53ebb1432f2871d61161b1f889be416bb3",
       "changes": "none",
-      "alt": "Bar chart of 2026 public auction results for 1999 Pokémon Snap contest cards: Articuno PSA 7 $231,800; Chansey PSA 7 $488,500; Squirtle PSA 6 $555,100; Charmander PSA 8 $640,500; Bulbasaur PSA 8 $809,943, all at Goldin on August 9; and a Squirtle CGC 9 at $2,440,000 at Goldin on November 29.",
+      "alt": "Bar chart of 2026 public auction results for 1999 Pokémon Snap contest cards: Articuno PSA 7 $231,800; Chansey PSA 7 $488,000; Squirtle PSA 6 $555,100; Charmander PSA 8 $640,500; Bulbasaur PSA 8 $809,943, all at Goldin on August 9; and a Squirtle CGC 9 at $2,440,000 at Goldin on November 29.",
       "caption": "Original chart by Satoshi Finds, drawn from the dated sales listed in this article.",
       "subject_note": "Original diagram or chart drawn from scratch by Satoshi Finds. Contains no card art, logos or third-party images.",
       "data_sources": [
@@ -7382,6 +7382,40 @@
         "https://www.pricecharting.com/game/pokemon-burger-king/mewtwo-gold-plated-150",
         "https://www.pricecharting.com/game/pokemon-burger-king/charizard-gold-plated-6"
       ]
+    },
+    {
+      "file": "/images/blog/pokemon-red-blue-yellow-price-guide/pokemonredblueyellowback.jpg",
+      "kind": "third-party",
+      "post": "pokemon-red-blue-yellow-price-guide",
+      "title": "PokemonRedBlueYellowBack",
+      "author": "Kigsz",
+      "author_url": "",
+      "source_url": "https://commons.wikimedia.org/wiki/File:PokemonRedBlueYellowBack.jpg",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "checked": "2026-12-05",
+      "sha256": "dd646d4787db72c8d3cf87f451b7d6da2822375af5e33a23ca9cad90b290b204",
+      "changes": "none",
+      "caption": "Original Pokémon Red, Blue and Yellow Game Boy cartridges, seen from the back. Photo \"PokemonRedBlueYellowBack\" by Kigsz, CC BY-SA 3.0, via Wikimedia Commons. The licence covers the photograph only; the games are © their rights holders.",
+      "subject_note": "Photo licence covers the photograph only. Any card or packaging artwork shown remains © its rights holders and is shown small, for editorial identification.",
+      "alt": "Three original Pokémon Game Boy cartridges, red, blue and yellow, seen from the back"
+    },
+    {
+      "file": "/images/blog/super-mario-bros-cib-record-heritage-video-game-auction-2026/nes-super-mario-bros-cartridge-front.jpg",
+      "kind": "third-party",
+      "post": "super-mario-bros-cib-record-heritage-video-game-auction-2026",
+      "title": "Super Mario Bros Famicon Cartridge",
+      "author": "g4ll4is",
+      "author_url": "https://www.flickr.com/photos/77281252@N02",
+      "source_url": "https://www.flickr.com/photos/77281252@N02/7430809432",
+      "license": "CC BY-SA 2.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+      "checked": "2026-12-05",
+      "sha256": "cd582f68f2fc3f1d7e359430cf2dac03e48f40aea7b8048522089421806ec0bb",
+      "changes": "none",
+      "caption": "A North American NES Super Mario Bros. cartridge, front label. Photo by g4ll4is, CC BY-SA 2.0, via Flickr. The licence covers the photograph only; the label art is © Nintendo.",
+      "subject_note": "Photo licence covers the photograph only. Any card or packaging artwork shown remains © its rights holders and is shown small, for editorial identification.",
+      "alt": "A North American NES Super Mario Bros. cartridge with its front label"
     }
   ]
 }

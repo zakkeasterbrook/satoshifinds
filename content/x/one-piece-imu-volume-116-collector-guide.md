@@ -8,7 +8,7 @@ status: "ready, not posted"
 
 # X hook: One Piece Volume 116 and Imu
 
-Each post is under 280 characters when a URL counts as 23. Every number below appears in the article, which is a draft (draft: true) until the owner approves it. Do not post or schedule until the article is live and the owner has said yes.
+Each post is under 280 characters when a URL counts as 23. Every number below appears in the article, which went live on December 5, 2026. Nothing here has been posted. Do not post or schedule until the article is live and the owner has said yes.
 
 Angle: One Piece manga + Imu card prices.
 
@@ -43,7 +43,7 @@ Source: Tokyo Tower event page
 Source: PriceCharting, Dec 4
 
 ```
-3/ The card: English Imu alternate-art leader OP13-079. PriceCharting estimates $22.32 ungraded, $63.75 PSA 10. Recent TCGplayer sales: $20.01, $21.00, $21.41.
+3/ The card: English Imu alternate-art leader OP13-079. PriceCharting estimates $22.08 ungraded, $64.50 PSA 10. Recent TCGplayer sales: $20.01, $21.00, $21.41.
 ```
 
 ### Post 4 (212 characters)

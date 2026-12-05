@@ -8,7 +8,7 @@ status: "ready, not posted"
 
 # X hook: Fortnite's rarest items right now
 
-Each post is under 280 characters when a URL counts as 23. Every number below appears in the article, which is a draft (draft: true) until the owner approves it. Do not post or schedule until the article is live and the owner has said yes.
+Each post is under 280 characters when a URL counts as 23. Every number below appears in the article, which went live on December 5, 2026. Nothing here has been posted. Do not post or schedule until the article is live and the owner has said yes.
 
 Angle: Fortnite rarity math (allowed: big Fortnite sales).
 
@@ -27,7 +27,7 @@ https://satoshifinds.org/blog/fortnite-rarest-items-pirate-token-odds-peely-card
 Source: VICE, Nov 2026
 
 ```
-1/ The rarest thing in Fortnite right now isn't a skin. It's the Pirate Token: VICE reports Epic set the drop at 1 in 137,500 chests. The hunt closes Dec 5, redemption Dec 15. A thread on the odds.
+1/ The rarest thing in Fortnite this season wasn't a skin. It was the Pirate Token: VICE reports Epic set the drop at 1 in 137,500 chests. The hunt closed Dec 5; redemption runs to Dec 15. A thread on the odds.
 ```
 
 ### Post 2 (216 characters)

@@ -3,9 +3,10 @@ title: "Amazing Spider-Man #300 value: what Venom's first full appearance sells 
 description: "What Amazing Spider-Man #300 (1988) sold for on eBay to December 4, 2026, raw and in every common CGC grade, why newsstand copies cost more at the top, and how to tell the two editions apart."
 seoTitle: "Amazing Spider-Man #300 Value by Grade (2026)"
 seoDescription: "ASM #300 sold for a $3,100 median in CGC 9.8 (direct) and $8,500 (newsstand) on eBay to Dec 4, 2026. Every grade, how to tell editions apart, dated."
-date: "2026-12-14"
+date: "2026-12-05"
+updated: "2026-12-05"
 author: "Satoshi"
-draft: true
+draft: false
 category: "other"
 tags: ["Spider-Man", "Comics", "Price guide", "Grading", "CGC", "Buying guide"]
 keywords: ["amazing spider-man 300 value", "asm 300 cgc 9.8 price", "amazing spider-man 300 newsstand", "first venom comic value", "asm 300 price guide", "amazing spider-man 300 worth"]
@@ -77,8 +78,6 @@ That history shows up in the grades. Slabdata counted 506 CGC-graded copies list
 
 Do the arithmetic first. A raw direct copy sold for a median of $410, and a CGC 9.2 for $600, so unless a book has a real chance at 9.8, grading fees and shipping can eat most of the difference. Our guide to [whether grading is worth it](/blog/is-grading-pokemon-cards-worth-it) is written for Pokémon cards, but the method of pricing every likely grade, not just the best one, is the same. If you are buying a slab, check the CGC certification number on CGC's site and that the photos match, as in our [guide to verifying graded items](/blog/how-to-verify-psa-graded-pokemon-cards-before-buying).
 
-**Storage.** Raw comics belong in an acid-free bag with a backing board. BCW sizes its "Current" bags and boards for comics **6 ⅞ × 10 ½ inches** ([BCW product page](https://www.bcwsupplies.com/current-comic-book-bag-board)); measure your copy before buying. [BCW Current comic bags and boards]({{AFFILIATE:BCW:https://www.bcwsupplies.com/current-comic-book-bag-board}}) | [BCW 2 mil Mylar sleeves for current comics]({{AFFILIATE:BCW:https://www.bcwsupplies.com/current-comic-book-mylar-bag-2-mil}})
-
 ```youtube
 id: 91B4aZ_vRKY
 caption: Improve-Collecting Comics submits a raw ASM #300 to CGC and shows the grade that came back. A useful look at what grading involves.
@@ -97,4 +96,3 @@ caption: Improve-Collecting Comics submits a raw ASM #300 to CGC and shows the g
 2. [slabdata.com, "Amazing Spider-Man #300 Direct and Newsstand" by Greg Holland (May 18, 2020)](https://www.slabdata.com/blog/2020/amazing-spider-man-300/). Census-tracking site. Most-submitted book since 2000, 22,000+ graded by May 2020, how to tell editions apart, 506-copy eBay sample by grade. Read December 4, 2026.
 3. [PriceCharting, Amazing Spider-Man #300 (1988)](https://www.pricecharting.com/game/comic-books-amazing-spider-man/amazing-spider-man-300-1988). eBay sold rows by grade. Read December 4, 2026.
 4. [PriceCharting, Amazing Spider-Man [Newsstand] #300 (1988)](https://www.pricecharting.com/game/comic-books-amazing-spider-man/amazing-spider-man-newsstand-300-1988). eBay sold rows by grade. Read December 4, 2026.
-5. [BCW, "Premade Current Comic Bag and Board"](https://www.bcwsupplies.com/current-comic-book-bag-board). Manufacturer. Sized for comics 6 ⅞ × 10 ½ inches; acid-free polypropylene. Read December 4, 2026.

@@ -6,7 +6,7 @@ seoDescription: "Fortnite's Pirate Token drops 1 in 137,500 chests. The real odd
 date: "2026-12-05"
 updated: "2026-12-05"
 suggestedPublishDate: "2026-12-05"
-draft: true
+draft: false
 author: "Satoshi"
 category: "other"
 tags: ["Fortnite", "Graded cards", "PSA", "Market news", "Video games"]
@@ -22,7 +22,7 @@ heroAlt: "Bar chart of the chance of finding at least one Fortnite Pirate Token 
 
 The Pirate Token is a rare drop tied to the Fortnite x One Piece crossover. VICE reported on November 7 and November 13, 2026 that the drop rate is **1 in 137,500 chests**. Boosts improve it to about **1 in 91,667** (1.5×) or **1 in 68,750** (2×). VICE says the token unlocks two free 14-day windows in the Item Shop, the second one in 2027. VICE estimates that is worth about **1.2 million V-Bucks, roughly $8,700**. That is VICE's estimate, not Epic's.
 
-The hunt is short. Per VICE and Fortnite Post, the last day to find a token is **December 5**. The redemption deadline is **December 15**, but the reported hour differs: VICE says 10 AM PT (1 PM ET), Fortnite Post says 7 PM ET. If you have one, redeem it early rather than trust either hour.
+The hunt was short. Per VICE and Fortnite Post, **December 5** was the last day to find a token. The redemption deadline is **December 15**, but the reported hour differs: VICE says 10 AM PT (1 PM ET), Fortnite Post says 7 PM ET. If you have one, redeem it early rather than trust either hour.
 
 ## What are the real odds of finding one?
 
@@ -52,6 +52,14 @@ The cosmetics that went with the crossover have now left the shop. Beebom lists 
 
 Fortnite also has physical cards: Panini made a Fortnite trading card set in 2019, and the **Peely Crystal Shard #233** is a parallel from it. On November 27 a **PSA 10 sold for $27,500 on eBay**, in PSA's own eBay store, per PSA. 130 Point reported the sale on X: a Best Offer accepted on a copy listed at $50,000. 130 Point also said **25 of 56 graded copies are PSA 10s**. PSA's own account called the sale a record for the card and the **fifth-highest Fortnite card sale ever**.
 
+```x-post
+url: https://x.com/130Point/status/2126476992543703176
+author: 130 Point
+handle: 130Point
+date: 2026-11-28
+text: $27,500 for a banana. 2019 Panini Fortnite Crystal Shard #233 Peely, PSA 10. Twenty-five exist at that grade out of 56 graded. Listed at $50,000. Sold on a best offer at $27,500. Sold on eBay.
+```
+
 Courtyard's price guide shows how unusual that price is. These are every PSA 10 sale it lists, all on eBay:
 
 ![Line chart of seven PSA 10 Peely Crystal Shard sales from January 2024 to November 2026, from $4,850 up to $27,500](/images/blog/fortnite-rarest-items-pirate-token-odds-peely-card/peely-crystal-shard-psa-10-sales.svg)
@@ -76,15 +84,23 @@ date: 2026-12-02
 text: This one sold for bunches. 🍌 From Panini’s 2019 Fortnite set, a Peely Crystal Shard PSA 10 just fetched record $27,500 in the PSA | eBay Store. It’s the fifth-highest Fortnite card sale ever.
 ```
 
+## What tops the Fortnite card list?
+
+PSA called the Peely the **fifth-highest** Fortnite card sale, so four sales sit above it. The one at the top is another Crystal Shard from the same 2019 Panini set:
+
+- **Black Knight Crystal Shard #252, PSA 10: $100,000.** ALT's item page records a $100,000 fixed-price sale on **August 26, 2026**, and Fortnite Cards Vault reported it the next day as a private sale, with **9 PSA 10s** in PSA's population at the time. We could not load ALT's page from our research machine, so we read it through search and Fortnite Cards Vault; treat it as reported.
+- **The public-auction benchmark before that:** a Black Knight Crystal Shard PSA 10 sold for **$34,800** at PWCC on May 4, 2023, per PCGamesN, which called it the highest public-auction Fortnite card sale at the time.
+
+PCGamesN explains why the Black Knight leads: the skin was a top-tier reward in Fortnite's 2017 Season 2 battle pass, and the Crystal Shard card was a 1-in-100 pull from a Mega box sold briefly at select Target stores and Panini's own store. We could not confirm the other sales between the Black Knight and the Peely from a primary source, so we do not list them.
+
 ## How do you buy a graded Fortnite card safely?
 
 Fortnite cards are newer than vintage Pokémon, but the same slab scams apply.
 
 1. **Look up the cert number on PSA's site** and compare the photos, not just the grade. Our guide to [verifying PSA-graded cards before you buy](/blog/how-to-verify-psa-graded-pokemon-cards-before-buying) walks through it.
-2. **Scan the QR code on the back of the label.** Researchers have shown fake labels carry real cert numbers. Our [fake PSA slab guide](/blog/fake-psa-slabs-ebay-authenticity-guarantee-buyer-guide) shows the tells.
+2. **Scan the QR code on the back of the label.** PSA's cert page warns that counterfeit labels can carry real cert numbers, so the number alone proves nothing.
 3. **Use eBay's Authenticity Guarantee when it applies.** In the US it covers PSA, CGC, BGS and SGC cards at $200 and up. eBay checks the holder and label, but does not regrade.
 4. **Compare sold prices, not listings.** Our [eBay sold listings guide](/blog/how-to-value-pokemon-cards-ebay-sold-listings) applies to any card.
-5. **Protect raw cards before you grade them.** A [penny sleeve and toploader]({{AFFILIATE:AMAZON:https://www.amazon.com/s?k=Ultra+Pro+3x4+35pt+Toploaders+25}}) costs little and prevents corner damage. For a slab on a shelf, a [magnetic one-touch]({{AFFILIATE:ULTRAPRO:https://ultrapro.com/products/one-touch-x-for-sleeved-cards}}) does the job.
 
 ## How do you spot a fake Fortnite card?
 
@@ -95,7 +111,7 @@ Fortnite cards are newer than vintage Pokémon, but the same slab scams apply.
 
 ## Pirate Token and Peely FAQ
 
-**Can you still find a Pirate Token?** Only until December 5, per VICE and Fortnite Post. After that, only redemption remains, until December 15.
+**Can you still find a Pirate Token?** Only through December 5, per VICE and Fortnite Post. After that, only redemption remains, until December 15.
 
 **Is the Pirate Token worth real money?** Not directly. VICE's ~$8,700 figure values the free Item Shop time in V-Bucks. You cannot sell the token.
 
@@ -109,10 +125,12 @@ Fortnite cards are newer than vintage Pokémon, but the same slab scams apply.
 - **The exact chest count** for Typical Gamer (196,880 per Beebom, 197,180 per esports.gg).
 - **Physical One Piece card prizes tied to the Fortnite crossover.** We saw this claimed only in an X trend summary and found no official source, so it is left out.
 - **Whether the $27,500 figure includes shipping or tax.** 130 Point reports the accepted offer.
+- **The $100,000 Black Knight sale on ALT's own page.** ALT's item page did not load for us; we rely on its search listing and Fortnite Cards Vault's report.
+- **The second- to fourth-highest Fortnite card sales.** PSA ranks the Peely fifth but does not list the others.
 
 ## Sources
 
-All pages read December 4, 2026.
+All pages read December 4, 2026, unless noted; Courtyard re-checked December 5, 2026.
 
 1. VICE, Fortnite Pirate Token drop rates: https://www.vice.com/en/article/fortnite-pirate-token-drop-rates/
 2. VICE, Pirate Token drop rate confirmed: https://www.vice.com/en/article/fortnite-pirate-token-drop-rate-confirmed/
@@ -125,3 +143,6 @@ All pages read December 4, 2026.
 9. Courtyard price guide, 2019 Panini Fortnite Peely Crystal Shard #233: https://courtyard.io/prices/non-sport/2019-panini-fortnite/peely-crystal-shard-233
 10. eBay Authenticity Guarantee for trading cards: https://www.ebay.com/authenticity-guarantee/tradingcards
 11. PSA certification verification (counterfeit-label warning): https://www.psacard.com/cert
+12. ALT, 2019 Panini Fortnite Crystal Shard Black Knight #252 PSA 10 (read via search listing, December 5, 2026): https://alt.xyz/itm/dd261c61-1102-402b-a20c-ba20f1173f28
+13. Fortnite Cards Vault, $100,000 Black Knight sale (Aug 27, 2026): https://fortnitecardsvault.com/news/fortnite-crystal-shard-black-knight-100000-sale
+14. PCGamesN, Black Knight Crystal Shard record at PWCC (May 5, 2023): https://www.pcgamesn.com/fortnite/cards-best-selling

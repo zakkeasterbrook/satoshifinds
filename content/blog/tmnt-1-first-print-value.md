@@ -3,9 +3,10 @@ title: "Teenage Mutant Ninja Turtles #1 (1984) value: how to tell a first print,
 description: "How to identify a first-print Teenage Mutant Ninja Turtles #1 from the 1984 Mirage comic, using Mirage's own printing guide, and what first and second printings sold for on eBay to December 4, 2026."
 seoTitle: "TMNT #1 First Print Value and How to Identify It"
 seoDescription: "A first-print TMNT #1 in CGC 8.0-8.5 sold for a $12,500 median on eBay to Dec 4, 2026; a 2nd print, $1,950. How to tell the printings apart, with sources."
-date: "2026-12-15"
+date: "2026-12-05"
+updated: "2026-12-05"
 author: "Satoshi"
-draft: true
+draft: false
 category: "other"
 tags: ["TMNT", "Comics", "Price guide", "Grading", "CGC", "Authentication"]
 keywords: ["tmnt 1 first print value", "teenage mutant ninja turtles 1 1984 value", "how to tell tmnt 1 first print", "tmnt 1 second print value", "tmnt 1 cgc 9.2", "teenage mutant ninja turtles comic 1984 worth"]
@@ -74,8 +75,6 @@ The first-print CGC 6.0 to 6.5 rows include two sales, **$1,525** (June 9, 2026)
 
 For many collectors, yes. It is the same story and art, from the same oversized format, at about a sixth of the price in the same grade in these sales. Eastman's interview says the second run was 6,000 copies, twice the first. A raw second print sold for a median of $1,100 and a CGC 9.2 for $3,000.
 
-**Storage.** TMNT #1's oversized format (7 ⅜ × 10 ⅞ in, per Mirage) is larger than the 6 ⅞ × 10 ½ in "current" size BCW lists for its standard comic bags ([BCW](https://www.bcwsupplies.com/current-comic-book-bag-board)). Measure your copy and choose a larger bag and board; BCW's [comic supplies range]({{AFFILIATE:BCW:https://www.bcwsupplies.com/comic-supplies}}) lists several sizes.
-
 ## What we could not verify
 
 - **The printing of the low-priced "first print" rows.** We could not open the eBay listings.
@@ -89,4 +88,3 @@ For many collectors, yes. It is the same story and art, from the same oversized 
 2. [The Comics Journal, "The Kevin Eastman Interview Part I"](https://www.tcj.com/the-kevin-eastman-interview-part-i/). Interview with the co-creator. Funding, 3,000 copies on newsprint, $1.50 ad in Comics Buyer's Guide, sold out within weeks, second run of 6,000, May 1984. Read December 4, 2026.
 3. [PriceCharting, Teenage Mutant Ninja Turtles #1 (1984)](https://www.pricecharting.com/game/comic-books-teenage-mutant-ninja-turtles/teenage-mutant-ninja-turtles-1-1984). eBay sold rows by grade. Read December 4, 2026.
 4. [PriceCharting, Teenage Mutant Ninja Turtles #1 2nd Printing (1984)](https://www.pricecharting.com/game/comic-books-teenage-mutant-ninja-turtles/teenage-mutant-ninja-turtles-2nd-printing-1-1984). eBay sold rows by grade. Read December 4, 2026.
-5. [BCW, "Premade Current Comic Bag and Board"](https://www.bcwsupplies.com/current-comic-book-bag-board). Manufacturer. Current size 6 ⅞ × 10 ½ in. Read December 4, 2026.
