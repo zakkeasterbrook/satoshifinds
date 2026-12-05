@@ -38,6 +38,22 @@ The guide says the first and second print cartridges are identical on the outsid
 
 Video Game Sage's survey gives estimated dates: Sandshrew from **mid-1998**, Rattata **July to September 1999**, and the solid-black run from **October 1999**, continuing to 2002.
 
+Goldin posted a sealed first-production Red, with the Sandshrew screenshot named in the text, ahead of its Fall TCG Elite Auction in November 2026. The post is a listing, not a sale result.
+
+```x-post
+url: https://x.com/GoldinCo/status/2123159426194374865
+author: Goldin
+handle: GoldinCo
+date: 2026-11-18
+text: Imagine finding a FIRST PRODUCTION Pokémon Red still sealed! 🤯🎮 
+
+Get involved and place your bids in our Fall TCG Elite Auction: https://t.co/bWuZ9SKQZn
+
+This 1998 Nintendo Game Boy Pokémon Red Version comes from the game’s earliest North American production, featuring the original Made in Japan packaging, pixelated rating, and Sandshrew screenshot!
+
+Graded PSA 9.6 with an A++ seal rating, this copy has only FIVE examples graded higher in PSA’s census for this packaging variation. Nearly three decades later, it’s still sealed!
+```
+
 ## What are the Blue variants?
 
 Blue has four prints in the same guide:

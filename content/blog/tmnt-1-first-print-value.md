@@ -51,6 +51,16 @@ id: QHIv33wWXEg
 caption: I Like Collectibles walks through how to tell a first, second or third print of TMNT #1. Check what you see against Mirage's printing page.
 ```
 
+CGC posted a graded copy of *Teenage Mutant Ninja Turtles* #1, which it called the first appearance, after a Hake's sale in October 2026. The post does not say which printing it is.
+
+```x-post
+url: https://x.com/CGCComics/status/2118342579620041051
+author: CGC Comics
+handle: CGCComics
+date: 2026-11-05
+text: The first appearance of the @TMNT 🐢 and other early Mirage titles certified by CGC, finished with impressive results in a Hake’s Auctions last month. Click https://t.co/qNxbnWqhRf to read more! 🥷
+```
+
 ## What is a first-print TMNT #1 worth?
 
 How we collected the prices: eBay sold rows on PriceCharting's [TMNT #1 (1984)](https://www.pricecharting.com/game/comic-books-teenage-mutant-ninja-turtles/teenage-mutant-ninja-turtles-1-1984) and [TMNT #1 2nd Printing](https://www.pricecharting.com/game/comic-books-teenage-mutant-ninja-turtles/teenage-mutant-ninja-turtles-2nd-printing-1-1984) pages, read December 4, 2026. For each grade band we kept the five most recent rows whose title names a CGC grade, and removed rows whose titles name a later printing, a reprint, a signature or a sketch.

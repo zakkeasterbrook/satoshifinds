@@ -34,6 +34,18 @@ heroAlt: "Bar chart of the top sealed G1 Transformers at LCG's Fall Premier Auct
 
 AFA subgrades are listed by LCG as box, window or bubble, and figure, on AFA's 100-point scale.
 
+Five days before the auction closed, LCG posted a photograph of the AFA 90 gift set:
+
+```x-post
+url: https://x.com/lcgauctions/status/2120234196660564448
+author: LCG Auctions
+handle: lcgauctions
+date: 2026-11-10
+text: Bidding ends Sunday https://t.co/YTVQApZHuu
+
+Retail price in 1985: $32.99 https://t.co/84nWNugAkL
+```
+
 ## Why did the Devastator lead?
 
 LCG's lot description gives the reasons:

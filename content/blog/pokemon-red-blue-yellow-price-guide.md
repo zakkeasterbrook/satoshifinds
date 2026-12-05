@@ -106,6 +106,22 @@ The rows behind those medians:
 
 Sealed copies are rare and sell a few times a month at most, so these medians rest on sales spread over several months. Sealed US boxes also come in several print runs that collectors price differently; see our guide to the [Red, Blue and Yellow box variants](/blog/pokemon-red-blue-yellow-box-variants).
 
+Goldin posted one first-production Sandshrew copy, still sealed, ahead of that November 2026 auction. The post is a listing, not a recorded sale.
+
+```x-post
+url: https://x.com/GoldinCo/status/2123159426194374865
+author: Goldin
+handle: GoldinCo
+date: 2026-11-18
+text: Imagine finding a FIRST PRODUCTION Pokémon Red still sealed! 🤯🎮 
+
+Get involved and place your bids in our Fall TCG Elite Auction: https://t.co/bWuZ9SKQZn
+
+This 1998 Nintendo Game Boy Pokémon Red Version comes from the game’s earliest North American production, featuring the original Made in Japan packaging, pixelated rating, and Sandshrew screenshot!
+
+Graded PSA 9.6 with an A++ seal rating, this copy has only FIVE examples graded higher in PSA’s census for this packaging variation. Nearly three decades later, it’s still sealed!
+```
+
 ![Bar chart of median eBay sold prices for factory-sealed, ungraded copies: Pokémon Red $4,000 (five rows), Pokémon Blue $3,124.98 (four rows), Pokémon Yellow $1,400 (five rows).](/images/blog/pokemon-red-blue-yellow-price-guide/pokemon-gen1-games-sealed-median.svg)
 
 | Sold | Game | Price | eBay item no. | Listing title (shortened) |
