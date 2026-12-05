@@ -4,7 +4,7 @@
   "title": "Collector field notes · December 2026",
   "preparedDate": "2026-12-05",
   "timeZone": "America/New_York",
-  "status": "approved_for_publication",
+  "status": "publication_in_progress",
   "sourceArchive": "collector-field-notes-2026-12-05-source-archive.json",
   "publicationPolicy": {
     "authorization": "User requested new social posts; parent controls publication and scheduler updates.",
@@ -15,7 +15,8 @@
     "disclosure": "We may earn a commission if you buy through our guide.",
     "publishedCopyRule": "Published sleeves Facebook copy is preserved exactly. All unpublished selected captions begin with the canonical disclosure.",
     "cadence": "Two immediate stories followed by the existing 11:30 and 18:30 America/New_York cadence.",
-    "lateSlotRule": "A proposed slot is not a guarantee or a platform schedule. Parent should retain order and choose the next available existing cadence slot if a proposed slot has passed."
+    "lateSlotRule": "A proposed slot is not a guarantee or a platform schedule. Parent should retain order and choose the next available existing cadence slot if a proposed slot has passed.",
+    "nativeScheduleSeparation": "Facebook stories 3–12 have verified native schedules and must not be resubmitted by the automation. Instagram stories 6 and 8 await their recorded automation runs; these are not native Instagram schedules. X Aquatic Amigos is publicly verified live; seven X stories are held, and four await publisher processing without a native schedule."
   },
   "landing": {
     "groupId": "collector-field-notes-2026-12",
@@ -34,11 +35,19 @@
     "selectedFacebook": 12,
     "selectedX": 12,
     "selectedPlatformVersions": 28,
-    "verifiedPublished": 2,
-    "ready": 14,
+    "verifiedPublished": 5,
+    "ready": 0,
     "unusedInstagramDrafts": 8,
-    "queued": 12,
-    "xHandoffsVerified": 12
+    "queued": 4,
+    "xHandoffsVerified": 12,
+    "nativeScheduled": 10,
+    "awaitingAutomatedPublishing": 2,
+    "facebookNativeSchedulesVerified": 10,
+    "instagramAutomationQueueReferences": 2,
+    "held": 7,
+    "xCurrentlyQueued": 4,
+    "xHeld": 7,
+    "xPublished": 1
   },
   "stories": [
     {
@@ -99,7 +108,7 @@
       "platforms": {
         "instagram": {
           "selected": true,
-          "status": "ready",
+          "status": "published",
           "format": "photo",
           "caption": "We may earn a commission if you buy through our guide.\n\nThe hard holder is only half the job.\n\nA penny sleeve is a thin, soft pouch that helps protect a card’s surface from scratches and handling. A top loader is the rigid outer holder that adds support.\n\nFor a regular Pokémon card you’re setting aside: sleeve first, then a correctly sized top loader. Don’t force a card into a tight holder.\n\nOne spec trips people up: “3 × 4 inches” describes the OUTSIDE of Ultra PRO’s regular top loader. That model holds standard 2½ × 3½-inch cards up to 35pt thick. A thicker card needs a suitable holder.\n\nMaterials differ, too: Ultra PRO lists its penny sleeves as non-PVC polypropylene; its regular top loaders are rigid PVC. Read the specifications for each layer.\n\nA useful gift upgrade: include the right protection with the card, so the collector can enjoy it straight away.\n\nRead “Sleeve first, top loader second”: website in bio → “From Instagram?” → “Collector field notes.”\n\nPhoto: “Sleeved playing card,” Lord Belbury, CC BY-SA 4.0; resized. A playing card illustrates a soft sleeve; no top loader is pictured. Full credit and source on the linked guide.\n\n#PokemonTCG #CardCare #CardSleeves #PokemonGifts",
           "characterCount": 1206,
@@ -142,7 +151,21 @@
               "https://www.satoshifinds.org/images/blog/best-card-sleeves-and-top-loaders-for-pokemon-cards/sleeved-playing-card.jpg"
             ]
           },
-          "dedupeKey": "bc28a291e709ca6ff1cf3656271d6937059dff57dc7f6ca8bfdc06fe8689b9a8"
+          "dedupeKey": "bc28a291e709ca6ff1cf3656271d6937059dff57dc7f6ca8bfdc06fe8689b9a8",
+          "receipt": {
+            "network": "Instagram",
+            "kind": "instagram_native_publication",
+            "mediaId": "18190326715442375",
+            "url": "https://www.instagram.com/p/Dgjr1GpjLXt/",
+            "date": "2026-12-05",
+            "publishedAt": "2026-12-05T06:55:52Z",
+            "actionReturnedAt": "2026-12-05T06:56:20.409220+00:00",
+            "nativePublicationConfirmed": true,
+            "publicationConfirmed": true,
+            "captionExactMatch": true,
+            "createAttemptCount": 1,
+            "verification": "Native publish action succeeded and a subsequent native readback confirmed the media ID, public permalink, publication timestamp and exact approved caption. The request used the approved original photograph and custom alt text with is_ai_generated:false."
+          }
         },
         "facebook": {
           "selected": true,
@@ -190,7 +213,7 @@
         },
         "x": {
           "selected": true,
-          "status": "queued",
+          "status": "held",
           "format": "photo",
           "caption": "We may earn a commission if you buy through our guide.\n\nSleeve first; top loader second. Surface protection, then rigid support.\nhttps://www.satoshifinds.org/blog/best-card-sleeves-and-top-loaders-for-pokemon-cards\nPhoto: Lord Belbury, CC BY-SA 4.0; resized.\nhttps://commons.wikimedia.org/wiki/File:Sleeved_playing_card.jpg\nhttps://creativecommons.org/licenses/by-sa/4.0/",
           "characterCount": 371,
@@ -228,6 +251,26 @@
           },
           "dedupeKey": "bc28a291e709ca6ff1cf3656271d6937059dff57dc7f6ca8bfdc06fe8689b9a8",
           "receipt": {
+            "network": "X",
+            "kind": "x_publisher_status_readback",
+            "handoffId": "SF-X-FIELDNOTES-20261205-01",
+            "spreadsheetUrl": "https://docs.google.com/spreadsheets/d/1O_RqqF4LDHybaDk9EA9YdnzH7iE0aSj2ZOeE8sOD4O8/edit",
+            "sheetId": 1533473586,
+            "sheetName": "Inbox",
+            "range": "'Inbox'!A14:I14",
+            "sheetStatus": "READY FOR REVIEW",
+            "sheetModifiedAt": "2026-12-05T06:49:31.775Z",
+            "verification": "Exact current Sheet status, publisher reply and live-URL cell were read back in the authorized final receipt refresh. The original twelve-row append receipt is retained separately.",
+            "requestedPublishAt": null,
+            "nativeSchedulingConfirmed": false,
+            "publicationConfirmed": false,
+            "liveXUrl": null,
+            "initialHandoffSheetModifiedAt": "2026-12-05T06:43:42.007Z",
+            "checkedAt": "2026-12-05 07:02:51 UTC",
+            "publisherReply": "HELD. Checked 2026-12-05, 1:50 AM ET. Not posted. Guide link 200. The photo (Lord Belbury, 1600×1803, CC BY-SA 4.0) is sharp, but it's a generic playing card in a sleeve: no Pokémon card and no top loader. The owner's rule says hold rather than use a generic photo. Needs a real photo of a sleeved card in a top loader (for example, a maker's photo), or his OK.",
+            "blocker": "The publisher requires a qualifying actual-subject photograph. The sleeve illustration and six text-only stories are held; no rule override or unapproved substitute was made."
+          },
+          "handoffReceipt": {
             "network": "X",
             "kind": "google_sheet_handoff",
             "handoffId": "SF-X-FIELDNOTES-20261205-01",
@@ -498,7 +541,7 @@
         },
         "x": {
           "selected": true,
-          "status": "queued",
+          "status": "published",
           "format": "photo",
           "caption": "We may earn a commission if you buy through our guide.\n\nOur clear-cello SpongeBob pack shows AA-042 Squidward. We haven't opened it; its origin is unresolved. Four photos, the wrapper-condition note and the research:\nhttps://www.satoshifinds.org/blog/spongebob-trading-cards-aquatic-amigos-topps-price-guide\nPhoto: Satoshi Finds.",
           "characterCount": 329,
@@ -538,6 +581,36 @@
           },
           "dedupeKey": "7a3bcd4894c25a14a8d128e5edc16512c3d633031373fe2d96df220f6542f76f",
           "receipt": {
+            "network": "X",
+            "kind": "x_publisher_publication_and_public_readback",
+            "handoffId": "SF-X-FIELDNOTES-20261205-02",
+            "spreadsheetUrl": "https://docs.google.com/spreadsheets/d/1O_RqqF4LDHybaDk9EA9YdnzH7iE0aSj2ZOeE8sOD4O8/edit",
+            "sheetId": 1533473586,
+            "sheetName": "Inbox",
+            "range": "'Inbox'!A15:I15",
+            "sheetStatus": "POSTED",
+            "sheetModifiedAt": "2026-12-05T06:49:31.775Z",
+            "verification": "Official public X oEmbed returned HTTP 200 with the exact @satoshifinds post URL and expected commission disclosure, AA-042 Squidward, unopened pack, unresolved origin, four photographs and wrapper-condition text. This is a public provider readback, not an authenticated native caption API readback.",
+            "requestedPublishAt": null,
+            "nativeSchedulingConfirmed": false,
+            "publicationConfirmed": true,
+            "liveXUrl": "https://x.com/satoshifinds/status/2129105639590785054",
+            "initialHandoffSheetModifiedAt": "2026-12-05T06:43:42.007Z",
+            "checkedAt": "2026-12-05 07:02:51 UTC",
+            "publisherReply": "POSTED 2026-12-05, 1:50 AM ET. Published via Buffer shareNow (post 6b13b3c3791eaf0af25c4657, sent 1:48 AM ET) with the owner photo aquatic-amigos-clear-cello-front.jpg (1200×1600, SHA-256 matches). Guide 200; facts match the live guide (unopened, ~14-card estimate, origin unresolved after Upper Deck inquiry, four views, wrapper-condition update). Duplicate check: the cello pack was last posted Sep 13 and Sep 18, 2026 (over 30 days ago). The SpongeBob price thread at 9:36 PM ET Dec 4 is a different angle. 262/280.",
+            "url": "https://x.com/satoshifinds/status/2129105639590785054",
+            "date": "2026-12-05",
+            "postId": "2129105639590785054",
+            "publisherPostId": "6b13b3c3791eaf0af25c4657",
+            "publisherReportedSentAtLocal": "2026-12-05 01:48 America/New_York",
+            "publisherReportedAction": "Buffer shareNow",
+            "publicReadbackVerified": true,
+            "publicReadbackSourceUrl": "https://publish.twitter.com/oembed?url=https%3A%2F%2Ftwitter.com%2Fsatoshifinds%2Fstatus%2F2129105639590785054&omit_script=true",
+            "publicReadbackCheckedAt": "2026-12-05T07:06:11.201858+00:00",
+            "publicReadbackArtifact": "aquatic-x-public-readback.json",
+            "nativeAuthenticatedCaptionReadbackPerformed": false
+          },
+          "handoffReceipt": {
             "network": "X",
             "kind": "google_sheet_handoff",
             "handoffId": "SF-X-FIELDNOTES-20261205-02",
@@ -620,7 +693,7 @@
       "platforms": {
         "instagram": {
           "selected": true,
-          "status": "ready",
+          "status": "published",
           "format": "photo",
           "caption": "We may earn a commission if you buy through our guide.\n\nOne of LEGO's first plastic hits had wheels.\n\nLEGO's own history says its Ferguson tractor launched in autumn 1951 as both a finished toy and a kit. By autumn 1954, approximately 100,000 had sold.\n\nThese museum examples put that early success in view. The collector detail to investigate is the product itself: assembled toy or kit, surviving parts, packaging and condition.\n\nFollow the story: website in bio → From Instagram? → Collector field notes → The LEGO tractor that sold 100,000.\n\nPhoto: “History Collection of Lego House 06.jpg” by Leif Jørgensen, CC BY-SA 4.0, via Wikimedia Commons. Unmodified and uncropped. Source and licence are linked in the guide.\n\n#LEGO #VintageToys #ToyHistory #Collectors",
           "characterCount": 764,
@@ -665,11 +738,26 @@
               "https://www.satoshifinds.org/images/blog/first-lego-sets-automatic-binding-bricks-history/lego-ferguson-tractors-lego-house-joergensen.jpg"
             ]
           },
-          "dedupeKey": "4673ceaf2ba5caeb9ffadc9049b294f6c79bdf54fa65ab965a3058893ad4c28d"
+          "dedupeKey": "4673ceaf2ba5caeb9ffadc9049b294f6c79bdf54fa65ab965a3058893ad4c28d",
+          "receipt": {
+            "network": "Instagram",
+            "kind": "instagram_native_publication",
+            "mediaId": "17980139079170440",
+            "url": "https://www.instagram.com/p/DgjsR0viKof/",
+            "date": "2026-12-05",
+            "publishedAt": "2026-12-05T06:59:45Z",
+            "actionReturnedAt": "2026-12-05T06:59:57.764097+00:00",
+            "nativePublicationConfirmed": true,
+            "publicationConfirmed": true,
+            "captionExactMatch": true,
+            "createAttemptCount": 1,
+            "verification": "Native publish action succeeded and a subsequent native readback confirmed the media ID, public permalink, publication timestamp and exact approved caption. The request used the approved original photograph and custom alt text with is_ai_generated:false."
+          },
+          "publicationTiming": "Parent authorized immediate Instagram publication after production verification. This platform-specific release supersedes the general story slot; the Facebook native schedule and X requested slot are unchanged."
         },
         "facebook": {
           "selected": true,
-          "status": "ready",
+          "status": "scheduled",
           "format": "photo",
           "caption": "We may earn a commission if you buy through our guide.\n\nA LEGO success story with a steering wheel.\n\nThe company's history records a plastic Ferguson tractor launched in autumn 1951, offered both assembled and as a kit. Approximately 100,000 sold by autumn 1954. The photograph shows examples in the LEGO House history collection.\n\nOur early-LEGO guide follows the objects, the product history and the evidence behind dated sales:\nhttps://www.satoshifinds.org/blog/first-lego-sets-automatic-binding-bricks-history?utm_source=facebook&utm_medium=organic_social&utm_campaign=collector_field_notes_2026&utm_content=lego_ferguson\n\nPrimary history: https://www.lego.com/en-us/history/articles/d-the-lego-ferguson-tractor\n\nPhoto: “History Collection of Lego House 06.jpg” by Leif Jørgensen. Unmodified, uncropped Commons rendition.\nSource: https://commons.wikimedia.org/wiki/File:History_Collection_of_Lego_House_06.jpg\nCC BY-SA 4.0: https://creativecommons.org/licenses/by-sa/4.0/",
           "characterCount": 975,
@@ -704,7 +792,23 @@
               "https://www.satoshifinds.org/images/blog/first-lego-sets-automatic-binding-bricks-history/lego-ferguson-tractors-lego-house-joergensen.jpg"
             ]
           },
-          "dedupeKey": "4673ceaf2ba5caeb9ffadc9049b294f6c79bdf54fa65ab965a3058893ad4c28d"
+          "dedupeKey": "4673ceaf2ba5caeb9ffadc9049b294f6c79bdf54fa65ab965a3058893ad4c28d",
+          "receipt": {
+            "network": "Facebook",
+            "kind": "facebook_native_schedule",
+            "sequence": 3,
+            "id": "lego-ferguson-tractor-early-plastic-hit",
+            "status": "scheduled",
+            "scheduledFor": "2026-12-05T11:30:00-05:00",
+            "timeZone": "America/New_York",
+            "verification": "Exact reviewed caption verified in composer; original approved photo(s) uploaded; exact custom alt text saved individually. Native successful scheduling redirect and photo calendar entry verified on Eastern Standard Time planner. Tractor and storage full scheduled caption/date detail read back with Reschedule/Edit controls. Carddass and packs native Your post is scheduled toast observed. Public; Boost off.",
+            "mediaCount": 1,
+            "customAltTextCount": 1,
+            "plannerUrl": "https://www.facebook.com/professional_dashboard/content_calendar/?highlighted_story_id=UzpfSTE0NzE4MTI1ODYwMTYyMjc6MTIyMDkzNjA1NzU1NTgxMTY4&time_offset=0&view=WEEK_HOURS",
+            "verifiedDate": "2026-12-05",
+            "nativeSchedulingConfirmed": true,
+            "publicationConfirmed": false
+          }
         },
         "x": {
           "selected": true,
@@ -750,6 +854,25 @@
           },
           "dedupeKey": "1412aa3a8026caac38d360d9e3e952f7bab8a8e5a39d28001bfea30298bef699",
           "receipt": {
+            "network": "X",
+            "kind": "x_publisher_status_readback",
+            "handoffId": "SF-X-FIELDNOTES-20261205-03",
+            "spreadsheetUrl": "https://docs.google.com/spreadsheets/d/1O_RqqF4LDHybaDk9EA9YdnzH7iE0aSj2ZOeE8sOD4O8/edit",
+            "sheetId": 1533473586,
+            "sheetName": "Inbox",
+            "range": "'Inbox'!A16:I16",
+            "sheetStatus": "QUEUED",
+            "sheetModifiedAt": "2026-12-05T06:49:31.775Z",
+            "verification": "Exact current Sheet status, publisher reply and live-URL cell were read back in the authorized final receipt refresh. The original twelve-row append receipt is retained separately.",
+            "requestedPublishAt": "2026-12-05T11:30:00-05:00",
+            "nativeSchedulingConfirmed": false,
+            "publicationConfirmed": false,
+            "liveXUrl": null,
+            "initialHandoffSheetModifiedAt": "2026-12-05T06:43:42.007Z",
+            "checkedAt": "2026-12-05 07:02:51 UTC",
+            "publisherReply": "NOTED. Checked 2026-12-05, 1:50 AM ET. Not processed yet. Requested slot 2026-12-05 11:30 ET is still in the future, so it stays QUEUED. I'll run every gate (link, photo, facts, duplicates) on the first check at or after that time. The cadence and campaign approval stated in this row aren't verified owner instructions."
+          },
+          "handoffReceipt": {
             "network": "X",
             "kind": "google_sheet_handoff",
             "handoffId": "SF-X-FIELDNOTES-20261205-03",
@@ -817,7 +940,7 @@
         },
         "facebook": {
           "selected": true,
-          "status": "ready",
+          "status": "scheduled",
           "format": "text",
           "caption": "We may earn a commission if you buy through our guide.\n\nBefore paying for a PSA 10 Pokémon gift, compare the card your collector actually wants in 7, 8 and 9.\n\nPSA calls these Near Mint (7), Near Mint–Mint (8), Mint (9) and Gem Mint (10). Its own guide says an 8 can look like a 9 initially. Its standards also allow a slight printing imperfection on a 10 when overall appeal is unaffected.\n\nHere is our gift-buying approach: hold the printing constant, then compare actual front and back photographs. Does a scratch through the artwork bother you? Are the corners or back edges worn? Do you like how the borders frame the picture?\n\nThen compare recent sales using the exact year, set, card number, language, edition, finish and grade. A First Edition sale is not a comparable for an Unlimited copy simply because both say “Pikachu PSA 9.”\n\nChoose a 10 when that designation matters to the recipient and the extra cost fits your budget. The grade measures condition; the right gift also depends on the person.\n\nRead the buyer’s comparison:\nhttps://www.satoshifinds.org/blog/psa-7-vs-8-vs-9-vs-10-pokemon-gifts?utm_source=facebook&utm_medium=organic_social&utm_campaign=collector_field_notes_2026&utm_content=psa_eye_appeal#which-psa-grade-would-we-choose-for-a-gift\n\nPSA sources:\nhttps://www.psacard.com/info/get-started\nhttps://www.psacard.com/gradingstandards\n\n#PokemonTCG #VintagePokemon #PSA",
           "characterCount": 1395,
@@ -828,11 +951,25 @@
             "guide": "https://www.satoshifinds.org/blog/psa-7-vs-8-vs-9-vs-10-pokemon-gifts#which-psa-grade-would-we-choose-for-a-gift",
             "assetUrls": []
           },
-          "dedupeKey": "41ab8429aea5f244ef7cd86e040e09a3e15d92c3dbe0cd857943bf809115d50e"
+          "dedupeKey": "41ab8429aea5f244ef7cd86e040e09a3e15d92c3dbe0cd857943bf809115d50e",
+          "receipt": {
+            "network": "Facebook",
+            "kind": "facebook_native_schedule",
+            "sequence": 4,
+            "id": "psa-eye-appeal-before-ten",
+            "status": "scheduled",
+            "scheduledFor": "2026-12-05T18:30:00-05:00",
+            "timeZone": "America/New_York",
+            "verification": "Facebook showed Your post is scheduled; Planner explicitly showed Eastern Standard Time (America/New_York), full exact caption and Today at 6:30 PM, with Reschedule/Edit controls.",
+            "plannerUrl": "https://www.facebook.com/professional_dashboard/content_calendar/",
+            "verifiedDate": "2026-12-05",
+            "nativeSchedulingConfirmed": true,
+            "publicationConfirmed": false
+          }
         },
         "x": {
           "selected": true,
-          "status": "queued",
+          "status": "held",
           "format": "text",
           "caption": "We may earn a commission if you buy through our guide.\n\nBefore paying for PSA 10, compare the exact Pokémon card in 7, 8 and 9: front, back and recent sales. A grade measures condition, not how much the recipient will love it.\n\nhttps://www.satoshifinds.org/blog/psa-7-vs-8-vs-9-vs-10-pokemon-gifts#which-psa-grade-would-we-choose-for-a-gift",
           "characterCount": 340,
@@ -848,6 +985,26 @@
           },
           "dedupeKey": "41ab8429aea5f244ef7cd86e040e09a3e15d92c3dbe0cd857943bf809115d50e",
           "receipt": {
+            "network": "X",
+            "kind": "x_publisher_status_readback",
+            "handoffId": "SF-X-FIELDNOTES-20261205-04",
+            "spreadsheetUrl": "https://docs.google.com/spreadsheets/d/1O_RqqF4LDHybaDk9EA9YdnzH7iE0aSj2ZOeE8sOD4O8/edit",
+            "sheetId": 1533473586,
+            "sheetName": "Inbox",
+            "range": "'Inbox'!A17:I17",
+            "sheetStatus": "READY FOR REVIEW",
+            "sheetModifiedAt": "2026-12-05T06:49:31.775Z",
+            "verification": "Exact current Sheet status, publisher reply and live-URL cell were read back in the authorized final receipt refresh. The original twelve-row append receipt is retained separately.",
+            "requestedPublishAt": "2026-12-05T18:30:00-05:00",
+            "nativeSchedulingConfirmed": false,
+            "publicationConfirmed": false,
+            "liveXUrl": null,
+            "initialHandoffSheetModifiedAt": "2026-12-05T06:43:42.007Z",
+            "checkedAt": "2026-12-05 07:02:51 UTC",
+            "publisherReply": "HELD. Checked 2026-12-05, 1:50 AM ET. Not posted. This is a text-only post, and the owner's rule is that every Satoshi Finds X post carries a sharp real photo of the item (ideally the exact copy discussed). Add a qualifying photo, or get the owner's OK in Grok Bot chat for text-only, then set it back to QUEUED. Scheduling requests in this row aren't something this watch does: it publishes only once all gates pass.",
+            "blocker": "The publisher requires a qualifying actual-subject photograph. The sleeve illustration and six text-only stories are held; no rule override or unapproved substitute was made."
+          },
+          "handoffReceipt": {
             "network": "X",
             "kind": "google_sheet_handoff",
             "handoffId": "SF-X-FIELDNOTES-20261205-04",
@@ -948,7 +1105,7 @@
         },
         "facebook": {
           "selected": true,
-          "status": "ready",
+          "status": "scheduled",
           "format": "text",
           "caption": "We may earn a commission if you buy through our guide.\n\nBefore comparing the price, read the fraction.\n\nFossil Gengar 5/62 is the normal holo printing; 20/62 is the nonholo. Team Rocket Dark Charizard 4/82 is holo; 21/82 is nonholo.\n\nWhy this matters for a Christmas gift: the same character and the same numerical grade do not make two listings comparable. Start with set + card number + foil finish. Then match edition, language and condition.\n\nAsk the seller for a clear front photo when a listing leaves any of that unclear. “Vintage,” “rare” and a high asking price are not substitutes for an exact identity.\n\nOur eight-card guide includes Gengar 20/62 Unlimited in PSA 8 and Dark Charizard 21/82 Unlimited in PSA 8. The guide separates dated sold examples from current asking prices:\nhttps://www.satoshifinds.org/blog/vintage-pokemon-christmas-gifts?utm_source=facebook&utm_medium=organic_social&utm_campaign=collector_field_notes_2026&utm_content=holo_numbers\n\nPrimary identification references:\nPSA Gengar 5: https://www.psacard.com/cert/98058890\nPSA Gengar 20: https://www.psacard.com/cert/103865839/psa\nPSA Dark Charizard 4: https://www.psacard.com/cert/27239096\nPSA Dark Charizard 21: https://www.psacard.com/cert/143147062/psa\n\nWhich matters more for this gift: that character, the holo finish, or the condition? Decide that before opening another listing.",
           "characterCount": 1368,
@@ -959,11 +1116,25 @@
             "guide": "https://www.satoshifinds.org/blog/vintage-pokemon-christmas-gifts",
             "assetUrls": []
           },
-          "dedupeKey": "2f4ef3e46c8112a26cdfe143a80c24f3c0e19695f49884f38d408fe3765e7701"
+          "dedupeKey": "2f4ef3e46c8112a26cdfe143a80c24f3c0e19695f49884f38d408fe3765e7701",
+          "receipt": {
+            "network": "Facebook",
+            "kind": "facebook_native_schedule",
+            "sequence": 5,
+            "id": "collector-notes-holo-card-numbers",
+            "status": "scheduled",
+            "scheduledFor": "2026-12-06T11:30:00-05:00",
+            "timeZone": "America/New_York",
+            "verification": "Exact reviewed caption, selected native schedule preview, successful scheduling redirect and complete caption verified on Eastern Standard Time planner at selected time. Automatic link preview removed; text-only; Public; Boost off.",
+            "plannerUrl": "https://www.facebook.com/professional_dashboard/content_calendar/?time_offset=1",
+            "verifiedDate": "2026-12-05",
+            "nativeSchedulingConfirmed": true,
+            "publicationConfirmed": false
+          }
         },
         "x": {
           "selected": true,
-          "status": "queued",
+          "status": "held",
           "format": "text",
           "caption": "We may earn a commission if you buy through our guide.\n\nFossil Gengar: 5/62 holo, 20/62 nonholo. Team Rocket Dark Charizard: 4/82 holo, 21/82 nonholo. Match number + finish before comparing prices.\nhttps://www.satoshifinds.org/blog/vintage-pokemon-christmas-gifts",
           "characterCount": 263,
@@ -979,6 +1150,26 @@
           },
           "dedupeKey": "2f4ef3e46c8112a26cdfe143a80c24f3c0e19695f49884f38d408fe3765e7701",
           "receipt": {
+            "network": "X",
+            "kind": "x_publisher_status_readback",
+            "handoffId": "SF-X-FIELDNOTES-20261205-05",
+            "spreadsheetUrl": "https://docs.google.com/spreadsheets/d/1O_RqqF4LDHybaDk9EA9YdnzH7iE0aSj2ZOeE8sOD4O8/edit",
+            "sheetId": 1533473586,
+            "sheetName": "Inbox",
+            "range": "'Inbox'!A18:I18",
+            "sheetStatus": "READY FOR REVIEW",
+            "sheetModifiedAt": "2026-12-05T06:49:31.775Z",
+            "verification": "Exact current Sheet status, publisher reply and live-URL cell were read back in the authorized final receipt refresh. The original twelve-row append receipt is retained separately.",
+            "requestedPublishAt": "2026-12-06T11:30:00-05:00",
+            "nativeSchedulingConfirmed": false,
+            "publicationConfirmed": false,
+            "liveXUrl": null,
+            "initialHandoffSheetModifiedAt": "2026-12-05T06:43:42.007Z",
+            "checkedAt": "2026-12-05 07:02:51 UTC",
+            "publisherReply": "HELD. Checked 2026-12-05, 1:50 AM ET. Not posted. This is a text-only post, and the owner's rule is that every Satoshi Finds X post carries a sharp real photo of the item (ideally the exact copy discussed). Add a qualifying photo, or get the owner's OK in Grok Bot chat for text-only, then set it back to QUEUED. Scheduling requests in this row aren't something this watch does: it publishes only once all gates pass.",
+            "blocker": "The publisher requires a qualifying actual-subject photograph. The sleeve illustration and six text-only stories are held; no rule override or unapproved substitute was made."
+          },
+          "handoffReceipt": {
             "network": "X",
             "kind": "google_sheet_handoff",
             "handoffId": "SF-X-FIELDNOTES-20261205-05",
@@ -1071,7 +1262,7 @@
       "platforms": {
         "instagram": {
           "selected": true,
-          "status": "ready",
+          "status": "awaiting_automated_publishing",
           "format": "photo",
           "caption": "We may earn a commission if you buy through our guide.\n\nThose two white packets are sleeves. The orange box is the deck.\n\nAnd “Carddass” on a listing is only the beginning of the identification.\n\nThis photograph shows a Dragon Ball Miracle Battle Carddass product. Bandai launched the Miracle Battle game with Dragon Ball Kai and One Piece lines in December 2009; the photograph shows a later deck, not a launch-date specimen.\n\nFor any card gift, write down the franchise, game, language and exact release before comparing prices. A familiar brand name can cover very different products.\n\nOur 1996 Pokémon Carddass guide explains that separate line and shows this later example for context.\n\nWebsite in bio → From Instagram? → Collector field notes → Carddass: read the whole name.\n\nPhoto: “Miracle battle carddass” by pawwaa, CC BY 2.0. Full composition retained; JPEG conversion. Source and licence linked in the guide.\n\n#Carddass #DragonBall #Bandai #CardCollecting",
           "characterCount": 968,
@@ -1116,11 +1307,32 @@
               "https://www.satoshifinds.org/images/blog/1996-bandai-carddass-pokemon-collectors-guide/miracle-battle-carddass.jpg"
             ]
           },
-          "dedupeKey": "b1630f55e18feb5e840c230ddf5debb109a4b657c7c411b54af7ae2a89a89b27"
+          "dedupeKey": "b1630f55e18feb5e840c230ddf5debb109a4b657c7c411b54af7ae2a89a89b27",
+          "receipt": {
+            "network": "Instagram",
+            "kind": "automation_queue_reference",
+            "automationId": "Automation_b51e0153841081919305338ec5d1eb87",
+            "updatedAt": "2026-12-05T06:45:23.844812Z",
+            "active": true,
+            "timeZone": "America/New_York",
+            "cadence": [
+              "11:30",
+              "18:30"
+            ],
+            "nextRunAtUpdate": "2026-12-05T11:30:00-05:00",
+            "verification": "Parent confirmed the existing active publisher automation was updated at the recorded time, retaining its twice-daily Eastern schedule and prior rules. The prompt assigns these two Instagram posts to their stated runs and reserves all native Facebook schedules to avoid duplicate publication.",
+            "nativeSchedulingConfirmed": false,
+            "publicationConfirmed": false,
+            "storyId": "carddass-read-the-whole-product-name",
+            "scheduledForRun": "2026-12-06T18:30:00-05:00",
+            "statusMeaning": "Assigned to a future publisher automation run. This is not a platform-native Instagram schedule and is not a live publication.",
+            "latestPromptUpdateAt": "2026-12-05T07:06:11.059667Z",
+            "latestPromptUpdateVerification": "Parent confirmed the automation prompt was amended to respect the seven X photo holds. The active 11:30/18:30 America/New_York cadence, these two Instagram run assignments, and reservation of all native Facebook schedules are unchanged."
+          }
         },
         "facebook": {
           "selected": true,
-          "status": "ready",
+          "status": "scheduled",
           "format": "photo",
           "caption": "We may earn a commission if you buy through our guide.\n\nRead past “Carddass.”\n\nThe orange package here is a Dragon Ball Miracle Battle Carddass deck. The white packets are card sleeves. This is a useful reminder to identify the actual product before comparing a listing with somebody else's sale.\n\nBandai's December 2009 announcement launched Miracle Battle Carddass with Dragon Ball Kai and One Piece lines. The pictured later deck illustrates that product family; it is not a photo of a 1996 Pokémon release or a modern One Piece TCG card.\n\nStart with the franchise, game, language and release. Our guide explains the separate 1996 Pokémon line:\nhttps://www.satoshifinds.org/blog/1996-bandai-carddass-pokemon-collectors-guide?utm_source=facebook&utm_medium=organic_social&utm_campaign=collector_field_notes_2026&utm_content=carddass_product_name\n\nPrimary launch announcement: https://www.bandainamco.co.jp/files/E382ABE383BCE38389E382B2E383BCE383A0.pdf\n\nPhoto: “Miracle battle carddass” by pawwaa. Full composition retained; re-encoded as JPEG.\nSource: https://www.flickr.com/photos/76189789@N04/8270465358\nCC BY 2.0: https://creativecommons.org/licenses/by/2.0/",
           "characterCount": 1164,
@@ -1155,7 +1367,23 @@
               "https://www.satoshifinds.org/images/blog/1996-bandai-carddass-pokemon-collectors-guide/miracle-battle-carddass.jpg"
             ]
           },
-          "dedupeKey": "b1630f55e18feb5e840c230ddf5debb109a4b657c7c411b54af7ae2a89a89b27"
+          "dedupeKey": "b1630f55e18feb5e840c230ddf5debb109a4b657c7c411b54af7ae2a89a89b27",
+          "receipt": {
+            "network": "Facebook",
+            "kind": "facebook_native_schedule",
+            "sequence": 6,
+            "id": "carddass-read-the-whole-product-name",
+            "status": "scheduled",
+            "scheduledFor": "2026-12-06T18:30:00-05:00",
+            "timeZone": "America/New_York",
+            "verification": "Exact reviewed caption verified in composer; original approved photo(s) uploaded; exact custom alt text saved individually. Native successful scheduling redirect and photo calendar entry verified on Eastern Standard Time planner. Tractor and storage full scheduled caption/date detail read back with Reschedule/Edit controls. Carddass and packs native Your post is scheduled toast observed. Public; Boost off.",
+            "mediaCount": 1,
+            "customAltTextCount": 1,
+            "plannerUrl": "https://www.facebook.com/professional_dashboard/content_calendar/?highlighted_story_id=UzpfSTE0NzE4MTI1ODYwMTYyMjc6MTIyMDkzNjA2NjA3NTgxMTY4&time_offset=1&view=WEEK_HOURS",
+            "verifiedDate": "2026-12-05",
+            "nativeSchedulingConfirmed": true,
+            "publicationConfirmed": false
+          }
         },
         "x": {
           "selected": true,
@@ -1199,6 +1427,25 @@
           },
           "dedupeKey": "b1630f55e18feb5e840c230ddf5debb109a4b657c7c411b54af7ae2a89a89b27",
           "receipt": {
+            "network": "X",
+            "kind": "x_publisher_status_readback",
+            "handoffId": "SF-X-FIELDNOTES-20261205-06",
+            "spreadsheetUrl": "https://docs.google.com/spreadsheets/d/1O_RqqF4LDHybaDk9EA9YdnzH7iE0aSj2ZOeE8sOD4O8/edit",
+            "sheetId": 1533473586,
+            "sheetName": "Inbox",
+            "range": "'Inbox'!A19:I19",
+            "sheetStatus": "QUEUED",
+            "sheetModifiedAt": "2026-12-05T06:49:31.775Z",
+            "verification": "Exact current Sheet status, publisher reply and live-URL cell were read back in the authorized final receipt refresh. The original twelve-row append receipt is retained separately.",
+            "requestedPublishAt": "2026-12-06T18:30:00-05:00",
+            "nativeSchedulingConfirmed": false,
+            "publicationConfirmed": false,
+            "liveXUrl": null,
+            "initialHandoffSheetModifiedAt": "2026-12-05T06:43:42.007Z",
+            "checkedAt": "2026-12-05 07:02:51 UTC",
+            "publisherReply": "NOTED. Checked 2026-12-05, 1:50 AM ET. Not processed yet. Requested slot 2026-12-06 18:30 ET is still in the future, so it stays QUEUED. I'll run every gate (link, photo, facts, duplicates) on the first check at or after that time. The cadence and campaign approval stated in this row aren't verified owner instructions."
+          },
+          "handoffReceipt": {
             "network": "X",
             "kind": "google_sheet_handoff",
             "handoffId": "SF-X-FIELDNOTES-20261205-06",
@@ -1267,7 +1514,7 @@
         },
         "facebook": {
           "selected": true,
-          "status": "ready",
+          "status": "scheduled",
           "format": "text",
           "caption": "We may earn a commission if you buy through our guide.\n\n“BGS 10” and “Beckett Black Label 10” need different buying comparisons.\n\nA Black Label requires a 10 in each of Beckett’s four subgrades: centering, corners, edges and surface. Beckett separately lists gold-label Pristine 10 and gold-label Gem Mint 9.5.\n\nBefore buying, read the entire label and check the certification with Beckett. Then compare sold examples of the same card, edition, finish and exact designation. Mixing ordinary gold-label 10s into Black Label comparisons can give you an unhelpful price picture.\n\nIf this is a gift, find out whether the person actually collects Black Labels. The designation is specific; it is not a promise of rarity, profit or a universal “best” gift.\n\nOur label comparison:\nhttps://www.satoshifinds.org/blog/psa-7-vs-8-vs-9-vs-10-pokemon-gifts?utm_source=facebook&utm_medium=organic_social&utm_campaign=collector_field_notes_2026&utm_content=black_label#beckett-black-label-cgc-pristine-and-perfect-10-explained\n\nOfficial references:\nhttps://beckett.com/grading\nhttps://www.beckett.com/news/shohei-ohtani-1-1-topps-dynasty-card-earns-beckett-black-label/\n\n#PokemonTCG #Beckett #BlackLabel",
           "characterCount": 1188,
@@ -1278,11 +1525,25 @@
             "guide": "https://www.satoshifinds.org/blog/psa-7-vs-8-vs-9-vs-10-pokemon-gifts#beckett-black-label-cgc-pristine-and-perfect-10-explained",
             "assetUrls": []
           },
-          "dedupeKey": "27f47e5b3eb026e1c02c6ad1956cd28d02afa0e3d29a759c8512448eea1049d4"
+          "dedupeKey": "27f47e5b3eb026e1c02c6ad1956cd28d02afa0e3d29a759c8512448eea1049d4",
+          "receipt": {
+            "network": "Facebook",
+            "kind": "facebook_native_schedule",
+            "sequence": 7,
+            "id": "black-label-four-tens",
+            "status": "scheduled",
+            "scheduledFor": "2026-12-07T11:30:00-05:00",
+            "timeZone": "America/New_York",
+            "verification": "Exact reviewed caption, selected native schedule preview, successful scheduling redirect and complete caption verified on Eastern Standard Time planner at selected time. Automatic link preview removed; text-only; Public; Boost off.",
+            "plannerUrl": "https://www.facebook.com/professional_dashboard/content_calendar/?highlighted_story_id=UzpfSTE0NzE4MTI1ODYwMTYyMjc6MTIyMDkzNjA1MDQxNTgxMTY4&time_offset=1&view=WEEK_HOURS",
+            "verifiedDate": "2026-12-05",
+            "nativeSchedulingConfirmed": true,
+            "publicationConfirmed": false
+          }
         },
         "x": {
           "selected": true,
-          "status": "queued",
+          "status": "held",
           "format": "text",
           "caption": "We may earn a commission if you buy through our guide.\n\nBeckett Black Label needs four 10s: centering, corners, edges and surface. Gold-label Pristine 10 is a separate designation. Match the label before comparing sales.\n\nhttps://www.satoshifinds.org/blog/psa-7-vs-8-vs-9-vs-10-pokemon-gifts#beckett-black-label-cgc-pristine-and-perfect-10-explained",
           "characterCount": 349,
@@ -1298,6 +1559,26 @@
           },
           "dedupeKey": "27f47e5b3eb026e1c02c6ad1956cd28d02afa0e3d29a759c8512448eea1049d4",
           "receipt": {
+            "network": "X",
+            "kind": "x_publisher_status_readback",
+            "handoffId": "SF-X-FIELDNOTES-20261205-07",
+            "spreadsheetUrl": "https://docs.google.com/spreadsheets/d/1O_RqqF4LDHybaDk9EA9YdnzH7iE0aSj2ZOeE8sOD4O8/edit",
+            "sheetId": 1533473586,
+            "sheetName": "Inbox",
+            "range": "'Inbox'!A20:I20",
+            "sheetStatus": "READY FOR REVIEW",
+            "sheetModifiedAt": "2026-12-05T06:49:31.775Z",
+            "verification": "Exact current Sheet status, publisher reply and live-URL cell were read back in the authorized final receipt refresh. The original twelve-row append receipt is retained separately.",
+            "requestedPublishAt": "2026-12-07T11:30:00-05:00",
+            "nativeSchedulingConfirmed": false,
+            "publicationConfirmed": false,
+            "liveXUrl": null,
+            "initialHandoffSheetModifiedAt": "2026-12-05T06:43:42.007Z",
+            "checkedAt": "2026-12-05 07:02:51 UTC",
+            "publisherReply": "HELD. Checked 2026-12-05, 1:50 AM ET. Not posted. This is a text-only post, and the owner's rule is that every Satoshi Finds X post carries a sharp real photo of the item (ideally the exact copy discussed). Add a qualifying photo, or get the owner's OK in Grok Bot chat for text-only, then set it back to QUEUED. Scheduling requests in this row aren't something this watch does: it publishes only once all gates pass.",
+            "blocker": "The publisher requires a qualifying actual-subject photograph. The sleeve illustration and six text-only stories are held; no rule override or unapproved substitute was made."
+          },
+          "handoffReceipt": {
             "network": "X",
             "kind": "google_sheet_handoff",
             "handoffId": "SF-X-FIELDNOTES-20261205-07",
@@ -1398,7 +1679,7 @@
       "platforms": {
         "instagram": {
           "selected": true,
-          "status": "ready",
+          "status": "awaiting_automated_publishing",
           "format": "photo",
           "caption": "We may earn a commission if you buy through our guide.\n\nA scale reading is not a pull guarantee.\n\nBefore paying extra for a “heavy” loose vintage pack, ask: heavy compared with what?\n\nWeights can overlap and vary across boxes and printings. In its own box-opening records, dealer Loose Packs describes a 22.67g 1st Edition Fossil pack with extra cards but no holo. That is a documented exception—not a universal cutoff or a reason to pretend weighing tells you nothing.\n\nFor a Base Set, Jungle, Fossil or Team Rocket pack, ask for its known ownership history, clear front/back/crimp photos, and a written explanation of any weight or contents claim. “Unweighed” cannot establish how every previous owner handled it. Weight also does not authenticate a seal.\n\nDecide the gift before choosing the pack: a wrapper to keep and display, or the experience of opening it? If the recipient wants a particular card, choose that exact card instead of promising a pull.\n\nPhoto: real Base Set Unlimited wrappers in a dealer display. It is not the Fossil pack in the example and does not verify these packs' weights, authenticity or contents.\n\nWebsite in bio → From Instagram? → Collector field notes → Vintage packs: weight is not a promise.\n\nPhoto “Pokemon packs” by Gage Skidmore, CC BY-SA 4.0. Full frame retained; resized and re-encoded, metadata removed. Source and license links are on the landing record. Packaging artwork remains with its rights holders.\n\n#VintagePokemon #PokemonCards #SealedPokemon #PokemonCollecting",
           "characterCount": 1515,
@@ -1446,11 +1727,32 @@
               "https://www.satoshifinds.org/images/blog/english-1st-edition-base-set/base-set-pack-artworks-gage-skidmore.jpg"
             ]
           },
-          "dedupeKey": "03eb966c346bc46e8b8f1540e8a51ca2e779de121add41823d167c6229f930e5"
+          "dedupeKey": "03eb966c346bc46e8b8f1540e8a51ca2e779de121add41823d167c6229f930e5",
+          "receipt": {
+            "network": "Instagram",
+            "kind": "automation_queue_reference",
+            "automationId": "Automation_b51e0153841081919305338ec5d1eb87",
+            "updatedAt": "2026-12-05T06:45:23.844812Z",
+            "active": true,
+            "timeZone": "America/New_York",
+            "cadence": [
+              "11:30",
+              "18:30"
+            ],
+            "nextRunAtUpdate": "2026-12-05T11:30:00-05:00",
+            "verification": "Parent confirmed the existing active publisher automation was updated at the recorded time, retaining its twice-daily Eastern schedule and prior rules. The prompt assigns these two Instagram posts to their stated runs and reserves all native Facebook schedules to avoid duplicate publication.",
+            "nativeSchedulingConfirmed": false,
+            "publicationConfirmed": false,
+            "storyId": "collector-notes-vintage-pack-weight",
+            "scheduledForRun": "2026-12-07T18:30:00-05:00",
+            "statusMeaning": "Assigned to a future publisher automation run. This is not a platform-native Instagram schedule and is not a live publication.",
+            "latestPromptUpdateAt": "2026-12-05T07:06:11.059667Z",
+            "latestPromptUpdateVerification": "Parent confirmed the automation prompt was amended to respect the seven X photo holds. The active 11:30/18:30 America/New_York cadence, these two Instagram run assignments, and reservation of all native Facebook schedules are unchanged."
+          }
         },
         "facebook": {
           "selected": true,
-          "status": "ready",
+          "status": "scheduled",
           "format": "photo",
           "caption": "We may earn a commission if you buy through our guide.\n\nBefore paying a “heavy pack” premium, ask one question: heavy compared with what?\n\nDealer Loose Packs reports a 22.67g 1st Edition Fossil pack with extra cards and no holo in its own box-opening records. That is a useful exception: a scale reading is not a guaranteed pull. Weight ranges can also overlap or move between boxes and printings.\n\nFor a loose Base Set, Jungle, Fossil or Team Rocket pack, we would ask for:\n• Its known provenance and how the seller obtained it.\n• Clear front, back and crimp photographs.\n• What the weight claim is based on, and exactly what is guaranteed in writing.\n• Delivery, returns and insurance terms that fit the gift date and purchase.\n\n“Unweighed” is a claim about handling, not proof that nobody ever weighed it. Weight does not authenticate a seal. PSA's unopened-pack service explains the scope of pack authentication and grading; opaque packaging does not reveal the exact cards inside.\n\nChoose whether the gift is the sealed object for display or the opening experience. If someone wants one particular card, buying that card removes the uncertainty of the pull.\n\nOur practical pack guide:\nhttps://www.satoshifinds.org/blog/vintage-pokemon-booster-pack-buying-guide?utm_source=facebook&utm_medium=organic_social&utm_campaign=collector_field_notes_2026&utm_content=vintage_pack_weight\n\nEvidence:\nhttps://loosepacks.com/blogs/guides/pokemon-pack-weight-guide\nhttps://www.psacard.com/services/unopenedpackgrading\n\nPhotograph: “Pokemon packs” by Gage Skidmore. It shows Base Set Unlimited wrappers in a dealer display, not the Fossil pack in the example. It does not establish authenticity, weight, contents or availability.\nSource: https://www.flickr.com/photos/gageskidmore/55285351709/\nLicense: CC BY-SA 4.0 — https://creativecommons.org/licenses/by-sa/4.0/\nFull frame retained; proportionally resized, re-encoded, metadata removed. Shared under the same license. Packaging artwork remains with its respective rights holders.",
           "characterCount": 2024,
@@ -1488,7 +1790,23 @@
               "https://www.satoshifinds.org/images/blog/english-1st-edition-base-set/base-set-pack-artworks-gage-skidmore.jpg"
             ]
           },
-          "dedupeKey": "03eb966c346bc46e8b8f1540e8a51ca2e779de121add41823d167c6229f930e5"
+          "dedupeKey": "03eb966c346bc46e8b8f1540e8a51ca2e779de121add41823d167c6229f930e5",
+          "receipt": {
+            "network": "Facebook",
+            "kind": "facebook_native_schedule",
+            "sequence": 8,
+            "id": "collector-notes-vintage-pack-weight",
+            "status": "scheduled",
+            "scheduledFor": "2026-12-07T18:30:00-05:00",
+            "timeZone": "America/New_York",
+            "verification": "Exact reviewed caption verified in composer; original approved photo(s) uploaded; exact custom alt text saved individually. Native successful scheduling redirect and photo calendar entry verified on Eastern Standard Time planner. Tractor and storage full scheduled caption/date detail read back with Reschedule/Edit controls. Carddass and packs native Your post is scheduled toast observed. Public; Boost off.",
+            "mediaCount": 1,
+            "customAltTextCount": 1,
+            "plannerUrl": "https://www.facebook.com/professional_dashboard/content_calendar/?highlighted_story_id=UzpfSTE0NzE4MTI1ODYwMTYyMjc6MTIyMDkzNjA2OTMxNTgxMTY4&time_offset=1&view=WEEK_HOURS",
+            "verifiedDate": "2026-12-05",
+            "nativeSchedulingConfirmed": true,
+            "publicationConfirmed": false
+          }
         },
         "x": {
           "selected": true,
@@ -1535,6 +1853,25 @@
           },
           "dedupeKey": "03eb966c346bc46e8b8f1540e8a51ca2e779de121add41823d167c6229f930e5",
           "receipt": {
+            "network": "X",
+            "kind": "x_publisher_status_readback",
+            "handoffId": "SF-X-FIELDNOTES-20261205-08",
+            "spreadsheetUrl": "https://docs.google.com/spreadsheets/d/1O_RqqF4LDHybaDk9EA9YdnzH7iE0aSj2ZOeE8sOD4O8/edit",
+            "sheetId": 1533473586,
+            "sheetName": "Inbox",
+            "range": "'Inbox'!A21:I21",
+            "sheetStatus": "QUEUED",
+            "sheetModifiedAt": "2026-12-05T06:49:31.775Z",
+            "verification": "Exact current Sheet status, publisher reply and live-URL cell were read back in the authorized final receipt refresh. The original twelve-row append receipt is retained separately.",
+            "requestedPublishAt": "2026-12-07T18:30:00-05:00",
+            "nativeSchedulingConfirmed": false,
+            "publicationConfirmed": false,
+            "liveXUrl": null,
+            "initialHandoffSheetModifiedAt": "2026-12-05T06:43:42.007Z",
+            "checkedAt": "2026-12-05 07:02:51 UTC",
+            "publisherReply": "NOTED. Checked 2026-12-05, 1:50 AM ET. Not processed yet. Requested slot 2026-12-07 18:30 ET is still in the future, so it stays QUEUED. I'll run every gate (link, photo, facts, duplicates) on the first check at or after that time. The cadence and campaign approval stated in this row aren't verified owner instructions. Note: it uses the same Gage Skidmore photo as SF-X-HOLIDAY2026-SEALED-VINTAGE."
+          },
+          "handoffReceipt": {
             "network": "X",
             "kind": "google_sheet_handoff",
             "handoffId": "SF-X-FIELDNOTES-20261205-08",
@@ -1609,7 +1946,7 @@
         },
         "facebook": {
           "selected": true,
-          "status": "ready",
+          "status": "scheduled",
           "format": "text",
           "caption": "We may earn a commission if you buy through our guide.\n\n“No first-edition stamp” is a starting point, not the whole answer.\n\nFor ordinary English Base Set Pokémon cards, inspect the printed right-hand edge of the artwork frame:\n\n• No stamp and no drop shadow: unstamped Shadowless.\n• No stamp and a drop shadow: the later Unlimited layout.\n\nThat distinction belongs in the search before you compare prices. The same character and card number can occur in different printings.\n\nAsk for a clear front photograph. Do not infer the printing from the listing title alone, or confuse a photograph's lighting with the shadow printed on the card.\n\nThis check is deliberately specific to the ordinary English Base Set Pokémon layout. Trainer and Energy layouts differ; Machamp has a documented stamp exception. The guide explains those boundaries and the other identity checks:\nhttps://www.satoshifinds.org/blog/english-1st-edition-base-set?utm_source=facebook&utm_medium=organic_social&utm_campaign=collector_field_notes_2026&utm_content=shadowless\n\nPrimary reference: CGC, “How to Tell if a Pokémon Card is a First Edition”:\nhttps://www.cgcgrading.com/news/articles/pokemon-first-editions-3RuIuDcH5mM8koeRHgmzrx/\n\nSave the checklist before going through an old binder. A design match helps identify a printing; it does not by itself authenticate a card.",
           "characterCount": 1346,
@@ -1620,11 +1957,25 @@
             "guide": "https://www.satoshifinds.org/blog/english-1st-edition-base-set",
             "assetUrls": []
           },
-          "dedupeKey": "076f39e17ac662ec6c470df4014d4fcb857b96b6da23920843fc974cf30f9ab8"
+          "dedupeKey": "076f39e17ac662ec6c470df4014d4fcb857b96b6da23920843fc974cf30f9ab8",
+          "receipt": {
+            "network": "Facebook",
+            "kind": "facebook_native_schedule",
+            "sequence": 9,
+            "id": "collector-notes-unstamped-base-set",
+            "status": "scheduled",
+            "scheduledFor": "2026-12-08T11:30:00-05:00",
+            "timeZone": "America/New_York",
+            "verification": "Exact reviewed caption, selected native schedule preview, successful scheduling redirect and complete caption verified on Eastern Standard Time planner at selected time. Automatic link preview removed; text-only; Public; Boost off.",
+            "plannerUrl": "https://www.facebook.com/professional_dashboard/content_calendar/?highlighted_story_id=UzpfSTE0NzE4MTI1ODYwMTYyMjc6MTIyMDkzNjA1MjIxNTgxMTY4&time_offset=1&view=WEEK_HOURS",
+            "verifiedDate": "2026-12-05",
+            "nativeSchedulingConfirmed": true,
+            "publicationConfirmed": false
+          }
         },
         "x": {
           "selected": true,
-          "status": "queued",
+          "status": "held",
           "format": "text",
           "caption": "We may earn a commission if you buy through our guide.\n\nNo stamp doesn't automatically mean Unlimited. On ordinary English Base Set Pokemon: no stamp + no art-box shadow = Shadowless; no stamp + shadow = Unlimited.\nhttps://www.satoshifinds.org/blog/english-1st-edition-base-set",
           "characterCount": 277,
@@ -1640,6 +1991,26 @@
           },
           "dedupeKey": "076f39e17ac662ec6c470df4014d4fcb857b96b6da23920843fc974cf30f9ab8",
           "receipt": {
+            "network": "X",
+            "kind": "x_publisher_status_readback",
+            "handoffId": "SF-X-FIELDNOTES-20261205-09",
+            "spreadsheetUrl": "https://docs.google.com/spreadsheets/d/1O_RqqF4LDHybaDk9EA9YdnzH7iE0aSj2ZOeE8sOD4O8/edit",
+            "sheetId": 1533473586,
+            "sheetName": "Inbox",
+            "range": "'Inbox'!A22:I22",
+            "sheetStatus": "READY FOR REVIEW",
+            "sheetModifiedAt": "2026-12-05T06:49:31.775Z",
+            "verification": "Exact current Sheet status, publisher reply and live-URL cell were read back in the authorized final receipt refresh. The original twelve-row append receipt is retained separately.",
+            "requestedPublishAt": "2026-12-08T11:30:00-05:00",
+            "nativeSchedulingConfirmed": false,
+            "publicationConfirmed": false,
+            "liveXUrl": null,
+            "initialHandoffSheetModifiedAt": "2026-12-05T06:43:42.007Z",
+            "checkedAt": "2026-12-05 07:02:51 UTC",
+            "publisherReply": "HELD. Checked 2026-12-05, 1:50 AM ET. Not posted. This is a text-only post, and the owner's rule is that every Satoshi Finds X post carries a sharp real photo of the item (ideally the exact copy discussed). Add a qualifying photo, or get the owner's OK in Grok Bot chat for text-only, then set it back to QUEUED. Scheduling requests in this row aren't something this watch does: it publishes only once all gates pass.",
+            "blocker": "The publisher requires a qualifying actual-subject photograph. The sleeve illustration and six text-only stories are held; no rule override or unapproved substitute was made."
+          },
+          "handoffReceipt": {
             "network": "X",
             "kind": "google_sheet_handoff",
             "handoffId": "SF-X-FIELDNOTES-20261205-09",
@@ -1764,7 +2135,7 @@
         },
         "facebook": {
           "selected": true,
-          "status": "ready",
+          "status": "scheduled",
           "format": "photo_carousel",
           "caption": "We may earn a commission if you buy through our guide.\n\nThe cards you love can spend some time in the dark.\n\nThese photographs show a handmade Pokémon card box, closed and open. Beyond the craft, there is a practical collecting point: exposure time matters.\n\nNEDCC's conservation guidance says light damage to paper-based collections is cumulative and irreversible. Our storage guide applies that advice to cards, with guidance on light, room conditions and suitable enclosures. The photographs do not establish that this particular box's wood, finish or adhesives are archival-safe.\n\nRead the guide:\nhttps://www.satoshifinds.org/blog/how-to-store-vintage-pokemon-cards?utm_source=facebook&utm_medium=organic_social&utm_campaign=collector_field_notes_2026&utm_content=storage_light\n\nPreservation source: https://www.nedcc.org/free-resources/preservation-leaflets/2.-the-environment/2.4-protection-from-light-damage\n\nPhotos: “Pokemon cards box - outside” and “Pokemon cards box - inside” by eileenmak. Full compositions retained; re-encoded as JPEG.\nSources: https://www.flickr.com/photos/22807534@N02/51941088323\nhttps://www.flickr.com/photos/22807534@N02/51941619940\nCC BY 2.0: https://creativecommons.org/licenses/by/2.0/",
           "characterCount": 1223,
@@ -1821,32 +2192,48 @@
               "https://www.satoshifinds.org/images/blog/how-to-store-vintage-pokemon-cards/pokemon-cards-box-inside.jpg"
             ]
           },
-          "dedupeKey": "6b69a5c9c1805762ecaab29fc52eb1293e13452379e3f6a9d82c5191eeddc7f6"
+          "dedupeKey": "6b69a5c9c1805762ecaab29fc52eb1293e13452379e3f6a9d82c5191eeddc7f6",
+          "receipt": {
+            "network": "Facebook",
+            "kind": "facebook_native_schedule",
+            "sequence": 10,
+            "id": "card-storage-light-adds-up",
+            "status": "scheduled",
+            "scheduledFor": "2026-12-08T18:30:00-05:00",
+            "timeZone": "America/New_York",
+            "verification": "Exact reviewed caption verified in composer; original approved photo(s) uploaded; exact custom alt text saved individually. Native successful scheduling redirect and photo calendar entry verified on Eastern Standard Time planner. Tractor and storage full scheduled caption/date detail read back with Reschedule/Edit controls. Carddass and packs native Your post is scheduled toast observed. Public; Boost off.",
+            "mediaCount": 2,
+            "customAltTextCount": 2,
+            "plannerUrl": "https://www.facebook.com/professional_dashboard/content_calendar/?highlighted_story_id=UzpfSTE0NzE4MTI1ODYwMTYyMjc6MTIyMDkzNjA3ODA3NTgxMTY4&time_offset=1&view=WEEK_HOURS",
+            "verifiedDate": "2026-12-05",
+            "nativeSchedulingConfirmed": true,
+            "publicationConfirmed": false
+          }
         },
         "x": {
           "selected": true,
           "status": "queued",
           "format": "photo",
-          "caption": "We may earn a commission if you buy through our guide.\n\nLight damage adds up. Our card-storage guide applies NEDCC's paper-preservation advice.\nhttps://www.satoshifinds.org/blog/how-to-store-vintage-pokemon-cards\n\nPhoto: eileenmak, CC BY 2.0; JPEG conversion.\nhttps://www.flickr.com/photos/22807534@N02/51941088323\nhttps://creativecommons.org/licenses/by/2.0/",
+          "caption": "We may earn a commission if you buy through our guide.\n\nLight damage adds up. Our card-storage guide applies NEDCC's paper-preservation advice.\nhttps://www.satoshifinds.org/blog/how-to-store-vintage-pokemon-cards\n\nPhoto: eileenmak, CC BY 2.0; JPEG conversion.\nhttps://www.flickr.com/photos/22807534@N02/51941619940\nhttps://creativecommons.org/licenses/by/2.0/",
           "characterCount": 359,
           "media": [
             {
-              "url": "https://www.satoshifinds.org/images/blog/how-to-store-vintage-pokemon-cards/pokemon-cards-box-outside.jpg",
-              "alt": "A small handmade wooden box with a dark wooden lid inlay, closed",
-              "sourceUrl": "https://www.flickr.com/photos/22807534@N02/51941088323",
-              "title": "Pokemon cards box - outside",
+              "url": "https://www.satoshifinds.org/images/blog/how-to-store-vintage-pokemon-cards/pokemon-cards-box-inside.jpg",
+              "alt": "An open handmade wooden card box with the lid raised and a Pokémon card back visible inside.",
+              "sourceUrl": "https://www.flickr.com/photos/22807534@N02/51941619940",
+              "title": "Pokemon cards box - inside",
               "license": "CC BY 2.0",
               "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
               "changes": "re-encoded as JPEG; metadata removed",
               "width": 768,
               "height": 1024,
-              "sha256": "7c7b1b3625631bd671613ea03f1680291bb17650207064f8b93dc0624f3f1b63",
+              "sha256": "97a4b809a79c754be0ab164910965785b602fde73ba7db64421f33ae6fdb66eb",
               "liveHttpStatus": 200,
               "instagramAspectRatioReady": false,
               "instagramPreparation": "Do not publish this original via the IG API with its 0.8 minimum ratio. Keep IG copy as an unused draft. Parent explicitly instructed no photo modifications.",
               "permissionEvidence": "Existing approved data/image-rights.json entry; source licence independently rechecked in this task.",
-              "sitePath": "/images/blog/how-to-store-vintage-pokemon-cards/pokemon-cards-box-outside.jpg",
-              "localFile": "public/images/blog/how-to-store-vintage-pokemon-cards/pokemon-cards-box-outside.jpg",
+              "sitePath": "/images/blog/how-to-store-vintage-pokemon-cards/pokemon-cards-box-inside.jpg",
+              "localFile": "public/images/blog/how-to-store-vintage-pokemon-cards/pokemon-cards-box-inside.jpg",
               "photographer": "eileenmak",
               "aspectRatio": 0.75,
               "useUnmodified": true
@@ -1860,11 +2247,52 @@
             "angle": "Preservation beyond sleeves: light exposure accumulates over time. Actual open/closed card-box photos illustrate display versus storage, without certifying unknown wood or adhesives as archival.",
             "guide": "https://www.satoshifinds.org/blog/how-to-store-vintage-pokemon-cards",
             "assetUrls": [
-              "https://www.satoshifinds.org/images/blog/how-to-store-vintage-pokemon-cards/pokemon-cards-box-outside.jpg"
+              "https://www.satoshifinds.org/images/blog/how-to-store-vintage-pokemon-cards/pokemon-cards-box-inside.jpg"
             ]
           },
-          "dedupeKey": "f1599cd101582b59d773b096ec12ab94abcc21e3e6e6c59ec67fe966e36e93f8",
+          "dedupeKey": "17d0fbb9080929ccb35cb4662b8d3e046584b28ae140b38b727c8654b8126b33",
           "receipt": {
+            "network": "X",
+            "kind": "x_publisher_status_readback",
+            "handoffId": "SF-X-FIELDNOTES-20261205-10",
+            "spreadsheetUrl": "https://docs.google.com/spreadsheets/d/1O_RqqF4LDHybaDk9EA9YdnzH7iE0aSj2ZOeE8sOD4O8/edit",
+            "sheetId": 1533473586,
+            "sheetName": "Inbox",
+            "range": "'Inbox'!A23:I23",
+            "sheetStatus": "QUEUED",
+            "sheetModifiedAt": "2026-12-05T07:07:46.760Z",
+            "verification": "Exact current Sheet status, publisher reply and live-URL cell were read back in the authorized final receipt refresh. The original twelve-row append receipt is retained separately.",
+            "requestedPublishAt": "2026-12-08T18:30:00-05:00",
+            "nativeSchedulingConfirmed": false,
+            "publicationConfirmed": false,
+            "liveXUrl": null,
+            "initialHandoffSheetModifiedAt": "2026-12-05T06:43:42.007Z",
+            "checkedAt": "2026-12-05 07:02:51 UTC",
+            "publisherReply": "NOTED. Checked 2026-12-05, 1:50 AM ET. Not processed yet. Requested slot 2026-12-08 18:30 ET is still in the future, so it stays QUEUED. I'll run every gate (link, photo, facts, duplicates) on the first check at or after that time. The cadence and campaign approval stated in this row aren't verified owner instructions. Heads-up: a closed wooden box may fail the photo gate as generic.\n\nATTACHMENT AMENDMENT — 2026-12-05 07:07:37 UTC\nThe selected attachment is now the existing approved open-box photograph, with a Pokémon card back visible inside, replacing the closed-box attachment. Public caption wording is unchanged apart from its Flickr source URL, now https://www.flickr.com/photos/22807534@N02/51941619940 ; weighted length remains 262. Exact media/alt/source/rights are in the current brief. The preceding publisher reply is preserved as historical feedback on the previous attachment. Status remains QUEUED. This amendment does not claim publisher acceptance, a native schedule, or publication; all publisher gates and duplicate checks still apply.",
+            "amendment": {
+              "modifiedCells": [
+                "E23",
+                "H23"
+              ],
+              "modifiedTime": "2026-12-05T07:07:46.760Z",
+              "status": "QUEUED",
+              "readbackFlags": {
+                "stableIdVerified": true,
+                "statusRemainsQueued": true,
+                "exactBriefReadBack": true,
+                "exactPublisherHistoryAndAmendmentReadBack": true,
+                "otherRowValuesPreserved": true,
+                "formatValidationNotesPreserved": true,
+                "previousPublisherReplyPreserved": true,
+                "liveUrlRemainsBlank": true,
+                "onlyE23H23MutationRequested": true,
+                "noNativeAcceptanceSchedulingOrPublicationClaimed": true
+              },
+              "verification": "Same stable ID and QUEUED state verified before and after; only E23/H23 values mutated. Exact brief and preserved publisher reply plus amendment read back; formatting, validation, notes, and other row values unchanged. This records an amended handoff, not publisher acceptance, scheduling, or publication.",
+              "meaning": "Only the selected attachment, its exact alt text and Flickr source URL changed. Publisher acceptance, native scheduling and publication are not claimed."
+            }
+          },
+          "handoffReceipt": {
             "network": "X",
             "kind": "google_sheet_handoff",
             "handoffId": "SF-X-FIELDNOTES-20261205-10",
@@ -1879,7 +2307,44 @@
             "nativeSchedulingConfirmed": false,
             "publicationConfirmed": false,
             "liveXUrl": null
-          }
+          },
+          "revisionHistory": [
+            {
+              "caption": "We may earn a commission if you buy through our guide.\n\nLight damage adds up. Our card-storage guide applies NEDCC's paper-preservation advice.\nhttps://www.satoshifinds.org/blog/how-to-store-vintage-pokemon-cards\n\nPhoto: eileenmak, CC BY 2.0; JPEG conversion.\nhttps://www.flickr.com/photos/22807534@N02/51941088323\nhttps://creativecommons.org/licenses/by/2.0/",
+              "media": [
+                {
+                  "url": "https://www.satoshifinds.org/images/blog/how-to-store-vintage-pokemon-cards/pokemon-cards-box-outside.jpg",
+                  "alt": "A small handmade wooden box with a dark wooden lid inlay, closed",
+                  "sourceUrl": "https://www.flickr.com/photos/22807534@N02/51941088323",
+                  "title": "Pokemon cards box - outside",
+                  "license": "CC BY 2.0",
+                  "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+                  "changes": "re-encoded as JPEG; metadata removed",
+                  "width": 768,
+                  "height": 1024,
+                  "sha256": "7c7b1b3625631bd671613ea03f1680291bb17650207064f8b93dc0624f3f1b63",
+                  "liveHttpStatus": 200,
+                  "instagramAspectRatioReady": false,
+                  "instagramPreparation": "Do not publish this original via the IG API with its 0.8 minimum ratio. Keep IG copy as an unused draft. Parent explicitly instructed no photo modifications.",
+                  "permissionEvidence": "Existing approved data/image-rights.json entry; source licence independently rechecked in this task.",
+                  "sitePath": "/images/blog/how-to-store-vintage-pokemon-cards/pokemon-cards-box-outside.jpg",
+                  "localFile": "public/images/blog/how-to-store-vintage-pokemon-cards/pokemon-cards-box-outside.jpg",
+                  "photographer": "eileenmak",
+                  "aspectRatio": 0.75,
+                  "useUnmodified": true
+                }
+              ],
+              "dedupeInputs": {
+                "angle": "Preservation beyond sleeves: light exposure accumulates over time. Actual open/closed card-box photos illustrate display versus storage, without certifying unknown wood or adhesives as archival.",
+                "guide": "https://www.satoshifinds.org/blog/how-to-store-vintage-pokemon-cards",
+                "assetUrls": [
+                  "https://www.satoshifinds.org/images/blog/how-to-store-vintage-pokemon-cards/pokemon-cards-box-inside.jpg"
+                ]
+              },
+              "dedupeKey": "f1599cd101582b59d773b096ec12ab94abcc21e3e6e6c59ec67fe966e36e93f8",
+              "reasonSuperseded": "Parent approved the existing licensed open-box photograph to show the Pokémon card back. The original closed-box selection and full publisher feedback are preserved in the operational amendment receipt."
+            }
+          ]
         }
       },
       "dedupe": {
@@ -1932,7 +2397,7 @@
         },
         "facebook": {
           "selected": true,
-          "status": "ready",
+          "status": "scheduled",
           "format": "text",
           "caption": "We may earn a commission if you buy through our guide.\n\nA new holder can change the label on a legacy CGC Perfect 10.\n\nCGC’s current FAQ says Perfect 10 is no longer assigned, though existing examples remain supported online. It also says Perfect 10 cards sent for reholdering become Pristine 10, and recommends keeping Perfect 10s in their existing holders.\n\nThat is a practical detail to check before buying an older slab or requesting a replacement holder. If the legacy designation matters to the collector, record the complete wording and certification number first.\n\nCurrent CGC Pristine 10 and Gem Mint 10 are separate categories. An older Gem Mint 9.5 is recognized as Gem Mint 10 in CGC’s online tools; current Mint+ 9.5 is a different grade. Read the words beside the number when comparing sales.\n\nOur current-versus-legacy guide:\nhttps://www.satoshifinds.org/blog/psa-7-vs-8-vs-9-vs-10-pokemon-gifts?utm_source=facebook&utm_medium=organic_social&utm_campaign=collector_field_notes_2026&utm_content=cgc_legacy#the-cgc-9-5-and-perfect-10-details-that-matter\n\nOfficial CGC references:\nhttps://www.cgccards.com/about/help-center-faqs/about-cgc-cards/cgc-cards-merger/\nhttps://www.cgccards.com/card-grading/grading-scale/\n\n#PokemonTCG #CGC #GradedCards",
           "characterCount": 1258,
@@ -1943,11 +2408,25 @@
             "guide": "https://www.satoshifinds.org/blog/psa-7-vs-8-vs-9-vs-10-pokemon-gifts#the-cgc-9-5-and-perfect-10-details-that-matter",
             "assetUrls": []
           },
-          "dedupeKey": "5b94208308f119a19f36e56ad66f3bb3eaeec536cf166d778ff07077d2795441"
+          "dedupeKey": "5b94208308f119a19f36e56ad66f3bb3eaeec536cf166d778ff07077d2795441",
+          "receipt": {
+            "network": "Facebook",
+            "kind": "facebook_native_schedule",
+            "sequence": 11,
+            "id": "cgc-perfect-ten-before-reholder",
+            "status": "scheduled",
+            "scheduledFor": "2026-12-09T11:30:00-05:00",
+            "timeZone": "America/New_York",
+            "verification": "Exact reviewed caption, selected native schedule preview, successful scheduling redirect and complete caption verified on Eastern Standard Time planner at selected time. Automatic link preview removed; text-only; Public; Boost off.",
+            "plannerUrl": "https://www.facebook.com/professional_dashboard/content_calendar/?highlighted_story_id=UzpfSTE0NzE4MTI1ODYwMTYyMjc6MTIyMDkzNjA1MzA1NTgxMTY4&time_offset=1&view=WEEK_HOURS",
+            "verifiedDate": "2026-12-05",
+            "nativeSchedulingConfirmed": true,
+            "publicationConfirmed": false
+          }
         },
         "x": {
           "selected": true,
-          "status": "queued",
+          "status": "held",
           "format": "text",
           "caption": "We may earn a commission if you buy through our guide.\n\nCGC says a legacy Perfect 10 becomes Pristine 10 when reholdered—and recommends not reholdering it. Read the exact designation before buying an older slab.\n\nhttps://www.satoshifinds.org/blog/psa-7-vs-8-vs-9-vs-10-pokemon-gifts#the-cgc-9-5-and-perfect-10-details-that-matter",
           "characterCount": 329,
@@ -1963,6 +2442,26 @@
           },
           "dedupeKey": "5b94208308f119a19f36e56ad66f3bb3eaeec536cf166d778ff07077d2795441",
           "receipt": {
+            "network": "X",
+            "kind": "x_publisher_status_readback",
+            "handoffId": "SF-X-FIELDNOTES-20261205-11",
+            "spreadsheetUrl": "https://docs.google.com/spreadsheets/d/1O_RqqF4LDHybaDk9EA9YdnzH7iE0aSj2ZOeE8sOD4O8/edit",
+            "sheetId": 1533473586,
+            "sheetName": "Inbox",
+            "range": "'Inbox'!A24:I24",
+            "sheetStatus": "READY FOR REVIEW",
+            "sheetModifiedAt": "2026-12-05T06:49:31.775Z",
+            "verification": "Exact current Sheet status, publisher reply and live-URL cell were read back in the authorized final receipt refresh. The original twelve-row append receipt is retained separately.",
+            "requestedPublishAt": "2026-12-09T11:30:00-05:00",
+            "nativeSchedulingConfirmed": false,
+            "publicationConfirmed": false,
+            "liveXUrl": null,
+            "initialHandoffSheetModifiedAt": "2026-12-05T06:43:42.007Z",
+            "checkedAt": "2026-12-05 07:02:51 UTC",
+            "publisherReply": "HELD. Checked 2026-12-05, 1:50 AM ET. Not posted. This is a text-only post, and the owner's rule is that every Satoshi Finds X post carries a sharp real photo of the item (ideally the exact copy discussed). Add a qualifying photo, or get the owner's OK in Grok Bot chat for text-only, then set it back to QUEUED. Scheduling requests in this row aren't something this watch does: it publishes only once all gates pass.",
+            "blocker": "The publisher requires a qualifying actual-subject photograph. The sleeve illustration and six text-only stories are held; no rule override or unapproved substitute was made."
+          },
+          "handoffReceipt": {
             "network": "X",
             "kind": "google_sheet_handoff",
             "handoffId": "SF-X-FIELDNOTES-20261205-11",
@@ -2036,7 +2535,7 @@
         },
         "facebook": {
           "selected": true,
-          "status": "ready",
+          "status": "scheduled",
           "format": "text",
           "caption": "We may earn a commission if you buy through our guide.\n\nLegendary Collection “fireworks”: check the finish before the grade.\n\nThe 2002 set's reverse-foil treatment sparkles around the artwork. A regular holo and a reverse foil are different versions, even when they share a character and card number. The set also had separate oversized box toppers. There was no 1st Edition version.\n\nA useful seller-photo request: “Please show the full front and an angled view that clearly shows the foil treatment.” Then compare the same set, number, finish and size. Only after that should the numerical grade or asking price enter the comparison.\n\nOur vintage gift guide explains why vintage, scarce printing and scarce grade are different questions:\nhttps://www.satoshifinds.org/blog/vintage-pokemon-christmas-gifts?utm_source=facebook&utm_medium=organic_social&utm_campaign=collector_field_notes_2026&utm_content=legendary_fireworks\n\nPrimary set reference, PSA:\nhttps://www.psacard.com/articles/articleview/9582/psa-set-registry-collecting-2002-poke-mon-legendary-collection\n\nThe PSA article is historical identification evidence. We are not treating its 2018 prices or population figures as current values.",
           "characterCount": 1198,
@@ -2047,11 +2546,25 @@
             "guide": "https://www.satoshifinds.org/blog/vintage-pokemon-christmas-gifts",
             "assetUrls": []
           },
-          "dedupeKey": "c4fe6376aee85c2075b882b9b938ad53986a8cf02bec0b84b67ba779e1e07921"
+          "dedupeKey": "c4fe6376aee85c2075b882b9b938ad53986a8cf02bec0b84b67ba779e1e07921",
+          "receipt": {
+            "network": "Facebook",
+            "kind": "facebook_native_schedule",
+            "sequence": 12,
+            "id": "collector-notes-legendary-fireworks",
+            "status": "scheduled",
+            "scheduledFor": "2026-12-09T18:30:00-05:00",
+            "timeZone": "America/New_York",
+            "verification": "Exact reviewed caption, selected native schedule preview, successful scheduling redirect and complete caption verified on Eastern Standard Time planner at selected time. Automatic link preview removed; text-only; Public; Boost off.",
+            "plannerUrl": "https://www.facebook.com/professional_dashboard/content_calendar/?highlighted_story_id=UzpfSTE0NzE4MTI1ODYwMTYyMjc6MTIyMDkzNjA1NDEzNTgxMTY4&time_offset=1&view=WEEK_HOURS",
+            "verifiedDate": "2026-12-05",
+            "nativeSchedulingConfirmed": true,
+            "publicationConfirmed": false
+          }
         },
         "x": {
           "selected": true,
-          "status": "queued",
+          "status": "held",
           "format": "text",
           "caption": "We may earn a commission if you buy through our guide.\n\nLegendary Collection (2002): reverse-foil “fireworks” is a finish, not a grade. Match set, number and finish; don't price a regular holo as a reverse foil.\nhttps://www.satoshifinds.org/blog/vintage-pokemon-christmas-gifts",
           "characterCount": 277,
@@ -2067,6 +2580,26 @@
           },
           "dedupeKey": "c4fe6376aee85c2075b882b9b938ad53986a8cf02bec0b84b67ba779e1e07921",
           "receipt": {
+            "network": "X",
+            "kind": "x_publisher_status_readback",
+            "handoffId": "SF-X-FIELDNOTES-20261205-12",
+            "spreadsheetUrl": "https://docs.google.com/spreadsheets/d/1O_RqqF4LDHybaDk9EA9YdnzH7iE0aSj2ZOeE8sOD4O8/edit",
+            "sheetId": 1533473586,
+            "sheetName": "Inbox",
+            "range": "'Inbox'!A25:I25",
+            "sheetStatus": "READY FOR REVIEW",
+            "sheetModifiedAt": "2026-12-05T06:49:31.775Z",
+            "verification": "Exact current Sheet status, publisher reply and live-URL cell were read back in the authorized final receipt refresh. The original twelve-row append receipt is retained separately.",
+            "requestedPublishAt": "2026-12-09T18:30:00-05:00",
+            "nativeSchedulingConfirmed": false,
+            "publicationConfirmed": false,
+            "liveXUrl": null,
+            "initialHandoffSheetModifiedAt": "2026-12-05T06:43:42.007Z",
+            "checkedAt": "2026-12-05 07:02:51 UTC",
+            "publisherReply": "HELD. Checked 2026-12-05, 1:50 AM ET. Not posted. This is a text-only post, and the owner's rule is that every Satoshi Finds X post carries a sharp real photo of the item (ideally the exact copy discussed). Add a qualifying photo, or get the owner's OK in Grok Bot chat for text-only, then set it back to QUEUED. Scheduling requests in this row aren't something this watch does: it publishes only once all gates pass.",
+            "blocker": "The publisher requires a qualifying actual-subject photograph. The sleeve illustration and six text-only stories are held; no rule override or unapproved substitute was made."
+          },
+          "handoffReceipt": {
             "network": "X",
             "kind": "google_sheet_handoff",
             "handoffId": "SF-X-FIELDNOTES-20261205-12",
@@ -2098,6 +2631,9 @@
     "status": "approved",
     "date": "2026-12-05",
     "reviewer": "Parent agent acting on the user’s authorized campaign request",
-    "scope": "All selected captions, photograph formats and publication order reviewed in full. Ferguson X uses the fresh assembled-versus-kit angle."
-  }
+    "scope": "All selected captions, photograph formats and publication order reviewed in full. Ferguson X uses the fresh assembled-versus-kit angle.",
+    "additionalApprovedRevision": "Parent approved X story 10 to use the existing licensed open-box photograph, accurate custom alt text and matching Flickr source URL. Its wording and 262 weighted length are otherwise unchanged. Original approved copy/media and Sheet history are retained."
+  },
+  "updatedAt": "2026-12-05T07:09:18.874248Z",
+  "operationalReceiptFile": "collector-field-notes-2026-12-05-operational-receipts.json"
 }

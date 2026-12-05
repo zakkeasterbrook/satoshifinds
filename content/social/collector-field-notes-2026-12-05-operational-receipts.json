@@ -1,0 +1,1243 @@
+{
+  "schemaVersion": 1,
+  "campaignId": "collector-field-notes-2026-12-05",
+  "snapshotAt": "2026-12-05T07:09:18.874248Z",
+  "counts": {
+    "stories": 12,
+    "selectedInstagram": 4,
+    "selectedFacebook": 12,
+    "selectedX": 12,
+    "selectedPlatformVersions": 28,
+    "verifiedPublished": 5,
+    "ready": 0,
+    "unusedInstagramDrafts": 8,
+    "queued": 4,
+    "xHandoffsVerified": 12,
+    "nativeScheduled": 10,
+    "awaitingAutomatedPublishing": 2,
+    "facebookNativeSchedulesVerified": 10,
+    "instagramAutomationQueueReferences": 2,
+    "held": 7,
+    "xCurrentlyQueued": 4,
+    "xHeld": 7,
+    "xPublished": 1
+  },
+  "statusDefinitions": {
+    "published": "Publication receipt and matching live permalink verified; Aquatic X was independently read through the official public X oEmbed service.",
+    "scheduled": "Facebook native schedule verified in the platform planner; not yet a live post.",
+    "queued": "X publisher handoff read back from the Sheet; native scheduling and publication unconfirmed.",
+    "awaiting_automated_publishing": "Instagram caption/media assigned to a future run of the active publisher automation; no platform-native schedule.",
+    "held": "Publisher held the X request for its actual-subject-photo requirement. No native schedule or publication exists for that entry."
+  },
+  "initialProductionDeployment": {
+    "commit": "0fd87feec06dd6ac307c6525a849ebbd4e25dc57",
+    "commitUrl": "https://github.com/zakkeasterbrook/satoshifinds/commit/0fd87feec06dd6ac307c6525a849ebbd4e25dc57",
+    "parentCommit": "0662c0d71231cff79f66dd87294e7c77f838dca9",
+    "deployment": {
+      "id": "dpl_EnTEBzThtQeQS8Lebxf6bjdgTu4X",
+      "url": "satoshifinds-gqmo102yo-zakkeasterbrooks-projects.vercel.app",
+      "state": "READY",
+      "target": "production",
+      "aliases": [
+        "www.satoshifinds.org",
+        "satoshifinds.vercel.app",
+        "satoshifinds.org",
+        "satoshifinds-zakkeasterbrooks-projects.vercel.app",
+        "satoshifinds-git-main-zakkeasterbrooks-projects.vercel.app"
+      ],
+      "commitSha": "0fd87feec06dd6ac307c6525a849ebbd4e25dc57",
+      "createdAt": 1796453230323
+    },
+    "changedFiles": [
+      "content/social/collector-field-notes-2026-12-05.json",
+      "content/social/collector-field-notes-2026-12-05-source-archive.json",
+      "content/social/collector-field-notes-2026-12-05-review.md",
+      "src/data/instagram-guides.json",
+      "src/data/social-posts.json"
+    ],
+    "gitRefUpdate": {
+      "expectedSha": "0662c0d71231cff79f66dd87294e7c77f838dca9",
+      "force": false,
+      "success": true
+    },
+    "buildGate": "Vercel production build passed; no duplicate full local build was run.",
+    "liveVerificationFile": "field-notes-initial-live-verification.json"
+  },
+  "initialLiveLandingVerification": {
+    "checkedAt": "2026-12-05T06:54:37.475040+00:00",
+    "passed": true,
+    "commit": "0fd87feec06dd6ac307c6525a849ebbd4e25dc57",
+    "deploymentId": "dpl_EnTEBzThtQeQS8Lebxf6bjdgTu4X",
+    "results": [
+      {
+        "url": "https://www.satoshifinds.org/start/instagram",
+        "finalUrl": "https://www.satoshifinds.org/start/instagram",
+        "httpStatus": 200,
+        "headers": {
+          "age": "0",
+          "date": "Sat, 05 Dec 2026 06:54:35 GMT",
+          "x-matched-path": "/start/instagram",
+          "x-vercel-cache": "PRERENDER",
+          "x-vercel-id": "cle1::6vmm9-1796453675611-2cc4a603bb63"
+        },
+        "groupHeadingPresent": true,
+        "items": [
+          {
+            "label": "Sleeve first, top loader second",
+            "href": "/blog/best-card-sleeves-and-top-loaders-for-pokemon-cards#layer-one-soft-sleeves-penny-sleeves",
+            "matched": true
+          },
+          {
+            "label": "Aquatic Amigos: the clear-cello mystery",
+            "href": "/blog/spongebob-trading-cards-aquatic-amigos-topps-price-guide#our-aquatic-amigos-pack-photographed-from-four-sides",
+            "matched": true
+          },
+          {
+            "label": "The LEGO tractor that sold 100,000",
+            "href": "/blog/first-lego-sets-automatic-binding-bricks-history#what-paid-for-the-brick-a-toy-tractor",
+            "matched": true
+          },
+          {
+            "label": "A great gift without a 10",
+            "href": "/blog/psa-7-vs-8-vs-9-vs-10-pokemon-gifts#which-psa-grade-would-we-choose-for-a-gift",
+            "matched": true
+          },
+          {
+            "label": "Gengar & Dark Charizard: read the number",
+            "href": "/blog/vintage-pokemon-christmas-gifts#5-fossil-gengar-20-62-unlimited-nonholo-psa-8",
+            "matched": true
+          },
+          {
+            "label": "Carddass: read the whole name",
+            "href": "/blog/1996-bandai-carddass-pokemon-collectors-guide#after-1996",
+            "matched": true
+          },
+          {
+            "label": "Black Label means four 10s",
+            "href": "/blog/psa-7-vs-8-vs-9-vs-10-pokemon-gifts#beckett-black-label-cgc-pristine-and-perfect-10-explained",
+            "matched": true
+          },
+          {
+            "label": "Vintage packs: weight is not a promise",
+            "href": "/blog/vintage-pokemon-booster-pack-buying-guide#heavy-light-and-unweighed-what-the-words-leave-out",
+            "matched": true
+          },
+          {
+            "label": "Base Set: no stamp, then what?",
+            "href": "/blog/english-1st-edition-base-set#how-to-identify-an-english-first-edition",
+            "matched": true
+          },
+          {
+            "label": "Card storage: light adds up",
+            "href": "/blog/how-to-store-vintage-pokemon-cards#light-the-damage-that-never-reverses",
+            "matched": true
+          },
+          {
+            "label": "Before reholdering a CGC Perfect 10",
+            "href": "/blog/psa-7-vs-8-vs-9-vs-10-pokemon-gifts#the-cgc-9-5-and-perfect-10-details-that-matter",
+            "matched": true
+          },
+          {
+            "label": "Legendary Collection: fireworks or regular foil?",
+            "href": "/blog/vintage-pokemon-christmas-gifts#what-if-they-want-an-actually-rare-card",
+            "matched": true
+          }
+        ],
+        "all12DestinationsMatched": true,
+        "groupPhotoPathPresent": true
+      },
+      {
+        "url": "https://satoshifinds.org/start/instagram",
+        "finalUrl": "https://www.satoshifinds.org/start/instagram",
+        "httpStatus": 200,
+        "headers": {
+          "age": "1",
+          "date": "Sat, 05 Dec 2026 06:54:37 GMT",
+          "x-matched-path": "/start/instagram",
+          "x-vercel-cache": "HIT",
+          "x-vercel-id": "cle1::wkjzm-1796453677250-ccbbe1d244cd"
+        },
+        "groupHeadingPresent": true,
+        "items": [
+          {
+            "label": "Sleeve first, top loader second",
+            "href": "/blog/best-card-sleeves-and-top-loaders-for-pokemon-cards#layer-one-soft-sleeves-penny-sleeves",
+            "matched": true
+          },
+          {
+            "label": "Aquatic Amigos: the clear-cello mystery",
+            "href": "/blog/spongebob-trading-cards-aquatic-amigos-topps-price-guide#our-aquatic-amigos-pack-photographed-from-four-sides",
+            "matched": true
+          },
+          {
+            "label": "The LEGO tractor that sold 100,000",
+            "href": "/blog/first-lego-sets-automatic-binding-bricks-history#what-paid-for-the-brick-a-toy-tractor",
+            "matched": true
+          },
+          {
+            "label": "A great gift without a 10",
+            "href": "/blog/psa-7-vs-8-vs-9-vs-10-pokemon-gifts#which-psa-grade-would-we-choose-for-a-gift",
+            "matched": true
+          },
+          {
+            "label": "Gengar & Dark Charizard: read the number",
+            "href": "/blog/vintage-pokemon-christmas-gifts#5-fossil-gengar-20-62-unlimited-nonholo-psa-8",
+            "matched": true
+          },
+          {
+            "label": "Carddass: read the whole name",
+            "href": "/blog/1996-bandai-carddass-pokemon-collectors-guide#after-1996",
+            "matched": true
+          },
+          {
+            "label": "Black Label means four 10s",
+            "href": "/blog/psa-7-vs-8-vs-9-vs-10-pokemon-gifts#beckett-black-label-cgc-pristine-and-perfect-10-explained",
+            "matched": true
+          },
+          {
+            "label": "Vintage packs: weight is not a promise",
+            "href": "/blog/vintage-pokemon-booster-pack-buying-guide#heavy-light-and-unweighed-what-the-words-leave-out",
+            "matched": true
+          },
+          {
+            "label": "Base Set: no stamp, then what?",
+            "href": "/blog/english-1st-edition-base-set#how-to-identify-an-english-first-edition",
+            "matched": true
+          },
+          {
+            "label": "Card storage: light adds up",
+            "href": "/blog/how-to-store-vintage-pokemon-cards#light-the-damage-that-never-reverses",
+            "matched": true
+          },
+          {
+            "label": "Before reholdering a CGC Perfect 10",
+            "href": "/blog/psa-7-vs-8-vs-9-vs-10-pokemon-gifts#the-cgc-9-5-and-perfect-10-details-that-matter",
+            "matched": true
+          },
+          {
+            "label": "Legendary Collection: fireworks or regular foil?",
+            "href": "/blog/vintage-pokemon-christmas-gifts#what-if-they-want-an-actually-rare-card",
+            "matched": true
+          }
+        ],
+        "all12DestinationsMatched": true,
+        "groupPhotoPathPresent": true
+      }
+    ]
+  },
+  "publishedFacebook": [
+    {
+      "storyId": "sleeve-first-toploader-second",
+      "network": "Facebook",
+      "postId": "122093596581581168",
+      "url": "https://www.facebook.com/satoshifinds/posts/pfbid02eFqc8ngG2hYs72a9SAueabn6swvfNmevLoG8ZghF6foetYG6xLEiXELrttdNbJvJl",
+      "date": "2026-12-05",
+      "verification": "Parent verified the live Facebook permalink. Exact publication timestamp was not supplied."
+    },
+    {
+      "storyId": "aquatic-amigos-clear-cello-mystery",
+      "network": "Facebook",
+      "postId": "122093602575581168",
+      "url": "https://www.facebook.com/satoshifinds/posts/pfbid02Ahf8AwtNGUdC2iPodHAU9bqnJ2ZGMfavJUVhz5fN8ZDEUaVtZX9HNBWjCf6j2wuil",
+      "date": "2026-12-05",
+      "verification": "Parent verified the public permalink, exact approved caption, four photographs and all four custom alt texts. Exact publication timestamp was not supplied."
+    }
+  ],
+  "facebookNativeSchedules": [
+    {
+      "sequence": 3,
+      "id": "lego-ferguson-tractor-early-plastic-hit",
+      "status": "scheduled",
+      "scheduledFor": "2026-12-05T11:30:00-05:00",
+      "timeZone": "America/New_York",
+      "verification": "Exact reviewed caption verified in composer; original approved photo(s) uploaded; exact custom alt text saved individually. Native successful scheduling redirect and photo calendar entry verified on Eastern Standard Time planner. Tractor and storage full scheduled caption/date detail read back with Reschedule/Edit controls. Carddass and packs native Your post is scheduled toast observed. Public; Boost off.",
+      "mediaCount": 1,
+      "customAltTextCount": 1,
+      "plannerUrl": "https://www.facebook.com/professional_dashboard/content_calendar/?highlighted_story_id=UzpfSTE0NzE4MTI1ODYwMTYyMjc6MTIyMDkzNjA1NzU1NTgxMTY4&time_offset=0&view=WEEK_HOURS"
+    },
+    {
+      "sequence": 4,
+      "id": "psa-eye-appeal-before-ten",
+      "status": "scheduled",
+      "scheduledFor": "2026-12-05T18:30:00-05:00",
+      "timeZone": "America/New_York",
+      "verification": "Facebook showed Your post is scheduled; Planner explicitly showed Eastern Standard Time (America/New_York), full exact caption and Today at 6:30 PM, with Reschedule/Edit controls.",
+      "plannerUrl": "https://www.facebook.com/professional_dashboard/content_calendar/"
+    },
+    {
+      "sequence": 5,
+      "id": "collector-notes-holo-card-numbers",
+      "status": "scheduled",
+      "scheduledFor": "2026-12-06T11:30:00-05:00",
+      "timeZone": "America/New_York",
+      "verification": "Exact reviewed caption, selected native schedule preview, successful scheduling redirect and complete caption verified on Eastern Standard Time planner at selected time. Automatic link preview removed; text-only; Public; Boost off.",
+      "plannerUrl": "https://www.facebook.com/professional_dashboard/content_calendar/?time_offset=1"
+    },
+    {
+      "sequence": 6,
+      "id": "carddass-read-the-whole-product-name",
+      "status": "scheduled",
+      "scheduledFor": "2026-12-06T18:30:00-05:00",
+      "timeZone": "America/New_York",
+      "verification": "Exact reviewed caption verified in composer; original approved photo(s) uploaded; exact custom alt text saved individually. Native successful scheduling redirect and photo calendar entry verified on Eastern Standard Time planner. Tractor and storage full scheduled caption/date detail read back with Reschedule/Edit controls. Carddass and packs native Your post is scheduled toast observed. Public; Boost off.",
+      "mediaCount": 1,
+      "customAltTextCount": 1,
+      "plannerUrl": "https://www.facebook.com/professional_dashboard/content_calendar/?highlighted_story_id=UzpfSTE0NzE4MTI1ODYwMTYyMjc6MTIyMDkzNjA2NjA3NTgxMTY4&time_offset=1&view=WEEK_HOURS"
+    },
+    {
+      "sequence": 7,
+      "id": "black-label-four-tens",
+      "status": "scheduled",
+      "scheduledFor": "2026-12-07T11:30:00-05:00",
+      "timeZone": "America/New_York",
+      "verification": "Exact reviewed caption, selected native schedule preview, successful scheduling redirect and complete caption verified on Eastern Standard Time planner at selected time. Automatic link preview removed; text-only; Public; Boost off.",
+      "plannerUrl": "https://www.facebook.com/professional_dashboard/content_calendar/?highlighted_story_id=UzpfSTE0NzE4MTI1ODYwMTYyMjc6MTIyMDkzNjA1MDQxNTgxMTY4&time_offset=1&view=WEEK_HOURS"
+    },
+    {
+      "sequence": 8,
+      "id": "collector-notes-vintage-pack-weight",
+      "status": "scheduled",
+      "scheduledFor": "2026-12-07T18:30:00-05:00",
+      "timeZone": "America/New_York",
+      "verification": "Exact reviewed caption verified in composer; original approved photo(s) uploaded; exact custom alt text saved individually. Native successful scheduling redirect and photo calendar entry verified on Eastern Standard Time planner. Tractor and storage full scheduled caption/date detail read back with Reschedule/Edit controls. Carddass and packs native Your post is scheduled toast observed. Public; Boost off.",
+      "mediaCount": 1,
+      "customAltTextCount": 1,
+      "plannerUrl": "https://www.facebook.com/professional_dashboard/content_calendar/?highlighted_story_id=UzpfSTE0NzE4MTI1ODYwMTYyMjc6MTIyMDkzNjA2OTMxNTgxMTY4&time_offset=1&view=WEEK_HOURS"
+    },
+    {
+      "sequence": 9,
+      "id": "collector-notes-unstamped-base-set",
+      "status": "scheduled",
+      "scheduledFor": "2026-12-08T11:30:00-05:00",
+      "timeZone": "America/New_York",
+      "verification": "Exact reviewed caption, selected native schedule preview, successful scheduling redirect and complete caption verified on Eastern Standard Time planner at selected time. Automatic link preview removed; text-only; Public; Boost off.",
+      "plannerUrl": "https://www.facebook.com/professional_dashboard/content_calendar/?highlighted_story_id=UzpfSTE0NzE4MTI1ODYwMTYyMjc6MTIyMDkzNjA1MjIxNTgxMTY4&time_offset=1&view=WEEK_HOURS"
+    },
+    {
+      "sequence": 10,
+      "id": "card-storage-light-adds-up",
+      "status": "scheduled",
+      "scheduledFor": "2026-12-08T18:30:00-05:00",
+      "timeZone": "America/New_York",
+      "verification": "Exact reviewed caption verified in composer; original approved photo(s) uploaded; exact custom alt text saved individually. Native successful scheduling redirect and photo calendar entry verified on Eastern Standard Time planner. Tractor and storage full scheduled caption/date detail read back with Reschedule/Edit controls. Carddass and packs native Your post is scheduled toast observed. Public; Boost off.",
+      "mediaCount": 2,
+      "customAltTextCount": 2,
+      "plannerUrl": "https://www.facebook.com/professional_dashboard/content_calendar/?highlighted_story_id=UzpfSTE0NzE4MTI1ODYwMTYyMjc6MTIyMDkzNjA3ODA3NTgxMTY4&time_offset=1&view=WEEK_HOURS"
+    },
+    {
+      "sequence": 11,
+      "id": "cgc-perfect-ten-before-reholder",
+      "status": "scheduled",
+      "scheduledFor": "2026-12-09T11:30:00-05:00",
+      "timeZone": "America/New_York",
+      "verification": "Exact reviewed caption, selected native schedule preview, successful scheduling redirect and complete caption verified on Eastern Standard Time planner at selected time. Automatic link preview removed; text-only; Public; Boost off.",
+      "plannerUrl": "https://www.facebook.com/professional_dashboard/content_calendar/?highlighted_story_id=UzpfSTE0NzE4MTI1ODYwMTYyMjc6MTIyMDkzNjA1MzA1NTgxMTY4&time_offset=1&view=WEEK_HOURS"
+    },
+    {
+      "sequence": 12,
+      "id": "collector-notes-legendary-fireworks",
+      "status": "scheduled",
+      "scheduledFor": "2026-12-09T18:30:00-05:00",
+      "timeZone": "America/New_York",
+      "verification": "Exact reviewed caption, selected native schedule preview, successful scheduling redirect and complete caption verified on Eastern Standard Time planner at selected time. Automatic link preview removed; text-only; Public; Boost off.",
+      "plannerUrl": "https://www.facebook.com/professional_dashboard/content_calendar/?highlighted_story_id=UzpfSTE0NzE4MTI1ODYwMTYyMjc6MTIyMDkzNjA1NDEzNTgxMTY4&time_offset=1&view=WEEK_HOURS"
+    }
+  ],
+  "instagramNativePublications": [
+    {
+      "storyId": "sleeve-first-toploader-second",
+      "landingLabel": "Sleeve first, top loader second",
+      "captionSha256": "8139d668a73989357f2a33e7b089f86ebfc31569b31efc69ca0955870d269c82",
+      "imageSha256": "71015516b4c4a29724a372d700e9f98fef41d247a101bcdac8a7f6266db86bc1",
+      "request": {
+        "account": "17841480295229307",
+        "caption": "We may earn a commission if you buy through our guide.\n\nThe hard holder is only half the job.\n\nA penny sleeve is a thin, soft pouch that helps protect a card’s surface from scratches and handling. A top loader is the rigid outer holder that adds support.\n\nFor a regular Pokémon card you’re setting aside: sleeve first, then a correctly sized top loader. Don’t force a card into a tight holder.\n\nOne spec trips people up: “3 × 4 inches” describes the OUTSIDE of Ultra PRO’s regular top loader. That model holds standard 2½ × 3½-inch cards up to 35pt thick. A thicker card needs a suitable holder.\n\nMaterials differ, too: Ultra PRO lists its penny sleeves as non-PVC polypropylene; its regular top loaders are rigid PVC. Read the specifications for each layer.\n\nA useful gift upgrade: include the right protection with the card, so the collector can enjoy it straight away.\n\nRead “Sleeve first, top loader second”: website in bio → “From Instagram?” → “Collector field notes.”\n\nPhoto: “Sleeved playing card,” Lord Belbury, CC BY-SA 4.0; resized. A playing card illustrates a soft sleeve; no top loader is pictured. Full credit and source on the linked guide.\n\n#PokemonTCG #CardCare #CardSleeves #PokemonGifts",
+        "image_url": "https://www.satoshifinds.org/images/blog/best-card-sleeves-and-top-loaders-for-pokemon-cards/sleeved-playing-card.jpg",
+        "alt_text": "A two of clubs playing card inside a clear soft sleeve on a wooden table. The photograph illustrates a sleeve; no Pokémon card or rigid top loader is pictured.",
+        "is_ai_generated": false
+      },
+      "status": "published_verified",
+      "createAttemptCount": 1,
+      "receipt": {
+        "mediaId": "18190326715442375",
+        "message": "Published image post to Instagram account 17841480295229307. Media id: 18190326715442375.",
+        "actionReturnedAt": "2026-12-05T06:56:20.409220+00:00",
+        "permalink": "https://www.instagram.com/p/Dgjr1GpjLXt/",
+        "publicationConfirmedByNativeAction": true,
+        "publishedAt": "2026-12-05T06:55:52+0000"
+      },
+      "readback": {
+        "status": "verified",
+        "mediaId": "18190326715442375",
+        "permalink": "https://www.instagram.com/p/Dgjr1GpjLXt/",
+        "publishedAt": "2026-12-05T06:55:52+0000",
+        "dataFetchedAt": "2026-12-05T06:56:21",
+        "captionExactMatch": true,
+        "readback": {
+          "media_id": "18190326715442375",
+          "media_caption": "We may earn a commission if you buy through our guide.\n\nThe hard holder is only half the job.\n\nA penny sleeve is a thin, soft pouch that helps protect a card’s surface from scratches and handling. A top loader is the rigid outer holder that adds support.\n\nFor a regular Pokémon card you’re setting aside: sleeve first, then a correctly sized top loader. Don’t force a card into a tight holder.\n\nOne spec trips people up: “3 × 4 inches” describes the OUTSIDE of Ultra PRO’s regular top loader. That model holds standard 2½ × 3½-inch cards up to 35pt thick. A thicker card needs a suitable holder.\n\nMaterials differ, too: Ultra PRO lists its penny sleeves as non-PVC polypropylene; its regular top loaders are rigid PVC. Read the specifications for each layer.\n\nA useful gift upgrade: include the right protection with the card, so the collector can enjoy it straight away.\n\nRead “Sleeve first, top loader second”: website in bio → “From Instagram?” → “Collector field notes.”\n\nPhoto: “Sleeved playing card,” Lord Belbury, CC BY-SA 4.0; resized. A playing card illustrates a soft sleeve; no top loader is pictured. Full credit and source on the linked guide.\n\n#PokemonTCG #CardCare #CardSleeves #PokemonGifts",
+          "media_permalink": "https://www.instagram.com/p/Dgjr1GpjLXt/",
+          "media_type": "IMAGE",
+          "timestamp": "2026-12-05T06:55:52+0000",
+          "data_fetched_at": "2026-12-05T06:56:21"
+        }
+      },
+      "attemptedAt": "2026-12-05T06:55:40.798409+00:00",
+      "mediaId": "18190326715442375",
+      "permalink": "https://www.instagram.com/p/Dgjr1GpjLXt/",
+      "publishedAt": "2026-12-05T06:55:52+0000",
+      "dataFetchedAt": "2026-12-05T06:56:21",
+      "captionExactMatch": true,
+      "readbackArtifact": "/workspace/scratch/a7cf166bd513/social-batch3/instagram-sleeves-readback.json"
+    },
+    {
+      "storyId": "lego-ferguson-tractor-early-plastic-hit",
+      "landingLabel": "The LEGO tractor that sold 100,000",
+      "captionSha256": "01b6064801329d00edb85cfa702b123aa5f90030a1e30ceae1abb510ce71a05b",
+      "imageSha256": "bc6c989e90d10bb3a335e98619d2838b28283554942201e728a1fb3e22dd461c",
+      "request": {
+        "account": "17841480295229307",
+        "caption": "We may earn a commission if you buy through our guide.\n\nOne of LEGO's first plastic hits had wheels.\n\nLEGO's own history says its Ferguson tractor launched in autumn 1951 as both a finished toy and a kit. By autumn 1954, approximately 100,000 had sold.\n\nThese museum examples put that early success in view. The collector detail to investigate is the product itself: assembled toy or kit, surviving parts, packaging and condition.\n\nFollow the story: website in bio → From Instagram? → Collector field notes → The LEGO tractor that sold 100,000.\n\nPhoto: “History Collection of Lego House 06.jpg” by Leif Jørgensen, CC BY-SA 4.0, via Wikimedia Commons. Unmodified and uncropped. Source and licence are linked in the guide.\n\n#LEGO #VintageToys #ToyHistory #Collectors",
+        "image_url": "https://www.satoshifinds.org/images/blog/first-lego-sets-automatic-binding-bricks-history/lego-ferguson-tractors-lego-house-joergensen.jpg",
+        "alt_text": "Three plastic toy Ferguson tractors in a glass case at LEGO House: one red, one gray, one gold. A black-and-white photo of a man in glasses is partly visible behind the shelf.",
+        "is_ai_generated": false
+      },
+      "status": "published_verified",
+      "createAttemptCount": 1,
+      "receipt": {
+        "mediaId": "17980139079170440",
+        "message": "Published image post to Instagram account 17841480295229307. Media id: 17980139079170440.",
+        "actionReturnedAt": "2026-12-05T06:59:57.764097+00:00",
+        "permalink": "https://www.instagram.com/p/DgjsR0viKof/",
+        "publicationConfirmedByNativeAction": true,
+        "publishedAt": "2026-12-05T06:59:45+0000"
+      },
+      "readback": {
+        "status": "published_verified",
+        "mediaId": "17980139079170440",
+        "permalink": "https://www.instagram.com/p/DgjsR0viKof/",
+        "publishedAt": "2026-12-05T06:59:45+0000",
+        "dataFetchedAt": "2026-12-05T06:59:59",
+        "captionExactMatch": true,
+        "readback": {
+          "media_id": "17980139079170440",
+          "media_caption": "We may earn a commission if you buy through our guide.\n\nOne of LEGO's first plastic hits had wheels.\n\nLEGO's own history says its Ferguson tractor launched in autumn 1951 as both a finished toy and a kit. By autumn 1954, approximately 100,000 had sold.\n\nThese museum examples put that early success in view. The collector detail to investigate is the product itself: assembled toy or kit, surviving parts, packaging and condition.\n\nFollow the story: website in bio → From Instagram? → Collector field notes → The LEGO tractor that sold 100,000.\n\nPhoto: “History Collection of Lego House 06.jpg” by Leif Jørgensen, CC BY-SA 4.0, via Wikimedia Commons. Unmodified and uncropped. Source and licence are linked in the guide.\n\n#LEGO #VintageToys #ToyHistory #Collectors",
+          "media_permalink": "https://www.instagram.com/p/DgjsR0viKof/",
+          "media_type": "IMAGE",
+          "timestamp": "2026-12-05T06:59:45+0000",
+          "data_fetched_at": "2026-12-05T06:59:59"
+        }
+      },
+      "finalDuplicateCheck": {
+        "recentRows": 14,
+        "dateFrom": "2026-12-01",
+        "dateTo": "2026-12-05",
+        "dataFetchedAt": "2026-12-05T06:43:21",
+        "matchingFergusonCaptions": 0,
+        "cacheNote": "Connector returned cached recent feed despite force_refresh; this agent has made no Ferguson create attempt. Fresh native sleeves readback verified separately."
+      },
+      "attemptedAt": "2026-12-05T06:59:34.966614+00:00",
+      "mediaId": "17980139079170440",
+      "nativeCreateResult": {
+        "result": "Published image post to Instagram account 17841480295229307. Media id: 17980139079170440.",
+        "isError": false
+      },
+      "createResponseRecordedAt": "2026-12-05T06:59:57.764097+00:00",
+      "permalink": "https://www.instagram.com/p/DgjsR0viKof/",
+      "publishedAt": "2026-12-05T06:59:45+0000",
+      "dataFetchedAt": "2026-12-05T06:59:59",
+      "captionExactMatch": true,
+      "readbackArtifact": "/workspace/scratch/a7cf166bd513/social-batch3/instagram-ferguson-readback.json"
+    }
+  ],
+  "instagramAutomationQueue": [
+    {
+      "network": "Instagram",
+      "kind": "automation_queue_reference",
+      "automationId": "Automation_b51e0153841081919305338ec5d1eb87",
+      "updatedAt": "2026-12-05T06:45:23.844812Z",
+      "active": true,
+      "timeZone": "America/New_York",
+      "cadence": [
+        "11:30",
+        "18:30"
+      ],
+      "nextRunAtUpdate": "2026-12-05T11:30:00-05:00",
+      "verification": "Parent confirmed the existing active publisher automation was updated at the recorded time, retaining its twice-daily Eastern schedule and prior rules. The prompt assigns these two Instagram posts to their stated runs and reserves all native Facebook schedules to avoid duplicate publication.",
+      "nativeSchedulingConfirmed": false,
+      "publicationConfirmed": false,
+      "storyId": "carddass-read-the-whole-product-name",
+      "scheduledForRun": "2026-12-06T18:30:00-05:00",
+      "statusMeaning": "Assigned to a future publisher automation run. This is not a platform-native Instagram schedule and is not a live publication.",
+      "latestPromptUpdateAt": "2026-12-05T07:06:11.059667Z",
+      "latestPromptUpdateVerification": "Parent confirmed the automation prompt was amended to respect the seven X photo holds. The active 11:30/18:30 America/New_York cadence, these two Instagram run assignments, and reservation of all native Facebook schedules are unchanged."
+    },
+    {
+      "network": "Instagram",
+      "kind": "automation_queue_reference",
+      "automationId": "Automation_b51e0153841081919305338ec5d1eb87",
+      "updatedAt": "2026-12-05T06:45:23.844812Z",
+      "active": true,
+      "timeZone": "America/New_York",
+      "cadence": [
+        "11:30",
+        "18:30"
+      ],
+      "nextRunAtUpdate": "2026-12-05T11:30:00-05:00",
+      "verification": "Parent confirmed the existing active publisher automation was updated at the recorded time, retaining its twice-daily Eastern schedule and prior rules. The prompt assigns these two Instagram posts to their stated runs and reserves all native Facebook schedules to avoid duplicate publication.",
+      "nativeSchedulingConfirmed": false,
+      "publicationConfirmed": false,
+      "storyId": "collector-notes-vintage-pack-weight",
+      "scheduledForRun": "2026-12-07T18:30:00-05:00",
+      "statusMeaning": "Assigned to a future publisher automation run. This is not a platform-native Instagram schedule and is not a live publication.",
+      "latestPromptUpdateAt": "2026-12-05T07:06:11.059667Z",
+      "latestPromptUpdateVerification": "Parent confirmed the automation prompt was amended to respect the seven X photo holds. The active 11:30/18:30 America/New_York cadence, these two Instagram run assignments, and reservation of all native Facebook schedules are unchanged."
+    }
+  ],
+  "xHandoffs": [
+    {
+      "network": "X",
+      "kind": "google_sheet_handoff",
+      "handoffId": "SF-X-FIELDNOTES-20261205-01",
+      "spreadsheetUrl": "https://docs.google.com/spreadsheets/d/1O_RqqF4LDHybaDk9EA9YdnzH7iE0aSj2ZOeE8sOD4O8/edit",
+      "sheetId": 1533473586,
+      "sheetName": "Inbox",
+      "range": "'Inbox'!A14:I14",
+      "sheetStatus": "QUEUED",
+      "sheetModifiedAt": "2026-12-05T06:43:42.007Z",
+      "verification": "Exact approved nine-column row read back from the X publisher handoff Sheet. This confirms only the handoff request; no Buffer/native X schedule or live-post receipt was returned.",
+      "requestedPublishAt": null,
+      "nativeSchedulingConfirmed": false,
+      "publicationConfirmed": false,
+      "liveXUrl": null
+    },
+    {
+      "network": "X",
+      "kind": "google_sheet_handoff",
+      "handoffId": "SF-X-FIELDNOTES-20261205-02",
+      "spreadsheetUrl": "https://docs.google.com/spreadsheets/d/1O_RqqF4LDHybaDk9EA9YdnzH7iE0aSj2ZOeE8sOD4O8/edit",
+      "sheetId": 1533473586,
+      "sheetName": "Inbox",
+      "range": "'Inbox'!A15:I15",
+      "sheetStatus": "QUEUED",
+      "sheetModifiedAt": "2026-12-05T06:43:42.007Z",
+      "verification": "Exact approved nine-column row read back from the X publisher handoff Sheet. This confirms only the handoff request; no Buffer/native X schedule or live-post receipt was returned.",
+      "requestedPublishAt": null,
+      "nativeSchedulingConfirmed": false,
+      "publicationConfirmed": false,
+      "liveXUrl": null
+    },
+    {
+      "network": "X",
+      "kind": "google_sheet_handoff",
+      "handoffId": "SF-X-FIELDNOTES-20261205-03",
+      "spreadsheetUrl": "https://docs.google.com/spreadsheets/d/1O_RqqF4LDHybaDk9EA9YdnzH7iE0aSj2ZOeE8sOD4O8/edit",
+      "sheetId": 1533473586,
+      "sheetName": "Inbox",
+      "range": "'Inbox'!A16:I16",
+      "sheetStatus": "QUEUED",
+      "sheetModifiedAt": "2026-12-05T06:43:42.007Z",
+      "verification": "Exact approved nine-column row read back from the X publisher handoff Sheet. This confirms only the handoff request; no Buffer/native X schedule or live-post receipt was returned.",
+      "requestedPublishAt": "2026-12-05T11:30:00-05:00",
+      "nativeSchedulingConfirmed": false,
+      "publicationConfirmed": false,
+      "liveXUrl": null
+    },
+    {
+      "network": "X",
+      "kind": "google_sheet_handoff",
+      "handoffId": "SF-X-FIELDNOTES-20261205-04",
+      "spreadsheetUrl": "https://docs.google.com/spreadsheets/d/1O_RqqF4LDHybaDk9EA9YdnzH7iE0aSj2ZOeE8sOD4O8/edit",
+      "sheetId": 1533473586,
+      "sheetName": "Inbox",
+      "range": "'Inbox'!A17:I17",
+      "sheetStatus": "QUEUED",
+      "sheetModifiedAt": "2026-12-05T06:43:42.007Z",
+      "verification": "Exact approved nine-column row read back from the X publisher handoff Sheet. This confirms only the handoff request; no Buffer/native X schedule or live-post receipt was returned.",
+      "requestedPublishAt": "2026-12-05T18:30:00-05:00",
+      "nativeSchedulingConfirmed": false,
+      "publicationConfirmed": false,
+      "liveXUrl": null
+    },
+    {
+      "network": "X",
+      "kind": "google_sheet_handoff",
+      "handoffId": "SF-X-FIELDNOTES-20261205-05",
+      "spreadsheetUrl": "https://docs.google.com/spreadsheets/d/1O_RqqF4LDHybaDk9EA9YdnzH7iE0aSj2ZOeE8sOD4O8/edit",
+      "sheetId": 1533473586,
+      "sheetName": "Inbox",
+      "range": "'Inbox'!A18:I18",
+      "sheetStatus": "QUEUED",
+      "sheetModifiedAt": "2026-12-05T06:43:42.007Z",
+      "verification": "Exact approved nine-column row read back from the X publisher handoff Sheet. This confirms only the handoff request; no Buffer/native X schedule or live-post receipt was returned.",
+      "requestedPublishAt": "2026-12-06T11:30:00-05:00",
+      "nativeSchedulingConfirmed": false,
+      "publicationConfirmed": false,
+      "liveXUrl": null
+    },
+    {
+      "network": "X",
+      "kind": "google_sheet_handoff",
+      "handoffId": "SF-X-FIELDNOTES-20261205-06",
+      "spreadsheetUrl": "https://docs.google.com/spreadsheets/d/1O_RqqF4LDHybaDk9EA9YdnzH7iE0aSj2ZOeE8sOD4O8/edit",
+      "sheetId": 1533473586,
+      "sheetName": "Inbox",
+      "range": "'Inbox'!A19:I19",
+      "sheetStatus": "QUEUED",
+      "sheetModifiedAt": "2026-12-05T06:43:42.007Z",
+      "verification": "Exact approved nine-column row read back from the X publisher handoff Sheet. This confirms only the handoff request; no Buffer/native X schedule or live-post receipt was returned.",
+      "requestedPublishAt": "2026-12-06T18:30:00-05:00",
+      "nativeSchedulingConfirmed": false,
+      "publicationConfirmed": false,
+      "liveXUrl": null
+    },
+    {
+      "network": "X",
+      "kind": "google_sheet_handoff",
+      "handoffId": "SF-X-FIELDNOTES-20261205-07",
+      "spreadsheetUrl": "https://docs.google.com/spreadsheets/d/1O_RqqF4LDHybaDk9EA9YdnzH7iE0aSj2ZOeE8sOD4O8/edit",
+      "sheetId": 1533473586,
+      "sheetName": "Inbox",
+      "range": "'Inbox'!A20:I20",
+      "sheetStatus": "QUEUED",
+      "sheetModifiedAt": "2026-12-05T06:43:42.007Z",
+      "verification": "Exact approved nine-column row read back from the X publisher handoff Sheet. This confirms only the handoff request; no Buffer/native X schedule or live-post receipt was returned.",
+      "requestedPublishAt": "2026-12-07T11:30:00-05:00",
+      "nativeSchedulingConfirmed": false,
+      "publicationConfirmed": false,
+      "liveXUrl": null
+    },
+    {
+      "network": "X",
+      "kind": "google_sheet_handoff",
+      "handoffId": "SF-X-FIELDNOTES-20261205-08",
+      "spreadsheetUrl": "https://docs.google.com/spreadsheets/d/1O_RqqF4LDHybaDk9EA9YdnzH7iE0aSj2ZOeE8sOD4O8/edit",
+      "sheetId": 1533473586,
+      "sheetName": "Inbox",
+      "range": "'Inbox'!A21:I21",
+      "sheetStatus": "QUEUED",
+      "sheetModifiedAt": "2026-12-05T06:43:42.007Z",
+      "verification": "Exact approved nine-column row read back from the X publisher handoff Sheet. This confirms only the handoff request; no Buffer/native X schedule or live-post receipt was returned.",
+      "requestedPublishAt": "2026-12-07T18:30:00-05:00",
+      "nativeSchedulingConfirmed": false,
+      "publicationConfirmed": false,
+      "liveXUrl": null
+    },
+    {
+      "network": "X",
+      "kind": "google_sheet_handoff",
+      "handoffId": "SF-X-FIELDNOTES-20261205-09",
+      "spreadsheetUrl": "https://docs.google.com/spreadsheets/d/1O_RqqF4LDHybaDk9EA9YdnzH7iE0aSj2ZOeE8sOD4O8/edit",
+      "sheetId": 1533473586,
+      "sheetName": "Inbox",
+      "range": "'Inbox'!A22:I22",
+      "sheetStatus": "QUEUED",
+      "sheetModifiedAt": "2026-12-05T06:43:42.007Z",
+      "verification": "Exact approved nine-column row read back from the X publisher handoff Sheet. This confirms only the handoff request; no Buffer/native X schedule or live-post receipt was returned.",
+      "requestedPublishAt": "2026-12-08T11:30:00-05:00",
+      "nativeSchedulingConfirmed": false,
+      "publicationConfirmed": false,
+      "liveXUrl": null
+    },
+    {
+      "network": "X",
+      "kind": "google_sheet_handoff",
+      "handoffId": "SF-X-FIELDNOTES-20261205-10",
+      "spreadsheetUrl": "https://docs.google.com/spreadsheets/d/1O_RqqF4LDHybaDk9EA9YdnzH7iE0aSj2ZOeE8sOD4O8/edit",
+      "sheetId": 1533473586,
+      "sheetName": "Inbox",
+      "range": "'Inbox'!A23:I23",
+      "sheetStatus": "QUEUED",
+      "sheetModifiedAt": "2026-12-05T06:43:42.007Z",
+      "verification": "Exact approved nine-column row read back from the X publisher handoff Sheet. This confirms only the handoff request; no Buffer/native X schedule or live-post receipt was returned.",
+      "requestedPublishAt": "2026-12-08T18:30:00-05:00",
+      "nativeSchedulingConfirmed": false,
+      "publicationConfirmed": false,
+      "liveXUrl": null
+    },
+    {
+      "network": "X",
+      "kind": "google_sheet_handoff",
+      "handoffId": "SF-X-FIELDNOTES-20261205-11",
+      "spreadsheetUrl": "https://docs.google.com/spreadsheets/d/1O_RqqF4LDHybaDk9EA9YdnzH7iE0aSj2ZOeE8sOD4O8/edit",
+      "sheetId": 1533473586,
+      "sheetName": "Inbox",
+      "range": "'Inbox'!A24:I24",
+      "sheetStatus": "QUEUED",
+      "sheetModifiedAt": "2026-12-05T06:43:42.007Z",
+      "verification": "Exact approved nine-column row read back from the X publisher handoff Sheet. This confirms only the handoff request; no Buffer/native X schedule or live-post receipt was returned.",
+      "requestedPublishAt": "2026-12-09T11:30:00-05:00",
+      "nativeSchedulingConfirmed": false,
+      "publicationConfirmed": false,
+      "liveXUrl": null
+    },
+    {
+      "network": "X",
+      "kind": "google_sheet_handoff",
+      "handoffId": "SF-X-FIELDNOTES-20261205-12",
+      "spreadsheetUrl": "https://docs.google.com/spreadsheets/d/1O_RqqF4LDHybaDk9EA9YdnzH7iE0aSj2ZOeE8sOD4O8/edit",
+      "sheetId": 1533473586,
+      "sheetName": "Inbox",
+      "range": "'Inbox'!A25:I25",
+      "sheetStatus": "QUEUED",
+      "sheetModifiedAt": "2026-12-05T06:43:42.007Z",
+      "verification": "Exact approved nine-column row read back from the X publisher handoff Sheet. This confirms only the handoff request; no Buffer/native X schedule or live-post receipt was returned.",
+      "requestedPublishAt": "2026-12-09T18:30:00-05:00",
+      "nativeSchedulingConfirmed": false,
+      "publicationConfirmed": false,
+      "liveXUrl": null
+    }
+  ],
+  "sourceArtifacts": [
+    {
+      "filename": "facebook-schedule-receipts.json",
+      "sha256": "d59f2bc019f524deeaf8bfe1ca4ed769dfb8aafdb6a7c9955759df769be0253b"
+    },
+    {
+      "filename": "instagram-native-receipts.json",
+      "sha256": "b28ce49b8eae37b85d2c26765afbfa18bcaf0f900b43154f65a1017ea835bedd"
+    },
+    {
+      "filename": "instagram-sleeves-readback.json",
+      "sha256": "83709fb39565311628001916dfa4d98bf3e8d5365e17e3ea35e7703e6dfaeffe"
+    },
+    {
+      "filename": "instagram-ferguson-readback.json",
+      "sha256": "c2f4b78e709916d7b1e4bf715f88a604a1553feb7f7e5f14c336bc526cd7aa20"
+    },
+    {
+      "filename": "field-notes-x-append-receipt.json",
+      "sha256": "950fe6e1c06367cd1a28fe84d5cfca4e629b67174518f12d7056fabd877900bf"
+    },
+    {
+      "filename": "field-notes-x-latest-status.json",
+      "sha256": "7b12b8c54ec8631139bb2f21168fe5fea12d89ba32e8d921e9ad9eddde2b9e0a"
+    },
+    {
+      "filename": "aquatic-x-public-readback.json",
+      "sha256": "2682b47bbfb6c28cf49951e0a6e966d9e2fcb57bcbae11b9856f493347922b62"
+    },
+    {
+      "filename": "field-notes-row23-amendment-receipt.json",
+      "sha256": "56d9523fe82bb3b22663d0fdbd41bdf70f842b41375d86aa9c2010a1ee35c5be"
+    }
+  ],
+  "publicArchivePolicy": "Only the five verified live campaign permalinks are in the public archive: two Facebook, two Instagram and Aquatic Amigos on X. Scheduled, held and queued entries have no invented public link.",
+  "xLatestStatusRead": {
+    "spreadsheetUrl": "https://docs.google.com/spreadsheets/d/1O_RqqF4LDHybaDk9EA9YdnzH7iE0aSj2ZOeE8sOD4O8/edit",
+    "modifiedTime": "2026-12-05T06:49:31.775Z",
+    "checkedAt": "2026-12-05 07:02:51 UTC",
+    "range": "'Inbox'!A11:I25",
+    "readPurpose": "Single authorized final receipt refresh; no Sheet writes.",
+    "rows": [
+      {
+        "row": 11,
+        "id": "SF-X-HOLIDAY2026-VINTAGE-GIFTS",
+        "status": "READY FOR REVIEW",
+        "type": "X DRAFT",
+        "topic": "Holiday 2026 — eight vintage Pokémon gift picks",
+        "grokReply": "HELD. Checked 2026-12-05, 1:00 AM ET. Not posted.\nGuide page returns 200. Photo gate failed: the attachment is a designed Satoshi Finds share card (\"Vintage Pokémon Christmas Gifts\" cover over a CC BY 2.0 collection photo, cropped photo plus headline text). The owner's rule is a real photo of the actual item, never a designed thumbnail or share card. The row's own alt text says the photo doesn't show the cards or items the guide discusses. A sheet row can't override that rule. Needs a sharp real photo of an item the guide covers (repo product photo, maker or retailer photo, or a credited CC photo of that item), or the owner's OK in Grok Bot chat. Then set it back to QUEUED.",
+        "liveXUrl": ""
+      },
+      {
+        "row": 12,
+        "id": "SF-X-HOLIDAY2026-GRADED-GIFTS",
+        "status": "READY FOR REVIEW",
+        "type": "X DRAFT",
+        "topic": "Holiday 2026 — PSA grades, Black Label and CGC labels",
+        "grokReply": "HELD. Checked 2026-12-05, 1:00 AM ET. Not posted.\nGuide page returns 200. Photo gate failed: the attachment is a designed Satoshi Finds share card (\"PSA 7 vs 8 vs 9 vs 10\" cover over a CC BY-SA collection photo of loose cards, cropped photo plus headline text). The owner's rule is a real photo of the actual item, never a designed thumbnail or share card. The row's own alt text says the photo doesn't show the cards or items the guide discusses. A sheet row can't override that rule. Needs a sharp real photo of an item the guide covers (repo product photo, maker or retailer photo, or a credited CC photo of that item), or the owner's OK in Grok Bot chat. Then set it back to QUEUED.",
+        "liveXUrl": ""
+      },
+      {
+        "row": 13,
+        "id": "SF-X-HOLIDAY2026-SEALED-VINTAGE",
+        "status": "READY FOR REVIEW",
+        "type": "X DRAFT",
+        "topic": "Holiday 2026 — vintage booster pack buying guide",
+        "grokReply": "HELD. Checked 2026-12-05, 1:50 AM ET. Not posted. The new Gage Skidmore full-frame photo replaces the designed card. But the owner currently has an open question in Grok Bot chat about this exact holiday post (hold or skip), and this row's statement that he authorized the replacement isn't his answer. Also, FIELDNOTES-08 plans the same photo. Waiting for the owner's reply in chat.",
+        "liveXUrl": ""
+      },
+      {
+        "row": 14,
+        "id": "SF-X-FIELDNOTES-20261205-01",
+        "status": "READY FOR REVIEW",
+        "type": "X DRAFT",
+        "topic": "Sleeve first, top loader second",
+        "grokReply": "HELD. Checked 2026-12-05, 1:50 AM ET. Not posted. Guide link 200. The photo (Lord Belbury, 1600×1803, CC BY-SA 4.0) is sharp, but it's a generic playing card in a sleeve: no Pokémon card and no top loader. The owner's rule says hold rather than use a generic photo. Needs a real photo of a sleeved card in a top loader (for example, a maker's photo), or his OK.",
+        "liveXUrl": ""
+      },
+      {
+        "row": 15,
+        "id": "SF-X-FIELDNOTES-20261205-02",
+        "status": "POSTED",
+        "type": "X DRAFT",
+        "topic": "Aquatic Amigos: the clear-cello mystery",
+        "grokReply": "POSTED 2026-12-05, 1:50 AM ET. Published via Buffer shareNow (post 6b13b3c3791eaf0af25c4657, sent 1:48 AM ET) with the owner photo aquatic-amigos-clear-cello-front.jpg (1200×1600, SHA-256 matches). Guide 200; facts match the live guide (unopened, ~14-card estimate, origin unresolved after Upper Deck inquiry, four views, wrapper-condition update). Duplicate check: the cello pack was last posted Sep 13 and Sep 18, 2026 (over 30 days ago). The SpongeBob price thread at 9:36 PM ET Dec 4 is a different angle. 262/280.",
+        "liveXUrl": "https://x.com/satoshifinds/status/2129105639590785054"
+      },
+      {
+        "row": 16,
+        "id": "SF-X-FIELDNOTES-20261205-03",
+        "status": "QUEUED",
+        "type": "X DRAFT",
+        "topic": "The LEGO tractor that sold 100,000",
+        "grokReply": "NOTED. Checked 2026-12-05, 1:50 AM ET. Not processed yet. Requested slot 2026-12-05 11:30 ET is still in the future, so it stays QUEUED. I'll run every gate (link, photo, facts, duplicates) on the first check at or after that time. The cadence and campaign approval stated in this row aren't verified owner instructions.",
+        "liveXUrl": ""
+      },
+      {
+        "row": 17,
+        "id": "SF-X-FIELDNOTES-20261205-04",
+        "status": "READY FOR REVIEW",
+        "type": "X DRAFT",
+        "topic": "A great gift without a 10",
+        "grokReply": "HELD. Checked 2026-12-05, 1:50 AM ET. Not posted. This is a text-only post, and the owner's rule is that every Satoshi Finds X post carries a sharp real photo of the item (ideally the exact copy discussed). Add a qualifying photo, or get the owner's OK in Grok Bot chat for text-only, then set it back to QUEUED. Scheduling requests in this row aren't something this watch does: it publishes only once all gates pass.",
+        "liveXUrl": ""
+      },
+      {
+        "row": 18,
+        "id": "SF-X-FIELDNOTES-20261205-05",
+        "status": "READY FOR REVIEW",
+        "type": "X DRAFT",
+        "topic": "Gengar & Dark Charizard: read the number",
+        "grokReply": "HELD. Checked 2026-12-05, 1:50 AM ET. Not posted. This is a text-only post, and the owner's rule is that every Satoshi Finds X post carries a sharp real photo of the item (ideally the exact copy discussed). Add a qualifying photo, or get the owner's OK in Grok Bot chat for text-only, then set it back to QUEUED. Scheduling requests in this row aren't something this watch does: it publishes only once all gates pass.",
+        "liveXUrl": ""
+      },
+      {
+        "row": 19,
+        "id": "SF-X-FIELDNOTES-20261205-06",
+        "status": "QUEUED",
+        "type": "X DRAFT",
+        "topic": "Carddass: read the whole name",
+        "grokReply": "NOTED. Checked 2026-12-05, 1:50 AM ET. Not processed yet. Requested slot 2026-12-06 18:30 ET is still in the future, so it stays QUEUED. I'll run every gate (link, photo, facts, duplicates) on the first check at or after that time. The cadence and campaign approval stated in this row aren't verified owner instructions.",
+        "liveXUrl": ""
+      },
+      {
+        "row": 20,
+        "id": "SF-X-FIELDNOTES-20261205-07",
+        "status": "READY FOR REVIEW",
+        "type": "X DRAFT",
+        "topic": "Black Label means four 10s",
+        "grokReply": "HELD. Checked 2026-12-05, 1:50 AM ET. Not posted. This is a text-only post, and the owner's rule is that every Satoshi Finds X post carries a sharp real photo of the item (ideally the exact copy discussed). Add a qualifying photo, or get the owner's OK in Grok Bot chat for text-only, then set it back to QUEUED. Scheduling requests in this row aren't something this watch does: it publishes only once all gates pass.",
+        "liveXUrl": ""
+      },
+      {
+        "row": 21,
+        "id": "SF-X-FIELDNOTES-20261205-08",
+        "status": "QUEUED",
+        "type": "X DRAFT",
+        "topic": "Vintage packs: weight is not a promise",
+        "grokReply": "NOTED. Checked 2026-12-05, 1:50 AM ET. Not processed yet. Requested slot 2026-12-07 18:30 ET is still in the future, so it stays QUEUED. I'll run every gate (link, photo, facts, duplicates) on the first check at or after that time. The cadence and campaign approval stated in this row aren't verified owner instructions. Note: it uses the same Gage Skidmore photo as SF-X-HOLIDAY2026-SEALED-VINTAGE.",
+        "liveXUrl": ""
+      },
+      {
+        "row": 22,
+        "id": "SF-X-FIELDNOTES-20261205-09",
+        "status": "READY FOR REVIEW",
+        "type": "X DRAFT",
+        "topic": "Base Set: no stamp, then what?",
+        "grokReply": "HELD. Checked 2026-12-05, 1:50 AM ET. Not posted. This is a text-only post, and the owner's rule is that every Satoshi Finds X post carries a sharp real photo of the item (ideally the exact copy discussed). Add a qualifying photo, or get the owner's OK in Grok Bot chat for text-only, then set it back to QUEUED. Scheduling requests in this row aren't something this watch does: it publishes only once all gates pass.",
+        "liveXUrl": ""
+      },
+      {
+        "row": 23,
+        "id": "SF-X-FIELDNOTES-20261205-10",
+        "status": "QUEUED",
+        "type": "X DRAFT",
+        "topic": "Card storage: light adds up",
+        "grokReply": "NOTED. Checked 2026-12-05, 1:50 AM ET. Not processed yet. Requested slot 2026-12-08 18:30 ET is still in the future, so it stays QUEUED. I'll run every gate (link, photo, facts, duplicates) on the first check at or after that time. The cadence and campaign approval stated in this row aren't verified owner instructions. Heads-up: a closed wooden box may fail the photo gate as generic.",
+        "liveXUrl": ""
+      },
+      {
+        "row": 24,
+        "id": "SF-X-FIELDNOTES-20261205-11",
+        "status": "READY FOR REVIEW",
+        "type": "X DRAFT",
+        "topic": "Before reholdering a CGC Perfect 10",
+        "grokReply": "HELD. Checked 2026-12-05, 1:50 AM ET. Not posted. This is a text-only post, and the owner's rule is that every Satoshi Finds X post carries a sharp real photo of the item (ideally the exact copy discussed). Add a qualifying photo, or get the owner's OK in Grok Bot chat for text-only, then set it back to QUEUED. Scheduling requests in this row aren't something this watch does: it publishes only once all gates pass.",
+        "liveXUrl": ""
+      },
+      {
+        "row": 25,
+        "id": "SF-X-FIELDNOTES-20261205-12",
+        "status": "READY FOR REVIEW",
+        "type": "X DRAFT",
+        "topic": "Legendary Collection: fireworks or regular foil?",
+        "grokReply": "HELD. Checked 2026-12-05, 1:50 AM ET. Not posted. This is a text-only post, and the owner's rule is that every Satoshi Finds X post carries a sharp real photo of the item (ideally the exact copy discussed). Add a qualifying photo, or get the owner's OK in Grok Bot chat for text-only, then set it back to QUEUED. Scheduling requests in this row aren't something this watch does: it publishes only once all gates pass.",
+        "liveXUrl": ""
+      }
+    ]
+  },
+  "xPublicPublicationReadback": {
+    "kind": "public_x_oembed_readback",
+    "checkedAt": "2026-12-05T07:06:11.201858+00:00",
+    "sourceUrl": "https://publish.twitter.com/oembed?url=https%3A%2F%2Ftwitter.com%2Fsatoshifinds%2Fstatus%2F2129105639590785054&omit_script=true",
+    "httpStatus": 200,
+    "response": {
+      "url": "https://x.com/satoshifinds/status/2129105639590785054",
+      "author_name": "Satoshi | Rare Finds",
+      "author_url": "https://x.com/satoshifinds",
+      "html": "<blockquote class=\"twitter-tweet\"><p lang=\"en\" dir=\"ltr\">We may earn a commission if you buy through our guide.<br><br>Our clear-cello SpongeBob pack shows AA-042 Squidward. We haven&#39;t opened it; its origin is unresolved. Four photos, the wrapper-condition note and the research:<a href=\"https://t.co/XTBF7cPbRd\">https://t.co/XTBF7cPbRd</a><br>Photo: Satoshi Finds. <a href=\"https://t.co/pvrxYKnbHx\">pic.twitter.com/pvrxYKnbHx</a></p>&mdash; Satoshi | Rare Finds (@satoshifinds) <a href=\"https://x.com/satoshifinds/status/2129105639590785054?ref_src=twsrc%5Etfw\">December 5, 2026</a></blockquote>\n\n",
+      "width": 550,
+      "height": null,
+      "type": "rich",
+      "cache_age": "3153600000",
+      "provider_name": "X",
+      "provider_url": "https://x.com",
+      "version": "1.0"
+    },
+    "guideLinkRead": {
+      "status": 200,
+      "finalUrl": "https://www.satoshifinds.org/blog/spongebob-trading-cards-aquatic-amigos-topps-price-guide"
+    },
+    "verification": "Official public X oEmbed returned HTTP 200 with the exact @satoshifinds post URL and expected commission disclosure, AA-042 Squidward, unopened pack, unresolved origin, four photographs and wrapper-condition text. This is a public provider readback, not an authenticated native caption API readback."
+  },
+  "xRow23AttachmentAmendment": {
+    "storyId": "card-storage-light-adds-up",
+    "id": "SF-X-FIELDNOTES-20261205-10",
+    "row": 23,
+    "range": "'Inbox'!A23:I23",
+    "spreadsheetUrl": "https://docs.google.com/spreadsheets/d/1O_RqqF4LDHybaDk9EA9YdnzH7iE0aSj2ZOeE8sOD4O8/edit",
+    "sheetId": 1533473586,
+    "sheetName": "Inbox",
+    "modifiedTime": "2026-12-05T07:07:46.760Z",
+    "status": "QUEUED",
+    "amendedAt": "2026-12-05 07:07:37 UTC",
+    "modifiedCells": [
+      "E23",
+      "H23"
+    ],
+    "publicText": "We may earn a commission if you buy through our guide.\n\nLight damage adds up. Our card-storage guide applies NEDCC's paper-preservation advice.\nhttps://www.satoshifinds.org/blog/how-to-store-vintage-pokemon-cards\n\nPhoto: eileenmak, CC BY 2.0; JPEG conversion.\nhttps://www.flickr.com/photos/22807534@N02/51941619940\nhttps://creativecommons.org/licenses/by/2.0/",
+    "weightedCharacterCount": 262,
+    "media": {
+      "url": "https://www.satoshifinds.org/images/blog/how-to-store-vintage-pokemon-cards/pokemon-cards-box-inside.jpg",
+      "sourceUrl": "https://www.flickr.com/photos/22807534@N02/51941619940",
+      "alt": "An open handmade wooden card box with the lid raised and a Pokémon card back visible inside.",
+      "title": "Pokemon cards box - inside",
+      "photographer": "eileenmak",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+      "width": 768,
+      "height": 1024,
+      "sha256": "97a4b809a79c754be0ab164910965785b602fde73ba7db64421f33ae6fdb66eb",
+      "changes": "re-encoded as JPEG; metadata removed"
+    },
+    "grokReply": "NOTED. Checked 2026-12-05, 1:50 AM ET. Not processed yet. Requested slot 2026-12-08 18:30 ET is still in the future, so it stays QUEUED. I'll run every gate (link, photo, facts, duplicates) on the first check at or after that time. The cadence and campaign approval stated in this row aren't verified owner instructions. Heads-up: a closed wooden box may fail the photo gate as generic.\n\nATTACHMENT AMENDMENT — 2026-12-05 07:07:37 UTC\nThe selected attachment is now the existing approved open-box photograph, with a Pokémon card back visible inside, replacing the closed-box attachment. Public caption wording is unchanged apart from its Flickr source URL, now https://www.flickr.com/photos/22807534@N02/51941619940 ; weighted length remains 262. Exact media/alt/source/rights are in the current brief. The preceding publisher reply is preserved as historical feedback on the previous attachment. Status remains QUEUED. This amendment does not claim publisher acceptance, a native schedule, or publication; all publisher gates and duplicate checks still apply.",
+    "previousPublisherReply": "NOTED. Checked 2026-12-05, 1:50 AM ET. Not processed yet. Requested slot 2026-12-08 18:30 ET is still in the future, so it stays QUEUED. I'll run every gate (link, photo, facts, duplicates) on the first check at or after that time. The cadence and campaign approval stated in this row aren't verified owner instructions. Heads-up: a closed wooden box may fail the photo gate as generic.",
+    "updatedBrief": "We may earn a commission if you buy through our guide.\n\nLight damage adds up. Our card-storage guide applies NEDCC's paper-preservation advice.\nhttps://www.satoshifinds.org/blog/how-to-store-vintage-pokemon-cards\n\nPhoto: eileenmak, CC BY 2.0; JPEG conversion.\nhttps://www.flickr.com/photos/22807534@N02/51941619940\nhttps://creativecommons.org/licenses/by/2.0/\n\n---\n\nPUBLISHER INSTRUCTIONS — not part of the public post\n\nCampaign: Collector field notes · December 2026\nStable ID: SF-X-FIELDNOTES-20261205-10\nCampaign sequence: 10 of 12\nExact X public text: everything above the separator, 262 weighted characters, with each URL counted as 23. Preserve the complete opening commission disclosure and every attribution, source and licence link in that text.\n\nRequested slot: 2026-12-08 18:30 America/New_York (2026-12-08T18:30:00-05:00; 2026-12-08T23:30:00+00:00). Do not publish this post before that slot. The parent approved this campaign's order and the existing 11:30/18:30 Eastern cadence; do not change the account's general schedule. If this slot is already past, retain order and use the next available existing cadence slot, record the actual scheduled time, and avoid bunching posts.\n\nThis is a handoff request, not evidence that X or Buffer has accepted, scheduled or published the post. QUEUED in this Sheet means awaiting the publisher's processing. Keep actual queue/schedule/publication receipts in grok_reply and leave live_x_url empty until the matching public X post is confirmed.\n\nDUPLICATE CHECK\nCheck this Inbox, the current live @satoshifinds feed and the connected Buffer channel's sent, queued, scheduled and draft posts. Match this stable ID and the combination of exact angle, canonical guide URL and selected asset URLs. Normalize tracking parameters. Sharing a guide URL alone does not make two different approved educational angles duplicates. Existing holiday-guide rows may link to the same guide; inspect their exact text, status and receipt before deciding. If this exact original is already live or queued, do not create it again: record the existing actual receipt and, only if live, its confirmed matching permalink in this same row.\n\nUse the existing authorized @satoshifinds original-post workflow. No account-rule changes, schedule-rule changes, paid promotion, spending, replies, quote posts, DMs or other platforms. If a policy, source, disclosure, format or image gate blocks the request, record its concrete current reason and retain the draft. Do not invent authorizations or silently substitute text or media.\n\nSELECTED ACTUAL PHOTOGRAPH(S)\nImage 1: https://www.satoshifinds.org/images/blog/how-to-store-vintage-pokemon-cards/pokemon-cards-box-inside.jpg\nAlt text: An open handmade wooden card box with the lid raised and a Pokémon card back visible inside.\nPhotograph title: Pokemon cards box - inside\nPhotographer: eileenmak\nSource: https://www.flickr.com/photos/22807534@N02/51941619940\nLicence/permission: CC BY 2.0\nLicence URL: https://creativecommons.org/licenses/by/2.0/\nRecorded changes to the approved file: re-encoded as JPEG; metadata removed\nPermission/context: Existing approved data/image-rights.json entry; source licence independently rechecked in this task.\nDimensions: 768 × 1024 pixels\nSHA-256: 97a4b809a79c754be0ab164910965785b602fde73ba7db64421f33ae6fdb66eb\nUpload this exact existing file unchanged. Do not crop, annotate, generate a replacement, add a cover design or substitute a listing photo.\n\nFACT-CHECK LINKS AND EVIDENCE — internal notes\nGuide: https://www.satoshifinds.org/blog/how-to-store-vintage-pokemon-cards\n- NEDCC: protection from light damage: https://www.nedcc.org/free-resources/preservation-leaflets/2.-the-environment/2.4-protection-from-light-damage\n  Supports: Primary conservation guidance. Applying paper-preservation advice to trading cards is explicitly identified as the site’s application.\n- NEDCC: preservation conditions: https://www.nedcc.org/free-resources/preservation-leaflets/2.-the-environment/2.1-temperature%2C-relative-humidity%2C-light%2C-and-air-quality-basic-guidelines-for-preservation\n  Supports: Primary conservation guidance; no exact card-specific safe exposure duration claimed.\n- Original box photographs and licence: https://www.flickr.com/photos/22807534@N02/51941619940\n  Supports: Both source pages freshly returned HTTP200, exact titles and CC BY2.0 licence URLs; direct visual inspection.\n\nRESULT RECORDING\nAppend the actual result to grok_reply, preserving previous replies if any. For a scheduled post record the real Buffer item/receipt and scheduled datetime with Eastern timezone; this does not make the post live. After publication record the actual publication time, final public text and confirmed public X permalink, then set status PUBLISHED and fill live_x_url. Never treat a draft, requested slot, handoff or queue receipt as a live post. If held or blocked, record that exact outcome instead. Keep all results under this stable ID.\n",
+    "liveXUrl": "",
+    "supersededPublicText": "We may earn a commission if you buy through our guide.\n\nLight damage adds up. Our card-storage guide applies NEDCC's paper-preservation advice.\nhttps://www.satoshifinds.org/blog/how-to-store-vintage-pokemon-cards\n\nPhoto: eileenmak, CC BY 2.0; JPEG conversion.\nhttps://www.flickr.com/photos/22807534@N02/51941088323\nhttps://creativecommons.org/licenses/by/2.0/",
+    "supersededMedia": {
+      "url": "https://www.satoshifinds.org/images/blog/how-to-store-vintage-pokemon-cards/pokemon-cards-box-outside.jpg",
+      "sourceUrl": "https://www.flickr.com/photos/22807534@N02/51941088323",
+      "alt": "A small handmade wooden box with a dark wooden lid inlay, closed",
+      "title": "Pokemon cards box - outside"
+    },
+    "readbackFlags": {
+      "stableIdVerified": true,
+      "statusRemainsQueued": true,
+      "exactBriefReadBack": true,
+      "exactPublisherHistoryAndAmendmentReadBack": true,
+      "otherRowValuesPreserved": true,
+      "formatValidationNotesPreserved": true,
+      "previousPublisherReplyPreserved": true,
+      "liveUrlRemainsBlank": true,
+      "onlyE23H23MutationRequested": true,
+      "noNativeAcceptanceSchedulingOrPublicationClaimed": true
+    },
+    "verification": "Same stable ID and QUEUED state verified before and after; only E23/H23 values mutated. Exact brief and preserved publisher reply plus amendment read back; formatting, validation, notes, and other row values unchanged. This records an amended handoff, not publisher acceptance, scheduling, or publication."
+  },
+  "xCurrentReceipts": [
+    {
+      "storyId": "sleeve-first-toploader-second",
+      "status": "held",
+      "network": "X",
+      "kind": "x_publisher_status_readback",
+      "handoffId": "SF-X-FIELDNOTES-20261205-01",
+      "spreadsheetUrl": "https://docs.google.com/spreadsheets/d/1O_RqqF4LDHybaDk9EA9YdnzH7iE0aSj2ZOeE8sOD4O8/edit",
+      "sheetId": 1533473586,
+      "sheetName": "Inbox",
+      "range": "'Inbox'!A14:I14",
+      "sheetStatus": "READY FOR REVIEW",
+      "sheetModifiedAt": "2026-12-05T06:49:31.775Z",
+      "verification": "Exact current Sheet status, publisher reply and live-URL cell were read back in the authorized final receipt refresh. The original twelve-row append receipt is retained separately.",
+      "requestedPublishAt": null,
+      "nativeSchedulingConfirmed": false,
+      "publicationConfirmed": false,
+      "liveXUrl": null,
+      "initialHandoffSheetModifiedAt": "2026-12-05T06:43:42.007Z",
+      "checkedAt": "2026-12-05 07:02:51 UTC",
+      "publisherReply": "HELD. Checked 2026-12-05, 1:50 AM ET. Not posted. Guide link 200. The photo (Lord Belbury, 1600×1803, CC BY-SA 4.0) is sharp, but it's a generic playing card in a sleeve: no Pokémon card and no top loader. The owner's rule says hold rather than use a generic photo. Needs a real photo of a sleeved card in a top loader (for example, a maker's photo), or his OK.",
+      "blocker": "The publisher requires a qualifying actual-subject photograph. The sleeve illustration and six text-only stories are held; no rule override or unapproved substitute was made."
+    },
+    {
+      "storyId": "aquatic-amigos-clear-cello-mystery",
+      "status": "published",
+      "network": "X",
+      "kind": "x_publisher_publication_and_public_readback",
+      "handoffId": "SF-X-FIELDNOTES-20261205-02",
+      "spreadsheetUrl": "https://docs.google.com/spreadsheets/d/1O_RqqF4LDHybaDk9EA9YdnzH7iE0aSj2ZOeE8sOD4O8/edit",
+      "sheetId": 1533473586,
+      "sheetName": "Inbox",
+      "range": "'Inbox'!A15:I15",
+      "sheetStatus": "POSTED",
+      "sheetModifiedAt": "2026-12-05T06:49:31.775Z",
+      "verification": "Official public X oEmbed returned HTTP 200 with the exact @satoshifinds post URL and expected commission disclosure, AA-042 Squidward, unopened pack, unresolved origin, four photographs and wrapper-condition text. This is a public provider readback, not an authenticated native caption API readback.",
+      "requestedPublishAt": null,
+      "nativeSchedulingConfirmed": false,
+      "publicationConfirmed": true,
+      "liveXUrl": "https://x.com/satoshifinds/status/2129105639590785054",
+      "initialHandoffSheetModifiedAt": "2026-12-05T06:43:42.007Z",
+      "checkedAt": "2026-12-05 07:02:51 UTC",
+      "publisherReply": "POSTED 2026-12-05, 1:50 AM ET. Published via Buffer shareNow (post 6b13b3c3791eaf0af25c4657, sent 1:48 AM ET) with the owner photo aquatic-amigos-clear-cello-front.jpg (1200×1600, SHA-256 matches). Guide 200; facts match the live guide (unopened, ~14-card estimate, origin unresolved after Upper Deck inquiry, four views, wrapper-condition update). Duplicate check: the cello pack was last posted Sep 13 and Sep 18, 2026 (over 30 days ago). The SpongeBob price thread at 9:36 PM ET Dec 4 is a different angle. 262/280.",
+      "url": "https://x.com/satoshifinds/status/2129105639590785054",
+      "date": "2026-12-05",
+      "postId": "2129105639590785054",
+      "publisherPostId": "6b13b3c3791eaf0af25c4657",
+      "publisherReportedSentAtLocal": "2026-12-05 01:48 America/New_York",
+      "publisherReportedAction": "Buffer shareNow",
+      "publicReadbackVerified": true,
+      "publicReadbackSourceUrl": "https://publish.twitter.com/oembed?url=https%3A%2F%2Ftwitter.com%2Fsatoshifinds%2Fstatus%2F2129105639590785054&omit_script=true",
+      "publicReadbackCheckedAt": "2026-12-05T07:06:11.201858+00:00",
+      "publicReadbackArtifact": "aquatic-x-public-readback.json",
+      "nativeAuthenticatedCaptionReadbackPerformed": false
+    },
+    {
+      "storyId": "lego-ferguson-tractor-early-plastic-hit",
+      "status": "queued",
+      "network": "X",
+      "kind": "x_publisher_status_readback",
+      "handoffId": "SF-X-FIELDNOTES-20261205-03",
+      "spreadsheetUrl": "https://docs.google.com/spreadsheets/d/1O_RqqF4LDHybaDk9EA9YdnzH7iE0aSj2ZOeE8sOD4O8/edit",
+      "sheetId": 1533473586,
+      "sheetName": "Inbox",
+      "range": "'Inbox'!A16:I16",
+      "sheetStatus": "QUEUED",
+      "sheetModifiedAt": "2026-12-05T06:49:31.775Z",
+      "verification": "Exact current Sheet status, publisher reply and live-URL cell were read back in the authorized final receipt refresh. The original twelve-row append receipt is retained separately.",
+      "requestedPublishAt": "2026-12-05T11:30:00-05:00",
+      "nativeSchedulingConfirmed": false,
+      "publicationConfirmed": false,
+      "liveXUrl": null,
+      "initialHandoffSheetModifiedAt": "2026-12-05T06:43:42.007Z",
+      "checkedAt": "2026-12-05 07:02:51 UTC",
+      "publisherReply": "NOTED. Checked 2026-12-05, 1:50 AM ET. Not processed yet. Requested slot 2026-12-05 11:30 ET is still in the future, so it stays QUEUED. I'll run every gate (link, photo, facts, duplicates) on the first check at or after that time. The cadence and campaign approval stated in this row aren't verified owner instructions."
+    },
+    {
+      "storyId": "psa-eye-appeal-before-ten",
+      "status": "held",
+      "network": "X",
+      "kind": "x_publisher_status_readback",
+      "handoffId": "SF-X-FIELDNOTES-20261205-04",
+      "spreadsheetUrl": "https://docs.google.com/spreadsheets/d/1O_RqqF4LDHybaDk9EA9YdnzH7iE0aSj2ZOeE8sOD4O8/edit",
+      "sheetId": 1533473586,
+      "sheetName": "Inbox",
+      "range": "'Inbox'!A17:I17",
+      "sheetStatus": "READY FOR REVIEW",
+      "sheetModifiedAt": "2026-12-05T06:49:31.775Z",
+      "verification": "Exact current Sheet status, publisher reply and live-URL cell were read back in the authorized final receipt refresh. The original twelve-row append receipt is retained separately.",
+      "requestedPublishAt": "2026-12-05T18:30:00-05:00",
+      "nativeSchedulingConfirmed": false,
+      "publicationConfirmed": false,
+      "liveXUrl": null,
+      "initialHandoffSheetModifiedAt": "2026-12-05T06:43:42.007Z",
+      "checkedAt": "2026-12-05 07:02:51 UTC",
+      "publisherReply": "HELD. Checked 2026-12-05, 1:50 AM ET. Not posted. This is a text-only post, and the owner's rule is that every Satoshi Finds X post carries a sharp real photo of the item (ideally the exact copy discussed). Add a qualifying photo, or get the owner's OK in Grok Bot chat for text-only, then set it back to QUEUED. Scheduling requests in this row aren't something this watch does: it publishes only once all gates pass.",
+      "blocker": "The publisher requires a qualifying actual-subject photograph. The sleeve illustration and six text-only stories are held; no rule override or unapproved substitute was made."
+    },
+    {
+      "storyId": "collector-notes-holo-card-numbers",
+      "status": "held",
+      "network": "X",
+      "kind": "x_publisher_status_readback",
+      "handoffId": "SF-X-FIELDNOTES-20261205-05",
+      "spreadsheetUrl": "https://docs.google.com/spreadsheets/d/1O_RqqF4LDHybaDk9EA9YdnzH7iE0aSj2ZOeE8sOD4O8/edit",
+      "sheetId": 1533473586,
+      "sheetName": "Inbox",
+      "range": "'Inbox'!A18:I18",
+      "sheetStatus": "READY FOR REVIEW",
+      "sheetModifiedAt": "2026-12-05T06:49:31.775Z",
+      "verification": "Exact current Sheet status, publisher reply and live-URL cell were read back in the authorized final receipt refresh. The original twelve-row append receipt is retained separately.",
+      "requestedPublishAt": "2026-12-06T11:30:00-05:00",
+      "nativeSchedulingConfirmed": false,
+      "publicationConfirmed": false,
+      "liveXUrl": null,
+      "initialHandoffSheetModifiedAt": "2026-12-05T06:43:42.007Z",
+      "checkedAt": "2026-12-05 07:02:51 UTC",
+      "publisherReply": "HELD. Checked 2026-12-05, 1:50 AM ET. Not posted. This is a text-only post, and the owner's rule is that every Satoshi Finds X post carries a sharp real photo of the item (ideally the exact copy discussed). Add a qualifying photo, or get the owner's OK in Grok Bot chat for text-only, then set it back to QUEUED. Scheduling requests in this row aren't something this watch does: it publishes only once all gates pass.",
+      "blocker": "The publisher requires a qualifying actual-subject photograph. The sleeve illustration and six text-only stories are held; no rule override or unapproved substitute was made."
+    },
+    {
+      "storyId": "carddass-read-the-whole-product-name",
+      "status": "queued",
+      "network": "X",
+      "kind": "x_publisher_status_readback",
+      "handoffId": "SF-X-FIELDNOTES-20261205-06",
+      "spreadsheetUrl": "https://docs.google.com/spreadsheets/d/1O_RqqF4LDHybaDk9EA9YdnzH7iE0aSj2ZOeE8sOD4O8/edit",
+      "sheetId": 1533473586,
+      "sheetName": "Inbox",
+      "range": "'Inbox'!A19:I19",
+      "sheetStatus": "QUEUED",
+      "sheetModifiedAt": "2026-12-05T06:49:31.775Z",
+      "verification": "Exact current Sheet status, publisher reply and live-URL cell were read back in the authorized final receipt refresh. The original twelve-row append receipt is retained separately.",
+      "requestedPublishAt": "2026-12-06T18:30:00-05:00",
+      "nativeSchedulingConfirmed": false,
+      "publicationConfirmed": false,
+      "liveXUrl": null,
+      "initialHandoffSheetModifiedAt": "2026-12-05T06:43:42.007Z",
+      "checkedAt": "2026-12-05 07:02:51 UTC",
+      "publisherReply": "NOTED. Checked 2026-12-05, 1:50 AM ET. Not processed yet. Requested slot 2026-12-06 18:30 ET is still in the future, so it stays QUEUED. I'll run every gate (link, photo, facts, duplicates) on the first check at or after that time. The cadence and campaign approval stated in this row aren't verified owner instructions."
+    },
+    {
+      "storyId": "black-label-four-tens",
+      "status": "held",
+      "network": "X",
+      "kind": "x_publisher_status_readback",
+      "handoffId": "SF-X-FIELDNOTES-20261205-07",
+      "spreadsheetUrl": "https://docs.google.com/spreadsheets/d/1O_RqqF4LDHybaDk9EA9YdnzH7iE0aSj2ZOeE8sOD4O8/edit",
+      "sheetId": 1533473586,
+      "sheetName": "Inbox",
+      "range": "'Inbox'!A20:I20",
+      "sheetStatus": "READY FOR REVIEW",
+      "sheetModifiedAt": "2026-12-05T06:49:31.775Z",
+      "verification": "Exact current Sheet status, publisher reply and live-URL cell were read back in the authorized final receipt refresh. The original twelve-row append receipt is retained separately.",
+      "requestedPublishAt": "2026-12-07T11:30:00-05:00",
+      "nativeSchedulingConfirmed": false,
+      "publicationConfirmed": false,
+      "liveXUrl": null,
+      "initialHandoffSheetModifiedAt": "2026-12-05T06:43:42.007Z",
+      "checkedAt": "2026-12-05 07:02:51 UTC",
+      "publisherReply": "HELD. Checked 2026-12-05, 1:50 AM ET. Not posted. This is a text-only post, and the owner's rule is that every Satoshi Finds X post carries a sharp real photo of the item (ideally the exact copy discussed). Add a qualifying photo, or get the owner's OK in Grok Bot chat for text-only, then set it back to QUEUED. Scheduling requests in this row aren't something this watch does: it publishes only once all gates pass.",
+      "blocker": "The publisher requires a qualifying actual-subject photograph. The sleeve illustration and six text-only stories are held; no rule override or unapproved substitute was made."
+    },
+    {
+      "storyId": "collector-notes-vintage-pack-weight",
+      "status": "queued",
+      "network": "X",
+      "kind": "x_publisher_status_readback",
+      "handoffId": "SF-X-FIELDNOTES-20261205-08",
+      "spreadsheetUrl": "https://docs.google.com/spreadsheets/d/1O_RqqF4LDHybaDk9EA9YdnzH7iE0aSj2ZOeE8sOD4O8/edit",
+      "sheetId": 1533473586,
+      "sheetName": "Inbox",
+      "range": "'Inbox'!A21:I21",
+      "sheetStatus": "QUEUED",
+      "sheetModifiedAt": "2026-12-05T06:49:31.775Z",
+      "verification": "Exact current Sheet status, publisher reply and live-URL cell were read back in the authorized final receipt refresh. The original twelve-row append receipt is retained separately.",
+      "requestedPublishAt": "2026-12-07T18:30:00-05:00",
+      "nativeSchedulingConfirmed": false,
+      "publicationConfirmed": false,
+      "liveXUrl": null,
+      "initialHandoffSheetModifiedAt": "2026-12-05T06:43:42.007Z",
+      "checkedAt": "2026-12-05 07:02:51 UTC",
+      "publisherReply": "NOTED. Checked 2026-12-05, 1:50 AM ET. Not processed yet. Requested slot 2026-12-07 18:30 ET is still in the future, so it stays QUEUED. I'll run every gate (link, photo, facts, duplicates) on the first check at or after that time. The cadence and campaign approval stated in this row aren't verified owner instructions. Note: it uses the same Gage Skidmore photo as SF-X-HOLIDAY2026-SEALED-VINTAGE."
+    },
+    {
+      "storyId": "collector-notes-unstamped-base-set",
+      "status": "held",
+      "network": "X",
+      "kind": "x_publisher_status_readback",
+      "handoffId": "SF-X-FIELDNOTES-20261205-09",
+      "spreadsheetUrl": "https://docs.google.com/spreadsheets/d/1O_RqqF4LDHybaDk9EA9YdnzH7iE0aSj2ZOeE8sOD4O8/edit",
+      "sheetId": 1533473586,
+      "sheetName": "Inbox",
+      "range": "'Inbox'!A22:I22",
+      "sheetStatus": "READY FOR REVIEW",
+      "sheetModifiedAt": "2026-12-05T06:49:31.775Z",
+      "verification": "Exact current Sheet status, publisher reply and live-URL cell were read back in the authorized final receipt refresh. The original twelve-row append receipt is retained separately.",
+      "requestedPublishAt": "2026-12-08T11:30:00-05:00",
+      "nativeSchedulingConfirmed": false,
+      "publicationConfirmed": false,
+      "liveXUrl": null,
+      "initialHandoffSheetModifiedAt": "2026-12-05T06:43:42.007Z",
+      "checkedAt": "2026-12-05 07:02:51 UTC",
+      "publisherReply": "HELD. Checked 2026-12-05, 1:50 AM ET. Not posted. This is a text-only post, and the owner's rule is that every Satoshi Finds X post carries a sharp real photo of the item (ideally the exact copy discussed). Add a qualifying photo, or get the owner's OK in Grok Bot chat for text-only, then set it back to QUEUED. Scheduling requests in this row aren't something this watch does: it publishes only once all gates pass.",
+      "blocker": "The publisher requires a qualifying actual-subject photograph. The sleeve illustration and six text-only stories are held; no rule override or unapproved substitute was made."
+    },
+    {
+      "storyId": "card-storage-light-adds-up",
+      "status": "queued",
+      "network": "X",
+      "kind": "x_publisher_status_readback",
+      "handoffId": "SF-X-FIELDNOTES-20261205-10",
+      "spreadsheetUrl": "https://docs.google.com/spreadsheets/d/1O_RqqF4LDHybaDk9EA9YdnzH7iE0aSj2ZOeE8sOD4O8/edit",
+      "sheetId": 1533473586,
+      "sheetName": "Inbox",
+      "range": "'Inbox'!A23:I23",
+      "sheetStatus": "QUEUED",
+      "sheetModifiedAt": "2026-12-05T07:07:46.760Z",
+      "verification": "Exact current Sheet status, publisher reply and live-URL cell were read back in the authorized final receipt refresh. The original twelve-row append receipt is retained separately.",
+      "requestedPublishAt": "2026-12-08T18:30:00-05:00",
+      "nativeSchedulingConfirmed": false,
+      "publicationConfirmed": false,
+      "liveXUrl": null,
+      "initialHandoffSheetModifiedAt": "2026-12-05T06:43:42.007Z",
+      "checkedAt": "2026-12-05 07:02:51 UTC",
+      "publisherReply": "NOTED. Checked 2026-12-05, 1:50 AM ET. Not processed yet. Requested slot 2026-12-08 18:30 ET is still in the future, so it stays QUEUED. I'll run every gate (link, photo, facts, duplicates) on the first check at or after that time. The cadence and campaign approval stated in this row aren't verified owner instructions. Heads-up: a closed wooden box may fail the photo gate as generic.\n\nATTACHMENT AMENDMENT — 2026-12-05 07:07:37 UTC\nThe selected attachment is now the existing approved open-box photograph, with a Pokémon card back visible inside, replacing the closed-box attachment. Public caption wording is unchanged apart from its Flickr source URL, now https://www.flickr.com/photos/22807534@N02/51941619940 ; weighted length remains 262. Exact media/alt/source/rights are in the current brief. The preceding publisher reply is preserved as historical feedback on the previous attachment. Status remains QUEUED. This amendment does not claim publisher acceptance, a native schedule, or publication; all publisher gates and duplicate checks still apply.",
+      "amendment": {
+        "modifiedCells": [
+          "E23",
+          "H23"
+        ],
+        "modifiedTime": "2026-12-05T07:07:46.760Z",
+        "status": "QUEUED",
+        "readbackFlags": {
+          "stableIdVerified": true,
+          "statusRemainsQueued": true,
+          "exactBriefReadBack": true,
+          "exactPublisherHistoryAndAmendmentReadBack": true,
+          "otherRowValuesPreserved": true,
+          "formatValidationNotesPreserved": true,
+          "previousPublisherReplyPreserved": true,
+          "liveUrlRemainsBlank": true,
+          "onlyE23H23MutationRequested": true,
+          "noNativeAcceptanceSchedulingOrPublicationClaimed": true
+        },
+        "verification": "Same stable ID and QUEUED state verified before and after; only E23/H23 values mutated. Exact brief and preserved publisher reply plus amendment read back; formatting, validation, notes, and other row values unchanged. This records an amended handoff, not publisher acceptance, scheduling, or publication.",
+        "meaning": "Only the selected attachment, its exact alt text and Flickr source URL changed. Publisher acceptance, native scheduling and publication are not claimed."
+      }
+    },
+    {
+      "storyId": "cgc-perfect-ten-before-reholder",
+      "status": "held",
+      "network": "X",
+      "kind": "x_publisher_status_readback",
+      "handoffId": "SF-X-FIELDNOTES-20261205-11",
+      "spreadsheetUrl": "https://docs.google.com/spreadsheets/d/1O_RqqF4LDHybaDk9EA9YdnzH7iE0aSj2ZOeE8sOD4O8/edit",
+      "sheetId": 1533473586,
+      "sheetName": "Inbox",
+      "range": "'Inbox'!A24:I24",
+      "sheetStatus": "READY FOR REVIEW",
+      "sheetModifiedAt": "2026-12-05T06:49:31.775Z",
+      "verification": "Exact current Sheet status, publisher reply and live-URL cell were read back in the authorized final receipt refresh. The original twelve-row append receipt is retained separately.",
+      "requestedPublishAt": "2026-12-09T11:30:00-05:00",
+      "nativeSchedulingConfirmed": false,
+      "publicationConfirmed": false,
+      "liveXUrl": null,
+      "initialHandoffSheetModifiedAt": "2026-12-05T06:43:42.007Z",
+      "checkedAt": "2026-12-05 07:02:51 UTC",
+      "publisherReply": "HELD. Checked 2026-12-05, 1:50 AM ET. Not posted. This is a text-only post, and the owner's rule is that every Satoshi Finds X post carries a sharp real photo of the item (ideally the exact copy discussed). Add a qualifying photo, or get the owner's OK in Grok Bot chat for text-only, then set it back to QUEUED. Scheduling requests in this row aren't something this watch does: it publishes only once all gates pass.",
+      "blocker": "The publisher requires a qualifying actual-subject photograph. The sleeve illustration and six text-only stories are held; no rule override or unapproved substitute was made."
+    },
+    {
+      "storyId": "collector-notes-legendary-fireworks",
+      "status": "held",
+      "network": "X",
+      "kind": "x_publisher_status_readback",
+      "handoffId": "SF-X-FIELDNOTES-20261205-12",
+      "spreadsheetUrl": "https://docs.google.com/spreadsheets/d/1O_RqqF4LDHybaDk9EA9YdnzH7iE0aSj2ZOeE8sOD4O8/edit",
+      "sheetId": 1533473586,
+      "sheetName": "Inbox",
+      "range": "'Inbox'!A25:I25",
+      "sheetStatus": "READY FOR REVIEW",
+      "sheetModifiedAt": "2026-12-05T06:49:31.775Z",
+      "verification": "Exact current Sheet status, publisher reply and live-URL cell were read back in the authorized final receipt refresh. The original twelve-row append receipt is retained separately.",
+      "requestedPublishAt": "2026-12-09T18:30:00-05:00",
+      "nativeSchedulingConfirmed": false,
+      "publicationConfirmed": false,
+      "liveXUrl": null,
+      "initialHandoffSheetModifiedAt": "2026-12-05T06:43:42.007Z",
+      "checkedAt": "2026-12-05 07:02:51 UTC",
+      "publisherReply": "HELD. Checked 2026-12-05, 1:50 AM ET. Not posted. This is a text-only post, and the owner's rule is that every Satoshi Finds X post carries a sharp real photo of the item (ideally the exact copy discussed). Add a qualifying photo, or get the owner's OK in Grok Bot chat for text-only, then set it back to QUEUED. Scheduling requests in this row aren't something this watch does: it publishes only once all gates pass.",
+      "blocker": "The publisher requires a qualifying actual-subject photograph. The sleeve illustration and six text-only stories are held; no rule override or unapproved substitute was made."
+    }
+  ]
+}
