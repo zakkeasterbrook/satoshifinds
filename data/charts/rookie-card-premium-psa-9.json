@@ -1,0 +1,39 @@
+{
+ "post": "what-is-a-rookie-card",
+ "name": "rookie-card-premium-psa-9",
+ "type": "bar",
+ "png": true,
+ "title": "What the rookie label is worth, in PSA 9",
+ "subtitle": "Rookie card's PSA 9 median ÷ the same player's next-year card. eBay sales via PriceCharting.",
+ "unit": "times",
+ "bars": [
+  {
+   "label": "Mike Trout",
+   "sublabel": "2011 Topps Update $385 vs 2012 Topps $14",
+   "value": 27.5,
+   "highlight": true
+  },
+  {
+   "label": "Ken Griffey Jr.",
+   "sublabel": "1989 UD $446 vs 1990 UD $29.99",
+   "value": 14.9
+  },
+  {
+   "label": "Michael Jordan",
+   "sublabel": "1986 Fleer $43,370 vs 1987 Fleer $3,300",
+   "value": 13.1
+  }
+ ],
+ "source": "Source: eBay sold rows on PriceCharting's card pages, read Dec 4, 2026. Medians of five sales.",
+ "note": "Sale dates for each median are in the article's table.",
+ "alt": "Bar chart of how many times more a rookie card sold for than the same player's next-year card in PSA 9 on eBay to December 4, 2026: Mike Trout 2011 Topps Update vs 2012 Topps 27.5 times, Ken Griffey Jr. 1989 Upper Deck vs 1990 Upper Deck 14.9 times, Michael Jordan 1986 Fleer vs 1987 Fleer 13.1 times.",
+ "caption": "Original chart by Satoshi Finds, drawn from the dated eBay sold rows described in this article.",
+ "data_sources": [
+  "https://www.pricecharting.com/game/baseball-cards-2011-topps-update/mike-trout-us175",
+  "https://www.pricecharting.com/game/baseball-cards-2012-topps/mike-trout-446",
+  "https://www.pricecharting.com/game/baseball-cards-1989-upper-deck/ken-griffey-jr-1",
+  "https://www.pricecharting.com/game/baseball-cards-1990-upper-deck/ken-griffey-jr-156",
+  "https://www.pricecharting.com/game/basketball-cards-1986-fleer/michael-jordan-57",
+  "https://www.pricecharting.com/game/basketball-cards-1987-fleer/michael-jordan-59"
+ ]
+}

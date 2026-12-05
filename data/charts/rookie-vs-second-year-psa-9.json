@@ -1,0 +1,42 @@
+{
+ "post": "what-is-a-rookie-card",
+ "name": "rookie-vs-second-year-psa-9",
+ "type": "bar",
+ "title": "Rookie card vs second-year card, PSA 9",
+ "subtitle": "Median of the five most recent PSA 9 eBay sold rows, via PriceCharting (read Dec 4, 2026).",
+ "unit": "usd",
+ "bars": [
+  {
+   "label": "Griffey 1989 Upper Deck #1 (RC)",
+   "sublabel": "Oct 30–Dec 2, 2026",
+   "value": 446,
+   "highlight": true
+  },
+  {
+   "label": "Griffey 1990 Upper Deck #156",
+   "sublabel": "Nov 23–Dec 3, 2026",
+   "value": 29.99
+  },
+  {
+   "label": "Trout 2011 Topps Update #US175 (RC)",
+   "sublabel": "Nov 27–Dec 4, 2026",
+   "value": 385,
+   "highlight": true
+  },
+  {
+   "label": "Trout 2012 Topps #446",
+   "sublabel": "Sep 3–Nov 28, 2026",
+   "value": 14
+  }
+ ],
+ "source": "Source: eBay sold rows on PriceCharting's pages for each card, read December 4, 2026.",
+ "note": "Same player, same grade, one year apart.",
+ "alt": "Bar chart of median PSA 9 eBay sold prices to December 4, 2026: Ken Griffey Jr. 1989 Upper Deck rookie $446 vs 1990 Upper Deck $30; Mike Trout 2011 Topps Update rookie $385 vs 2012 Topps $14.",
+ "caption": "Original chart by Satoshi Finds, drawn from the dated eBay sold rows described in this article.",
+ "data_sources": [
+  "https://www.pricecharting.com/game/baseball-cards-1989-upper-deck/ken-griffey-jr-1",
+  "https://www.pricecharting.com/game/baseball-cards-1990-upper-deck/ken-griffey-jr-156",
+  "https://www.pricecharting.com/game/baseball-cards-2011-topps-update/mike-trout-us175",
+  "https://www.pricecharting.com/game/baseball-cards-2012-topps/mike-trout-446"
+ ]
+}

@@ -1,0 +1,19 @@
+{
+ "post": "pokemon-promo-cards-worth-money",
+ "name": "staff-stamp-psa-10-premium",
+ "type": "bar",
+ "title": "The Staff stamp premium, in PSA 10",
+ "subtitle": "Median of the five most recent PSA 10 eBay sold rows, via PriceCharting (read Dec 4, 2026).",
+ "unit": "usd",
+ "bars": [
+  {"label": "Gengar SWSH241", "sublabel": "Nov 5–Dec 1, 2026", "value": 730},
+  {"label": "Gengar SWSH241 · Staff", "sublabel": "Aug 11–Nov 20, 2026", "value": 11300, "highlight": true},
+  {"label": "Charizard SM158", "sublabel": "Oct 8–Nov 3, 2026", "value": 3550},
+  {"label": "Charizard SM158 · Staff", "sublabel": "Jul 4–Nov 19, 2026", "value": 12100, "highlight": true}
+ ],
+ "source": "Source: eBay sold rows on PriceCharting's regular and Staff promo pages, read Dec 4, 2026.",
+ "note": "Same card, same grade; the only difference is the Staff stamp.",
+ "alt": "Bar chart of median PSA 10 eBay sold prices to December 4, 2026: Gengar SWSH241 regular $730 vs Staff stamp $11,300; Charizard SM158 regular $3,550 vs Staff stamp $12,100.",
+ "caption": "Original chart by Satoshi Finds, drawn from the dated eBay sold rows described in this article.",
+ "data_sources": ["https://www.pricecharting.com/game/pokemon-promo/gengar-swsh241", "https://www.pricecharting.com/game/pokemon-promo/gengar-prerelease-staff-swsh241", "https://www.pricecharting.com/game/pokemon-promo/charizard-sm158", "https://www.pricecharting.com/game/pokemon-promo/charizard-staff-sm158"]
+}

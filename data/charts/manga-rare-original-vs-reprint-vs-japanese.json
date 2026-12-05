@@ -1,0 +1,54 @@
+{
+ "post": "one-piece-manga-rare",
+ "name": "manga-rare-original-vs-reprint-vs-japanese",
+ "type": "bar",
+ "title": "Same manga rare, three printings: PSA 10 prices",
+ "subtitle": "Median of the five most recent PSA 10 eBay sold rows, via PriceCharting (read Dec 4, 2026).",
+ "unit": "usd",
+ "bars": [
+  {
+   "label": "Luffy OP05-119 · English original",
+   "sublabel": "Nov 3–Nov 7, 2026",
+   "value": 15000,
+   "highlight": true
+  },
+  {
+   "label": "Luffy OP05-119 · PRB-01 reprint",
+   "sublabel": "Aug 20–Nov 29, 2026",
+   "value": 10100
+  },
+  {
+   "label": "Luffy OP05-119 · Japanese",
+   "sublabel": "Sep 3–Nov 23, 2026",
+   "value": 6299.99
+  },
+  {
+   "label": "Shanks OP01-120 · English original",
+   "sublabel": "Oct 29–Nov 24, 2026",
+   "value": 4862.74,
+   "highlight": true
+  },
+  {
+   "label": "Shanks OP01-120 · PRB-01 reprint",
+   "sublabel": "Mar 22–Sep 3, 2026",
+   "value": 2200
+  },
+  {
+   "label": "Shanks OP01-120 · Japanese",
+   "sublabel": "Oct 25–Nov 14, 2026",
+   "value": 1404.02
+  }
+ ],
+ "source": "Source: eBay sold rows on PriceCharting's English, PRB-01 and Japanese card pages, read Dec 4, 2026.",
+ "note": "PRB-01 = Premium Booster The Best (Nov 2024), which reprinted nine manga rares.",
+ "alt": "Bar chart of median PSA 10 eBay sold prices for three printings of the same two manga rares to December 4, 2026: Luffy OP05-119 English original $15,000, PRB-01 reprint $10,100, Japanese $6,300; Shanks OP01-120 English original $4,863, PRB-01 reprint $2,200, Japanese $1,404.",
+ "caption": "Original chart by Satoshi Finds, drawn from the dated eBay sold rows described in this article.",
+ "data_sources": [
+  "https://www.pricecharting.com/game/one-piece-awakening-of-the-new-era/monkeydluffy-alternate-art-manga-op05-119",
+  "https://www.pricecharting.com/game/one-piece-awakening-of-the-new-era/monkeydluffy-manga-prb01-op05-119",
+  "https://www.pricecharting.com/game/one-piece-japanese-awakening-of-the-new-era/monkeydluffy-alternate-art-manga-op05-119",
+  "https://www.pricecharting.com/game/one-piece-romance-dawn/shanks-manga-alternate-art-op01-120",
+  "https://www.pricecharting.com/game/one-piece-romance-dawn/shanks-manga-prb01-op01-120",
+  "https://www.pricecharting.com/game/one-piece-japanese-romance-dawn/shanks-manga-alternate-art-op01-120"
+ ]
+}
