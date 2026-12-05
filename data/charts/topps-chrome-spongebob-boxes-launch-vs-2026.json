@@ -1,0 +1,27 @@
+{
+ "post": "spongebob-trading-cards-aquatic-amigos-topps-price-guide",
+ "name": "topps-chrome-spongebob-boxes-launch-vs-2026",
+ "type": "bar",
+ "title": "Topps Chrome SpongeBob sealed boxes: launch price vs 2026 sales",
+ "subtitle": "2025 Topps Chrome SpongeBob 25th Anniversary. Launch prices from Topps; sales with dates.",
+ "unit": "usd",
+ "png": true,
+ "bars": [
+  { "label": "Hobby box, Topps launch", "sublabel": "Oct 1, 2025", "value": 259.99 },
+  { "label": "Hobby box, Fanatics Collect", "sublabel": "Jul 13, 2026, 22 bids", "value": 540 },
+  { "label": "Hobby box, Goldin", "sublabel": "Oct 22, 2026, 21 bids", "value": 2196, "highlight": true },
+  { "label": "Sapphire box, Topps launch", "sublabel": "Nov 7, 2025", "value": 319.99 },
+  { "label": "Sapphire box, eBay", "sublabel": "Oct 1, 2026, via PriceCharting", "value": 4000, "highlight": true }
+ ],
+ "source": "Sources: Topps launch pages; Fanatics Collect and Goldin lot pages; PriceCharting sold record. Read Dec 4, 2026.",
+ "note": "Auction prices include buyer's premium.",
+ "alt": "Bar chart: Topps Chrome SpongeBob hobby box launched at 259.99 dollars, sold for 540 at Fanatics Collect on Jul 13, 2026 and 2,196 at Goldin on Oct 22, 2026. Sapphire box launched at 319.99 and sold for 4,000 on eBay on Oct 1, 2026.",
+ "caption": "Original chart by Satoshi Finds, drawn from the figures and sources in this article.",
+ "data_sources": [
+  "https://launches.topps.com/en-US/launch/2025-topps-chrome-spongebob-25th-anniversary-hobby-box",
+  "https://launches.topps.com/en-US/launch/2025-topps-chrome-sapphire-spongebob-25th-anniversary-hobby-box",
+  "https://www.fanaticscollect.com/weekly/ffefd3ae-764c-11f1-8e70-0a58a9feac02/2025-topps-chrome-spongebob-squarepants-25th-anniversary-sealed-hobby-box-12ct-packs",
+  "https://goldin.co/item/2025-topps-chrome-spongebob-squarepants-factory-sealed-hobby-box-12-pa264ly",
+  "https://www.pricecharting.com/game/2025-topps-chrome-spongebob-squarepants/hobby-box-sapphire"
+ ]
+}
