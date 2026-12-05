@@ -1,4 +1,4 @@
-import SocialStart from "../../../components/SocialStart";
+import { InstagramStart } from "../../../components/SocialStart";
 import { pageMetadata } from "../../../lib/page-metadata";
 
 export const metadata = pageMetadata({
@@ -8,4 +8,4 @@ export const metadata = pageMetadata({
   robots: { index: false, follow: true },
 });
 
-export default SocialStart;
+export default InstagramStart;

@@ -1,0 +1,20 @@
+.guides { margin: 0 0 2rem; scroll-margin-top: 5rem; }
+.guides h2 { font: 2rem/1.15 Georgia, serif; letter-spacing: -.03em; }
+.guides > p { margin: .6rem 0 1rem; color: var(--muted); line-height: 1.5; }
+.group { border-top: 1px solid var(--line); }
+.group:last-child { border-bottom: 1px solid var(--line); }
+.group > summary { display: flex; align-items: center; gap: .85rem; padding: .65rem 0; color: var(--green); font-weight: 700; cursor: pointer; list-style: none; }
+.group > summary::-webkit-details-marker { display: none; }
+.group > summary::after { content: "+"; margin-left: auto; padding-inline: .5rem; font-size: 1.25rem; }
+.group[open] > summary::after { content: "−"; }
+.group img { width: 60px; height: 60px; object-fit: contain; background: #eeeae0; }
+.coverCredit { color: var(--muted); font-size: .78rem; line-height: 1.5; }
+.group ul { margin: 0; padding: 0 0 .5rem; list-style: none; }
+.group li { padding: .65rem .35rem .8rem; }
+.group h3 { font-size: 1.1rem; line-height: 1.4; }
+.group a { color: var(--green); text-decoration: underline; }
+.group li p { margin: .25rem 0; color: var(--muted); line-height: 1.55; }
+.sources { font-size: .875rem; }
+.sources summary { width: fit-content; padding-block: .4rem; cursor: pointer; }
+.sources a { display: inline-block; padding: .3rem .85rem .3rem 0; }
+.guides :is(a, summary):focus-visible { outline: 3px solid #a45630; outline-offset: 3px; }

@@ -5,6 +5,7 @@ import JsonLd from "./JsonLd";
 import DiscoveryPostImage from "./DiscoveryPostImage";
 import EmailSignup from "./EmailSignup";
 import SocialPostArchive from "./SocialPostArchive";
+import InstagramGuides from "./InstagramGuides";
 import DecemberGiftDesk from "./DecemberGiftDesk";
 import { isDecemberInNewYork } from "../lib/gifts.mjs";
 import { getVisibleBlogPost } from "../lib/blog";
@@ -97,6 +98,14 @@ function ReadingEntry({ item }: { item: ReadingItem }) {
 
 /** Shared server-rendered hub. Channel entry routes retain their path for aggregate page analytics. */
 export default function SocialStart() {
+  return <SocialStartContent />;
+}
+
+export function InstagramStart() {
+  return <SocialStartContent instagram />;
+}
+
+function SocialStartContent({ instagram = false }: { instagram?: boolean }) {
   return (
     <main id="content" className={styles.page}>
       <JsonLd data={breadcrumbJsonLd([{ name: "Satoshi Finds", url: "/" }, { name: "Start here", url: "/start" }])} />
@@ -105,6 +114,7 @@ export default function SocialStart() {
         <h1>A closer look<br /><em>starts here.</em></h1>
         <p className={styles.deck}>Find the research behind the post. Explore the original images, follow the sources, and get to know what you collect.</p>
         <div className={styles.featureActions}>
+          {instagram && <Link className={styles.museumAction} href="#instagram-guides">Guides from Instagram</Link>}
           <Link className={styles.museumAction} href="#social-posts">Find a social post</Link>
           <Link className={styles.museumAction} href="/luffy-files">The Luffy Files</Link>
           <Link className={styles.museumAction} href="/blog/english-1st-edition-base-set">Enter the Base Set museum</Link>
@@ -116,6 +126,7 @@ export default function SocialStart() {
         </nav>
       </header>
 
+      {instagram && <InstagramGuides />}
       <SocialPostArchive />
 
       {isDecemberInNewYork() && <DecemberGiftDesk placement="social-start" />}

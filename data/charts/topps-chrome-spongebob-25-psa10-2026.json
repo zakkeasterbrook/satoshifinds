@@ -1,0 +1,18 @@
+{
+ "post": "spongebob-trading-cards-aquatic-amigos-topps-price-guide",
+ "name": "topps-chrome-spongebob-25-psa10-2026",
+ "type": "line",
+ "title": "Topps Chrome SpongeBob #25, PSA 10 sales",
+ "subtitle": "2025 Topps Chrome SpongeBob 25th Anniversary base card #25. Every PSA 10 sale PriceCharting lists, Jul to Dec 2026.",
+ "unit": "usd",
+ "points": [
+  { "x": "Jul 10", "y": 385 },
+  { "x": "Aug 13", "y": 1200 },
+  { "x": "Sep 1", "y": 1225 },
+  { "x": "Nov 3", "y": 760 }
+ ],
+ "source": "Source: PriceCharting sold listings (eBay), read Dec 4, 2026.",
+ "alt": "Line chart of PSA 10 sales of 2025 Topps Chrome SpongeBob #25: Jul 10 385 dollars, Aug 13 1,200, Sep 1 1,225, Nov 3 760.",
+ "caption": "Original chart by Satoshi Finds, drawn from the figures and sources in this article.",
+ "data_sources": ["https://www.pricecharting.com/game/2025-topps-chrome-spongebob-squarepants/spongebob-squarepants-25"]
+}
