@@ -24,6 +24,26 @@
     ],
     "posts": [
       {
+        "network": "Facebook",
+        "url": "https://www.facebook.com/reel/1449743160174759",
+        "date": "2026-12-04",
+        "publishedAt": "2026-12-05T03:02:00Z",
+        "caption": "We may earn a commission if you buy through the shopping links in our guide.\n\nWhat does it cost to grade one card? Suppose you expect it to be worth $100 after grading. On December 4, the U.S. grading fees we found were $20 for CGC Economy, $39.99 for PSA Value, $59.95 for TAG Standard and $79.95 for Beckett Express. Beckett listed its cheaper Base and Standard tiers as sold out.\n\nReturn shipping changes the comparison. For this card, CGC Economy plus return shipping comes to $45, and PSA Value comes to $59.98. You still have to pay to mail your card to the grader. Sending several cards together? Try your own numbers in our calculator and compare the turnaround estimates:\nhttps://www.satoshifinds.org/blog/psa-vs-cgc-vs-tag-grading-pokemon-cards?utm_source=facebook&utm_medium=organic_social&utm_campaign=grading_comparison\n\nThe opening photograph shows Shohei Ohtani cards in PSA holders. Photo by Casey Johnston (StewieJo) via Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Shohei_Ohtani_2018_Topps_Future_Stars_FS-5_Black_parallel_misidentification_comparison.png. Crop, animation and music by Satoshi Finds. CC BY-SA 4.0: https://creativecommons.org/licenses/by-sa/4.0/",
+        "image": {
+          "src": "/social/grading/grading-costs-short-frame.jpg",
+          "alt": "Opening frame of the Satoshi Finds short One card. Four grading fees., showing two PSA holders.",
+          "credit": "Video frame by Satoshi Finds with a crop of Casey Johnston’s (StewieJo) photograph · CC BY-SA 4.0",
+          "source": "https://commons.wikimedia.org/wiki/File:Shohei_Ohtani_2018_Topps_Future_Stars_FS-5_Black_parallel_misidentification_comparison.png"
+        },
+        "media": [
+          {
+            "type": "video",
+            "url": "https://www.satoshifinds.org/social/grading/grading-costs-short.mp4",
+            "alt": "Watch the original 31-second Satoshi Finds comparison of the four U.S. grading fees."
+          }
+        ]
+      },
+      {
         "network": "Instagram",
         "url": "https://www.instagram.com/reel/DgjPhvpttH1/",
         "date": "2026-12-04",

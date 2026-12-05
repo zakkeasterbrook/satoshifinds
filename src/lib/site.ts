@@ -7,6 +7,7 @@ export const site = {
   x: "https://x.com/satoshifinds",
   facebook: "https://www.facebook.com/satoshifinds/",
   instagram: "https://www.instagram.com/satoshifinds/",
+  youtube: "https://www.youtube.com/channel/UCsBpHWBUIUHppGXOFcKsnlQ",
   // Leave optional destinations empty until you have real accounts/URLs.
   newsletter: process.env.NEXT_PUBLIC_NEWSLETTER_URL || "",
   shop: process.env.NEXT_PUBLIC_SHOP_URL || "",

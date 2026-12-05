@@ -222,6 +222,7 @@ function SocialStartContent({ instagram = false }: { instagram?: boolean }) {
         <span>@satoshifinds</span>
         <a href={site.facebook} target="_blank" rel="noopener noreferrer" data-growth="follow">Facebook <Arrow diagonal /></a>
         <a href={site.instagram} target="_blank" rel="noopener noreferrer" data-growth="follow">Instagram <Arrow diagonal /></a>
+        <a href={site.youtube} target="_blank" rel="noopener noreferrer" data-growth="follow">YouTube <Arrow diagonal /></a>
         <a href={site.x} target="_blank" rel="noopener noreferrer" data-growth="follow">X <Arrow diagonal /></a>
         <a href="/feed.xml" data-growth="rss">RSS feed <Arrow /></a>
       </nav>
