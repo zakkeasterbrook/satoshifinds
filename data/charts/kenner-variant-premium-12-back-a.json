@@ -1,0 +1,42 @@
+{
+ "post": "how-to-spot-reproduction-vintage-kenner-star-wars",
+ "name": "kenner-variant-premium-12-back-a",
+ "type": "bar",
+ "png": true,
+ "title": "Why fakers copy variants",
+ "subtitle": "Same figure, same card (12 Back-A), same grade (AFA 85): the variant versus the ordinary figure.",
+ "unit": "usd",
+ "bars": [
+  {
+   "label": "Ben Kenobi",
+   "sublabel": "double-telescoping saber",
+   "value": 105182,
+   "highlight": true
+  },
+  {
+   "label": "Ben Kenobi",
+   "sublabel": "regular saber",
+   "value": 4554
+  },
+  {
+   "label": "R2-D2",
+   "sublabel": "dark-blue dome",
+   "value": 38940,
+   "highlight": true
+  },
+  {
+   "label": "R2-D2",
+   "sublabel": "regular",
+   "value": 4042
+  }
+ ],
+ "source": "Sources: Hake's results via Overstreet Access (Jan 22, 2025); LCG Auctions (Nov 9, 2025).",
+ "note": "One sale per bar, buyer's premium included.",
+ "alt": "Bar chart of sold prices for 1978 Kenner figures on 12 Back-A cards graded AFA 85: Ben Kenobi with double-telescoping lightsaber $105,182 versus regular Ben Kenobi $4,554; R2-D2 with dark-blue dome $38,940 versus regular R2-D2 $4,042.",
+ "caption": "Original chart by Satoshi Finds, drawn from the dated sales described in this article.",
+ "data_sources": [
+  "https://www.overstreetaccess.com/hakes-sells-jeff-jacob-collection-part-i-for-1-45m-sets-multiple-records/",
+  "https://auction.lcgauctions.com/bids/bidplace?itemid=2755",
+  "https://auction.lcgauctions.com/bids/bidplace?itemid=2754"
+ ]
+}

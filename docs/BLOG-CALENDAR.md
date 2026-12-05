@@ -39,10 +39,10 @@ Status key: **DRAFT** = written and committed hidden; **next** = next batch; **p
 | 3 | Mon Dec 21 | Evergreen | Pokémon Snap cards value (Growth row) `pokemon-snap-cards-value` | pokemon | eBay 3%; BCW | DRAFT |
 | 3 | Tue Dec 22 | Evergreen (overflow) | `1977-topps-star-wars-cards-price-guide` (moved from Dec 10 so it does not land the day after the timely Goldin master-set post; links to it) | other | eBay 3%; BCW/UP | DRAFT |
 | 3 | Wed Dec 23 | Evergreen | Neo Genesis Lugia price guide `neo-genesis-lugia-price-guide` (replaces Growth's Shadowless row: Shadowless identification is already covered by the live cornerstone `complete-guide-to-1st-edition-pokemon-cards` and the Dec 9 Charizard guide, and the keyword note further down says not to publish a third identification piece) | pokemon | eBay 3% on 4-6 figure keys; UP/BCW | DRAFT |
-| 3 | Thu Dec 24 | Evergreen (overflow, new) | Nintendo 64 games price guide: the most valuable N64 games, loose, boxed and sealed `nintendo-64-games-price-guide` (added Dec 5 for the retro-games X direction; Christmas Eve, when new and returning N64 owners search) | other (games) | eBay 2% games; Amazon cases | next |
+| 3 | Thu Dec 24 | Evergreen (overflow, new) | Nintendo 64 games price guide: the most valuable N64 games, loose and boxed `nintendo-64-games-price-guide` (added Dec 5 for the retro-games X direction; Christmas Eve, when new and returning N64 owners search) | other (games) | eBay 2% games; Amazon cases | DRAFT |
 | 3 | Sat Dec 26 | Evergreen | Pokémon Gold, Silver and Crystal price guide `pokemon-gold-silver-crystal-price-guide` (replaces "is it worth grading", already covered by `is-grading-pokemon-cards-worth-it`) | other (games) | eBay 2% | DRAFT |
 | 4 | Mon Dec 28 | Evergreen | KFC Pokémon cards (Growth row) `kfc-pokemon-cards-value` | pokemon | eBay 3% (obscure promo); UP/BCW | DRAFT |
-| 4 | Tue Dec 29 | Evergreen (overflow, new) | Kenner Star Wars Power of the Force (1985) figures price guide: the last 17 and the coins `kenner-power-of-the-force-1985-figures-price-guide` (added Dec 5 for the Star Wars X direction; follows the Jan 13 12-back guide's era) | other | eBay 3% | next |
+| 4 | Tue Dec 29 | Evergreen (overflow, new) | Kenner Star Wars Power of the Force (1985) figures price guide: Yak Face, Anakin and the coins `kenner-power-of-the-force-1985-figures-price-guide` (added Dec 5 for the Star Wars X direction; follows the Jan 13 12-back guide's era; Wikipedia counts 15 new figures, not 17, so the post does not say "last 17") | other | eBay 3% | DRAFT |
 | 4 | Wed Dec 30 | Evergreen | `yahoo-auction-japan-pokemon` | pokemon | Buyee | DRAFT |
 | 4 | Thu Dec 31 | series | Pikachu Illustrator | pokemon | | series |
 | 4 | Sat Jan 2 | Evergreen | 1990 Marvel Universe Series 1 cards price guide `1990-marvel-universe-cards-price-guide` (replaces ONE-TOUCH, already live) | other | eBay 3%; UP/BCW | DRAFT |
@@ -85,16 +85,18 @@ Status key: **DRAFT** = written and committed hidden; **next** = next batch; **p
 | 12 | Sat Feb 27 | Evergreen | Under $300: Japanese Romance Dawn Nami OP01-016, PSA 10 `japanese-nami-op01-016-alt-art-psa-10` | one-piece | eBay 3% | DRAFT |
 | 13 | Mon Mar 1 | Evergreen | Pokémon Ruby, Sapphire, FireRed, LeafGreen and Emerald price guide `pokemon-gba-games-price-guide` | other (games) | eBay 2% | DRAFT |
 | 13 | Tue Mar 2 | Evergreen | 1986 Fleer Michael Jordan rookie: how to spot reprints and fakes `1986-fleer-michael-jordan-rookie-fake-vs-real` | sports-cards | eBay 3% (capped) | DRAFT |
-| 13 | Wed Mar 3 | Evergreen | How to spot reproduction vintage Kenner Star Wars figures and weapons | other | eBay 3% | next |
-| 13 | Thu Mar 4 | Evergreen | Spider-Man #1 (1990, McFarlane) value: every cover variant | other (comics) | eBay 3% | next |
+| 13 | Wed Mar 3 | Evergreen | How to spot reproduction vintage Kenner Star Wars figures and weapons `how-to-spot-reproduction-vintage-kenner-star-wars` | other | eBay 3% | DRAFT |
+| 13 | Thu Mar 4 | Evergreen | Spider-Man #1 (1990, McFarlane) value: every cover variant `spider-man-1-1990-mcfarlane-variants-value` | other (comics) | eBay 3% | DRAFT |
 | 13 | Fri Mar 5 | TIMELY | | | | TIMELY |
-| 13 | Sat Mar 6 | Evergreen | 1999 Burger King Pokémon gold cards value (obscure) | pokemon | eBay 3% | next |
+| 13 | Sat Mar 6 | Evergreen | 1999 Burger King Pokémon gold cards value (obscure) `burger-king-pokemon-gold-cards-1999-value` (X pack uses a grading and history angle) | pokemon | eBay 3% | DRAFT |
 
 **Batch 2 (Dec 4, 2026):** the ten Dec 21 to Jan 11 rows are written as drafts with X and Instagram packs and two original charts each. Dec 23 is now the Neo Genesis Lugia price guide instead of Growth's Shadowless row (reason in the row). The next ten are marked **next**.
 
 **Batch 3 (Dec 4, 2026):** the ten Jan 13 to Feb 3 rows are written as drafts with X and Instagram packs, two original charts and a YouTube embed each. The Feb 1 promo post keeps Staff stamps to one short section so it does not repeat the Jan 7 series post. The Feb 6 to Feb 23 rows are marked **next**.
 
 **Batch 4 (Dec 4, 2026):** the ten Feb 6 to Feb 23 rows are written as drafts with X and Instagram packs, two original charts and a YouTube embed each. The Feb 22 row uses the slug `best-sleeves-for-one-piece-cards`. The Feb 13 Mantle post says it is not an under-$300 instalment, and the Feb 15 Pokémon post's X pack uses a grading angle. Only eight planned rows remain after Feb 23 (Feb 24 to Mar 6); they are marked **next**, and two more rows are needed to make a full batch of ten.
+
+**Batch 5 (Dec 5, 2026):** the eight remaining rows (Feb 24 to Mar 6) and two new overflow rows, Thu Dec 24 (Nintendo 64 games) and Tue Dec 29 (Kenner Power of the Force), are written as drafts with X and Instagram packs, two original charts and a YouTube embed each. They shipped in two PRs of five. **All 50 evergreen rows from Dec 7 to Mar 6 are now DRAFT; no evergreen row is marked next.** The Tue/Thu 1st Edition series rows (see `content/blog-planning/SERIES-PLAN.md`) and the Friday TIMELY rows are not part of this pipeline.
 
 **X rule (owner):** no plain Pokémon-card posts on X. Pokémon-card articles get an X angle on fakes, grading, history or games, or are marked "site only" in their `content/x/` file.
 
@@ -153,7 +155,7 @@ The flagship 1st Edition series is planned in `content/blog-planning/SERIES-PLAN
 
 An earlier draft of this calendar placed posts on Tue Dec 22 (storage boxes) and Tue Dec 29 (Yahoo / Buyee), and then used a Tuesday/Thursday/Saturday grid in January and February. Those dates clash with the series. This revision **moves the Dec 22 and Dec 29 posts** (Dec 22 cannot move by a single day: Dec 21 is Growth’s Snap slot and Dec 23 is Growth’s Shadowless slot, so storage moves to Sun Dec 20; Dec 29 moves one day to Wed Dec 30). From January onward the cadence is **Monday / Wednesday / Saturday**, 2–3 posts a week, and **every Tuesday and Thursday through at least 16 February, and the rest of February as a buffer, stays clear** in case the series is extended.
 
-Also stay off Growth’s remaining December slots: Mon Dec 21 (Snap), Wed Dec 23 (Shadowless), Mon Dec 28 (KFC), Wed Dec 31 (Illustrator). Skip Dec 24–25 (Christmas) and Jan 1 (New Year’s). Martin Luther King Jr. Day (Mon Jan 18) and Presidents’ Day (Mon Feb 15) are still used for evergreen posts.
+Also stay off Growth’s remaining December slots: Mon Dec 21 (Snap), Wed Dec 23 (Shadowless), Mon Dec 28 (KFC), Wed Dec 31 (Illustrator). Skip Dec 25 (Christmas) and Jan 1 (New Year’s); Thu Dec 24 now carries the N64 overflow post (added Dec 5). Martin Luther King Jr. Day (Mon Jan 18) and Presidents’ Day (Mon Feb 15) are still used for evergreen posts.
 
 ## Affiliate commission tiers
 

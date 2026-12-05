@@ -1,0 +1,54 @@
+{
+ "post": "burger-king-pokemon-gold-cards-1999-value",
+ "name": "bk-gold-cards-all-six-raw",
+ "type": "bar",
+ "title": "All six Burger King gold cards, ungraded",
+ "subtitle": "Median of the 20 most recent eBay sales of each ungraded card, with or without the Poké Ball, via PriceCharting (read Dec 5, 2026).",
+ "unit": "usd",
+ "bars": [
+  {
+   "label": "Poliwhirl",
+   "sublabel": "#61",
+   "value": 16
+  },
+  {
+   "label": "Jigglypuff",
+   "sublabel": "#39",
+   "value": 20
+  },
+  {
+   "label": "Togepi",
+   "sublabel": "",
+   "value": 24
+  },
+  {
+   "label": "Pikachu",
+   "sublabel": "#25",
+   "value": 30
+  },
+  {
+   "label": "Mewtwo",
+   "sublabel": "#150",
+   "value": 30
+  },
+  {
+   "label": "Charizard",
+   "sublabel": "#6",
+   "value": 50,
+   "highlight": true
+  }
+ ],
+ "source": "Source: eBay sold rows on PriceCharting's Burger King pages, read Dec 5, 2026.",
+ "note": "Sales Oct 26–Dec 4, 2026. Lots, graded copies and multi-card listings removed.",
+ "alt": "Bar chart of median eBay sold prices for the six ungraded 1999 Burger King 23K gold-plated Pokémon cards: Poliwhirl $16, Jigglypuff $20, Togepi $24, Pikachu $30, Mewtwo $30, Charizard $50.",
+ "caption": "Original chart by Satoshi Finds, drawn from the dated sales described in this article.",
+ "data_sources": [
+  "https://www.pricecharting.com/game/pokemon-burger-king/poliwhirl-gold-plated-61",
+  "https://www.pricecharting.com/game/pokemon-burger-king/jigglypuff-gold-plated-39",
+  "https://www.pricecharting.com/game/pokemon-burger-king/togepi-gold-plated",
+  "https://www.pricecharting.com/game/pokemon-burger-king/pikachu-gold-plated-25",
+  "https://www.pricecharting.com/game/pokemon-burger-king/mewtwo-gold-plated-150",
+  "https://www.pricecharting.com/game/pokemon-burger-king/charizard-gold-plated-6"
+ ],
+ "png": false
+}
