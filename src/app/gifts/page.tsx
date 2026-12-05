@@ -46,7 +46,7 @@ function GuideCard({ post }: { post: BlogPost }) {
   const credit = imageRights.images.find((image) => image.file === post.heroImage);
   return <article className={styles.guideCard}>
     {post.heroImage ? <Link href={`/blog/${post.slug}`} className={styles.guideImage} aria-label={`Read ${post.title}`}>
-      <Image src={post.heroImage} alt={post.heroAlt || post.title} width={720} height={480} unoptimized loading="lazy" />
+      <Image src={post.heroImage} alt={post.heroAlt || post.title} width={720} height={480} sizes="(max-width: 560px) 100vw, (max-width: 800px) 38vw, (max-width: 1200px) 46vw, 550px" loading="lazy" />
     </Link> : null}
     <div className={styles.guideBody}>
       <p className={styles.eyebrow}>{displayDate(post.updated || post.date)} · {post.minutes} min read</p>

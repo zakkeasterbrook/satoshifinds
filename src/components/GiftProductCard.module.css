@@ -172,6 +172,15 @@
   color: #fffef5;
 }
 
+.card .retailerLink {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  margin-top: 4px;
+  font-size: 1rem;
+  font-weight: 700;
+}
+
 .card .searchNote {
   margin: 10px 0 14px;
   color: #566153;
