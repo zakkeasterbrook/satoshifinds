@@ -6,6 +6,7 @@ import { indexableHubPaths } from "./categories";
 import { getChecklistSets } from "./checklists";
 import { getGiftGuidePosts } from "./gifts.mjs";
 import { files as luffyFiles, researchDate as luffyDate } from "./luffy";
+import { isThinLuffyFile } from "./luffy-thin.mjs";
 import { cards, marketing } from "./pikachu";
 import { getProjects } from "./projects";
 import { isIndexableCount } from "./record-seo.mjs";
@@ -180,7 +181,10 @@ export function buildSitemapEntries(): MetadataRoute.Sitemap {
   }
 
   // Card records have a release date, not a modification date, and share one dataset: no lastmod.
-  for (const slug of luffyFiles().keys()) entries.push(entry(origin, "/luffy-files/cards/" + slug));
+  // Thin records (no printed number) are noindex,follow, so they stay out of the sitemap.
+  for (const [slug, file] of luffyFiles()) {
+    if (!isThinLuffyFile(file)) entries.push(entry(origin, "/luffy-files/cards/" + slug));
+  }
 
   for (const set of getChecklistSets()) {
     entries.push(entry(origin, `/checklists/${encodeURIComponent(set.slug)}`, sourceLastModified(...checklistSource(set.slug))));
