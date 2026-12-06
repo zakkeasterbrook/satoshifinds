@@ -11,11 +11,16 @@ const config: NextConfig = {
   },
   images: {
     // Local files under public/ (including /archive and /_projects) are eligible.
-    // Official pokemontcg.io card scans are allowed for ledger kind official-card-image.
+    // Official pokemontcg.io / scrydex.com card scans are allowed for ledger kind official-card-image.
     remotePatterns: [
       {
         protocol: "https",
         hostname: "images.pokemontcg.io",
+        pathname: "/**",
+      },
+      {
+        protocol: "https",
+        hostname: "images.scrydex.com",
         pathname: "/**",
       },
     ],

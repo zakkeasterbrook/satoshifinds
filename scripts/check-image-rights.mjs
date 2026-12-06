@@ -41,7 +41,7 @@ for (const e of ledger.images) {
   if (validated.has(e)) continue;
   failures.push(...entryProblems(e));
   validated.add(e);
-  // Official identification images may live only at images.pokemontcg.io.
+  // Official identification images may live only at images.pokemontcg.io or images.scrydex.com.
   // Any other ledger entry must have a file under public/.
   if (!isRemoteOfficialCardFile(e) || (e.file && String(e.file).startsWith("/") && !isOfficialPokemonTcgImageSrc(e.file))) {
     if (!fs.existsSync(path.join(process.cwd(), "public", e.file || ""))) {
@@ -52,7 +52,7 @@ for (const e of ledger.images) {
 
 failures.push(...auctionCreditedCountProblems(ledger.images));
 
-// Posts may only embed ledgered images from /images/blog/, or a ledgered official pokemontcg.io card image.
+// Posts may only embed ledgered images from /images/blog/, or a ledgered official card image (pokemontcg.io or scrydex.com).
 const blogDir = path.join(process.cwd(), "content", "blog");
 if (fs.existsSync(blogDir)) {
   for (const name of fs.readdirSync(blogDir).filter((n) => /\.(md|mdx)$/i.test(n))) {

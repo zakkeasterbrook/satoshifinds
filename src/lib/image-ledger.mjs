@@ -66,6 +66,8 @@ export const AUCTION_HOUSE_DOMAINS = [
 export const OFFICIAL_CARD_CREDIT = "Card image: © The Pokémon Company / Nintendo, via pokemontcg.io";
 export const OFFICIAL_CARD_BASIS = "Identification image, official card art";
 export const OFFICIAL_CARD_IMAGE_HOST = "images.pokemontcg.io";
+/** pokemontcg.io serves some sets (for example me55c) from images.scrydex.com. */
+export const OFFICIAL_CARD_IMAGE_HOSTS = [OFFICIAL_CARD_IMAGE_HOST, "images.scrydex.com"];
 export const COLLECTOR_SUBMISSION_GRANT_PLATFORMS = ["site", "x", "instagram", "facebook"];
 /** Same shape as /submit submission ids (submit-core isSubmissionId). */
 export const SUBMISSION_ID = /^[A-Za-z0-9_-]{22}$/;
@@ -114,10 +116,15 @@ export function isAuctionHouseSource(url) {
   return false;
 }
 
+export function officialCardImageHostsLabel() {
+  return OFFICIAL_CARD_IMAGE_HOSTS.map((host) => `https://${host}/…`).join(" or ");
+}
+
 export function isOfficialPokemonTcgImageSrc(url) {
   try {
     const parsed = new URL(url);
-    return parsed.protocol === "https:" && parsed.hostname === OFFICIAL_CARD_IMAGE_HOST && parsed.pathname.length > 1;
+    const host = parsed.hostname.replace(/^www\./i, "").toLowerCase();
+    return parsed.protocol === "https:" && OFFICIAL_CARD_IMAGE_HOSTS.includes(host) && parsed.pathname.length > 1;
   } catch {
     return false;
   }
@@ -172,7 +179,7 @@ export function entryProblems(e = {}) {
     if (e.credit && e.credit !== OFFICIAL_CARD_CREDIT) failures.push(`${file}: credit must be exactly "${OFFICIAL_CARD_CREDIT}".`);
     if (e.caption && e.caption !== OFFICIAL_CARD_CREDIT) failures.push(`${file}: caption must be exactly "${OFFICIAL_CARD_CREDIT}".`);
     if (e.basis && e.basis !== OFFICIAL_CARD_BASIS) failures.push(`${file}: basis must be exactly "${OFFICIAL_CARD_BASIS}".`);
-    if (e.src && !isOfficialPokemonTcgImageSrc(e.src)) failures.push(`${file}: src must be an https://${OFFICIAL_CARD_IMAGE_HOST}/… URL.`);
+    if (e.src && !isOfficialPokemonTcgImageSrc(e.src)) failures.push(`${file}: src must be an ${officialCardImageHostsLabel()} URL.`);
   } else if (e.kind === "collector-submission") {
     need(e, ["webdev_ref", "consent_version", "credit"], failures, file);
     if (e.webdev_ref && !SUBMISSION_ID.test(String(e.webdev_ref))) {
