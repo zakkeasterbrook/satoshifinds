@@ -1,9 +1,9 @@
 import {
-  LICENSE_VERSION, MAX_FILES, MAX_FILE_BYTES, UPLOAD_TYPES, extensionFor, findMetadata, parsePhotoPathname,
+  CONSENT_VERSION, MAX_FILES, cleanExifSummary, cleanFilename, inputType, ACCEPTED_INPUT_TYPES, MAX_FILE_BYTES, UPLOAD_TYPES, extensionFor, findMetadata, parsePhotoPathname,
   sniffType, spamVerdict, storedPhotoMatches, validateFields,
 } from "../../../lib/submit-core.mjs";
 import {
-  type PhotoRecord, type SubmissionMeta, checkReviewToken, clientIp, deleteFiles, durableCount, folder, headFile,
+  type PhotoRecord, type SubmissionMeta, type SubmissionPrivate, checkReviewToken, ipHash, clientIp, deleteFiles, durableCount, folder, headFile,
   isReviewer, issueFormToken, listSubmissionMeta, overMemoryLimit, presignPhotoUpload, readFileBytes, readFormToken,
   readJson, reviewCookie, reviewEnabled, reviewSessionValue, storageMode, streamFile, submissionsEnabled, writeJson,
   writeLocalUpload,
@@ -79,8 +79,13 @@ export async function GET(request: Request) {
   if (!isReviewer(request)) return json({ message: "Enter the review token." }, 401);
 
   if (op === "list") {
-    const metas = await Promise.all((await listSubmissionMeta()).map((p) => readJson<SubmissionMeta>(p)));
-    const submissions = metas.filter((m): m is SubmissionMeta => Boolean(m)).sort((a, b) => b.createdAt.localeCompare(a.createdAt));
+    const metas = await Promise.all((await listSubmissionMeta()).map(async (p) => {
+      const meta = await readJson<SubmissionMeta>(p);
+      if (!meta) return null;
+      const contact = await readJson<SubmissionPrivate>(p.replace(/meta\.json$/, "private.json"));
+      return { ...meta, private: contact };
+    }));
+    const submissions = metas.filter((m): m is NonNullable<typeof m> => Boolean(m)).sort((a, b) => b.createdAt.localeCompare(a.createdAt));
     return json({ submissions });
   }
 
@@ -158,6 +163,7 @@ export async function POST(request: Request) {
 
     // Verify every stored file: size, type, real format, and no leftover metadata.
     const photos: PhotoRecord[] = [];
+    const privatePhotos: SubmissionPrivate["photos"] = [];
     const paths = [...seen];
     for (const photo of photosIn) {
       const pathname = String(photo.pathname);
@@ -169,11 +175,30 @@ export async function POST(request: Request) {
         return json({ message: "We couldn't verify one of the photos (it may still carry location or camera data). Please try again in a current browser." }, 400);
       }
       photos.push({ pathname, kind: String(photo.kind), contentType: info.contentType, size: info.size });
+      const originalType = inputType({ name: cleanFilename(photo.originalFilename), type: String(photo.originalType || "") });
+      privatePhotos.push({
+        pathname, originalFilename: cleanFilename(photo.originalFilename),
+        originalType: ACCEPTED_INPUT_TYPES.includes(originalType) ? originalType : "",
+        convertedToJpeg: photo.convertedToJpeg === true, exif: cleanExifSummary(photo.exif),
+      });
     }
 
     const now = new Date().toISOString();
-    const meta: SubmissionMeta = { id: form.id, status: "pending", createdAt: now, updatedAt: now, licenseVersion: LICENSE_VERSION, ...data, photos };
+    const meta: SubmissionMeta = {
+      schema: "sf-submission/1", id: form.id, status: "pending", createdAt: now, updatedAt: now,
+      consentVersion: CONSENT_VERSION, grants: data.grants, showCertNumber: data.showCertNumber,
+      publicDisplayName: data.publicDisplayName, category: data.category, itemName: data.itemName,
+      setOrYear: data.setOrYear, grader: data.grader, grade: data.grade,
+      ...(data.showCertNumber ? { certNumber: data.cert } : {}),
+      lowPop: data.lowPop, story: data.story, photos,
+    };
+    const contact: SubmissionPrivate = {
+      schema: "sf-submission-private/1", id: form.id, createdAt: now, email: data.email, certNumber: data.cert,
+      photos: privatePhotos, ipHash: ipHash(ip),
+    };
     try {
+      // private.json first, so a meta.json (what the queue lists) always has its contact record.
+      await writeJson(`${folder}/${form.id}/private.json`, contact, false);
       await writeJson(metaPath, meta, false);
     } catch {
       return json({ message: "This submission was already received." }, 409);

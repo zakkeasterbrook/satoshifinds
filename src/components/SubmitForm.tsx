@@ -6,6 +6,7 @@ import {
   ACCEPTED_INPUT_TYPES, CATEGORIES, GRADERS, LIMITS, LOW_POP, MAX_FILES, PHOTO_KINDS, checkInputFile,
   photoPathname, validateFields, validatePhotos,
 } from "../lib/submit-core.mjs";
+import { CONSENT_TEXT, PLATFORMS } from "../lib/submit-consent.mjs";
 import styles from "../app/submit/submit.module.css";
 
 type Picked = { key: string; file: File; kind: string; preview: string };
@@ -80,7 +81,7 @@ export default function SubmitForm({ enabled }: { enabled: boolean }) {
       const session = await begin();
       if (!session) throw new Error(closed ? "Submissions open soon." : "We couldn't start your submission. Reload the page and try again.");
       const { preparePhoto } = await import("../lib/submit-client");
-      const uploaded: Array<{ pathname: string; kind: string }> = [];
+      const uploaded: Array<Record<string, unknown>> = [];
       for (const [index, photo] of photos.entries()) {
         setStatus(`Removing location data from photo ${index + 1} of ${photos.length}…`);
         const ready = await preparePhoto(photo.file);
@@ -91,14 +92,14 @@ export default function SubmitForm({ enabled }: { enabled: boolean }) {
           const response = await fetch(`/api/submit?op=upload&pathname=${encodeURIComponent(pathname)}`, { method: "PUT", body: ready.blob, headers: { "x-client-payload": clientPayload, "content-type": ready.type } });
           const reply = await response.json();
           if (!response.ok) throw new Error(reply.message || "Upload failed.");
-          uploaded.push({ pathname: reply.pathname, kind: photo.kind });
+          uploaded.push({ pathname: reply.pathname, kind: photo.kind, ...ready.record });
         } else {
           const { uploadPresigned } = await import("@vercel/blob/client");
           const result = await uploadPresigned(pathname, ready.blob, {
             access: "private", handleUploadUrl: "/api/submit?op=upload", clientPayload, contentType: ready.type,
             onUploadProgress: ({ percentage }) => setStatus(`Uploading photo ${index + 1} of ${photos.length}… ${Math.round(percentage)}%`),
           });
-          uploaded.push({ pathname: result.pathname, kind: photo.kind });
+          uploaded.push({ pathname: result.pathname, kind: photo.kind, ...ready.record });
         }
       }
       setStatus("Sending your details…");
@@ -229,7 +230,7 @@ export default function SubmitForm({ enabled }: { enabled: boolean }) {
           <input id="cert" name="cert" maxLength={LIMITS.cert} inputMode="text" autoComplete="off" onChange={(e) => setHasCert(Boolean(e.currentTarget.value.trim()))} aria-describedby={describe("cert", "cert-hint")} aria-invalid={Boolean(errors.cert) || undefined} />
           <p className={styles.hint} id="cert-hint">Helps us verify the slab. We never publish it unless you tick the box below.</p>
           {fieldError("cert")}
-          <label className={styles.check}><input type="checkbox" name="showCertPublicly" disabled={!hasCert} /> OK to show the cert number publicly</label>
+          <label className={styles.check}><input type="checkbox" name="showCertNumber" disabled={!hasCert} /> {CONSENT_TEXT.showCertNumber}</label>
         </div>
         <fieldset className={styles.inline}>
           <legend>Is it low pop?</legend>
@@ -247,10 +248,10 @@ export default function SubmitForm({ enabled }: { enabled: boolean }) {
       <fieldset className={styles.group}>
         <legend>About you</legend>
         <div className={styles.field}>
-          <label htmlFor="credit">Credit name or handle</label>
-          <input id="credit" name="credit" maxLength={LIMITS.credit} placeholder="How we should credit you, e.g. @yourhandle" aria-describedby={describe("credit", "credit-hint")} />
-          <p className={styles.hint} id="credit-hint">Leave blank to be credited as “a Satoshi Finds reader”.</p>
-          {fieldError("credit")}
+          <label htmlFor="publicDisplayName">Public display name <span className={styles.req}>(required)</span></label>
+          <input id="publicDisplayName" name="publicDisplayName" required maxLength={LIMITS.publicDisplayName} placeholder="e.g. @yourhandle or a nickname" autoComplete="nickname" aria-describedby={describe("publicDisplayName", "publicDisplayName-hint")} aria-invalid={Boolean(errors.publicDisplayName) || undefined} />
+          <p className={styles.hint} id="publicDisplayName-hint">The only name we use when crediting you. It doesn&apos;t need to be your real name.</p>
+          {fieldError("publicDisplayName")}
         </div>
         <div className={styles.field}>
           <label htmlFor="email">Email <span className={styles.req}>(required)</span></label>
@@ -265,10 +266,16 @@ export default function SubmitForm({ enabled }: { enabled: boolean }) {
         <div className={styles.field}>
           <label className={styles.check}>
             <input type="checkbox" name="license" required aria-invalid={Boolean(errors.license) || undefined} aria-describedby={describe("license")} />
-            <span>I own these photos and grant Satoshi Finds a non-exclusive, perpetual, royalty-free license to publish them on satoshifinds.org and its social accounts with credit. <Link href="/submit/terms">Read the full terms</Link>.</span>
+            <span>{CONSENT_TEXT.site} <span className={styles.req}>(required)</span> <Link href="/submit/terms">Read the full terms</Link>.</span>
           </label>
           {fieldError("license")}
         </div>
+        <fieldset className={styles.inline}>
+          <legend>{CONSENT_TEXT.platformsIntro} <span className={styles.optional}>(optional, each one separate)</span></legend>
+          {PLATFORMS.map((platform) => (
+            <label key={platform} className={styles.radio}><input type="checkbox" name={`grant${platform === "x" ? "X" : platform[0].toUpperCase() + platform.slice(1)}`} /> {CONSENT_TEXT[platform]}</label>
+          ))}
+        </fieldset>
       </fieldset>
 
       <p className={styles.promise}>{NO_PROMISES} There are no paid promotions or guaranteed features.</p>

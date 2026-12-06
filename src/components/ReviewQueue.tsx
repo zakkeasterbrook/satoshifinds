@@ -5,11 +5,14 @@ import { CATEGORIES, GRADERS, LOW_POP, PHOTO_KINDS, labelFor } from "../lib/subm
 import styles from "../app/submit/submit.module.css";
 
 type Photo = { pathname: string; kind: string; contentType: string; size: number };
+type Exif = { make?: string; model?: string; software?: string; dateTimeOriginal?: string; dateTime?: string; hadGps: boolean } | null;
 type Submission = {
-  id: string; status: "pending" | "approved" | "rejected"; createdAt: string; updatedAt: string;
-  category: string; itemName: string; setOrYear: string; grader: string; grade: string; cert: string;
-  showCertPublicly: boolean; lowPop: string; story: string; credit: string; email: string; photos: Photo[];
+  id: string; status: "pending" | "approved" | "rejected"; createdAt: string; updatedAt: string; consentVersion: string;
+  grants: { site: boolean; x: boolean; instagram: boolean; facebook: boolean }; showCertNumber: boolean; publicDisplayName: string;
+  category: string; itemName: string; setOrYear: string; grader: string; grade: string; lowPop: string; story: string; photos: Photo[];
+  private?: { email: string; certNumber: string; photos: Array<{ pathname: string; originalFilename: string; convertedToJpeg: boolean; exif: Exif }> } | null;
 };
+const exifLine = (exif: Exif) => !exif ? "no camera data" : [[exif.make, exif.model].filter(Boolean).join(" "), exif.software, exif.dateTimeOriginal || exif.dateTime, exif.hadGps ? "GPS removed" : ""].filter(Boolean).join(" · ") || "no camera data";
 type Filter = "pending" | "approved" | "rejected" | "all";
 
 const fileUrl = (pathname: string) => `/api/submit?op=file&path=${encodeURIComponent(pathname)}`;
@@ -54,7 +57,7 @@ export default function ReviewQueue() {
     const response = await fetch("/api/submit?op=status", { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ id, status }) });
     if (!response.ok) { setMessage("Couldn't update that submission. Try again."); return; }
     const { submission } = await response.json();
-    setItems((current) => current.map((item) => item.id === id ? submission : item));
+    setItems((current) => current.map((item) => item.id === id ? { ...submission, private: item.private } : item));
     setMessage(`Marked “${submission.itemName}” as ${status}.`);
   }
 
@@ -100,24 +103,30 @@ export default function ReviewQueue() {
             <p className={styles.hint}>{labelFor(CATEGORIES, item.category)} · received {when(item.createdAt)}</p>
           </header>
           <ul className={styles.thumbs}>
-            {item.photos.map((photo) => (
+            {item.photos.map((photo) => {
+              const extra = item.private?.photos.find((p) => p.pathname === photo.pathname);
+              return (
               <li key={photo.pathname}>
                 <a href={fileUrl(photo.pathname)} target="_blank" rel="noopener noreferrer">
                   {/* eslint-disable-next-line @next/next/no-img-element */}
                   <img src={fileUrl(photo.pathname)} alt={`${labelFor(PHOTO_KINDS, photo.kind)} photo of ${item.itemName}`} loading="lazy" width={160} height={160} />
                 </a>
-                <small>{labelFor(PHOTO_KINDS, photo.kind)} · {(photo.size / 1024 / 1024).toFixed(1)} MB</small>
+                <small>{labelFor(PHOTO_KINDS, photo.kind)} · {(photo.size / 1024 / 1024).toFixed(1)} MB{extra?.convertedToJpeg ? " · HEIC→JPEG" : ""}</small>
+                {extra ? <small title={extra.originalFilename}>{exifLine(extra.exif)}</small> : null}
               </li>
-            ))}
+              );
+            })}
           </ul>
           <dl className={styles.details}>
             <dt>Category</dt><dd>{labelFor(CATEGORIES, item.category)}</dd>
             {item.setOrYear ? <><dt>Set or year</dt><dd>{item.setOrYear}</dd></> : null}
             <dt>Grade</dt><dd>{labelFor(GRADERS, item.grader)}{item.grade ? ` ${item.grade}` : ""}</dd>
-            {item.cert ? <><dt>Cert #</dt><dd>{item.cert} <em>({item.showCertPublicly ? "OK to show publicly" : "private, do not publish"})</em></dd></> : null}
+            {item.private?.certNumber ? <><dt>Cert #</dt><dd>{item.private.certNumber} <em>({item.showCertNumber ? "OK to show publicly" : "private, blur and do not publish"})</em></dd></> : null}
             <dt>Low pop</dt><dd>{labelFor(LOW_POP, item.lowPop)}</dd>
-            <dt>Credit</dt><dd>{item.credit || "a Satoshi Finds reader"}</dd>
-            <dt>Email</dt><dd>{item.email} <em>(follow-up only, never publish)</em></dd>
+            <dt>Credit as</dt><dd>{item.publicDisplayName}</dd>
+            <dt>May publish on</dt><dd>{(["site", "x", "instagram", "facebook"] as const).filter((k) => item.grants?.[k]).map((k) => ({ site: "satoshifinds.org", x: "X", instagram: "Instagram", facebook: "Facebook" })[k]).join(", ") || "nowhere"}</dd>
+            <dt>Email</dt><dd>{item.private?.email || "missing"} <em>(follow-up only, never publish)</em></dd>
+            <dt>Ref</dt><dd><code>{item.id}</code> <em>(consent {item.consentVersion})</em></dd>
             {item.story ? <><dt>Story</dt><dd className={styles.story}>{item.story}</dd></> : null}
           </dl>
           <div className={styles.actions}>

@@ -4,8 +4,9 @@ import { readFileSync } from "node:fs";
 import {
   CATEGORIES, GRADERS, MAX_FILE_BYTES, MIN_SECONDS_TO_SUBMIT, checkInputFile, findMetadata, inputType,
   parsePhotoPathname, photoPathname, spamVerdict, storedPhotoMatches, stripMetadata, submissionsFolder,
-  validateFields, validatePhotos,
+  validateFields, validatePhotos, readExifSummary, cleanExifSummary,
 } from "../src/lib/submit-core.mjs";
+import { CONSENT_TEXT, CONSENT_VERSION } from "../src/lib/submit-consent.mjs";
 
 const fixture = (name) => new Uint8Array(readFileSync(new URL(`./fixtures/submit/${name}`, import.meta.url)));
 const has = (bytes, text) => Buffer.from(bytes).includes(Buffer.from(text));
@@ -14,7 +15,7 @@ try { sharp = (await import("sharp")).default; } catch { /* optional */ }
 
 const valid = {
   category: "trading-card", itemName: "1999 Base Set Charizard", setOrYear: "Base Set 1999", grader: "psa", grade: "9",
-  cert: "12345678", lowPop: "unsure", story: "Pulled it in 1999.", credit: "@collector", email: "Someone@Example.com", license: "on",
+  cert: "12345678", lowPop: "unsure", story: "Pulled it in 1999.", publicDisplayName: "@collector", email: "Someone@Example.com", license: "on",
 };
 
 test("category is required and limited to the listed options", () => {
@@ -28,9 +29,9 @@ test("grader is generic and cert stays private unless opted in", () => {
   assert.deepEqual(GRADERS.map((g) => g.label), ["Raw/ungraded", "PSA", "BGS", "CGC", "SGC", "WATA", "VGA", "AFA", "Other"]);
   const result = validateFields(valid);
   assert.equal(result.ok, true);
-  assert.equal(result.data.showCertPublicly, false);
-  assert.equal(validateFields({ ...valid, showCertPublicly: "on" }).data.showCertPublicly, true);
-  assert.equal(validateFields({ ...valid, cert: "", showCertPublicly: "on" }).data.showCertPublicly, false);
+  assert.equal(result.data.showCertNumber, false);
+  assert.equal(validateFields({ ...valid, showCertNumber: "on" }).data.showCertNumber, true);
+  assert.equal(validateFields({ ...valid, cert: "", showCertNumber: "on" }).data.showCertNumber, false);
   assert.equal(validateFields({ ...valid, grader: "beckett-ish" }).ok, false);
   assert.equal(validateFields({ ...valid, grader: undefined }).data.grader, "raw");
   assert.ok(validateFields({ ...valid, cert: "<script>" }).errors.cert);
@@ -76,12 +77,14 @@ test("upload pathnames stay inside the submission folder and never touch the new
   }
   const id = "AbCdEfGhIjKlMnOpQrStUv";
   const path = photoPathname("submissions", id, 0, "front", "image/jpeg");
-  assert.equal(path, `submissions/${id}/00-front.jpg`);
+  assert.equal(path, `submissions/${id}/originals/00-front.jpg`);
   assert.deepEqual(parsePhotoPathname("submissions", id, path), { index: 0, kind: "front", ext: "jpg" });
   assert.equal(parsePhotoPathname("submissions", id, `submissions/${id}/../subscribers/x.json`), null);
   assert.equal(parsePhotoPathname("submissions", id, `submissions/${id}/meta.json`), null);
-  assert.equal(parsePhotoPathname("submissions", id, `submissions/${id}/08-front.jpg`), null);
-  assert.ok(storedPhotoMatches("submissions", id, `submissions/${id}/03-label-Xy12AbCd.png`));
+  assert.equal(parsePhotoPathname("submissions", id, `submissions/${id}/originals/08-front.jpg`), null);
+  assert.equal(parsePhotoPathname("submissions", id, `submissions/${id}/private.json`), null);
+  assert.ok(storedPhotoMatches("submissions", id, `submissions/${id}/originals/03-label-Xy12AbCd.png`));
+  assert.equal(storedPhotoMatches("submissions", id, `submissions/${id}/03-label.png`), null);
   assert.equal(storedPhotoMatches("submissions", id, `subscribers/${id}/03-label.png`), null);
 });
 
@@ -122,4 +125,28 @@ test("findMetadata flags data appended after the JPEG end marker", () => {
   padded.set(bytes);
   assert.ok(findMetadata(padded).includes("trailing-data"));
   assert.throws(() => stripMetadata(new Uint8Array([1, 2, 3, 4])), /Unsupported/);
+});
+
+test("public display name is required and per-platform grants are separate", () => {
+  assert.ok(validateFields({ ...valid, publicDisplayName: "" }).errors.publicDisplayName);
+  assert.match(validateFields({ ...valid, publicDisplayName: "me@example.com" }).errors.publicDisplayName, /not an email/);
+  assert.deepEqual(validateFields(valid).data.grants, { site: true, x: false, instagram: false, facebook: false });
+  assert.deepEqual(validateFields({ ...valid, grantX: "on", grantFacebook: "on" }).data.grants, { site: true, x: true, instagram: false, facebook: true });
+  assert.equal(validateFields({ ...valid, license: "" }).data.grants.site, false);
+});
+
+test("consent text is versioned in one place", () => {
+  assert.match(CONSENT_VERSION, /^sf-submit-consent-\d{4}-\d{2}-\d{2}\.\d+$/);
+  assert.match(CONSENT_TEXT.site, /non-exclusive, perpetual, worldwide, royalty-free/);
+  assert.match(CONSENT_TEXT.site, /satoshifinds\.org/);
+});
+
+test("EXIF summary keeps camera details for review but never GPS values", () => {
+  const summary = readExifSummary(fixture("gps-sample.jpg"));
+  assert.equal(summary.make, "TestCam");
+  assert.equal(summary.model, "Model X");
+  assert.equal(summary.hadGps, true);
+  assert.ok(!JSON.stringify(summary).includes("41"), "no coordinates");
+  assert.deepEqual(cleanExifSummary({ make: "A\u0000B", lat: 41.1, hadGps: "yes" }), { make: "AB", hadGps: false });
+  assert.equal(readExifSummary(stripMetadata(fixture("gps-sample.jpg")).bytes)?.make, undefined);
 });

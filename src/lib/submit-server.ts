@@ -3,7 +3,7 @@ import { mkdir, readdir, readFile, rm, stat, writeFile } from "node:fs/promises"
 import path from "node:path";
 import { del, get, head, issueSignedToken, list, presignUrl, put } from "@vercel/blob";
 import { reviewEnabled, reviewToken, storageMode, submissionsEnabled } from "./submit-config";
-import { FORM_TOKEN_TTL_MS, MAX_FILE_BYTES, isSubmissionId, submissionsFolder, type SubmissionFields } from "./submit-core.mjs";
+import { FORM_TOKEN_TTL_MS, MAX_FILE_BYTES, isSubmissionId, submissionsFolder, type ExifSummary, type PlatformGrants } from "./submit-core.mjs";
 
 /**
  * Storage for photo submissions. Production reuses the project's existing
@@ -17,13 +17,39 @@ import { FORM_TOKEN_TTL_MS, MAX_FILE_BYTES, isSubmissionId, submissionsFolder, t
 
 export type PhotoRecord = { pathname: string; kind: string; contentType: string; size: number };
 export type SubmissionStatus = "pending" | "approved" | "rejected";
-export type SubmissionMeta = SubmissionFields & {
+
+/** submissions/<id>/meta.json: the review record. Never holds contact details. */
+export type SubmissionMeta = {
+  schema: "sf-submission/1";
   id: string;
   status: SubmissionStatus;
   createdAt: string;
   updatedAt: string;
-  licenseVersion: string;
+  consentVersion: string;
+  grants: PlatformGrants;
+  showCertNumber: boolean;
+  publicDisplayName: string;
+  category: string;
+  itemName: string;
+  setOrYear: string;
+  grader: string;
+  grade: string;
+  /** Present only when showCertNumber is true. */
+  certNumber?: string;
+  lowPop: string;
+  story: string;
   photos: PhotoRecord[];
+};
+
+/** submissions/<id>/private.json: contact and verification data. Reviewer-only. */
+export type SubmissionPrivate = {
+  schema: "sf-submission-private/1";
+  id: string;
+  createdAt: string;
+  email: string;
+  certNumber: string;
+  photos: Array<{ pathname: string; originalFilename: string; originalType: string; convertedToJpeg: boolean; exif: ExifSummary | null }>;
+  ipHash: string;
 };
 
 export const folder = submissionsFolder(process.env.VERCEL_ENV);

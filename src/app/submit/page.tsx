@@ -24,8 +24,8 @@ export default function SubmitPage() {
         <p className={styles.promise}>No promises: Satoshi reviews every submission and writes up the ones that stand out. There are no paid promotions or guaranteed features.</p>
         <ul className={styles.facts}>
           <li><strong>Private until approved.</strong> Uploads go to a private review queue. Nothing appears on the site until we choose to feature it.</li>
-          <li><strong>Location data removed.</strong> Your browser strips GPS and camera data from each photo before it uploads.</li>
-          <li><strong>You keep ownership.</strong> You grant us a license to publish with credit. <Link href="/submit/terms">Read the terms</Link>.</li>
+          <li><strong>Location data removed.</strong> Your browser strips GPS and other hidden metadata from each photo before it uploads.</li>
+          <li><strong>You keep ownership.</strong> You grant us a license to publish on the site with credit, and choose each social platform separately. <Link href="/submit/terms">Read the terms</Link>.</li>
         </ul>
       </header>
 

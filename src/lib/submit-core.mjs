@@ -6,7 +6,7 @@ export const MAX_FILE_BYTES = 25 * 1024 * 1024;
 export const MAX_FILES = 8;
 export const MIN_SECONDS_TO_SUBMIT = 5;
 export const FORM_TOKEN_TTL_MS = 2 * 60 * 60 * 1000;
-export const LICENSE_VERSION = "2026-12-05";
+export { CONSENT_VERSION } from "./submit-consent.mjs";
 
 export const CATEGORIES = [
   { id: "trading-card", label: "Trading card" },
@@ -45,7 +45,7 @@ export const ACCEPTED_INPUT_TYPES = ["image/jpeg", "image/png", "image/webp", "i
 export const UPLOAD_TYPES = ["image/jpeg", "image/png", "image/webp"];
 const EXT = { "image/jpeg": "jpg", "image/png": "png", "image/webp": "webp" };
 
-export const LIMITS = { itemName: 140, setOrYear: 120, grade: 40, cert: 40, story: 4000, credit: 80, email: 254 };
+export const LIMITS = { itemName: 140, setOrYear: 120, grade: 40, cert: 40, story: 4000, publicDisplayName: 60, email: 254, filename: 200 };
 
 const ids = (list) => new Set(list.map((item) => item.id));
 const categoryIds = ids(CATEGORIES);
@@ -72,13 +72,13 @@ export function isSubmissionId(value) {
 
 /** Pathname the browser asks to upload to (Blob then adds a random suffix). */
 export function photoPathname(folder, id, index, kind, type) {
-  return `${folder}/${id}/${String(index).padStart(2, "0")}-${kind}.${extensionFor(type)}`;
+  return `${folder}/${id}/originals/${String(index).padStart(2, "0")}-${kind}.${extensionFor(type)}`;
 }
 
 /** Validates the requested upload pathname; returns {index, kind, ext} or null. */
 export function parsePhotoPathname(folder, id, pathname) {
   if (typeof pathname !== "string" || !isSubmissionId(id)) return null;
-  const prefix = `${folder}/${id}/`;
+  const prefix = `${folder}/${id}/originals/`;
   if (!pathname.startsWith(prefix)) return null;
   const match = /^(\d{2})-(front|back|label|closeup)\.(jpg|png|webp)$/.exec(pathname.slice(prefix.length));
   if (!match) return null;
@@ -90,7 +90,7 @@ export function parsePhotoPathname(folder, id, pathname) {
 /** A stored pathname: the requested one plus Blob's random suffix before the extension. */
 export function storedPhotoMatches(folder, id, pathname) {
   if (typeof pathname !== "string" || !isSubmissionId(id)) return null;
-  const prefix = `${folder}/${id}/`;
+  const prefix = `${folder}/${id}/originals/`;
   if (!pathname.startsWith(prefix)) return null;
   const match = /^(\d{2})-(front|back|label|closeup)(?:-[A-Za-z0-9]{1,40})?\.(jpg|png|webp)$/.exec(pathname.slice(prefix.length));
   if (!match || Number(match[1]) >= MAX_FILES) return null;
@@ -123,12 +123,14 @@ export function validateFields(input) {
   data.category = String(src.category ?? "");
   if (!categoryIds.has(data.category)) errors.category = "Choose a category.";
 
-  for (const field of ["itemName", "setOrYear", "grade", "story", "credit"]) {
+  for (const field of ["itemName", "setOrYear", "grade", "story", "publicDisplayName"]) {
     const { value, tooLong } = text(src[field], LIMITS[field]);
     data[field] = value;
     if (tooLong) errors[field] = `Keep this under ${LIMITS[field]} characters.`;
   }
   if (!data.itemName) errors.itemName = "Tell us what the item is.";
+  if (!data.publicDisplayName) errors.publicDisplayName = "Add the name or handle we should credit.";
+  else if (/@[^\s@]+\.[^\s@]+/.test(data.publicDisplayName)) errors.publicDisplayName = "Use a name or handle, not an email address.";
 
   data.grader = String(src.grader || "raw");
   if (!graderIds.has(data.grader)) errors.grader = "Choose a grader, or Raw/ungraded.";
@@ -137,7 +139,7 @@ export function validateFields(input) {
   data.cert = cert.value;
   if (cert.tooLong) errors.cert = `Keep this under ${LIMITS.cert} characters.`;
   else if (data.cert && !/^[A-Za-z0-9][A-Za-z0-9 .\-/]*$/.test(data.cert)) errors.cert = "Use letters, numbers, spaces and dashes only.";
-  data.showCertPublicly = Boolean(data.cert) && truthy(src.showCertPublicly);
+  data.showCertNumber = Boolean(data.cert) && truthy(src.showCertNumber);
 
   data.lowPop = String(src.lowPop || "unsure");
   if (!lowPopIds.has(data.lowPop)) errors.lowPop = "Choose yes, no or not sure.";
@@ -148,6 +150,7 @@ export function validateFields(input) {
 
   data.license = truthy(src.license);
   if (!data.license) errors.license = "Please confirm you own the photos and accept the license.";
+  data.grants = { site: data.license, x: truthy(src.grantX), instagram: truthy(src.grantInstagram), facebook: truthy(src.grantFacebook) };
 
   return { ok: Object.keys(errors).length === 0, errors, data };
 }
@@ -418,4 +421,81 @@ export function findMetadata(bytes) {
     }
   } else issues.add("unknown-format");
   return [...issues];
+}
+
+/* ------------------------------------------------------------------ */
+/* EXIF summary (read before stripping; never includes GPS values)     */
+/* ------------------------------------------------------------------ */
+
+function tiffSummary(tiff) {
+  const little = tiff[0] === 0x49 && tiff[1] === 0x49;
+  if (!little && !(tiff[0] === 0x4d && tiff[1] === 0x4d)) return null;
+  const u16 = (o) => (o >= 0 && o + 2 <= tiff.length ? (little ? tiff[o] | (tiff[o + 1] << 8) : (tiff[o] << 8) | tiff[o + 1]) : -1);
+  const u32 = (o) => (o >= 0 && o + 4 <= tiff.length ? (little ? (tiff[o] | (tiff[o + 1] << 8) | (tiff[o + 2] << 16)) + tiff[o + 3] * 0x1000000 : tiff[o] * 0x1000000 + ((tiff[o + 1] << 16) | (tiff[o + 2] << 8) | tiff[o + 3])) : -1);
+  const read = (ifd) => {
+    const out = new Map();
+    const count = u16(ifd);
+    for (let i = 0; i < Math.min(Math.max(count, 0), 500); i++) {
+      const entry = ifd + 2 + i * 12;
+      const tag = u16(entry); const type = u16(entry + 2); const n = u32(entry + 4);
+      if (type === 2 && n > 0 && n < 256) {
+        const start = n <= 4 ? entry + 8 : u32(entry + 8);
+        if (start >= 0 && start + n <= tiff.length) out.set(tag, ascii(tiff, start, n).replace(/\u0000+$/, "").trim().slice(0, 120));
+      } else if (type === 4 || type === 3) out.set(tag, type === 3 ? u16(entry + 8) : u32(entry + 8));
+    }
+    return out;
+  };
+  const ifd0 = read(u32(4));
+  const exif = typeof ifd0.get(0x8769) === "number" ? read(ifd0.get(0x8769)) : new Map();
+  const str = (v) => (typeof v === "string" && v ? v : undefined);
+  return {
+    make: str(ifd0.get(0x010f)), model: str(ifd0.get(0x0110)), software: str(ifd0.get(0x0131)),
+    dateTime: str(ifd0.get(0x0132)), dateTimeOriginal: str(exif.get(0x9003)), hadGps: ifd0.has(0x8825),
+  };
+}
+
+/** Camera make/model/software/dates and whether GPS was present. GPS coordinates are never read. */
+export function readExifSummary(bytes) {
+  const type = sniffType(bytes);
+  try {
+    if (type === "image/jpeg") {
+      let found = null;
+      walkJpeg(bytes, (marker, start, stop, payloadStart) => {
+        const payload = bytes.subarray(payloadStart, stop);
+        if (!found && marker === 0xe1 && ascii(payload, 0, 6) === "Exif\u0000\u0000") found = tiffSummary(payload.subarray(6));
+      });
+      return found;
+    }
+    if (type === "image/png" || type === "image/webp") {
+      let i = type === "image/png" ? 8 : 12;
+      while (i + 8 <= bytes.length) {
+        const png = type === "image/png";
+        const size = png ? ((bytes[i] << 24) >>> 0) + (bytes[i + 1] << 16) + (bytes[i + 2] << 8) + bytes[i + 3] : bytes[i + 4] | (bytes[i + 5] << 8) | (bytes[i + 6] << 16) | (bytes[i + 7] * 0x1000000);
+        const name = png ? ascii(bytes, i + 4, 4) : ascii(bytes, i, 4);
+        if (name === "eXIf" || name === "EXIF") {
+          let tiff = bytes.subarray(i + 8, i + 8 + size);
+          if (ascii(tiff, 0, 6) === "Exif\u0000\u0000") tiff = tiff.subarray(6);
+          return tiffSummary(tiff);
+        }
+        i += png ? 12 + size : 8 + size + (size & 1);
+      }
+    }
+  } catch { /* unreadable EXIF is reported as none */ }
+  return null;
+}
+
+/** Cleans a client-sent EXIF summary before it is stored. */
+export function cleanExifSummary(value) {
+  if (!value || typeof value !== "object") return null;
+  const out = {};
+  for (const key of ["make", "model", "software", "dateTime", "dateTimeOriginal"]) {
+    const v = value[key];
+    if (typeof v === "string" && v.trim()) out[key] = v.replace(/[\u0000-\u001F\u007F]/g, "").trim().slice(0, 120);
+  }
+  out.hadGps = value.hadGps === true;
+  return out;
+}
+
+export function cleanFilename(value) {
+  return String(value ?? "").replace(/[\u0000-\u001F\u007F/\\]/g, "").trim().slice(0, LIMITS.filename);
 }
