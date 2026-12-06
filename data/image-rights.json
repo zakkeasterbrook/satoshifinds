@@ -8152,6 +8152,72 @@
         "https://www.pricecharting.com/game/pokemon-base-set/charizard-shadowless-4",
         "https://www.pricecharting.com/game/pokemon-base-set/charizard-1st-edition-4"
       ]
+    },
+    {
+      "file": "/images/blog/gold-star-pokemon-market-after-296k-charizard-sale/gold-star-charizard-grade-ladder-goldin.svg",
+      "kind": "original",
+      "post": "gold-star-pokemon-market-after-296k-charizard-sale",
+      "title": "Gold Star Charizard at Goldin: three grades, three different copies",
+      "author": "Satoshi Finds",
+      "author_url": "https://satoshifinds.org",
+      "source_url": "",
+      "license": "Original work by Satoshi Finds",
+      "license_url": "",
+      "checked": "2026-12-06",
+      "sha256": "525f41766be61f0930ab0d60d221b1ae4c98611f83fac03dab05174cbc02444a",
+      "changes": "none",
+      "alt": "Bar chart of three Goldin sales of the 2006 Dragon Frontiers Gold Star Charizard, premium included: PSA 10 $296,188 on Nov 29, 2026; CGC Gem Mint 10 $30,805 on Mar 29, 2026; BGS 8.5 $7,320 on Nov 29, 2026.",
+      "caption": "Original chart by Satoshi Finds from the three Goldin lot pages linked in this article. Different copies, graders and dates.",
+      "subject_note": "Original diagram or chart drawn from scratch by Satoshi Finds. Contains no card art, logos or third-party images.",
+      "data_sources": [
+        "https://goldin.co/item/2006-pokemon-ex-dragon-frontiers-gold-star-holo-100-charizard-psa-gem7jyze",
+        "https://goldin.co/item/2006-pokemon-ex-dragon-frontiers-gold-star-holo-100-charizard-cgc-gemtn32d",
+        "https://goldin.co/item/2006-pokemon-ex-dragon-frontiers-gold-star-holo-100-charizard-delta-spq8lua"
+      ]
+    },
+    {
+      "file": "/images/blog/gold-star-pokemon-market-after-296k-charizard-sale/gold-star-psa-10-counts.svg",
+      "kind": "original",
+      "post": "gold-star-pokemon-market-after-296k-charizard-sale",
+      "title": "PSA 10 counts for four Gold Star cards",
+      "author": "Satoshi Finds",
+      "author_url": "https://satoshifinds.org",
+      "source_url": "",
+      "license": "Original work by Satoshi Finds",
+      "license_url": "",
+      "checked": "2026-12-06",
+      "sha256": "26866636cdefabcdd4140c67e2b80338fb674c002d18de536a1679b72b9ecb3a",
+      "changes": "none",
+      "alt": "Bar chart of reported PSA 10 counts: Gold Star Charizard 98 (Card Ladder, Dec 2, 2026), Mudkip 42 (Goldin, Oct 25, 2026), Torchic 19 (Dork and The Pack Report, Sep 2026).",
+      "caption": "Original chart by Satoshi Finds from the dated population figures cited in this article.",
+      "subject_note": "Original diagram or chart drawn from scratch by Satoshi Finds. Contains no card art, logos or third-party images.",
+      "data_sources": [
+        "https://www.cardladder.com/card/FGTFsOThM5yL6DcR6c9T",
+        "https://goldin.co/item/2004-pokemon-ex-team-rocket-returns-gold-star-holo-107-mudkip-psa-gemaproi",
+        "https://readdork.com/gaming/torchic-gold-star-pokemon-card-auction-2-7-million-c788adbd71"
+      ]
+    },
+    {
+      "file": "/images/blog/gold-star-pokemon-market-after-296k-charizard-sale/gold-star-charizard-goldin-grade-card.png",
+      "kind": "original",
+      "post": "gold-star-pokemon-market-after-296k-charizard-sale",
+      "title": "Gold Star Charizard Goldin grade card",
+      "author": "Satoshi Finds",
+      "author_url": "https://satoshifinds.org",
+      "source_url": "",
+      "license": "Original work by Satoshi Finds",
+      "license_url": "",
+      "checked": "2026-12-06",
+      "sha256": "9d955dadb250659c08bb218770b564d6b37eddefe8cb9ad6c131d3952d0f19b9",
+      "changes": "none",
+      "alt": "Satoshi Finds card: Gold Star Charizard #100/101, EX Dragon Frontiers, at Goldin. PSA 10 $296,188; CGC 10 $30,805; BGS 8.5 $7,320, premium included.",
+      "caption": "Original Satoshi Finds design (Canva Pro, design DAHc7iacR2M), typography only, no card art or photos. Figures are Goldin lot-page prices with buyer's premium: Nov 29, 2026 (PSA 10), Mar 29, 2026 (CGC 10), Nov 29, 2026 (BGS 8.5); different copies.",
+      "subject_note": "Original diagram or chart drawn from scratch by Satoshi Finds. Contains no card art, logos or third-party images.",
+      "data_sources": [
+        "https://goldin.co/item/2006-pokemon-ex-dragon-frontiers-gold-star-holo-100-charizard-psa-gem7jyze",
+        "https://goldin.co/item/2006-pokemon-ex-dragon-frontiers-gold-star-holo-100-charizard-cgc-gemtn32d",
+        "https://goldin.co/item/2006-pokemon-ex-dragon-frontiers-gold-star-holo-100-charizard-delta-spq8lua"
+      ]
     }
   ]
 }

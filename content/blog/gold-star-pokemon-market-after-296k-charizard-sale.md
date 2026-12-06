@@ -13,8 +13,34 @@ shareStat: "$296,188"
 shareStatLabel: "Gold Star Charizard PSA 10 at Goldin, Nov 29, 2026 (premium included)"
 heroImage: "/images/blog/gold-star-pokemon-market-after-296k-charizard-sale/gold-star-charizard-psa10-2026-sales.png"
 heroAlt: "Bar chart of eight reported PSA 10 Gold Star Charizard sales in 2026, from $195,200 in May to $504,000 on October 25, with the November 29 Goldin sale at $296,188 highlighted."
+ebayBuy:
+  raw: "Pokemon Gold Star Charizard 100 Dragon Frontiers"
+  graded: "Pokemon Gold Star Charizard 100 Dragon Frontiers PSA"
 ---
-**Short version.** On the night of November 29, 2026, Goldin sold a PSA 10 2006 EX Dragon Frontiers Gold Star Charizard #100 for **$296,188** including buyer's premium (a $242,777 winning bid, 26 bids), per the lot page we read on December 2. The same auction house showed **$430,660** for a PSA 10 of this card on October 25, so the November price is **31.2% lower**. Other houses reported **$408,000** (Fanatics Collect, November 1) and **$504,000** (Fanatics Collect, October 25). These are separate auction records across several venues, not a price list. We have not established whether Goldin’s October and November results concern the same physical copy. Below: the verified details of the sale, the other Gold Star results at Goldin that night, the populations, and the history of the 27 English Gold Stars.
+**Short version.** On the night of November 29, 2026, Goldin sold a PSA 10 2006 EX Dragon Frontiers Gold Star Charizard #100 for **$296,188** including buyer's premium (a $242,777 winning bid, 26 bids). Goldin showed **$430,660** for a PSA 10 of this card on October 25, so the November price is **31.2% lower**. These are separate auction records across several venues, not a price list, and we have not established whether Goldin's October and November results are the same physical copy.
+
+| Key facts | |
+| --- | --- |
+| Card | Charizard ★ δ, Holo, **#100/101**, EX Dragon Frontiers (2006); a Gold Star and a Delta Species card |
+| Population | PSA has graded 98 at 10 (Card Ladder page, read Dec 2, 2026; Goldin's listing text says fewer than 2% of 5,485+ graded) |
+| Recent sale | PSA 10, **$296,188** with premium ($242,777 winning bid), Goldin, ended Nov 29, 2026, 11:06 PM EST |
+| Other 2026 PSA 10 results | $430,660 (Goldin, Oct 25) · $408,000 (Fanatics Collect, Nov 1, reported) · $504,000 (Fanatics Collect, Oct 25, reported) |
+| Lower grades at Goldin | CGC 10 $30,805 (Mar 29, 2026) · BGS 8.5 $7,320 (Nov 29, 2026) |
+| Shop | Buy on eBay buttons are in the box above · [Sold PSA 10 prices]({{EBAY_SOLD:Pokemon Gold Star Charizard 100 PSA 10}}) |
+
+![Satoshi Finds card: Gold Star Charizard #100/101, EX Dragon Frontiers, at Goldin. PSA 10 $296,188; CGC 10 $30,805; BGS 8.5 $7,320, premium included.](/images/blog/gold-star-pokemon-market-after-296k-charizard-sale/gold-star-charizard-goldin-grade-card.png)
+
+Goldin's own post of the result, with the slab:
+
+```x-post
+url: https://x.com/GoldinCo/status/2127254365505245590
+author: Goldin
+handle: GoldinCo
+date: 2026-11-30
+text: Final Sale Price on this 2006 Pokemon EX Dragon Frontiers Gold Star Holo #100 Charizard - PSA GEM MT 10 Card: $296,188
+```
+
+Other houses reported **$408,000** (Fanatics Collect, November 1) and **$504,000** (Fanatics Collect, October 25). Below: the verified details of the sale, the other Gold Star results at Goldin that night, the populations, and the history of the 27 English Gold Stars.
 
 ## The headline sale, checked against Goldin's own page
 
@@ -69,6 +95,18 @@ Charizard was one of several Gold Star PSA 10s in the same auction. Prices below
 
 ![Bar chart of Gold Star PSA 10 lots at Goldin's Fall TCG Elite: Rayquaza $1,689,700; Mudkip $436,488; Umbreon $341,600; Charizard $296,188; Mewtwo $152,500.](/images/blog/gold-star-pokemon-market-after-296k-charizard-sale/goldin-fall-elite-gold-star-psa10-lots.svg)
 
+Goldin's post for the top lot, the EU-print Rayquaza:
+
+```x-post
+url: https://x.com/GoldinCo/status/2127515540335817213
+author: Goldin
+handle: GoldinCo
+date: 2026-11-30
+text: POKÉMON HISTORY MADE! The legendary 2005 Pokémon EX Deoxys Gold Star Rayquaza, graded PSA GEM MT 10, just sold for an incredible $1,689,700! ALL-TIME HIGHEST PUBLIC SALE FOR THIS CARD!
+```
+
+The "all-time highest" line is Goldin's own claim in that post.
+
 | Lot | Card | Price (with premium) | Bids |
 | --- | --- | --- | --- |
 | 5 | 2005 EX Deoxys Gold Star #107 Rayquaza, EU print | $1,689,700 | 53 |
@@ -81,6 +119,16 @@ The Mudkip is the cleanest comparison. [Goldin's lot page for a PSA 10 Mudkip](h
 
 ![Bar chart: Gold Star Mudkip PSA 10 at Goldin $610,000 on Oct 25 and $436,488 on Nov 29; Gold Star Charizard PSA 10 $430,660 on Oct 25 and $296,188 on Nov 29.](/images/blog/gold-star-pokemon-market-after-296k-charizard-sale/goldin-gold-star-oct-vs-nov-2026.svg)
 
+The Umbreon, from Goldin's results post:
+
+```x-post
+url: https://x.com/GoldinCo/status/2127248879548612867
+author: Goldin
+handle: GoldinCo
+date: 2026-11-30
+text: Final Sale Price on this 2007 Pokemon POP Series 5 Gold Star Umbreon - PSA GEM MT 10 Card: $341,600
+```
+
 The Umbreon went the other way over a longer span. Our [Fall TCG Elite results article](/blog/goldin-fall-tcg-elite-2026-results) compares this $341,600 sale with a $104,920 sale of a different PSA 10 Umbreon at Goldin on April 19, 2026. A social media account also claimed an October 26 Umbreon sale of $738,100 at Goldin; we could not open that lot and do not rely on it.
 
 ```x-post
@@ -91,11 +139,11 @@ date: 2026-10-26
 text: Final Sale Price on this 2006 Pokemon EX Dragon Frontiers Gold Star Holo #100 Charizard: $430,660 …
 ```
 
-![An auction gavel on a sound block](/images/blog/goldin-fall-tcg-elite-2026-results/3d-illustration-image-of-a-gavel-auction-hammer-free-to-use-.jpg)
-
 ## The grade ladder at Goldin
 
 Grader and grade change the price by orders of magnitude. These are three different Goldin lots of this card (different copies, different dates):
+
+![Bar chart of three Goldin sales of the 2006 Dragon Frontiers Gold Star Charizard, premium included: PSA 10 $296,188 on Nov 29, 2026; CGC Gem Mint 10 $30,805 on Mar 29, 2026; BGS 8.5 $7,320 on Nov 29, 2026.](/images/blog/gold-star-pokemon-market-after-296k-charizard-sale/gold-star-charizard-grade-ladder-goldin.svg)
 
 | Grade | Date | Price (with premium) | Source |
 | --- | --- | --- | --- |
@@ -141,6 +189,8 @@ A "Gold Star" is a collector's name for a card officially written "Pokémon ★"
 ## Populations, as dated snapshots
 
 We could not independently retrieve the specific PSA population rows used here. These figures come from Goldin lot descriptions and named trackers at the dates shown. [PSA’s population notes](https://www.psacard.com/Pop/Search) explain that later variety recognition and reholder updates can affect the records. A grading population is not a surviving-card census, and a particular category’s count should not be assumed to increase forever.
+
+![Bar chart of reported PSA 10 counts: Gold Star Charizard 98 (Card Ladder, Dec 2, 2026), Mudkip 42 (Goldin, Oct 25, 2026), Torchic 19 (Dork and The Pack Report, Sep 2026).](/images/blog/gold-star-pokemon-market-after-296k-charizard-sale/gold-star-psa-10-counts.svg)
 
 | Card (PSA 10) | PSA 10 count | Source and date |
 | --- | --- | --- |
