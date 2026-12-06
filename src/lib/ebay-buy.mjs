@@ -4,10 +4,10 @@
  * by the existing eBay Partner Network helper — never scraped HTML.
  */
 
-import { AFFILIATE_REL, ebayLink, withEbayPlacement } from "./affiliates-core.mjs";
+import { AFFILIATE_REL, ebayLink, withEbayPlacement, withAffiliateTags, buildTcgplayerLink, tcgplayerCanonicalUrl, tcgplayerSearchUrl } from "./affiliates-core.mjs";
 
 const GRADERS = new Set(["PSA", "CGC", "BGS", "TAG", "SGC", "ACE", "HGA", "PCA", "GSG"]);
-const ALLOWED_KEYS = new Set(["raw", "graded", "grades", "buttons", "replace", "off"]);
+const ALLOWED_KEYS = new Set(["raw", "graded", "grades", "buttons", "replace", "off", "tcgplayerUrl", "tcgplayerProductId"]);
 const SHORT_VERSION = /^(?:\*\*)?(short version|tl;?dr)\b/i;
 const SOURCE_HEADER = /item\s*no|item numbers|listing title|\bcert\b/i;
 const PRICE_HEADER = /median|price|value|range|sold|unlimited|shadowless|1st edition|first edition/i;
@@ -103,7 +103,7 @@ export function parseEbayBuy(value, name = "frontmatter") {
   }
   const unknown = Object.keys(value).filter((key) => !ALLOWED_KEYS.has(key));
   if (unknown.length) {
-    throw new Error(`${name}: ebayBuy has unknown key${unknown.length === 1 ? "" : "s"} "${unknown.join('", "')}". Use raw, graded, grades, buttons, and replace.`);
+    throw new Error(`${name}: ebayBuy has unknown key${unknown.length === 1 ? "" : "s"} "${unknown.join('", "')}". Use raw, graded, grades, buttons, replace, tcgplayerUrl, and tcgplayerProductId.`);
   }
   if (value.off === true) return { off: true };
   const raw = value.raw === undefined || value.raw === null || value.raw === ""
@@ -137,7 +137,8 @@ export function parseEbayBuy(value, name = "frontmatter") {
   if (replace && !(buttons && buttons.length)) {
     throw new Error(`${name}: ebayBuy.replace is true, but ebayBuy.buttons is empty.`);
   }
-  if (!raw && !graded && !(buttons && buttons.length) && !grades) {
+  const tcg = parseTcgplayerFields(value, name, "ebayBuy");
+  if (!raw && !graded && !(buttons && buttons.length) && !grades && !tcg.tcgplayerUrl && !tcg.tcgplayerProductId) {
     // Empty mapping is allowed: the box is filled from {{EBAY:...}} tokens in the article.
   }
   return {
@@ -146,7 +147,28 @@ export function parseEbayBuy(value, name = "frontmatter") {
     ...(grades && Object.keys(grades).length ? { grades } : {}),
     ...(buttons && buttons.length ? { buttons } : {}),
     ...(replace ? { replace: true } : {}),
+    ...tcg,
   };
+}
+
+function parseTcgplayerFields(item, name, prefix) {
+  const result = {};
+  if (item.tcgplayerUrl !== undefined && item.tcgplayerUrl !== null && item.tcgplayerUrl !== "") {
+    const url = clean(item.tcgplayerUrl);
+    const canonical = tcgplayerCanonicalUrl(url);
+    if (!canonical) {
+      throw new Error(`${name}: ${prefix}.tcgplayerUrl must be an https TCGplayer product URL, a prices.pokemontcg.io/tcgplayer/<id> URL, or a numeric product id.`);
+    }
+    result.tcgplayerUrl = canonical;
+  }
+  if (item.tcgplayerProductId !== undefined && item.tcgplayerProductId !== null && item.tcgplayerProductId !== "") {
+    const id = clean(item.tcgplayerProductId);
+    if (!/^\d+$/.test(id)) {
+      throw new Error(`${name}: ${prefix}.tcgplayerProductId must be a numeric TCGplayer product id.`);
+    }
+    result.tcgplayerProductId = id;
+  }
+  return result;
 }
 
 function parseButton(item, name, index) {
@@ -158,8 +180,23 @@ function parseButton(item, name, index) {
   if (!label) {
     throw new Error(`${name}: ebayBuy.buttons[${index}] needs a nonempty label.`);
   }
-  return { label, query };
+  return { label, query, ...parseTcgplayerFields(item, name, `ebayBuy.buttons[${index}]`) };
 }
+
+/** Exact product URL when we can map it; otherwise a TCGplayer search for the card. */
+export function tcgplayerDestination(button, config) {
+  const url = button?.tcgplayerUrl || config?.tcgplayerUrl;
+  const id = button?.tcgplayerProductId || config?.tcgplayerProductId;
+  if (url) return tcgplayerCanonicalUrl(url) || url;
+  if (id) return tcgplayerCanonicalUrl(id);
+  const query = clean(button?.query || config?.raw || button?.label || "").replace(/\s+/g, " ");
+  return tcgplayerSearchUrl(query);
+}
+
+export function tcgplayerBuyLink(button, tags, config, env = process.env) {
+  return buildTcgplayerLink(tcgplayerDestination(button, config), tags, env);
+}
+
 
 /** True when this markdown table is a price-by-grade table we should add shop links to. */
 export function isPriceByGradeTable(headers) {
@@ -219,15 +256,25 @@ export function splitArticleIntro(content) {
   return { intro, rest };
 }
 
-/** eBay search URL plus EPN wrap, always marked as a sponsored link. */
-export function ebayBuyLink(query, placement, env = process.env) {
+/** eBay search URL plus EPN wrap, always marked as a sponsored link.
+ *  `tags` may be a legacy placement string (used as the full customid) or
+ *  `{ slug, position }` which sets customid=<slug>-<position>.
+ */
+export function ebayBuyLink(query, tags, env = process.env) {
   const q = clean(query).replace(/\s+/g, " ");
-  const result = withEbayPlacement(ebayLink(q, env), placement);
+  let result = ebayLink(q, env);
+  if (tags && typeof tags === "object") {
+    result = withAffiliateTags(result, tags);
+  } else {
+    result = withEbayPlacement(result, tags);
+  }
   return {
     href: result.href,
     affiliate: result.affiliate,
     rel: AFFILIATE_REL,
     query: q,
+    slug: result.slug || "",
+    position: result.position || (typeof tags === "string" ? tags : ""),
   };
 }
 

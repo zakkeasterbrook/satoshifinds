@@ -137,7 +137,7 @@ function readPostFile(file: string): BlogPost {
     throw new Error(`${name}: the filename (slug) must use lowercase words separated by hyphens.`);
   }
 
-  const resolved = resolveAffiliatePlaceholders(content, { source: name, placement: `blog-${slug}` });
+  const resolved = resolveAffiliatePlaceholders(content, { source: name, slug, placement: `blog-${slug}` });
   const badge = postVisibilityBadge({ date, draft });
 
   return {

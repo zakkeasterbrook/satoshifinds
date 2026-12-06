@@ -9,10 +9,18 @@ import {
   AFFILIATE_REL,
   PROGRAM_KEYS,
   PROGRAMS,
+  TCGPLAYER_AFFILIATE_BASE,
   buildAffiliateLink,
+  buildTcgplayerLink,
   ebayLink,
   isProgramApproved,
+  mapClickSource,
+  pageSlugFromPath,
   resolveAffiliatePlaceholders,
+  resolveClickSource,
+  tcgplayerCanonicalUrl,
+  tcgplayerSearchUrl,
+  withAffiliateTags,
 } from "../src/lib/affiliates-core.mjs";
 import {
   isPubliclyVisible,
@@ -44,7 +52,7 @@ const defaultDestinations = {
 };
 
 test("each AFFILIATE:PROGRAM form falls back to the default landing page when IDs are missing", () => {
-  for (const key of PROGRAM_KEYS) {
+  for (const key of PROGRAM_KEYS.filter((item) => item !== "tcgplayer")) {
     const token = `{{AFFILIATE:${key.toUpperCase()}}}`;
     const result = resolveAffiliatePlaceholders(`[Shop](${token})`, { env: emptyEnv, source: "test" });
     assert.equal(result.content, `[Shop](${PROGRAMS[key].defaultUrl})`);
@@ -57,7 +65,7 @@ test("each AFFILIATE:PROGRAM form falls back to the default landing page when ID
 });
 
 test("each AFFILIATE:PROGRAM:https form falls back to the plain destination when IDs are missing", () => {
-  for (const key of PROGRAM_KEYS) {
+  for (const key of PROGRAM_KEYS.filter((item) => item !== "tcgplayer")) {
     const dest = defaultDestinations[key];
     const token = `{{AFFILIATE:${key.toUpperCase()}:${dest}}}`;
     const result = resolveAffiliatePlaceholders(`[Shop](${token})`, { env: emptyEnv, source: "test" });
@@ -148,9 +156,12 @@ test("the example post uses every placeholder form and stays a draft", () => {
   }
   assert.match(content, /\{\{EBAY:[^}]+\}\}/);
   const resolved = resolveAffiliatePlaceholders(content, { env: emptyEnv, source: "example-affiliate-placeholders.mdx" });
-  assert.equal(resolved.hasAffiliates, false);
+  // TCGplayer ships with a baked-in Impact base, so it is affiliated even without env IDs.
+  assert.equal(resolved.hasAffiliates, true);
+  assert.ok(resolved.urls.every((href) => href.startsWith(TCGPLAYER_AFFILIATE_BASE)));
   const withIds = resolveAffiliatePlaceholders(content, { env: filledEnv, source: "example-affiliate-placeholders.mdx" });
   assert.equal(withIds.hasAffiliates, true);
+  assert.ok(withIds.urls.length > resolved.urls.length);
   assert.notEqual(withIds.content, resolved.content);
 });
 
@@ -318,4 +329,87 @@ See [sold listings]({{EBAY:PSA 10 1999 Pokemon Base Set Charizard 4/102}}).
   assert.equal(data.heroImage, undefined);
   const resolved = resolveAffiliatePlaceholders(content, { env: emptyEnv, source: "how-to-spot-fake-vintage-pokemon-cards.md" });
   assert.match(resolved.content, /ebay\.com\/sch/);
+});
+
+test("TCGplayer is approved by default and uses the Impact vanity constant without an env var", () => {
+  assert.equal(isProgramApproved("tcgplayer", {}), true);
+  assert.equal(isProgramApproved("tcgplayer", { NEXT_PUBLIC_TCGPLAYER_AFFILIATE_APPROVED: "false" }), false);
+  const dest = defaultDestinations.tcgplayer;
+  const built = buildAffiliateLink("tcgplayer", dest, {});
+  assert.equal(built.affiliate, true);
+  assert.equal(built.rel, AFFILIATE_REL);
+  const url = new URL(built.href);
+  assert.equal(url.origin + url.pathname, TCGPLAYER_AFFILIATE_BASE);
+  assert.equal(url.searchParams.get("u"), dest);
+  const off = buildAffiliateLink("tcgplayer", dest, { NEXT_PUBLIC_TCGPLAYER_AFFILIATE_APPROVED: "false" });
+  assert.equal(off.affiliate, false);
+  assert.equal(off.href, dest);
+});
+
+test("buildTcgplayerLink deep-links via u= and tags subId1/subId2", () => {
+  const product = "https://prices.pokemontcg.io/tcgplayer/227168";
+  const link = buildTcgplayerLink(product, { slug: "umbreon-vmax-alt-art-215-203-value", position: "hero" }, {});
+  assert.equal(link.affiliate, true);
+  const url = new URL(link.href);
+  assert.equal(url.origin + url.pathname, TCGPLAYER_AFFILIATE_BASE);
+  assert.equal(url.searchParams.get("u"), "https://www.tcgplayer.com/product/227168");
+  assert.equal(url.searchParams.get("subId1"), "umbreon-vmax-alt-art-215-203-value");
+  assert.equal(url.searchParams.get("subId2"), "hero");
+  assert.equal(tcgplayerCanonicalUrl("227168"), "https://www.tcgplayer.com/product/227168");
+  assert.equal(tcgplayerCanonicalUrl(product), "https://www.tcgplayer.com/product/227168");
+  assert.equal(
+    tcgplayerSearchUrl("Umbreon VMAX 215/203"),
+    "https://www.tcgplayer.com/search/all/product?q=Umbreon+VMAX+215%2F203",
+  );
+});
+
+test("EPN customid is <page-slug>-<position> and matches TCGplayer subIds", () => {
+  const tags = { slug: "umbreon-vmax-alt-art-215-203-value", position: "inline-2" };
+  const ebay = withAffiliateTags(ebayLink("Umbreon VMAX 215/203", filledEnv), tags);
+  assert.equal(new URL(ebay.href).searchParams.get("customid"), "umbreon-vmax-alt-art-215-203-value-inline-2");
+  assert.match(ebay.href, /campid=test-camp-id/);
+  const tcg = buildTcgplayerLink("https://www.tcgplayer.com/product/227168", tags, {});
+  assert.equal(new URL(tcg.href).searchParams.get("subId1"), "umbreon-vmax-alt-art-215-203-value");
+  assert.equal(new URL(tcg.href).searchParams.get("subId2"), "inline-2");
+});
+
+test("{{EBAY}} and {{EBAY_SOLD}} placeholders use slug plus inline / sold-comps positions", () => {
+  const markdown = "[Live]({{EBAY:Umbreon VMAX 215/203}}) and [Sold]({{EBAY_SOLD:Umbreon VMAX 215/203}}) then [Again]({{EBAY:Umbreon VMAX 215/203 PSA 10}})";
+  const resolved = resolveAffiliatePlaceholders(markdown, {
+    env: filledEnv,
+    source: "test.md",
+    slug: "umbreon-vmax-alt-art-215-203-value",
+  });
+  const customIds = resolved.urls.map((href) => new URL(href).searchParams.get("customid"));
+  assert.deepEqual(customIds, [
+    "umbreon-vmax-alt-art-215-203-value-inline-1",
+    "umbreon-vmax-alt-art-215-203-value-sold-comps",
+    "umbreon-vmax-alt-art-215-203-value-inline-2",
+  ]);
+});
+
+test("mapClickSource maps utm and referrer to the registered click_source values", () => {
+  assert.equal(mapClickSource({ utmSource: "twitter" }), "x");
+  assert.equal(mapClickSource({ utmSource: "X" }), "x");
+  assert.equal(mapClickSource({ utmSource: "instagram" }), "ig");
+  assert.equal(mapClickSource({ utmSource: "ig" }), "ig");
+  assert.equal(mapClickSource({ utmSource: "facebook" }), "fb");
+  assert.equal(mapClickSource({ utmSource: "fb" }), "fb");
+  assert.equal(mapClickSource({ utmSource: "google" }), "organic");
+  assert.equal(mapClickSource({ referrer: "https://t.co/abc" }), "organic");
+  assert.equal(mapClickSource({ referrer: "https://www.satoshifinds.org/blog/hello" }), "direct");
+  assert.equal(mapClickSource({}), "direct");
+  assert.equal(pageSlugFromPath("/blog/umbreon-vmax-alt-art-215-203-value?x=1"), "umbreon-vmax-alt-art-215-203-value");
+  assert.equal(pageSlugFromPath("/"), "home");
+});
+
+test("resolveClickSource persists the first landing value in sessionStorage", () => {
+  const store = new Map();
+  const storage = {
+    getItem(key) { return store.has(key) ? store.get(key) : null; },
+    setItem(key, value) { store.set(key, value); },
+  };
+  assert.equal(resolveClickSource({ search: "?utm_source=ig", referrer: "https://instagram.com/", storage }), "ig");
+  assert.equal(resolveClickSource({ search: "", referrer: "", storage }), "ig");
+  assert.equal(resolveClickSource({ search: "?utm_source=x", referrer: "https://t.co/x", storage }), "ig");
 });

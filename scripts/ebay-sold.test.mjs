@@ -7,3 +7,11 @@ test("an explicitly unapproved campaign stays a plain sold link",()=>{const r=eb
 test("empty sold searches fail validation",()=>{assert.throws(()=>resolveAffiliatePlaceholders("{{EBAY_SOLD:}}"),/missing search terms/)});
 
 test("editorial placement tracks pages without identifying visitors",()=>{const r=resolveAffiliatePlaceholders("{{EBAY_SOLD:Pikachu}}",{env:{NEXT_PUBLIC_EBAY_CAMPAIGN_ID:"test"},placement:"blog-population"});assert.equal(new URL(r.urls[0]).searchParams.get("customid"),"blog-population-sold")});
+
+test("sold placeholders with a page slug use customid <slug>-sold-comps", () => {
+  const r = resolveAffiliatePlaceholders("{{EBAY_SOLD:Pikachu}}", {
+    env: { NEXT_PUBLIC_EBAY_CAMPAIGN_ID: "test" },
+    slug: "population",
+  });
+  assert.equal(new URL(r.urls[0]).searchParams.get("customid"), "population-sold-comps");
+});

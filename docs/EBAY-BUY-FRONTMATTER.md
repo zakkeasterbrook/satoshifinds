@@ -63,3 +63,10 @@ Tables that are not price-by-grade ladders are left alone: sold-row lists (“eB
 - `content/blog/prismatic-evolutions-sealed-price-guide.md` — `raw: "Prismatic Evolutions Elite Trainer Box"` only (sealed guide, no graded button)
 
 To add this to another guide, copy one of those blocks, swap in tighter queries for that card or product, and, if the grade table needs it, add a `grades` map. Start the body with a **Short version.** (or **TL;DR.**) paragraph so the box lands right after it.
+
+
+## Buy on TCGplayer
+
+The same box also shows a **Buy on TCGplayer** button beside each **Buy on eBay** button. Links go through the Impact vanity base documented in [TCGPLAYER.md](./TCGPLAYER.md). Optional `ebayBuy.tcgplayerUrl` or `ebayBuy.tcgplayerProductId` (or the same keys on `buttons[]`) map to an exact product page; otherwise the button searches TCGplayer for the card name / eBay query.
+
+eBay Partner Network `customid` is now `<page-slug>-<position>` (for example `umbreon-vmax-alt-art-215-203-value-hero`), not `blog-<slug>-active`. The slug and position are the same values sent on the GA4 `affiliate_click` event and on TCGplayer `subId1` / `subId2`. See the placement table in `docs/TCGPLAYER.md` and the pull request body.

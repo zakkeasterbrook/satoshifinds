@@ -2,7 +2,7 @@ import { cache } from "react";
 import Link from "next/link";
 import Markdown from "react-markdown";
 import remarkGfm from "remark-gfm";
-import { AFFILIATE_REL, affiliateEbayLink, isEbayComUrl } from "../lib/affiliates";
+import { AFFILIATE_REL, affiliateEbayLink, affiliateLinkAttrs, isEbayComUrl, normalizeAffiliateToken, withAffiliateTags } from "../lib/affiliates";
 import { getAllBlogPosts } from "../lib/blog";
 import { findEmbeds } from "../lib/blog-embeds.mjs";
 import { internalBlogLinkState } from "../lib/blog-links.mjs";
@@ -20,7 +20,45 @@ const ledger = new Map((imageRights.images as LedgerImage[]).map((entry) => [ent
 // An illustrated long read can render many prose segments in one request.
 const getMarkdownCatalog = cache(getAllBlogPosts);
 
-export default function BlogMarkdown({ content, affiliateUrls, placement = "blog", showAffiliateDisclosure = true, ebayBuy, intro = false }: { content: string; affiliateUrls: string[]; placement?: string; showAffiliateDisclosure?: boolean; ebayBuy?: EbayBuyConfig; intro?: boolean }) {
+function retailerFromHref(href: string): "ebay" | "tcgplayer" | null {
+  try {
+    const host = new URL(href).hostname.replace(/^www\./, "").toLowerCase();
+    if (host === "ebay.com" || host.endsWith(".ebay.com")) return "ebay";
+    if (host === "tcgplayer.com" || host.endsWith(".tcgplayer.com") || host === "partner.tcgplayer.com") return "tcgplayer";
+  } catch {
+    return null;
+  }
+  return null;
+}
+
+function itemFromHref(href: string, retailer: "ebay" | "tcgplayer" | null) {
+  try {
+    const url = new URL(href);
+    if (retailer === "ebay") return url.searchParams.get("_nkw") || url.searchParams.get("customid") || "ebay";
+    const dest = url.searchParams.get("u") || href;
+    const target = new URL(dest);
+    return target.searchParams.get("q") || target.pathname.match(/\/product\/(\d+)/)?.[1] || "tcgplayer";
+  } catch {
+    return retailer || "";
+  }
+}
+
+function positionFromHref(href: string, slug: string, retailer: "ebay" | "tcgplayer" | null) {
+  try {
+    const url = new URL(href);
+    if (retailer === "tcgplayer") return url.searchParams.get("subId2") || "";
+    const custom = url.searchParams.get("customid") || "";
+    const prefix = `${slug}-`;
+    if (slug && custom.startsWith(prefix)) return custom.slice(prefix.length);
+    return custom;
+  } catch {
+    return "";
+  }
+}
+
+export default function BlogMarkdown({ content, affiliateUrls, placement = "blog", slug, showAffiliateDisclosure = true, ebayBuy, intro = false }: { content: string; affiliateUrls: string[]; placement?: string; slug?: string; showAffiliateDisclosure?: boolean; ebayBuy?: EbayBuyConfig; intro?: boolean }) {
+  const pageSlug = normalizeAffiliateToken(slug || placement.replace(/^blog-/, ""));
+
   const sponsored = new Set(affiliateUrls);
   const hasAmazonLinks = affiliateUrls.some((href) => {
     const hostname = new URL(href).hostname;
@@ -67,14 +105,28 @@ export default function BlogMarkdown({ content, affiliateUrls, placement = "blog
             let rel = "noopener noreferrer";
             if (isEbayComUrl(href)) {
               const ebay = affiliateEbayLink(href, placement);
-              outbound = ebay.href;
-              if (ebay.affiliate) rel = AFFILIATE_REL;
-            } else if (sponsored.has(href)) {
+              const tagged = pageSlug
+                ? withAffiliateTags(
+                    { href: ebay.href, affiliate: ebay.affiliate, program: "ebay", rel: ebay.rel },
+                    { slug: pageSlug, position: positionFromHref(ebay.href, pageSlug, "ebay") || "inline-1" },
+                  )
+                : ebay;
+              outbound = tagged.href;
+              if (ebay.affiliate || tagged.affiliate) rel = AFFILIATE_REL;
+            } else if (sponsored.has(href) || retailerFromHref(href) === "tcgplayer") {
               rel = AFFILIATE_REL;
             }
-            if (rel === AFFILIATE_REL || sponsored.has(href) || sponsored.has(outbound)) {
+            const retailer = retailerFromHref(outbound) || retailerFromHref(href);
+            if (rel === AFFILIATE_REL || sponsored.has(href) || sponsored.has(outbound) || retailer === "ebay" || retailer === "tcgplayer") {
+              const position = positionFromHref(outbound, pageSlug, retailer) || "inline-1";
+              const item = itemFromHref(outbound, retailer);
               const link = (
-                <a href={outbound} target="_blank" rel={AFFILIATE_REL}>
+                <a
+                  href={outbound}
+                  target="_blank"
+                  rel={AFFILIATE_REL}
+                  {...(retailer ? affiliateLinkAttrs({ retailer, item, position, slug: pageSlug }) : {})}
+                >
                   {children}
                 </a>
               );
@@ -123,7 +175,7 @@ export default function BlogMarkdown({ content, affiliateUrls, placement = "blog
           // ```youtube and ```x-post fences become embeds (see src/lib/blog-embeds.mjs).
           pre: ({ node, children }) => embedFromPre(node as never, placement) ?? <pre>{children}</pre>,
           table: ({ children }) => ebayBuy
-            ? <GradeShopTable config={ebayBuy} placement={placement}>{children}</GradeShopTable>
+            ? <GradeShopTable config={ebayBuy} placement={placement} slug={pageSlug}>{children}</GradeShopTable>
             : <div className="table-scroll"><table>{children}</table></div>,
         }}
       >
