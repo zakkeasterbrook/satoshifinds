@@ -1,0 +1,58 @@
+{
+ "post": "umbreon-vmax-alt-art-215-203-value",
+ "name": "umbreon-vmax-215-black-label-sales-2026",
+ "type": "bar",
+ "title": "Moonbreon BGS 10 Black Label sales, 2026",
+ "subtitle": "Sales we could read, newest last. Price with buyer's premium where a house; eBay as recorded by PriceCharting.",
+ "unit": "usd",
+ "bars": [
+  {
+   "label": "Mar 20",
+   "sublabel": "Fanatics Collect",
+   "value": 33600
+  },
+  {
+   "label": "Apr 6",
+   "sublabel": "eBay",
+   "value": 30100
+  },
+  {
+   "label": "Apr 19",
+   "sublabel": "eBay",
+   "value": 29600
+  },
+  {
+   "label": "Apr 27",
+   "sublabel": "eBay",
+   "value": 26200
+  },
+  {
+   "label": "May 3",
+   "sublabel": "eBay",
+   "value": 25500
+  },
+  {
+   "label": "Jul 10",
+   "sublabel": "eBay",
+   "value": 28300
+  },
+  {
+   "label": "Jul 23",
+   "sublabel": "Heritage (per PriceCharting)",
+   "value": 32500
+  },
+  {
+   "label": "Aug 9",
+   "sublabel": "Goldin",
+   "value": 27450
+  }
+ ],
+ "source": "Sources: Fanatics Collect and Goldin lot pages; PriceCharting sold rows (read Dec 5, 2026). The reported $39,000 Alt sale (Aug 6) is excluded as unconfirmed.",
+ "alt": "Bar chart of Moonbreon BGS 10 Black Label sales in 2026: Mar 20 Fanatics Collect $33,600; Apr 6 eBay $30,100; Apr 19 eBay $29,600; Apr 27 eBay $26,200; May 3 eBay $25,500; Jul 10 eBay $28,300; Jul 23 Heritage $32,500; Aug 9 Goldin $27,450.",
+ "caption": "Original chart by Satoshi Finds from the dated sales listed in this article.",
+ "data_sources": [
+  "https://www.fanaticscollect.com/premier/6937e346-1410-11f1-96a4-0a58a9feac02/2021-pokemon-sword-shield-evolving-skies-alt-art-umbreon-vmax-215-bgs-10-black-label",
+  "https://goldin.co/item/2021-pokemon-sword-shield-evolving-skies-secret-full-art-215-umbreon-vo6rc6",
+  "https://www.pricecharting.com/game/pokemon-evolving-skies/umbreon-vmax-215"
+ ]
+}

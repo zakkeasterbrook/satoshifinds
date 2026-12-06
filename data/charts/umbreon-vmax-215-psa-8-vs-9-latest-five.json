@@ -1,0 +1,67 @@
+{
+ "post": "umbreon-vmax-alt-art-215-203-value",
+ "name": "umbreon-vmax-215-psa-8-vs-9-latest-five",
+ "type": "bar",
+ "title": "Moonbreon PSA 8 and PSA 9: five latest sales each",
+ "subtitle": "eBay sales PriceCharting recorded Nov 10 to Dec 5, 2026. PSA 8 sells near PSA 9.",
+ "unit": "usd",
+ "bars": [
+  {
+   "label": "PSA 9, Dec 5",
+   "sublabel": "item 168891248413",
+   "value": 1800,
+   "highlight": true
+  },
+  {
+   "label": "PSA 9, Dec 2",
+   "sublabel": "item 900116663766",
+   "value": 1881
+  },
+  {
+   "label": "PSA 9, Nov 30",
+   "sublabel": "item 327466598352",
+   "value": 1923.55
+  },
+  {
+   "label": "PSA 9, Nov 28",
+   "sublabel": "item 117529908687",
+   "value": 1785
+  },
+  {
+   "label": "PSA 9, Nov 27",
+   "sublabel": "item 206713688366",
+   "value": 1776
+  },
+  {
+   "label": "PSA 8, Nov 29",
+   "sublabel": "item 377671100822",
+   "value": 1825
+  },
+  {
+   "label": "PSA 8, Nov 29",
+   "sublabel": "item 206716415686",
+   "value": 1405.21
+  },
+  {
+   "label": "PSA 8, Nov 21",
+   "sublabel": "item 407377323894",
+   "value": 1844
+  },
+  {
+   "label": "PSA 8, Nov 19",
+   "sublabel": "item 407359123694",
+   "value": 1844
+  },
+  {
+   "label": "PSA 8, Nov 10",
+   "sublabel": "item 407320457423 (Best Offer)",
+   "value": 1840
+  }
+ ],
+ "source": "Source: PriceCharting sold rows for Umbreon VMAX #215 (eBay item numbers shown), read Dec 5, 2026.",
+ "alt": "Bar chart of Moonbreon PSA 9 sales (Dec 5 $1,800; Dec 2 $1,881; Nov 30 $1,923.55; Nov 28 $1,785; Nov 27 $1,776) and PSA 8 sales (Nov 29 $1,825 and $1,405.21; Nov 21 $1,844; Nov 19 $1,844; Nov 10 $1,840).",
+ "caption": "Original chart by Satoshi Finds from the eBay item numbers listed in this article.",
+ "data_sources": [
+  "https://www.pricecharting.com/game/pokemon-evolving-skies/umbreon-vmax-215"
+ ]
+}
