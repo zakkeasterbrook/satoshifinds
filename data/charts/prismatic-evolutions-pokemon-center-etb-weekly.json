@@ -1,0 +1,97 @@
+{
+ "post": "prismatic-evolutions-sealed-price-guide",
+ "name": "prismatic-evolutions-pokemon-center-etb-weekly",
+ "type": "line",
+ "title": "Pokémon Center Elite Trainer Box: TCGplayer weekly sale price",
+ "subtitle": "Weekly sales-history figure, week dated Jul 19 to Nov 29, 2026.",
+ "unit": "usd",
+ "points": [
+  {
+   "x": "Jul 19",
+   "y": 478.22
+  },
+  {
+   "x": "Jul 26",
+   "y": 476.78
+  },
+  {
+   "x": "Aug 2",
+   "y": 473.14
+  },
+  {
+   "x": "Aug 9",
+   "y": 456.54
+  },
+  {
+   "x": "Aug 16",
+   "y": 454.21
+  },
+  {
+   "x": "Aug 23",
+   "y": 432.02
+  },
+  {
+   "x": "Aug 30",
+   "y": 420.47
+  },
+  {
+   "x": "Sep 6",
+   "y": 415.36
+  },
+  {
+   "x": "Sep 13",
+   "y": 412.31
+  },
+  {
+   "x": "Sep 20",
+   "y": 411.77
+  },
+  {
+   "x": "Sep 27",
+   "y": 410.12
+  },
+  {
+   "x": "Oct 4",
+   "y": 404.91
+  },
+  {
+   "x": "Oct 11",
+   "y": 401.85
+  },
+  {
+   "x": "Oct 18",
+   "y": 393.19
+  },
+  {
+   "x": "Oct 25",
+   "y": 385.39
+  },
+  {
+   "x": "Nov 1",
+   "y": 379.21
+  },
+  {
+   "x": "Nov 8",
+   "y": 366.64
+  },
+  {
+   "x": "Nov 15",
+   "y": 330.74
+  },
+  {
+   "x": "Nov 22",
+   "y": 354.33
+  },
+  {
+   "x": "Nov 29",
+   "y": 361.18
+  }
+ ],
+ "source": "Source: TCGplayer weekly sales history as shown by CCG Index, read December 5, 2026.",
+ "note": "A record of past weekly figures, not a forecast. Weeks with few sales (3 to 20 copies) are noisier.",
+ "alt": "Line chart of the TCGplayer weekly sale price of the Prismatic Evolutions Pokémon Center Elite Trainer Box: $478.22 for the week of Jul 19, 2026, falling to $330.74 on Nov 15, then $354.33 on Nov 22 and $361.18 on Nov 29.",
+ "caption": "Original chart by Satoshi Finds, drawn from the figures and sources in this article.",
+ "data_sources": [
+  "https://ccgindex.com/item/593324"
+ ]
+}

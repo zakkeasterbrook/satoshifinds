@@ -7937,6 +7937,76 @@
       "data_sources": [
         "https://www.pricecharting.com/game/pokemon-evolving-skies/umbreon-vmax-215"
       ]
+    },
+    {
+      "file": "/images/blog/prismatic-evolutions-sealed-price-guide/prismatic-evolutions-sealed-median-sold.svg",
+      "kind": "original",
+      "post": "prismatic-evolutions-sealed-price-guide",
+      "title": "Prismatic Evolutions sealed: median eBay sold price",
+      "author": "Satoshi Finds",
+      "author_url": "https://satoshifinds.org",
+      "source_url": "",
+      "license": "Original work by Satoshi Finds",
+      "license_url": "",
+      "checked": "2026-12-06",
+      "sha256": "acd20b9dd57852216476590c3f0d9819697fc9747d3f516ffcc5202279992ee5",
+      "changes": "none",
+      "alt": "Bar chart of median eBay sold prices to December 5, 2026: Pokémon Center Elite Trainer Box $359.98, Super-Premium Collection $225, Elite Trainer Box $120, Binder Collection $99.99, Booster Bundle $65, Surprise Box $61.",
+      "caption": "Original chart by Satoshi Finds, drawn from the figures and sources in this article.",
+      "subject_note": "Original diagram or chart drawn from scratch by Satoshi Finds. Contains no card art, logos or third-party images.",
+      "data_sources": [
+        "https://www.pricecharting.com/game/pokemon-prismatic-evolutions/elite-trainer-box-pokemon-center",
+        "https://www.pricecharting.com/game/pokemon-prismatic-evolutions/super-premium-collection-box",
+        "https://www.pricecharting.com/game/pokemon-prismatic-evolutions/elite-trainer-box",
+        "https://www.pricecharting.com/game/pokemon-prismatic-evolutions/binder-collection",
+        "https://www.pricecharting.com/game/pokemon-prismatic-evolutions/booster-bundle",
+        "https://www.pricecharting.com/game/pokemon-prismatic-evolutions/surprise-box"
+      ]
+    },
+    {
+      "file": "/images/blog/prismatic-evolutions-sealed-price-guide/prismatic-evolutions-sealed-median-sold.png",
+      "kind": "original",
+      "post": "prismatic-evolutions-sealed-price-guide",
+      "title": "Prismatic Evolutions sealed: median eBay sold price",
+      "author": "Satoshi Finds",
+      "author_url": "https://satoshifinds.org",
+      "source_url": "",
+      "license": "Original work by Satoshi Finds",
+      "license_url": "",
+      "checked": "2026-12-06",
+      "sha256": "405c6ffe1978af0765e01e660b7aba9021d06ff0df32e701cb102e59596bad59",
+      "changes": "none",
+      "alt": "Bar chart of median eBay sold prices to December 5, 2026: Pokémon Center Elite Trainer Box $359.98, Super-Premium Collection $225, Elite Trainer Box $120, Binder Collection $99.99, Booster Bundle $65, Surprise Box $61.",
+      "caption": "Original chart by Satoshi Finds, drawn from the figures and sources in this article.",
+      "subject_note": "Original diagram or chart drawn from scratch by Satoshi Finds. Contains no card art, logos or third-party images.",
+      "data_sources": [
+        "https://www.pricecharting.com/game/pokemon-prismatic-evolutions/elite-trainer-box-pokemon-center",
+        "https://www.pricecharting.com/game/pokemon-prismatic-evolutions/super-premium-collection-box",
+        "https://www.pricecharting.com/game/pokemon-prismatic-evolutions/elite-trainer-box",
+        "https://www.pricecharting.com/game/pokemon-prismatic-evolutions/binder-collection",
+        "https://www.pricecharting.com/game/pokemon-prismatic-evolutions/booster-bundle",
+        "https://www.pricecharting.com/game/pokemon-prismatic-evolutions/surprise-box"
+      ]
+    },
+    {
+      "file": "/images/blog/prismatic-evolutions-sealed-price-guide/prismatic-evolutions-pokemon-center-etb-weekly.svg",
+      "kind": "original",
+      "post": "prismatic-evolutions-sealed-price-guide",
+      "title": "Pokémon Center Elite Trainer Box: TCGplayer weekly sale price",
+      "author": "Satoshi Finds",
+      "author_url": "https://satoshifinds.org",
+      "source_url": "",
+      "license": "Original work by Satoshi Finds",
+      "license_url": "",
+      "checked": "2026-12-06",
+      "sha256": "353edbef8695708cabb1556e382d4ae584122af724dc2f36cd3450baeccbf6f5",
+      "changes": "none",
+      "alt": "Line chart of the TCGplayer weekly sale price of the Prismatic Evolutions Pokémon Center Elite Trainer Box: $478.22 for the week of Jul 19, 2026, falling to $330.74 on Nov 15, then $354.33 on Nov 22 and $361.18 on Nov 29.",
+      "caption": "Original chart by Satoshi Finds, drawn from the figures and sources in this article.",
+      "subject_note": "Original diagram or chart drawn from scratch by Satoshi Finds. Contains no card art, logos or third-party images.",
+      "data_sources": [
+        "https://ccgindex.com/item/593324"
+      ]
     }
   ]
 }

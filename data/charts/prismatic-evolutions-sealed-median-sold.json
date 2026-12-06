@@ -1,0 +1,48 @@
+{
+ "post": "prismatic-evolutions-sealed-price-guide",
+ "name": "prismatic-evolutions-sealed-median-sold",
+ "type": "bar",
+ "title": "Prismatic Evolutions sealed: median eBay sold price",
+ "subtitle": "Most recent sold rows per product, to December 5, 2026.",
+ "unit": "usd",
+ "bars": [
+  {
+   "label": "Pokémon Center ETB",
+   "value": 359.98,
+   "highlight": true
+  },
+  {
+   "label": "Super-Premium Collection",
+   "value": 225.0
+  },
+  {
+   "label": "Elite Trainer Box",
+   "value": 120.0
+  },
+  {
+   "label": "Binder Collection",
+   "value": 99.99
+  },
+  {
+   "label": "Booster Bundle",
+   "value": 65.0
+  },
+  {
+   "label": "Surprise Box",
+   "value": 61.0
+  }
+ ],
+ "source": "Source: eBay sold rows on PriceCharting's Prismatic Evolutions product pages, read December 5, 2026.",
+ "note": "Medians of 20 to 30 recent clean sold rows each. The $1,318 10-bundle Display is left off for scale.",
+ "alt": "Bar chart of median eBay sold prices to December 5, 2026: Pokémon Center Elite Trainer Box $359.98, Super-Premium Collection $225, Elite Trainer Box $120, Binder Collection $99.99, Booster Bundle $65, Surprise Box $61.",
+ "caption": "Original chart by Satoshi Finds, drawn from the figures and sources in this article.",
+ "data_sources": [
+  "https://www.pricecharting.com/game/pokemon-prismatic-evolutions/elite-trainer-box-pokemon-center",
+  "https://www.pricecharting.com/game/pokemon-prismatic-evolutions/super-premium-collection-box",
+  "https://www.pricecharting.com/game/pokemon-prismatic-evolutions/elite-trainer-box",
+  "https://www.pricecharting.com/game/pokemon-prismatic-evolutions/binder-collection",
+  "https://www.pricecharting.com/game/pokemon-prismatic-evolutions/booster-bundle",
+  "https://www.pricecharting.com/game/pokemon-prismatic-evolutions/surprise-box"
+ ],
+ "png": true
+}
