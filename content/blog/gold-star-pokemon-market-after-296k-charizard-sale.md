@@ -114,7 +114,7 @@ The PSA 10 price was 9.6 times the CGC 10 price, but they are different companie
 
 ## What a Gold Star is, and how many exist
 
-Goldin's December 5, 2026 post for a Delta Species Gold Star in its Goldin 100 Auction shows how the artwork breaks out of the card frame (a listed lot, not a sale; the post's own text is quoted):
+Goldin's December 5, 2026 post for a 2006 Japanese 1st Edition Dragon Frontiers Gold Star Mew in its Goldin 100 Auction shows how the artwork breaks out of the card frame (a listed lot, not a sale; the post's own text is quoted):
 
 ```x-post
 url: https://x.com/GoldinCo/status/2129033082585972847
