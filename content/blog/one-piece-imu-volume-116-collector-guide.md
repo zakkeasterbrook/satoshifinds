@@ -76,6 +76,16 @@ The latest TCGplayer sales on PriceCharting were **$20.01 (Dec 3), $21.00 (Dec 2
 
 Buy a raw copy on [TCGplayer]({{AFFILIATE:TCGPLAYER:https://www.tcgplayer.com/search/one-piece-card-game/product?q=Imu%20OP13-079}}) or [eBay]({{EBAY:Imu OP13-079 alternate art One Piece}}). Check [eBay sold results]({{EBAY_SOLD:Imu OP13-079 alternate art One Piece}}) first.
 
+Where the card came from: the official English One Piece Card Game account revealed OP13-079 Imu on October 22, 2025, ahead of the November 7 release.
+
+```x-post
+url: https://x.com/ONEPIECE_tcg_EN/status/1980982481236250808
+author: Official One Piece Card Game English Version
+handle: ONEPIECE_tcg_EN
+date: 2025-10-22
+text: OPCG BOOSTER PACK -CARRYING ON HIS WILL- [OP-13] CARD REVEALS: One Piece Pirates! Reveals now move on to new Black cards coming in this set’s lineup. OP13-079 Imu This new Leader's alt-art is ominous & fitting! Will you be making a deck with it? Release Date: Nov. 7 Details are on the official website! #ONEPIECE #onepiececardgame
+```
+
 ## Is grading an Imu card worth it?
 
 At these prices, usually not for money. A PSA 10 estimate of $64.50 against a raw card around $22 leaves about $40, which grading fees and shipping can take most of. Our guide to [whether grading is worth it](/blog/is-grading-pokemon-cards-worth-it) runs the numbers for Pokémon, and they carry over. Grade it if you want it slabbed for display.
