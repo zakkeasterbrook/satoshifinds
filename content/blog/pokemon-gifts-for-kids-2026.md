@@ -159,16 +159,16 @@ For an older sealed pack, use the separate [vintage booster-pack buying guide](/
 
 ## Storage gifts: check what fits
 
-A binder or sleeves can solve a real problem for a child whose cards are loose in a drawer. The [ECLIPSE 9-Pocket PRO-BINDER]({{AFFILIATE:ULTRAPRO:https://ultrapro.com/products/eclipse-9-pocket-pro-binder-jet-black}}) has built-in side-loading pockets; Ultra PRO states a capacity of 360 cards in its Deck Protector sleeves. Separate [3-hole binder pages]({{AFFILIATE:ULTRAPRO:https://ultrapro.com/products/platinum-series-9-pocket-pages-25ct-for-standard-size-cards}}) belong in a compatible ring binder, not in that fixed-page product.
+A binder or sleeves can solve a real problem for a child whose cards are loose in a drawer. The ECLIPSE 9-Pocket PRO-BINDER has built-in side-loading pockets; Ultra PRO states a capacity of 360 cards in its Deck Protector sleeves. Separate 3-hole binder pages belong in a compatible ring binder, not in that fixed-page product.
 
 ```product-gallery
 ids: eclipse-binder, ultra-pro-platinum-pages-25
 title: Album or loose binder pages
 ```
 
-For a small gift, compare [standard-card sleeves]({{AFFILIATE:BCW:https://www.bcwsupplies.com/card-sleeves}}) and a suitable storage box. Match the sleeve and pocket dimensions to the card, especially for oversize promos or cards already in rigid holders. Our guides to [binders](/blog/best-binders-for-vintage-pokemon-cards), [sleeves and toploaders](/blog/best-card-sleeves-and-top-loaders-for-pokemon-cards), and [card storage](/blog/how-to-store-vintage-pokemon-cards) explain the choices.
+For a small gift, compare standard-card sleeves and a suitable storage box. Match the sleeve and pocket dimensions to the card, especially for oversize promos or cards already in rigid holders. Our guides to [binders](/blog/best-binders-for-vintage-pokemon-cards), [sleeves and toploaders](/blog/best-card-sleeves-and-top-loaders-for-pokemon-cards), and [card storage](/blog/how-to-store-vintage-pokemon-cards) explain the choices.
 
-[Search Amazon for Ultra PRO 100-count penny sleeves]({{AFFILIATE:AMAZON:https://www.amazon.com/s?k=Ultra+Pro+Penny+Sleeves+100+standard+cards}}) or [Search Amazon for Ultra PRO 3 × 4-inch 35pt top loaders]({{AFFILIATE:AMAZON:https://www.amazon.com/s?k=Ultra+Pro+3x4+35pt+Toploaders+25}}). Compare the current total, pack count and dimensions, and check compatibility with the intended holder or binder before choosing.
+Compare the current total, pack count and dimensions, and check compatibility with the intended holder or binder before choosing.
 
 ```product-gallery
 ids: bcw-sleeves, ultra-pro-penny, ultra-pro-toploaders
@@ -233,6 +233,6 @@ Reviewed **December 4, 2026**. Product sources are linked beside the relevant re
 - [Pokémon's 30th Celebration launch announcement](https://press.pokemon.com/en/MEDIA-ALERT-Pokemon-Trading-Card-Game-30th-Celebration-Expansion-Launc), [product gallery](https://www.pokemon.com/us/pokemon-tcg/product-gallery), and [parents' guide](https://parents.pokemon.com/en-us/trading-card-game/).
 - [Pokémon's official 30th Celebration Binder Collection page](https://www.pokemon.com/us/pokemon-tcg/product-gallery/30th-celebration-binder-collection) for the December 4, 2026 US launch date.
 - [Pokémon's official Mega Greninja ex League Battle Deck page](https://www.pokemon.com/us/pokemon-tcg/product-gallery/mega-greninja-ex-league-battle-deck) and [December 2026 product release news](https://www.pokemon.com/us/news/check-out-every-pokemon-tcg-product-release-for-december-2026) for the December 11, 2026 US launch date.
-- [Ultra PRO's Jet Black ECLIPSE binder specifications](https://ultrapro.com/products/eclipse-9-pocket-pro-binder-jet-black) and [Platinum pages](https://ultrapro.com/products/platinum-series-9-pocket-pages-25ct-for-standard-size-cards).
+- Ultra PRO's published Jet Black ECLIPSE binder specifications and Platinum pages.
 - [Pokémon Support counterfeit guidance](https://support.pokemon.com/hc/en-us/articles/360002068953-Did-I-purchase-fake-or-counterfeit-cards) and [Pokémon Center preorder FAQ](https://support.pokemoncenter.com/hc/en-us/articles/24128350732820-Pok%C3%A9mon-Center-Preorder-FAQ).
 - [USPS 2026 holiday shipping deadlines](https://www.usps.com/holiday/holiday-shipping-dates.htm), [FedEx's 2026 last-day-to-ship PDF](https://www.fedex.com/content/dam/fedex/us-united-states/services/2026_Peak_Last_Day_to_ship.pdf), the [UPS holiday schedule](https://www.ups.com/us/en/support/shipping-support/shipping-services/holiday-shipping-schedule), and [UPS's 2026 year-end holiday schedule](https://assets.ups.com/adobe/assets/urn:aaid:aem:0a61f818-8c29-4055-9481-3900a8f70a2b/original/as/year-end-holiday-schedule-us-en.pdf).

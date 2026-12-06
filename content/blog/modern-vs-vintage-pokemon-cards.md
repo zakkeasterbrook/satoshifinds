@@ -66,7 +66,7 @@ Median of the five most recent eBay sold rows per grade on each card's PriceChar
 
 - **Vintage** suits collectors who value history and are willing to learn condition and print tells. Buy expensive cards graded, and compare dated sales. Start with [how to value cards with eBay sold listings](/blog/how-to-value-pokemon-cards-ebay-sold-listings).
 - **Modern** suits collectors who want to open packs and chase new art. Raw cards are a reasonable buy because condition is more predictable; grade only when the PSA 10 premium beats the cost. See [is grading Pokémon cards worth it](/blog/is-grading-pokemon-cards-worth-it).
-- **Either way, sleeve and toploader everything of value**: [Ultra PRO penny sleeves]({{AFFILIATE:ULTRAPRO:https://ultrapro.com/products/100ct-penny-sleeves-2-5-x-3-5-soft-trading-card-protectors}}) and [toploaders]({{AFFILIATE:ULTRAPRO:https://ultrapro.com/products/3-inch-x-4-inch-clear-regular-toploaders-25ct-for-standard-size-cards}}), as in our [sleeves and toploaders guide](/blog/best-card-sleeves-and-top-loaders-for-pokemon-cards).
+- **Either way, sleeve and toploader everything of value**, as in our [sleeves and toploaders guide](/blog/best-card-sleeves-and-top-loaders-for-pokemon-cards).
 
 [Vintage Base Set holos on eBay]({{EBAY:Pokemon Base Set holo unlimited}}) | [Modern chase card sold results]({{EBAY_SOLD:Pokemon special illustration rare PSA 10}})
 

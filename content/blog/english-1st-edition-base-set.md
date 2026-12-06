@@ -581,7 +581,7 @@ Use the catalog’s shopping links to find candidates and its source links to ch
 
 ### Compare an exact target
 
-**Affiliate disclosure:** the marketplace and supply searches in this section may earn Satoshi Finds a commission on qualifying purchases. A search provides candidates to inspect; it does not establish stock, authenticate a seller's inventory or turn an asking price into a completed sale.
+**Affiliate disclosure:** the marketplace searches in this section may earn Satoshi Finds a commission on qualifying purchases. A search provides candidates to inspect; it does not establish stock, authenticate a seller's inventory or turn an asking price into a completed sale.
 
 | Your research target | Current candidates | Reported sold results |
 |---|---|---|
@@ -620,7 +620,7 @@ Before submitting a card, read the grader's current packing instructions, servic
 
 If “PSA rate” means the submission fee, that is a separate question from the gem-mint share discussed above. Check the [official service pricing](https://www.psacard.com/services/tradingcardgrading) for the current service level, fee, eligibility, maximum insured value and estimated turnaround. PSA's [coverage explanation](https://www.psacard.com/info/coverage) distinguishes the service-level limit from an automatic valuation guarantee and explains when a higher service tier may be required after grading. Those terms belong in the cost decision before the card is sent.
 
-**Supply links may be affiliate links.** Compare [standard soft card sleeves on Amazon]({{AFFILIATE:AMAZON:https://www.amazon.com/s?k=Ultra+PRO+Penny+Sleeves+standard+cards+100}}), [regular 3 × 4-inch top loaders on Amazon]({{AFFILIATE:AMAZON:https://www.amazon.com/s?k=BCW+3x4+Topload+Card+Holder+35pt}}), or [slab sleeves on eBay]({{EBAY:graded card slab sleeves resealable PSA}}). Check the manufacturer dimensions, thickness, quantity and material description before choosing. These are searches, not a claim that every result fits. For product-level distinctions, see our [sleeve and top-loader guide](/blog/best-card-sleeves-and-top-loaders-for-pokemon-cards).
+For product-level distinctions, see our [sleeve and top-loader guide](/blog/best-card-sleeves-and-top-loaders-for-pokemon-cards).
 
 ## Frequently asked questions about the printings
 

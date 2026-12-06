@@ -70,7 +70,7 @@ Medians of the five most recent eBay sold rows per cell, recorded by PriceCharti
 6. **Pay with protection.** eBay's Authenticity Guarantee adds a check on qualifying items, but it is not a guarantee against every fake: our [Authenticity Guarantee guide](/blog/fake-psa-slabs-ebay-authenticity-guarantee-buyer-guide) covers a fake slab that carried the badge. Avoid payment methods with no buyer protection.
 7. **Store it properly** once it arrives, in a penny sleeve and a top loader or magnetic holder.
 
-[eBay sold results for graded One Piece manga rares]({{EBAY_SOLD:One Piece manga PSA 10}}) | [PSA-graded One Piece cards on eBay]({{EBAY:One Piece card PSA 10}}) | [BCW top loaders]({{AFFILIATE:BCW:https://www.bcwsupplies.com/3x4-topload-card-holder}})
+[eBay sold results for graded One Piece manga rares]({{EBAY_SOLD:One Piece manga PSA 10}}) | [PSA-graded One Piece cards on eBay]({{EBAY:One Piece card PSA 10}})
 
 Many of the habits in our [guide to spotting fake vintage Pokémon cards](/blog/how-to-spot-fake-vintage-pokemon-cards) carry over (buy the seller, not the card; compare against a known genuine copy), but the specific tells for Pokémon cards do not apply to One Piece cards unchanged.
 

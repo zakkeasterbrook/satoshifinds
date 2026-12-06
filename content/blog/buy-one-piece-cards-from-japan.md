@@ -79,9 +79,9 @@ caption: Graded Noah walks through a Buyee order for One Piece cards. Fees chang
 2. **Check for reprints.** Some Romance Dawn cards were reprinted in later products; read the set code on the card and compare it with the listing photos.
 3. **Know the fakes.** Counterfeit Japanese alt arts and manga rares exist; our guide to [spotting fake One Piece cards](/blog/how-to-spot-fake-one-piece-cards) has CGC's five checks and Bandai's own warnings.
 4. **Price the grade.** PSA prices its grading tiers by declared value, not language, so a $25 card rarely justifies the fee; see our [manga rare guide](/blog/one-piece-manga-rare) for where grading made sense.
-5. **Store it on arrival.** Move cards into sleeves and [top loaders]({{AFFILIATE:ULTRAPRO:https://ultrapro.com/products/3-inch-x-4-inch-clear-regular-toploaders-25ct-for-standard-size-cards}}) when they arrive, or a [binder](/blog/one-piece-card-binder) for lower-value cards.
+5. **Store it on arrival.** Move cards into sleeves and top loaders when they arrive, or a [binder](/blog/one-piece-card-binder) for lower-value cards.
 
-[Buy through Buyee]({{AFFILIATE:BUYEE}}) | [Card sleeves at BCW]({{AFFILIATE:BCW:https://www.bcwsupplies.com/card-sleeves}})
+[Buy through Buyee]({{AFFILIATE:BUYEE}})
 
 ## What we could not verify
 

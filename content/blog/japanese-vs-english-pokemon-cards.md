@@ -70,7 +70,7 @@ caption: Poke Wall Street compares Japanese and English Pokémon sets side by si
 - **Buy English** if you want the print most US buyers search for, which can matter when you sell.
 - **Either way, check the slab.** Look up the certification number on the grader's site: [how to verify graded cards](/blog/how-to-verify-psa-graded-pokemon-cards-before-buying). Our [PSA vs CGC vs TAG comparison](/blog/psa-vs-cgc-vs-tag-grading-pokemon-cards) covers which grader is used where.
 
-Keep raw cards in a penny sleeve and a rigid holder: Ultra PRO [penny sleeves]({{AFFILIATE:ULTRAPRO:https://ultrapro.com/products/100ct-penny-sleeves-2-5-x-3-5-soft-trading-card-protectors}}) and BCW [3x4 toploaders]({{AFFILIATE:BCW:https://www.bcwsupplies.com/3x4-topload-card-holder}}).
+Keep raw cards in a penny sleeve and a rigid holder.
 
 ## What we could not verify
 

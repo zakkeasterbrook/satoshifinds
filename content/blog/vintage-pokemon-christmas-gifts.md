@@ -169,7 +169,7 @@ For someone interested in unusual distribution history, explore our [1998 KFC Po
 | Slab | The hard holder supplied by a grading company. |
 | Slab sleeve | A bag sized around the slab, rather than around a bare card. |
 
-Ultra PRO specifies acid-free, non-PVC polypropylene for its [standard premium card sleeves](https://ultrapro.com/products/2-5-inch-x-3-5-inch-premium-card-sleeves-100ct). Buy storage that fits the holder the recipient actually uses. Our [sleeve and top-loader guide](/blog/best-card-sleeves-and-top-loaders-for-pokemon-cards) explains the sizing. Do not crack a graded gift out of its holder just to fit a binder.
+Ultra PRO specifies acid-free, non-PVC polypropylene for its standard premium card sleeves. Buy storage that fits the holder the recipient actually uses. Our [sleeve and top-loader guide](/blog/best-card-sleeves-and-top-loaders-for-pokemon-cards) explains the sizing. Do not crack a graded gift out of its holder just to fit a binder.
 
 ## Before you buy for Christmas
 
