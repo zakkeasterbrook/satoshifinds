@@ -1,0 +1,61 @@
+{
+ "post": "prismatic-evolutions-sealed-price-guide",
+ "name": "prismatic-etb-tcgplayer-sales-2026",
+ "type": "line",
+ "title": "Prismatic Evolutions Elite Trainer Box: TCGplayer sales, Jul to Dec 2026",
+ "subtitle": "TCGplayer sales as listed by PriceCharting (one sale per point), read Dec 6, 2026.",
+ "unit": "usd",
+ "points": [
+  {
+   "x": "Jul 19",
+   "y": 165
+  },
+  {
+   "x": "Aug 3",
+   "y": 164.95
+  },
+  {
+   "x": "Aug 18",
+   "y": 166.99
+  },
+  {
+   "x": "Sep 2",
+   "y": 145
+  },
+  {
+   "x": "Sep 17",
+   "y": 143.39
+  },
+  {
+   "x": "Oct 2",
+   "y": 137.99
+  },
+  {
+   "x": "Oct 17",
+   "y": 119.99
+  },
+  {
+   "x": "Nov 1",
+   "y": 120
+  },
+  {
+   "x": "Nov 12",
+   "y": 109
+  },
+  {
+   "x": "Nov 21",
+   "y": 113
+  },
+  {
+   "x": "Dec 1",
+   "y": 129
+  }
+ ],
+ "source": "Source: TCGplayer sale rows on PriceCharting, pricecharting.com/game/pokemon-prismatic-evolutions/elite-trainer-box",
+ "note": "Down 21.8% from Jul 19 to Dec 1, 2026; up 18.3% from the Nov 12 low. Not a forecast.",
+ "alt": "Line chart of TCGplayer sales of the Prismatic Evolutions Elite Trainer Box in 2026: $165 Jul 19, $164.95 Aug 3, $166.99 Aug 18, $145 Sep 2, $143.39 Sep 17, $137.99 Oct 2, $119.99 Oct 17, $120 Nov 1, $109 Nov 12, $113 Nov 21, $129 Dec 1.",
+ "caption": "Original chart by Satoshi Finds, drawn from the dated sales listed in this article.",
+ "data_sources": [
+  "https://www.pricecharting.com/game/pokemon-prismatic-evolutions/elite-trainer-box"
+ ]
+}

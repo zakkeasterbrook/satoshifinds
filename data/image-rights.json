@@ -8779,6 +8779,213 @@
       "data_sources": [
         "https://www.pricecharting.com/game/pokemon-japanese-promo/snap-pikachu-25"
       ]
+    },
+    {
+      "file": "/images/blog/prismatic-evolutions-sealed-price-guide/prismatic-etb-tcgplayer-sales-2026.svg",
+      "kind": "original",
+      "post": "prismatic-evolutions-sealed-price-guide",
+      "title": "Prismatic Evolutions Elite Trainer Box: TCGplayer sales, Jul to Dec 2026",
+      "author": "Satoshi Finds",
+      "author_url": "https://satoshifinds.org",
+      "source_url": "",
+      "license": "Original work by Satoshi Finds",
+      "license_url": "",
+      "checked": "2026-12-06",
+      "sha256": "13b0f6ea3cfb8598c76ecc957fed7a3eb45cc67045a3ab45acad4f74094fe20e",
+      "changes": "none",
+      "alt": "Line chart of TCGplayer sales of the Prismatic Evolutions Elite Trainer Box in 2026: $165 Jul 19, $164.95 Aug 3, $166.99 Aug 18, $145 Sep 2, $143.39 Sep 17, $137.99 Oct 2, $119.99 Oct 17, $120 Nov 1, $109 Nov 12, $113 Nov 21, $129 Dec 1.",
+      "caption": "Original chart by Satoshi Finds, drawn from the dated sales listed in this article.",
+      "subject_note": "Original diagram or chart drawn from scratch by Satoshi Finds. Contains no card art, logos or third-party images.",
+      "data_sources": [
+        "https://www.pricecharting.com/game/pokemon-prismatic-evolutions/elite-trainer-box"
+      ]
+    },
+    {
+      "file": "/images/blog/prismatic-evolutions-sealed-price-guide/prismatic-bundle-tcgplayer-sales-2026.svg",
+      "kind": "original",
+      "post": "prismatic-evolutions-sealed-price-guide",
+      "title": "Prismatic Evolutions Booster Bundle: TCGplayer sales, Aug to Dec 2026",
+      "author": "Satoshi Finds",
+      "author_url": "https://satoshifinds.org",
+      "source_url": "",
+      "license": "Original work by Satoshi Finds",
+      "license_url": "",
+      "checked": "2026-12-06",
+      "sha256": "364ae39ff0f8ee914e93339b99839af5ac11e409bbcb1c86fdb52328249759cf",
+      "changes": "none",
+      "alt": "Line chart of TCGplayer sales of the Prismatic Evolutions Booster Bundle in 2026: $84.44 Aug 3, $94 Aug 18, $89.99 Sep 2, $92.48 Sep 17, $84.99 Oct 3, $85 Oct 18, $69.99 Nov 2, $77.98 Nov 17, $68.99 Nov 27, $77 Dec 2.",
+      "caption": "Original chart by Satoshi Finds, drawn from the dated sales listed in this article.",
+      "subject_note": "Original diagram or chart drawn from scratch by Satoshi Finds. Contains no card art, logos or third-party images.",
+      "data_sources": [
+        "https://www.pricecharting.com/game/pokemon-prismatic-evolutions/booster-bundle"
+      ]
+    },
+    {
+      "file": "/images/blog/prismatic-evolutions-sealed-price-guide/prismatic-etb-price-spread-dec-6.svg",
+      "kind": "original",
+      "post": "prismatic-evolutions-sealed-price-guide",
+      "title": "Where 23 Prismatic Evolutions ETB sales landed",
+      "author": "Satoshi Finds",
+      "author_url": "https://satoshifinds.org",
+      "source_url": "",
+      "license": "Original work by Satoshi Finds",
+      "license_url": "",
+      "checked": "2026-12-06",
+      "sha256": "3de154d04e4575c70b64e7dd294fd1eb2720b13e1cfb4140afda6e418f6f8d68",
+      "changes": "none",
+      "alt": "Bar chart counting 23 eBay sales of the sealed Prismatic Evolutions Elite Trainer Box, December 5 to 6, 2026: 1 under $110, 7 from $110 to $119.99, 11 from $120 to $129.99, 4 at $130 and up.",
+      "caption": "Original chart by Satoshi Finds, drawn from the dated sales listed in this article.",
+      "subject_note": "Original diagram or chart drawn from scratch by Satoshi Finds. Contains no card art, logos or third-party images.",
+      "data_sources": [
+        "https://www.pricecharting.com/game/pokemon-prismatic-evolutions/elite-trainer-box"
+      ]
+    },
+    {
+      "file": "/images/blog/prismatic-evolutions-sealed-price-guide/prismatic-bundle-price-spread-dec-6.svg",
+      "kind": "original",
+      "post": "prismatic-evolutions-sealed-price-guide",
+      "title": "Where 22 Prismatic Evolutions Booster Bundle sales landed",
+      "author": "Satoshi Finds",
+      "author_url": "https://satoshifinds.org",
+      "source_url": "",
+      "license": "Original work by Satoshi Finds",
+      "license_url": "",
+      "checked": "2026-12-06",
+      "sha256": "87ed3b0254050a24002db1bfb6ed23035168db0d1717af8b6f995fdaa0f3735f",
+      "changes": "none",
+      "alt": "Bar chart counting 22 eBay sales of the sealed Prismatic Evolutions Booster Bundle, December 5 to 6, 2026: 5 under $65, 7 from $65 to $69.99, 6 from $70 to $79.99, 4 at $80 and up.",
+      "caption": "Original chart by Satoshi Finds, drawn from the dated sales listed in this article.",
+      "subject_note": "Original diagram or chart drawn from scratch by Satoshi Finds. Contains no card art, logos or third-party images.",
+      "data_sources": [
+        "https://www.pricecharting.com/game/pokemon-prismatic-evolutions/booster-bundle"
+      ]
+    },
+    {
+      "file": "/images/blog/prismatic-evolutions-sealed-price-guide/prismatic-tcgplayer-vs-ebay-dec-6.svg",
+      "kind": "original",
+      "post": "prismatic-evolutions-sealed-price-guide",
+      "title": "Two measures, side by side: TCGplayer market vs eBay median",
+      "author": "Satoshi Finds",
+      "author_url": "https://satoshifinds.org",
+      "source_url": "",
+      "license": "Original work by Satoshi Finds",
+      "license_url": "",
+      "checked": "2026-12-06",
+      "sha256": "a0ca8c13e6fe173f2f62258877c92471aead494228dfe13895df13730eea9df0",
+      "changes": "none",
+      "alt": "Bar chart comparing TCGplayer market price with eBay sold median, December 6, 2026: Elite Trainer Box $130 vs $124; Booster Bundle $69 vs $70.",
+      "caption": "Original chart by Satoshi Finds, drawn from the dated sales listed in this article.",
+      "subject_note": "Original diagram or chart drawn from scratch by Satoshi Finds. Contains no card art, logos or third-party images.",
+      "data_sources": [
+        "https://www.tcgplayer.com/search/pokemon/sv-prismatic-evolutions?productLineName=pokemon&view=grid&ProductTypeName=Sealed+Products&setName=sv-prismatic-evolutions",
+        "https://www.pricecharting.com/game/pokemon-prismatic-evolutions/elite-trainer-box",
+        "https://www.pricecharting.com/game/pokemon-prismatic-evolutions/booster-bundle"
+      ]
+    },
+    {
+      "file": "/images/blog/prismatic-evolutions-sealed-price-guide/prismatic-90-day-change.svg",
+      "kind": "original",
+      "post": "prismatic-evolutions-sealed-price-guide",
+      "title": "How far Prismatic Evolutions sealed fell in 90 days",
+      "author": "Satoshi Finds",
+      "author_url": "https://satoshifinds.org",
+      "source_url": "",
+      "license": "Original work by Satoshi Finds",
+      "license_url": "",
+      "checked": "2026-12-06",
+      "sha256": "89f32b7c5ae4d2056fabb8e3d384189a09f90411b491f3462cac0dea596c2487",
+      "changes": "none",
+      "alt": "Bar chart of 90-day drops in TCGplayer market price per TickerMint as of December 5, 2026: Booster Bundle down 16% (now $76.27), Elite Trainer Box down 15% (now $128.21).",
+      "caption": "Original chart by Satoshi Finds from TickerMint's published table.",
+      "subject_note": "Original diagram or chart drawn from scratch by Satoshi Finds. Contains no card art, logos or third-party images.",
+      "data_sources": [
+        "https://tickermint.cards/data/holiday-sealed-2026"
+      ]
+    },
+    {
+      "file": "/images/blog/prismatic-evolutions-sealed-price-guide/prismatic-price-per-pack.svg",
+      "kind": "original",
+      "post": "prismatic-evolutions-sealed-price-guide",
+      "title": "What each Prismatic Evolutions pack costs, by product",
+      "author": "Satoshi Finds",
+      "author_url": "https://satoshifinds.org",
+      "source_url": "",
+      "license": "Original work by Satoshi Finds",
+      "license_url": "",
+      "checked": "2026-12-06",
+      "sha256": "58aad30aacfdd3f94459ee68f3e83c5547c88d3dbedcbdc1ed5a8b32b11e664d",
+      "changes": "none",
+      "alt": "Bar chart of cost per pack from median eBay sold prices to December 5, 2026: Pokémon Center ETB $33, Binder Collection $20, Surprise Box $15, Super-Premium Collection $15, Elite Trainer Box $13, Booster Bundle $11.",
+      "caption": "Original chart by Satoshi Finds, drawn from the dated sales listed in this article.",
+      "subject_note": "Original diagram or chart drawn from scratch by Satoshi Finds. Contains no card art, logos or third-party images.",
+      "data_sources": [
+        "https://www.pricecharting.com/game/pokemon-prismatic-evolutions/elite-trainer-box",
+        "https://www.pricecharting.com/game/pokemon-prismatic-evolutions/booster-bundle"
+      ]
+    },
+    {
+      "file": "/images/blog/prismatic-evolutions-sealed-price-guide/prismatic-sold-vs-list.svg",
+      "kind": "original",
+      "post": "prismatic-evolutions-sealed-price-guide",
+      "title": "Median eBay sold price vs list price",
+      "author": "Satoshi Finds",
+      "author_url": "https://satoshifinds.org",
+      "source_url": "",
+      "license": "Original work by Satoshi Finds",
+      "license_url": "",
+      "checked": "2026-12-06",
+      "sha256": "752ee55c0d6c88a719b8eaf2bf7ca1da4d3edd2afd9bc576835af3783fa63f81",
+      "changes": "none",
+      "alt": "Bar chart of median eBay sold price as a multiple of list price to December 5, 2026: Pokémon Center ETB 6.0x, Super-Premium Collection 2.5x, Elite Trainer Box 2.4x, Booster Bundle 2.4x.",
+      "caption": "Original chart by Satoshi Finds, drawn from the dated sales listed in this article.",
+      "subject_note": "Original diagram or chart drawn from scratch by Satoshi Finds. Contains no card art, logos or third-party images.",
+      "data_sources": [
+        "https://www.pricecharting.com/game/pokemon-prismatic-evolutions/elite-trainer-box"
+      ]
+    },
+    {
+      "file": "/images/blog/prismatic-evolutions-sealed-price-guide/prismatic-chase-cards-raw-median.svg",
+      "kind": "original",
+      "post": "prismatic-evolutions-sealed-price-guide",
+      "title": "The chase cards behind the demand: raw median sold",
+      "author": "Satoshi Finds",
+      "author_url": "https://satoshifinds.org",
+      "source_url": "",
+      "license": "Original work by Satoshi Finds",
+      "license_url": "",
+      "checked": "2026-12-06",
+      "sha256": "a7e1b5d2df0e56e73f839209e04358f5f6b1561c764d28db9e0b5fe4802c382f",
+      "changes": "none",
+      "alt": "Bar chart of median raw sold prices of Prismatic Evolutions chase cards, read December 5, 2026: Umbreon ex 161 $875, Sylveon ex 156 $313, Leafeon ex 144 $203.",
+      "caption": "Original chart by Satoshi Finds, drawn from the dated sales listed in this article.",
+      "subject_note": "Original diagram or chart drawn from scratch by Satoshi Finds. Contains no card art, logos or third-party images.",
+      "data_sources": [
+        "https://www.pricecharting.com/game/pokemon-prismatic-evolutions/umbreon-ex-161",
+        "https://www.pricecharting.com/game/pokemon-prismatic-evolutions/sylveon-ex-156",
+        "https://www.pricecharting.com/game/pokemon-prismatic-evolutions/leafeon-ex-144"
+      ]
+    },
+    {
+      "file": "/images/blog/prismatic-evolutions-sealed-price-guide/prismatic-sealed-key-prices-card.png",
+      "kind": "original",
+      "post": "prismatic-evolutions-sealed-price-guide",
+      "title": "Prismatic Evolutions sealed key prices card",
+      "author": "Satoshi Finds",
+      "author_url": "https://satoshifinds.org",
+      "source_url": "",
+      "license": "Original work by Satoshi Finds",
+      "license_url": "",
+      "checked": "2026-12-06",
+      "sha256": "69d1bb12684b5f925857896785393f060e189a2425521ede1c0db5264ffb12d1",
+      "changes": "none",
+      "alt": "Satoshi Finds card: Prismatic Evolutions sealed, median eBay sold. Elite Trainer Box $123.99, Booster Bundle $69.50, Pokémon Center Elite Trainer Box $359.98. PriceCharting eBay solds, ETB and Bundle read Dec 6, 2026, Pokémon Center ETB Dec 5.",
+      "caption": "Original Satoshi Finds design (Canva Pro, design DAHc8LFSxj8, copied from master DAHc68PQUuo), typography only, no card art or photos. ETB and Bundle figures are the Dec 6 eBay medians in this article; the Pokémon Center ETB figure is the Dec 5 median.",
+      "subject_note": "Original diagram or chart drawn from scratch by Satoshi Finds. Contains no card art, logos or third-party images.",
+      "data_sources": [
+        "https://www.pricecharting.com/game/pokemon-prismatic-evolutions/elite-trainer-box",
+        "https://www.pricecharting.com/game/pokemon-prismatic-evolutions/booster-bundle",
+        "https://www.pricecharting.com/game/pokemon-prismatic-evolutions/elite-trainer-box-pokemon-center"
+      ]
     }
   ]
 }
