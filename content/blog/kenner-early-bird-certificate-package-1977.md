@@ -33,6 +33,16 @@ AP's account of the same episode, which we could read only in a search summary, 
 
 Hake's, which has sold several, describes the sealed kit as a "stiff illustrated cardboard envelope" marked "Not To Be Sold After December 31st, 1977," containing "a cardboard stand, stickers, and a coupon to be redeemed via mail for the first set of four action figures (Luke Skywalker, Princess Leia, Chewbacca and R2-D2) in early 1978."
 
+Hake's offered an AFA 75 Early Bird Certificate Package in June 2026, calling it "the original Star Wars IOU."
+
+```x-post
+url: https://x.com/HakesAuctions/status/2067646025859281352
+author: Hake's Auctions
+handle: HakesAuctions
+date: 2026-06-18
+text: Christmas 1977. No figures on shelves yet. Kenner sold parents an empty box and a promise. Star Wars Early Bird Certificate Package AFA 75. The original Star Wars IOU. Bidding open now. Closes July 1. https://t.co/hrw9Rll1me #StarWars #EarlyBird #HakesAuctions https://t.co/MbaDuG9H3n
+```
+
 ## What did the certificate get you?
 
 Den of Geek reports that in **mid-January 1978** Kenner began shipping the toys: the 3.75-inch **Luke, Leia, Chewbacca and Artoo**, in a plastic tray inside a slim box, with a bag of small white pegs for the stand. A leaflet offered a **"Collector's Action Stand"** for **$2** to hold the other eight figures released that spring. A news report from early 1978 put the number of certificate holders waiting at "several hundred thousand."
