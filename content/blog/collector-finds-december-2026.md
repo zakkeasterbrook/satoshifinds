@@ -4,7 +4,7 @@ seoTitle: "Rare Collectible Finds: December 2026 Research Notes"
 description: "Five documented collector finds from Satoshi Finds: a serialized Luffy sale, the Jump Festa giveaway, Pandaman, a 1998 KFC Pokémon promotion and our unopened Aquatic Amigos pack."
 date: "2026-12-05"
 author: "Satoshi Finds"
-tags: ["Pokémon", "One Piece", "SpongeBob", "Collector research", "Rare finds"]
+tags: ["Pokémon", "One Piece", "SpongeBob", "Collector research", "Rare finds", "Auction results"]
 keywords: ["serialized Luffy 181/700", "Jump Festa C-J1", "Pandaman C-J3", "1998 KFC Pokemon beanbags", "Aquatic Amigos clear cello pack"]
 heroImage: "/images/blog/spongebob-trading-cards-aquatic-amigos-topps-price-guide/aquatic-amigos-clear-cello-front.jpg"
 heroAlt: "Original Satoshi Finds photograph of an unopened clear-cello SpongeBob Aquatic Amigos pack with AA-042 Squidward facing outward."
