@@ -3,6 +3,7 @@ import Link from "next/link";
 import JsonLd from "../../components/JsonLd";
 import ProductPhoto from "../../components/ProductPhoto";
 import ShopExplorer from "../../components/ShopExplorer";
+import { StorefrontBanner } from "../../components/StorefrontLink";
 import { buildAffiliateLink, ebayLink, withEbayPlacement } from "../../lib/affiliates";
 import { pageMetadata } from "../../lib/page-metadata";
 import { getProductPhoto, productPhotoLink, type ProductPhotoRecord } from "../../lib/product-photos";
@@ -107,6 +108,7 @@ export default function ShopPage() {
             <Link href="/tools/buying-cost">Work out the full cost</Link>
           </nav>
         </header>
+        <StorefrontBanner slug="shop" />
         <aside className={styles.shoppingNote} aria-label="About these shopping links">
           <p>The label below each photo tells you whether it opens a product page, an individual offer or a search for the pictured model. Check the model, quantity, condition and delivery estimate on eBay.</p>
           {hasEbayAffiliates || hasAmazonAffiliates ? (

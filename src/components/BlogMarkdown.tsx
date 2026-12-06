@@ -17,6 +17,17 @@ import XWidgets from "./XWidgets";
 import GradeShopTable from "./GradeShopTable";
 import type { EbayBuyConfig } from "../lib/ebay-buy.mjs";
 
+/** eBay search links get button styling: live listings vs sold-price checks. */
+function ebaySearchKind(href: string): "active" | "sold" | null {
+  try {
+    const url = new URL(href);
+    if (!/(^|\.)ebay\.com$/.test(url.hostname) || url.pathname !== "/sch/i.html") return null;
+    return url.searchParams.get("LH_Sold") === "1" ? "sold" : "active";
+  } catch {
+    return null;
+  }
+}
+
 type LedgerImage = { file: string; alt?: string; caption: string; credit?: string; house?: string; lot_url?: string; src?: string; width?: number; height?: number; source_url?: string; license_url?: string; kind: string };
 const ledger = new Map((imageRights.images as LedgerImage[]).flatMap((entry) => {
   const rows: [string, LedgerImage][] = [[entry.file, entry]];
@@ -126,11 +137,13 @@ export default function BlogMarkdown({ content, affiliateUrls, placement = "blog
             if (rel === AFFILIATE_REL || sponsored.has(href) || sponsored.has(outbound) || retailer === "ebay" || retailer === "tcgplayer") {
               const position = positionFromHref(outbound, pageSlug, retailer) || "inline-1";
               const item = itemFromHref(outbound, retailer);
+              const kind = ebaySearchKind(outbound);
               const link = (
                 <a
                   href={outbound}
                   target="_blank"
                   rel={AFFILIATE_REL}
+                  className={kind === "sold" ? styles.ebaySold : kind === "active" ? styles.ebayActive : undefined}
                   {...(retailer ? affiliateLinkAttrs({ retailer, item, position, slug: pageSlug }) : {})}
                 >
                   {children}

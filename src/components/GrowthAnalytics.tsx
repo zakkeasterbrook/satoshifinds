@@ -42,6 +42,7 @@ type GrowthInteraction = {
   sponsored: boolean;
   productId?: string;
   placement?: string;
+  slug?: string;
   pagePath: string;
 };
 
@@ -79,6 +80,11 @@ export function growthEventForInteraction(input: GrowthInteraction): { name: str
   if (!knownEvents.has(action) && action !== "affiliate_click") return null;
   const properties: Record<string, string> = { page: input.pagePath.split(/[?#]/, 1)[0] };
   if (input.sponsored && destination) properties.merchant = destination.hostname;
+  // Buy boxes, the sticky bar and storefront buttons label where the click came from.
+  if (action === "affiliate_click") {
+    if (input.placement && input.placement.length <= 100 && editorialId.test(input.placement)) properties.placement = input.placement;
+    if (input.slug && input.slug.length <= 100 && editorialId.test(input.slug)) properties.slug = input.slug;
+  }
   return { name: `Collector ${action}`, properties };
 }
 
@@ -155,6 +161,7 @@ export default function GrowthAnalytics() {
         sponsored: link?.relList.contains("sponsored") || false,
         productId: link?.dataset.productId,
         placement: link?.dataset.placement,
+        slug: link?.dataset.slug,
         pagePath: window.location.pathname,
       });
       if (!measurement) return;

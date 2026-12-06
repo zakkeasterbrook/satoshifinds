@@ -6,6 +6,7 @@ import { useRef, useState } from "react";
 import { Arrow, XIcon } from "./Icons";
 import { site } from "../lib/site";
 import CardSearch from "./CardSearch";
+import StorefrontAffiliateLink from "./StorefrontAffiliateLink";
 import styles from "./SiteHeader.module.css";
 
 type NavLink = { href: string; label: string; sections: string[] };
@@ -43,6 +44,16 @@ export default function SiteHeader({ hiddenHrefs = [], showGiftGuide = false }: 
         <span>satoshi finds<span className="brand-caption">RARE FINDS. REAL HISTORY.</span></span>
       </Link>
       <div className={styles.tools}>
+        <StorefrontAffiliateLink className={styles.storefront} position="header-storefront" title="Paid link. We may earn a commission." ariaLabel="Shop Satoshi’s eBay picks (paid link, opens in a new tab)">
+        <span className={styles.storefrontFull}>Shop Satoshi&rsquo;s eBay picks</span>
+        <small className={styles.storefrontPaid}>Paid link</small>
+      </StorefrontAffiliateLink>
+      <div className={styles.tools}>
+        <a className={styles.storefront} href={storefront.href} target="_blank" rel={storefront.rel} data-placement="site-header" title="Paid link. We may earn a commission." aria-label="Shop Satoshi’s eBay picks (paid link, opens in a new tab)">
+          <span className={styles.storefrontFull}>Shop Satoshi&rsquo;s eBay picks</span>
+          <span className={styles.storefrontShort} aria-hidden="true">eBay picks</span>
+          <small className={styles.storefrontPaid}>Paid link</small>
+        </a>
         <CardSearch />
         <button ref={toggle} className={styles.toggle} type="button" onClick={() => setMenuPath(open ? null : pathname)} aria-expanded={open} aria-controls="main-menu">
           {open ? "Close ×" : "Menu +"}

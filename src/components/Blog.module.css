@@ -379,3 +379,8 @@
     margin-top: 18px;
   }
 }
+
+/* Inline eBay links in article copy: live listings stand out, sold checks read as a small button. */
+.ebayActive { font-weight: 700; color: #1d3527; text-decoration: underline; text-decoration-thickness: 2px; text-underline-offset: 3px; }
+.ebaySold { display: inline-block; margin: 2px 0; padding: 3px 10px; border: 2px solid #1d3527; border-radius: 4px; background: #fff3c4; color: #1d3527; font-size: 0.86em; font-weight: 800; line-height: 1.5; text-decoration: none; white-space: nowrap; }
+.ebaySold:hover { background: #ffe998; }

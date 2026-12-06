@@ -4,6 +4,7 @@ import styles from "./Blog.module.css";
 import GiftProductCard from "./GiftProductCard";
 import ProductGallery from "./ProductGallery";
 import BlogPhotoGallery from "./BlogPhotoGallery";
+import { imageBlockFromFence } from "./ArticleImages";
 import dynamic from "next/dynamic";
 import GradingRateTable from "./GradingRateTable";
 import gradingStyles from "./GradingComparison.module.css";
@@ -74,6 +75,8 @@ export function embedFromPre(node?: HastNode, placement = "blog") {
       <figcaption>One $100 card, four grading quotes. A 31-second Satoshi Finds video featuring Casey Johnston’s photograph. <a href="/social/grading/grading-costs-short.mp4">Download the video</a> · <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a></figcaption>
     </figure>
   );
+  const imageBlock = imageBlockFromFence(lang, textOf(code));
+  if (imageBlock !== undefined) return imageBlock;
   if (lang === "language-grading-estimator") return <GradingEstimator />;
   if (lang === "language-grading-rates") return <GradingRateTable name={textOf(code).trim()} />;
   if (lang === "language-gift-product") {

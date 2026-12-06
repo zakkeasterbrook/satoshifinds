@@ -5,6 +5,7 @@ import EmailSignup from "../components/EmailSignup";
 import DiscoveryPostImage from "../components/DiscoveryPostImage";
 import PriceGuideLinks from "../components/PriceGuideLinks";
 import HomeShoppingPicks from "../components/HomeShoppingPicks";
+import { StorefrontBanner } from "../components/StorefrontLink";
 import DecemberGiftDesk from "../components/DecemberGiftDesk";
 import HomeBaseSetDisplay from "../components/base-set/HomeBaseSetDisplay";
 import ArrowUpRight from "../components/base-set/ArrowUpRight";
@@ -104,6 +105,7 @@ export default function Home() {
           <figcaption><span>Explore the images, sources, and qualifications in each record.</span><b aria-hidden="true">s.</b></figcaption>
         </figure>
       </section>
+      <div className={styles.container}><StorefrontBanner slug="home" /></div>
       {seasonalGifts && <DecemberGiftDesk placement="home" />}
       {museumPost && <section className={styles.museumFeature} aria-labelledby="base-set-museum-title">
         <div className={`${styles.container} ${styles.museumFeatureInner}`}>

@@ -10,49 +10,61 @@
  *   storefront       -> customid blog-<slug>-storefront / site-header / ...
  */
 
-import { AFFILIATE_REL, ebayLink, ebaySoldLink, withEbayPlacement } from "./affiliates-core.mjs";
-import { extractEbayBuyTokens, firstPriceTableEnd, normalizeGradeLabel, resolveBuyButtons } from "./ebay-buy.mjs";
+import { AFFILIATE_REL, ebayLink, ebaySoldLink, normalizeAffiliateToken, numberedPosition, withAffiliateTags } from "./affiliates-core.mjs";
+import { ebayBuyLink, extractEbayBuyTokens, firstPriceTableEnd, normalizeGradeLabel, resolveBuyButtons, tcgplayerBuyLink } from "./ebay-buy.mjs";
 
+/** The owner's creator storefront (toolid 80008). Tagged with customid=<page-slug>-<position>. */
 export const EBAY_STOREFRONT_URL = "https://ebay.com/inf/satoshifinds";
+
+/**
+ * Box variant -> button position name. Buy links use the name (hero, hero-2, ...),
+ * sold-price links add "-sold" (hero-sold, ...). EPN customid = <page-slug>-<position>;
+ * TCGplayer subId1 = <page-slug>, subId2 = <position>.
+ */
+export const BOX_POSITIONS = { top: "hero", intro: "intro", mid: "mid", end: "end" };
 export const MAX_BUY_ITEMS = 6;
 export const PAID_LINK_LINE = "Paid link. We may earn a commission.";
 
 const clean = (value) => (value == null ? "" : String(value)).trim();
 const normalizeQuery = (value) => clean(value).replace(/\s+/g, " ");
-const SLUG = /^[a-z0-9]+(?:-[a-z0-9]+)*$/;
 
-function customId(value) {
-  return String(value || "").toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "").slice(0, 160);
+/**
+ * The Satoshi Finds eBay creator storefront with EPN tracking
+ * (customid=<page-slug>-<position>). Without a campaign ID it is the plain storefront.
+ */
+export function storefrontLink(tags = {}, env = process.env) {
+  const id = clean(env.NEXT_PUBLIC_EBAY_CAMPAIGN_ID);
+  const url = new URL(EBAY_STOREFRONT_URL);
+  const slug = normalizeAffiliateToken(tags.slug);
+  const position = normalizeAffiliateToken(tags.position);
+  if (!id) return { href: url.href, affiliate: false, program: "ebay", rel: AFFILIATE_REL, slug, position };
+  url.searchParams.set("mkcid", "1");
+  url.searchParams.set("mkrid", "711-53200-19255-0");
+  url.searchParams.set("siteid", "0");
+  url.searchParams.set("campid", id);
+  url.searchParams.set("toolid", "80008");
+  url.searchParams.set("mkevt", "1");
+  const tagged = withAffiliateTags({ href: url.href, affiliate: true, program: "ebay", rel: AFFILIATE_REL }, { slug, position });
+  return { ...tagged, rel: AFFILIATE_REL };
 }
 
 /**
- * The Satoshi Finds eBay creator storefront with EPN tracking and a
- * per-placement customid. Without a campaign ID it is the plain storefront.
+ * For one item at one box position: eBay buy, eBay sold-price check and
+ * TCGplayer links, all tagged through the shared helpers.
  */
-export function storefrontLink(placement, env = process.env) {
-  const id = clean(env.NEXT_PUBLIC_EBAY_CAMPAIGN_ID);
-  const url = new URL(EBAY_STOREFRONT_URL);
-  if (id) {
-    url.searchParams.set("mkcid", "1");
-    url.searchParams.set("mkrid", "711-53200-19255-0");
-    url.searchParams.set("siteid", "0");
-    url.searchParams.set("campid", id);
-    url.searchParams.set("toolid", "80008");
-    url.searchParams.set("mkevt", "1");
-    const custom = customId(placement);
-    if (custom) url.searchParams.set("customid", custom);
-  }
-  return { href: url.href, affiliate: Boolean(id), rel: AFFILIATE_REL };
-}
-
-/** Active-listing (buy) and sold-listing (price check) links for one item. */
-export function itemLinks(item, slug, env = process.env) {
-  const query = normalizeQuery(item?.query);
-  const buy = withEbayPlacement(ebayLink(query, env), `blog-${slug}-active`);
-  const sold = withEbayPlacement(ebaySoldLink(query, env), `blog-${slug}-sold`);
+export function itemLinks(item, slug, variant, index = 0, config, env = process.env) {
+  const base = numberedPosition(BOX_POSITIONS[variant] || variant, index);
+  const soldBase = numberedPosition(`${BOX_POSITIONS[variant] || variant}-sold`, index);
+  const buyTags = { slug, position: base };
+  const buy = ebayBuyLink(item.query, buyTags, env);
+  const soldResult = withAffiliateTags(ebaySoldLink(normalizeQuery(item.query), env), { slug, position: soldBase });
+  const tcg = tcgplayerBuyLink(item, buyTags, config, env);
   return {
+    position: base,
+    soldPosition: soldBase,
     buy: { href: buy.href, affiliate: buy.affiliate, rel: AFFILIATE_REL },
-    sold: { href: sold.href, affiliate: sold.affiliate, rel: AFFILIATE_REL },
+    sold: { href: soldResult.href, affiliate: soldResult.affiliate, rel: AFFILIATE_REL },
+    tcgplayer: { href: tcg.href, affiliate: tcg.affiliate, rel: AFFILIATE_REL },
   };
 }
 
@@ -113,7 +125,13 @@ export function resolveArticleItems({ ebayBuy, ebayItems = [], markdown = "", ti
       if (!existing.image && item.image) existing.image = item.image;
       return;
     }
-    const entry = { label: normalizeGradeLabel(item.label) || query, query, ...(item.image ? { image: item.image } : {}) };
+    const entry = {
+      label: normalizeGradeLabel(item.label) || query,
+      query,
+      ...(item.image ? { image: item.image } : {}),
+      ...(item.tcgplayerUrl ? { tcgplayerUrl: item.tcgplayerUrl } : {}),
+      ...(item.tcgplayerProductId ? { tcgplayerProductId: item.tcgplayerProductId } : {}),
+    };
     seen.set(key, entry);
     items.push(entry);
   };
@@ -240,12 +258,6 @@ export function splitArticleForBuyBoxes(content) {
     middle: join(rest.slice(0, midAt)),
     end: join(rest.slice(midAt)),
   };
-}
-
-/** Editorial analytics labels must stay short lowercase slugs. */
-export function placementId(...parts) {
-  const id = customId(parts.filter(Boolean).join("-"));
-  return SLUG.test(id) ? id : "";
 }
 
 /**

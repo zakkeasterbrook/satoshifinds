@@ -45,7 +45,7 @@ export function googleEventForMeasurement(measurement) {
   const name = eventNames[measurement?.name];
   if (typeof name !== "string") return null;
   const properties = {};
-  for (const [key, limit] of [["product_id", 80], ["placement", 100]]) {
+  for (const [key, limit] of [["product_id", 80], ["placement", 100], ["slug", 100]]) {
     const value = measurement.properties?.[key];
     if (typeof value === "string" && value.length <= limit && editorialId.test(value)) properties[key] = value;
   }

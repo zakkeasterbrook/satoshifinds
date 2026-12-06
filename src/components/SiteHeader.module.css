@@ -20,3 +20,15 @@
   .tools > button[aria-haspopup="dialog"] { padding-inline:8px; }
   .toggle { padding-inline:8px; }
 }
+
+/* "Shop Satoshi's eBay picks" storefront button (customid=site-header). Always visible, outside the collapsible menu. */
+.storefront { display:inline-flex; flex-direction:column; align-items:center; justify-content:center; min-height:44px; padding:6px 14px; border-radius:4px; background:#1d3527; color:#fff; font-size:13px; font-weight:800; line-height:1.15; white-space:nowrap; }
+.storefront:hover { background:#0f2218; }
+.storefront:focus-visible { outline:3px solid #a65d36; outline-offset:4px; }
+.storefrontShort { display:none; }
+.storefrontPaid { font-size:9px; font-weight:600; letter-spacing:.4px; opacity:.85; }
+@media (max-width:580px) {
+  .storefront { padding:4px 9px; font-size:12px; min-height:44px; }
+  .storefrontFull { display:none; }
+  .storefrontShort { display:inline; }
+}
