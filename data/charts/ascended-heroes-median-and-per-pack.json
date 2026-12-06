@@ -1,0 +1,30 @@
+{
+ "post": "ascended-heroes-sealed-price-guide",
+ "name": "ascended-heroes-median-and-per-pack",
+ "type": "bar",
+ "png": true,
+ "title": "Ascended Heroes: median eBay sold, early December 2026",
+ "subtitle": "eBay sales listed by PriceCharting, read Dec 6, 2026. Single sealed units only.",
+ "unit": "usd",
+ "bars": [
+  {
+   "label": "Elite Trainer Box",
+   "sublabel": "9 packs · 28 sales, Dec 5–6 · $13.89 a pack",
+   "value": 125,
+   "highlight": true
+  },
+  {
+   "label": "Booster Bundle",
+   "sublabel": "6 packs · 27 sales, Dec 4–6 · $10.92 a pack",
+   "value": 65.49
+  }
+ ],
+ "source": "Source: eBay sold rows on PriceCharting (Ascended Heroes pages), read Dec 6, 2026. Medians and per-pack costs are Satoshi Finds arithmetic.",
+ "note": "Two-box lots removed.",
+ "alt": "Bar chart of median eBay sold prices read December 6, 2026: Ascended Heroes Elite Trainer Box $125 (28 sales, $13.89 a pack), Booster Bundle $65.49 (27 sales, $10.92 a pack).",
+ "caption": "Original chart by Satoshi Finds, drawn from the dated sales listed in this article.",
+ "data_sources": [
+  "https://www.pricecharting.com/game/pokemon-ascended-heroes/elite-trainer-box",
+  "https://www.pricecharting.com/game/pokemon-ascended-heroes/booster-bundle"
+ ]
+}

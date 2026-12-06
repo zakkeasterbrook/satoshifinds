@@ -1,0 +1,40 @@
+{
+ "post": "30th-celebration-classic-collection-lugia-charizard-price-guide",
+ "name": "30th-cc-raw-vs-psa-10",
+ "type": "bar",
+ "png": true,
+ "title": "Classic Collection Lugia and Charizard: median eBay sold",
+ "subtitle": "Ungraded and PSA 10, eBay sales listed by PriceCharting, read Dec 6, 2026.",
+ "unit": "usd",
+ "bars": [
+  {
+   "label": "Charizard PSA 10",
+   "sublabel": "27 sales, Nov 30–Dec 6",
+   "value": 520,
+   "highlight": true
+  },
+  {
+   "label": "Lugia PSA 10",
+   "sublabel": "26 sales, Dec 4–6",
+   "value": 425
+  },
+  {
+   "label": "Charizard ungraded",
+   "sublabel": "19 sales, Dec 5–6",
+   "value": 145
+  },
+  {
+   "label": "Lugia ungraded",
+   "sublabel": "22 sales, Dec 4–6",
+   "value": 143.75
+  }
+ ],
+ "source": "Source: eBay sold rows on PriceCharting (Lugia 149 and Charizard 4 pages), read Dec 6, 2026. Medians are Satoshi Finds arithmetic.",
+ "note": "Mislabelled and damaged listings removed.",
+ "alt": "Bar chart of median eBay sold prices read December 6, 2026: Charizard PSA 10 $520 (27 sales), Lugia PSA 10 $425 (26 sales), Charizard ungraded $145 (19 sales), Lugia ungraded $143.75 (22 sales).",
+ "caption": "Original chart by Satoshi Finds, drawn from the dated sales listed in this article.",
+ "data_sources": [
+  "https://www.pricecharting.com/game/pokemon-30th-celebration/lugia-149",
+  "https://www.pricecharting.com/game/pokemon-30th-celebration/charizard-4"
+ ]
+}

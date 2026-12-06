@@ -1,0 +1,53 @@
+{
+ "post": "umbreon-ex-110-mew-ex-152-price-guide",
+ "name": "umbreon-ex-110-tcgplayer-sales",
+ "type": "line",
+ "title": "Umbreon ex 110 promo: TCGplayer sales, Oct to Dec 2026",
+ "subtitle": "TCGplayer sales as listed by PriceCharting (one sale per point), read Dec 6, 2026. October sales were before the Nov 6 box launch.",
+ "unit": "usd",
+ "points": [
+  {
+   "x": "Oct 9",
+   "y": 199.99
+  },
+  {
+   "x": "Oct 27",
+   "y": 195.0
+  },
+  {
+   "x": "Nov 3",
+   "y": 119.99
+  },
+  {
+   "x": "Nov 9",
+   "y": 89.68
+  },
+  {
+   "x": "Nov 14",
+   "y": 64.97
+  },
+  {
+   "x": "Nov 19",
+   "y": 63.95
+  },
+  {
+   "x": "Nov 24",
+   "y": 60.99
+  },
+  {
+   "x": "Nov 29",
+   "y": 69.99
+  },
+  {
+   "x": "Dec 4",
+   "y": 55.49
+  }
+ ],
+ "source": "Source: TCGplayer sale rows on PriceCharting, pricecharting.com/game/pokemon-promo/umbreon-ex-110",
+ "note": "Down 38.1% from Nov 9 to Dec 4, 2026, after the Nov 6 launch. Not a forecast.",
+ "alt": "Line chart of Umbreon ex 110 promo TCGplayer sales: $199.99 Oct 9, $195 Oct 27, $119.99 Nov 3, $89.68 Nov 9, $64.97 Nov 14, $63.95 Nov 19, $60.99 Nov 24, $69.99 Nov 29, $55.49 Dec 4, 2026.",
+ "caption": "Original chart by Satoshi Finds, drawn from the dated sales listed in this article.",
+ "data_sources": [
+  "https://www.pricecharting.com/game/pokemon-promo/umbreon-ex-110"
+ ]
+}

@@ -1,0 +1,53 @@
+{
+ "post": "delta-reign-sealed-mega-rayquaza-ex-price-guide",
+ "name": "mega-rayquaza-ex-138-tcgplayer-sales",
+ "type": "line",
+ "title": "Mega Rayquaza ex 138/103: TCGplayer sales, Nov to Dec 2026",
+ "subtitle": "TCGplayer sales as listed by PriceCharting (one sale per point), read Dec 6, 2026. Nov 3–5 sales were before the Nov 6 launch.",
+ "unit": "usd",
+ "points": [
+  {
+   "x": "Nov 3",
+   "y": 449.99
+  },
+  {
+   "x": "Nov 6",
+   "y": 448.4
+  },
+  {
+   "x": "Nov 7",
+   "y": 304.98
+  },
+  {
+   "x": "Nov 11",
+   "y": 297.0
+  },
+  {
+   "x": "Nov 15",
+   "y": 290.0
+  },
+  {
+   "x": "Nov 19",
+   "y": 275.89
+  },
+  {
+   "x": "Nov 24",
+   "y": 275.0
+  },
+  {
+   "x": "Nov 29",
+   "y": 300.0
+  },
+  {
+   "x": "Dec 4",
+   "y": 278.69
+  }
+ ],
+ "source": "Source: TCGplayer sale rows on PriceCharting, pricecharting.com/game/pokemon-delta-reign/mega-rayquaza-ex-138",
+ "note": "Down 37.8% from Nov 6 to Dec 4, 2026. Not a forecast.",
+ "alt": "Line chart of Mega Rayquaza ex 138/103 TCGplayer sales: $449.99 Nov 3, $448.40 Nov 6, $304.98 Nov 7, $297 Nov 11, $290 Nov 15, $275.89 Nov 19, $275 Nov 24, $300 Nov 29, $278.69 Dec 4, 2026.",
+ "caption": "Original chart by Satoshi Finds, drawn from the dated sales listed in this article.",
+ "data_sources": [
+  "https://www.pricecharting.com/game/pokemon-delta-reign/mega-rayquaza-ex-138"
+ ]
+}

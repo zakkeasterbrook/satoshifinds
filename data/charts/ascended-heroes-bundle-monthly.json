@@ -1,0 +1,53 @@
+{
+ "post": "ascended-heroes-sealed-price-guide",
+ "name": "ascended-heroes-bundle-monthly",
+ "type": "line",
+ "title": "Ascended Heroes Booster Bundle: PriceCharting monthly price, Apr to Dec 2026",
+ "subtitle": "PriceCharting's monthly figure for a sealed Booster Bundle, read Dec 6, 2026 (December is month to date).",
+ "unit": "usd",
+ "points": [
+  {
+   "x": "Apr 2026",
+   "y": 78.13
+  },
+  {
+   "x": "May 2026",
+   "y": 84.78
+  },
+  {
+   "x": "Jun 2026",
+   "y": 87.23
+  },
+  {
+   "x": "Jul 2026",
+   "y": 79.88
+  },
+  {
+   "x": "Aug 2026",
+   "y": 80.22
+  },
+  {
+   "x": "Sep 2026",
+   "y": 84.42
+  },
+  {
+   "x": "Oct 2026",
+   "y": 77.15
+  },
+  {
+   "x": "Nov 2026",
+   "y": 70.0
+  },
+  {
+   "x": "Dec 2026",
+   "y": 68.62
+  }
+ ],
+ "source": "Source: PriceCharting chart data, pricecharting.com/game/pokemon-ascended-heroes/booster-bundle",
+ "note": "Down 21.3% from June to December 2026 (month to date). Not a forecast.",
+ "alt": "Line chart of Ascended Heroes Booster Bundle PriceCharting monthly ungraded prices: $78.13 Apr 2026, $84.78 May 2026, $87.23 Jun 2026, $79.88 Jul 2026, $80.22 Aug 2026, $84.42 Sep 2026, $77.15 Oct 2026, $70 Nov 2026, $68.62 Dec 2026.",
+ "caption": "Original chart by Satoshi Finds, drawn from the dated sales listed in this article.",
+ "data_sources": [
+  "https://www.pricecharting.com/game/pokemon-ascended-heroes/booster-bundle"
+ ]
+}
