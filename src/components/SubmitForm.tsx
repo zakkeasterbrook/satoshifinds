@@ -14,18 +14,25 @@ type Start = { id: string; token: string; folder: string; mode: "blob" | "local"
 const accept = [...ACCEPTED_INPUT_TYPES, ".heic", ".heif"].join(",");
 const NO_PROMISES = "No promises: Satoshi reviews every submission and writes up the ones that stand out.";
 
-export default function SubmitForm({ enabled }: { enabled: boolean }) {
+export default function SubmitForm() {
   const [photos, setPhotos] = useState<Picked[]>([]);
   const [errors, setErrors] = useState<Record<string, string>>({});
   const [status, setStatus] = useState("");
   const [pending, setPending] = useState(false);
   const [done, setDone] = useState(false);
-  const [closed, setClosed] = useState(!enabled);
+  const [closed, setClosed] = useState(false);
+  const [ready, setReady] = useState(false);
   const [hasCert, setHasCert] = useState(false);
   const start = useRef<Promise<Start | null> | null>(null);
   const summary = useRef<HTMLDivElement>(null);
 
   useEffect(() => () => photos.forEach((p) => URL.revokeObjectURL(p.preview)), [photos]);
+
+  useEffect(() => {
+    void begin()?.finally(() => setReady(true));
+    // begin is stable for the life of the page
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, []);
 
   function begin() {
     if (!start.current && !closed) {
@@ -134,6 +141,10 @@ export default function SubmitForm({ enabled }: { enabled: boolean }) {
         <Link className="button primary" href="/blog">Read the latest finds</Link>
       </div>
     );
+  }
+
+  if (!ready && !closed) {
+    return <p className={styles.status} role="status">Loading the form…</p>;
   }
 
   if (closed) {

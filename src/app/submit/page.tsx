@@ -3,7 +3,6 @@ import Link from "next/link";
 import SubmitForm from "../../components/SubmitForm";
 import { pageMetadata } from "../../lib/page-metadata";
 import { contactLink } from "../../lib/submit-contact";
-import { submissionsEnabled } from "../../lib/submit-config";
 import styles from "./submit.module.css";
 
 export const metadata: Metadata = pageMetadata({
@@ -29,7 +28,7 @@ export default function SubmitPage() {
         </ul>
       </header>
 
-      <SubmitForm enabled={submissionsEnabled()} />
+      <SubmitForm />
 
       <section className={styles.donate} aria-labelledby="donate-heading">
         <h2 id="donate-heading">Want to send or donate a rare piece to the archive? Get in touch first.</h2>

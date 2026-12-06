@@ -6,7 +6,7 @@
 
 | Route | What it is |
 |---|---|
-| `/submit` | The form (static page). Shows "Submissions open soon" when storage or `REVIEW_TOKEN` is missing. |
+| `/submit` | The form (static page). The browser asks `/api/submit?op=start`; if storage or `REVIEW_TOKEN` is missing the API returns 503 and the form shows "Submissions open soon". |
 | `/submit/terms` | License and submission terms. Renders the consent text from `src/lib/submit-consent.mjs`. |
 | `/submit/review` | Private review queue (static shell, `noindex`, disallowed in robots, not in the sitemap). Needs `REVIEW_TOKEN`. |
 | `/api/submit` | The only function for this feature (Hobby function budget). `op=start` (form token), `op=upload` (presigned upload), `op=finalize`, `op=login`/`logout`, `op=list`, `op=file`, `op=status`. |
@@ -105,7 +105,7 @@ Open `/submit/review?token=<REVIEW_TOKEN>` once: the page swaps the token for an
 
 1. Confirm the existing private Blob store is connected to Production and Preview (it already backs the newsletter).
 2. Add `REVIEW_TOKEN` (a long random string, 16+ characters) to Production and Preview.
-3. Redeploy so the static `/submit` page picks up the "open" state.
+3. After `REVIEW_TOKEN` is set, new deployments pick it up in `/api/submit`. The static form page does not bake the flag in, so it opens as soon as the API has the variable.
 
 ## Local testing
 
