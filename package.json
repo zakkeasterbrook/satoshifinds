@@ -13,7 +13,7 @@
     "new-story": "node scripts/new-report.mjs",
     "prepare-content": "node scripts/prepare-content.mjs",
     "new-project": "node scripts/new-project.mjs",
-    "test:content": "node --test scripts/project-content.test.mjs scripts/affiliates.test.mjs scripts/gifts.test.mjs scripts/blog-links.test.mjs scripts/categories.test.mjs scripts/blog-related.test.mjs scripts/record-seo.test.mjs scripts/gift-products.test.mjs scripts/blog-embeds.test.mjs scripts/ebay-buy.test.mjs",
+    "test:content": "node --test scripts/project-content.test.mjs scripts/affiliates.test.mjs scripts/gifts.test.mjs scripts/blog-links.test.mjs scripts/categories.test.mjs scripts/blog-related.test.mjs scripts/record-seo.test.mjs scripts/gift-products.test.mjs scripts/blog-embeds.test.mjs scripts/ebay-buy.test.mjs scripts/submit.test.mjs",
     "images:find": "node scripts/find-images.mjs",
     "images:charts": "node scripts/make-charts.mjs && node scripts/make-diagrams.mjs",
     "images:audit": "node scripts/audit-images.mjs",
