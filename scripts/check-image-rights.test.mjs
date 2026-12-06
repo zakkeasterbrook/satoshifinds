@@ -6,6 +6,7 @@ import {
   auctionCreditFor,
   AUCTION_CREDITED_BASIS,
   AUCTION_CREDITED_PER_POST,
+  AUCTION_CREDITED_POST_EXCEPTIONS,
   OFFICIAL_CARD_CREDIT,
   OFFICIAL_CARD_BASIS,
   COLLECTOR_SUBMISSION_GRANT_PLATFORMS,
@@ -166,4 +167,16 @@ test("collector-submission fails a site use when grants.site is false", () => {
     grants: { site: false, x: true, instagram: true, facebook: true },
   });
   assert.ok(problems.some((p) => p.includes("grants.site") && p.includes("false")), problems.join(" | "));
+});
+
+test("a named per-post exception raises the auction-credited cap only for that post", () => {
+  const post = "top-10-charizard-psa-10-sales";
+  assert.ok(AUCTION_CREDITED_POST_EXCEPTIONS[post]?.approval);
+  const max = AUCTION_CREDITED_POST_EXCEPTIONS[post].max;
+  const many = Array.from({ length: max }, (_, i) => ({ ...validAuction, post, file: `/images/blog/${post}/${i}.jpg` }));
+  assert.deepEqual(auctionCreditedCountProblems(many), []);
+  const over = [...many, { ...validAuction, post, file: `/images/blog/${post}/extra.jpg` }];
+  assert.ok(auctionCreditedCountProblems(over).some((p) => p.includes(`at most ${max}`)));
+  const other = Array.from({ length: 3 }, (_, i) => ({ ...validAuction, post: "some-other-post", file: `/images/blog/x/${i}.jpg` }));
+  assert.ok(auctionCreditedCountProblems(other).some((p) => p.includes("at most 2")));
 });

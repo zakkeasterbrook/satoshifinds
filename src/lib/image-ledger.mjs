@@ -49,6 +49,14 @@ export async function svgToPng(svg, out, width = 1600) {
 export const LEDGER_KINDS = ["third-party", "original", "owner-scan", "auction-credited", "official-card-image", "collector-submission"];
 export const AUCTION_CREDITED_BASIS = "CEO case-by-case 2026-12-05";
 export const AUCTION_CREDITED_PER_POST = 2;
+/**
+ * Per-post exceptions to the auction-credited cap. Each needs a named CEO approval.
+ * top-10-charizard-psa-10-sales: CEO approved credited auction-house photos for all ten ranked
+ * slabs (X carousel + article brief, 2026-12-06). Remove the entry to fall back to the cap.
+ */
+export const AUCTION_CREDITED_POST_EXCEPTIONS = {
+  "top-10-charizard-psa-10-sales": { max: 10, approval: "CEO, ranking-carousel brief 2026-12-06" },
+};
 export const AUCTION_HOUSE_DOMAINS = [
   "goldin.co",
   "ha.com",
@@ -205,8 +213,9 @@ export function auctionCreditedCountProblems(images = []) {
   }
   const failures = [];
   for (const [post, count] of counts) {
-    if (count > AUCTION_CREDITED_PER_POST) {
-      failures.push(`${post}: has ${count} auction-credited images; at most ${AUCTION_CREDITED_PER_POST} are allowed per post.`);
+    const max = AUCTION_CREDITED_POST_EXCEPTIONS[post]?.max ?? AUCTION_CREDITED_PER_POST;
+    if (count > max) {
+      failures.push(`${post}: has ${count} auction-credited images; at most ${max} are allowed per post.`);
     }
   }
   return failures;
