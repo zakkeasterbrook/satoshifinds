@@ -8007,6 +8007,44 @@
       "data_sources": [
         "https://ccgindex.com/item/593324"
       ]
+    },
+    {
+      "kind": "owner-scan",
+      "post": "1st-edition-red-cheeks-pikachu",
+      "author": "Satoshi Finds",
+      "author_url": "https://satoshifinds.org",
+      "source_url": "",
+      "license": "Owner's own photo, supplied for Satoshi Finds",
+      "license_url": "",
+      "checked": "2026-12-05",
+      "captured": "2026-12-05",
+      "owner_approved": true,
+      "file": "/images/blog/1st-edition-red-cheeks-pikachu/red-cheeks-pikachu-psa-4-satoshi-finds-collection.jpg",
+      "title": "1st Edition Red Cheeks Pikachu PSA 4, Satoshi Finds collection",
+      "sha256": "87a79f21257a28e5af6ab08ac8e8ec897de15fcd9c00c22d05e8621b8938b231",
+      "changes": "Certification number, barcodes and QR code pixelated; EXIF stripped",
+      "alt": "Front and back of a PSA 4 VG-EX 1999 Pokémon Base Set 1st Edition Red Cheeks Pikachu #58 slab, certification number and QR code blurred.",
+      "caption": "Satoshi Finds collection. Photo supplied by the owner; certification details blurred.",
+      "subject_note": "Owner's own graded card, image supplied by the owner on Dec 5, 2026 with a request to publish it with the cert blurred."
+    },
+    {
+      "kind": "owner-scan",
+      "post": "1st-edition-red-cheeks-pikachu",
+      "author": "Satoshi Finds",
+      "author_url": "https://satoshifinds.org",
+      "source_url": "",
+      "license": "Owner's own photo, supplied for Satoshi Finds",
+      "license_url": "",
+      "checked": "2026-12-05",
+      "captured": "2026-12-05",
+      "owner_approved": true,
+      "file": "/images/blog/1st-edition-red-cheeks-pikachu/no-rarity-japanese-pikachu-psa-1-satoshi-finds-collection.jpg",
+      "title": "1996 Japanese No Rarity Pikachu PSA 1, Satoshi Finds collection",
+      "sha256": "fc16767cd3daabd6af13d219c30807592a7e5ea4ad09cced78d373fea9989b72",
+      "changes": "Still frame from the owner's screen recording; app interface cropped out; certification number and barcode pixelated",
+      "alt": "PSA 1 1996 Japanese Basic No Rarity Symbol Pikachu #25 with yellow cheeks, certification details blurred.",
+      "caption": "Satoshi Finds collection. Certification details blurred.",
+      "subject_note": "Owner's own graded card, from a screen recording the owner supplied on Dec 5, 2026."
     }
   ]
 }

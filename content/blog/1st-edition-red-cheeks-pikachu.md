@@ -1,8 +1,8 @@
 ---
 title: "1st Edition Red Cheeks Pikachu: why the cheeks are red, how to spot one, and what a PSA 4 sells for"
 description: "The 1999 Base Set 1st Edition Pikachu #58 was printed with red cheeks before Wizards of the Coast switched back to yellow. The story, how to identify one, PSA population and dated PSA 4 sold prices."
-seoTitle: "1st Edition Red Cheeks Pikachu: History, Pop and PSA 4 Prices"
-seoDescription: "Why Base Set Pikachu #58 has red cheeks on 1st Edition and Shadowless copies, how to spot one, PSA pop (136 at PSA 4) and dated PSA 4 eBay sales to Dec 2026."
+seoTitle: "1st Edition Red Cheeks Pikachu: History, Pop, PSA 4 Prices"
+seoDescription: "Why Base Set Pikachu #58 has red cheeks on 1st Edition and Shadowless copies, how to spot one, PSA pop (136 at PSA 4) and dated PSA 4 sales to Dec 2026."
 date: "2026-12-05"
 updated: "2026-12-05"
 author: "Satoshi"
