@@ -1,0 +1,34 @@
+{
+ "post": "no-rarity-japanese-base-set-pokemon-cards",
+ "name": "no-rarity-psa-10-vs-english-1st-edition",
+ "type": "bar",
+ "title": "Charizard PSA 10 at Goldin: No Rarity vs English 1st Edition",
+ "subtitle": "Price with buyer's premium. The signed lot's holder carries Mitsuhiro Arita's signature (Beckett LOA).",
+ "unit": "usd",
+ "bars": [
+  {
+   "label": "No Rarity, signed holder",
+   "sublabel": "Mar 7, 2026",
+   "value": 1232200,
+   "highlight": true
+  },
+  {
+   "label": "No Rarity",
+   "sublabel": "Sep 13, 2025",
+   "value": 641721
+  },
+  {
+   "label": "English 1st Edition",
+   "sublabel": "Mar 8, 2026",
+   "value": 518500
+  }
+ ],
+ "source": "Sources: Goldin lot pages, observed Dec 2, 2026.",
+ "alt": "Bar chart of Goldin PSA 10 Charizard results: No Rarity with Arita-signed holder $1,232,200 (Mar 7, 2026); No Rarity $641,721 (Sep 13, 2025); English 1st Edition $518,500 (Mar 8, 2026).",
+ "caption": "Original chart by Satoshi Finds from the Goldin lot pages cited in this article.",
+ "data_sources": [
+  "https://goldin.co/item/1996-pokemon-japanese-base-set-holo-6-charizard-no-rarity-symbol-case40u94",
+  "https://goldin.co/item/1996-pokemon-japanese-basic-no-rarity-symbol-holofoil-6-charizard-psav2jez",
+  "https://goldin.co/item/1999-pokemon-base-set-1st-edition-holo-4-charizard-psa-gem-mt-1078q4a"
+ ]
+}

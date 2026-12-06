@@ -1,0 +1,27 @@
+{
+ "post": "no-rarity-japanese-base-set-pokemon-cards",
+ "name": "no-rarity-psa-10-population-vs-regular",
+ "type": "bar",
+ "title": "PSA 10 Charizards: No Rarity vs regular print",
+ "subtitle": "Counts Goldin quoted from PSA's census in its Sep 13, 2025 lot text. Graded counts, not print run.",
+ "unit": "count",
+ "bars": [
+  {
+   "label": "Regular print (rarity symbol)",
+   "sublabel": "PSA 10, Goldin lot text, Sep 2025",
+   "value": 928
+  },
+  {
+   "label": "No Rarity",
+   "sublabel": "PSA 10, Goldin lot text, Sep 2025",
+   "value": 10,
+   "highlight": true
+  }
+ ],
+ "source": "Source: Goldin lot description, No Rarity Charizard PSA 10 (sold Sep 13, 2025), observed Dec 2, 2026.",
+ "alt": "Bar chart of PSA 10 Japanese Base Set Charizard counts quoted by Goldin in September 2025: regular print 928; No Rarity 10.",
+ "caption": "Original chart by Satoshi Finds from the Goldin lot text cited in this article.",
+ "data_sources": [
+  "https://goldin.co/item/1996-pokemon-japanese-basic-no-rarity-symbol-holofoil-6-charizard-psav2jez"
+ ]
+}

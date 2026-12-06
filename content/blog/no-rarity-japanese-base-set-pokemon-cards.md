@@ -10,7 +10,35 @@ shareStat: "$1.23M"
 shareStatLabel: "No Rarity Charizard in an Arita-signed PSA 10 holder, Goldin, March 2026"
 heroImage: "/images/blog/no-rarity-japanese-base-set-pokemon-cards/no-rarity-charizard-sales.png"
 heroAlt: "Bar chart of Goldin sales: No Rarity Charizard in an Arita-signed PSA 10 holder $1,232,200; No Rarity PSA 10 $641,721; No Rarity CGC 7.5 $13,420; No Rarity PSA 4 $8,550; regular Japanese Base Set Charizard BGS 9.5 $6,232."
+ebayBuy:
+  raw: "1996 Pokemon Japanese Base Set No Rarity holo"
+  graded: "1996 Pokemon Japanese Base Set No Rarity Charizard PSA"
 ---
+**Short version.** **No Rarity** is the 1996 Japanese Base Set print that collectors treat as the earliest: the cards are missing the small rarity symbol every later copy carries (the dating is collector research, not an official Pokémon record). The Charizard is the card that sells. A **PSA 10 in an Arita-signed holder brought $1,232,200** at Goldin on March 7, 2026, and an unsigned **PSA 10 brought $641,721** on September 13, 2025. Even in PSA 4 a No Rarity Charizard sold for **$8,550**, more than a regular Japanese Base Set Charizard in BGS 9.5 (**$6,232**) at the same October 25, 2026 auction.
+
+| Key facts | |
+| --- | --- |
+| What it is | The 1996 Japanese Base Set print with no rarity symbol; the Starter Deck and boosters came out Oct 20, 1996 (Elite Fourum, a community source) |
+| English comparison | The English Base Set launched Jan 9, 1999 (Wizards of the Coast press release) |
+| Top results | **$1,232,200** (PSA 10, signed holder, Goldin, Mar 7, 2026) and **$641,721** (PSA 10, Goldin, Sep 13, 2025), premium included |
+| PSA 10 count | Goldin quoted **10** No Rarity Charizards at PSA 10 against **928** with the symbol (Sep 2025 lot text) |
+| Graded Charizards | PSA: slightly more than **1,200** No Rarity by the Dec 16, 2026 lot text (Goldin, observed Dec 2, 2026) |
+| Shop | Buy on eBay buttons are in the box above |
+
+![Satoshi Finds card: No Rarity, 1996 Japanese Base Set Charizard #6 at Goldin. PSA 10 signed holder $1,232,200; PSA 10 $641,721; PSA 4 $8,550, premium included.](/images/blog/no-rarity-japanese-base-set-pokemon-cards/no-rarity-charizard-key-prices-card.png)
+
+Goldin's own post of the record result:
+
+```x-post
+url: https://x.com/GoldinCo/status/2030486922473173369
+author: Goldin
+handle: GoldinCo
+date: 2026-03-08
+text: Final Sale Price on this 1996 Pokemon Japanese Base Set Holo #6 Charizard, No Rarity Symbol - Case Signed by Mitsuhiro Arita: $1,232,200
+```
+
+The "all-time highest public sale for any Charizard" line in that post is Goldin's own claim.
+
 **Pricing note.** Every price here is a completed public auction result, linked to the lot page, with grade and date. "Price" is the winning bid plus the buyer's premium, the figure Goldin shows as the final price. We opened the lot pages on **December 2, 2026**. Population figures are what Goldin quoted from PSA's or CGC's census when each lot was posted; they change.
 
 English collectors have the 1st Edition stamp. Japanese collectors have something stranger: an absence. The earliest Japanese Base Set cards, printed in 1996, are missing the small rarity symbol that every later copy carries. Collectors call them **No Rarity**, and they are the oldest regular game cards of Charizard, Pikachu and the rest of the original 102.
@@ -99,6 +127,10 @@ Goldin quotes PSA's census in its descriptions. Across four No Rarity Charizard 
 
 *Observed on the linked Goldin pages on December 2, 2026.*
 
+![Bar chart of PSA 10 Japanese Base Set Charizard counts quoted by Goldin in September 2025: regular print 928; No Rarity 10.](/images/blog/no-rarity-japanese-base-set-pokemon-cards/no-rarity-psa-10-population-vs-regular.svg)
+
+![Bar chart of PSA-graded Charizard counts Goldin quoted in March 2026: English Shadowless nearly 13,000; English 1st Edition more than 5,200; No Rarity slightly more than 1,000.](/images/blog/no-rarity-japanese-base-set-pokemon-cards/no-rarity-psa-graded-vs-english-charizard.svg)
+
 Two comparisons from those descriptions are worth keeping in mind:
 
 - **PSA 10 is the real choke point.** In September 2025, Goldin said 10 No Rarity Charizards had reached PSA 10, against 928 PSA 10 Charizards with the rarity symbol.
@@ -110,6 +142,18 @@ Population is not print run. These are graded copies only. Neither Goldin nor an
 
 ## What No Rarity Charizards sold for
 
+![Bar chart of Goldin PSA 10 Charizard results: No Rarity with Arita-signed holder $1,232,200 (Mar 7, 2026); No Rarity $641,721 (Sep 13, 2025); English 1st Edition $518,500 (Mar 8, 2026).](/images/blog/no-rarity-japanese-base-set-pokemon-cards/no-rarity-psa-10-vs-english-1st-edition.svg)
+
+Goldin's post of the unsigned PSA 10 result:
+
+```x-post
+url: https://x.com/GoldinCo/status/1967059412759003295
+author: Goldin
+handle: GoldinCo
+date: 2025-09-14
+text: Final Sale Price on this 1996 Pokemon Japanese Basic No Rarity Symbol Holofoil #6 Charizard: $641,721
+```
+
 | Card | Grade | Price (with premium) | Winning bid | Bids | Sold | Source |
 | --- | --- | --- | --- | --- | --- | --- |
 | No Rarity Charizard, holder signed by Mitsuhiro Arita, Beckett LOA | PSA 10 | $1,232,200 | $1,010,000 | 28 | Mar 7, 2026 | [Goldin lot](https://goldin.co/item/1996-pokemon-japanese-base-set-holo-6-charizard-no-rarity-symbol-case40u94) |
@@ -120,6 +164,10 @@ Population is not print run. These are graded copies only. Neither Goldin nor an
 
 *All observed on the linked Goldin lot pages, December 2, 2026. Dates are the closing dates Goldin shows (Eastern time).*
 
+![Bar chart of Goldin results on Oct 25, 2026: No Rarity Charizard CGC 7.5 $13,420; No Rarity Charizard PSA 4 $8,550; regular Japanese Base Set Charizard BGS 9.5 $6,232.](/images/blog/no-rarity-japanese-base-set-pokemon-cards/no-rarity-print-beats-grade.svg)
+
+![Satoshi Finds card: Print beats grade. No Rarity PSA 4 $8,550; No Rarity CGC 7.5 $13,420; regular BGS 9.5 $6,232 at Goldin on Oct 25, 2026, premium included.](/images/blog/no-rarity-japanese-base-set-pokemon-cards/no-rarity-print-beats-grade-card.png)
+
 ### What the table tells you
 
 **The print beats the grade.** On October 25, 2026, at the same Goldin auction, a No Rarity Charizard in PSA 4 sold for $8,550 while a regular Japanese Base Set Charizard in BGS 9.5, a near-perfect grade, sold for $6,232. Different graders, so this is not a precise conversion, but it shows how much of the value sits in the missing symbol.
@@ -129,6 +177,16 @@ Population is not print run. These are graded copies only. Neither Goldin nor an
 **A reported private sale is not in the table.** Several 2026 articles, including [Ripster's Charizard ranking](https://www.ripster.gg/blog/most-valuable-charizard-cards-ranked) (published June 14, 2026), report that a PSA 10 No Rarity Charizard changed hands privately in March 2026 for about $1.7 million. There is no public lot record, the parties were not named, and we could not verify it, so we leave it out of the ledger.
 
 **Compare with the English 1st Edition.** On the ledger in our [1st Edition guide](/blog/complete-guide-to-1st-edition-pokemon-cards), an unsigned English 1st Edition Charizard PSA 10 sold at Goldin for $518,500 on March 8, 2026, the day after the signed No Rarity PSA 10 brought $1,232,200 at the same house.
+
+Goldin's lot video for the signed PSA 10, posted before the auction closed:
+
+```x-post
+url: https://x.com/GoldinCo/status/2023835050635125237
+author: Goldin
+handle: GoldinCo
+date: 2026-02-17
+text: An origin story preserved in perfection. This 1996 Japanese Base Set No Rarity Symbol Charizard comes from the very first main expansion in TCG history. Graded PSA GEM MT 10, a tier achieved by fewer than 1% of copies, with the case signed by original illustrator Mitsuhiro
+```
 
 ## How to buy
 
