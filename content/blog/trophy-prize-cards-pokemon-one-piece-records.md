@@ -47,7 +47,7 @@ A card the publisher gives out instead of selling. Some go to tournament winners
 
 Because they were never in packs, the count is fixed and small. That is the appeal, and also the risk: there are fewer genuine copies to compare a fake against.
 
-Goldin's December 5, 2026 post for the 2026 One Piece North America Flame-Flame Fruit Trophy Card, a one-of-one, shows what a trophy card looks like as a physical object (listed in the Fall Pop Culture Elite Auction; not a sold price):
+Goldin's December 5, 2026 post shows what a trophy card looks like as a physical object. It is the 2026 One Piece North America Flame-Flame Fruit Trophy Card, which Goldin describes as a 1/1, listed in its Fall Pop Culture Elite Auction (a listing, not a sale):
 
 ```x-post
 url: https://x.com/GoldinCo/status/2129229394392625327
@@ -114,15 +114,7 @@ Alux, a list site, reports two other big One Piece prize sales: a **Korean seria
 
 ## What is a Victory Proof?
 
-A 2022 Pokémon card awarded to Champions League finalists in Japan, per 130 Point. A **PSA 10 sold for $265,100** on eBay on November 29, 2026, after 35 bids. The photos are in 130 Point's post:
-
-```x-post
-url: https://x.com/130Point/status/2127169290982097116
-author: 130 Point
-handle: 130Point
-date: 2026-11-29
-text: $265,100 for a Pokémon trophy card. 2022 Victory Proof, awarded to Champions League finalists in Japan. Never available in packs. PSA 10, 35 bids. Sold on eBay. Full sales data free on 130 Point.
-```
+A 2022 Pokémon card awarded to Champions League finalists in Japan, per 130 Point. A **PSA 10 sold for $265,100** on eBay on November 29, 2026, after 35 bids.
 
 ## What about prize cards you can actually afford?
 
