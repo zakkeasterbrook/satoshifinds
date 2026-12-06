@@ -4,6 +4,8 @@ import { useEffect } from "react";
 import { Analytics } from "@vercel/analytics/next";
 import { track } from "@vercel/analytics";
 import { SpeedInsights } from "@vercel/speed-insights/next";
+import GoogleAnalytics from "./GoogleAnalytics";
+import { getGoogleAnalytics, trackGoogleInteraction } from "../lib/google-analytics";
 
 const eventsEnabled = process.env.NEXT_PUBLIC_GROWTH_EVENTS_ENABLED === "true";
 const knownEvents = new Set([
@@ -79,10 +81,10 @@ export function growthEventForInteraction(input: GrowthInteraction): { name: str
   return { name: `Collector ${action}`, properties };
 }
 
-/** Optional paid-plan events never contain email addresses, tool inputs or search terms. */
+/** Curated events never contain email addresses, tool inputs or search terms. */
 export default function GrowthAnalytics() {
   useEffect(() => {
-    if (!eventsEnabled || navigator.doNotTrack === "1") return;
+    if ((!eventsEnabled && !getGoogleAnalytics()) || navigator.doNotTrack === "1") return;
     const send = (event: Event) => {
       if (navigator.doNotTrack === "1") return;
       if (event.type === "auxclick" && (!(event instanceof MouseEvent) || event.button !== 1)) return;
@@ -101,11 +103,14 @@ export default function GrowthAnalytics() {
         pagePath: window.location.pathname,
       });
       if (!measurement) return;
-      try {
-        track(measurement.name, measurement.properties);
-      } catch {
-        // Measurement must never block navigation.
+      if (eventsEnabled) {
+        try {
+          track(measurement.name, measurement.properties);
+        } catch {
+          // Measurement must never block navigation.
+        }
       }
+      trackGoogleInteraction(measurement, window.location.pathname);
     };
     document.addEventListener("click", send);
     document.addEventListener("auxclick", send);
@@ -117,5 +122,5 @@ export default function GrowthAnalytics() {
     };
   }, []);
 
-  return <><Analytics beforeSend={redactEvent} /><SpeedInsights beforeSend={redactEvent} /></>;
+  return <><Analytics beforeSend={redactEvent} /><SpeedInsights beforeSend={redactEvent} /><GoogleAnalytics /></>;
 }

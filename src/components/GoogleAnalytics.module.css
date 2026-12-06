@@ -1,0 +1,72 @@
+.settings {
+  padding: 0 1rem 1.25rem;
+  text-align: center;
+}
+
+.settings button {
+  min-height: 44px;
+  padding: .5rem .75rem;
+  border: 0;
+  background: transparent;
+  font-size: .8125rem;
+  text-decoration: underline;
+  text-underline-offset: .2em;
+}
+
+.panel {
+  position: fixed;
+  z-index: 400;
+  right: 1rem;
+  bottom: 1rem;
+  width: min(32rem, calc(100vw - 2rem));
+  max-height: calc(100dvh - 2rem);
+  overflow: auto;
+  padding: 1.25rem;
+  color: var(--ink);
+  background: var(--cream);
+  border: 1px solid var(--line);
+  border-radius: .3rem;
+  box-shadow: 0 .5rem 2rem #253c2e26;
+}
+
+.panel h2 {
+  margin: 0 0 .65rem;
+  font: 1.375rem/1.3 Georgia, serif;
+  letter-spacing: 0;
+}
+
+.panel p {
+  font-size: .875rem;
+  line-height: 1.6;
+}
+
+.panel .detail {
+  margin-top: .65rem;
+  font-size: .8125rem;
+}
+
+.detail a {
+  text-decoration: underline;
+  text-underline-offset: .2em;
+}
+
+.actions {
+  display: flex;
+  gap: .75rem;
+  margin-top: 1rem;
+}
+
+.actions button {
+  flex: 1;
+  min-height: 44px;
+  padding: .625rem;
+  border: 1px solid var(--green);
+  border-radius: .2rem;
+  background: transparent;
+  font-size: .8125rem;
+  font-weight: 600;
+}
+
+.actions button:hover {
+  background: #e7ebdf;
+}

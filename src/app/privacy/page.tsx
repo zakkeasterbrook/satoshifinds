@@ -5,7 +5,7 @@ import { pageMetadata } from "../../lib/page-metadata";
 
 export const metadata: Metadata = pageMetadata({
   title: "Privacy Policy",
-  description: "What Satoshi Finds collects, which third parties are involved (Vercel, eBay, and Google AdSense), and your choices.",
+  description: "What Satoshi Finds collects, which third parties are involved (Vercel, Google Analytics, eBay, and Google AdSense), and your choices.",
   path: "/privacy",
 });
 
@@ -23,6 +23,10 @@ export default function Privacy() {
       <h2>Collector tools and site measurement</h2>
       <p>Population and purchase-cost calculations run in your browser. Their inputs are not uploaded to us, saved to an account, or included in analytics. A CSV download or copied estimate is created on your device.</p>
       <p>We use Vercel Web Analytics and Speed Insights to understand page use and performance. When custom-event measurement is enabled, shopping clicks record the merchant and action type, an editorial product identifier and a static placement label. Other actions record page paths and, for sponsored links, merchant domains. These labels do not identify you. We do not record calculator inputs, search terms or email addresses. Our analytics integration removes query strings and fragments and respects the browser’s Do Not Track setting.</p>
+      <h2 id="google-analytics">Optional Google Analytics</h2>
+      <p>If you choose &ldquo;Allow analytics&rdquo;, we also load Google Analytics 4 to measure page visits, referral sources and the same limited shopping and site actions described above. Google receives browser and device information and uses first-party analytics cookies to distinguish visits. We keep advertising consent off and disable Google Signals and personalized advertising in this integration. Shopping clicks measure interest; they do not confirm a purchase or commission.</p>
+      <p>Google Analytics stays off until you allow it. Select &ldquo;Analytics choices&rdquo; below the site footer to allow or decline it later. We save your analytics choice in your browser&rsquo;s local storage. Declining stops further Google Analytics collection and removes this integration&rsquo;s analytics cookies where the browser allows; it does not erase data already received by Google. Do Not Track and Global Privacy Control keep Google Analytics off. Vercel&rsquo;s separate page and performance measurement continues with the limits described above.</p>
+      <p>We remove URL query strings and fragments from the page and referral addresses sent to Google and do not send form entries, email addresses, calculator inputs or archive search terms. Read <a href="https://policies.google.com/technologies/partner-sites" target="_blank" rel="noopener noreferrer">how Google uses information from sites that use its services</a>.</p>
       <h2>Affiliate links</h2>
       <p>Links to retailers and marketplaces may carry affiliate tracking codes. eBay links can include a static page or placement label so we can see which research helps readers shop; this label does not identify a visitor. When you click one, eBay may set cookies to record that the visit came from us, so a commission can be credited if you buy. See the <Link href="/affiliate-disclosure">affiliate disclosure</Link>.</p>
       <h2>eBay product photographs</h2>
@@ -35,6 +39,7 @@ export default function Privacy() {
       <p>Bitcoin and Solana donations go directly to the public wallet addresses on the <Link href="/support">support page</Link>. We do not collect any payment details on this site.</p>
       <h2>Your choices</h2>
       <ul>
+        <li>Use &ldquo;Analytics choices&rdquo; below the footer to allow or decline Google Analytics.</li>
         <li>Leave optional eBay photo advertisements off, or hide a panel after loading it.</li>
         <li>Block or clear cookies in your browser settings.</li>
         <li>Use a browser extension or setting that blocks ads or tracking.</li>
