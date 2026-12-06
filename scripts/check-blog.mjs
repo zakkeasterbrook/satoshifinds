@@ -5,9 +5,12 @@ import { resolveAffiliatePlaceholders } from "../src/lib/affiliates-core.mjs";
 import { parseBlogCategory } from "../src/lib/categories-core.mjs";
 import { parseGiftAges, parseGiftBudgets } from "../src/lib/gifts.mjs";
 import { parseEbayBuy } from "../src/lib/ebay-buy.mjs";
+import { parseEbayItems } from "../src/lib/article-buy.mjs";
+import { articleImageProblems } from "../src/lib/article-images.mjs";
 import { findBrokenInternalBlogLinks } from "../src/lib/blog-links.mjs";
 import { embedProblems, findEmbeds } from "../src/lib/blog-embeds.mjs";
 import { giftCatalogueProblems, giftProductProblems } from "../src/lib/gift-products.mjs";
+const imageLedgerMap = new Map(JSON.parse(fs.readFileSync(path.join(process.cwd(), "data", "image-rights.json"), "utf8")).images.map((entry) => [entry.file, entry]));
 
 const directory = path.join(process.cwd(), "content", "blog");
 if (!fs.existsSync(directory)) {
@@ -92,6 +95,16 @@ for (const name of fs.readdirSync(directory)) {
   } catch (error) {
     failures.push(error.message);
   }
+  try {
+    for (const item of parseEbayItems(data.ebayItems, name)) {
+      if (item.image && !fs.existsSync(path.join(process.cwd(), "public", item.image))) {
+        failures.push(`${name}: ebayItems image ${item.image} does not exist under public/.`);
+      }
+    }
+  } catch (error) {
+    failures.push(error.message);
+  }
+  failures.push(...articleImageProblems(content, name, imageLedgerMap));
 }
 
 
