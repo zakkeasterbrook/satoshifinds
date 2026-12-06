@@ -68,7 +68,7 @@ Tilt's November 2026 guide to "super clone" and resealed slabs lists the physica
 1. **Scan the label's QR code** and read the full address (above). Tilt also advises typing PSA's address yourself rather than following a link a seller sends.
 2. **Look up the cert and compare the images.** Since 2019, PSA has scanned the front and back of cards submitted at Economy service level and above, per Tilt. Centring, print marks and edge wear are unique to each copy. Older slabs and cheaper tiers may have no images.
 3. **Tilt the slab.** On current labels the **Lighthouse hologram** should switch on and off as you tilt it.
-4. **Use a UV light.** Per Tilt, under UV the PSA logo on the back of a current label shows a pattern of smaller logos. A [small UV flashlight]({{AFFILIATE:AMAZON:https://www.amazon.com/s?k=365nm+UV+flashlight}}) costs little.
+4. **Use a UV light.** Per Tilt, under UV the PSA logo on the back of a current label shows a pattern of smaller logos. A small UV flashlight costs little.
 5. **Run a finger along the edges.** PSA's holder is sonically welded and firm. Tilt says **cloudy "frosting", hairline cracks, glue traces** or a case that flexes are warning signs that it was opened.
 6. **Hold the label up to a strong light.** On a genuine label you should be able to make out the text on the other side. A fake front stuck over a real label is too thick to see through, per Tilt.
 7. **Check the brackets inside.** A collector on Reddit's r/PokeGrading wrote in January 2026 that PSA's brand protection team told him his fake Dark Charizard had a **real but washed label** and **sharp rather than rounded case brackets**. That is one owner's account of what PSA told him.
@@ -94,7 +94,7 @@ Prosecutors take this seriously. Tilt reports that on **January 28, 2026** a Man
 - [ ] Seller has history, accepts returns, and the listing is US-based with the Authenticity Guarantee if $200+.
 - [ ] Price checked against [eBay sold results]({{EBAY_SOLD:2000 Team Rocket 1st Edition Dark Charizard PSA 10}}), not asking prices. Our [sold-listings guide](/blog/how-to-value-pokemon-cards-ebay-sold-listings) shows how.
 
-If you are shopping for a slab now, [eBay's Authenticity Guarantee listings for PSA 10 Pokémon cards]({{EBAY:PSA 10 Pokemon authenticity guarantee}}) are a sensible place to start. Once it arrives, keep it in a [graded card case]({{AFFILIATE:ULTRAPRO:https://ultrapro.com/products/graded-card-box-for-toploaders-one-touch}}) or a [BCW graded card box]({{AFFILIATE:BCW:https://www.bcwsupplies.com/graded-trading-card-box}}).
+If you are shopping for a slab now, [eBay's Authenticity Guarantee listings for PSA 10 Pokémon cards]({{EBAY:PSA 10 Pokemon authenticity guarantee}}) are a sensible place to start. Once it arrives, keep it in a graded card case or a graded card box.
 
 ```youtube
 id: gBZxsKqkz3I

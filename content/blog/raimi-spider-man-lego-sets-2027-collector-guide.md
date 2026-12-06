@@ -76,7 +76,7 @@ If you like LEGO history, our piece on the [first LEGO sets and Automatic Bindin
 - **Keep the box sealed** if you want it as a collectible, and store it flat, out of sunlight.
 - **If you build it, keep the box, instructions and any extra pieces.** Completeness is what separates a full set from a parts lot.
 - **Minifigures:** when buying loose figures, compare them closely with LEGO's own product photos and buy from sellers with a record. Look-alike figures exist.
-- **Display:** a [clear acrylic display case]({{AFFILIATE:AMAZON:https://www.amazon.com/s?k=acrylic+display+case+for+LEGO+sets}}) keeps dust off a 12-inch build.
+- **Display:** a clear acrylic display case keeps dust off a 12-inch build.
 
 ```youtube
 id: _NmrTUXAp3w

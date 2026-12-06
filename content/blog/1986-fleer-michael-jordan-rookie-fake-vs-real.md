@@ -85,7 +85,7 @@ A genuine card in a fake or opened slab is just as bad. PSA's buyer's guide says
 - **The cert number.** Look it up on the grader's site and compare the photos with the card in front of you. A valid number alone is not proof: counterfeiters copy real cert numbers.
 - **The seller.** PSA suggests making a deal contingent on PSA's review for a high-value card.
 
-Our guides to [fake PSA slabs](/blog/fake-psa-slabs-ebay-authenticity-guarantee-buyer-guide) and [PSA vs SGC](/blog/psa-vs-sgc-for-sports-cards) go further, and [what is a rookie card](/blog/what-is-a-rookie-card) explains why the #57 counts as Jordan's rookie. Store a graded copy in a [graded card box]({{AFFILIATE:ULTRAPRO:https://ultrapro.com/products/graded-card-box-for-toploaders-one-touch}}) or a [resealable graded sleeve]({{AFFILIATE:ULTRAPRO:https://ultrapro.com/products/graded-card-resealable-sleeves-100ct}}).
+Our guides to [fake PSA slabs](/blog/fake-psa-slabs-ebay-authenticity-guarantee-buyer-guide) and [PSA vs SGC](/blog/psa-vs-sgc-for-sports-cards) go further, and [what is a rookie card](/blog/what-is-a-rookie-card) explains why the #57 counts as Jordan's rookie. Store a graded copy in a graded card box or a resealable graded sleeve.
 
 ```youtube
 id: CsQ3U_6ZQoQ

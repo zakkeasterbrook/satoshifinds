@@ -82,7 +82,7 @@ caption: PopStopNYC on the change it wants to Funko's QR stickers.
 
 ## How do you protect a Pop box?
 
-Box condition is most of a Pop's resale value. A [soft Pop protector]({{AFFILIATE:AMAZON:https://www.amazon.com/s?k=funko+pop+protector+0.50mm}}) is the minimum; for the Pop! Ride Super Deluxe you will need a [larger deluxe-size protector]({{AFFILIATE:AMAZON:https://www.amazon.com/s?k=funko+pop+ride+super+deluxe+protector}}). Measure first; sizes vary. Keep boxes out of direct sun, as with any [display case for collectibles](/blog/best-display-cases-for-graded-pokemon-cards).
+Box condition is most of a Pop's resale value. A soft Pop protector is the minimum; for the Pop! Ride Super Deluxe you will need a larger deluxe-size protector. Measure first; sizes vary. Keep boxes out of direct sun, as with any [display case for collectibles](/blog/best-display-cases-for-graded-pokemon-cards).
 
 ## What else is coming for Star Wars' 50th?
 

@@ -62,7 +62,7 @@ Then price it from sold listings, not asking prices: our guide to [valuing cards
 
 ## What should you do with valuable old cards?
 
-Protect them before anything else: a penny sleeve, then a rigid holder. Ultra PRO [penny sleeves]({{AFFILIATE:ULTRAPRO:https://ultrapro.com/products/100ct-penny-sleeves-2-5-x-3-5-soft-trading-card-protectors}}) and BCW [3x4 toploaders]({{AFFILIATE:BCW:https://www.bcwsupplies.com/3x4-topload-card-holder}}) are standard. Then decide whether grading makes sense: our [is grading worth it?](/blog/is-grading-pokemon-cards-worth-it) runs the fees. Storing a binder? See [how to store vintage cards](/blog/how-to-store-vintage-pokemon-cards).
+Protect them before anything else: a penny sleeve, then a rigid holder. Then decide whether grading makes sense: our [is grading worth it?](/blog/is-grading-pokemon-cards-worth-it) runs the fees. Storing a binder? See [how to store vintage cards](/blog/how-to-store-vintage-pokemon-cards).
 
 ## What we could not verify
 

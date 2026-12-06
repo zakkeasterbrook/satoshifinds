@@ -82,7 +82,7 @@ For a new digital gift, check TCGplayer's delivery and redemption timing above; 
 
 **Email delivery avoids parcel transit, but it is not risk-free.** Address mistakes, filtering, payment review and redemption delays can still intervene. Buy through the official merchant, keep the confirmation and check that the recipient can access the gift.
 
-For a small physical extra, [Search Amazon for Ultra PRO 100-count penny sleeves]({{AFFILIATE:AMAZON:https://www.amazon.com/s?k=Ultra+Pro+Penny+Sleeves+100+standard+cards}}) or [Search Amazon for Ultra PRO 3 × 4-inch 35pt top loaders]({{AFFILIATE:AMAZON:https://www.amazon.com/s?k=Ultra+Pro+3x4+35pt+Toploaders+25}}). Check pack counts, dimensions, compatibility with the recipient's storage and the current checkout total. These search links do not establish delivery by your deadline.
+For a small physical extra, penny sleeves or 3 × 4-inch 35pt top loaders can work. Check pack counts, dimensions, compatibility with the recipient's storage and the current checkout total.
 
 ```product-gallery
 ids: ultra-pro-penny, ultra-pro-toploaders
@@ -110,9 +110,9 @@ Choose a budget you are comfortable with and make the plan specific. These are p
 
 “Let's give your cards a proper home. We'll choose a binder together, with a budget of $____, and spend an afternoon organising your favourite Pokémon.”
 
-Compare a complete [ECLIPSE 9-Pocket PRO-BINDER]({{AFFILIATE:ULTRAPRO:https://ultrapro.com/products/eclipse-9-pocket-pro-binder-jet-black}}) with other suitable binders. Its pockets are built in; separate ring-binder pages are a different system. Our [binder guide](/blog/best-binders-for-vintage-pokemon-cards) helps you check compatibility.
+Compare a complete ECLIPSE 9-Pocket PRO-BINDER with other suitable binders. Its pockets are built in; separate ring-binder pages are a different system. Our [binder guide](/blog/best-binders-for-vintage-pokemon-cards) helps you check compatibility.
 
-[Search Amazon for the Ultra PRO ECLIPSE 9-Pocket PRO-BINDER]({{AFFILIATE:AMAZON:https://www.amazon.com/s?k=Ultra+Pro+Eclipse+9+Pocket+Pro+Binder}}). Match the complete album rather than loose pages, and choose the colour and delivery plan with the recipient.
+Match the complete album rather than loose pages, and choose the colour and delivery plan with the recipient.
 
 ```product-gallery
 ids: eclipse-binder
@@ -121,7 +121,7 @@ title: A binder to choose together
 
 ![An open black carry case holding Pokémon cards, with colourful deck boxes beside it on a folding table.](/images/blog/best-binders-for-vintage-pokemon-cards/pokemon-cards.jpg)
 
-*A collection organised into a carry case and deck boxes, shown as inspiration for a sorting afternoon. This is not the ECLIPSE album linked above.*
+*A collection organised into a carry case and deck boxes, shown as inspiration for a sorting afternoon. This is not the ECLIPSE album mentioned above.*
 
 ### One exact card they choose
 
@@ -183,6 +183,6 @@ Binder launch date and carrier cutoffs rechecked **December 4, 2026**. Product a
 - [TCGplayer gift-card purchase and redemption instructions](https://help.tcgplayer.com/hc/en-us/articles/225681128-Buying-and-Redeeming-Gift-Cards) and [store-credit terms](https://help.tcgplayer.com/hc/en-us/articles/213705027-How-Do-Store-Credit-Gift-Cards-Work).
 - [eBay's gift-card phaseout and redemption guidance](https://www.ebay.com/help/buying/paying-items/ebay-gift-cards?id=4640).
 - [Pokémon TCG Live](https://www.pokemon.com/uk/pokemon-video-games/pokemon-trading-card-game-live), [Pokémon Parents](https://parents.pokemon.com/en-us/trading-card-game/) and [code-card FAQ](https://support.pokemon.com/hc/en-us/articles/6488400519444-Code-Card-Redemption-FAQ).
-- [Ultra PRO's ECLIPSE binder](https://ultrapro.com/products/eclipse-9-pocket-pro-binder-jet-black).
+- Ultra PRO's published ECLIPSE binder specifications.
 - [Pokémon's official 30th Celebration Binder Collection page](https://www.pokemon.com/us/pokemon-tcg/product-gallery/30th-celebration-binder-collection) for the December 4, 2026 US launch date.
 - [USPS 2026 holiday shipping deadlines](https://www.usps.com/holiday/holiday-shipping-dates.htm), [FedEx's 2026 last-day-to-ship PDF](https://www.fedex.com/content/dam/fedex/us-united-states/services/2026_Peak_Last_Day_to_ship.pdf), the [UPS holiday schedule](https://www.ups.com/us/en/support/shipping-support/shipping-services/holiday-shipping-schedule), and [UPS's 2026 year-end holiday schedule](https://assets.ups.com/adobe/assets/urn:aaid:aem:0a61f818-8c29-4055-9481-3900a8f70a2b/original/as/year-end-holiday-schedule-us-en.pdf).

@@ -61,7 +61,7 @@ Only the clean ones. The jump from a $10 raw median to a $400 PSA 9 (Jungle Vapo
 2. **Ask for photos of the back.** Edge whitening on the back is where most value goes.
 3. **Watch for reprints.** Several of these cards were reprinted in later sets (Base Set 2, Legendary Collection); check the set symbol and copyright line. Our [fake vintage card guide](/blog/how-to-spot-fake-vintage-pokemon-cards) covers counterfeits.
 4. **Combine shipping.** Several cheap cards from one seller can ship together; our [shipping guide](/blog/how-to-ship-pokemon-cards) explains eBay standard envelope.
-5. **Protect them.** Ultra PRO [penny sleeves]({{AFFILIATE:ULTRAPRO:https://ultrapro.com/products/100ct-penny-sleeves-2-5-x-3-5-soft-trading-card-protectors}}) and BCW [3x4 toploaders]({{AFFILIATE:BCW:https://www.bcwsupplies.com/3x4-topload-card-holder}}) cost less than the damage they prevent. For a binder, see our [sleeves and top loaders guide](/blog/best-card-sleeves-and-top-loaders-for-pokemon-cards).
+5. **Protect them.** A penny sleeve and a 3x4 toploader cost less than the damage they prevent. For a binder, see our [sleeves and top loaders guide](/blog/best-card-sleeves-and-top-loaders-for-pokemon-cards).
 
 For the cards above this price range, see [which old Pokémon cards are worth money](/blog/old-pokemon-cards-worth-money).
 
