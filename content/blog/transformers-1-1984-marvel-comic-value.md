@@ -28,6 +28,16 @@ Per the [NTFA comics index](https://www.ntfa.net/ntfa/comics/marvel/LS.php), a l
 
 Sellers commonly title it as the first comic appearance of the Autobots and Decepticons; we have not found a primary source that states that, so we leave it as seller wording.
 
+Hake's Auctions showed a CGC 9.8 copy of *The Transformers* #1 in its fall 2022 sale, in a post that does not say which printing it is.
+
+```x-post
+url: https://x.com/HakesAuctions/status/1586387934256791553
+author: Hake's Auctions
+handle: HakesAuctions
+date: 2022-10-29
+text: @HakesAuctions' Fall sale is #MoreThanMeetsThe Eye! ✅ out this #CGC 9.8 copy of @transformers #1 up for bid! 🤖 https://t.co/sfH0Vp9Pr5 #Marvel #Transformers #OptimusPrime #BillSienkiewicz #comicbooks #comics #robot #actionfigures #80s #comiccollection #comiccollector https://t.co/txpwF6wyzu
+```
+
 ## How were these prices collected?
 
 - **Source.** eBay sold rows on PriceCharting's [The Transformers #1 (1984)](https://www.pricecharting.com/game/comic-books-transformers/the-transformers-1-1984) and [Canadian price variant](https://www.pricecharting.com/game/comic-books-transformers/the-transformers-canadian-1-1984) pages, read December 4, 2026.
