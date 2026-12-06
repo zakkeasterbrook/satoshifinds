@@ -1,6 +1,6 @@
 import { Children, cloneElement, isValidElement, type ReactElement, type ReactNode } from "react";
 import { affiliateLinkAttrs } from "../lib/affiliates";
-import { ebayBuyLink, isPriceByGradeTable, queryForGrade, tcgplayerBuyLink } from "../lib/ebay-buy.mjs";
+import { ebayBuyLink, isPriceByGradeTable, queryForGrade, tcgplayerBuyLink, tcgplayerButtonLabel } from "../lib/ebay-buy.mjs";
 import type { EbayBuyConfig } from "../lib/ebay-buy.mjs";
 import styles from "./GradeShopTable.module.css";
 
@@ -89,8 +89,8 @@ export default function GradeShopTable({
                   rel={tcg.rel}
                   {...affiliateLinkAttrs({ retailer: "tcgplayer", item: query, position, slug: pageSlug })}
                 >
-                  TCGplayer
-                  <span className="sr-only">{` ${grade} on TCGplayer. Paid link.`}</span>
+                  {tcgplayerButtonLabel({ label: grade, query }, config)}
+                  <span className="sr-only">{` ${grade}. Paid link.`}</span>
                 </a>
               </>
             ) : null}

@@ -1,5 +1,5 @@
 import { affiliateLinkAttrs } from "../lib/affiliates";
-import { ebayBuyLink, tcgplayerBuyLink } from "../lib/ebay-buy.mjs";
+import { ebayBuyLink, tcgplayerBuyLink, tcgplayerButtonLabel } from "../lib/ebay-buy.mjs";
 import type { EbayBuyButton, EbayBuyConfig } from "../lib/ebay-buy.mjs";
 import styles from "./ShopOnEbayBar.module.css";
 
@@ -41,7 +41,7 @@ export default function ShopOnEbayBar({
           rel={tcg.rel}
           {...affiliateLinkAttrs({ retailer: "tcgplayer", item: first.query, position, slug: pageSlug })}
         >
-          Buy on TCGplayer
+          {tcgplayerButtonLabel(first, config)}
         </a>
       </div>
       <p className={styles.paid}>Paid link. We may earn a commission.</p>

@@ -7,7 +7,7 @@
 import { AFFILIATE_REL, ebayLink, withEbayPlacement, withAffiliateTags, buildTcgplayerLink, tcgplayerCanonicalUrl, tcgplayerSearchUrl } from "./affiliates-core.mjs";
 
 const GRADERS = new Set(["PSA", "CGC", "BGS", "TAG", "SGC", "ACE", "HGA", "PCA", "GSG"]);
-const ALLOWED_KEYS = new Set(["raw", "graded", "grades", "buttons", "replace", "off", "tcgplayerUrl", "tcgplayerProductId"]);
+const ALLOWED_KEYS = new Set(["raw", "graded", "grades", "buttons", "replace", "off", "tcgplayerUrl", "tcgplayerProductId", "tcgplayerPrinting", "pagePrinting"]);
 const SHORT_VERSION = /^(?:\*\*)?(short version|tl;?dr)\b/i;
 const SOURCE_HEADER = /item\s*no|item numbers|listing title|\bcert\b/i;
 const PRICE_HEADER = /median|price|value|range|sold|unlimited|shadowless|1st edition|first edition/i;
@@ -103,7 +103,7 @@ export function parseEbayBuy(value, name = "frontmatter") {
   }
   const unknown = Object.keys(value).filter((key) => !ALLOWED_KEYS.has(key));
   if (unknown.length) {
-    throw new Error(`${name}: ebayBuy has unknown key${unknown.length === 1 ? "" : "s"} "${unknown.join('", "')}". Use raw, graded, grades, buttons, replace, tcgplayerUrl, and tcgplayerProductId.`);
+    throw new Error(`${name}: ebayBuy has unknown key${unknown.length === 1 ? "" : "s"} "${unknown.join('", "')}". Use raw, graded, grades, buttons, replace, tcgplayerUrl, tcgplayerProductId, and tcgplayerPrinting.`);
   }
   if (value.off === true) return { off: true };
   const raw = value.raw === undefined || value.raw === null || value.raw === ""
@@ -168,6 +168,17 @@ function parseTcgplayerFields(item, name, prefix) {
     }
     result.tcgplayerProductId = id;
   }
+  if (item.tcgplayerPrinting !== undefined && item.tcgplayerPrinting !== null && item.tcgplayerPrinting !== "") {
+    const printing = clean(item.tcgplayerPrinting);
+    if (!printing) {
+      throw new Error(`${name}: ${prefix}.tcgplayerPrinting must be a nonempty printing label, such as Unlimited or 1st Edition.`);
+    }
+    result.tcgplayerPrinting = printing;
+  }
+  if (item.pagePrinting !== undefined && item.pagePrinting !== null && item.pagePrinting !== "") {
+    const printing = clean(item.pagePrinting);
+    if (printing) result.pagePrinting = printing;
+  }
   return result;
 }
 
@@ -183,13 +194,94 @@ function parseButton(item, name, index) {
   return { label, query, ...parseTcgplayerFields(item, name, `ebayBuy.buttons[${index}]`) };
 }
 
+export function normalizePrinting(value) {
+  const text = clean(value).replace(/[_-]+/g, " ");
+  if (!text) return "";
+  if (/^1st\b|^first edition$/i.test(text)) return "1st Edition";
+  if (/^shadowless$/i.test(text)) return "Shadowless";
+  if (/^unlimited$/i.test(text)) return "Unlimited";
+  return text;
+}
+
+export function isFirstOrShadowlessPrinting(value) {
+  const printing = normalizePrinting(value).toLowerCase();
+  return printing === "1st edition" || printing === "shadowless";
+}
+
+export function isUnlimitedPrinting(value) {
+  return normalizePrinting(value).toLowerCase() === "unlimited";
+}
+
+/** Never attach an Unlimited product to a 1st Edition or Shadowless page, or the reverse. */
+export function tcgplayerExactIdAllowed(productPrinting, pagePrinting) {
+  if (!pagePrinting) return true;
+  if (isFirstOrShadowlessPrinting(pagePrinting) && isUnlimitedPrinting(productPrinting)) return false;
+  if (isUnlimitedPrinting(pagePrinting) && isFirstOrShadowlessPrinting(productPrinting)) return false;
+  return true;
+}
+
+/** Edition mentioned on a buy button, so an Unlimited product is not used for 1st Edition or Shadowless listings. */
+export function inferButtonPrinting(button) {
+  if (!button) return "";
+  if (button.pagePrinting) return normalizePrinting(button.pagePrinting);
+  const text = `${clean(button.label)} ${clean(button.query)}`;
+  if (/\bshadowless\b/i.test(text)) return "Shadowless";
+  if (/\b1st edition\b|\bfirst edition\b/i.test(text)) return "1st Edition";
+  if (/\bunlimited\b/i.test(text)) return "Unlimited";
+  return "";
+}
+
+export function tcgplayerPagePrinting(button, config) {
+  return normalizePrinting(button?.pagePrinting || inferButtonPrinting(button) || config?.pagePrinting);
+}
+
+export function tcgplayerHasExactId(button, config) {
+  if (!tcgplayerExactIdAllowed(button?.tcgplayerPrinting || config?.tcgplayerPrinting, tcgplayerPagePrinting(button, config))) {
+    return false;
+  }
+  const url = button?.tcgplayerUrl || config?.tcgplayerUrl;
+  const id = button?.tcgplayerProductId || config?.tcgplayerProductId;
+  return Boolean((url && tcgplayerCanonicalUrl(url)) || (id && tcgplayerCanonicalUrl(id)));
+}
+
+export function shortenCardName(value) {
+  return clean(value)
+    .replace(/\s+/g, " ")
+    .replace(/\b(base set(?:\s*2)?|jungle|fossil|team rocket|evolving skies|gym heroes|gym challenge|neo genesis)\b/gi, " ")
+    .replace(/\d+\s*\/\s*\d+/g, " ")
+    .replace(/\b(?:19|20)\d{2}\b/g, " ")
+    .replace(/\b(?:pokemon|pokémon|holo(?:foil)?|reverse holo|unlimited|shadowless|1st edition|first edition|psa|bgs|cgc|sgc|raw|listings?|current)\b/gi, " ")
+    .replace(/\s+/g, " ")
+    .trim();
+}
+
+export function tcgplayerCardName(button, config) {
+  const explicit = clean(button?.tcgplayerName || config?.tcgplayerName);
+  if (explicit) return shortenCardName(explicit) || explicit.replace(/\s*\([^)]*\)\s*$/, "").replace(/\s+/g, " ").trim();
+  // Prefer the article card query, not a grade- or edition-specific eBay button query.
+  const fromConfig = shortenCardName(config?.raw);
+  if (fromConfig) return fromConfig;
+  return shortenCardName(button?.query || button?.label || "");
+}
+
+/** Search fallback stays generic. An exact product that is one printing names that printing. */
+export function tcgplayerButtonLabel(button, config) {
+  if (!tcgplayerHasExactId(button, config)) return "Buy on TCGplayer";
+  const printing = normalizePrinting(button?.tcgplayerPrinting || config?.tcgplayerPrinting);
+  const name = tcgplayerCardName(button, config);
+  if (printing && name) return `${printing} ${name} on TCGplayer`;
+  if (printing) return `${printing} on TCGplayer`;
+  return "Buy on TCGplayer";
+}
+
 /** Exact product URL when we can map it; otherwise a TCGplayer search for the card. */
 export function tcgplayerDestination(button, config) {
+  const query = clean(button?.query || config?.raw || button?.label || "").replace(/\s+/g, " ");
+  if (!tcgplayerHasExactId(button, config)) return tcgplayerSearchUrl(query);
   const url = button?.tcgplayerUrl || config?.tcgplayerUrl;
   const id = button?.tcgplayerProductId || config?.tcgplayerProductId;
   if (url) return tcgplayerCanonicalUrl(url) || url;
   if (id) return tcgplayerCanonicalUrl(id);
-  const query = clean(button?.query || config?.raw || button?.label || "").replace(/\s+/g, " ");
   return tcgplayerSearchUrl(query);
 }
 

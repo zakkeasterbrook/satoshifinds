@@ -50,7 +50,9 @@
     ],
     "convertedRetreatCost": 3,
     "mechanicsSourceUrl": "https://github.com/PokemonTCG/pokemon-tcg-data/blob/master/cards/en/base1.json",
-    "mechanicsNote": "Historic printed mechanics; not a statement of current competitive legality. Attack damage can depend on effects and coin flips; no full card text or flavor text reproduced."
+    "mechanicsNote": "Historic printed mechanics; not a statement of current competitive legality. Attack damage can depend on effects and coin flips; no full card text or flavor text reproduced.",
+    "tcgplayerProductId": "42346",
+    "tcgplayerPrinting": "Unlimited"
   },
   {
     "number": 2,
@@ -103,7 +105,9 @@
     ],
     "convertedRetreatCost": 3,
     "mechanicsSourceUrl": "https://github.com/PokemonTCG/pokemon-tcg-data/blob/master/cards/en/base1.json",
-    "mechanicsNote": "Historic printed mechanics; not a statement of current competitive legality. Attack damage can depend on effects and coin flips; no full card text or flavor text reproduced."
+    "mechanicsNote": "Historic printed mechanics; not a statement of current competitive legality. Attack damage can depend on effects and coin flips; no full card text or flavor text reproduced.",
+    "tcgplayerProductId": "42360",
+    "tcgplayerPrinting": "Unlimited"
   },
   {
     "number": 3,
@@ -162,7 +166,9 @@
     ],
     "convertedRetreatCost": 1,
     "mechanicsSourceUrl": "https://github.com/PokemonTCG/pokemon-tcg-data/blob/master/cards/en/base1.json",
-    "mechanicsNote": "Historic printed mechanics; not a statement of current competitive legality. Attack damage can depend on effects and coin flips; no full card text or flavor text reproduced."
+    "mechanicsNote": "Historic printed mechanics; not a statement of current competitive legality. Attack damage can depend on effects and coin flips; no full card text or flavor text reproduced.",
+    "tcgplayerProductId": "42371",
+    "tcgplayerPrinting": "Unlimited"
   },
   {
     "number": 4,
@@ -221,7 +227,9 @@
     ],
     "convertedRetreatCost": 3,
     "mechanicsSourceUrl": "https://github.com/PokemonTCG/pokemon-tcg-data/blob/master/cards/en/base1.json",
-    "mechanicsNote": "Historic printed mechanics; not a statement of current competitive legality. Attack damage can depend on effects and coin flips; no full card text or flavor text reproduced."
+    "mechanicsNote": "Historic printed mechanics; not a statement of current competitive legality. Attack damage can depend on effects and coin flips; no full card text or flavor text reproduced.",
+    "tcgplayerProductId": "42382",
+    "tcgplayerPrinting": "Unlimited"
   },
   {
     "number": 5,
@@ -278,7 +286,9 @@
     ],
     "convertedRetreatCost": 1,
     "mechanicsSourceUrl": "https://github.com/PokemonTCG/pokemon-tcg-data/blob/master/cards/en/base1.json",
-    "mechanicsNote": "Historic printed mechanics; not a statement of current competitive legality. Attack damage can depend on effects and coin flips; no full card text or flavor text reproduced."
+    "mechanicsNote": "Historic printed mechanics; not a statement of current competitive legality. Attack damage can depend on effects and coin flips; no full card text or flavor text reproduced.",
+    "tcgplayerProductId": "42393",
+    "tcgplayerPrinting": "Unlimited"
   },
   {
     "number": 6,
@@ -340,7 +350,9 @@
     ],
     "convertedRetreatCost": 3,
     "mechanicsSourceUrl": "https://github.com/PokemonTCG/pokemon-tcg-data/blob/master/cards/en/base1.json",
-    "mechanicsNote": "Historic printed mechanics; not a statement of current competitive legality. Attack damage can depend on effects and coin flips; no full card text or flavor text reproduced."
+    "mechanicsNote": "Historic printed mechanics; not a statement of current competitive legality. Attack damage can depend on effects and coin flips; no full card text or flavor text reproduced.",
+    "tcgplayerProductId": "42404",
+    "tcgplayerPrinting": "Unlimited"
   },
   {
     "number": 7,
@@ -393,7 +405,9 @@
     ],
     "convertedRetreatCost": 2,
     "mechanicsSourceUrl": "https://github.com/PokemonTCG/pokemon-tcg-data/blob/master/cards/en/base1.json",
-    "mechanicsNote": "Historic printed mechanics; not a statement of current competitive legality. Attack damage can depend on effects and coin flips; no full card text or flavor text reproduced."
+    "mechanicsNote": "Historic printed mechanics; not a statement of current competitive legality. Attack damage can depend on effects and coin flips; no full card text or flavor text reproduced.",
+    "tcgplayerProductId": "42415",
+    "tcgplayerPrinting": "Unlimited"
   },
   {
     "number": 8,
@@ -502,7 +516,9 @@
     ],
     "convertedRetreatCost": 1,
     "mechanicsSourceUrl": "https://github.com/PokemonTCG/pokemon-tcg-data/blob/master/cards/en/base1.json",
-    "mechanicsNote": "Historic printed mechanics; not a statement of current competitive legality. Attack damage can depend on effects and coin flips; no full card text or flavor text reproduced."
+    "mechanicsNote": "Historic printed mechanics; not a statement of current competitive legality. Attack damage can depend on effects and coin flips; no full card text or flavor text reproduced.",
+    "tcgplayerProductId": "42433",
+    "tcgplayerPrinting": "Unlimited"
   },
   {
     "number": 10,
@@ -556,7 +572,9 @@
     ],
     "convertedRetreatCost": 3,
     "mechanicsSourceUrl": "https://github.com/PokemonTCG/pokemon-tcg-data/blob/master/cards/en/base1.json",
-    "mechanicsNote": "Historic printed mechanics; not a statement of current competitive legality. Attack damage can depend on effects and coin flips; no full card text or flavor text reproduced."
+    "mechanicsNote": "Historic printed mechanics; not a statement of current competitive legality. Attack damage can depend on effects and coin flips; no full card text or flavor text reproduced.",
+    "tcgplayerProductId": "42347",
+    "tcgplayerPrinting": "Unlimited"
   },
   {
     "number": 11,
@@ -612,7 +630,9 @@
     ],
     "convertedRetreatCost": 3,
     "mechanicsSourceUrl": "https://github.com/PokemonTCG/pokemon-tcg-data/blob/master/cards/en/base1.json",
-    "mechanicsNote": "Historic printed mechanics; not a statement of current competitive legality. Attack damage can depend on effects and coin flips; no full card text or flavor text reproduced."
+    "mechanicsNote": "Historic printed mechanics; not a statement of current competitive legality. Attack damage can depend on effects and coin flips; no full card text or flavor text reproduced.",
+    "tcgplayerProductId": "42351",
+    "tcgplayerPrinting": "Unlimited"
   },
   {
     "number": 12,
@@ -666,7 +686,9 @@
     ],
     "convertedRetreatCost": 1,
     "mechanicsSourceUrl": "https://github.com/PokemonTCG/pokemon-tcg-data/blob/master/cards/en/base1.json",
-    "mechanicsNote": "Historic printed mechanics; not a statement of current competitive legality. Attack damage can depend on effects and coin flips; no full card text or flavor text reproduced."
+    "mechanicsNote": "Historic printed mechanics; not a statement of current competitive legality. Attack damage can depend on effects and coin flips; no full card text or flavor text reproduced.",
+    "tcgplayerProductId": "42352",
+    "tcgplayerPrinting": "Unlimited"
   },
   {
     "number": 13,
@@ -723,7 +745,9 @@
     ],
     "convertedRetreatCost": 3,
     "mechanicsSourceUrl": "https://github.com/PokemonTCG/pokemon-tcg-data/blob/master/cards/en/base1.json",
-    "mechanicsNote": "Historic printed mechanics; not a statement of current competitive legality. Attack damage can depend on effects and coin flips; no full card text or flavor text reproduced."
+    "mechanicsNote": "Historic printed mechanics; not a statement of current competitive legality. Attack damage can depend on effects and coin flips; no full card text or flavor text reproduced.",
+    "tcgplayerProductId": "42353",
+    "tcgplayerPrinting": "Unlimited"
   },
   {
     "number": 14,
@@ -778,7 +802,9 @@
     ],
     "convertedRetreatCost": 1,
     "mechanicsSourceUrl": "https://github.com/PokemonTCG/pokemon-tcg-data/blob/master/cards/en/base1.json",
-    "mechanicsNote": "Historic printed mechanics; not a statement of current competitive legality. Attack damage can depend on effects and coin flips; no full card text or flavor text reproduced."
+    "mechanicsNote": "Historic printed mechanics; not a statement of current competitive legality. Attack damage can depend on effects and coin flips; no full card text or flavor text reproduced.",
+    "tcgplayerProductId": "42354",
+    "tcgplayerPrinting": "Unlimited"
   },
   {
     "number": 15,
@@ -831,7 +857,9 @@
     ],
     "convertedRetreatCost": 2,
     "mechanicsSourceUrl": "https://github.com/PokemonTCG/pokemon-tcg-data/blob/master/cards/en/base1.json",
-    "mechanicsNote": "Historic printed mechanics; not a statement of current competitive legality. Attack damage can depend on effects and coin flips; no full card text or flavor text reproduced."
+    "mechanicsNote": "Historic printed mechanics; not a statement of current competitive legality. Attack damage can depend on effects and coin flips; no full card text or flavor text reproduced.",
+    "tcgplayerProductId": "42355",
+    "tcgplayerPrinting": "Unlimited"
   },
   {
     "number": 16,
@@ -889,7 +917,9 @@
     ],
     "convertedRetreatCost": 3,
     "mechanicsSourceUrl": "https://github.com/PokemonTCG/pokemon-tcg-data/blob/master/cards/en/base1.json",
-    "mechanicsNote": "Historic printed mechanics; not a statement of current competitive legality. Attack damage can depend on effects and coin flips; no full card text or flavor text reproduced."
+    "mechanicsNote": "Historic printed mechanics; not a statement of current competitive legality. Attack damage can depend on effects and coin flips; no full card text or flavor text reproduced.",
+    "tcgplayerProductId": "42356",
+    "tcgplayerPrinting": "Unlimited"
   },
   {
     "number": 17,
@@ -946,7 +976,9 @@
     "retreatCost": [],
     "convertedRetreatCost": 0,
     "mechanicsSourceUrl": "https://github.com/PokemonTCG/pokemon-tcg-data/blob/master/cards/en/base1.json",
-    "mechanicsNote": "Historic printed mechanics; not a statement of current competitive legality. Attack damage can depend on effects and coin flips; no full card text or flavor text reproduced."
+    "mechanicsNote": "Historic printed mechanics; not a statement of current competitive legality. Attack damage can depend on effects and coin flips; no full card text or flavor text reproduced.",
+    "tcgplayerProductId": "42357",
+    "tcgplayerPrinting": "Unlimited"
   },
   {
     "number": 18,
@@ -1002,7 +1034,9 @@
     ],
     "convertedRetreatCost": 2,
     "mechanicsSourceUrl": "https://github.com/PokemonTCG/pokemon-tcg-data/blob/master/cards/en/base1.json",
-    "mechanicsNote": "Historic printed mechanics; not a statement of current competitive legality. Attack damage can depend on effects and coin flips; no full card text or flavor text reproduced."
+    "mechanicsNote": "Historic printed mechanics; not a statement of current competitive legality. Attack damage can depend on effects and coin flips; no full card text or flavor text reproduced.",
+    "tcgplayerProductId": "42358",
+    "tcgplayerPrinting": "Unlimited"
   },
   {
     "number": 19,
@@ -1063,7 +1097,9 @@
     ],
     "convertedRetreatCost": 2,
     "mechanicsSourceUrl": "https://github.com/PokemonTCG/pokemon-tcg-data/blob/master/cards/en/base1.json",
-    "mechanicsNote": "Historic printed mechanics; not a statement of current competitive legality. Attack damage can depend on effects and coin flips; no full card text or flavor text reproduced."
+    "mechanicsNote": "Historic printed mechanics; not a statement of current competitive legality. Attack damage can depend on effects and coin flips; no full card text or flavor text reproduced.",
+    "tcgplayerProductId": "42359",
+    "tcgplayerPrinting": "Unlimited"
   },
   {
     "number": 20,
@@ -1115,7 +1151,9 @@
     ],
     "convertedRetreatCost": 2,
     "mechanicsSourceUrl": "https://github.com/PokemonTCG/pokemon-tcg-data/blob/master/cards/en/base1.json",
-    "mechanicsNote": "Historic printed mechanics; not a statement of current competitive legality. Attack damage can depend on effects and coin flips; no full card text or flavor text reproduced."
+    "mechanicsNote": "Historic printed mechanics; not a statement of current competitive legality. Attack damage can depend on effects and coin flips; no full card text or flavor text reproduced.",
+    "tcgplayerProductId": "42361",
+    "tcgplayerPrinting": "Unlimited"
   },
   {
     "number": 21,
@@ -1166,7 +1204,9 @@
     ],
     "convertedRetreatCost": 1,
     "mechanicsSourceUrl": "https://github.com/PokemonTCG/pokemon-tcg-data/blob/master/cards/en/base1.json",
-    "mechanicsNote": "Historic printed mechanics; not a statement of current competitive legality. Attack damage can depend on effects and coin flips; no full card text or flavor text reproduced."
+    "mechanicsNote": "Historic printed mechanics; not a statement of current competitive legality. Attack damage can depend on effects and coin flips; no full card text or flavor text reproduced.",
+    "tcgplayerProductId": "42362",
+    "tcgplayerPrinting": "Unlimited"
   },
   {
     "number": 22,
@@ -1224,7 +1264,9 @@
     ],
     "convertedRetreatCost": 1,
     "mechanicsSourceUrl": "https://github.com/PokemonTCG/pokemon-tcg-data/blob/master/cards/en/base1.json",
-    "mechanicsNote": "Historic printed mechanics; not a statement of current competitive legality. Attack damage can depend on effects and coin flips; no full card text or flavor text reproduced."
+    "mechanicsNote": "Historic printed mechanics; not a statement of current competitive legality. Attack damage can depend on effects and coin flips; no full card text or flavor text reproduced.",
+    "tcgplayerProductId": "42363",
+    "tcgplayerPrinting": "Unlimited"
   },
   {
     "number": 23,
@@ -1281,7 +1323,9 @@
     ],
     "convertedRetreatCost": 3,
     "mechanicsSourceUrl": "https://github.com/PokemonTCG/pokemon-tcg-data/blob/master/cards/en/base1.json",
-    "mechanicsNote": "Historic printed mechanics; not a statement of current competitive legality. Attack damage can depend on effects and coin flips; no full card text or flavor text reproduced."
+    "mechanicsNote": "Historic printed mechanics; not a statement of current competitive legality. Attack damage can depend on effects and coin flips; no full card text or flavor text reproduced.",
+    "tcgplayerProductId": "42364",
+    "tcgplayerPrinting": "Unlimited"
   },
   {
     "number": 24,
@@ -1335,7 +1379,9 @@
     ],
     "convertedRetreatCost": 1,
     "mechanicsSourceUrl": "https://github.com/PokemonTCG/pokemon-tcg-data/blob/master/cards/en/base1.json",
-    "mechanicsNote": "Historic printed mechanics; not a statement of current competitive legality. Attack damage can depend on effects and coin flips; no full card text or flavor text reproduced."
+    "mechanicsNote": "Historic printed mechanics; not a statement of current competitive legality. Attack damage can depend on effects and coin flips; no full card text or flavor text reproduced.",
+    "tcgplayerProductId": "42365",
+    "tcgplayerPrinting": "Unlimited"
   },
   {
     "number": 25,
@@ -1392,7 +1438,9 @@
     ],
     "convertedRetreatCost": 3,
     "mechanicsSourceUrl": "https://github.com/PokemonTCG/pokemon-tcg-data/blob/master/cards/en/base1.json",
-    "mechanicsNote": "Historic printed mechanics; not a statement of current competitive legality. Attack damage can depend on effects and coin flips; no full card text or flavor text reproduced."
+    "mechanicsNote": "Historic printed mechanics; not a statement of current competitive legality. Attack damage can depend on effects and coin flips; no full card text or flavor text reproduced.",
+    "tcgplayerProductId": "42366",
+    "tcgplayerPrinting": "Unlimited"
   },
   {
     "number": 26,
@@ -1434,7 +1482,9 @@
     ],
     "convertedRetreatCost": 1,
     "mechanicsSourceUrl": "https://github.com/PokemonTCG/pokemon-tcg-data/blob/master/cards/en/base1.json",
-    "mechanicsNote": "Historic printed mechanics; not a statement of current competitive legality. Attack damage can depend on effects and coin flips; no full card text or flavor text reproduced."
+    "mechanicsNote": "Historic printed mechanics; not a statement of current competitive legality. Attack damage can depend on effects and coin flips; no full card text or flavor text reproduced.",
+    "tcgplayerProductId": "42367",
+    "tcgplayerPrinting": "Unlimited"
   },
   {
     "number": 27,
@@ -1491,7 +1541,9 @@
     ],
     "convertedRetreatCost": 1,
     "mechanicsSourceUrl": "https://github.com/PokemonTCG/pokemon-tcg-data/blob/master/cards/en/base1.json",
-    "mechanicsNote": "Historic printed mechanics; not a statement of current competitive legality. Attack damage can depend on effects and coin flips; no full card text or flavor text reproduced."
+    "mechanicsNote": "Historic printed mechanics; not a statement of current competitive legality. Attack damage can depend on effects and coin flips; no full card text or flavor text reproduced.",
+    "tcgplayerProductId": "42368",
+    "tcgplayerPrinting": "Unlimited"
   },
   {
     "number": 28,
@@ -1534,7 +1586,9 @@
     ],
     "convertedRetreatCost": 1,
     "mechanicsSourceUrl": "https://github.com/PokemonTCG/pokemon-tcg-data/blob/master/cards/en/base1.json",
-    "mechanicsNote": "Historic printed mechanics; not a statement of current competitive legality. Attack damage can depend on effects and coin flips; no full card text or flavor text reproduced."
+    "mechanicsNote": "Historic printed mechanics; not a statement of current competitive legality. Attack damage can depend on effects and coin flips; no full card text or flavor text reproduced.",
+    "tcgplayerProductId": "42369",
+    "tcgplayerPrinting": "Unlimited"
   },
   {
     "number": 29,
@@ -1585,7 +1639,9 @@
     ],
     "convertedRetreatCost": 1,
     "mechanicsSourceUrl": "https://github.com/PokemonTCG/pokemon-tcg-data/blob/master/cards/en/base1.json",
-    "mechanicsNote": "Historic printed mechanics; not a statement of current competitive legality. Attack damage can depend on effects and coin flips; no full card text or flavor text reproduced."
+    "mechanicsNote": "Historic printed mechanics; not a statement of current competitive legality. Attack damage can depend on effects and coin flips; no full card text or flavor text reproduced.",
+    "tcgplayerProductId": "42370",
+    "tcgplayerPrinting": "Unlimited"
   },
   {
     "number": 30,
@@ -1639,7 +1695,9 @@
     ],
     "convertedRetreatCost": 1,
     "mechanicsSourceUrl": "https://github.com/PokemonTCG/pokemon-tcg-data/blob/master/cards/en/base1.json",
-    "mechanicsNote": "Historic printed mechanics; not a statement of current competitive legality. Attack damage can depend on effects and coin flips; no full card text or flavor text reproduced."
+    "mechanicsNote": "Historic printed mechanics; not a statement of current competitive legality. Attack damage can depend on effects and coin flips; no full card text or flavor text reproduced.",
+    "tcgplayerProductId": "42372",
+    "tcgplayerPrinting": "Unlimited"
   },
   {
     "number": 31,
@@ -1692,7 +1750,9 @@
     ],
     "convertedRetreatCost": 2,
     "mechanicsSourceUrl": "https://github.com/PokemonTCG/pokemon-tcg-data/blob/master/cards/en/base1.json",
-    "mechanicsNote": "Historic printed mechanics; not a statement of current competitive legality. Attack damage can depend on effects and coin flips; no full card text or flavor text reproduced."
+    "mechanicsNote": "Historic printed mechanics; not a statement of current competitive legality. Attack damage can depend on effects and coin flips; no full card text or flavor text reproduced.",
+    "tcgplayerProductId": "42373",
+    "tcgplayerPrinting": "Unlimited"
   },
   {
     "number": 32,
@@ -1747,7 +1807,9 @@
     ],
     "convertedRetreatCost": 3,
     "mechanicsSourceUrl": "https://github.com/PokemonTCG/pokemon-tcg-data/blob/master/cards/en/base1.json",
-    "mechanicsNote": "Historic printed mechanics; not a statement of current competitive legality. Attack damage can depend on effects and coin flips; no full card text or flavor text reproduced."
+    "mechanicsNote": "Historic printed mechanics; not a statement of current competitive legality. Attack damage can depend on effects and coin flips; no full card text or flavor text reproduced.",
+    "tcgplayerProductId": "42374",
+    "tcgplayerPrinting": "Unlimited"
   },
   {
     "number": 33,
@@ -1800,7 +1862,9 @@
     ],
     "convertedRetreatCost": 2,
     "mechanicsSourceUrl": "https://github.com/PokemonTCG/pokemon-tcg-data/blob/master/cards/en/base1.json",
-    "mechanicsNote": "Historic printed mechanics; not a statement of current competitive legality. Attack damage can depend on effects and coin flips; no full card text or flavor text reproduced."
+    "mechanicsNote": "Historic printed mechanics; not a statement of current competitive legality. Attack damage can depend on effects and coin flips; no full card text or flavor text reproduced.",
+    "tcgplayerProductId": "42375",
+    "tcgplayerPrinting": "Unlimited"
   },
   {
     "number": 34,
@@ -1857,7 +1921,9 @@
     ],
     "convertedRetreatCost": 3,
     "mechanicsSourceUrl": "https://github.com/PokemonTCG/pokemon-tcg-data/blob/master/cards/en/base1.json",
-    "mechanicsNote": "Historic printed mechanics; not a statement of current competitive legality. Attack damage can depend on effects and coin flips; no full card text or flavor text reproduced."
+    "mechanicsNote": "Historic printed mechanics; not a statement of current competitive legality. Attack damage can depend on effects and coin flips; no full card text or flavor text reproduced.",
+    "tcgplayerProductId": "42376",
+    "tcgplayerPrinting": "Unlimited"
   },
   {
     "number": 35,
@@ -1907,7 +1973,9 @@
     ],
     "convertedRetreatCost": 1,
     "mechanicsSourceUrl": "https://github.com/PokemonTCG/pokemon-tcg-data/blob/master/cards/en/base1.json",
-    "mechanicsNote": "Historic printed mechanics; not a statement of current competitive legality. Attack damage can depend on effects and coin flips; no full card text or flavor text reproduced."
+    "mechanicsNote": "Historic printed mechanics; not a statement of current competitive legality. Attack damage can depend on effects and coin flips; no full card text or flavor text reproduced.",
+    "tcgplayerProductId": "42377",
+    "tcgplayerPrinting": "Unlimited"
   },
   {
     "number": 36,
@@ -1961,7 +2029,9 @@
     ],
     "convertedRetreatCost": 2,
     "mechanicsSourceUrl": "https://github.com/PokemonTCG/pokemon-tcg-data/blob/master/cards/en/base1.json",
-    "mechanicsNote": "Historic printed mechanics; not a statement of current competitive legality. Attack damage can depend on effects and coin flips; no full card text or flavor text reproduced."
+    "mechanicsNote": "Historic printed mechanics; not a statement of current competitive legality. Attack damage can depend on effects and coin flips; no full card text or flavor text reproduced.",
+    "tcgplayerProductId": "42378",
+    "tcgplayerPrinting": "Unlimited"
   },
   {
     "number": 37,
@@ -2016,7 +2086,9 @@
     ],
     "convertedRetreatCost": 1,
     "mechanicsSourceUrl": "https://github.com/PokemonTCG/pokemon-tcg-data/blob/master/cards/en/base1.json",
-    "mechanicsNote": "Historic printed mechanics; not a statement of current competitive legality. Attack damage can depend on effects and coin flips; no full card text or flavor text reproduced."
+    "mechanicsNote": "Historic printed mechanics; not a statement of current competitive legality. Attack damage can depend on effects and coin flips; no full card text or flavor text reproduced.",
+    "tcgplayerProductId": "42379",
+    "tcgplayerPrinting": "Unlimited"
   },
   {
     "number": 38,
@@ -2069,7 +2141,9 @@
     ],
     "convertedRetreatCost": 1,
     "mechanicsSourceUrl": "https://github.com/PokemonTCG/pokemon-tcg-data/blob/master/cards/en/base1.json",
-    "mechanicsNote": "Historic printed mechanics; not a statement of current competitive legality. Attack damage can depend on effects and coin flips; no full card text or flavor text reproduced."
+    "mechanicsNote": "Historic printed mechanics; not a statement of current competitive legality. Attack damage can depend on effects and coin flips; no full card text or flavor text reproduced.",
+    "tcgplayerProductId": "42380",
+    "tcgplayerPrinting": "Unlimited"
   },
   {
     "number": 39,
@@ -2125,7 +2199,9 @@
     ],
     "convertedRetreatCost": 1,
     "mechanicsSourceUrl": "https://github.com/PokemonTCG/pokemon-tcg-data/blob/master/cards/en/base1.json",
-    "mechanicsNote": "Historic printed mechanics; not a statement of current competitive legality. Attack damage can depend on effects and coin flips; no full card text or flavor text reproduced."
+    "mechanicsNote": "Historic printed mechanics; not a statement of current competitive legality. Attack damage can depend on effects and coin flips; no full card text or flavor text reproduced.",
+    "tcgplayerProductId": "42381",
+    "tcgplayerPrinting": "Unlimited"
   },
   {
     "number": 40,
@@ -2182,7 +2258,9 @@
     ],
     "convertedRetreatCost": 1,
     "mechanicsSourceUrl": "https://github.com/PokemonTCG/pokemon-tcg-data/blob/master/cards/en/base1.json",
-    "mechanicsNote": "Historic printed mechanics; not a statement of current competitive legality. Attack damage can depend on effects and coin flips; no full card text or flavor text reproduced."
+    "mechanicsNote": "Historic printed mechanics; not a statement of current competitive legality. Attack damage can depend on effects and coin flips; no full card text or flavor text reproduced.",
+    "tcgplayerProductId": "42383",
+    "tcgplayerPrinting": "Unlimited"
   },
   {
     "number": 41,
@@ -2224,7 +2302,9 @@
     ],
     "convertedRetreatCost": 1,
     "mechanicsSourceUrl": "https://github.com/PokemonTCG/pokemon-tcg-data/blob/master/cards/en/base1.json",
-    "mechanicsNote": "Historic printed mechanics; not a statement of current competitive legality. Attack damage can depend on effects and coin flips; no full card text or flavor text reproduced."
+    "mechanicsNote": "Historic printed mechanics; not a statement of current competitive legality. Attack damage can depend on effects and coin flips; no full card text or flavor text reproduced.",
+    "tcgplayerProductId": "42384",
+    "tcgplayerPrinting": "Unlimited"
   },
   {
     "number": 42,
@@ -2277,7 +2357,9 @@
     ],
     "convertedRetreatCost": 1,
     "mechanicsSourceUrl": "https://github.com/PokemonTCG/pokemon-tcg-data/blob/master/cards/en/base1.json",
-    "mechanicsNote": "Historic printed mechanics; not a statement of current competitive legality. Attack damage can depend on effects and coin flips; no full card text or flavor text reproduced."
+    "mechanicsNote": "Historic printed mechanics; not a statement of current competitive legality. Attack damage can depend on effects and coin flips; no full card text or flavor text reproduced.",
+    "tcgplayerProductId": "42385",
+    "tcgplayerPrinting": "Unlimited"
   },
   {
     "number": 43,
@@ -2317,7 +2399,9 @@
     "retreatCost": [],
     "convertedRetreatCost": 0,
     "mechanicsSourceUrl": "https://github.com/PokemonTCG/pokemon-tcg-data/blob/master/cards/en/base1.json",
-    "mechanicsNote": "Historic printed mechanics; not a statement of current competitive legality. Attack damage can depend on effects and coin flips; no full card text or flavor text reproduced."
+    "mechanicsNote": "Historic printed mechanics; not a statement of current competitive legality. Attack damage can depend on effects and coin flips; no full card text or flavor text reproduced.",
+    "tcgplayerProductId": "42386",
+    "tcgplayerPrinting": "Unlimited"
   },
   {
     "number": 44,
@@ -2360,7 +2444,9 @@
     ],
     "convertedRetreatCost": 1,
     "mechanicsSourceUrl": "https://github.com/PokemonTCG/pokemon-tcg-data/blob/master/cards/en/base1.json",
-    "mechanicsNote": "Historic printed mechanics; not a statement of current competitive legality. Attack damage can depend on effects and coin flips; no full card text or flavor text reproduced."
+    "mechanicsNote": "Historic printed mechanics; not a statement of current competitive legality. Attack damage can depend on effects and coin flips; no full card text or flavor text reproduced.",
+    "tcgplayerProductId": "42387",
+    "tcgplayerPrinting": "Unlimited"
   },
   {
     "number": 45,
@@ -2402,7 +2488,9 @@
     ],
     "convertedRetreatCost": 1,
     "mechanicsSourceUrl": "https://github.com/PokemonTCG/pokemon-tcg-data/blob/master/cards/en/base1.json",
-    "mechanicsNote": "Historic printed mechanics; not a statement of current competitive legality. Attack damage can depend on effects and coin flips; no full card text or flavor text reproduced."
+    "mechanicsNote": "Historic printed mechanics; not a statement of current competitive legality. Attack damage can depend on effects and coin flips; no full card text or flavor text reproduced.",
+    "tcgplayerProductId": "42388",
+    "tcgplayerPrinting": "Unlimited"
   },
   {
     "number": 46,
@@ -2453,7 +2541,9 @@
     ],
     "convertedRetreatCost": 1,
     "mechanicsSourceUrl": "https://github.com/PokemonTCG/pokemon-tcg-data/blob/master/cards/en/base1.json",
-    "mechanicsNote": "Historic printed mechanics; not a statement of current competitive legality. Attack damage can depend on effects and coin flips; no full card text or flavor text reproduced."
+    "mechanicsNote": "Historic printed mechanics; not a statement of current competitive legality. Attack damage can depend on effects and coin flips; no full card text or flavor text reproduced.",
+    "tcgplayerProductId": "42389",
+    "tcgplayerPrinting": "Unlimited"
   },
   {
     "number": 47,
@@ -2507,7 +2597,9 @@
     "retreatCost": [],
     "convertedRetreatCost": 0,
     "mechanicsSourceUrl": "https://github.com/PokemonTCG/pokemon-tcg-data/blob/master/cards/en/base1.json",
-    "mechanicsNote": "Historic printed mechanics; not a statement of current competitive legality. Attack damage can depend on effects and coin flips; no full card text or flavor text reproduced."
+    "mechanicsNote": "Historic printed mechanics; not a statement of current competitive legality. Attack damage can depend on effects and coin flips; no full card text or flavor text reproduced.",
+    "tcgplayerProductId": "42390",
+    "tcgplayerPrinting": "Unlimited"
   },
   {
     "number": 48,
@@ -2552,7 +2644,9 @@
     "retreatCost": [],
     "convertedRetreatCost": 0,
     "mechanicsSourceUrl": "https://github.com/PokemonTCG/pokemon-tcg-data/blob/master/cards/en/base1.json",
-    "mechanicsNote": "Historic printed mechanics; not a statement of current competitive legality. Attack damage can depend on effects and coin flips; no full card text or flavor text reproduced."
+    "mechanicsNote": "Historic printed mechanics; not a statement of current competitive legality. Attack damage can depend on effects and coin flips; no full card text or flavor text reproduced.",
+    "tcgplayerProductId": "42391",
+    "tcgplayerPrinting": "Unlimited"
   },
   {
     "number": 49,
@@ -2603,7 +2697,9 @@
     ],
     "convertedRetreatCost": 1,
     "mechanicsSourceUrl": "https://github.com/PokemonTCG/pokemon-tcg-data/blob/master/cards/en/base1.json",
-    "mechanicsNote": "Historic printed mechanics; not a statement of current competitive legality. Attack damage can depend on effects and coin flips; no full card text or flavor text reproduced."
+    "mechanicsNote": "Historic printed mechanics; not a statement of current competitive legality. Attack damage can depend on effects and coin flips; no full card text or flavor text reproduced.",
+    "tcgplayerProductId": "42392",
+    "tcgplayerPrinting": "Unlimited"
   },
   {
     "number": 50,
@@ -2652,7 +2748,9 @@
     "retreatCost": [],
     "convertedRetreatCost": 0,
     "mechanicsSourceUrl": "https://github.com/PokemonTCG/pokemon-tcg-data/blob/master/cards/en/base1.json",
-    "mechanicsNote": "Historic printed mechanics; not a statement of current competitive legality. Attack damage can depend on effects and coin flips; no full card text or flavor text reproduced."
+    "mechanicsNote": "Historic printed mechanics; not a statement of current competitive legality. Attack damage can depend on effects and coin flips; no full card text or flavor text reproduced.",
+    "tcgplayerProductId": "42394",
+    "tcgplayerPrinting": "Unlimited"
   },
   {
     "number": 51,
@@ -2695,7 +2793,9 @@
     ],
     "convertedRetreatCost": 1,
     "mechanicsSourceUrl": "https://github.com/PokemonTCG/pokemon-tcg-data/blob/master/cards/en/base1.json",
-    "mechanicsNote": "Historic printed mechanics; not a statement of current competitive legality. Attack damage can depend on effects and coin flips; no full card text or flavor text reproduced."
+    "mechanicsNote": "Historic printed mechanics; not a statement of current competitive legality. Attack damage can depend on effects and coin flips; no full card text or flavor text reproduced.",
+    "tcgplayerProductId": "42395",
+    "tcgplayerPrinting": "Unlimited"
   },
   {
     "number": 52,
@@ -2737,7 +2837,9 @@
     ],
     "convertedRetreatCost": 1,
     "mechanicsSourceUrl": "https://github.com/PokemonTCG/pokemon-tcg-data/blob/master/cards/en/base1.json",
-    "mechanicsNote": "Historic printed mechanics; not a statement of current competitive legality. Attack damage can depend on effects and coin flips; no full card text or flavor text reproduced."
+    "mechanicsNote": "Historic printed mechanics; not a statement of current competitive legality. Attack damage can depend on effects and coin flips; no full card text or flavor text reproduced.",
+    "tcgplayerProductId": "42396",
+    "tcgplayerPrinting": "Unlimited"
   },
   {
     "number": 53,
@@ -2788,7 +2890,9 @@
     ],
     "convertedRetreatCost": 1,
     "mechanicsSourceUrl": "https://github.com/PokemonTCG/pokemon-tcg-data/blob/master/cards/en/base1.json",
-    "mechanicsNote": "Historic printed mechanics; not a statement of current competitive legality. Attack damage can depend on effects and coin flips; no full card text or flavor text reproduced."
+    "mechanicsNote": "Historic printed mechanics; not a statement of current competitive legality. Attack damage can depend on effects and coin flips; no full card text or flavor text reproduced.",
+    "tcgplayerProductId": "42397",
+    "tcgplayerPrinting": "Unlimited"
   },
   {
     "number": 54,
@@ -2841,7 +2945,9 @@
     ],
     "convertedRetreatCost": 2,
     "mechanicsSourceUrl": "https://github.com/PokemonTCG/pokemon-tcg-data/blob/master/cards/en/base1.json",
-    "mechanicsNote": "Historic printed mechanics; not a statement of current competitive legality. Attack damage can depend on effects and coin flips; no full card text or flavor text reproduced."
+    "mechanicsNote": "Historic printed mechanics; not a statement of current competitive legality. Attack damage can depend on effects and coin flips; no full card text or flavor text reproduced.",
+    "tcgplayerProductId": "42398",
+    "tcgplayerPrinting": "Unlimited"
   },
   {
     "number": 55,
@@ -2883,7 +2989,9 @@
     ],
     "convertedRetreatCost": 1,
     "mechanicsSourceUrl": "https://github.com/PokemonTCG/pokemon-tcg-data/blob/master/cards/en/base1.json",
-    "mechanicsNote": "Historic printed mechanics; not a statement of current competitive legality. Attack damage can depend on effects and coin flips; no full card text or flavor text reproduced."
+    "mechanicsNote": "Historic printed mechanics; not a statement of current competitive legality. Attack damage can depend on effects and coin flips; no full card text or flavor text reproduced.",
+    "tcgplayerProductId": "42399",
+    "tcgplayerPrinting": "Unlimited"
   },
   {
     "number": 56,
@@ -2936,7 +3044,9 @@
     ],
     "convertedRetreatCost": 3,
     "mechanicsSourceUrl": "https://github.com/PokemonTCG/pokemon-tcg-data/blob/master/cards/en/base1.json",
-    "mechanicsNote": "Historic printed mechanics; not a statement of current competitive legality. Attack damage can depend on effects and coin flips; no full card text or flavor text reproduced."
+    "mechanicsNote": "Historic printed mechanics; not a statement of current competitive legality. Attack damage can depend on effects and coin flips; no full card text or flavor text reproduced.",
+    "tcgplayerProductId": "42400",
+    "tcgplayerPrinting": "Unlimited"
   },
   {
     "number": 57,
@@ -2984,7 +3094,9 @@
     ],
     "convertedRetreatCost": 1,
     "mechanicsSourceUrl": "https://github.com/PokemonTCG/pokemon-tcg-data/blob/master/cards/en/base1.json",
-    "mechanicsNote": "Historic printed mechanics; not a statement of current competitive legality. Attack damage can depend on effects and coin flips; no full card text or flavor text reproduced."
+    "mechanicsNote": "Historic printed mechanics; not a statement of current competitive legality. Attack damage can depend on effects and coin flips; no full card text or flavor text reproduced.",
+    "tcgplayerProductId": "42401",
+    "tcgplayerPrinting": "Unlimited"
   },
   {
     "number": 58,
@@ -3035,7 +3147,9 @@
     ],
     "convertedRetreatCost": 1,
     "mechanicsSourceUrl": "https://github.com/PokemonTCG/pokemon-tcg-data/blob/master/cards/en/base1.json",
-    "mechanicsNote": "Historic printed mechanics; not a statement of current competitive legality. Attack damage can depend on effects and coin flips; no full card text or flavor text reproduced."
+    "mechanicsNote": "Historic printed mechanics; not a statement of current competitive legality. Attack damage can depend on effects and coin flips; no full card text or flavor text reproduced.",
+    "tcgplayerProductId": "42402",
+    "tcgplayerPrinting": "Unlimited"
   },
   {
     "number": 59,
@@ -3077,7 +3191,9 @@
     ],
     "convertedRetreatCost": 1,
     "mechanicsSourceUrl": "https://github.com/PokemonTCG/pokemon-tcg-data/blob/master/cards/en/base1.json",
-    "mechanicsNote": "Historic printed mechanics; not a statement of current competitive legality. Attack damage can depend on effects and coin flips; no full card text or flavor text reproduced."
+    "mechanicsNote": "Historic printed mechanics; not a statement of current competitive legality. Attack damage can depend on effects and coin flips; no full card text or flavor text reproduced.",
+    "tcgplayerProductId": "42403",
+    "tcgplayerPrinting": "Unlimited"
   },
   {
     "number": 60,
@@ -3129,7 +3245,9 @@
     ],
     "convertedRetreatCost": 1,
     "mechanicsSourceUrl": "https://github.com/PokemonTCG/pokemon-tcg-data/blob/master/cards/en/base1.json",
-    "mechanicsNote": "Historic printed mechanics; not a statement of current competitive legality. Attack damage can depend on effects and coin flips; no full card text or flavor text reproduced."
+    "mechanicsNote": "Historic printed mechanics; not a statement of current competitive legality. Attack damage can depend on effects and coin flips; no full card text or flavor text reproduced.",
+    "tcgplayerProductId": "42405",
+    "tcgplayerPrinting": "Unlimited"
   },
   {
     "number": 61,
@@ -3174,7 +3292,9 @@
     "retreatCost": [],
     "convertedRetreatCost": 0,
     "mechanicsSourceUrl": "https://github.com/PokemonTCG/pokemon-tcg-data/blob/master/cards/en/base1.json",
-    "mechanicsNote": "Historic printed mechanics; not a statement of current competitive legality. Attack damage can depend on effects and coin flips; no full card text or flavor text reproduced."
+    "mechanicsNote": "Historic printed mechanics; not a statement of current competitive legality. Attack damage can depend on effects and coin flips; no full card text or flavor text reproduced.",
+    "tcgplayerProductId": "42406",
+    "tcgplayerPrinting": "Unlimited"
   },
   {
     "number": 62,
@@ -3221,7 +3341,9 @@
     ],
     "convertedRetreatCost": 1,
     "mechanicsSourceUrl": "https://github.com/PokemonTCG/pokemon-tcg-data/blob/master/cards/en/base1.json",
-    "mechanicsNote": "Historic printed mechanics; not a statement of current competitive legality. Attack damage can depend on effects and coin flips; no full card text or flavor text reproduced."
+    "mechanicsNote": "Historic printed mechanics; not a statement of current competitive legality. Attack damage can depend on effects and coin flips; no full card text or flavor text reproduced.",
+    "tcgplayerProductId": "42407",
+    "tcgplayerPrinting": "Unlimited"
   },
   {
     "number": 63,
@@ -3272,7 +3394,9 @@
     ],
     "convertedRetreatCost": 1,
     "mechanicsSourceUrl": "https://github.com/PokemonTCG/pokemon-tcg-data/blob/master/cards/en/base1.json",
-    "mechanicsNote": "Historic printed mechanics; not a statement of current competitive legality. Attack damage can depend on effects and coin flips; no full card text or flavor text reproduced."
+    "mechanicsNote": "Historic printed mechanics; not a statement of current competitive legality. Attack damage can depend on effects and coin flips; no full card text or flavor text reproduced.",
+    "tcgplayerProductId": "42408",
+    "tcgplayerPrinting": "Unlimited"
   },
   {
     "number": 64,
@@ -3325,7 +3449,9 @@
     ],
     "convertedRetreatCost": 1,
     "mechanicsSourceUrl": "https://github.com/PokemonTCG/pokemon-tcg-data/blob/master/cards/en/base1.json",
-    "mechanicsNote": "Historic printed mechanics; not a statement of current competitive legality. Attack damage can depend on effects and coin flips; no full card text or flavor text reproduced."
+    "mechanicsNote": "Historic printed mechanics; not a statement of current competitive legality. Attack damage can depend on effects and coin flips; no full card text or flavor text reproduced.",
+    "tcgplayerProductId": "42409",
+    "tcgplayerPrinting": "Unlimited"
   },
   {
     "number": 65,
@@ -3367,7 +3493,9 @@
     ],
     "convertedRetreatCost": 1,
     "mechanicsSourceUrl": "https://github.com/PokemonTCG/pokemon-tcg-data/blob/master/cards/en/base1.json",
-    "mechanicsNote": "Historic printed mechanics; not a statement of current competitive legality. Attack damage can depend on effects and coin flips; no full card text or flavor text reproduced."
+    "mechanicsNote": "Historic printed mechanics; not a statement of current competitive legality. Attack damage can depend on effects and coin flips; no full card text or flavor text reproduced.",
+    "tcgplayerProductId": "42410",
+    "tcgplayerPrinting": "Unlimited"
   },
   {
     "number": 66,
@@ -3421,7 +3549,9 @@
     ],
     "convertedRetreatCost": 2,
     "mechanicsSourceUrl": "https://github.com/PokemonTCG/pokemon-tcg-data/blob/master/cards/en/base1.json",
-    "mechanicsNote": "Historic printed mechanics; not a statement of current competitive legality. Attack damage can depend on effects and coin flips; no full card text or flavor text reproduced."
+    "mechanicsNote": "Historic printed mechanics; not a statement of current competitive legality. Attack damage can depend on effects and coin flips; no full card text or flavor text reproduced.",
+    "tcgplayerProductId": "42411",
+    "tcgplayerPrinting": "Unlimited"
   },
   {
     "number": 67,
@@ -3463,7 +3593,9 @@
     ],
     "convertedRetreatCost": 1,
     "mechanicsSourceUrl": "https://github.com/PokemonTCG/pokemon-tcg-data/blob/master/cards/en/base1.json",
-    "mechanicsNote": "Historic printed mechanics; not a statement of current competitive legality. Attack damage can depend on effects and coin flips; no full card text or flavor text reproduced."
+    "mechanicsNote": "Historic printed mechanics; not a statement of current competitive legality. Attack damage can depend on effects and coin flips; no full card text or flavor text reproduced.",
+    "tcgplayerProductId": "42412",
+    "tcgplayerPrinting": "Unlimited"
   },
   {
     "number": 68,
@@ -3506,7 +3638,9 @@
     ],
     "convertedRetreatCost": 1,
     "mechanicsSourceUrl": "https://github.com/PokemonTCG/pokemon-tcg-data/blob/master/cards/en/base1.json",
-    "mechanicsNote": "Historic printed mechanics; not a statement of current competitive legality. Attack damage can depend on effects and coin flips; no full card text or flavor text reproduced."
+    "mechanicsNote": "Historic printed mechanics; not a statement of current competitive legality. Attack damage can depend on effects and coin flips; no full card text or flavor text reproduced.",
+    "tcgplayerProductId": "42413",
+    "tcgplayerPrinting": "Unlimited"
   },
   {
     "number": 69,
@@ -3548,7 +3682,9 @@
     ],
     "convertedRetreatCost": 1,
     "mechanicsSourceUrl": "https://github.com/PokemonTCG/pokemon-tcg-data/blob/master/cards/en/base1.json",
-    "mechanicsNote": "Historic printed mechanics; not a statement of current competitive legality. Attack damage can depend on effects and coin flips; no full card text or flavor text reproduced."
+    "mechanicsNote": "Historic printed mechanics; not a statement of current competitive legality. Attack damage can depend on effects and coin flips; no full card text or flavor text reproduced.",
+    "tcgplayerProductId": "42414",
+    "tcgplayerPrinting": "Unlimited"
   },
   {
     "number": 70,
@@ -3572,7 +3708,9 @@
     "retreatCost": [],
     "convertedRetreatCost": 0,
     "mechanicsSourceUrl": "https://github.com/PokemonTCG/pokemon-tcg-data/blob/master/cards/en/base1.json",
-    "mechanicsNote": "Historic printed mechanics; not a statement of current competitive legality. Attack damage can depend on effects and coin flips; no full card text or flavor text reproduced."
+    "mechanicsNote": "Historic printed mechanics; not a statement of current competitive legality. Attack damage can depend on effects and coin flips; no full card text or flavor text reproduced.",
+    "tcgplayerProductId": "42416",
+    "tcgplayerPrinting": "Unlimited"
   },
   {
     "number": 71,
@@ -3596,7 +3734,9 @@
     "retreatCost": [],
     "convertedRetreatCost": 0,
     "mechanicsSourceUrl": "https://github.com/PokemonTCG/pokemon-tcg-data/blob/master/cards/en/base1.json",
-    "mechanicsNote": "Historic printed mechanics; not a statement of current competitive legality. Attack damage can depend on effects and coin flips; no full card text or flavor text reproduced."
+    "mechanicsNote": "Historic printed mechanics; not a statement of current competitive legality. Attack damage can depend on effects and coin flips; no full card text or flavor text reproduced.",
+    "tcgplayerProductId": "42417",
+    "tcgplayerPrinting": "Unlimited"
   },
   {
     "number": 72,
@@ -3620,7 +3760,9 @@
     "retreatCost": [],
     "convertedRetreatCost": 0,
     "mechanicsSourceUrl": "https://github.com/PokemonTCG/pokemon-tcg-data/blob/master/cards/en/base1.json",
-    "mechanicsNote": "Historic printed mechanics; not a statement of current competitive legality. Attack damage can depend on effects and coin flips; no full card text or flavor text reproduced."
+    "mechanicsNote": "Historic printed mechanics; not a statement of current competitive legality. Attack damage can depend on effects and coin flips; no full card text or flavor text reproduced.",
+    "tcgplayerProductId": "42418",
+    "tcgplayerPrinting": "Unlimited"
   },
   {
     "number": 73,
@@ -3644,7 +3786,9 @@
     "retreatCost": [],
     "convertedRetreatCost": 0,
     "mechanicsSourceUrl": "https://github.com/PokemonTCG/pokemon-tcg-data/blob/master/cards/en/base1.json",
-    "mechanicsNote": "Historic printed mechanics; not a statement of current competitive legality. Attack damage can depend on effects and coin flips; no full card text or flavor text reproduced."
+    "mechanicsNote": "Historic printed mechanics; not a statement of current competitive legality. Attack damage can depend on effects and coin flips; no full card text or flavor text reproduced.",
+    "tcgplayerProductId": "86271",
+    "tcgplayerPrinting": "Unlimited"
   },
   {
     "number": 74,
@@ -3668,7 +3812,9 @@
     "retreatCost": [],
     "convertedRetreatCost": 0,
     "mechanicsSourceUrl": "https://github.com/PokemonTCG/pokemon-tcg-data/blob/master/cards/en/base1.json",
-    "mechanicsNote": "Historic printed mechanics; not a statement of current competitive legality. Attack damage can depend on effects and coin flips; no full card text or flavor text reproduced."
+    "mechanicsNote": "Historic printed mechanics; not a statement of current competitive legality. Attack damage can depend on effects and coin flips; no full card text or flavor text reproduced.",
+    "tcgplayerProductId": "42420",
+    "tcgplayerPrinting": "Unlimited"
   },
   {
     "number": 75,
@@ -3692,7 +3838,9 @@
     "retreatCost": [],
     "convertedRetreatCost": 0,
     "mechanicsSourceUrl": "https://github.com/PokemonTCG/pokemon-tcg-data/blob/master/cards/en/base1.json",
-    "mechanicsNote": "Historic printed mechanics; not a statement of current competitive legality. Attack damage can depend on effects and coin flips; no full card text or flavor text reproduced."
+    "mechanicsNote": "Historic printed mechanics; not a statement of current competitive legality. Attack damage can depend on effects and coin flips; no full card text or flavor text reproduced.",
+    "tcgplayerProductId": "42421",
+    "tcgplayerPrinting": "Unlimited"
   },
   {
     "number": 76,
@@ -3716,7 +3864,9 @@
     "retreatCost": [],
     "convertedRetreatCost": 0,
     "mechanicsSourceUrl": "https://github.com/PokemonTCG/pokemon-tcg-data/blob/master/cards/en/base1.json",
-    "mechanicsNote": "Historic printed mechanics; not a statement of current competitive legality. Attack damage can depend on effects and coin flips; no full card text or flavor text reproduced."
+    "mechanicsNote": "Historic printed mechanics; not a statement of current competitive legality. Attack damage can depend on effects and coin flips; no full card text or flavor text reproduced.",
+    "tcgplayerProductId": "42422",
+    "tcgplayerPrinting": "Unlimited"
   },
   {
     "number": 77,
@@ -3740,7 +3890,9 @@
     "retreatCost": [],
     "convertedRetreatCost": 0,
     "mechanicsSourceUrl": "https://github.com/PokemonTCG/pokemon-tcg-data/blob/master/cards/en/base1.json",
-    "mechanicsNote": "Historic printed mechanics; not a statement of current competitive legality. Attack damage can depend on effects and coin flips; no full card text or flavor text reproduced."
+    "mechanicsNote": "Historic printed mechanics; not a statement of current competitive legality. Attack damage can depend on effects and coin flips; no full card text or flavor text reproduced.",
+    "tcgplayerProductId": "108648",
+    "tcgplayerPrinting": "Unlimited"
   },
   {
     "number": 78,
@@ -3764,7 +3916,9 @@
     "retreatCost": [],
     "convertedRetreatCost": 0,
     "mechanicsSourceUrl": "https://github.com/PokemonTCG/pokemon-tcg-data/blob/master/cards/en/base1.json",
-    "mechanicsNote": "Historic printed mechanics; not a statement of current competitive legality. Attack damage can depend on effects and coin flips; no full card text or flavor text reproduced."
+    "mechanicsNote": "Historic printed mechanics; not a statement of current competitive legality. Attack damage can depend on effects and coin flips; no full card text or flavor text reproduced.",
+    "tcgplayerProductId": "42423",
+    "tcgplayerPrinting": "Unlimited"
   },
   {
     "number": 79,
@@ -3788,7 +3942,9 @@
     "retreatCost": [],
     "convertedRetreatCost": 0,
     "mechanicsSourceUrl": "https://github.com/PokemonTCG/pokemon-tcg-data/blob/master/cards/en/base1.json",
-    "mechanicsNote": "Historic printed mechanics; not a statement of current competitive legality. Attack damage can depend on effects and coin flips; no full card text or flavor text reproduced."
+    "mechanicsNote": "Historic printed mechanics; not a statement of current competitive legality. Attack damage can depend on effects and coin flips; no full card text or flavor text reproduced.",
+    "tcgplayerProductId": "42424",
+    "tcgplayerPrinting": "Unlimited"
   },
   {
     "number": 80,
@@ -3812,7 +3968,9 @@
     "retreatCost": [],
     "convertedRetreatCost": 0,
     "mechanicsSourceUrl": "https://github.com/PokemonTCG/pokemon-tcg-data/blob/master/cards/en/base1.json",
-    "mechanicsNote": "Historic printed mechanics; not a statement of current competitive legality. Attack damage can depend on effects and coin flips; no full card text or flavor text reproduced."
+    "mechanicsNote": "Historic printed mechanics; not a statement of current competitive legality. Attack damage can depend on effects and coin flips; no full card text or flavor text reproduced.",
+    "tcgplayerProductId": "42426",
+    "tcgplayerPrinting": "Unlimited"
   },
   {
     "number": 81,
@@ -3836,7 +3994,9 @@
     "retreatCost": [],
     "convertedRetreatCost": 0,
     "mechanicsSourceUrl": "https://github.com/PokemonTCG/pokemon-tcg-data/blob/master/cards/en/base1.json",
-    "mechanicsNote": "Historic printed mechanics; not a statement of current competitive legality. Attack damage can depend on effects and coin flips; no full card text or flavor text reproduced."
+    "mechanicsNote": "Historic printed mechanics; not a statement of current competitive legality. Attack damage can depend on effects and coin flips; no full card text or flavor text reproduced.",
+    "tcgplayerProductId": "42427",
+    "tcgplayerPrinting": "Unlimited"
   },
   {
     "number": 82,
@@ -3860,7 +4020,9 @@
     "retreatCost": [],
     "convertedRetreatCost": 0,
     "mechanicsSourceUrl": "https://github.com/PokemonTCG/pokemon-tcg-data/blob/master/cards/en/base1.json",
-    "mechanicsNote": "Historic printed mechanics; not a statement of current competitive legality. Attack damage can depend on effects and coin flips; no full card text or flavor text reproduced."
+    "mechanicsNote": "Historic printed mechanics; not a statement of current competitive legality. Attack damage can depend on effects and coin flips; no full card text or flavor text reproduced.",
+    "tcgplayerProductId": "42428",
+    "tcgplayerPrinting": "Unlimited"
   },
   {
     "number": 83,
@@ -3884,7 +4046,9 @@
     "retreatCost": [],
     "convertedRetreatCost": 0,
     "mechanicsSourceUrl": "https://github.com/PokemonTCG/pokemon-tcg-data/blob/master/cards/en/base1.json",
-    "mechanicsNote": "Historic printed mechanics; not a statement of current competitive legality. Attack damage can depend on effects and coin flips; no full card text or flavor text reproduced."
+    "mechanicsNote": "Historic printed mechanics; not a statement of current competitive legality. Attack damage can depend on effects and coin flips; no full card text or flavor text reproduced.",
+    "tcgplayerProductId": "42429",
+    "tcgplayerPrinting": "Unlimited"
   },
   {
     "number": 84,
@@ -3908,7 +4072,9 @@
     "retreatCost": [],
     "convertedRetreatCost": 0,
     "mechanicsSourceUrl": "https://github.com/PokemonTCG/pokemon-tcg-data/blob/master/cards/en/base1.json",
-    "mechanicsNote": "Historic printed mechanics; not a statement of current competitive legality. Attack damage can depend on effects and coin flips; no full card text or flavor text reproduced."
+    "mechanicsNote": "Historic printed mechanics; not a statement of current competitive legality. Attack damage can depend on effects and coin flips; no full card text or flavor text reproduced.",
+    "tcgplayerProductId": "42430",
+    "tcgplayerPrinting": "Unlimited"
   },
   {
     "number": 85,
@@ -3932,7 +4098,9 @@
     "retreatCost": [],
     "convertedRetreatCost": 0,
     "mechanicsSourceUrl": "https://github.com/PokemonTCG/pokemon-tcg-data/blob/master/cards/en/base1.json",
-    "mechanicsNote": "Historic printed mechanics; not a statement of current competitive legality. Attack damage can depend on effects and coin flips; no full card text or flavor text reproduced."
+    "mechanicsNote": "Historic printed mechanics; not a statement of current competitive legality. Attack damage can depend on effects and coin flips; no full card text or flavor text reproduced.",
+    "tcgplayerProductId": "108646",
+    "tcgplayerPrinting": "Unlimited"
   },
   {
     "number": 86,
@@ -3956,7 +4124,9 @@
     "retreatCost": [],
     "convertedRetreatCost": 0,
     "mechanicsSourceUrl": "https://github.com/PokemonTCG/pokemon-tcg-data/blob/master/cards/en/base1.json",
-    "mechanicsNote": "Historic printed mechanics; not a statement of current competitive legality. Attack damage can depend on effects and coin flips; no full card text or flavor text reproduced."
+    "mechanicsNote": "Historic printed mechanics; not a statement of current competitive legality. Attack damage can depend on effects and coin flips; no full card text or flavor text reproduced.",
+    "tcgplayerProductId": "108647",
+    "tcgplayerPrinting": "Unlimited"
   },
   {
     "number": 87,
@@ -3980,7 +4150,9 @@
     "retreatCost": [],
     "convertedRetreatCost": 0,
     "mechanicsSourceUrl": "https://github.com/PokemonTCG/pokemon-tcg-data/blob/master/cards/en/base1.json",
-    "mechanicsNote": "Historic printed mechanics; not a statement of current competitive legality. Attack damage can depend on effects and coin flips; no full card text or flavor text reproduced."
+    "mechanicsNote": "Historic printed mechanics; not a statement of current competitive legality. Attack damage can depend on effects and coin flips; no full card text or flavor text reproduced.",
+    "tcgplayerProductId": "108645",
+    "tcgplayerPrinting": "Unlimited"
   },
   {
     "number": 88,
@@ -4004,7 +4176,9 @@
     "retreatCost": [],
     "convertedRetreatCost": 0,
     "mechanicsSourceUrl": "https://github.com/PokemonTCG/pokemon-tcg-data/blob/master/cards/en/base1.json",
-    "mechanicsNote": "Historic printed mechanics; not a statement of current competitive legality. Attack damage can depend on effects and coin flips; no full card text or flavor text reproduced."
+    "mechanicsNote": "Historic printed mechanics; not a statement of current competitive legality. Attack damage can depend on effects and coin flips; no full card text or flavor text reproduced.",
+    "tcgplayerProductId": "42431",
+    "tcgplayerPrinting": "Unlimited"
   },
   {
     "number": 89,
@@ -4028,7 +4202,9 @@
     "retreatCost": [],
     "convertedRetreatCost": 0,
     "mechanicsSourceUrl": "https://github.com/PokemonTCG/pokemon-tcg-data/blob/master/cards/en/base1.json",
-    "mechanicsNote": "Historic printed mechanics; not a statement of current competitive legality. Attack damage can depend on effects and coin flips; no full card text or flavor text reproduced."
+    "mechanicsNote": "Historic printed mechanics; not a statement of current competitive legality. Attack damage can depend on effects and coin flips; no full card text or flavor text reproduced.",
+    "tcgplayerProductId": "42432",
+    "tcgplayerPrinting": "Unlimited"
   },
   {
     "number": 90,
@@ -4052,7 +4228,9 @@
     "retreatCost": [],
     "convertedRetreatCost": 0,
     "mechanicsSourceUrl": "https://github.com/PokemonTCG/pokemon-tcg-data/blob/master/cards/en/base1.json",
-    "mechanicsNote": "Historic printed mechanics; not a statement of current competitive legality. Attack damage can depend on effects and coin flips; no full card text or flavor text reproduced."
+    "mechanicsNote": "Historic printed mechanics; not a statement of current competitive legality. Attack damage can depend on effects and coin flips; no full card text or flavor text reproduced.",
+    "tcgplayerProductId": "42434",
+    "tcgplayerPrinting": "Unlimited"
   },
   {
     "number": 91,
@@ -4076,7 +4254,9 @@
     "retreatCost": [],
     "convertedRetreatCost": 0,
     "mechanicsSourceUrl": "https://github.com/PokemonTCG/pokemon-tcg-data/blob/master/cards/en/base1.json",
-    "mechanicsNote": "Historic printed mechanics; not a statement of current competitive legality. Attack damage can depend on effects and coin flips; no full card text or flavor text reproduced."
+    "mechanicsNote": "Historic printed mechanics; not a statement of current competitive legality. Attack damage can depend on effects and coin flips; no full card text or flavor text reproduced.",
+    "tcgplayerProductId": "42435",
+    "tcgplayerPrinting": "Unlimited"
   },
   {
     "number": 92,
@@ -4100,7 +4280,9 @@
     "retreatCost": [],
     "convertedRetreatCost": 0,
     "mechanicsSourceUrl": "https://github.com/PokemonTCG/pokemon-tcg-data/blob/master/cards/en/base1.json",
-    "mechanicsNote": "Historic printed mechanics; not a statement of current competitive legality. Attack damage can depend on effects and coin flips; no full card text or flavor text reproduced."
+    "mechanicsNote": "Historic printed mechanics; not a statement of current competitive legality. Attack damage can depend on effects and coin flips; no full card text or flavor text reproduced.",
+    "tcgplayerProductId": "42436",
+    "tcgplayerPrinting": "Unlimited"
   },
   {
     "number": 93,
@@ -4124,7 +4306,9 @@
     "retreatCost": [],
     "convertedRetreatCost": 0,
     "mechanicsSourceUrl": "https://github.com/PokemonTCG/pokemon-tcg-data/blob/master/cards/en/base1.json",
-    "mechanicsNote": "Historic printed mechanics; not a statement of current competitive legality. Attack damage can depend on effects and coin flips; no full card text or flavor text reproduced."
+    "mechanicsNote": "Historic printed mechanics; not a statement of current competitive legality. Attack damage can depend on effects and coin flips; no full card text or flavor text reproduced.",
+    "tcgplayerProductId": "42437",
+    "tcgplayerPrinting": "Unlimited"
   },
   {
     "number": 94,
@@ -4148,7 +4332,9 @@
     "retreatCost": [],
     "convertedRetreatCost": 0,
     "mechanicsSourceUrl": "https://github.com/PokemonTCG/pokemon-tcg-data/blob/master/cards/en/base1.json",
-    "mechanicsNote": "Historic printed mechanics; not a statement of current competitive legality. Attack damage can depend on effects and coin flips; no full card text or flavor text reproduced."
+    "mechanicsNote": "Historic printed mechanics; not a statement of current competitive legality. Attack damage can depend on effects and coin flips; no full card text or flavor text reproduced.",
+    "tcgplayerProductId": "42438",
+    "tcgplayerPrinting": "Unlimited"
   },
   {
     "number": 95,
@@ -4172,7 +4358,9 @@
     "retreatCost": [],
     "convertedRetreatCost": 0,
     "mechanicsSourceUrl": "https://github.com/PokemonTCG/pokemon-tcg-data/blob/master/cards/en/base1.json",
-    "mechanicsNote": "Historic printed mechanics; not a statement of current competitive legality. Attack damage can depend on effects and coin flips; no full card text or flavor text reproduced."
+    "mechanicsNote": "Historic printed mechanics; not a statement of current competitive legality. Attack damage can depend on effects and coin flips; no full card text or flavor text reproduced.",
+    "tcgplayerProductId": "42439",
+    "tcgplayerPrinting": "Unlimited"
   },
   {
     "number": 96,
@@ -4196,7 +4384,9 @@
     "retreatCost": [],
     "convertedRetreatCost": 0,
     "mechanicsSourceUrl": "https://github.com/PokemonTCG/pokemon-tcg-data/blob/master/cards/en/base1.json",
-    "mechanicsNote": "Historic printed mechanics; not a statement of current competitive legality. Attack damage can depend on effects and coin flips; no full card text or flavor text reproduced."
+    "mechanicsNote": "Historic printed mechanics; not a statement of current competitive legality. Attack damage can depend on effects and coin flips; no full card text or flavor text reproduced.",
+    "tcgplayerProductId": "42440",
+    "tcgplayerPrinting": "Unlimited"
   },
   {
     "number": 97,
@@ -4220,7 +4410,9 @@
     "retreatCost": [],
     "convertedRetreatCost": 0,
     "mechanicsSourceUrl": "https://github.com/PokemonTCG/pokemon-tcg-data/blob/master/cards/en/base1.json",
-    "mechanicsNote": "Historic printed mechanics; not a statement of current competitive legality. Attack damage can depend on effects and coin flips; no full card text or flavor text reproduced."
+    "mechanicsNote": "Historic printed mechanics; not a statement of current competitive legality. Attack damage can depend on effects and coin flips; no full card text or flavor text reproduced.",
+    "tcgplayerProductId": "42441",
+    "tcgplayerPrinting": "Unlimited"
   },
   {
     "number": 98,
@@ -4244,7 +4436,9 @@
     "retreatCost": [],
     "convertedRetreatCost": 0,
     "mechanicsSourceUrl": "https://github.com/PokemonTCG/pokemon-tcg-data/blob/master/cards/en/base1.json",
-    "mechanicsNote": "Historic printed mechanics; not a statement of current competitive legality. Attack damage can depend on effects and coin flips; no full card text or flavor text reproduced."
+    "mechanicsNote": "Historic printed mechanics; not a statement of current competitive legality. Attack damage can depend on effects and coin flips; no full card text or flavor text reproduced.",
+    "tcgplayerProductId": "42442",
+    "tcgplayerPrinting": "Unlimited"
   },
   {
     "number": 99,
@@ -4268,7 +4462,9 @@
     "retreatCost": [],
     "convertedRetreatCost": 0,
     "mechanicsSourceUrl": "https://github.com/PokemonTCG/pokemon-tcg-data/blob/master/cards/en/base1.json",
-    "mechanicsNote": "Historic printed mechanics; not a statement of current competitive legality. Attack damage can depend on effects and coin flips; no full card text or flavor text reproduced."
+    "mechanicsNote": "Historic printed mechanics; not a statement of current competitive legality. Attack damage can depend on effects and coin flips; no full card text or flavor text reproduced.",
+    "tcgplayerProductId": "42443",
+    "tcgplayerPrinting": "Unlimited"
   },
   {
     "number": 100,
@@ -4292,7 +4488,9 @@
     "retreatCost": [],
     "convertedRetreatCost": 0,
     "mechanicsSourceUrl": "https://github.com/PokemonTCG/pokemon-tcg-data/blob/master/cards/en/base1.json",
-    "mechanicsNote": "Historic printed mechanics; not a statement of current competitive legality. Attack damage can depend on effects and coin flips; no full card text or flavor text reproduced."
+    "mechanicsNote": "Historic printed mechanics; not a statement of current competitive legality. Attack damage can depend on effects and coin flips; no full card text or flavor text reproduced.",
+    "tcgplayerProductId": "42348",
+    "tcgplayerPrinting": "Unlimited"
   },
   {
     "number": 101,
@@ -4316,7 +4514,9 @@
     "retreatCost": [],
     "convertedRetreatCost": 0,
     "mechanicsSourceUrl": "https://github.com/PokemonTCG/pokemon-tcg-data/blob/master/cards/en/base1.json",
-    "mechanicsNote": "Historic printed mechanics; not a statement of current competitive legality. Attack damage can depend on effects and coin flips; no full card text or flavor text reproduced."
+    "mechanicsNote": "Historic printed mechanics; not a statement of current competitive legality. Attack damage can depend on effects and coin flips; no full card text or flavor text reproduced.",
+    "tcgplayerProductId": "42349",
+    "tcgplayerPrinting": "Unlimited"
   },
   {
     "number": 102,
@@ -4340,6 +4540,8 @@
     "retreatCost": [],
     "convertedRetreatCost": 0,
     "mechanicsSourceUrl": "https://github.com/PokemonTCG/pokemon-tcg-data/blob/master/cards/en/base1.json",
-    "mechanicsNote": "Historic printed mechanics; not a statement of current competitive legality. Attack damage can depend on effects and coin flips; no full card text or flavor text reproduced."
+    "mechanicsNote": "Historic printed mechanics; not a statement of current competitive legality. Attack damage can depend on effects and coin flips; no full card text or flavor text reproduced.",
+    "tcgplayerProductId": "42350",
+    "tcgplayerPrinting": "Unlimited"
   }
 ]

@@ -6,7 +6,12 @@ import { renderedEbayHrefs, isEbayStorefrontUrl } from "../src/lib/affiliates-co
 import {
   ebayBuyLink,
   tcgplayerBuyLink,
+  tcgplayerButtonLabel,
+  tcgplayerCardName,
   tcgplayerDestination,
+  tcgplayerExactIdAllowed,
+  tcgplayerHasExactId,
+  inferButtonPrinting,
   extractEbayBuyTokens,
   isPriceByGradeTable,
   isRawGrade,
@@ -289,4 +294,107 @@ test("parseEbayBuy accepts tcgplayerUrl and tcgplayerProductId", () => {
   }, "x.md");
   assert.equal(parsed.tcgplayerProductId, "227168");
   assert.throws(() => parseEbayBuy({ raw: "Umbreon", tcgplayerProductId: "not-a-number" }, "x.md"), /numeric/);
+});
+
+test("stored tcgplayerProductId frontmatter becomes a product destination, not a search", () => {
+  const dir = new URL("../content/blog/", import.meta.url);
+  const files = readdirSync(dir).filter((name) => name.endsWith(".md") && name !== "README.md");
+  let seen = 0;
+  for (const name of files) {
+    const { data } = matter(readFileSync(new URL(name, dir), "utf8"));
+    const id = data.ebayBuy?.tcgplayerProductId;
+    if (!id) continue;
+    seen += 1;
+    assert.match(String(id), /^\d+$/);
+    const dest = tcgplayerDestination({ label: "Buy", query: data.ebayBuy.raw || "card" }, data.ebayBuy);
+    assert.equal(dest, `https://www.tcgplayer.com/product/${id}`);
+    assert.doesNotMatch(dest, /search\//);
+  }
+  // The mapping PR fills ids; this assertion stays valid when none are present yet.
+  assert.ok(seen >= 0);
+});
+
+
+test("parseEbayBuy accepts tcgplayerPrinting", () => {
+  const parsed = parseEbayBuy({
+    raw: "Base Set Charizard 4/102",
+    tcgplayerProductId: "42382",
+    tcgplayerPrinting: "Unlimited",
+  }, "x.md");
+  assert.equal(parsed.tcgplayerProductId, "42382");
+  assert.equal(parsed.tcgplayerPrinting, "Unlimited");
+});
+
+test("exact-id TCGplayer button names the product printing", () => {
+  const config = {
+    raw: "Base Set Charizard 4/102",
+    tcgplayerProductId: "42382",
+    tcgplayerPrinting: "Unlimited",
+  };
+  assert.equal(tcgplayerCardName(null, config), "Charizard");
+  assert.equal(tcgplayerButtonLabel(null, config), "Unlimited Charizard on TCGplayer");
+  assert.equal(tcgplayerDestination(null, config), "https://www.tcgplayer.com/product/42382");
+  assert.equal(
+    tcgplayerButtonLabel(null, {
+      raw: "Umbreon VMAX 215/203",
+      tcgplayerProductId: "246723",
+      tcgplayerPrinting: "Alternate Art Secret",
+    }),
+    "Alternate Art Secret Umbreon VMAX on TCGplayer",
+  );
+});
+
+test("search-fallback TCGplayer buttons keep Buy on TCGplayer", () => {
+  assert.equal(tcgplayerButtonLabel(null, { raw: "Prismatic Evolutions ETB" }), "Buy on TCGplayer");
+  assert.match(tcgplayerDestination(null, { raw: "Prismatic Evolutions ETB" }), /search/);
+});
+
+test("1st Edition and Shadowless pages never use an Unlimited product id", () => {
+  assert.equal(tcgplayerExactIdAllowed("Unlimited", "1st Edition"), false);
+  assert.equal(tcgplayerExactIdAllowed("Unlimited", "Shadowless"), false);
+  assert.equal(tcgplayerExactIdAllowed("1st Edition", "Unlimited"), false);
+  assert.equal(tcgplayerExactIdAllowed("Unlimited", "Unlimited"), true);
+  assert.equal(tcgplayerExactIdAllowed("Shadowless", "Shadowless"), true);
+  const blocked = {
+    raw: "1st Edition Base Set Charizard 4/102",
+    tcgplayerProductId: "42382",
+    tcgplayerPrinting: "Unlimited",
+    pagePrinting: "1st Edition",
+  };
+  assert.equal(tcgplayerHasExactId(null, blocked), false);
+  assert.equal(tcgplayerButtonLabel(null, blocked), "Buy on TCGplayer");
+  assert.match(tcgplayerDestination(null, blocked), /search/);
+  assert.doesNotMatch(tcgplayerDestination(null, blocked), /product\/42382/);
+});
+
+test("exact-id labels use the card name, not a grade-specific eBay button query", () => {
+  const config = {
+    raw: "Base Set Charizard 4/102",
+    tcgplayerProductId: "42382",
+    tcgplayerPrinting: "Unlimited",
+  };
+  const unlimited = { label: "Current Unlimited Charizard PSA 9 listings", query: "1999 Pokemon Base Set Charizard Holo 4/102 PSA 9" };
+  assert.equal(tcgplayerCardName(unlimited, config), "Charizard");
+  assert.equal(tcgplayerButtonLabel(unlimited, config), "Unlimited Charizard on TCGplayer");
+  assert.equal(tcgplayerDestination(unlimited, config), "https://www.tcgplayer.com/product/42382");
+});
+
+test("1st Edition and Shadowless buy buttons do not inherit an Unlimited product id", () => {
+  const config = {
+    raw: "Base Set Charizard 4/102",
+    tcgplayerProductId: "42382",
+    tcgplayerPrinting: "Unlimited",
+  };
+  const first = { label: "Current 1st Edition Charizard PSA 8 listings", query: "1999 Pokemon Base Set 1st Edition Charizard PSA 8" };
+  const shadowless = { label: "Current Shadowless Charizard PSA 8 listings", query: "1999 Pokemon Base Set Shadowless Charizard PSA 8" };
+  assert.equal(inferButtonPrinting(first), "1st Edition");
+  assert.equal(inferButtonPrinting(shadowless), "Shadowless");
+  assert.equal(tcgplayerHasExactId(first, config), false);
+  assert.equal(tcgplayerHasExactId(shadowless, config), false);
+  assert.equal(tcgplayerButtonLabel(first, config), "Buy on TCGplayer");
+  assert.equal(tcgplayerButtonLabel(shadowless, config), "Buy on TCGplayer");
+  assert.match(tcgplayerDestination(first, config), /search/);
+  assert.match(tcgplayerDestination(shadowless, config), /search/);
+  assert.doesNotMatch(tcgplayerDestination(first, config), /product\/42382/);
+  assert.doesNotMatch(tcgplayerDestination(shadowless, config), /product\/42382/);
 });

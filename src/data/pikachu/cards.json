@@ -1170,7 +1170,9 @@
     "width": 600,
     "height": 825,
     "thumbnail": "/archive/pikachu/thumbs/P061.webp",
-    "image": "/archive/pikachu/scans/P061.jpg"
+    "image": "/archive/pikachu/scans/P061.jpg",
+    "tcgplayerProductId": "42402",
+    "tcgplayerPrinting": "Unlimited"
   },
   {
     "id": "P062",
@@ -1284,7 +1286,9 @@
     "width": 600,
     "height": 825,
     "thumbnail": "/archive/pikachu/thumbs/P067.webp",
-    "image": "/archive/pikachu/scans/P067.jpg"
+    "image": "/archive/pikachu/scans/P067.jpg",
+    "tcgplayerProductId": "45163",
+    "tcgplayerPrinting": "Unlimited"
   },
   {
     "id": "P068",
@@ -1858,7 +1862,9 @@
     "width": 600,
     "height": 825,
     "thumbnail": "/archive/pikachu/thumbs/P098.webp",
-    "image": "/archive/pikachu/scans/P098.jpg"
+    "image": "/archive/pikachu/scans/P098.jpg",
+    "tcgplayerProductId": "42538",
+    "tcgplayerPrinting": "Unlimited"
   },
   {
     "id": "P100",
@@ -1915,7 +1921,9 @@
     "width": 600,
     "height": 825,
     "thumbnail": "/archive/pikachu/thumbs/P103.webp",
-    "image": "/archive/pikachu/scans/P103.jpg"
+    "image": "/archive/pikachu/scans/P103.jpg",
+    "tcgplayerProductId": "86859",
+    "tcgplayerPrinting": "Unlimited"
   },
   {
     "id": "P104",
@@ -1972,7 +1980,9 @@
     "width": 600,
     "height": 825,
     "thumbnail": "/archive/pikachu/thumbs/P106.webp",
-    "image": "/archive/pikachu/scans/P106.jpg"
+    "image": "/archive/pikachu/scans/P106.jpg",
+    "tcgplayerProductId": "86860",
+    "tcgplayerPrinting": "Unlimited"
   },
   {
     "id": "P107",
@@ -2029,7 +2039,9 @@
     "width": 600,
     "height": 825,
     "thumbnail": "/archive/pikachu/thumbs/P109.webp",
-    "image": "/archive/pikachu/scans/P109.jpg"
+    "image": "/archive/pikachu/scans/P109.jpg",
+    "tcgplayerProductId": "88072",
+    "tcgplayerPrinting": "Unlimited"
   },
   {
     "id": "P099",
@@ -2049,7 +2061,9 @@
     "width": 600,
     "height": 800,
     "thumbnail": "/archive/pikachu/thumbs/P099.webp",
-    "image": "/archive/pikachu/scans/P099.jpg"
+    "image": "/archive/pikachu/scans/P099.jpg",
+    "tcgplayerProductId": "42402",
+    "tcgplayerPrinting": "Unlimited"
   },
   {
     "id": "P110",
