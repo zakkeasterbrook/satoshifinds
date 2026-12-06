@@ -36,6 +36,9 @@ export type MuseumCard = {
   referenceUrl: string;
   buy: MuseumLink;
   sold: MuseumLink;
+  tcgplayer: MuseumLink;
+  affiliateSlug: string;
+  searchQuery: string;
 };
 
 export type MuseumChapter = { id: string; label: string };

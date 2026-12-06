@@ -4,7 +4,7 @@ import { notFound } from "next/navigation";
 import cards from "../../../data/carddass/catalog.json";
 import specials from "../../../data/carddass/specials.json";
 import FlipCard from "../../../components/FlipCard";
-import EbayLink from "../../../components/EbayLink";
+import RecordBuyBox from "../../../components/RecordBuyBox";
 import RelatedStories from "../../../components/RelatedStories";
 import RelatedCards from "../../../components/RelatedCards";
 import JsonLd from "../../../components/JsonLd";
@@ -120,7 +120,7 @@ export default async function CardPage({ params }: { params: Promise<{ id: strin
         <p className="fine-print">Catalog record by <Link href="/about">Satoshi Finds</Link>. Reference: <a href={bookPage}><i>Before the Booster</i>, page {card.page} (PDF)</a>.</p>
         <p className="fine-print">Front images: PokeBoon JAPAN. Reverse photographs: JapanPokeDB; Card lists 1 and 2 use the original checklist listing credited on book page 236. These are reference photographs, not paired images of one physical specimen. Source resolution varies.</p>
       </section>
-      <EbayLink query={`${card.title} 1996 Bandai Carddass Pokemon`} />
+      <RecordBuyBox query={`${card.title} 1996 Bandai Carddass Pokemon`} slug={`carddass-${card.id}`} position="record" />
       <RelatedCards cards={relatedFor(card)} heading="Other cards in this part" kicker="1996 CARDDASS" />
       <RelatedStories object={`carddass:${card.id}`} />
     </main>

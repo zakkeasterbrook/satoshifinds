@@ -9,6 +9,7 @@ export type Card = {
   id: string; year: number; title: string; date: string; language: string;
   kind: string; note: string; variants: string[]; sources: string[];
   width: number; height: number; thumbnail: string; image: string; imageRotation?: number;
+  tcgplayerProductId?: string;
   history?:string[]; family?:string; timelineRole?:string; back?:CardBack | null;
 };
 

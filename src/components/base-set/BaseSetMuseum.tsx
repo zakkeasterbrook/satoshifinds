@@ -6,7 +6,8 @@ import collectorFieldGuide from "../../../data/base-set/collector-field-guide.js
 import type { BlogPost } from "../../lib/blog";
 import { extractHeadings } from "../../lib/blog-seo.mjs";
 import { anchorOffset, articleBlocks, cardProfiles, interleaveArticle } from "../../lib/base-set-story.mjs";
-import { ebayLink, ebaySoldLink, withEbayPlacement } from "../../lib/affiliates";
+import { ebayLink, ebaySoldLink, withEbayPlacement, withAffiliateTags, AFFILIATE_REL } from "../../lib/affiliates";
+import { ebayBuyLink, tcgplayerBuyLink } from "../../lib/ebay-buy.mjs";
 import { getProductPhoto, productPhotoLink } from "../../lib/product-photos";
 import BlogMarkdown from "../BlogMarkdown";
 import ProductPhoto from "../ProductPhoto";
@@ -136,8 +137,11 @@ function buildCards(): MuseumCard[] {
       mechanicsNote: card.mechanicsNote,
       note: card.note,
       referenceUrl: `https://api.tcgdex.net/v2/en/cards/base1-${card.number}`,
-      buy: withEbayPlacement(ebayLink(query), `${PLACEMENT}-card-${number}-active`),
-      sold: withEbayPlacement(ebaySoldLink(query), `${PLACEMENT}-card-${number}-sold`),
+      affiliateSlug: `base-set-${number}`,
+      searchQuery: query,
+      buy: ebayBuyLink(query, { slug: `base-set-${number}`, position: "record" }),
+      sold: Object.assign(withAffiliateTags(ebaySoldLink(query), { slug: `base-set-${number}`, position: "record-sold" }), { rel: AFFILIATE_REL }),
+      tcgplayer: tcgplayerBuyLink({ label: query, query }, { slug: `base-set-${number}`, position: "record" }),
       photo: photo ? {
         src: photo.src,
         width: photo.width,

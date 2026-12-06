@@ -4,7 +4,7 @@ import { notFound } from "next/navigation";
 import { getProject, getProjects } from "../../../../../lib/projects";
 import FlipCard from "../../../../../components/FlipCard";
 import ProjectMarkdown from "../../../../../components/ProjectMarkdown";
-import EbayLink from "../../../../../components/EbayLink";
+import RecordBuyBox from "../../../../../components/RecordBuyBox";
 import ProjectSources from "../../../../../components/ProjectSources";
 import RelatedCards from "../../../../../components/RelatedCards";
 import JsonLd from "../../../../../components/JsonLd";
@@ -94,7 +94,7 @@ export default async function ObjectPage({ params }: { params: Promise<{ slug: s
             <div className="object-tags">{card.tags.map((tag) => <span className="small-tag" key={tag}>{tag}</span>)}</div>
           )}
           <Link className="button primary" href={`/research/${slug}`}>Read the full report ↗</Link>
-          <EbayLink query={listingQuery} />
+          <RecordBuyBox query={listingQuery} slug={`research-${slug}-${card.id}`} position="record" />
         </div>
       </div>
       {card.content && <div className="project-object-prose"><ProjectMarkdown content={card.content} slug={slug} /></div>}

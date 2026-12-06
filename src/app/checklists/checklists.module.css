@@ -212,6 +212,7 @@
   :global(.masthead),
   :global(.site-foot),
   :global(.ebay-link),
+  :global([data-buy-box="set"]),
   .toolbar,
   .screenOnly {
     display: none !important;

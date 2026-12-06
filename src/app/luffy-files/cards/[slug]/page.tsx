@@ -3,7 +3,7 @@ import Link from "next/link";
 import { notFound } from "next/navigation";
 import PrintingPreview from "../../../../components/luffy/PrintingPreview";
 import CopyCitation from "../../../../components/CopyCitation";
-import EbayLink from "../../../../components/EbayLink";
+import RecordBuyBox from "../../../../components/RecordBuyBox";
 import JsonLd from "../../../../components/JsonLd";
 import { dateLabel, distinct, fileName, files, recordUrl, type LuffyFile, type LuffyRecord, researchDate } from "../../../../lib/luffy";
 import { isThinLuffyFile } from "../../../../lib/luffy-thin.mjs";
@@ -74,7 +74,7 @@ export default async function CardFile({params}:Props) {
     {items.length>1 && <nav className={styles.fileNav} aria-label="Jump to a printing"><details><summary>Choose a language or printing ({items.length})</summary><ul>{sorted.map(x=><li key={x.id}><a href={"#"+x.id}>{[x.language,x.set,x.variant].filter(Boolean).join(" · ")}</a></li>)}</ul></details></nav>}
     {sorted.map(x=><Record key={x.id} r={x}/>)}
     <div className={styles.record}><h2>Cite this file</h2><p>{citation}</p><CopyCitation text={citation}/></div>
-    {compare && <div className={styles.record}><h3>Compare other copies of {r.number}</h3><p>Check the language, artwork, event markings and condition on each listing.</p><EbayLink query={query}/></div>}
+    {compare && <div className={styles.record}><h3>Compare other copies of {r.number}</h3><p>Check the language, artwork, event markings and condition on each listing.</p><RecordBuyBox query={query} slug={`luffy-${slug}`} position="record" /></div>}
     <footer className={styles.seeAlso}><Link href={"/luffy-files/browse?q="+encodeURIComponent(r.number)}>Search this number across the catalog →</Link><p>To cite a printing, use its record link with the product and language. <Link href="/about#contribute">Submit a correction or another issue.</Link></p></footer>
   </div></main>;
 }

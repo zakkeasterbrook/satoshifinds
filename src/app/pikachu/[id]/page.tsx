@@ -7,7 +7,7 @@ import RelatedStories from "../../../components/RelatedStories";
 import PikachuCardViewer from "../../../components/PikachuCardViewer";
 import PikachuHistory from "../../../components/PikachuHistory";
 import SharePage from "../../../components/SharePage";
-import EbayLink from "../../../components/EbayLink";
+import RecordBuyBox from "../../../components/RecordBuyBox";
 import JsonLd from "../../../components/JsonLd";
 import { pageMetadata } from "../../../lib/page-metadata";
 import { pikachuRecordDescription, pikachuRecordHeading, pikachuRecordSources } from "../../../lib/record-seo.mjs";
@@ -93,7 +93,7 @@ export default async function SpecimenPage({ params }: { params: Promise<{ id: s
             <div><dt>Reverse image</dt><dd>{reverse}</dd></div>
           </dl>
           <p className="pc-record-note">{card.note}</p>
-          <EbayLink query={`${card.title} ${card.year} Pokemon card`} />
+          <RecordBuyBox query={`${card.title} ${card.year} Pokemon card`} slug={`pikachu-${card.id.toLowerCase()}`} position="record" tcgplayerProductId={card.tcgplayerProductId} />
           <SharePage key={card.id} title={card.title} path={`/pikachu/${card.id}`} compact />
           <PikachuHistory card={card} />
           <p className="fine-print">Catalog record by <Link href="/about">Satoshi Finds</Link>.</p>
