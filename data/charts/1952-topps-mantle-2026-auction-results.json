@@ -1,0 +1,48 @@
+{
+ "post": "1952-topps-mickey-mantle-311-price-guide",
+ "name": "1952-topps-mantle-2026-auction-results",
+ "type": "bar",
+ "png": true,
+ "title": "1952 Topps Mantle #311: 2026 auction results we can date",
+ "subtitle": "Prices realized with buyer's premium. Single copies, not a price list. eBay sales are kept separate.",
+ "unit": "usd",
+ "bars": [
+  {
+   "label": "PSA 8 MBA Silver, Heritage, Aug 21",
+   "sublabel": "lot 80013",
+   "value": 3721000,
+   "highlight": true
+  },
+  {
+   "label": "PSA 8, Goldin, Jun 20",
+   "sublabel": "June Vintage Elite",
+   "value": 1830000
+  },
+  {
+   "label": "SGC 7.5, Goldin, Feb 21",
+   "sublabel": "31 bids",
+   "value": 732000
+  },
+  {
+   "label": "PSA 7, Heritage, Aug 21-23",
+   "sublabel": "lot 80139",
+   "value": 716750
+  },
+  {
+   "label": "SGC 7, Goldin, Jun 20",
+   "sublabel": "June Vintage Elite",
+   "value": 579500
+  }
+ ],
+ "source": "Sources: Rare Book Hub report of Heritage sale 50087, CollectiblesNews, Heavy, SCD, Goldin on X, Auction Report. Read Dec 6, 2026.",
+ "alt": "Bar chart of 2026 auction results for the 1952 Topps Mickey Mantle #311, prices realized with buyer's premium: PSA 8 MBA Silver at Heritage, Aug 21, $3,721,000 (lot 80013); PSA 8 at Goldin, Jun 20, $1,830,000; SGC 7.5 at Goldin, Feb 21, $732,000; PSA 7 at Heritage, Aug 21-23, $716,750 (lot 80139); SGC 7 at Goldin, Jun 20, $579,500.",
+ "caption": "Original chart by Satoshi Finds, drawn from the dated auction results cited in this article.",
+ "data_sources": [
+  "https://www.rarebookhub.com/auctions/auction_detail_report?id=51240",
+  "https://collectiblesnews.com/2026/08/22/1952-topps-mickey-mantle-psa-8-sells-for-3-721-million-at-heritage/",
+  "https://heavy.com/sports/cards/mickey-mantle-record-sale-yankees/",
+  "https://sportscollectorsdigest.com/t206-honus-wagner-1952-topps-mickey-mantle-cards-set-records-in-historic-62-9-million-heritage-auction",
+  "https://x.com/GoldinCo/status/2068522609969365429",
+  "https://x.com/GoldinCo/status/2068524275330363464"
+ ]
+}

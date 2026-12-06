@@ -1,0 +1,32 @@
+{
+ "post": "1952-topps-mickey-mantle-311-price-guide",
+ "name": "1952-topps-mantle-psa-8-price-breakdown",
+ "type": "bar",
+ "title": "Where the $3,721,000 comes from",
+ "subtitle": "Heritage lot 80013, Aug 21, 2026: winning bid plus a 22% buyer's premium.",
+ "unit": "usd",
+ "bars": [
+  {
+   "label": "Hammer (winning bid)",
+   "value": 3050000
+  },
+  {
+   "label": "Buyer's premium (22% of hammer)",
+   "value": 671000
+  },
+  {
+   "label": "Price realized",
+   "sublabel": "what the buyer paid Heritage",
+   "value": 3721000,
+   "highlight": true
+  }
+ ],
+ "source": "Sources: CollectiblesNews (Aug 22, 2026), Heavy, Rare Book Hub report of Heritage sale 50087. Read Dec 6, 2026.",
+ "alt": "Bar chart breaking down the $3,721,000 Heritage price for the 1952 Topps Mantle PSA 8 MBA Silver, lot 80013, Aug 21, 2026: hammer $3,050,000 plus a 22% buyer's premium of $671,000 equals $3,721,000.",
+ "caption": "Original chart by Satoshi Finds. The premium is 22% of the $3,050,000 hammer price reported for this lot.",
+ "data_sources": [
+  "https://collectiblesnews.com/2026/08/22/1952-topps-mickey-mantle-psa-8-sells-for-3-721-million-at-heritage/",
+  "https://heavy.com/sports/cards/mickey-mantle-record-sale-yankees/",
+  "https://www.rarebookhub.com/auctions/auction_detail_report?id=51240"
+ ]
+}
