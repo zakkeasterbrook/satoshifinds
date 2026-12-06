@@ -14,6 +14,9 @@ shareStat: "$354 to $32,600"
 shareStatLabel: "Unlimited Base Set Charizard, raw to PSA 10: median eBay sold prices to Dec 5, 2026"
 heroImage: "/images/blog/base-set-charizard-price-guide/base-set-charizard-unlimited-grade-ladder.png"
 heroAlt: "Bar chart of median eBay sold prices for the Unlimited Base Set Charizard by grade, to December 5, 2026: raw $354, PSA 7 $700, PSA 8 $1,325, PSA 9 $3,100, PSA 10 $32,600."
+ebayBuy:
+  raw: "Base Set Charizard 4/102"
+  graded: "Base Set Charizard 4/102 PSA"
 ---
 
 We may earn a commission if you buy through our guide.

@@ -10,6 +10,8 @@ import RelatedPosts from "../../../components/RelatedPosts";
 import PostShare from "../../../components/PostShare";
 import ShoppingPicks from "../../../components/ShoppingPicks";
 import EbayListings, { type EbayListingsKind } from "../../../components/EbayListings";
+import BuyOnEbay from "../../../components/BuyOnEbay";
+import ShopOnEbayBar from "../../../components/ShopOnEbayBar";
 import { getPostShoppingPicks } from "../../../lib/shopping-picks";
 import { siteOrigin } from "../../../lib/site";
 import { topicsForPost } from "../../../lib/blog-topics.mjs";
@@ -25,6 +27,7 @@ import imageRights from "../../../../data/image-rights.json";
 import { site } from "../../../lib/site";
 import { blogShareUrl, loadLedger, postShareSpec } from "../../../lib/share-card.mjs";
 import { BASE_SET_SLUG, BASE_SET_REFERENCE_PATH, BASE_SET_REFERENCE_MARKDOWN_PATH, baseSetArticleExtensions, baseSetReferenceJsonLd } from "../../../lib/base-set-reference";
+import { splitBuyBoxSlots } from "../../../lib/ebay-buy.mjs";
 
 // Hero images come from the licence ledger; their credit is printed under the image, like inline images.
 const heroLedger = new Map((imageRights.images as { file: string; caption: string }[]).map((e) => [e.file, e.caption]));
@@ -108,6 +111,10 @@ export default async function BlogPostPage({ params }: { params: Promise<{ slug:
   // Gift guides already show product photos and shopping links beside the advice.
   const shoppingPicks = isGiftGuidePost(post) ? undefined : getPostShoppingPicks(post.slug);
   const ebayPlacement = ebayPlacements[post.slug];
+  const ebayBuy = post.ebayBuy;
+  const ebayBuyButtons = post.ebayBuyButtons || [];
+  const showEbayBuy = ebayBuyButtons.length > 0;
+  const slots = showEbayBuy ? splitBuyBoxSlots(post.content) : null;
   const structuredData = (
     <>
       <JsonLd
@@ -145,7 +152,7 @@ export default async function BlogPostPage({ params }: { params: Promise<{ slug:
   return (
     <main id="content">
       {structuredData}
-      <article className="article-shell">
+      <article className={showEbayBuy ? `article-shell ${styles.hasEbayBuy}` : "article-shell"}>
         <nav className={`breadcrumb ${styles.crumbs}`} aria-label="Breadcrumb">
           <Link href="/">Home</Link> / <Link href="/blog">Blog</Link>
           {primaryTopic && <> / <Link href={`/blog/tag/${primaryTopic.slug}`}>{primaryTopic.name}</Link></>}
@@ -158,7 +165,7 @@ export default async function BlogPostPage({ params }: { params: Promise<{ slug:
           <h1>{post.title}</h1>
           <p className="article-deck">{post.description}</p>
           <div className="article-byline">
-            <span className="x-avatar">s.</span>
+            <span className="x-avatar" aria-hidden="true">S</span>
             <span>
               By <b>{post.author}</b>
               <small>
@@ -175,7 +182,7 @@ export default async function BlogPostPage({ params }: { params: Promise<{ slug:
               ))}
             </p>
           )}
-          {post.heroImage && (
+          {post.heroImage && !showEbayBuy && (
             <Image
               className={`article-cover ${styles.hero}`}
               src={post.heroImage}
@@ -186,10 +193,29 @@ export default async function BlogPostPage({ params }: { params: Promise<{ slug:
               priority
             />
           )}
-          {post.heroImage && heroCredit(post.heroImage) && (
+          {post.heroImage && !showEbayBuy && heroCredit(post.heroImage) && (
             <span className={styles.heroCredit}>{heroCredit(post.heroImage)}</span>
           )}
         </header>
+        {showEbayBuy && slots?.disclosure ? (
+          <BlogMarkdown content={slots.disclosure} affiliateUrls={post.affiliateUrls} placement={`blog-${post.slug}`} intro />
+        ) : null}
+        {showEbayBuy ? <BuyOnEbay buttons={ebayBuyButtons} placement={`blog-${post.slug}`} variant="top" /> : null}
+        {showEbayBuy && post.heroImage && (
+          <>
+            <Image
+              className={`article-cover ${styles.hero}`}
+              src={post.heroImage}
+              alt={post.heroAlt || post.title}
+              width={1200}
+              height={800}
+              unoptimized
+            />
+            {heroCredit(post.heroImage) && (
+              <span className={styles.heroCredit}>{heroCredit(post.heroImage)}</span>
+            )}
+          </>
+        )}
         <PostShare url={shareUrl} title={post.title} image={pinImage} />
         {shoppingPicks && (
           <ShoppingPicks
@@ -209,7 +235,11 @@ export default async function BlogPostPage({ params }: { params: Promise<{ slug:
             </ol>
           </nav>
         )}
-        <BlogMarkdown content={post.content} affiliateUrls={post.affiliateUrls} placement={`blog-${post.slug}`} />
+        {showEbayBuy && slots?.mid ? (
+          <BlogMarkdown content={slots.mid} affiliateUrls={post.affiliateUrls} placement={`blog-${post.slug}`} ebayBuy={ebayBuy} />
+        ) : null}
+        {showEbayBuy && slots?.afterTable ? <BuyOnEbay buttons={ebayBuyButtons} placement={`blog-${post.slug}`} variant="after-table" /> : null}
+        <BlogMarkdown content={showEbayBuy ? (slots?.rest || "") : post.content} affiliateUrls={post.affiliateUrls} placement={`blog-${post.slug}`} ebayBuy={ebayBuy} />
         {ebayPlacement && <EbayListings key={post.slug} kind={ebayPlacement} placement={`blog-${post.slug}`} />}
         <CollectorNextStep tags={post.tags} />
         <PostShare url={shareUrl} title={post.title} image={pinImage} variant="end" />
@@ -230,6 +260,7 @@ export default async function BlogPostPage({ params }: { params: Promise<{ slug:
         )}
       </article>
       <EmailSignup heading="Get the next post" tag="blog" />
+      {showEbayBuy ? <ShopOnEbayBar buttons={ebayBuyButtons} placement={`blog-${post.slug}`} /> : null}
     </main>
   );
 }

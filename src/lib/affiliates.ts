@@ -16,6 +16,11 @@ export {
   withEbayPlacement,
   buildAffiliateLink,
   resolveAffiliatePlaceholders,
+  isEbayComUrl,
+  isEbayStorefrontUrl,
+  affiliateEbayLink,
+  rewriteEbayUrlsInMarkdown,
+  renderedEbayHrefs,
 } from "./affiliates-core.mjs";
 
 export type ProgramKey = "ebay" | "bcw" | "ultrapro" | "tcgplayer" | "buyee" | "amazon";
