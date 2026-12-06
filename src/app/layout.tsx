@@ -3,6 +3,7 @@ import type { ReactNode } from "react";
 import GrowthAnalytics from "../components/GrowthAnalytics";
 
 import SiteHeader from "../components/SiteHeader";
+import { isLiveAuctionSourceConfigured } from "../lib/live-auctions";
 import SiteFooter from "../components/SiteFooter";
 import { hiddenHubNavHrefs } from "../lib/categories";
 import { isDecemberInNewYork } from "../lib/gifts.mjs";
@@ -109,7 +110,7 @@ export default function RootLayout({
           Skip to content
         </a>
 
-        <SiteHeader hiddenHrefs={hiddenHubNavHrefs()} showGiftGuide={isDecemberInNewYork()} />
+        <SiteHeader hiddenHrefs={[...hiddenHubNavHrefs(), ...(isLiveAuctionSourceConfigured() ? [] : ["/ending-soon"])]} showGiftGuide={isDecemberInNewYork()} />
 
         {children}
 

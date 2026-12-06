@@ -1,0 +1,25 @@
+export type NotableSale = {
+  id: string;
+  item: string;
+  grade: string;
+  price: number;
+  currency: "USD";
+  venue: string;
+  date: string;
+  dateLabel?: string;
+  note?: string;
+  sourceUrl: string;
+  sourceLabel: string;
+  sourceType: "venue" | "report";
+  article: string;
+  category: string;
+  match: string[];
+};
+export type SaleWeek = { start: string; label: string; sales: NotableSale[] };
+export const SOURCE_TYPES: string[];
+export function saleProblems(sale: unknown): string[];
+export function formatSalePrice(price: number, currency?: string): string;
+export function weekStart(date: string): string;
+export function displaySaleDate(date: string): string;
+export function weekLabel(start: string): string;
+export function groupSalesByWeek(sales: NotableSale[], isVisible?: (slug: string) => boolean): SaleWeek[];

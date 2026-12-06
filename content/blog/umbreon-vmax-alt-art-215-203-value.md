@@ -8,6 +8,8 @@ updated: "2026-12-05"
 author: "Satoshi"
 draft: false
 category: "pokemon"
+liveEbayPriceMin: 500
+liveEbayPriceMax: 2500
 tags: ["Pokémon", "Price guide", "Market news", "Auction results", "PSA", "CGC", "Graded cards", "Counterfeits", "Evolving Skies", "Umbreon"]
 keywords: ["moonbreon value", "umbreon vmax alt art value", "umbreon vmax 215/203 price", "moonbreon psa 10 price", "umbreon vmax alternate art psa 9", "moonbreon bgs black label", "how to spot fake moonbreon", "evolving skies umbreon vmax"]
 shareStat: "$3,200"

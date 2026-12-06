@@ -12,6 +12,7 @@ type NavLink = { href: string; label: string; sections: string[] };
 
 const links: NavLink[] = [
   { href: "/shop", label: "Shop", sections: ["/shop"] },
+  { href: "/ending-soon", label: "Ending soon", sections: ["/ending-soon"] },
   { href: "/pokemon", label: "Pokémon", sections: ["/pokemon", "/pikachu", "/carddass", "/kfc", "/research/1998-kfc-pokemon"] },
   { href: "/one-piece", label: "One Piece", sections: ["/one-piece", "/luffy-files", "/research/1999-bandai-one-piece"] },
   { href: "/spongebob", label: "SpongeBob", sections: ["/spongebob"] },

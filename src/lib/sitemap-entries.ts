@@ -12,6 +12,7 @@ import { getProjects } from "./projects";
 import { isIndexableCount } from "./record-seo.mjs";
 import { bookReferencePath, onePieceReferences, pikachuIdentification } from "./book-references";
 import { getReports } from "./reports";
+import { isLiveAuctionSourceConfigured } from "./live-auctions";
 import { getPostShoppingPicks } from "./shopping-picks";
 import { siteOrigin } from "./site";
 import { parseContentDate, sourceLastModified } from "./source-dates";
@@ -166,6 +167,11 @@ export function buildSitemapEntries(): MetadataRoute.Sitemap {
   }
   if (isIndexableCount(guides.length, "/gifts")) {
     pages.push({ path: "/gifts", lastModified: latestDate(latestPostDate(guides), shoppingPickDate, giftProductDate, sourceLastModified("src/app/gifts")) });
+  }
+
+  // /ending-soon is listed once a live auction source is configured (it is noindex while empty).
+  if (isLiveAuctionSourceConfigured()) {
+    pages.push({ path: "/ending-soon", lastModified: sourceLastModified("src/app/ending-soon", "src/lib/ending-soon-config.ts", "src/lib/live-auctions.ts") });
   }
 
   for (const path of indexableHubPaths()) {

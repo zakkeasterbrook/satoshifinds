@@ -8,6 +8,8 @@ updated: "2026-12-06"
 author: "Satoshi"
 draft: false
 category: "pokemon"
+liveEbayPriceMin: 150
+liveEbayPriceMax: 1000
 tags: ["Pokémon", "Base Set", "1st Edition", "Price guide", "Grading", "Buying guide"]
 keywords: ["base set charizard value", "base set charizard price", "base set charizard 1st edition value", "shadowless charizard price", "charizard psa 9 price", "charizard psa 10 price", "unlimited charizard value", "how to spot a fake base set charizard"]
 shareStat: "$354 to $32,600"

@@ -8,6 +8,7 @@ import { parseEbayBuy } from "../src/lib/ebay-buy.mjs";
 import { findBrokenInternalBlogLinks } from "../src/lib/blog-links.mjs";
 import { embedProblems, findEmbeds } from "../src/lib/blog-embeds.mjs";
 import { giftCatalogueProblems, giftProductProblems } from "../src/lib/gift-products.mjs";
+import { parseArticlePriceOverride } from "../src/lib/live-auctions-core.mjs";
 
 const directory = path.join(process.cwd(), "content", "blog");
 if (!fs.existsSync(directory)) {
@@ -89,6 +90,11 @@ for (const name of fs.readdirSync(directory)) {
   }
   try {
     parseEbayBuy(data.ebayBuy, name);
+  } catch (error) {
+    failures.push(error.message);
+  }
+  try {
+    parseArticlePriceOverride(data, name);
   } catch (error) {
     failures.push(error.message);
   }

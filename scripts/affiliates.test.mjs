@@ -21,6 +21,8 @@ import {
   tcgplayerCanonicalUrl,
   tcgplayerSearchUrl,
   withAffiliateTags,
+  ebayStorefrontLink,
+  EBAY_STOREFRONT_URL,
 } from "../src/lib/affiliates-core.mjs";
 import {
   isPubliclyVisible,
@@ -412,4 +414,20 @@ test("resolveClickSource persists the first landing value in sessionStorage", ()
   assert.equal(resolveClickSource({ search: "?utm_source=ig", referrer: "https://instagram.com/", storage }), "ig");
   assert.equal(resolveClickSource({ search: "", referrer: "", storage }), "ig");
   assert.equal(resolveClickSource({ search: "?utm_source=x", referrer: "https://t.co/x", storage }), "ig");
+});
+
+test("storefront link uses campid, toolid=80008, and customid=<slug>-<position>", () => {
+  const link = ebayStorefrontLink({ slug: "ending-soon", position: "storefront" }, filledEnv);
+  const url = new URL(link.href);
+  assert.equal(url.origin + url.pathname, new URL(EBAY_STOREFRONT_URL).origin + new URL(EBAY_STOREFRONT_URL).pathname);
+  assert.equal(url.searchParams.get("campid"), "test-camp-id");
+  assert.equal(url.searchParams.get("toolid"), "80008");
+  assert.equal(url.searchParams.get("mkcid"), "1");
+  assert.equal(url.searchParams.get("mkrid"), "711-53200-19255-0");
+  assert.equal(url.searchParams.get("siteid"), "0");
+  assert.equal(url.searchParams.get("mkevt"), "1");
+  assert.equal(url.searchParams.get("customid"), "ending-soon-storefront");
+  assert.equal(link.affiliate, true);
+  const footer = ebayStorefrontLink({ slug: "home" }, filledEnv);
+  assert.equal(new URL(footer.href).searchParams.get("customid"), "home-footer");
 });
