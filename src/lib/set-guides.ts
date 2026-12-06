@@ -179,25 +179,30 @@ export function setGuideHeading(set: SetGuide) {
   return `${set.name} card list, chase cards, and prices`;
 }
 
+function clampMeta(text: string, max = 155) {
+  const trimmed = text.replace(/\s+/g, " ").trim();
+  if (trimmed.length <= max) return trimmed;
+  const short = trimmed.slice(0, max - 1);
+  const cut = short.lastIndexOf(" ");
+  return `${(cut > 80 ? short.slice(0, cut) : short).trim()}…`;
+}
+
 export function setGuideDescription(set: SetGuide) {
-  if (set.editorial?.description) return set.editorial.description;
+  if (set.editorial?.description) return clampMeta(set.editorial.description);
   const counts = `${cardCountLabel(set)} cards`;
   const chase = chaseCards(set)[0];
   const etb = sealedPrice(set, set.sealed?.etb);
   const box = sealedPrice(set, set.sealed?.boosterBox);
   const bundle = sealedPrice(set, set.sealed?.boosterBundle);
+  const price = etb || box || bundle;
   const top = chase ? `Top chase: ${chase.name} ${printedNumber(chase.number, set.printedTotal)}.` : "";
-  if (etb) {
-    return `${set.name} (${counts}): ${priceAttribution(etb)} ETB ${formatUsd(etb.market)}. ${top} Full checklist and prices.`.replace(/\s+/g, " ").trim();
-  }
-  if (box) {
-    return `${set.name} (${counts}): ${priceAttribution(box)} booster box ${formatUsd(box.market)}. ${top} Full checklist.`.replace(/\s+/g, " ").trim();
-  }
-  if (bundle) {
-    return `${set.name} (${counts}): ${priceAttribution(bundle)} booster bundle ${formatUsd(bundle.market)}. ${top} Full checklist.`.replace(/\s+/g, " ").trim();
-  }
+  const date = formatPriceDate(price?.date) || "";
+  const sourceDate = date ? `TCGplayer market via tcgcsv.com, ${date}` : "TCGplayer market via tcgcsv.com";
+  if (etb) return clampMeta(`${set.name} (${counts}): ${sourceDate} ETB ${formatUsd(etb.market)}. ${top} Full checklist.`);
+  if (box) return clampMeta(`${set.name} (${counts}): ${sourceDate} booster box ${formatUsd(box.market)}. ${top} Full checklist.`);
+  if (bundle) return clampMeta(`${set.name} (${counts}): ${sourceDate} booster bundle ${formatUsd(bundle.market)}. ${top} Full checklist.`);
   const year = set.releaseDate?.slice(0, 4);
-  return `${set.name} English checklist (${counts}${year ? `, released ${year}` : ""}). Chase cards and dated prices added as they are verified.`;
+  return clampMeta(`${set.name} English checklist (${counts}${year ? `, released ${year}` : ""}). Chase cards and dated prices added as they are verified.`);
 }
 
 export function setGuideKicker(set: SetGuide) {

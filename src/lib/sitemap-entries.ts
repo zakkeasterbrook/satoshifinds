@@ -40,7 +40,7 @@ const SHOPPING_PICK_SOURCES = [
 ];
 const SET_GUIDE_SOURCES = [
   "src/lib/set-guides.ts", "src/lib/set-guide-links.mjs", "src/data/sets", "data/sets/config.json",
-  "src/app/sets", "content/sets",
+  "src/app/sets",
 ];
 const GIFT_PRODUCT_SOURCES = [
   "data/gift-products.json", "src/lib/gift-products.mjs",
@@ -197,7 +197,7 @@ export function buildSitemapEntries(): MetadataRoute.Sitemap {
   }
 
   for (const set of getSetGuides()) {
-    entries.push(entry(origin, `/sets/${encodeURIComponent(set.slug)}`, sourceLastModified(`src/data/sets/${set.setId}.json`, `content/sets/${set.setId}.md`)));
+    entries.push(entry(origin, `/sets/${encodeURIComponent(set.slug)}`, sourceLastModified(`src/data/sets/${set.setId}.json`)));
   }
 
   for (const report of reports) {

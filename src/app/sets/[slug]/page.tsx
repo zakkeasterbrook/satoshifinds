@@ -12,7 +12,6 @@ import { pageMetadata } from "../../../lib/page-metadata";
 import { cardPosition, setGuideBuyLinks } from "../../../lib/set-guide-links.mjs";
 import {
   CARD_IMAGE_CREDIT,
-  SET_REVALIDATE_SECONDS,
   cardCountLabel,
   formatUsd,
   getSetBySlug,
@@ -28,7 +27,7 @@ import {
 import { breadcrumbJsonLd, itemListJsonLd } from "../../../lib/structured-data";
 import styles from "../sets.module.css";
 
-export const revalidate = SET_REVALIDATE_SECONDS;
+export const revalidate = 86_400;
 
 export function generateStaticParams() {
   return getSetGuides().map((set) => ({ slug: set.slug }));
