@@ -165,7 +165,7 @@ export default async function BlogPostPage({ params }: { params: Promise<{ slug:
           <h1>{post.title}</h1>
           <p className="article-deck">{post.description}</p>
           <div className="article-byline">
-            <span className="x-avatar">s.</span>
+            <span className="x-avatar" aria-hidden="true">S</span>
             <span>
               By <b>{post.author}</b>
               <small>
