@@ -7,7 +7,7 @@
     "build": "npm run check && next build && node scripts/check-seo-html.mjs && node scripts/check-runtime-bundles.mjs",
     "start": "next start",
     "new-report": "node scripts/new-report.mjs",
-    "check": "npm run prepare-content && node scripts/check-project.mjs && node scripts/check-social-posts.mjs && node scripts/check-luffy.mjs && node scripts/check-blog.mjs && node scripts/check-share-cards.mjs && npm run images:check && node scripts/check-base-set-visuals.mjs && node --test scripts/record-seo.test.mjs && node scripts/check-seo.mjs",
+    "check": "npm run prepare-content && node scripts/check-project.mjs && node scripts/check-social-posts.mjs && node scripts/check-luffy.mjs && node scripts/check-blog.mjs && node scripts/check-share-cards.mjs && npm run images:check && node scripts/check-base-set-visuals.mjs && node --test scripts/record-seo.test.mjs && npm run test:automation && node scripts/check-seo.mjs",
     "typecheck": "tsc --noEmit",
     "test:analytics": "node --test scripts/google-analytics.test.mjs",
     "new-story": "node scripts/new-report.mjs",
@@ -23,7 +23,11 @@
     "test:tools": "node --test scripts/buying-cost.test.mjs scripts/ebay-sold.test.mjs scripts/population-math.test.mjs",
     "seo:check": "node scripts/check-seo.mjs && node scripts/check-seo-html.mjs",
     "seo:indexnow": "node scripts/indexnow.mjs",
-    "bundles:check": "node scripts/check-runtime-bundles.mjs"
+    "bundles:check": "node scripts/check-runtime-bundles.mjs",
+    "test:automation": "node --test scripts/automation/*.test.mjs",
+    "monitor:health": "node scripts/automation/health-check.mjs",
+    "monitor:links": "node scripts/automation/link-check.mjs",
+    "queue:x": "node scripts/automation/x-queue.mjs"
   },
   "dependencies": {
     "@vercel/analytics": "2.0.1",
