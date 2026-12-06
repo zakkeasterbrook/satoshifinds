@@ -2,9 +2,12 @@ import { SITEMAP_IDS, latestLastModified, sitemapGroupOfUrl, sitemapIndexXml } f
 import { buildSitemapEntries } from "../../lib/sitemap-entries";
 import { siteOrigin } from "../../lib/site";
 
-export const revalidate = 3600;
+// Prerendered at build, so it adds no serverless function. next.config.ts rewrites
+// /sitemap.xml to this route (Next does not serve /sitemap.xml itself once
+// generateSitemaps() splits the sitemap).
+export const dynamic = "force-static";
 
-// Sitemap index: /sitemap.xml lists /sitemap/guides.xml (guides, price guides, hubs, tools)
+// Sitemap index served at /sitemap.xml lists /sitemap/guides.xml (guides, price guides, hubs, tools)
 // and /sitemap/archive.xml (card records). A child lastmod is the newest real URL date in
 // it, and is left out when none of its URLs has one.
 export function GET() {

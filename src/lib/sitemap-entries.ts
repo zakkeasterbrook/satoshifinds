@@ -52,7 +52,8 @@ function loc(origin: string, pathname: string) {
 function entry(origin: string, pathname: string, lastModified?: Date | string) {
   const item: MetadataRoute.Sitemap[number] = { url: loc(origin, pathname) };
   const date = lastModified instanceof Date ? lastModified : parseContentDate(lastModified);
-  if (date) item.lastModified = date;
+  // A lastmod in the future is not a real modification time: leave it out.
+  if (date && date.getTime() <= Date.now()) item.lastModified = date;
   return item;
 }
 
