@@ -23,6 +23,16 @@ heroAlt: "Bar chart of 2026 prize-card sales, from a $2.44M Pokémon Snap Squirt
 
 A card the publisher gives out instead of selling. Some go to tournament winners, some to contest entrants, some to event finishers. Because they were never in packs, the count is fixed and small. That is the whole appeal, and also the risk: there are fewer genuine copies to compare a fake against.
 
+Goldin's December 5, 2026 post for the 2026 One Piece North America Flame-Flame Fruit Trophy Card, a one-of-one, shows what a trophy card looks like as a physical object (listed in the Fall Pop Culture Elite Auction; not a sold price):
+
+```x-post
+url: https://x.com/GoldinCo/status/2129229394392625327
+author: Goldin
+handle: GoldinCo
+date: 2026-12-05
+text: The power of the Flame-Flame Fruit. The rarity of a true 1/1. BID NOW on this incredible card in our Fall Pop Culture Elite Auction. The 2026 One Piece North America Flame-Flame Fruit Trophy Card (1/1) brings together one of the most iconic Devil Fruits.
+```
+
 ## Which prize cards sold for the most in 2026?
 
 ![Bar chart of 2026 prize-card sales: Pokémon Snap contest Squirtle CGC 9 $2,440,000; Pikachu Illustrator TAG 8 $1,830,012; Secret Super Battle No. 2 Trainer PSA 10 $1,586,000; One Piece Chinese World Championship Luffy trophy $713,700; Pokémon Victory Proof PSA 10 $265,100](/images/blog/trophy-prize-cards-pokemon-one-piece-records/prize-cards-never-in-a-pack-2026-sales.svg)
