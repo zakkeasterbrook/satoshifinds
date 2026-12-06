@@ -53,12 +53,12 @@ Use one tile per named product in the relevant recommendation group. Broad categ
 `npm run products:check` validates this registry and article gallery IDs. `npm run images:check` runs both the unchanged editorial-image gate and the product-photo gate; `npm run check` includes both. Partner images are allowed only through this checked registry and renderer. Remote images embedded directly in ordinary Markdown remain prohibited. Product images make ordinary browser requests to eBay's image host; the privacy page distinguishes those requests from the separately consent-loaded EPN advertisement panels.
 
 ## Credited auction-house sale photos (CEO case-by-case rule, 2026-12-05)
-This is a narrow exception to the NEVER list below, set by the CEO under the owner's delegation (basis string for the ledger: "CEO case-by-case rule under owner delegation, 2026-12-05"). Policy of record: `/workspace/satoshi-company/media-rights.md` section 7.
+This is a narrow exception to the NEVER list below, set by the CEO under the owner's delegation (ledger field `basis` must be exactly `CEO case-by-case 2026-12-05`). Policy of record: `/workspace/satoshi-company/media-rights.md` section 7. See kind `auction-credited` under The ledger below for the entry format.
 
 - Embedding an auction house's own X post (```x-post fence, rendered by X, never rehosted) is fine anywhere.
 - A credited auction-house sale photo may be committed only if it shows the exact copy discussed, we hold no owned or licensed photo of it, the caption reads "Photo: <House>" and links to the lot page, and it is logged in `data/image-rights.json` and the media rights log. At most 1 to 2 per article, never decorative, removed immediately on request.
 - Never eBay listing photos, PSA/CGC cert scans or publisher scans.
-- Not yet enforceable in the build: `scripts/check-image-rights.mjs` still rejects third-party entries sourced from Goldin or Heritage and only knows the kinds third-party, original and owner-scan. A Web Dev change (a new kind for credited auction photos) must land before the first such photo is committed.
+- Enforceable in the build as ledger kind `auction-credited`. Third-party entries sourced from Goldin, Heritage or another auction house are still rejected; use `auction-credited` instead. At most two such photos per post.
 
 ## NEVER, whatever the pressure
 - Bulbapedia / Bulbagarden Archives (CC BY-NC-SA: non-commercial, and the files are mostly non-free card art).
