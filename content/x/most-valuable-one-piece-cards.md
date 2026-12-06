@@ -26,7 +26,7 @@ https://satoshifinds.org/blog/most-valuable-one-piece-cards
 ```
 Top PSA 10 One Piece pack cards, eBay medians to Dec 4, 2026:
 1. Luffy OP13-118 red: $32,000
-2. Roger OP09-118 gold: $17,000
+2. Roger OP09-118 Super Parallel ("gold manga"): $17,000
 3. Luffy OP05-119 manga: $15,000
 4. Shanks OP01-120 manga: $4,863
 5. Chopper EB01-006 (PRB-01): $4,600 🧵

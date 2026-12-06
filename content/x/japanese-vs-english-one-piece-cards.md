@@ -13,7 +13,7 @@ Angle: Collecting: two languages, one card, two markets. Graded prices show wher
 ```
 Same One Piece card. Same PSA 10 grade.
 
-Gol D. Roger manga, English: $17,000
+Gol.D.Roger Super Parallel ("gold manga"), English: $17,000
 Japanese: $5,649
 
 Across six chase cards, a PSA 10 Japanese copy sold for 29% to 74% of the English one. Why the gap is widest in PSA 10:
@@ -26,7 +26,7 @@ https://satoshifinds.org/blog/japanese-vs-english-one-piece-cards
 1/
 ```
 PSA 10 eBay medians to Dec 4, 2026, English vs Japanese:
-Roger OP09-118: $17,000 vs $5,649
+Roger OP09-118 Super Parallel: $17,000 vs $5,649
 Luffy OP05-119: $15,000 vs $6,300
 Shanks OP01-120: $4,863 vs $1,404
 Zoro OP06-118: $3,831 vs $2,055 🧵
