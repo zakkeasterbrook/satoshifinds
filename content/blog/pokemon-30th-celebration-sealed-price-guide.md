@@ -206,7 +206,7 @@ For reading sold listings yourself, see [how to value Pokémon cards with eBay s
 - **Pull rates.** We found no official pull-rate table, so this guide makes no claim about what a box contains beyond its listed contents.
 - **Photos.** We have no rights-cleared photo of these boxes yet, so this guide uses official @PokemonTCG posts and original charts. The physical seal checks come from Pokémon's support page and hobby sources, not our own testing.
 
-For sealed prices on an earlier special set, see our [Prismatic Evolutions sealed price guide](/blog/prismatic-evolutions-sealed-price-guide).
+For sealed prices on an earlier special set, see our [Prismatic Evolutions sealed price guide](/blog/prismatic-evolutions-sealed-price-guide). For the singles from these boxes, see our guides to the [Classic Collection Lugia and Charizard](/blog/30th-celebration-classic-collection-lugia-charizard-price-guide) and the [Umbreon ex 110 promo and Mew ex 152/128](/blog/umbreon-ex-110-mew-ex-152-price-guide).
 
 ## Sources
 

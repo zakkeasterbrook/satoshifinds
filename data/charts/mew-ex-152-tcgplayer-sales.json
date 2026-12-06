@@ -1,0 +1,53 @@
+{
+ "post": "umbreon-ex-110-mew-ex-152-price-guide",
+ "name": "mew-ex-152-tcgplayer-sales",
+ "type": "line",
+ "title": "Mew ex 152/128: TCGplayer sales, Sep to Dec 2026",
+ "subtitle": "TCGplayer sales as listed by PriceCharting (one sale per point), read Dec 6, 2026.",
+ "unit": "usd",
+ "points": [
+  {
+   "x": "Sep 17",
+   "y": 249.99
+  },
+  {
+   "x": "Sep 27",
+   "y": 153.8
+  },
+  {
+   "x": "Oct 7",
+   "y": 79.99
+  },
+  {
+   "x": "Oct 17",
+   "y": 90.65
+  },
+  {
+   "x": "Oct 27",
+   "y": 82.16
+  },
+  {
+   "x": "Nov 6",
+   "y": 63.0
+  },
+  {
+   "x": "Nov 16",
+   "y": 60.0
+  },
+  {
+   "x": "Nov 26",
+   "y": 57.89
+  },
+  {
+   "x": "Dec 1",
+   "y": 77.99
+  }
+ ],
+ "source": "Source: TCGplayer sale rows on PriceCharting, pricecharting.com/game/pokemon-30th-celebration/mew-ex-152",
+ "note": "Down 68.8% from Sep 17 to Dec 1, 2026; up 34.7% from the Nov 26 low. Not a forecast.",
+ "alt": "Line chart of Mew ex 152/128 TCGplayer sales: $249.99 Sep 17, $153.80 Sep 27, $79.99 Oct 7, $90.65 Oct 17, $82.16 Oct 27, $63 Nov 6, $60 Nov 16, $57.89 Nov 26, $77.99 Dec 1, 2026.",
+ "caption": "Original chart by Satoshi Finds, drawn from the dated sales listed in this article.",
+ "data_sources": [
+  "https://www.pricecharting.com/game/pokemon-30th-celebration/mew-ex-152"
+ ]
+}

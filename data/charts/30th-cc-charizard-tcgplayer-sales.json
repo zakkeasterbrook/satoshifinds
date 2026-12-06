@@ -1,0 +1,49 @@
+{
+ "post": "30th-celebration-classic-collection-lugia-charizard-price-guide",
+ "name": "30th-cc-charizard-tcgplayer-sales",
+ "type": "line",
+ "title": "30th Celebration Classic Collection Charizard: TCGplayer sales, Sep to Dec 2026",
+ "subtitle": "TCGplayer sales as listed by PriceCharting (one sale per point), read Dec 6, 2026.",
+ "unit": "usd",
+ "points": [
+  {
+   "x": "Sep 20",
+   "y": 164.99
+  },
+  {
+   "x": "Sep 27",
+   "y": 206.74
+  },
+  {
+   "x": "Oct 10",
+   "y": 141.99
+  },
+  {
+   "x": "Oct 20",
+   "y": 175.0
+  },
+  {
+   "x": "Nov 3",
+   "y": 145.95
+  },
+  {
+   "x": "Nov 14",
+   "y": 110.85
+  },
+  {
+   "x": "Nov 29",
+   "y": 99.99
+  },
+  {
+   "x": "Dec 4",
+   "y": 149.99
+  }
+ ],
+ "source": "Source: TCGplayer sale rows on PriceCharting, pricecharting.com/game/pokemon-30th-celebration/charizard-4",
+ "note": "Down 9.1% from Sep 20 to Dec 4, 2026; up 50.0% from the Nov 29 low. Not a forecast.",
+ "alt": "Line chart of 30th Celebration Classic Collection Charizard TCGplayer sales: $164.99 Sep 20, $206.74 Sep 27, $141.99 Oct 10, $175 Oct 20, $145.95 Nov 3, $110.85 Nov 14, $99.99 Nov 29, $149.99 Dec 4, 2026.",
+ "caption": "Original chart by Satoshi Finds, drawn from the dated sales listed in this article.",
+ "data_sources": [
+  "https://www.pricecharting.com/game/pokemon-30th-celebration/charizard-4"
+ ]
+}

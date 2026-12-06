@@ -1,0 +1,53 @@
+{
+ "post": "destined-rivals-sealed-team-rockets-mewtwo-ex-price-guide",
+ "name": "team-rockets-mewtwo-ex-231-tcgplayer-sales",
+ "type": "line",
+ "title": "Team Rocket's Mewtwo ex 231/182: TCGplayer sales, Sep to Dec 2026",
+ "subtitle": "TCGplayer sales as listed by PriceCharting (one sale per point), read Dec 6, 2026. Two $194 sales on Nov 4–5 are left out as outliers.",
+ "unit": "usd",
+ "points": [
+  {
+   "x": "Sep 26",
+   "y": 385.0
+  },
+  {
+   "x": "Oct 7",
+   "y": 384.95
+  },
+  {
+   "x": "Oct 20",
+   "y": 320.0
+  },
+  {
+   "x": "Oct 31",
+   "y": 311.99
+  },
+  {
+   "x": "Nov 10",
+   "y": 287.99
+  },
+  {
+   "x": "Nov 14",
+   "y": 280.25
+  },
+  {
+   "x": "Nov 20",
+   "y": 271.99
+  },
+  {
+   "x": "Nov 30",
+   "y": 334.74
+  },
+  {
+   "x": "Dec 6",
+   "y": 310.0
+  }
+ ],
+ "source": "Source: TCGplayer sale rows on PriceCharting, pricecharting.com/game/pokemon-destined-rivals/team-rocket's-mewtwo-ex-231",
+ "note": "Down 19.5% from Sep 26 to Dec 6, 2026. Not a forecast.",
+ "alt": "Line chart of Team Rocket's Mewtwo ex 231/182 TCGplayer sales: $385 Sep 26, $384.95 Oct 7, $320 Oct 20, $311.99 Oct 31, $287.99 Nov 10, $280.25 Nov 14, $271.99 Nov 20, $334.74 Nov 30, $310 Dec 6, 2026.",
+ "caption": "Original chart by Satoshi Finds, drawn from the dated sales listed in this article.",
+ "data_sources": [
+  "https://www.pricecharting.com/game/pokemon-destined-rivals/team-rocket's-mewtwo-ex-231"
+ ]
+}

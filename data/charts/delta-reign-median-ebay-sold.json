@@ -1,0 +1,42 @@
+{
+ "post": "delta-reign-sealed-mega-rayquaza-ex-price-guide",
+ "name": "delta-reign-median-ebay-sold",
+ "type": "bar",
+ "png": true,
+ "title": "Delta Reign: median eBay sold, early December 2026",
+ "subtitle": "eBay sales listed by PriceCharting, read Dec 6, 2026. Single sealed units and ungraded cards only.",
+ "unit": "usd",
+ "bars": [
+  {
+   "label": "Mega Rayquaza ex 138",
+   "sublabel": "ungraded, 24 sales, Dec 4–6",
+   "value": 280,
+   "highlight": true
+  },
+  {
+   "label": "Booster Box",
+   "sublabel": "27 sales, Dec 1–4",
+   "value": 187.95
+  },
+  {
+   "label": "Elite Trainer Box",
+   "sublabel": "27 sales, Dec 3–5",
+   "value": 74.2
+  },
+  {
+   "label": "Booster Bundle",
+   "sublabel": "30 sales, Dec 2–6",
+   "value": 31.33
+  }
+ ],
+ "source": "Source: eBay sold rows on PriceCharting (Delta Reign pages), read Dec 6, 2026. Medians are Satoshi Finds arithmetic.",
+ "note": "Two-box lots and part-filled displays removed.",
+ "alt": "Bar chart of median eBay sold prices read December 6, 2026: Mega Rayquaza ex 138/103 ungraded $280 (24 sales), Delta Reign Booster Box $187.95 (27 sales), Elite Trainer Box $74.20 (27 sales), Booster Bundle $31.33 (30 sales).",
+ "caption": "Original chart by Satoshi Finds, drawn from the dated sales listed in this article.",
+ "data_sources": [
+  "https://www.pricecharting.com/game/pokemon-delta-reign/mega-rayquaza-ex-138",
+  "https://www.pricecharting.com/game/pokemon-delta-reign/booster-box",
+  "https://www.pricecharting.com/game/pokemon-delta-reign/elite-trainer-box",
+  "https://www.pricecharting.com/game/pokemon-delta-reign/booster-bundle"
+ ]
+}

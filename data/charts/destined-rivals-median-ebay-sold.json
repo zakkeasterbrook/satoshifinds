@@ -1,0 +1,42 @@
+{
+ "post": "destined-rivals-sealed-team-rockets-mewtwo-ex-price-guide",
+ "name": "destined-rivals-median-ebay-sold",
+ "type": "bar",
+ "png": true,
+ "title": "Destined Rivals: median eBay sold, early December 2026",
+ "subtitle": "eBay sales listed by PriceCharting, read Dec 6, 2026. Single sealed units and ungraded cards only.",
+ "unit": "usd",
+ "bars": [
+  {
+   "label": "Booster Box",
+   "sublabel": "22 sales, Dec 3–6",
+   "value": 349.99,
+   "highlight": true
+  },
+  {
+   "label": "Team Rocket's Mewtwo ex",
+   "sublabel": "231/182 ungraded, 25 sales, Nov 25–Dec 6",
+   "value": 310
+  },
+  {
+   "label": "Elite Trainer Box",
+   "sublabel": "25 sales, Dec 5–6",
+   "value": 110.4
+  },
+  {
+   "label": "Booster Bundle",
+   "sublabel": "27 sales, Nov 30–Dec 6",
+   "value": 51.99
+  }
+ ],
+ "source": "Source: eBay sold rows on PriceCharting (Destined Rivals pages), read Dec 6, 2026. Medians are Satoshi Finds arithmetic.",
+ "note": "Boxes sold in acrylic cases and played cards removed.",
+ "alt": "Bar chart of median eBay sold prices read December 6, 2026: Destined Rivals Booster Box $349.99 (22 sales), Team Rocket's Mewtwo ex 231/182 ungraded $310 (25 sales), Elite Trainer Box $110.40 (25 sales), Booster Bundle $51.99 (27 sales).",
+ "caption": "Original chart by Satoshi Finds, drawn from the dated sales listed in this article.",
+ "data_sources": [
+  "https://www.pricecharting.com/game/pokemon-destined-rivals/booster-box",
+  "https://www.pricecharting.com/game/pokemon-destined-rivals/team-rocket's-mewtwo-ex-231",
+  "https://www.pricecharting.com/game/pokemon-destined-rivals/elite-trainer-box",
+  "https://www.pricecharting.com/game/pokemon-destined-rivals/booster-bundle"
+ ]
+}

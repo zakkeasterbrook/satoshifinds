@@ -1,0 +1,53 @@
+{
+ "post": "30th-celebration-classic-collection-lugia-charizard-price-guide",
+ "name": "30th-cc-lugia-tcgplayer-sales",
+ "type": "line",
+ "title": "30th Celebration Classic Collection Lugia: TCGplayer sales, Sep to Dec 2026",
+ "subtitle": "TCGplayer sales as listed by PriceCharting (one sale per point), read Dec 6, 2026.",
+ "unit": "usd",
+ "points": [
+  {
+   "x": "Sep 22",
+   "y": 215.0
+  },
+  {
+   "x": "Sep 28",
+   "y": 420.0
+  },
+  {
+   "x": "Oct 8",
+   "y": 198.49
+  },
+  {
+   "x": "Oct 20",
+   "y": 199.78
+  },
+  {
+   "x": "Oct 30",
+   "y": 169.99
+  },
+  {
+   "x": "Nov 9",
+   "y": 135.63
+  },
+  {
+   "x": "Nov 19",
+   "y": 114.14
+  },
+  {
+   "x": "Nov 29",
+   "y": 151.27
+  },
+  {
+   "x": "Dec 4",
+   "y": 142.19
+  }
+ ],
+ "source": "Source: TCGplayer sale rows on PriceCharting, pricecharting.com/game/pokemon-30th-celebration/lugia-149",
+ "note": "Down 33.9% from Sep 22 to Dec 4, 2026; up 24.6% from the Nov 19 low. Not a forecast.",
+ "alt": "Line chart of 30th Celebration Classic Collection Lugia TCGplayer sales: $215 Sep 22, $420 Sep 28, $198.49 Oct 8, $199.78 Oct 20, $169.99 Oct 30, $135.63 Nov 9, $114.14 Nov 19, $151.27 Nov 29, $142.19 Dec 4, 2026.",
+ "caption": "Original chart by Satoshi Finds, drawn from the dated sales listed in this article.",
+ "data_sources": [
+  "https://www.pricecharting.com/game/pokemon-30th-celebration/lugia-149"
+ ]
+}

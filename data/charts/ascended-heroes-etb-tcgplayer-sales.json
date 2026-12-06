@@ -1,0 +1,53 @@
+{
+ "post": "ascended-heroes-sealed-price-guide",
+ "name": "ascended-heroes-etb-tcgplayer-sales",
+ "type": "line",
+ "title": "Ascended Heroes Elite Trainer Box: TCGplayer sales, Jul to Dec 2026",
+ "subtitle": "TCGplayer sales as listed by PriceCharting (one sale per point), read Dec 6, 2026.",
+ "unit": "usd",
+ "points": [
+  {
+   "x": "Jul 12",
+   "y": 171.0
+  },
+  {
+   "x": "Aug 6",
+   "y": 178.99
+  },
+  {
+   "x": "Aug 26",
+   "y": 158.0
+  },
+  {
+   "x": "Sep 15",
+   "y": 152.0
+  },
+  {
+   "x": "Oct 5",
+   "y": 154.0
+  },
+  {
+   "x": "Oct 20",
+   "y": 129.99
+  },
+  {
+   "x": "Oct 25",
+   "y": 120.0
+  },
+  {
+   "x": "Nov 14",
+   "y": 129.97
+  },
+  {
+   "x": "Dec 4",
+   "y": 127.99
+  }
+ ],
+ "source": "Source: TCGplayer sale rows on PriceCharting, pricecharting.com/game/pokemon-ascended-heroes/elite-trainer-box",
+ "note": "Down 25.2% from Jul 12 to Dec 4, 2026; within $120–$130 since Oct 25. Not a forecast.",
+ "alt": "Line chart of Ascended Heroes Elite Trainer Box TCGplayer sales: $171 Jul 12, $178.99 Aug 6, $158 Aug 26, $152 Sep 15, $154 Oct 5, $129.99 Oct 20, $120 Oct 25, $129.97 Nov 14, $127.99 Dec 4, 2026.",
+ "caption": "Original chart by Satoshi Finds, drawn from the dated sales listed in this article.",
+ "data_sources": [
+  "https://www.pricecharting.com/game/pokemon-ascended-heroes/elite-trainer-box"
+ ]
+}

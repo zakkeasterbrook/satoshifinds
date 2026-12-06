@@ -1,0 +1,44 @@
+{
+ "post": "delta-reign-sealed-mega-rayquaza-ex-price-guide",
+ "name": "delta-reign-launch-to-dec-4-change",
+ "type": "bar",
+ "title": "Delta Reign: change in TCGplayer sale price since launch day",
+ "subtitle": "One TCGplayer sale on Nov 6 vs one on Dec 4, 2026, as listed by PriceCharting.",
+ "unit": "pct",
+ "bars": [
+  {
+   "label": "Elite Trainer Box",
+   "sublabel": "$103.47 → $76.99",
+   "value": 25.6,
+   "highlight": false
+  },
+  {
+   "label": "Booster Bundle",
+   "sublabel": "$54.87 → $41.94",
+   "value": 23.6,
+   "highlight": false
+  },
+  {
+   "label": "Booster Box",
+   "sublabel": "$223 → $191.94",
+   "value": 13.9,
+   "highlight": false
+  },
+  {
+   "label": "Mega Rayquaza ex 138",
+   "sublabel": "$448.40 → $278.69",
+   "value": 37.8,
+   "highlight": true
+  }
+ ],
+ "source": "Source: TCGplayer sale rows on PriceCharting (Delta Reign ETB, Booster Bundle, Booster Box and Mega Rayquaza ex 138 pages), read Dec 6, 2026.",
+ "note": "Bars show the size of the drop. Not a forecast.",
+ "alt": "Bar chart of drops in TCGplayer sale price from November 6 to December 4, 2026: Elite Trainer Box down 25.6% ($103.47 to $76.99); Booster Bundle down 23.6% ($54.87 to $41.94); Booster Box down 13.9% ($223 to $191.94); Mega Rayquaza ex 138 down 37.8% ($448.40 to $278.69).",
+ "caption": "Original chart by Satoshi Finds, drawn from the dated sales listed in this article.",
+ "data_sources": [
+  "https://www.pricecharting.com/game/pokemon-delta-reign/elite-trainer-box",
+  "https://www.pricecharting.com/game/pokemon-delta-reign/booster-bundle",
+  "https://www.pricecharting.com/game/pokemon-delta-reign/booster-box",
+  "https://www.pricecharting.com/game/pokemon-delta-reign/mega-rayquaza-ex-138"
+ ]
+}

@@ -1,0 +1,40 @@
+{
+ "post": "umbreon-ex-110-mew-ex-152-price-guide",
+ "name": "umbreon-mew-raw-vs-psa-10",
+ "type": "bar",
+ "png": true,
+ "title": "Umbreon ex 110 and Mew ex 152: median eBay sold",
+ "subtitle": "Ungraded and PSA 10, eBay sales listed by PriceCharting, read Dec 6, 2026.",
+ "unit": "usd",
+ "bars": [
+  {
+   "label": "Umbreon ex PSA 10",
+   "sublabel": "26 sales, Dec 2–5",
+   "value": 447.5,
+   "highlight": true
+  },
+  {
+   "label": "Mew ex PSA 10",
+   "sublabel": "25 sales, Dec 2–6",
+   "value": 355
+  },
+  {
+   "label": "Mew ex ungraded",
+   "sublabel": "25 sales, Dec 5–6",
+   "value": 70.14
+  },
+  {
+   "label": "Umbreon ex ungraded",
+   "sublabel": "26 sales, Dec 4–6",
+   "value": 69.48
+  }
+ ],
+ "source": "Source: eBay sold rows on PriceCharting (Umbreon ex 110 and Mew ex 152 pages), read Dec 6, 2026. Medians are Satoshi Finds arithmetic.",
+ "note": "Graded, played and multi-card listings removed from the ungraded rows.",
+ "alt": "Bar chart of median eBay sold prices read December 6, 2026: Umbreon ex 110 PSA 10 $447.50 (26 sales), Mew ex 152 PSA 10 $355 (25 sales), Mew ex ungraded $70.14 (25 sales), Umbreon ex ungraded $69.48 (26 sales).",
+ "caption": "Original chart by Satoshi Finds, drawn from the dated sales listed in this article.",
+ "data_sources": [
+  "https://www.pricecharting.com/game/pokemon-promo/umbreon-ex-110",
+  "https://www.pricecharting.com/game/pokemon-30th-celebration/mew-ex-152"
+ ]
+}

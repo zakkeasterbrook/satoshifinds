@@ -1,0 +1,69 @@
+{
+ "post": "destined-rivals-sealed-team-rockets-mewtwo-ex-price-guide",
+ "name": "destined-rivals-etb-monthly",
+ "type": "line",
+ "title": "Destined Rivals Elite Trainer Box: PriceCharting monthly price, Nov 2025 to Dec 2026",
+ "subtitle": "PriceCharting's monthly figure for a sealed ETB, read Dec 6, 2026 (December is month to date).",
+ "unit": "usd",
+ "points": [
+  {
+   "x": "Nov 2025",
+   "y": 119.98
+  },
+  {
+   "x": "Jan 2026",
+   "y": 140.07
+  },
+  {
+   "x": "Feb 2026",
+   "y": 185.0
+  },
+  {
+   "x": "Mar 2026",
+   "y": 213.69
+  },
+  {
+   "x": "Apr 2026",
+   "y": 214.99
+  },
+  {
+   "x": "May 2026",
+   "y": 189.7
+  },
+  {
+   "x": "Jun 2026",
+   "y": 187.29
+  },
+  {
+   "x": "Jul 2026",
+   "y": 145.0
+  },
+  {
+   "x": "Aug 2026",
+   "y": 130.88
+  },
+  {
+   "x": "Sep 2026",
+   "y": 110.0
+  },
+  {
+   "x": "Oct 2026",
+   "y": 110.99
+  },
+  {
+   "x": "Nov 2026",
+   "y": 103.93
+  },
+  {
+   "x": "Dec 2026",
+   "y": 110.65
+  }
+ ],
+ "source": "Source: PriceCharting chart data, pricecharting.com/game/pokemon-destined-rivals/elite-trainer-box",
+ "note": "Down 48.5% from the April 2026 peak to December 2026 (month to date). Not a forecast.",
+ "alt": "Line chart of Destined Rivals Elite Trainer Box PriceCharting monthly ungraded prices: $119.98 Nov 2025, $140.07 Jan 2026, $185 Feb 2026, $213.69 Mar 2026, $214.99 Apr 2026, $189.70 May 2026, $187.29 Jun 2026, $145 Jul 2026, $130.88 Aug 2026, $110 Sep 2026, $110.99 Oct 2026, $103.93 Nov 2026, $110.65 Dec 2026.",
+ "caption": "Original chart by Satoshi Finds, drawn from the dated sales listed in this article.",
+ "data_sources": [
+  "https://www.pricecharting.com/game/pokemon-destined-rivals/elite-trainer-box"
+ ]
+}
