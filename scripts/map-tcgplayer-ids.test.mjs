@@ -108,3 +108,25 @@ test("insertEbayBuyProductId adds a quoted numeric id under ebayBuy", () => {
   const twice = insertEbayBuyProductId(once, "246723");
   assert.equal((twice.match(/tcgplayerProductId/g) || []).length, 1);
 });
+
+test("namesMatch accepts Impostor/Imposter and trainer-prefixed names", () => {
+  assert.equal(namesMatch("Impostor Professor Oak", "Imposter Professor Oak"), true);
+  assert.equal(namesMatch("Pikachu", "Lt. Surge's Pikachu"), true);
+  assert.equal(namesMatch("Charizard", "Dark Charizard"), false);
+});
+
+test("classifyPikachuRecord ignores 1st and years when reading a printed number", () => {
+  const siblings = [
+    { id: "P056", title: "Base · 1st / RED cheeks", language: "EN", kind: "TCG set", note: "", variants: ["1st Edition red cheeks"] },
+    { id: "P061", title: "Base · UNLIMITED / yellow", language: "EN", kind: "TCG set", note: "Stocks: semi-glossy, matte, and matte with glossier borders.", variants: ["Unlimited yellow cheeks"] },
+    { id: "P099", title: "Base · 1999–2000 copyright", language: "EN", kind: "TCG set", note: "", variants: ["Unlimited"] },
+    { id: "P108", title: "Neo Genesis · 1st 70/111", language: "EN", kind: "TCG set", note: "1st Edition", variants: ["1st Edition"] },
+    { id: "P109", title: "Neo Genesis · Unlimited", language: "EN", kind: "TCG set", note: "Unlimited print start may extend into 2001; in-2000 issue unproven.", variants: ["Unlimited"] },
+  ];
+  const unlimitedBase = classifyPikachuRecord(siblings[1], siblings);
+  assert.equal(unlimitedBase.action, "map");
+  assert.equal(unlimitedBase.pokemontcgId, "base1-58");
+  const unlimitedNeo = classifyPikachuRecord(siblings[4], siblings);
+  assert.equal(unlimitedNeo.action, "map");
+  assert.equal(unlimitedNeo.pokemontcgId, "neo1-70");
+});

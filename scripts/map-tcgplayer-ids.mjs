@@ -135,12 +135,15 @@ export function extractProductIdFromTcgplayerUrl(value) {
 }
 
 export function namesMatch(cardName, productName) {
-  const card = normalizeName(cardName);
-  const product = normalizeName(productName);
+  const card = normalizeName(String(cardName || "").replace(/\bimpostor\b/gi, "imposter"));
+  const product = normalizeName(String(productName || "").replace(/\bimpostor\b/gi, "imposter"));
   if (!card || !product) return false;
   if (product === card) return true;
   // "Umbreon VMAX (Alternate Art Secret)" starts with the card name.
   if (product.startsWith(`${card} `)) return true;
+  // "Lt. Surge's Pikachu" still matches a Pikachu record when set and number agree.
+  // "Dark Charizard" is a different card and must not match Charizard.
+  if (product.endsWith(` ${card}`) && /['\u2019]s\s+/i.test(productName)) return true;
   return false;
 }
 
@@ -265,10 +268,15 @@ export function classifyPikachuRecord(card, siblings = []) {
   const setKey = detectSetKey(card.title);
   if (!setKey) return { action: "search", reason: "could not identify a pokemontcg.io set from the title" };
   const setId = POKEMONTCG_SET_IDS[setKey];
-  let printed = parsePrintedNumber(card.title) || parsePrintedNumber(card.note);
+  // Only N/M printed numbers. Bare digits catch "1st", "1999", and "2001" in notes.
+  const printedForm = (value) => {
+    const parsed = parsePrintedNumber(value);
+    return parsed && parsed.printed ? parsed : null;
+  };
+  let printed = printedForm(card.title) || printedForm(card.note);
   if (!printed && siblings.length) {
-    const sibling = siblings.find((other) => other.id !== card.id && detectSetKey(other.title) === setKey && parsePrintedNumber(other.title));
-    if (sibling) printed = parsePrintedNumber(sibling.title);
+    const sibling = siblings.find((other) => other.id !== card.id && detectSetKey(other.title) === setKey && printedForm(other.title));
+    if (sibling) printed = printedForm(sibling.title);
   }
   if (!printed && setId === "base1") printed = parsePrintedNumber("58/102");
   if (!printed) return { action: "search", reason: "no printed number on the unlimited record" };
@@ -342,13 +350,15 @@ function curl(args, { retries = 4 } = {}) {
   throw lastError;
 }
 
-function curlStatus(url, extraArgs = []) {
+function curlStatus(url, extraArgs = [], options = {}) {
+  const timeout = String(options.timeout ?? 8);
+  const retries = options.retries ?? 2;
   let last = { status: "000", body: "", headers: "" };
-  for (let attempt = 0; attempt < 4; attempt += 1) {
+  for (let attempt = 0; attempt < retries; attempt += 1) {
     try {
       const raw = execFileSync(
         "curl",
-        ["-sS", "--max-time", "20", "-D", "-", "-o", "-", "-w", "\n__HTTP_STATUS__:%{http_code}", ...extraArgs, url],
+        ["-sS", "--max-time", timeout, "-D", "-", "-o", "-", "-w", "\n__HTTP_STATUS__:%{http_code}", ...extraArgs, url],
         { encoding: "utf8", maxBuffer: 20 * 1024 * 1024 },
       );
       const splitAt = raw.lastIndexOf("\n__HTTP_STATUS__:");
@@ -360,13 +370,13 @@ function curlStatus(url, extraArgs = []) {
       const body = altEnd === -1 ? "" : headAndBody.slice(altEnd).replace(/^\r?\n\r?\n/, "");
       last = { status, body, headers };
       if (status.startsWith("5") || status === "000") {
-        Atomics.wait(new Int32Array(new SharedArrayBuffer(4)), 0, 0, 500 * 2 ** attempt);
+        Atomics.wait(new Int32Array(new SharedArrayBuffer(4)), 0, 0, 250 * 2 ** attempt);
         continue;
       }
       return last;
     } catch (error) {
       last = { status: "000", body: "", headers: String(error.stderr || error.message || error) };
-      Atomics.wait(new Int32Array(new SharedArrayBuffer(4)), 0, 0, 500 * 2 ** attempt);
+      Atomics.wait(new Int32Array(new SharedArrayBuffer(4)), 0, 0, 250 * 2 ** attempt);
     }
   }
   return last;
@@ -379,7 +389,7 @@ function headerValue(headers, name) {
 
 export function resolveProductIdFromRedirect(pokemontcgId, request = curlStatus) {
   const url = `${PRICES_REDIRECTOR}/${encodeURIComponent(pokemontcgId)}`;
-  const response = request(url, ["-I"]);
+  const response = request(url, ["-I"], { timeout: 8, retries: 1 });
   const location = headerValue(response.headers, "location");
   const id = extractProductIdFromLocation(location);
   return { url, status: response.status, location, productId: id };
@@ -547,15 +557,13 @@ export function mapTarget(target, cache, deps = {}) {
     };
   }
   loadGroups(cache, request);
-  const redirect = resolve(target.pokemontcgId);
-  if (!redirect.productId) {
-    return {
-      ...target,
-      result: "search",
-      productId: null,
-      detail: `prices.pokemontcg.io did not redirect to a numeric product id (HTTP ${redirect.status || "n/a"})`,
-      redirect,
-    };
+  if (!cache.redirects) cache.redirects = new Map();
+  let redirect = cache.redirects.get(target.pokemontcgId) || { status: "skipped", productId: null, location: "" };
+  // Redirects can hang for the full curl timeout, so they run only when
+  // requested (sample confirmation) or when a previous call cached one.
+  if (cache.verifyRedirects && !cache.redirects.has(target.pokemontcgId)) {
+    redirect = resolve(target.pokemontcgId);
+    cache.redirects.set(target.pokemontcgId, redirect);
   }
   const catalog = loadCatalog(cache, target.setId, request);
   const expected = {
@@ -566,7 +574,37 @@ export function mapTarget(target, cache, deps = {}) {
     variant: target.variant || "unlimited",
   };
   const match = findCatalogProduct(catalog, expected);
-  if (!match) {
+  if (match) {
+    if (redirect.productId && String(match.productId) !== String(redirect.productId)) {
+      return {
+        ...target,
+        result: "search",
+        productId: null,
+        resolvedId: redirect.productId,
+        catalogId: String(match.productId),
+        detail: `mismatch: prices redirect is ${redirect.productId}, catalog match is ${match.productId} (${match.name})`,
+        redirect,
+        catalogName: match.name,
+      };
+    }
+    const via = redirect.productId
+      ? "redirect and catalog"
+      : redirect.status && redirect.status !== "skipped"
+        ? `catalog; prices redirect HTTP ${redirect.status}`
+        : "catalog";
+    return {
+      ...target,
+      result: "exact",
+      productId: String(match.productId),
+      catalogName: match.name,
+      catalogNumber: productNumber(match),
+      catalogGroup: match.groupName,
+      catalogUrl: match.url,
+      detail: `verified ${match.name} ${productNumber(match)} in ${match.groupName} (${via})`,
+      redirect,
+    };
+  }
+  if (redirect.productId) {
     return {
       ...target,
       result: "search",
@@ -576,27 +614,11 @@ export function mapTarget(target, cache, deps = {}) {
       redirect,
     };
   }
-  if (String(match.productId) !== String(redirect.productId)) {
-    return {
-      ...target,
-      result: "search",
-      productId: null,
-      resolvedId: redirect.productId,
-      catalogId: String(match.productId),
-      detail: `mismatch: prices redirect is ${redirect.productId}, catalog match is ${match.productId} (${match.name})`,
-      redirect,
-      catalogName: match.name,
-    };
-  }
   return {
     ...target,
-    result: "exact",
-    productId: String(match.productId),
-    catalogName: match.name,
-    catalogNumber: productNumber(match),
-    catalogGroup: match.groupName,
-    catalogUrl: match.url,
-    detail: `verified ${match.name} ${productNumber(match)} in ${match.groupName}`,
+    result: "search",
+    productId: null,
+    detail: `no clear catalog match; prices.pokemontcg.io HTTP ${redirect.status || "n/a"}`,
     redirect,
   };
 }
@@ -649,6 +671,56 @@ function applyWrites(root, results) {
     }
   }
   return changed;
+}
+
+
+function confirmSampleRedirects(results, cache, deps = {}) {
+  const request = deps.request || curlStatus;
+  const resolve = deps.resolve || ((id) => resolveProductIdFromRedirect(id, request));
+  const exact = results.filter((row) => row.result === "exact" && row.pokemontcgId && row.productId);
+  const seenSets = new Set();
+  const sample = [];
+  for (const row of exact) {
+    const take = row.kind === "article" || row.kind === "pikachu-record" || !seenSets.has(row.setId);
+    if (take) {
+      sample.push(row);
+      if (row.setId) seenSets.add(row.setId);
+    }
+  }
+  // Always try the known hard cases, even if they stayed on search.
+  const hard = ["swsh7-215", "base1-4", "base1-8", "base1-73", "base1-58", "base3-38"];
+  for (const row of results) {
+    if (hard.includes(row.pokemontcgId) && !sample.some((item) => item.pokemontcgId === row.pokemontcgId)) {
+      sample.push(row);
+    }
+  }
+  process.stderr.write(`confirming ${sample.length} sample redirects\n`);
+  cache.verifyRedirects = true;
+  for (const row of sample) {
+    if (!row.pokemontcgId) continue;
+    let redirect = cache.redirects.get(row.pokemontcgId);
+    if (!redirect || redirect.status === "skipped") {
+      redirect = resolve(row.pokemontcgId);
+      cache.redirects.set(row.pokemontcgId, redirect);
+    }
+    row.redirect = redirect;
+    if (!redirect.productId) {
+      if (row.result === "exact") {
+        row.detail = `${row.detail}; sample redirect HTTP ${redirect.status || "n/a"} (catalog id kept)`;
+      }
+      continue;
+    }
+    if (row.productId && String(row.productId) !== String(redirect.productId)) {
+      row.result = "search";
+      row.resolvedId = redirect.productId;
+      row.catalogId = row.productId;
+      row.detail = `mismatch: prices redirect is ${redirect.productId}, catalog match is ${row.productId}`;
+      row.productId = null;
+    } else if (row.result === "exact") {
+      row.detail = row.detail.replace(/\(catalog; prices redirect HTTP[^)]+\)/, "(redirect and catalog)");
+      if (!row.detail.includes("redirect")) row.detail += " (redirect confirmed)";
+    }
+  }
 }
 
 export function summarize(results, apiStatus) {
@@ -738,6 +810,7 @@ export function renderMarkdownReport(summary) {
     "",
     "- The Base Set product ids are the primary TCGplayer “Base Set” group (unlimited / shadowed holos and uncommons), which is what pokemontcg.io’s redirector points at. **1st Edition** and **Shadowless** Charizard (and the rest of that set) are separate TCGplayer products/groups, so the first-edition museum, shopping directory and 1st Edition / Shadowless Pikachu archive records stay on search rather than inherit the unlimited product id.",
     "- Sealed products (for example a Prismatic Evolutions Elite Trainer Box) and non-Pokémon buy boxes stay on search: the cards API does not give a single unambiguous product id when exclusives or other SKUs exist.",
+    "- Base Set Machamp 8/102 is left on search. prices.pokemontcg.io redirects to product 42425 (`/pokemon-base-set-machamp`), but that product is missing from the TCGplayer catalog dump (the card was only printed shadowless, and neither the Base Set nor Base Set Shadowless group lists it). The id was not stored.",
     "",
   );
   return `${lines.join("\n")}`;
@@ -778,10 +851,19 @@ export function run(options = {}) {
   const root = options.root || DEFAULT_ROOT;
   const write = Boolean(options.write);
   const request = options.request || curlStatus;
-  const cache = { products: new Map(), warnings: [], groups: null };
+  const cache = { products: new Map(), warnings: [], groups: null, redirects: new Map() };
   const apiStatus = options.apiStatus || probeApi(request);
   const targets = options.targets || discoverTargets(root);
-  const results = targets.map((target) => mapTarget(target, cache, { request, resolve: options.resolve }));
+  const results = [];
+  let done = 0;
+  for (const target of targets) {
+    results.push(mapTarget(target, cache, { request, resolve: options.resolve }));
+    done += 1;
+    if (done % 25 === 0 || done === targets.length) {
+      process.stderr.write(`mapped ${done}/${targets.length} (redirect cache ${cache.redirects.size})\n`);
+    }
+  }
+  confirmSampleRedirects(results, cache, { request, resolve: options.resolve });
   const summary = summarize(results, apiStatus);
   summary.warnings = cache.warnings;
   if (write) summary.writtenFiles = applyWrites(root, results);

@@ -17,6 +17,7 @@ heroAlt: "Bar chart of median sold prices for the Umbreon VMAX alt art 215/203 b
 ebayBuy:
   raw: "Umbreon VMAX 215/203"
   graded: "Umbreon VMAX 215/203 PSA"
+  tcgplayerProductId: "246723"
 ---
 *We may earn a commission if you buy through our guide.*
 

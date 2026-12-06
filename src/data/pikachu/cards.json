@@ -1170,7 +1170,8 @@
     "width": 600,
     "height": 825,
     "thumbnail": "/archive/pikachu/thumbs/P061.webp",
-    "image": "/archive/pikachu/scans/P061.jpg"
+    "image": "/archive/pikachu/scans/P061.jpg",
+    "tcgplayerProductId": "42402"
   },
   {
     "id": "P062",
@@ -1284,7 +1285,8 @@
     "width": 600,
     "height": 825,
     "thumbnail": "/archive/pikachu/thumbs/P067.webp",
-    "image": "/archive/pikachu/scans/P067.jpg"
+    "image": "/archive/pikachu/scans/P067.jpg",
+    "tcgplayerProductId": "45163"
   },
   {
     "id": "P068",
@@ -1858,7 +1860,8 @@
     "width": 600,
     "height": 825,
     "thumbnail": "/archive/pikachu/thumbs/P098.webp",
-    "image": "/archive/pikachu/scans/P098.jpg"
+    "image": "/archive/pikachu/scans/P098.jpg",
+    "tcgplayerProductId": "42538"
   },
   {
     "id": "P100",
@@ -1915,7 +1918,8 @@
     "width": 600,
     "height": 825,
     "thumbnail": "/archive/pikachu/thumbs/P103.webp",
-    "image": "/archive/pikachu/scans/P103.jpg"
+    "image": "/archive/pikachu/scans/P103.jpg",
+    "tcgplayerProductId": "86859"
   },
   {
     "id": "P104",
@@ -1972,7 +1976,8 @@
     "width": 600,
     "height": 825,
     "thumbnail": "/archive/pikachu/thumbs/P106.webp",
-    "image": "/archive/pikachu/scans/P106.jpg"
+    "image": "/archive/pikachu/scans/P106.jpg",
+    "tcgplayerProductId": "86860"
   },
   {
     "id": "P107",
@@ -2029,7 +2034,8 @@
     "width": 600,
     "height": 825,
     "thumbnail": "/archive/pikachu/thumbs/P109.webp",
-    "image": "/archive/pikachu/scans/P109.jpg"
+    "image": "/archive/pikachu/scans/P109.jpg",
+    "tcgplayerProductId": "88072"
   },
   {
     "id": "P099",
@@ -2049,7 +2055,8 @@
     "width": 600,
     "height": 800,
     "thumbnail": "/archive/pikachu/thumbs/P099.webp",
-    "image": "/archive/pikachu/scans/P099.jpg"
+    "image": "/archive/pikachu/scans/P099.jpg",
+    "tcgplayerProductId": "42402"
   },
   {
     "id": "P110",

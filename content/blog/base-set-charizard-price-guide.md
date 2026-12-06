@@ -17,6 +17,7 @@ heroAlt: "Bar chart of median eBay sold prices for the Unlimited Base Set Chariz
 ebayBuy:
   raw: "Base Set Charizard 4/102"
   graded: "Base Set Charizard 4/102 PSA"
+  tcgplayerProductId: "42382"
 ---
 
 We may earn a commission if you buy through our guide.
