@@ -48,6 +48,16 @@ date: 2026-12-03
 text: Dear eBay, After a thorough review with our advisors, we have rejected your $100,000,000 bidding limit. We find it neither credible nor attractive. We remain focused on selling our video game collection.
 ```
 
+Game Informer's own account said it had approached GameStop to acquire the collection:
+
+```x-post
+url: https://x.com/gameinformer/status/2128645290827698280
+author: Game Informer
+handle: gameinformer
+date: 2026-12-03
+text: We’ve officially approached GameStop to acquire the Game Informer Vault, a historic collection built by our team over the past 35 years, and make it accessible to the entire gaming community as a museum of video game history. Read more of our thoughts: https://t.co/WzsKxMlRQM https://t.co/zs7mSQl1Jf
+```
+
 ## What is the Game Informer Vault?
 
 It is the physical reference library Game Informer's editors built over about three decades. The New York Times quotes Frank Cifaldi of the Video Game History Foundation describing a room at the Minneapolis editorial offices "maybe the size of a one-bedroom apartment." Andrew Reiner, who became editor-in-chief in 2020, said the team vowed early to keep one copy of every game sent to them, per Game Collecting.
