@@ -2,8 +2,8 @@
 slug: "spider-man-1-1990-mcfarlane-variants-value"
 url: "https://satoshifinds.org/blog/spider-man-1-1990-mcfarlane-variants-value"
 article: "content/blog/spider-man-1-1990-mcfarlane-variants-value.md"
-articleDate: "2027-03-04"
-status: "ready, not posted (article is a draft; post only after the owner approves and the article is live)"
+articleDate: "2026-12-11"
+status: "ready, not posted (article staged for Dec 11, 2026 in an unmerged PR; posting needs the owner's OK)"
 ---
 
 # X hook: spider-man-1-1990-mcfarlane-variants-value

@@ -2,8 +2,8 @@
 slug: "neo-genesis-lugia-price-guide"
 url: "https://satoshifinds.org/blog/neo-genesis-lugia-price-guide"
 article: "content/blog/neo-genesis-lugia-price-guide.md"
-articleDate: "2026-12-23"
-status: "ready, not posted (article is a draft; post only after the owner approves and the article is live)"
+articleDate: "2026-12-18"
+status: "ready, not posted (article staged for Dec 18, 2026 in an unmerged PR; posting needs the owner's OK)"
 ---
 
 # Instagram pack: neo-genesis-lugia-price-guide

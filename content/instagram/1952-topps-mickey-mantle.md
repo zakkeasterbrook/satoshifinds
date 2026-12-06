@@ -2,8 +2,8 @@
 slug: "1952-topps-mickey-mantle"
 url: "https://satoshifinds.org/blog/1952-topps-mickey-mantle"
 article: "content/blog/1952-topps-mickey-mantle.md"
-articleDate: "2027-02-13"
-status: "ready, not posted (article is a draft; post only after the owner approves and the article is live)"
+articleDate: "2026-12-13"
+status: "ready, not posted (article staged for Dec 13, 2026 in an unmerged PR; posting needs the owner's OK)"
 ---
 
 # Instagram pack: 1952-topps-mickey-mantle

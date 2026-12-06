@@ -3,9 +3,9 @@ title: "Pokémon Gold, Silver and Crystal price guide: cartridge, complete in bo
 description: "What Pokémon Gold, Silver and Crystal for Game Boy Color sell for as a loose cartridge, complete in box and factory sealed, from dated eBay sales to December 4, 2026, plus the save battery, the Crystal 'Series' box and how to avoid fakes."
 seoTitle: "Pokémon Gold, Silver and Crystal Price Guide (2026)"
 seoDescription: "Crystal cartridges sold for a $185 median on eBay to Dec 4, 2026; Gold $55, Silver $45. Complete-in-box and sealed prices, the save battery, fakes."
-date: "2026-12-21"
+date: "2026-12-14"
 author: "Satoshi"
-draft: true
+draft: false
 category: "other"
 tags: ["Retro games", "Pokémon", "Price guide", "Counterfeits", "Authentication", "Buying guide"]
 keywords: ["pokemon crystal value", "pokemon gold value", "pokemon silver value", "pokemon crystal cib price", "pokemon gold silver crystal price guide", "sealed pokemon crystal", "pokemon crystal series misprint"]
@@ -15,6 +15,16 @@ heroImage: "/images/blog/pokemon-gold-silver-crystal-price-guide/gsc-loose-vs-ci
 heroAlt: "Bar chart of median eBay sold prices to December 4, 2026: cartridge only, Silver $45, Gold $55, Crystal $185; complete in box, Gold $306, Silver $340, Crystal $600."
 ---
 **Short version.** In the most recent eBay sales to December 4, 2026, a North American **Pokémon Crystal** cartridge sold for a median of **$185**, more than three times **Gold ($55.48)** or **Silver ($45)**. Complete in box, the order holds: **Gold $305.99, Silver $339.99, Crystal $599.99**. Factory-sealed copies sold for roughly **$1,700 to $3,000**, with wide ranges. Before you pay, check two things: that the cartridge is genuine, and whether its save battery has been replaced. Every price below is a dated sale, not a forecast.
+
+A sealed, graded Silver at the very top of the market, as Goldin posted it in October 2026:
+
+```x-post
+url: https://x.com/GoldinCo/status/2114557195350163468
+author: Goldin
+handle: GoldinCo
+date: 2026-10-26
+text: Final Sale Price on this 2000 GBC Nintendo Game Boy Color Pokemon Silver Version Sealed Video Game: $109,800
+```
 
 ## When did Gold, Silver and Crystal come out?
 

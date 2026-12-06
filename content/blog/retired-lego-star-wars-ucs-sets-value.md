@@ -2,10 +2,10 @@
 title: "The most valuable retired LEGO Star Wars UCS sets, by eBay sales: 21 sets ranked"
 description: "What 21 retired LEGO Star Wars Ultimate Collector Series sets sold for sealed on eBay to December 4, 2026, against what they cost new, from a $39.99 Naboo Starfighter now worth $2,200 to the UCS sets that never beat retail."
 seoTitle: "Most Valuable Retired LEGO Star Wars UCS Sets (2026)"
-seoDescription: "Retired LEGO Star Wars UCS sets ranked by sealed eBay sales to Dec 4, 2026: Death Star II $3,074, Darth Maul $2,747, Naboo Starfighter $2,200 (55x retail). All 21 dated."
-date: "2027-01-23"
+seoDescription: "Retired LEGO Star Wars UCS sets ranked by sealed eBay sales to Dec 4, 2026: Death Star II $3,074, Darth Maul $2,747. All 21 sets dated."
+date: "2027-01-01"
 author: "Satoshi"
-draft: true
+draft: false
 category: "other"
 tags: ["LEGO", "Star Wars", "Price guide", "Ultimate Collector Series"]
 keywords: ["most valuable lego star wars sets", "retired lego star wars ucs value", "lego ucs death star ii 10143 value", "lego 10026 naboo starfighter value", "lego ucs sets worth money"]

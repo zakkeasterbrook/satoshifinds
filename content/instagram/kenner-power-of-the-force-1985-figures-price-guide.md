@@ -2,8 +2,8 @@
 slug: "kenner-power-of-the-force-1985-figures-price-guide"
 url: "https://satoshifinds.org/blog/kenner-power-of-the-force-1985-figures-price-guide"
 article: "content/blog/kenner-power-of-the-force-1985-figures-price-guide.md"
-articleDate: "2026-12-29"
-status: "ready, not posted (article is a draft; post only after the owner approves and the article is live)"
+articleDate: "2026-12-19"
+status: "ready, not posted (article staged for Dec 19, 2026 in an unmerged PR; posting needs the owner's OK)"
 ---
 
 # Instagram pack: kenner-power-of-the-force-1985-figures-price-guide

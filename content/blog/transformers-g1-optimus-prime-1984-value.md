@@ -2,10 +2,10 @@
 title: "Transformers G1 Optimus Prime (1984): what the original toy is worth, the early and late versions, and reproduction parts"
 description: "A price guide to the original 1984 Hasbro Transformers Optimus Prime: dated eBay sales for boxed and graded copies, auction records, how to tell the earliest version from later molds, and how to deal with reproduction parts."
 seoTitle: "1984 G1 Optimus Prime Value: Price Guide and Repro Parts"
-seoDescription: "1984 G1 Optimus Prime value: boxed copies sold for a $450 median on eBay in late 2026; graded copies $5,711 to $23,342. Early vs later molds and repro parts."
-date: "2026-12-07"
+seoDescription: "1984 G1 Optimus Prime value: boxed copies sold for a $450 median on eBay in late 2026; graded $5,711 to $23,342. Early vs later molds, repro parts."
+date: "2026-12-06"
 author: "Satoshi"
-draft: true
+draft: false
 category: "other"
 tags: ["Transformers", "Optimus Prime", "Vintage toys", "Hasbro", "Price guide"]
 keywords: ["transformers g1 optimus prime 1984 value", "g1 optimus prime worth", "vintage optimus prime price", "g1 optimus prime reproduction parts", "1984 optimus prime first version"]
@@ -19,6 +19,8 @@ heroAlt: "Bar chart of 1984 G1 Optimus Prime sale prices: opened with box, eBay 
 ## The toy
 
 According to the Transformers Wiki (TFWiki), Optimus Prime is a reworking of Takara's **Diaclone "Battle Convoy"**, turning into a red and blue cab-over semi truck with a trailer. The trailer opens into the **Combat Deck**. A complete figure has these accessories:
+
+![A vintage Generation 1 Optimus Prime toy in robot mode, red cab chest with chrome grille, blue legs and a black rifle, on a white background](/images/blog/transformers-g1-optimus-prime-1984-value/g1-optimus-prime-robot-mode-france1978.jpg)
 
 - **Laser blaster** (rifle)
 - **Left and right fists**

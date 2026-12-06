@@ -2,8 +2,8 @@
 slug: "retired-lego-star-wars-ucs-sets-value"
 url: "https://satoshifinds.org/blog/retired-lego-star-wars-ucs-sets-value"
 article: "content/blog/retired-lego-star-wars-ucs-sets-value.md"
-articleDate: "2027-02-25"
-status: "ready, not posted (article is a draft; post only after the owner approves and the article is live)"
+articleDate: "2027-01-01"
+status: "ready, not posted (article staged for Jan 1, 2027 in an unmerged PR; posting needs the owner's OK)"
 ---
 
 # X hook: retired-lego-star-wars-ucs-sets-value

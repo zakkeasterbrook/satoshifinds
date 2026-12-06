@@ -2,8 +2,8 @@
 slug: "1989-upper-deck-ken-griffey-jr-rookie-card-psa-8"
 url: "https://satoshifinds.org/blog/1989-upper-deck-ken-griffey-jr-rookie-card-psa-8"
 article: "content/blog/1989-upper-deck-ken-griffey-jr-rookie-card-psa-8.md"
-articleDate: "2027-01-23"
-status: "ready, not posted (article is a draft; post only after the owner approves and the article is live)"
+articleDate: "2027-01-02"
+status: "ready, not posted (article staged for Jan 2, 2027 in an unmerged PR; posting needs the owner's OK)"
 ---
 
 # X hook: 1989-upper-deck-ken-griffey-jr-rookie-card-psa-8

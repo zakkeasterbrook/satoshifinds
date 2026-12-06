@@ -2,8 +2,8 @@
 slug: "burger-king-pokemon-gold-cards-1999-value"
 url: "https://satoshifinds.org/blog/burger-king-pokemon-gold-cards-1999-value"
 article: "content/blog/burger-king-pokemon-gold-cards-1999-value.md"
-articleDate: "2027-03-06"
-status: "ready, not posted (article is a draft; post only after the owner approves and the article is live)"
+articleDate: "2026-12-26"
+status: "ready, not posted (article staged for Dec 26, 2026 in an unmerged PR; posting needs the owner's OK)"
 ---
 
 # Instagram pack: burger-king-pokemon-gold-cards-1999-value

@@ -1,11 +1,11 @@
 ---
 title: "Spider-Man #1 (1990, McFarlane) value: every cover variant, raw and CGC 9.8"
 description: "What each version of Todd McFarlane's 1990 Spider-Man #1 sold for on eBay to December 2026, from a $12 green copy to a $3,350 Platinum in CGC 9.8, how to tell the eight versions apart, and why a silver copy is not a Platinum."
-seoTitle: "Spider-Man #1 1990 Value: Every Variant, Platinum to Gold UPC"
-seoDescription: "Spider-Man #1 (1990) Platinum Edition in CGC 9.8 sold for a $3,350 median on eBay to Nov 2026; Gold UPC $1,925; the green cover $100. How to tell all eight versions apart."
-date: "2026-12-14"
+seoTitle: "Spider-Man #1 (1990) Value: Every Variant, Platinum to Gold"
+seoDescription: "Spider-Man #1 (1990) Platinum in CGC 9.8 sold for a $3,350 median on eBay to Nov 2026; Gold UPC $1,925. How to tell all eight versions apart."
+date: "2026-12-11"
 author: "Satoshi"
-draft: true
+draft: false
 category: "other"
 tags: ["Comics", "Marvel", "Spider-Man", "Price guide", "CGC", "Fakes and reprints"]
 keywords: ["spider-man 1 1990 value", "spider-man 1 platinum edition value", "spider-man 1 gold upc", "mcfarlane spider-man 1 variants", "spider-man 1 silver edition value", "spider-man 1 cgc 9.8 price"]
@@ -15,6 +15,16 @@ heroImage: "/images/blog/spider-man-1-1990-mcfarlane-variants-value/spider-man-1
 heroAlt: "Bar chart of median eBay sold prices for Spider-Man #1 (1990) in CGC 9.8 by cover version: Silver $92, Green direct $100, Bagged green $112, Gold 2nd printing $128, Bagged silver no price $138, Green newsstand $158, Gold UPC $1,925, Platinum $3,350."
 ---
 **Short version.** Todd McFarlane's *Spider-Man* #1 (August 1990) sold in the millions, so most copies are cheap: an ungraded green cover sold for a median of about **$12** on eBay in late November 2026, and **$100** in CGC 9.8. Two versions are scarce and priced very differently. The **Platinum Edition**, a thank-you copy Marvel sent to retailers, had a CGC 9.8 median of **$3,350**. The **Gold UPC** (sold through Walmart, per collectors) had a median of **$1,925**. The rest fall between about **$90 and $160** in CGC 9.8. Knowing which cover you have is most of the value. All prices are dated sales, not forecasts.
+
+A CGC 9.9 copy, as Goldin posted it in April 2025:
+
+```x-post
+url: https://x.com/GoldinCo/status/1915186446807204072
+author: Goldin
+handle: GoldinCo
+date: 2025-04-23
+text: An amazing 9.9 grade! 💥 … This Spider-Man #1 (1990 Marvel) - CGC 9.9 - Todd McFarlane Story, Cover, Art, Lizard Appearance, SRP Apex Collection is available now in our SRP Apex Comic Book Collection Auction that closes tonight with Open Extended Bidding at 10pm ET ⏰
+```
 
 ## The eight versions
 

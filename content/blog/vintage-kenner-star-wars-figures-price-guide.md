@@ -5,7 +5,7 @@ seoTitle: "Vintage Kenner Star Wars Figures Price Guide (12-Backs)"
 seoDescription: "Same Darth Vader, same AFA 85 grade: $8,562 on a 12 Back-A vs $2,075 on a 12 Back-C at LCG in Nov 2026. Dated 12-back results and the DT saber records."
 date: "2026-12-12"
 author: "Satoshi"
-draft: true
+draft: false
 category: "other"
 tags: ["Star Wars", "Vintage toys", "Kenner", "Price guide", "Action figures", "Auction results"]
 keywords: ["vintage kenner star wars figures price guide", "kenner star wars 12 back value", "1978 star wars figures worth money", "double telescoping lightsaber", "vinyl cape jawa value", "afa graded star wars figures"]
@@ -15,6 +15,16 @@ heroImage: "/images/blog/vintage-kenner-star-wars-figures-price-guide/kenner-vad
 heroAlt: "Bar chart of LCG Auctions sold prices for carded 1978 Kenner Darth Vader figures: 12 Back-A AFA 85 $8,562, 12 Back-B AFA 85 $2,761, 12 Back-C AFA 85 $2,075, 12 Back-B AFA 60 $684."
 ---
 **Short version.** A carded 1978 Kenner Star Wars figure is priced by three things at once: **which figure**, **which printing of the card back**, and **the AFA grade**. At LCG Auctions on November 15, 2026, a Darth Vader on the earliest card, a **12 Back-A**, graded AFA 85, sold for **$8,562**. A Vader in the same grade on a later **12 Back-C** sold in the same auction for **$2,074.80**. At the very top, the short-lived **double-telescoping (DT) lightsaber** figures have sold for **$100,000 to $161,457.60**. Most carded 12-backs in mid grades sold for **$600 to $3,000** in 2026. Every price here is a dated auction result, not a valuation of your figure.
+
+The current record for a carded 12-back figure, as Hake's posted it in November 2026:
+
+```x-post
+url: https://x.com/HakesAuctions/status/2124140905586213335
+author: Hake's Auctions
+handle: HakesAuctions
+date: 2026-11-21
+text: The Force was with this one. 🖤⚔️ Star Wars Darth Vader 12 Back-A, double-telescoping, AFA 80 NM, sold at Hake’s for $130,095, a world record.
+```
 
 ## What is a 12-back?
 

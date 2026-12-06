@@ -2,10 +2,10 @@
 title: "Rare cards under $300: Japanese Romance Dawn Nami OP01-016 alternate art in PSA 10"
 description: "Why the Japanese Nami OP01-016 alternate art from Romance Dawn is one of the cheapest PSA 10 chase cards from the first One Piece set, what it and the English versions sold for to December 4, 2026, and how to avoid the look-alikes."
 seoTitle: "Japanese Nami OP01-016 Alt Art PSA 10 Value (2026)"
-seoDescription: "Japanese Nami OP01-016 alt art PSA 10 sold for a $100 median on eBay to Dec 2, 2026, against $1,233 for an English pre-errata copy. Versions, look-alikes and what to check."
-date: "2027-01-18"
+seoDescription: "Japanese Nami OP01-016 alt art PSA 10 sold for a $100 median on eBay to Dec 2, 2026, vs $1,233 for an English pre-errata copy. Look-alikes too."
+date: "2026-12-15"
 author: "Satoshi"
-draft: true
+draft: false
 category: "one-piece"
 tags: ["One Piece cards", "Romance Dawn", "Rare cards under $300", "Price guide", "PSA", "Japanese cards"]
 keywords: ["nami op01-016 alt art", "nami op01-016 psa 10", "japanese nami alt art romance dawn", "nami pre errata", "op01-016 nami value"]
@@ -60,7 +60,6 @@ eBay sold rows recorded by PriceCharting, read December 4, 2026. "Pre-errata" an
 3. **The price is falling, not spiking.** The ten most recent PSA 10 sales slid from $165 to $230.99 in early November to $96 to $100 by December 2. Prices can rise again; the chart shows what sold, not what will.
 4. **It leaves room in the budget.** Even the November high ($230.99, sold with a 25th Anniversary card) was under $300.
 
-For context on how far apart the two languages sit across other chase cards, see [Japanese vs English One Piece cards](/blog/japanese-vs-english-one-piece-cards).
 
 ## Look-alikes: every Nami that says 016
 
@@ -77,9 +76,9 @@ Check the slab's variety line. OPChase notes that PSA labels show only "#016" an
 ## What to check before you buy
 
 - **"JAPANESE" and "OP01-ROMANCE DAWN" on the label**, plus "ALTERNATE ART".
-- **The cert number** on PSA's own site, with its images. See our guide to [fake PSA slabs](/blog/fake-psa-slabs-ebay-authenticity-guarantee-buyer-guide).
-- **Raw copies:** fakes of popular alternate arts exist; our guide to [spotting fake One Piece cards](/blog/how-to-spot-fake-one-piece-cards) covers texture, foil and print tells.
-- **Buying from Japan.** Raw Japanese copies are also listed on Japanese marketplaces you can reach through a proxy such as Buyee; our [guide to buying One Piece cards from Japan](/blog/buy-one-piece-cards-from-japan) covers fees and shipping.
+- **The cert number** on PSA's own site, with its images.
+- **Raw copies:** fakes of popular alternate arts exist, so buy raw only where you can return the card.
+- **Buying from Japan.** Raw Japanese copies are also listed on Japanese marketplaces you can reach through a proxy such as Buyee; proxy fees and international shipping add to the price.
 
 The full set, including the other five Rare parallels, is in our [Romance Dawn set list](/blog/one-piece-romance-dawn-set-list).
 

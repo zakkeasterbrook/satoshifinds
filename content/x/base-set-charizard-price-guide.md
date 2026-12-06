@@ -3,7 +3,7 @@ slug: "base-set-charizard-price-guide"
 url: "https://satoshifinds.org/blog/base-set-charizard-price-guide"
 article: "content/blog/base-set-charizard-price-guide.md"
 articleDate: "2026-12-09"
-status: "ready, not posted (article is a draft; post only after the owner approves and the article is live)"
+status: "ready, not posted (article staged for Dec 9, 2026 in an unmerged PR; posting needs the owner's OK)"
 ---
 
 # X hook: base-set-charizard-price-guide

@@ -3,9 +3,9 @@ title: "1990 Marvel Universe cards price guide: the holograms, Spider-Man, Stan 
 description: "What the key cards from Impel's 1990 Marvel Universe set sell for raw, in PSA 9 and in PSA 10, from dated eBay sales to December 4, 2026, with the set's history from PSA and what to know before grading."
 seoTitle: "1990 Marvel Universe Cards Price Guide (Impel)"
 seoDescription: "A 1990 Marvel Universe Cosmic Spider-Man hologram sold for an $808 median in PSA 9 to Dec 4, 2026; Spider-Man #29 PSA 10, $2,100. Key cards, sources."
-date: "2026-12-28"
+date: "2026-12-22"
 author: "Satoshi"
-draft: true
+draft: false
 category: "other"
 tags: ["Marvel", "Trading cards", "Spider-Man", "Price guide", "Grading", "PSA"]
 keywords: ["1990 marvel universe cards value", "1990 impel marvel cards price guide", "1990 marvel universe hologram value", "1990 marvel universe stan lee card", "1990 marvel cards worth money", "1990 marvel universe box value"]
@@ -64,7 +64,7 @@ caption: Seth reviews the 1990 Impel Marvel set card by card, a good way to see 
 
 ![Bar chart of median eBay sales to December 4, 2026, raw vs PSA 10: Stan Lee $6 vs $490; Venom $6 vs $520; Spider-Man #29 $9 vs $2,100; Doctor Doom #60 $28 vs $900.](/images/blog/1990-marvel-universe-cards-price-guide/marvel-universe-1990-raw-vs-psa-10.svg)
 
-Only for clean, well-centered copies. The gap between raw and PSA 10 is huge, but the PSA 9 prices are much lower: a Stan Lee went from $5.99 raw to $59.79 in PSA 9 and $490 in PSA 10. If a card grades 9 instead of 10, the grading fee can take most of the gain. Use the checks in our [grading-prep guide](/blog/how-to-prepare-pokemon-cards-for-grading), which apply to any 1990s card: centering, corners, edges and surface under a light. Our [PSA vs CGC vs TAG comparison](/blog/psa-vs-cgc-vs-tag-grading-pokemon-cards) covers the graders.
+Only for clean, well-centered copies. The gap between raw and PSA 10 is huge, but the PSA 9 prices are much lower: a Stan Lee went from $5.99 raw to $59.79 in PSA 9 and $490 in PSA 10. If a card grades 9 instead of 10, the grading fee can take most of the gain. Check centering, corners, edges and surface under a light before you submit. Our [PSA vs CGC vs TAG comparison](/blog/psa-vs-cgc-vs-tag-grading-pokemon-cards) covers the graders.
 
 For more Marvel, see our [Amazing Spider-Man #300 value guide](/blog/amazing-spider-man-300-value).
 
@@ -77,5 +77,5 @@ For more Marvel, see our [Amazing Spider-Man #300 value guide](/blog/amazing-spi
 ## Sources
 
 1. [PSA, "1990 Marvel Universe Set Finally Being Marveled" by Kevin Glew](https://www.psacard.com/articles/articleview/10616/1990-marvel-universe-set-finally-being-marveled). Grader's article (February 16, 2022). Impel/SkyBox; 162 cards; 36 packs of 12; five holograms; tin of 4,000; subsets; box prices 2020 to 2021; Cosmic Spider-Man centering; hologram PSA 10 counts. Read December 4, 2026.
-2. [PriceCharting, 1990 Marvel Universe: Stan Lee #161](https://www.pricecharting.com/game/marvel-1990-universe/stan-lee-mr-marvel-161), and the other card pages in the same set. eBay sold rows by grade. Read December 4, 2026.
+2. [PriceCharting, 1990 Marvel Universe: Stan Lee #161](https://www.pricecharting.com/game/marvel-1990-universe/stan-lee-mr-marvel-161), and the card pages for [Cosmic Spider-Man hologram MH1](https://www.pricecharting.com/game/marvel-1990-universe/cosmic-spider-man-hologram-mh1), [Doctor Doom #60](https://www.pricecharting.com/game/marvel-1990-universe/doctor-doom-60), [Spider-Man #29](https://www.pricecharting.com/game/marvel-1990-universe/spider-man-29), [Wolverine #10](https://www.pricecharting.com/game/marvel-1990-universe/wolverine-10) and [Thanos #79](https://www.pricecharting.com/game/marvel-1990-universe/thanos-79), [Wolverine hologram MH4](https://www.pricecharting.com/game/marvel-1990-universe/wolverine-hologram-mh4) and [Silver Surfer hologram MH3](https://www.pricecharting.com/game/marvel-1990-universe/silver-surfer-hologram-mh3), plus the other card pages in the same set. eBay sold rows by grade. Read December 4, 2026.
 3. [PriceCharting, 1990 Marvel Universe sealed box](https://www.pricecharting.com/game/marvel-1990-universe/sealed-box). eBay sold rows. Read December 4, 2026.

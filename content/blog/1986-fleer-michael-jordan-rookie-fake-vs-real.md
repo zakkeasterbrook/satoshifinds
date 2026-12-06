@@ -2,10 +2,10 @@
 title: "1986 Fleer Michael Jordan rookie #57: how to spot reprints and fakes, and what a real one sells for"
 description: "The checks CGC, PSA and dealers use to tell a real 1986-87 Fleer Michael Jordan #57 from a counterfeit, the official 1996 reprints and the sticker that get mistaken for it, and dated eBay prices by grade to December 4, 2026."
 seoTitle: "1986 Fleer Jordan Rookie: Fake vs Real, Prices (2026)"
-seoDescription: "How to spot a fake 1986 Fleer Michael Jordan #57: logo, nameplate, print dots, the 1996 Decade of Excellence reprint, fake slabs. Real raw copies sold for a $5,075 median to Dec 2, 2026."
-date: "2027-02-06"
+seoDescription: "How to spot a fake 1986 Fleer Michael Jordan #57: logo, nameplate, print dots, the 1996 reprint. Raw copies sold for a $5,075 median to Dec 2, 2026."
+date: "2026-12-20"
 author: "Satoshi"
-draft: true
+draft: false
 category: "sports-cards"
 tags: ["Sports cards", "Basketball", "Fakes and reprints", "Price guide", "PSA", "Rookie cards"]
 keywords: ["how to spot a fake 1986 fleer michael jordan", "1986 fleer jordan reprint", "fake michael jordan rookie card", "1986 fleer jordan 57 value", "decade of excellence jordan reprint"]
@@ -15,6 +15,16 @@ heroImage: "/images/blog/1986-fleer-michael-jordan-rookie-fake-vs-real/jordan-19
 heroAlt: "Bar chart of median eBay sold prices for the 1986-87 Fleer Michael Jordan #57 to December 4, 2026: raw $5,075, PSA 1 $4,650, PSA 2 $4,800, PSA 3 $5,100, PSA 4 $5,493, PSA 5 $7,000, PSA 6 $7,899, PSA 7 $11,250, PSA 8 $13,100, PSA 9 $43,370."
 ---
 **Short version.** The **1986-87 Fleer Michael Jordan #57** is one of the most counterfeited cards in the hobby, in CGC's words. Even a beat-up real one sold for about **$4,650 in PSA 1**, and raw copies for a **$5,075** median (12 eBay sales, October 30 to December 2, 2026), so fakes pay. The checks that matter: the **Fleer Premier logo**, the **nameplate**, the **print pattern** under a loupe, the **back's texture and color**, and the **1996 "Decade of Excellence" stamp** on Fleer's own reprint. For a card at this price, buy it graded by a major company and check the slab too. All prices are dated sales, not forecasts.
+
+Real #57s straight from a sealed box, as Goldin posted in August 2026:
+
+```x-post
+url: https://x.com/GoldinCo/status/2083583893563744688
+author: Goldin
+handle: GoldinCo
+date: 2026-08-01
+text: FIVE. MICHAEL. JORDAN. ROOKIE. CARDS. 🤯🏀🔥 … Out of ONE legendary 1986 Fleer Basketball Box...we pulled FIVE Michael Jordan Rookie Cards! 🙌
+```
 
 ## Why this card gets faked
 
@@ -84,8 +94,6 @@ A genuine card in a fake or opened slab is just as bad. PSA's buyer's guide says
 - **The label against a light.** On a real PSA label you should be able to see the text on the other side; an extra paper layer from a fake front makes it opaque.
 - **The cert number.** Look it up on the grader's site and compare the photos with the card in front of you. A valid number alone is not proof: counterfeiters copy real cert numbers.
 - **The seller.** PSA suggests making a deal contingent on PSA's review for a high-value card.
-
-Our guides to [fake PSA slabs](/blog/fake-psa-slabs-ebay-authenticity-guarantee-buyer-guide) and [PSA vs SGC](/blog/psa-vs-sgc-for-sports-cards) go further, and [what is a rookie card](/blog/what-is-a-rookie-card) explains why the #57 counts as Jordan's rookie. Store a graded copy in a [graded card box]({{AFFILIATE:ULTRAPRO:https://ultrapro.com/products/graded-card-box-for-toploaders-one-touch}}) or a [resealable graded sleeve]({{AFFILIATE:ULTRAPRO:https://ultrapro.com/products/graded-card-resealable-sleeves-100ct}}).
 
 ```youtube
 id: CsQ3U_6ZQoQ

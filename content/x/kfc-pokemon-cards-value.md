@@ -2,8 +2,8 @@
 slug: "kfc-pokemon-cards-value"
 url: "https://satoshifinds.org/blog/kfc-pokemon-cards-value"
 article: "content/blog/kfc-pokemon-cards-value.md"
-articleDate: "2026-12-28"
-status: "ready, not posted (article is a draft; post only after the owner approves and the article is live)"
+articleDate: "2026-12-29"
+status: "ready, not posted (article staged for Dec 29, 2026 in an unmerged PR; posting needs the owner's OK)"
 ---
 
 # X hook: kfc-pokemon-cards-value

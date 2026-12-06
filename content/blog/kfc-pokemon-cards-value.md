@@ -3,9 +3,9 @@ title: "KFC Pokémon cards value: the 1998 US Kids' Meal cards and the 2021 Indo
 description: "What the seven 1998 KFC Pokémon cards and the eight 2021 KFC Indonesia promos sell for raw, in PSA 9 and in PSA 10, from dated eBay sales to December 4, 2026, with the promotion's history from Nintendo's own press release."
 seoTitle: "KFC Pokémon Cards Value: 1998 USA and 2021 Indonesia"
 seoDescription: "A 1998 KFC Charizard sold for a $3,000 median in PSA 10 on eBay to Dec 4, 2026; raw, $160. Every 1998 and 2021 KFC Pokémon card priced, with sources."
-date: "2027-01-04"
+date: "2026-12-29"
 author: "Satoshi"
-draft: true
+draft: false
 category: "pokemon"
 tags: ["KFC", "Promos", "Pokémon history", "Price guide", "Grading", "PSA"]
 keywords: ["kfc pokemon cards value", "1998 kfc pokemon cards", "kfc charizard card value", "kfc pokemon card psa 10", "kfc indonesia pokemon cards", "kfc pikachu card"]
@@ -44,7 +44,7 @@ How we collected the prices: eBay sold rows on PriceCharting's [Pokemon 1998 KFC
 
 Two rows need care. The Pikachu PSA 10 sales run from about $1,027 to $5,000, so one sale tells you little. Scyther's PSA 9 median ($350) is close to its PSA 10 median ($500) and its PSA 9 range is wide ($90 to $500), which suggests a thin market; check several sales before you pay.
 
-**Raw copies differ.** These cards were handed out with children's meals, so most survivors are played. A raw median is not a price for a clean copy. If you have a sharp one, our [grading-prep guide](/blog/how-to-prepare-pokemon-cards-for-grading) and [is grading worth it?](/blog/is-grading-pokemon-cards-worth-it) help you decide whether to submit.
+**Raw copies differ.** These cards were handed out with children's meals, so most survivors are played. A raw median is not a price for a clean copy. If you have a sharp one, [is grading worth it?](/blog/is-grading-pokemon-cards-worth-it) helps you decide whether to submit.
 
 [Recent eBay sales of 1998 KFC Pokémon cards]({{EBAY_SOLD:1998 KFC Pokemon card}}) | [Current 1998 KFC Pokémon listings]({{EBAY:1998 KFC Pokemon card}})
 
@@ -89,5 +89,5 @@ Source: eBay sold rows on PriceCharting's [Pokemon Promo](https://www.pricechart
 2. [Satoshi Finds, the 1998 KFC Pokémon promotion](/research/1998-kfc-pokemon). Our research page: seven designs, the booklet and the six Kids' Meal items. Read December 4, 2026.
 3. [Wizards of the Coast press release, February 1999, Internet Archive copy](https://web.archive.org/web/20000311110525/http://www.wizards.com:80/news/pressrelease.asp?19990204c). English Base Set launch on January 9, 1999. Read December 4, 2026.
 4. [Hypebeast, "KFC Indonesia Is the Latest Fast-Food Chain to Succumb to the Pokémon TCG Craze"](https://hypebeast.com/2021/3/pokemon-tcg-kfc-indonesia-ebay-listings). News (March 25, 2021). The eight-card set, citing PokeGuardian; English names, Indonesian moves, Colonel Sanders stamp. Read December 4, 2026.
-5. [PriceCharting, Pokemon 1998 KFC: Charizard](https://www.pricecharting.com/game/pokemon-1998-kfc/charizard-6), and the other six cards' pages in the same set. eBay sold rows. Read December 4, 2026.
-6. [PriceCharting, Pikachu KFC 16/S-P](https://www.pricecharting.com/game/pokemon-promo/pikachu-kfc-16s-p), and the other KFC Indonesia promo pages. eBay sold rows. Read December 4, 2026.
+5. [PriceCharting, Pokemon 1998 KFC: Charizard](https://www.pricecharting.com/game/pokemon-1998-kfc/charizard-6), and the other six cards' pages in the same set: [Pikachu](https://www.pricecharting.com/game/pokemon-1998-kfc/pikachu-25), [Snorlax](https://www.pricecharting.com/game/pokemon-1998-kfc/snorlax-143), [Dragonite](https://www.pricecharting.com/game/pokemon-1998-kfc/dragonite-149), [Onix](https://www.pricecharting.com/game/pokemon-1998-kfc/onix-95), [Ivysaur](https://www.pricecharting.com/game/pokemon-1998-kfc/ivysaur-2), [Scyther](https://www.pricecharting.com/game/pokemon-1998-kfc/scyther-123). eBay sold rows. Read December 4, 2026.
+6. [PriceCharting, Pikachu KFC 16/S-P](https://www.pricecharting.com/game/pokemon-promo/pikachu-kfc-16s-p), and the other KFC Indonesia promo pages: [Charizard 181/SM-P](https://www.pricecharting.com/game/pokemon-promo/charizard-kfc-181sm-p), [Mewtwo 184/SM-P](https://www.pricecharting.com/game/pokemon-promo/mewtwo-kfc-184sm-p), [Eevee 186/SM-P](https://www.pricecharting.com/game/pokemon-promo/eevee-kfc-186sm-p), [Dratini 185/SM-P](https://www.pricecharting.com/game/pokemon-promo/dratini-kfc-185sm-p), [Bounsweet 180/SM-P](https://www.pricecharting.com/game/pokemon-promo/bounsweet-kfc-180sm-p). eBay sold rows. Read December 4, 2026.

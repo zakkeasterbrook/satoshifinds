@@ -3,9 +3,9 @@ title: "How to spot a fake Pokémon Game Boy cartridge: Red, Blue, Gold, Crystal
 description: "The checks that actually separate real and fake Pokémon Game Boy, Game Boy Color and Game Boy Advance carts, the shortcuts that no longer work, and what genuine loose carts sold for."
 seoTitle: "How to Spot a Fake Pokémon Game Boy Cartridge"
 seoDescription: "Real vs fake Pokémon Red, Gold, Crystal, Emerald and FireRed: shell, label, battery and board checks, myths to ignore, and Dec 2026 prices of real carts."
-date: "2026-12-23"
+date: "2026-12-16"
 author: "Satoshi"
-draft: true
+draft: false
 category: "other"
 tags: ["Retro games", "Pokémon", "Counterfeits", "Authentication", "Buying guide"]
 keywords: ["how to spot fake pokemon game boy cartridge", "fake pokemon emerald", "real vs fake pokemon emerald", "fake pokemon red cartridge", "fake pokemon crystal", "how to tell if pokemon firered is real", "fake gba games"]
@@ -15,6 +15,16 @@ heroImage: "/images/blog/how-to-spot-fake-pokemon-game-boy-cartridges/pokemon-ca
 heroAlt: "Bar chart of median eBay sold prices for cartridge-only Pokémon games, 10 sales each, November 28 to December 4, 2026: Red $50, Blue $48, Yellow $67, Gold $55, Silver $45, Crystal $185, Ruby $80, FireRed $100, Emerald $192."
 ---
 **Short version.** Most fake Pokémon carts fail on things you can see without opening them. A North American **Red, Blue or Yellow** is colored plastic, so a gray or black one is fake. **Gold and Silver** have glittery shells and metallic labels. **Crystal** is translucent blue and glittery. **Ruby, Sapphire and Emerald** show their battery terminals through the shell, with a molded slot visible at the upper right of the label. **FireRed and LeafGreen** never have a battery. Several checks people still repeat, such as stamped numbers on the label, the four gold rectangles on the board, or "it boots and plays", no longer prove anything, because counterfeiters copy them. And price is a clue: genuine loose Emerald carts sold for a median of **$192** and Crystal for **$185** in the ten most recent eBay sales to early December 2026, so a "real" copy far below that deserves questions.
+
+A genuine factory-sealed US Pokémon Crystal, as Goldin posted it in November 2026:
+
+```x-post
+url: https://x.com/GoldinCo/status/2120909616049447331
+author: Goldin
+handle: GoldinCo
+date: 2026-11-12
+text: Before Pokémon adventures went fully 3D, there was one final journey through Johto. ⚡️🎮 … This original 2001 U.S. copy remains FACTORY SEALED, preserving a piece of Nintendo history 25 years after its release.
+```
 
 These checks come from the volunteer-run [Game Verifying](https://gameverifying.com/wiki/cart-based-systems/gameboy) project, which documents carts in detail, cross-checked against [iMore's fake Pokémon games guide](https://www.imore.com/ultimate-guide-spotting-fake-pokemon-games) and [Retro Game Index's Emerald checklist](https://retrogameindex.com/games/pokemon-emerald/how-to-spot-a-fake-cartridge/). Where the sources disagree, we say so. No single check proves a cart genuine; Game Verifying puts it plainly: "No one singular characteristic qualifies your cart as authentic, nor does one single element disqualify it."
 

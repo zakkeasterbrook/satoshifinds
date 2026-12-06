@@ -1,0 +1,21 @@
+{
+ "post": "vinyl-cape-jawa-kenner-1978-value",
+ "name": "vinyl-cape-jawa-hakes-ladder",
+ "type": "bar",
+ "png": true,
+ "title": "Carded vinyl-cape Jawas sold at Hake's",
+ "subtitle": "Prices include buyer's premium. Card back for the AFA 90 not stated.",
+ "unit": "usd",
+ "bars": [
+  {"label": "AFA 95, unpunched (Mar 2026)", "value": 55152, "highlight": true},
+  {"label": "AFA 90 (July 2024)", "value": 44261},
+  {"label": "AFA 85 (July 29, 2026)", "value": 20964},
+  {"label": "AFA 85+ (Nov 2025)", "value": 20768},
+  {"label": "AFA 75 (July 1, 2026)", "value": 12455}
+ ],
+ "source": "Sources: Overstreet Access (Nov 25, 2025; Mar 26, Jul 2 and Jul 30, 2026); Hake's press release (Apr 10, 2026). Read December 5, 2026.",
+ "note": "Each bar is one sale, not a market price.",
+ "alt": "Bar chart of carded 1978 Kenner vinyl-cape Jawas sold at Hake's: AFA 95 unpunched 12-back-A $55,152 (March 2026), AFA 90 $44,261 (July 2024), AFA 85 $20,964 (July 2026), AFA 85+ $20,768 (November 2025), AFA 75 $12,455 (July 2026).",
+ "caption": "Original chart by Satoshi Finds, drawn from the figures and sources in this article.",
+ "data_sources": ["https://www.overstreetaccess.com/hakes-first-premier-auction-of-2026-scores-1-9-million/", "https://www.overstreetaccess.com/star-wars-toys-comic-art-produce-top-results-in-hakes-auction/", "https://www.overstreetaccess.com/jeff-jacob-collection-tops-5-million-in-hakes-auctions/", "https://www.overstreetaccess.com/hakes-sells-luke-skywalker-first-shot-for-33k-sets-world-record/", "https://www.einpresswire.com/article/904954458/led-by-captain-america-star-wars-and-other-pop-culture-favorites-hake-s-march-24-25-premier-auction-rockets-to-1-9m"]
+}

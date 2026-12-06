@@ -2,8 +2,8 @@
 slug: "biggest-collectibles-sales-of-2026"
 url: "https://satoshifinds.org/blog/biggest-collectibles-sales-of-2026"
 article: "content/blog/biggest-collectibles-sales-of-2026.md"
-articleDate: "2026-12-20"
-status: "ready, not posted"
+articleDate: "2026-12-30"
+status: "ready, not posted (article staged for Dec 30, 2026 in an unmerged PR; posting needs the owner's OK)"
 ---
 
 # X hook: The biggest collectibles sales of 2026
