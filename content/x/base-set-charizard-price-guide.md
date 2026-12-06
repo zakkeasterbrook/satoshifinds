@@ -2,8 +2,8 @@
 slug: "base-set-charizard-price-guide"
 url: "https://satoshifinds.org/blog/base-set-charizard-price-guide"
 article: "content/blog/base-set-charizard-price-guide.md"
-articleDate: "2026-12-09"
-status: "ready, not posted (article staged for Dec 9, 2026 in an unmerged PR; posting needs the owner's OK)"
+articleDate: "2026-12-05"
+status: "ready, not posted (article live Dec 5, 2026; posting needs the owner's OK)"
 ---
 
 # X hook: base-set-charizard-price-guide
@@ -29,8 +29,8 @@ What does grading do to a Base Set Charizard? We took the five most recent eBay 
 
 2/
 ```
-Unlimited Charizard, median of 5 eBay sales to Dec 4, 2026:
-Raw $340
+Unlimited Charizard, median of 5 eBay sales to Dec 5, 2026:
+Raw $354
 PSA 7 $700
 PSA 8 $1,325
 PSA 9 $3,100

@@ -47,7 +47,7 @@ Do not invent prices, fees or sold comps when writing any of these posts. If a f
 | Sun Dec 6, 2026 | `transformers-g1-optimus-prime-1984-value` | Transformers G1 Optimus Prime (1984): what the original toy is worth, the early and late versions, and reproduction parts | CC BY photo (Curator library) |
 | Mon Dec 7, 2026 | `vinyl-cape-jawa-kenner-1978-value` | The vinyl-cape Jawa: Kenner's 1978 first-run figure, how to spot a fake, and what carded ones sell for | Hake's X embed + chart |
 | Tue Dec 8, 2026 | `most-valuable-one-piece-cards` | The most valuable One Piece cards: a dated list of what actually sold, from trophy cards to PSA 10 pack pulls | official X embed of the exact item + chart |
-| Wed Dec 9, 2026 | `base-set-charizard-price-guide` | Base Set Charizard price guide: Unlimited, Shadowless and 1st Edition, grade by grade | official X embed of the exact item + chart |
+| Wed Dec 9, 2026 | (open) | No post. The Base Set Charizard guide moved up to Dec 5, 2026 on the owner's OK; this slot is intentionally left empty. | n/a |
 | Thu Dec 10, 2026 | `tmnt-playmates-1988-figures-price-guide` | Playmates TMNT 1988 figures price guide: the first ten, what carded copies sell for, and what really dates a first production | chart only |
 | Fri Dec 11, 2026 | `spider-man-1-1990-mcfarlane-variants-value` | Spider-Man #1 (1990, McFarlane) value: every cover variant, raw and CGC 9.8 | official X embed of the exact item + chart |
 | Sat Dec 12, 2026 | `vintage-kenner-star-wars-figures-price-guide` | Vintage Kenner Star Wars figures price guide: what 1978 12-backs sell for, and why the card back matters | official X embed of the exact item + chart |
@@ -121,7 +121,7 @@ Status key: **DRAFT** = written and committed hidden; **next** = next batch; **p
 | --- | --- | --- | --- | --- | --- | --- |
 | 1 | Mon Dec 7 | Evergreen | `pokemon-red-blue-yellow-price-guide` | other (games) | eBay 2% games; Amazon box protectors | LIVE Dec 5 (published early; slot free) |
 | 1 | Tue Dec 8 | Evergreen | `how-to-spot-fake-pokemon-game-boy-cartridges` | other (games) | eBay 2%; Amazon tri-wing driver | DRAFT |
-| 1 | Wed Dec 9 | Evergreen | `base-set-charizard-price-guide` (Growth's Dec 11 row, moved) | pokemon | eBay 3% on 4-6 figure keys; UP/BCW | DRAFT |
+| 1 | ~~Wed Dec 9~~ Sat Dec 5 | Evergreen | `base-set-charizard-price-guide` (Growth's Dec 11 row, moved; published Dec 5, 2026 on the owner's OK, rewritten as the full value guide) | pokemon | eBay 3% on 4-6 figure keys | LIVE |
 | 1 | Thu Dec 10 | TIMELY | `star-wars-50th-anniversary-funko-pop-exclusives-guide` (timely batch) | | | TIMELY |
 | 1 | Fri Dec 11 | TIMELY | (parallel batch) | | | TIMELY |
 | 1 | Sat Dec 12 | Evergreen | `one-piece-card-binder` (moved up from Jan 13; Trends 13/37/88) | one-piece | Ultra PRO, Amazon (Vault X), eBay | DRAFT |
