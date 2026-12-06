@@ -421,6 +421,21 @@
             "href": "https://creativecommons.org/licenses/by-sa/4.0/"
           }
         ]
+      },
+      {
+        "label": "1998 KFC Pokémon beanbags — four characters, no Pikachu",
+        "href": "/research/1998-kfc-pokemon",
+        "summary": "Separate the Vulpix, Dratini, Seel and Zubat beanbag offer from the seven-design Kids’ Meal card game. See the original advertisement and booklet in the research archive.",
+        "sources": [
+          {
+            "label": "Contemporary promotion reporting, November 1, 1998",
+            "href": "https://www.chiefmarketer.com/riding-a-rage/"
+          },
+          {
+            "label": "Original Nintendo announcement (archived)",
+            "href": "https://web.archive.org/web/19990218090909/http://www.nintendo.com/corp/press/kfc.html"
+          }
+        ]
       }
     ]
   },
@@ -467,6 +482,36 @@
           {
             "label": "Specimen certificate",
             "href": "https://www.psacard.com/cert/148671360"
+          }
+        ]
+      },
+      {
+        "label": "Serialized Luffy 181/700 — $48,000 sale",
+        "href": "/luffy-files/cards/bandai-st01-001#op-en-st01-001-serial-prize",
+        "summary": "The individual serial, ST01-001 card number and PSA certificate describe different things. Compare this exact tournament prize with the starter-deck version.",
+        "sources": [
+          {
+            "label": "Fanatics Collect auction record, lot 6309F1",
+            "href": "https://www.fanaticscollect.com/weekly/30e3183e-09cb-11f1-b058-0a9dcf241f19/2023-one-piece-promos-serialized-top-prize-monkey-d-luffy-700-001-psa-10-gem-mint"
+          },
+          {
+            "label": "Published Satoshi Finds X post",
+            "href": "https://x.com/satoshifinds/status/2129016824326996249"
+          }
+        ]
+      },
+      {
+        "label": "Jump Festa C-J1: the four-franchise giveaway",
+        "href": "/research/1999-bandai-one-piece/cards/c-j1",
+        "summary": "A convention called Jump Festa 2000 took place December 18–19, 1999. Follow the card and original four-panel giveaway package.",
+        "sources": [
+          {
+            "label": "Original package photo in research archive",
+            "href": "/_projects/1999-bandai-one-piece/assets/scans/cj1_sealed_2.webp"
+          },
+          {
+            "label": "Published Satoshi Finds X post",
+            "href": "https://x.com/satoshifinds/status/2129016862088352029"
           }
         ]
       }

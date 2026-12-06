@@ -26,6 +26,14 @@ type ReadingItem = {
 
 const reading: ReadingItem[] = [
   {
+    label: "LATEST COLLECTOR DISCOVERIES",
+    title: "Five finds, five kinds of evidence",
+    text: "Follow a serialized Luffy sale, Jump Festa packaging, Pandaman’s rules, the KFC beanbag offer and an unopened SpongeBob pack.",
+    href: "/blog/collector-finds-december-2026",
+    action: "Explore the latest research",
+    postSlug: "collector-finds-december-2026",
+  },
+  {
     label: "THE CARD STORAGE GUIDE",
     title: "How to store vintage Pokémon cards",
     text: "A practical guide to temperature, light, boxes and holders, with the preservation sources linked.",
