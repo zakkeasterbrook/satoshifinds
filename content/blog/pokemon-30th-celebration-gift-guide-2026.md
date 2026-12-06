@@ -13,6 +13,9 @@ keywords: ["Pokemon 30th Celebration gift guide", "Pokemon 30th anniversary Chri
 giftAges: ["tweens", "teens", "adults"]
 heroImage: "/images/blog/pokemon-gifts-for-kids-2026/pokemon-cards-and-sets.jpg"
 heroAlt: "General shop display of sealed Pokémon booster packs and boxes; the photograph does not depict the specific 30th Celebration products compared in this guide."
+ebayItems:
+  - label: "Pokémon 30th Celebration"
+    query: "Pokemon 30th Celebration sealed"
 ---
 
 Choose a 30th Celebration gift by what the recipient will enjoy: opening packs, receiving a favorite character, using new accessories, or filling a binder. The largest box does not automatically make the best present.

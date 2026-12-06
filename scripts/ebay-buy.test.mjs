@@ -223,7 +223,7 @@ test("affiliateEbayLink wraps every ebay.com href with campid 5339268282 except 
   }
 });
 
-test("rendered blog posts have no untagged ebay.com links (storefront /inf/ excepted)", () => {
+test("rendered blog posts have no untagged ebay.com links (storefront /inf/ links pass plain or with campid 5339268282)", () => {
   const env = { NEXT_PUBLIC_EBAY_CAMPAIGN_ID: "5339268282" };
   const failures = [];
   const directory = "content/blog";
@@ -234,8 +234,10 @@ test("rendered blog posts have no untagged ebay.com links (storefront /inf/ exce
     const hrefs = renderedEbayHrefs(content, { env, source: name, placement: `blog-${slug}` });
     for (const href of hrefs) {
       if (isEbayStorefrontUrl(href)) {
-        if (new URL(href).searchParams.has("campid")) {
-          failures.push(`${name}: storefront link was tagged: ${href}`);
+        // Storefront links are left as written: plain, or already carrying our campid (site storefront URL).
+        const campid = new URL(href).searchParams.get("campid");
+        if (campid !== null && campid !== "5339268282") {
+          failures.push(`${name}: storefront link carries a foreign campid: ${href}`);
         }
         continue;
       }

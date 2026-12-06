@@ -1,0 +1,59 @@
+.box {
+  margin: 18px 0;
+  padding: 14px 16px;
+  border: 2px solid #1d3527;
+  border-radius: 6px;
+  background: #fff3c4;
+  max-width: 420px;
+  color: #1d3527;
+}
+
+.head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 4px 12px;
+  margin-bottom: 10px;
+}
+
+.title {
+  font: 750 17px/1.2 Georgia, serif;
+  letter-spacing: -0.2px;
+  margin: 0;
+}
+
+.paid {
+  margin: 0;
+  font-size: 12px;
+  line-height: 1.4;
+  color: #4a4a3a;
+}
+
+.actions {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 8px;
+}
+
+.button {
+  text-align: center;
+  justify-content: center;
+}
+
+.sold {
+  margin: 8px 0 0;
+  font-size: 13px;
+  line-height: 1.4;
+}
+
+.sold a {
+  color: #1d3527;
+  text-decoration: underline;
+}
+
+@media print {
+  .box {
+    display: none !important;
+  }
+}

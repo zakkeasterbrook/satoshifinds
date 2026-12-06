@@ -8,6 +8,7 @@ import { getRelatedBlogPosts as selectRelatedBlogPosts } from "./blog-related.mj
 import { parseBlogCategory } from "./categories-core.mjs";
 import { parseGiftAges, parseGiftBudgets } from "./gifts.mjs";
 import { parseEbayBuy, resolveBuyButtons, type EbayBuyButton, type EbayBuyConfig } from "./ebay-buy.mjs";
+import { addInlineSoldLinks, parseEbayItems, resolveArticleItems, type ArticleBuyItem } from "./article-buy.mjs";
 
 export type BlogCategory = "pokemon" | "one-piece" | "spongebob" | "sports-cards" | "other";
 
@@ -45,6 +46,10 @@ export type BlogPost = {
   ebayBuy?: EbayBuyConfig;
   /** Resolved Buy on eBay buttons (article {{EBAY:...}} tokens plus frontmatter). */
   ebayBuyButtons: EbayBuyButton[];
+  /** Optional frontmatter items for the static buy boxes (label, query, image). */
+  ebayItems: ArticleBuyItem[];
+  /** Items for the static buy boxes on every article; empty when ebayBuy: false. */
+  buyItems: ArticleBuyItem[];
   draft: boolean;
   scheduled: boolean;
   badge: "Draft" | "Scheduled" | null;
@@ -127,6 +132,8 @@ function readPostFile(file: string): BlogPost {
   const giftBudgets = parseGiftBudgets(record.giftBudgets, name);
   const ebayBuy = parseEbayBuy(record.ebayBuy, name);
   const ebayBuyButtons = resolveBuyButtons(ebayBuy, content);
+  const ebayItems = parseEbayItems(record.ebayItems, name);
+  const buyItems = resolveArticleItems({ ebayBuy, ebayItems, markdown: content, title });
   const draft = record.draft === true;
 
   const slug = name.replace(/\.(md|mdx)$/i, "");
@@ -137,7 +144,8 @@ function readPostFile(file: string): BlogPost {
     throw new Error(`${name}: the filename (slug) must use lowercase words separated by hyphens.`);
   }
 
-  const resolved = resolveAffiliatePlaceholders(content, { source: name, slug, placement: `blog-${slug}` });
+  const withSoldLinks = ebayBuy?.off ? content : addInlineSoldLinks(content);
+  const resolved = resolveAffiliatePlaceholders(withSoldLinks, { source: name, slug, placement: `blog-${slug}` });
   const badge = postVisibilityBadge({ date, draft });
 
   return {
@@ -164,6 +172,8 @@ function readPostFile(file: string): BlogPost {
     giftBudgets,
     ebayBuy,
     ebayBuyButtons,
+    ebayItems,
+    buyItems,
     draft,
     scheduled: badge === "Scheduled",
     badge,

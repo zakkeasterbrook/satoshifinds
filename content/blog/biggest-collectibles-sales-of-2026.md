@@ -15,6 +15,13 @@ shareStat: "$16,492,000"
 shareStatLabel: "PSA 10 Pikachu Illustrator, the year's biggest collectible sale we could verify"
 heroImage: "/images/blog/biggest-collectibles-sales-of-2026/biggest-collectibles-sales-2026-top-ten.png"
 heroAlt: "Bar chart of the ten biggest verified collectibles sales of 2026: Pikachu Illustrator PSA 10 $16.49M; Action Comics #1 CGC 9.0 $15M; Black Strat guitar $14.55M; Jordan Game 2 jersey $14M; Jordan Game 3 jersey $12.26M; Ohtani Gold Logoman $11M; Cooper Flagg 1/1 $8.04M; Kobe/LeBron Dual Logoman $6.50M; Honus Wagner T206 Piedmont $5.86M; Aaron Judge Superfractor $5.2M."
+ebayItems:
+  - label: "PSA 10 vintage Pokémon cards"
+    query: "vintage Pokemon card PSA 10"
+  - label: "Sealed Super Mario Bros. (graded)"
+    query: "Super Mario Bros NES sealed graded"
+  - label: "One Piece promo cards"
+    query: "One Piece card game promo"
 ---
 **Short version.** The biggest collectibles sale of 2026 that we could verify was a **Pokémon card**: the **PSA 10 Pikachu Illustrator at $16,492,000** in February, a Guinness World Record for any trading card at auction. Close behind: an **Action Comics #1 in CGC 9.0 at $15 million** (private sale, January, per CGC), **David Gilmour's "Black Strat" guitar at $14.55 million** (Christie's, March), and **Michael Jordan's 1998 Finals Game 2 and Game 3 jerseys at $14 million and $12.26 million**. Below that, records fell in sealed games (**$3M Super Mario Bros.**), Pokémon promos (**$2.44M Snap Squirtle**), One Piece (**$713,700 trophy Luffy**) and Star Wars cards (**$687,500 Luke**). Every figure has a source and date. Where a figure comes from one report, we say so.
 

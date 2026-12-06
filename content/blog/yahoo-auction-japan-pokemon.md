@@ -13,6 +13,11 @@ shareStat: "¥531,138"
 shareStatLabel: "Average winning price for 'No Rarity Charizard' (マークなし リザードン) on Yahoo! Auctions over 180 days, 9 listings, read Dec 4, 2026"
 heroImage: "/images/blog/yahoo-auction-japan-pokemon/yahoo-closed-search-averages.png"
 heroAlt: "Bar chart of Yahoo! Auctions 180-day average winning prices by search query on December 4, 2026: old-back Pikachu ¥39,098 over 4,613 listings; old-back Charizard ¥58,525 over 1,941; old-back Charizard PSA ¥102,025 over 288; sealed first-wave expansion packs ¥192,405 over 109; old-back Charizard PSA10 ¥197,994 over 59; No Rarity Charizard ¥531,138 over 9."
+ebayItems:
+  - label: "Vintage Japanese Pokémon cards"
+    query: "vintage Japanese Pokemon card"
+  - label: "Japanese Pokémon promos"
+    query: "Japanese Pokemon promo card vintage"
 ---
 **Short version.** Yahoo! Auctions (ヤフオク!) is one of the main places vintage Japanese Pokémon cards change hands, and it shows **ended auctions with their winning prices** to anyone. Use its closed search (落札相場) at `auctions.yahoo.co.jp/closedsearch` with the right Japanese words, read single listings, not averages, and only then bid, through a proxy such as Buyee if you live outside Japan. On December 4, 2026, the closed search for **"旧裏 リザードン"** (old-back Charizard) returned **1,941** ended auctions in 180 days with an **average of ¥58,525** (about **$363** at the European Central Bank's rate of ¥161.05 per dollar that day). That average mixes everything from sleeves to slabs, which is the first lesson of this guide.
 

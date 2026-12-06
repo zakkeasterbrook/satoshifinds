@@ -1,8 +1,36 @@
 # Buy on eBay boxes (Content frontmatter)
 
-Price-guide and card articles can show eBay search links without any API keys. The feature is **off** unless the post sets `ebayBuy` in its frontmatter. Posts without that key are unchanged, including any existing `EbayListings` embeds.
+**Every blog article now shows static Buy on eBay boxes by default** (no API keys needed). Set `ebayBuy: false` in frontmatter to opt a post out.
 
-Links are eBay searches (`https://www.ebay.com/sch/i.html?_nkw=…`) wrapped with the site's eBay Partner Network helper (campaign ID `5339268282` when `NEXT_PUBLIC_EBAY_CAMPAIGN_ID` is set). Every link uses `rel="sponsored nofollow noopener"` and opens in a new tab. Write tight, exact-card queries. Do not invent prices or comps in the article; these buttons only search live listings.
+Links are eBay searches (`https://www.ebay.com/sch/i.html?_nkw=…`) wrapped with the site's eBay Partner Network helper (campaign ID `5339268282` when `NEXT_PUBLIC_EBAY_CAMPAIGN_ID` is set). Every link uses `rel="sponsored nofollow noopener"`, opens in a new tab, and sits next to the line “Paid link. We may earn a commission.” Write tight, exact-card queries. Do not invent prices or comps in the article; these buttons only search listings.
+
+## Where the boxes go
+
+1. A compact **Shop this card on eBay** strip under the byline (desktop; phones get the sticky bar instead).
+2. A box **after the intro**: the first `##` heading or the end of paragraph 2, whichever comes first.
+3. A box **mid-article**: right after the main price table when it sits in the middle, otherwise before the `##` heading nearest the halfway point.
+4. A box **at the end**, listing every item plus a “Shop Satoshi’s eBay picks” storefront link (`customid=blog-<slug>-storefront`).
+5. A sticky **Shop this card** bar on phones (under 768px), using the first item.
+
+Each item row has the item photo (`ebayItems[].image`, else the article hero), a **Buy on eBay** button (active listings, `customid=blog-<slug>-active`) and a **Check price on eBay** button (sold listings with `LH_Sold=1&LH_Complete=1`, `customid=blog-<slug>-sold`). In the article copy, a live `{{EBAY:...}}` link without a sold link on the same line also gets a small **Check price on eBay** link after it.
+
+## Where the items come from
+
+1. The article's live `{{EBAY:...}}` tokens (and `ebayBuy.buttons`, described below).
+2. Optional `ebayItems` frontmatter:
+
+```yaml
+ebayItems:
+  - label: "Elite Trainer Box"
+    query: "Pokemon Prismatic Evolutions Elite Trainer Box sealed"
+    image: "/images/blog/prismatic-evolutions-sealed-price-guide/etb.jpg"   # optional, local file
+  - label: "Booster Bundle"
+    query: "Pokemon Prismatic Evolutions Booster Bundle sealed"
+```
+
+3. The article title, as a last resort (the part before the colon, without “price guide”-style endings). Add `ebayItems` to any post where the title makes a poor search.
+
+At most 6 items are shown. Clicks are measured (consent permitting) as `affiliate_click` with `placement` (for example `buybox-intro-buy`, `buybox-end-sold`, `sticky-buy`, `inline-sold`) and `slug`.
 
 ## Buttons come from `{{EBAY:...}}` tokens
 
@@ -13,15 +41,13 @@ Articles already use this Markdown form for live listings (sold comparisons use 
 - Elite Trainer Box: [live listings]({{EBAY:Pokemon Prismatic Evolutions Elite Trainer Box sealed}})
 ```
 
-When `ebayBuy` is set, the Buy on eBay box turns each unique live token into a large button, using that link's label. If the label is a generic phrase like “live listings”, the list-item name (for example “Elite Trainer Box”) is used instead. `{{EBAY_SOLD:...}}` links stay in the article as text links.
+The buy boxes turn each unique live token into a large button, using that link's label. If the label is a generic phrase like “live listings”, the list-item name (for example “Elite Trainer Box”) is used instead. `{{EBAY_SOLD:...}}` links stay in the article as text links.
 
 Frontmatter can override or supplement those tokens (see below). It does not have to relist queries the article already contains.
 
-## What appears when `ebayBuy` is set
+## Extras when `ebayBuy` is set
 
-1. A **Buy on eBay** box immediately under the commission / disclosure line at the top of the article, and **again after the main price table**. Each live `{{EBAY:...}}` token becomes one large primary button. The line “Paid link. We may earn a commission.” sits with the buttons.
-2. A **Shop this grade** link on each row of a price-by-grade table (a Markdown table whose first column is `Grade`, and whose other headers look like prices rather than eBay item numbers or population counts).
-3. A **Shop on eBay** bar, **mobile only** (viewports under 768px), using the `raw` query. The page reserves space for it (`safe-area-inset` included) so it does not cover the article or the footer.
+- A **Shop this grade** link on each row of a price-by-grade table (a Markdown table whose first column is `Grade`, and whose other headers look like prices rather than eBay item numbers or population counts).
 
 ## Frontmatter
 

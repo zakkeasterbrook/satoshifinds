@@ -20,3 +20,8 @@
     font-size: 12px;
   }
 }
+
+/* Contain the visually hidden "(opens in a new tab)" spans so they cannot widen the page on phones. */
+.wrap {
+  position: relative;
+}

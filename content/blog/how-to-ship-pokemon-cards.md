@@ -13,6 +13,13 @@ shareStat: "82¢"
 shareStatLabel: "eBay standard envelope rate for a 1 oz trading card shipment with tracking, eBay help page read Dec 4, 2026"
 heroImage: "/images/blog/how-to-ship-pokemon-cards/card-mailing-costs-2026.png"
 heroAlt: "Bar chart of mailing costs read December 4, 2026: eBay standard envelope 82 cents at 1 ounce, $1.11 at 2 ounces, $1.40 at 3 ounces; USPS stamped letter 82 cents at 1 ounce, or $1.31 with the 49-cent nonmachinable surcharge."
+ebayItems:
+  - label: "Toploaders"
+    query: "toploaders 3x4 trading card"
+  - label: "Bubble mailers"
+    query: "bubble mailers 4x8"
+  - label: "Team bags"
+    query: "team bags trading cards"
 ---
 **Short version.** For a card that sold for **$20 or less** on eBay, use **eBay standard envelope**: **$0.82** for 1 oz, with tracking and up to $20 of protection, as long as you follow its size and packing rules (at most 2 cards in top loaders, no graded cards). Above $20, ship in a **bubble mailer with tracking**. At **$750** or more per order, eBay requires **signature confirmation** for seller protection. Single cards sold for **$200** or more may go through eBay's **Authenticity Guarantee**, where PSA checks the card before it reaches the buyer. All rules below are from eBay and USPS pages read December 4, 2026.
 

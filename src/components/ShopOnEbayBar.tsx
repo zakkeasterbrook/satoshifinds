@@ -1,50 +1,55 @@
+import Image from "next/image";
 import { affiliateLinkAttrs } from "../lib/affiliates";
-import { ebayBuyLink, tcgplayerBuyLink } from "../lib/ebay-buy.mjs";
-import type { EbayBuyButton, EbayBuyConfig } from "../lib/ebay-buy.mjs";
+import { itemLinks, PAID_LINK_LINE, type ArticleBuyItem } from "../lib/article-buy.mjs";
+import type { EbayBuyConfig } from "../lib/ebay-buy.mjs";
 import styles from "./ShopOnEbayBar.module.css";
 
+/** Mobile-only sticky "Shop this card" bar. Height is reserved so it never covers copy. */
 export default function ShopOnEbayBar({
-  buttons,
+  item,
   slug,
-  placement,
+  image,
   config,
 }: {
-  buttons: EbayBuyButton[];
-  slug?: string;
-  /** @deprecated Use slug. */
-  placement?: string;
+  item?: ArticleBuyItem;
+  slug: string;
+  image?: string;
   config?: EbayBuyConfig;
 }) {
-  const first = buttons[0];
-  if (!first) return null;
-  const pageSlug = slug || (placement || "").replace(/^blog-/, "");
+  if (!item) return null;
   const position = "sticky";
-  const tags = { slug: pageSlug, position };
-  const ebay = ebayBuyLink(first.query, tags);
-  const tcg = tcgplayerBuyLink(first, tags, config);
+  // Same tagging as the boxes: customid=<slug>-sticky, subId1=<slug>, subId2=sticky.
+  const links = itemLinks(item, slug, position, 0, config);
+  const photo = item.image || image;
   return (
     <div className={styles.bar} data-ebay-shop-bar="">
+      {photo ? <Image className={styles.photo} src={photo} alt="" width={44} height={44} sizes="44px" loading="lazy" /> : null}
+      <div className={styles.copy}>
+        <p className={styles.title}>Shop this card</p>
+        <p className={styles.paid}>{PAID_LINK_LINE}</p>
+      </div>
       <div className={styles.pair}>
         <a
-          className={`button primary ${styles.button}`}
-          href={ebay.href}
+          className={styles.button}
+          href={links.buy.href}
           target="_blank"
-          rel={ebay.rel}
-          {...affiliateLinkAttrs({ retailer: "ebay", item: first.query, position, slug: pageSlug })}
+          rel={links.buy.rel}
+          {...affiliateLinkAttrs({ retailer: "ebay", item: item.query, position, slug })}
+          aria-label={`Buy on eBay: ${item.label} (paid link, opens in a new tab)`}
         >
-          Buy on eBay
+          eBay
         </a>
         <a
-          className={`button primary ${styles.button}`}
-          href={tcg.href}
+          className={`${styles.button} ${styles.tcg}`}
+          href={links.tcgplayer.href}
           target="_blank"
-          rel={tcg.rel}
-          {...affiliateLinkAttrs({ retailer: "tcgplayer", item: first.query, position, slug: pageSlug })}
+          rel={links.tcgplayer.rel}
+          {...affiliateLinkAttrs({ retailer: "tcgplayer", item: item.query, position, slug })}
+          aria-label={`Buy on TCGplayer: ${item.label} (paid link, opens in a new tab)`}
         >
-          Buy on TCGplayer
+          TCGplayer
         </a>
       </div>
-      <p className={styles.paid}>Paid link. We may earn a commission.</p>
     </div>
   );
 }

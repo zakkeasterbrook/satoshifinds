@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
-import EbayLink from "../../../components/EbayLink";
+import RecordBuyBox from "../../../components/RecordBuyBox";
 import JsonLd from "../../../components/JsonLd";
 import { getChecklist, getChecklistSets, groupLabel, type ChecklistCard } from "../../../lib/checklists";
 import { pageMetadata } from "../../../lib/page-metadata";
@@ -127,7 +127,7 @@ export default async function ChecklistPage({ params }: { params: Promise<{ set:
           </Link>
         ))}
       </div>
-      <EbayLink query={checklist.ebayQuery} />
+      <RecordBuyBox query={checklist.ebayQuery} slug={`checklists-${checklist.slug}`} position="set" />
       <p className={styles.note}>{checklist.note}</p>
       {groups.map((group) => {
         const cards = checklist.cards.filter((card) => card.group === group);

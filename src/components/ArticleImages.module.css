@@ -1,0 +1,85 @@
+.hero,
+.figure {
+  margin: 28px 0;
+}
+
+.hero img,
+.figure img {
+  width: 100%;
+  height: auto;
+  border-radius: 4px;
+  background: #ebe8dc;
+}
+
+.hero figcaption,
+.figure figcaption,
+.gallery figcaption {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  margin-top: 8px;
+  font-size: 13px;
+  line-height: 1.5;
+}
+
+.caption {
+  color: var(--ink);
+}
+
+.credit {
+  color: var(--muted);
+  font-size: 12px;
+}
+
+.credit a {
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+.gallery {
+  margin: 32px 0;
+}
+
+.galleryTitle {
+  margin: 0 0 12px;
+  font: 700 20px/1.2 Georgia, serif;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 16px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.two {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+
+.grid figure {
+  margin: 0;
+}
+
+.grid img {
+  width: 100%;
+  height: auto;
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
+  border-radius: 4px;
+  background: #ebe8dc;
+}
+
+@media (max-width: 900px) {
+  .grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 600px) {
+  .grid,
+  .two {
+    grid-template-columns: 1fr;
+  }
+}

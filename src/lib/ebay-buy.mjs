@@ -360,7 +360,7 @@ export function isMainPriceTable(headers) {
   return labels.some((header) => PRICE_HEADER.test(header));
 }
 
-function firstPriceTableEnd(lines) {
+export function firstPriceTableEnd(lines) {
   let i = 0;
   while (i < lines.length) {
     const line = lines[i];
