@@ -46,7 +46,7 @@ export async function svgToPng(svg, out, width = 1600) {
   await sharp(Buffer.from(svg), { density: 192 }).resize({ width }).flatten({ background: "#f5f2e9" }).png({ compressionLevel: 9 }).toFile(out);
 }
 
-export const LEDGER_KINDS = ["third-party", "original", "owner-scan", "auction-credited", "official-card-image", "collector-submission"];
+export const LEDGER_KINDS = ["third-party", "original", "owner-scan", "auction-credited", "official-card-image", "collector-submission", "official-product-render"];
 export const AUCTION_CREDITED_BASIS = "CEO case-by-case 2026-12-05";
 export const AUCTION_CREDITED_PER_POST = 2;
 export const AUCTION_HOUSE_DOMAINS = [
@@ -69,6 +69,8 @@ export const OFFICIAL_CARD_IMAGE_HOST = "images.pokemontcg.io";
 export const COLLECTOR_SUBMISSION_GRANT_PLATFORMS = ["site", "x", "instagram", "facebook"];
 /** Same shape as /submit submission ids (submit-core isSubmissionId). */
 export const SUBMISSION_ID = /^[A-Za-z0-9_-]{22}$/;
+export const OFFICIAL_PRODUCT_CREDIT = "Image: The Pokémon Company";
+export const OFFICIAL_PRODUCT_BASIS = "CEO exception 2026-12-06";
 
 const KIND_LIST = LEDGER_KINDS.join(" | ");
 
@@ -190,6 +192,12 @@ export function entryProblems(e = {}) {
       }
       if (grants.site === false) failures.push(`${file}: site use is not allowed because grants.site is false.`);
     }
+  } else if (e.kind === "official-product-render") {
+    need(e, ["product", "credit", "basis", "rights_log_id", "changes"], failures, file);
+    if (e.credit && e.credit !== OFFICIAL_PRODUCT_CREDIT) failures.push(`${file}: credit must be exactly "${OFFICIAL_PRODUCT_CREDIT}".`);
+    if (e.caption && e.caption !== OFFICIAL_PRODUCT_CREDIT) failures.push(`${file}: caption must be exactly "${OFFICIAL_PRODUCT_CREDIT}".`);
+    if (e.basis && e.basis !== OFFICIAL_PRODUCT_BASIS) failures.push(`${file}: basis must be exactly "${OFFICIAL_PRODUCT_BASIS}".`);
+    if (e.changes && e.changes !== "none") failures.push(`${file}: official-product-render images must be used unmodified (changes must be "none").`);
   } else if (e.kind) {
     failures.push(`${file}: unknown kind "${e.kind}" (${KIND_LIST}).`);
   }
@@ -210,4 +218,46 @@ export function auctionCreditedCountProblems(images = []) {
     }
   }
   return failures;
+}
+
+/** Read the exact `product:` value from a blog post's YAML frontmatter, or undefined. */
+export function frontmatterProduct(markdown) {
+  const block = String(markdown || "").match(/^---\r?\n([\s\S]*?)\r?\n---/);
+  if (!block) return undefined;
+  const line = block[1].match(/^product:\s*(.+)$/m);
+  if (!line) return undefined;
+  let value = line[1].trim();
+  if ((value.startsWith('"') && value.endsWith('"')) || (value.startsWith("'") && value.endsWith("'"))) {
+    value = value.slice(1, -1);
+  }
+  return value.trim() || undefined;
+}
+
+/** official-product-render may only be ledgered to the page whose frontmatter product matches. */
+export function officialProductPageProblems(e = {}, postMarkdown) {
+  const file = (e.file && String(e.file).trim()) || "(missing file)";
+  const post = (e.post && String(e.post).trim()) || "(missing post)";
+  const product = String(e.product || "").trim();
+  if (postMarkdown == null) {
+    return [`${file}: official-product-render post "${post}" was not found under content/blog/. It may only appear on that exact product's page.`];
+  }
+  const pageProduct = frontmatterProduct(postMarkdown);
+  if (!pageProduct) {
+    return [`${file}: post "${post}" has no product frontmatter; official-product-render is only allowed on the page about "${product || "that exact product"}".`];
+  }
+  if (product && pageProduct !== product) {
+    return [`${file}: official-product-render product "${product}" does not match post "${post}" frontmatter product "${pageProduct}".`];
+  }
+  return [];
+}
+
+/** official-product-render may not be embedded or used as the hero on any other post. */
+export function officialProductUseProblems(e = {}, usedOnPostSlug) {
+  const file = (e.file && String(e.file).trim()) || "(missing file)";
+  const post = String(e.post || "").trim();
+  const slug = String(usedOnPostSlug || "").replace(/\.(md|mdx)$/i, "");
+  if (post && slug && post !== slug) {
+    return [`${file}: official-product-render may only appear on post "${post}" (the page for "${e.product || "this product"}"), not on "${slug}".`];
+  }
+  return [];
 }

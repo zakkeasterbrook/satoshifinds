@@ -14,7 +14,7 @@ export default function LedgerCaption({ entry }: { entry: LedgerCredit }) {
       </a>
     );
   }
-  if (entry.kind === "official-card-image" || entry.kind === "collector-submission") {
+  if (entry.kind === "official-card-image" || entry.kind === "collector-submission" || entry.kind === "official-product-render") {
     return <>{entry.credit || entry.caption}</>;
   }
   return <>{entry.caption}</>;

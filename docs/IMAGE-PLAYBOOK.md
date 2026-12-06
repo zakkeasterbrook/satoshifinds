@@ -68,7 +68,7 @@ This is a narrow exception to the NEVER list below, set by the CEO under the own
 - Screenshots of other sites, even "for commentary", unless the owner approves in writing.
 
 ## Card artwork is a separate question from the photo licence
-A CC licence covers the **photograph**, never the artwork on a card or pack in it. Pokémon art is © Nintendo / Creatures / GAME FREAK / The Pokémon Company. In the general editorial-photo pipeline, we show it only incidentally or as small cropped editorial comparison, never as a hero, wallpaper or product-selling image. Every ledger entry for a photo that includes card/pack art carries a `subject_note` saying so. Approved EPN product photographs follow the separate partner permission and matching-offer restrictions above; they are not general-purpose licensed artwork. Ledger kind `official-card-image` is the exception for official pokemontcg.io scans used only to identify the card discussed, never as a hero. When in doubt, use an original diagram instead of a card image.
+A CC licence covers the **photograph**, never the artwork on a card or pack in it. Pokémon art is © Nintendo / Creatures / GAME FREAK / The Pokémon Company. In the general editorial-photo pipeline, we show it only incidentally or as small cropped editorial comparison, never as a hero, wallpaper or product-selling image. Every ledger entry for a photo that includes card/pack art carries a `subject_note` saying so. Approved EPN product photographs follow the separate partner permission and matching-offer restrictions above; they are not general-purpose licensed artwork. Ledger kind `official-card-image` is the exception for official pokemontcg.io scans used only to identify the card discussed, never as a hero. Ledger kind `official-product-render` is the exception for unmodified official The Pokémon Company sealed-product images, allowed as the hero only on that exact product's page. When in doubt, use an original diagram instead of a card image.
 
 ## Per-post routine (copy into the PR description)
 1. List the images the post would benefit from (max 3 to 5).
@@ -106,7 +106,7 @@ A CC licence covers the **photograph**, never the artwork on a card or pack in i
 - Do not use identifiable photos of children or private individuals, even if the licence allows it.
 
 ## The ledger (`data/image-rights.json`)
-One entry per file under `public/images/blog/`, plus remote official card images (see below). Required: `file`, `kind` (`third-party` | `original` | `owner-scan` | `auction-credited` | `official-card-image` | `collector-submission`), `post`, `title`, `author`, `license`, `checked` (date), `caption`, `alt`; third-party also `source_url` and `license_url`; owner scans also `captured` and `owner_approved: true`; local files also `sha256`. `npm run check` fails if a file has no entry, the file changed since it was ledgered, the licence is not on the allow-list, a source is on the never-list, or a post embeds an unledgered or remote image (except a ledgered `official-card-image`).
+One entry per file under `public/images/blog/`, plus remote official card images (see below). Required: `file`, `kind` (`third-party` | `original` | `owner-scan` | `auction-credited` | `official-card-image` | `collector-submission` | `official-product-render`), `post`, `title`, `author`, `license`, `checked` (date), `caption`, `alt`; third-party also `source_url` and `license_url`; owner scans also `captured` and `owner_approved: true`; local files also `sha256`. `npm run check` fails if a file has no entry, the file changed since it was ledgered, the licence is not on the allow-list, a source is on the never-list, or a post embeds an unledgered or remote image (except a ledgered `official-card-image`).
 
 ### `auction-credited` (CEO case-by-case, 2026-12-05)
 
@@ -195,6 +195,44 @@ Copy-paste example:
 ```
 
 `webdev_ref` is the /submit review-queue id (`^[A-Za-z0-9_-]{22}$`). Replace the example id and credit with the real submission’s values. Do not publish a submission until it is approved, and never put the submitter’s email or mailing address in the ledger or caption.
+
+### `official-product-render` (official sealed-product images)
+
+Official The Pokémon Company images of a sealed product, used unmodified (`changes` must be `"none"`). Caption and credit must be exactly `Image: The Pokémon Company`. Required extra fields: `product` (the exact product name), `rights_log_id` (Curator's media-rights log id), `basis` (exactly `CEO exception 2026-12-06`).
+
+The image may appear only on the page about that exact product, including as the hero (unlike `official-card-image`). The checkable rule: the blog post named by `post` must have YAML frontmatter `product:` whose value equals the ledger `product` field exactly, and the file may not be embedded, used in a photo-gallery, or set as `heroImage` on any other post. A broader set guide that covers several sealed products does not qualify; give the product its own page and set `product` there.
+
+Copy-paste example:
+
+```json
+{
+  "file": "/images/blog/prismatic-evolutions-elite-trainer-box/etb-official.png",
+  "kind": "official-product-render",
+  "post": "prismatic-evolutions-elite-trainer-box",
+  "title": "Prismatic Evolutions Elite Trainer Box",
+  "author": "The Pokémon Company",
+  "license": "Official product image, The Pokémon Company",
+  "checked": "2026-12-06",
+  "sha256": "<sha256 of the local file>",
+  "changes": "none",
+  "caption": "Image: The Pokémon Company",
+  "alt": "Official render of the Prismatic Evolutions Elite Trainer Box",
+  "credit": "Image: The Pokémon Company",
+  "product": "Prismatic Evolutions Elite Trainer Box",
+  "rights_log_id": "O-YYYYMMDD-NN",
+  "basis": "CEO exception 2026-12-06"
+}
+```
+
+The matching post starts with:
+
+```yaml
+---
+title: Prismatic Evolutions Elite Trainer Box
+product: "Prismatic Evolutions Elite Trainer Box"
+heroImage: /images/blog/prismatic-evolutions-elite-trainer-box/etb-official.png
+---
+```
 
 ## Finding more material later
 - Re-run `npm run images:find` with new keywords whenever a post is added. Staged candidates are never committed.

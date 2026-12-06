@@ -1,5 +1,8 @@
 import test from "node:test";
 import assert from "node:assert/strict";
+import { readFileSync } from "node:fs";
+import { dirname, join } from "node:path";
+import { fileURLToPath } from "node:url";
 import {
   entryProblems,
   auctionCreditedCountProblems,
@@ -9,6 +12,11 @@ import {
   OFFICIAL_CARD_CREDIT,
   OFFICIAL_CARD_BASIS,
   COLLECTOR_SUBMISSION_GRANT_PLATFORMS,
+  OFFICIAL_PRODUCT_CREDIT,
+  OFFICIAL_PRODUCT_BASIS,
+  frontmatterProduct,
+  officialProductPageProblems,
+  officialProductUseProblems,
 } from "../src/lib/image-ledger.mjs";
 
 const common = {
@@ -166,4 +174,61 @@ test("collector-submission fails a site use when grants.site is false", () => {
     grants: { site: false, x: true, instagram: true, facebook: true },
   });
   assert.ok(problems.some((p) => p.includes("grants.site") && p.includes("false")), problems.join(" | "));
+});
+
+const fixture = (name) => readFileSync(join(dirname(fileURLToPath(import.meta.url)), "fixtures/official-product-render", name), "utf8");
+
+const validProductRender = {
+  file: "/images/blog/prismatic-evolutions-elite-trainer-box/etb-official.png",
+  kind: "official-product-render",
+  post: "prismatic-evolutions-elite-trainer-box",
+  title: "Prismatic Evolutions Elite Trainer Box",
+  author: "The Pokémon Company",
+  license: "Official product image, The Pokémon Company",
+  checked: "2026-12-06",
+  sha256: "c".repeat(64),
+  alt: "Official render of the Prismatic Evolutions Elite Trainer Box",
+  credit: OFFICIAL_PRODUCT_CREDIT,
+  caption: OFFICIAL_PRODUCT_CREDIT,
+  product: "Prismatic Evolutions Elite Trainer Box",
+  rights_log_id: "O-20261206-01",
+  basis: OFFICIAL_PRODUCT_BASIS,
+  changes: "none",
+};
+
+test("valid official-product-render entry is accepted on its product page", () => {
+  assert.deepEqual(entryProblems(validProductRender), []);
+  const page = fixture("prismatic-evolutions-elite-trainer-box.md");
+  assert.equal(frontmatterProduct(page), "Prismatic Evolutions Elite Trainer Box");
+  assert.deepEqual(officialProductPageProblems(validProductRender, page), []);
+  assert.deepEqual(officialProductUseProblems(validProductRender, "prismatic-evolutions-elite-trainer-box.md"), []);
+});
+
+test("official-product-render rejects missing fields, a credit mismatch, and a wrong basis", () => {
+  const missing = entryProblems({
+    ...validProductRender,
+    product: "",
+    credit: "",
+    basis: "",
+    rights_log_id: "",
+    changes: "",
+  });
+  for (const field of ["product", "credit", "basis", "rights_log_id", "changes"]) {
+    assert.ok(missing.some((p) => p.includes(`"${field}" is empty`)), `expected empty ${field}, got: ${missing.join(" | ")}`);
+  }
+  const credit = entryProblems({ ...validProductRender, credit: "Photo: The Pokémon Company" });
+  assert.ok(credit.some((p) => p.includes("credit must be exactly") && p.includes(OFFICIAL_PRODUCT_CREDIT)), credit.join(" | "));
+  const basis = entryProblems({ ...validProductRender, basis: "CEO case-by-case 2026-12-05" });
+  assert.ok(basis.some((p) => p.includes("basis must be exactly") && p.includes(OFFICIAL_PRODUCT_BASIS)), basis.join(" | "));
+  const changes = entryProblems({ ...validProductRender, changes: "cropped" });
+  assert.ok(changes.some((p) => p.includes("used unmodified") && p.includes("none")), changes.join(" | "));
+});
+
+test("official-product-render is rejected when the post is not that product's page", () => {
+  const missingPost = officialProductPageProblems(validProductRender, null);
+  assert.ok(missingPost.some((p) => p.includes("was not found") && p.includes("prismatic-evolutions-elite-trainer-box")), missingPost.join(" | "));
+  const other = officialProductPageProblems(validProductRender, fixture("other-post.md"));
+  assert.ok(other.some((p) => p.includes("does not match") && p.includes("Scarlet & Violet Booster Bundle")), other.join(" | "));
+  const wrongUse = officialProductUseProblems(validProductRender, "base-set-charizard-price-guide.md");
+  assert.ok(wrongUse.some((p) => p.includes("may only appear on post") && p.includes("base-set-charizard-price-guide")), wrongUse.join(" | "));
 });
