@@ -1,0 +1,42 @@
+{
+ "post": "umbreon-vmax-alt-art-215-203-value",
+ "name": "umbreon-vmax-215-psa-10-latest-five",
+ "type": "bar",
+ "title": "Moonbreon PSA 10: the five latest sales",
+ "subtitle": "eBay sales PriceCharting recorded Dec 3 to 4, 2026. The median is $3,200.",
+ "unit": "usd",
+ "bars": [
+  {
+   "label": "Dec 3",
+   "sublabel": "item 287774250122",
+   "value": 3200
+  },
+  {
+   "label": "Dec 3",
+   "sublabel": "item 900142811087",
+   "value": 3290
+  },
+  {
+   "label": "Dec 3",
+   "sublabel": "item 287687247261 (Best Offer)",
+   "value": 3199
+  },
+  {
+   "label": "Dec 4",
+   "sublabel": "item 900118035131",
+   "value": 3250
+  },
+  {
+   "label": "Dec 4",
+   "sublabel": "item 800956265976",
+   "value": 3200,
+   "highlight": true
+  }
+ ],
+ "source": "Source: PriceCharting sold rows for Umbreon VMAX #215 (eBay item numbers shown), read Dec 5, 2026.",
+ "alt": "Bar chart of five Moonbreon PSA 10 eBay sales Dec 3 to 4, 2026: $3,200, $3,290, $3,199 (Best Offer), $3,250 and $3,200.",
+ "caption": "Original chart by Satoshi Finds from the eBay item numbers listed in this article.",
+ "data_sources": [
+  "https://www.pricecharting.com/game/pokemon-evolving-skies/umbreon-vmax-215"
+ ]
+}

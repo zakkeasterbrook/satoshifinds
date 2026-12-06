@@ -1,0 +1,67 @@
+{
+ "post": "umbreon-vmax-alt-art-215-203-value",
+ "name": "umbreon-vmax-215-psa-population-by-grade",
+ "type": "bar",
+ "title": "Moonbreon PSA population by grade",
+ "subtitle": "Copies PSA has graded at each grade, per TCGScreener (says it uses PSA's report), Dec 5, 2026. Half grades omitted.",
+ "unit": "count",
+ "bars": [
+  {
+   "label": "PSA 10",
+   "sublabel": "68.8% of all PSA copies",
+   "value": 22171,
+   "highlight": true
+  },
+  {
+   "label": "PSA 9",
+   "sublabel": "20.9%",
+   "value": 6749
+  },
+  {
+   "label": "PSA 8",
+   "sublabel": "5.4%",
+   "value": 1728
+  },
+  {
+   "label": "PSA 7",
+   "sublabel": "1.7%",
+   "value": 564
+  },
+  {
+   "label": "PSA 6",
+   "sublabel": "1.3%",
+   "value": 404
+  },
+  {
+   "label": "PSA 5",
+   "sublabel": "0.7%",
+   "value": 211
+  },
+  {
+   "label": "PSA 4",
+   "sublabel": "0.5%",
+   "value": 147
+  },
+  {
+   "label": "PSA 1",
+   "sublabel": "0.3%",
+   "value": 100
+  },
+  {
+   "label": "PSA 3",
+   "sublabel": "0.2%",
+   "value": 77
+  },
+  {
+   "label": "PSA 2",
+   "sublabel": "0.1%",
+   "value": 44
+  }
+ ],
+ "source": "Source: TCGScreener, Umbreon VMAX 215 population, read Dec 5, 2026 (PSA total 32,248 across all grades). PSA's own page refused our research machine.",
+ "alt": "Bar chart of PSA population for Umbreon VMAX 215/203 on Dec 5, 2026: PSA 10 22,171; PSA 9 6,749; PSA 8 1,728; PSA 7 564; PSA 6 404; PSA 5 211; PSA 4 147; PSA 1 100; PSA 3 77; PSA 2 44.",
+ "caption": "Original chart by Satoshi Finds from the dated population figures cited in this article.",
+ "data_sources": [
+  "https://tcgscreener.com/pokemon/evolving-skies/umbreon-vmax-215"
+ ]
+}
