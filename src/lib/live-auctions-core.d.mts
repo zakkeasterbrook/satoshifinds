@@ -1,0 +1,26 @@
+export type LiveLot = {
+  itemId: string;
+  title: string;
+  image: string;
+  currentBid: number;
+  currency: string;
+  bidCount: number | null;
+  endTime: string;
+  condition: string | null;
+  url: string;
+};
+export type BrowseItemSummary = Record<string, unknown>;
+export const CARD_LEAF_CATEGORIES: Set<string>;
+export const SEARCH_CATEGORIES: { ccg: string; sports: string; nonSport: string };
+export function legacyItemId(summary: unknown): string;
+export function rejectReason(summary: unknown, options?: { minBid?: number; maxBid?: number }): string;
+export function ebayPhoto(url: string): string;
+export function toLot(summary: unknown): LiveLot;
+export function filterActiveLots<T extends { itemId: string; endTime: string }>(lots: T[], now?: number | Date, options?: { graceMs?: number; limit?: number }): T[];
+export function msUntilEnd(lot: { endTime: string }, now?: number | Date): number;
+export function formatCountdown(ms: number): string;
+export function formatEndTimeET(iso: string): string;
+export function deriveArticleQuery(post: { liveEbayQuery?: string; tags?: string[] }): string;
+export function categoriesForQuery(query: string): string[];
+export function normalizeTitle(value: string): string;
+export function compsForTitle<T extends { match: string[]; date: string }>(title: string, sales: T[], limit?: number): T[];

@@ -12,6 +12,9 @@ import ShoppingPicks from "../../../components/ShoppingPicks";
 import EbayListings, { type EbayListingsKind } from "../../../components/EbayListings";
 import BuyOnEbay from "../../../components/BuyOnEbay";
 import ShopOnEbayBar from "../../../components/ShopOnEbayBar";
+import LiveOnEbay from "../../../components/LiveOnEbay";
+import { deriveArticleQuery } from "../../../lib/live-auctions-core.mjs";
+import { isLiveAuctionSourceConfigured } from "../../../lib/live-auctions";
 import { getPostShoppingPicks } from "../../../lib/shopping-picks";
 import { siteOrigin } from "../../../lib/site";
 import { topicsForPost } from "../../../lib/blog-topics.mjs";
@@ -121,6 +124,9 @@ export default async function BlogPostPage({ params }: { params: Promise<{ slug:
   const ebayBuyButtons = post.ebayBuyButtons || [];
   const showEbayBuy = ebayBuyButtons.length > 0;
   const slots = showEbayBuy ? splitBuyBoxSlots(post.content) : null;
+  // Live card and sealed auctions on Pokémon articles, after the markdown.
+  const isPokemon = post.category === "pokemon" || post.tags.some((tag) => /pok[eé]mon/i.test(tag));
+  const liveEbay = isPokemon && isLiveAuctionSourceConfigured() && Boolean(deriveArticleQuery(post));
   const structuredData = (
     <>
       <JsonLd
@@ -247,6 +253,7 @@ export default async function BlogPostPage({ params }: { params: Promise<{ slug:
         {showEbayBuy && slots?.afterTable ? <BuyOnEbay buttons={ebayBuyButtons} slug={post.slug} config={ebayBuy} variant="after-table" /> : null}
         <BlogMarkdown content={showEbayBuy ? (slots?.rest || "") : post.content} affiliateUrls={post.affiliateUrls} placement={`blog-${post.slug}`} slug={post.slug} ebayBuy={ebayBuy} />
         {ebayPlacement && <EbayListings key={post.slug} kind={ebayPlacement} placement={`blog-${post.slug}`} />}
+        {liveEbay && <LiveOnEbay key={post.slug} slug={post.slug} />}
         <CollectorNextStep tags={post.tags} />
         <PostShare url={shareUrl} title={post.title} image={pinImage} variant="end" />
         <footer className="article-end">

@@ -39,6 +39,8 @@ export type BlogPost = {
   sharePhotoLabel?: string;
   shareStat?: string;
   shareStatLabel?: string;
+  /** "Live on eBay" search override for the article module; "off" hides it. Derived from tags and title when unset. */
+  liveEbayQuery?: string;
   giftAges: string[];
   giftBudgets: string[];
   /** Optional eBay search CTAs for price guides. Absent means the feature is off. */
@@ -160,6 +162,7 @@ function readPostFile(file: string): BlogPost {
     sharePhotoLabel: optionalString(record, "sharePhotoLabel", name),
     shareStat: optionalString(record, "shareStat", name),
     shareStatLabel: optionalString(record, "shareStatLabel", name),
+    liveEbayQuery: optionalString(record, "liveEbayQuery", name),
     giftAges,
     giftBudgets,
     ebayBuy,
@@ -180,6 +183,29 @@ function blogFiles(): string[] {
     .filter((name) => POST_FILE.test(name) && name.toLowerCase() !== "readme.md")
     .map((name) => path.join(BLOG_DIR, name))
     .sort();
+}
+
+export type BlogPostMeta = Pick<BlogPost, "slug" | "title" | "tags" | "date" | "draft" | "liveEbayQuery">;
+
+/**
+ * Front matter only (no Markdown or affiliate processing), for request-time
+ * routes such as /ending-soon and /api/live-lots. Full validation stays in
+ * getAllBlogPosts(), which every build runs.
+ */
+export function getVisibleBlogPostMeta(options?: { now?: Date; env?: Record<string, string | undefined> }): BlogPostMeta[] {
+  return blogFiles().flatMap((file) => {
+    const { data } = matter(fs.readFileSync(file, "utf8"));
+    const record = data as Record<string, unknown>;
+    const meta: BlogPostMeta = {
+      slug: path.basename(file).replace(POST_FILE, ""),
+      title: typeof record.title === "string" ? record.title.trim() : "",
+      tags: Array.isArray(record.tags) ? record.tags.filter((tag): tag is string => typeof tag === "string") : [],
+      date: typeof record.date === "string" ? record.date.trim() : "",
+      draft: record.draft === true,
+      liveEbayQuery: typeof record.liveEbayQuery === "string" ? record.liveEbayQuery.trim() || undefined : undefined,
+    };
+    return meta.title && DATE.test(meta.date) && isPubliclyVisible(meta, options) ? [meta] : [];
+  });
 }
 
 /** All valid posts, including drafts and future-dated ones. Used for validation. */
