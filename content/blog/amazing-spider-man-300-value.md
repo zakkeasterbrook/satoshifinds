@@ -23,6 +23,16 @@ Per [Marvel's issue page](https://www.marvel.com/comics/issue/6706/the_amazing_s
 
 It is also one of the most graded comics there is. Slabdata.com, a site that tracks CGC census data, wrote in May 2020 that ASM #300 was the most submitted book since CGC began grading comics in 2000, with more than 22,000 copies graded by then ([slabdata.com, May 18, 2020](https://www.slabdata.com/blog/2020/amazing-spider-man-300/)). That supply is why a mid-grade copy is affordable and why the top grade carries the premium.
 
+Hake's Auctions posted a CGC 9.6 copy of ASM #300 in February 2025, labelling it the first Venom. The post does not say whether it is the direct or the newsstand edition.
+
+```x-post
+url: https://x.com/HakesAuctions/status/1887154415447998575
+author: Hake's Auctions
+handle: HakesAuctions
+date: 2025-02-05
+text: SPIDER-MAN fans! Our current online only auction offers over 700 CGC and CBCS certified comics, and presents a great way to get ahold of ASM #300 MAY 1988 CGC 9.6 NM (FIRST VENOM)! Closes February 12th! https://t.co/yT1Y5Ym7hH #comics #spiderman #marvel #collectibles https://t.co/JItj5aVpF8
+```
+
 ## How were these prices collected?
 
 - **Source.** eBay sold rows recorded on PriceCharting's [ASM #300](https://www.pricecharting.com/game/comic-books-amazing-spider-man/amazing-spider-man-300-1988) and [ASM #300 Newsstand](https://www.pricecharting.com/game/comic-books-amazing-spider-man/amazing-spider-man-newsstand-300-1988) pages, read December 4, 2026. PriceCharting sorts each sale onto one of the two pages; we did not check every listing photo ourselves.
