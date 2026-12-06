@@ -238,3 +238,11 @@ test("tag or measurement failures are contained", () => {
   assert.equal(failedClient.pageView("/gifts"), false);
   assert.doesNotThrow(() => failedClient.setConsent("denied"));
 });
+
+test("affiliate clicks keep editorial placement and slug labels for buy boxes", () => {
+  assert.deepEqual(
+    googleEventForMeasurement({ name: "Collector affiliate_click", properties: { merchant: "www.ebay.com", placement: "buybox-intro-buy", slug: "umbreon-vmax-alt-art-215-203-value", page: "/blog/x" } }).properties,
+    { placement: "buybox-intro-buy", slug: "umbreon-vmax-alt-art-215-203-value", merchant: "www.ebay.com" },
+  );
+  assert.deepEqual(googleEventForMeasurement({ name: "Collector affiliate_click", properties: { slug: "Not A Slug?" } }).properties, {});
+});

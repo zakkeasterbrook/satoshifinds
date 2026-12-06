@@ -13,6 +13,13 @@ shareStat: "3 5/16 × 4 7/8 in"
 shareStatLabel: "The semi-rigid holder size PSA requires for standard cards; no top loaders (PSA Shipping Guide)"
 heroImage: "/images/blog/how-to-prepare-pokemon-cards-for-grading/grading-holder-sizes.png"
 heroAlt: "Bar chart of heights: a standard card is 3.5 inches tall, a 3 by 4 inch top loader 4 inches, and the semi-rigid holder PSA requires 4 7/8 inches (3 5/16 by 4 7/8 inches). PSA says not to use toploaders."
+ebayItems:
+  - label: "Semi-rigid card holders"
+    query: "Card Saver 1 semi rigid card holder"
+  - label: "Penny sleeves"
+    query: "penny sleeves trading cards"
+  - label: "PSA graded Pokémon cards"
+    query: "Pokemon card PSA graded"
 ---
 **Short version.** Before you send Pokémon cards for grading: check each card against the grade you hope for, do not clean it with anything but a dry cloth, put it in a **clear penny sleeve** and then a **semi-rigid holder**, and stack the cards in the order of your submission form. PSA's own guide says semi-rigid holders for standard cards **must be 3 5/16 × 4 7/8 inches**, and **not to use toploaders, tape, pull tabs or sticky notes**. CGC's instructions are similar. Everything below comes from the graders' published instructions, read December 4, 2026, and they change, so check them again before you ship.
 

@@ -13,6 +13,11 @@ tags: ["Pokémon", "PSA", "Grading", "Buying guide"]
 keywords: ["gold Pokémon cards", "Mega Hyper Rare grading", "gold Mega Charizard X ex 130/094", "PSA Mega Hyper Rare list"]
 heroImage: "/images/blog/psa-verification/evidence-checklist.png"
 heroAlt: "Satoshi Finds illustration of four buying checks covering the certification record, current photographs, holder and purchase terms."
+ebayItems:
+  - label: "Mega Hyper Rare gold cards"
+    query: "Pokemon Mega Hyper Rare gold card"
+  - label: "PSA graded Mega Hyper Rares"
+    query: "Pokemon Mega Hyper Rare PSA"
 ---
 
 If someone asks for a “gold Mega Charizard” for Christmas, ask for the number on their wish list. **Mega Charizard X ex 130/094** and **Mega Charizard Y ex 294/217** are two distinct cards. Both appear in PSA’s November 25, 2026 decision to stop grading Mega Hyper Rares in every language except Japanese. A card’s name, gold coloring or country of purchase alone cannot identify the printing. [Read PSA’s original announcement](https://www.psacard.com/articles/articleview/15794/psa-stops-grading-english-mega-hyper-rare-pokemon-cards).

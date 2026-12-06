@@ -9,6 +9,13 @@ keywords: ["serialized Luffy 181/700", "Jump Festa C-J1", "Pandaman C-J3", "1998
 heroImage: "/images/blog/spongebob-trading-cards-aquatic-amigos-topps-price-guide/aquatic-amigos-clear-cello-front.jpg"
 heroAlt: "Original Satoshi Finds photograph of an unopened clear-cello SpongeBob Aquatic Amigos pack with AA-042 Squidward facing outward."
 draft: false
+ebayItems:
+  - label: "Luffy serialized cards"
+    query: "One Piece Luffy serialized card"
+  - label: "1998 KFC Pokémon promos"
+    query: "1998 KFC Pokemon"
+  - label: "Aquatic Amigos SpongeBob promo"
+    query: "SpongeBob Aquatic Amigos 2003 promo card"
 ---
 
 A serial number, a convention package, a game rule, a restaurant advertisement and an unopened wrapper: five different kinds of evidence can help identify collectible objects. These research notes bring together discoveries from the Satoshi Finds archive and recent social posts. Each entry links to the underlying research and original photographs or scans, where available. The dates of a sale, a promotion and a publication are not interchangeable.

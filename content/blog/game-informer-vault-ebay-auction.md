@@ -15,6 +15,11 @@ shareStat: "14,000+"
 shareStatLabel: "Items in the Game Informer Vault listing GameStop put on eBay, Dec 2, 2026"
 heroImage: "/images/blog/game-informer-vault-ebay-auction/game-informer-vault-inventory.png"
 heroAlt: "Bar chart of Game Informer Vault inventory lines per Game Collecting's analysis: 13,734 games, 756 memorabilia items, 383 hardware and peripherals."
+ebayItems:
+  - label: "Game Informer magazines"
+    query: "Game Informer magazine"
+  - label: "Sealed retro video games"
+    query: "sealed retro video game graded"
 ---
 **Short version.** On **December 2, 2026**, GameStop listed the **Game Informer Vault**, the reference collection of the video game magazine it owned from 2000 to 2024, as **one eBay lot** with **no reserve**. Bidding opened at $1 and stopped at **$100 million**, which eBay says is its maximum bidding threshold. eBay then **took the listing down** for what it called a "policy violation," per its statement to Bloomberg. **No sale happened.** The $100 million is not a price and should not be used as a comp. What is real is the collection itself: **more than 14,000 cataloged items**, mostly games, plus consoles, framed covers, statues and arcade cabinets.
 

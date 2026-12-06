@@ -12,6 +12,11 @@ tags: ["Pokémon", "Grading", "Research methods", "Buying guide", "Population re
 keywords: ["how to read PSA population report", "PSA pop 1 meaning", "PSA population calculator", "PSA gem rate", "low pop Pokemon cards"]
 heroImage: "/images/blog/population/same-pop-three.png"
 heroAlt: "Two hypothetical PSA census examples: three of twelve is 25 percent, while three of six hundred is 0.5 percent. Neither is a print run or a grading probability."
+ebayItems:
+  - label: "PSA graded Pokémon cards"
+    query: "Pokemon card PSA graded"
+  - label: "PSA 10 vintage Pokémon"
+    query: "vintage Pokemon PSA 10"
 ---
 
 A listing says **“PSA 9, Pop 1.”** That sounds like an exceptionally scarce card. But one recorded result at one grade is a narrower statement than one surviving copy.
