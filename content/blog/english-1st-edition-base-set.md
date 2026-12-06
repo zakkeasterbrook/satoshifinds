@@ -608,8 +608,6 @@ Grading addresses the condition of a particular object. Centering, corners, edge
 
 Choose grading because it suits the object and your collecting purpose. Authentication, consistent cataloging and protected display are different goals from chasing a particular number on a label. Decide which problem you are actually trying to solve before paying for a service.
 
-For a binder collection, compare [albums and compatible binder pages](/shop?category=binders-storage). For a single raw holo, the [sleeves and holders comparison](/shop?category=sleeves-holders) shows which products go around the card and which go around an existing holder.
-
 ### A practical storage and submission plan
 
 Keep the collecting record with the object: number, printing, variant, condition observations, purchase date and supporting photographs. Record a certificate number exactly, without treating the holder as a substitute for checking the underlying card. A simple inventory is useful when comparing a new purchase, arranging insurance or deciding which gap to fill next.
