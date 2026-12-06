@@ -41,7 +41,7 @@ export default function SiteHeader({ hiddenHrefs = [], showGiftGuide = false }: 
     }}>
       <Link href="/" className="brand" onClick={close}>
         <span className="brand-seal">s.</span>
-        <span>satoshi finds<span className="brand-caption">RARE FINDS. REAL HISTORY.</span></span>
+        <span>Satoshi Finds<span className="brand-caption">RARE FINDS. REAL HISTORY.</span></span>
       </Link>
       <div className={styles.tools}>
         <CardSearch />

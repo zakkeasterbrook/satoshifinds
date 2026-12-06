@@ -10,7 +10,7 @@ import HomeBaseSetDisplay from "../components/base-set/HomeBaseSetDisplay";
 import ArrowUpRight from "../components/base-set/ArrowUpRight";
 import { getVisibleBlogPosts } from "../lib/blog";
 import { cards, coverageLabel } from "../lib/pikachu";
-import { defaultTitle, pageMetadata } from "../lib/page-metadata";
+import { homeDescription, homeTitle, pageMetadata } from "../lib/page-metadata";
 import { getProjects } from "../lib/projects";
 import { displayDate } from "../lib/reports";
 import { isDecemberInNewYork } from "../lib/gifts.mjs";
@@ -21,8 +21,8 @@ import styles from "./home.module.css";
 
 export const revalidate = 3600;
 export const metadata: Metadata = pageMetadata({
-  title: defaultTitle,
-  description: "Know what you collect. Explore Pokémon card archives, photographed variants, original research, practical buying guides, and free collector tools.",
+  title: homeTitle,
+  description: homeDescription,
   path: "/",
 });
 
@@ -80,8 +80,8 @@ export default function Home() {
         <div className={styles.heroCopy}>
           <Link className={styles.instagramGuide} href="/start/instagram"><strong>From Instagram?</strong> Find the guide behind the post.</Link>
           <p className={styles.eyebrow}>INDEPENDENT COLLECTIBLE RESEARCH</p>
-          <h1 id="home-title">Know what<br />you <em>collect.</em></h1>
-          <p className={styles.heroDeck}>Look past the listing. Discover the history, examine the details, and make your next collecting decision with better evidence.</p>
+          <h1 id="home-title"><span className={styles.heroBrand}>Satoshi Finds</span>Know what<br />you <em>collect.</em></h1>
+          <p className={styles.heroDeck}>Rare card research and price guides for Pokémon, One Piece, sports and more.</p>
           <div className={styles.actions}>
             <Link className={styles.primaryButton} href={seasonalGifts ? "/gifts" : "/buying-guides"}>{seasonalGifts ? "Find a Pokémon Christmas gift" : "Read the buying guides"}</Link>
             <Link className={styles.secondaryButton} href="/collections">Explore the archives</Link>

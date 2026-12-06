@@ -6,12 +6,15 @@ import { loadLedger, pageKeyForPath, pageShareSpec, pageShareUrl } from "./share
 import { getAllBlogPosts } from "./blog";
 
 export const defaultTitle = "Satoshi Finds | Rare Finds. Real History.";
+/** Absolute homepage title. Do not run this through the "| Satoshi Finds" suffix. */
+export const homeTitle = "Satoshi Finds: Rare Card Research & Price Guides";
+export const homeDescription = "Satoshi Finds publishes rare card research and price guides for Pokémon, One Piece, sports and more. See sold prices by grade, with sources and dates.";
 const titleSuffix = TITLE_SUFFIX;
 
 /** Document titles include the site name once. The root layout no longer uses a "%s | Satoshi Finds" template, which doubled the suffix on titles that already had it. */
 export function siteTitle(title: string): string {
   const trimmed = title.trim();
-  if (!trimmed || trimmed === site.name || trimmed === defaultTitle || alreadyHasTitleSuffix(trimmed)) {
+  if (!trimmed || trimmed === site.name || trimmed === defaultTitle || trimmed === homeTitle || alreadyHasTitleSuffix(trimmed)) {
     return trimmed || defaultTitle;
   }
   return `${trimmed}${titleSuffix}`;

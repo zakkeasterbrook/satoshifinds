@@ -161,7 +161,7 @@ export default function StarterExperience({ children, media = EMPTY_MEDIA, start
     <dialog ref={entrance} id="base-set-starter-entrance" className={styles.dialog} aria-labelledby="starter-entrance-title" aria-describedby="starter-entrance-description" onCancel={(event) => { event.preventDefault(); enterMuseum(); }} onClose={() => setOpen(false)}>
       <div className={styles.dialogFrame}>
         <header className={styles.topline}>
-          <span className={styles.wordmark}>satoshi finds<span>The Base Set collection</span></span>
+          <span className={styles.wordmark}>Satoshi Finds<span>The Base Set collection</span></span>
           <button type="button" className={styles.closeButton} onClick={() => enterMuseum()} aria-label="Close starter selection and enter the museum">Close <span aria-hidden="true">×</span></button>
         </header>
         <div className={styles.chooser}>
