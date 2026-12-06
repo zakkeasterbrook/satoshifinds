@@ -8007,6 +8007,91 @@
       "data_sources": [
         "https://ccgindex.com/item/593324"
       ]
+    },
+    {
+      "file": "/images/blog/base-set-charizard-price-guide/base-set-charizard-shadowless-grade-ladder.svg",
+      "kind": "original",
+      "post": "base-set-charizard-price-guide",
+      "title": "Shadowless Base Set Charizard: median sold price by grade",
+      "author": "Satoshi Finds",
+      "author_url": "https://satoshifinds.org",
+      "source_url": "",
+      "license": "Original work by Satoshi Finds",
+      "license_url": "",
+      "checked": "2026-12-06",
+      "sha256": "d256b75ead7b7c0a54c5d5faa1f3e6090f6ae010451808398acaecbc1ee31e38",
+      "changes": "none",
+      "alt": "Bar chart of median eBay sold prices for the Shadowless Base Set Charizard by grade, 2026: raw $1,225, PSA 1 $790, PSA 2 $910, PSA 3 $975, PSA 4 $980, PSA 5 $1,550, PSA 6 $2,275, PSA 7 $3,700, PSA 8 $6,500, PSA 9 $13,275.",
+      "caption": "Original chart by Satoshi Finds, drawn from the dated eBay sold rows listed in this article.",
+      "subject_note": "Original diagram or chart drawn from scratch by Satoshi Finds. Contains no card art, logos or third-party images.",
+      "data_sources": [
+        "https://www.pricecharting.com/game/pokemon-base-set/charizard-shadowless-4"
+      ]
+    },
+    {
+      "file": "/images/blog/base-set-charizard-price-guide/base-set-charizard-1st-edition-grade-ladder.svg",
+      "kind": "original",
+      "post": "base-set-charizard-price-guide",
+      "title": "1st Edition Base Set Charizard: median sold price by grade",
+      "author": "Satoshi Finds",
+      "author_url": "https://satoshifinds.org",
+      "source_url": "",
+      "license": "Original work by Satoshi Finds",
+      "license_url": "",
+      "checked": "2026-12-06",
+      "sha256": "b6faa9f55ed75f301bf066c9d38e57187b327d2ffcdca10714734d461d0e8ddc",
+      "changes": "none",
+      "alt": "Bar chart of median eBay sold prices for the 1st Edition Base Set Charizard by grade, 2026: raw titled 1st Edition $12,700, PSA 1 $10,000, PSA 2 $9,750, PSA 3 $10,100, PSA 4 $13,175, PSA 5 $15,487, PSA 6 $14,900, PSA 7 $25,000, PSA 8 $40,500.",
+      "caption": "Original chart by Satoshi Finds, drawn from the dated eBay sold rows listed in this article.",
+      "subject_note": "Original diagram or chart drawn from scratch by Satoshi Finds. Contains no card art, logos or third-party images.",
+      "data_sources": [
+        "https://www.pricecharting.com/game/pokemon-base-set/charizard-1st-edition-4"
+      ]
+    },
+    {
+      "file": "/images/blog/base-set-charizard-price-guide/base-set-charizard-1st-edition-psa-10-sales-2026.svg",
+      "kind": "original",
+      "post": "base-set-charizard-price-guide",
+      "title": "1st Edition Charizard PSA 10: public sales in 2026",
+      "author": "Satoshi Finds",
+      "author_url": "https://satoshifinds.org",
+      "source_url": "",
+      "license": "Original work by Satoshi Finds",
+      "license_url": "",
+      "checked": "2026-12-06",
+      "sha256": "d453be2702af2d15eb951bc98ade377e17f4e6dcfa8fcd189b8c1b38e5bd7ba1",
+      "changes": "none",
+      "alt": "Bar chart of 2026 public sales of PSA 10 1st Edition Base Set Charizards: Goldin Feb 16 Logan Paul Break copy $954,800 with premium; Goldin Mar 8 $518,500 with premium; eBay May 13 $362,900; eBay May 27 $325,700; eBay Jun 23 $343,098.",
+      "caption": "Original chart by Satoshi Finds from the Goldin lot pages and eBay sold rows cited in this article.",
+      "subject_note": "Original diagram or chart drawn from scratch by Satoshi Finds. Contains no card art, logos or third-party images.",
+      "data_sources": [
+        "https://www.pricecharting.com/game/pokemon-base-set/charizard-1st-edition-4",
+        "https://goldin.co/item/1999-pokemon-base-set-1st-edition-holo-4-charizard-psa-gem-mt-1078q4a",
+        "https://goldin.co/item/1999-pokemon-base-set-1st-edition-rare-holofoil-logan-paul-break-4-chajdvc5"
+      ]
+    },
+    {
+      "file": "/images/blog/base-set-charizard-price-guide/base-set-charizard-psa-10-population-by-print.svg",
+      "kind": "original",
+      "post": "base-set-charizard-price-guide",
+      "title": "How many PSA 10s? Base Set Charizard by print",
+      "author": "Satoshi Finds",
+      "author_url": "https://satoshifinds.org",
+      "source_url": "",
+      "license": "Original work by Satoshi Finds",
+      "license_url": "",
+      "checked": "2026-12-06",
+      "sha256": "c1d070c82837c0c53021f9064a15a11c22e5955a11dcf6c52d010f3232b5f1fd",
+      "changes": "none",
+      "alt": "Bar chart of PSA 10 counts for the Base Set Charizard as of December 5, 2026: PSA has graded 489 Unlimited, 58 Shadowless and 123 1st Edition copies at 10.",
+      "caption": "Original chart by Satoshi Finds from the PSA population figures cited in this article.",
+      "subject_note": "Original diagram or chart drawn from scratch by Satoshi Finds. Contains no card art, logos or third-party images.",
+      "data_sources": [
+        "https://www.pricecharting.com/pop/item/pokemon-base-set/charizard-4",
+        "https://www.pricecharting.com/pop/item/pokemon-base-set/charizard-shadowless-4",
+        "https://www.pricecharting.com/pop/item/pokemon-base-set/charizard-1st-edition-4",
+        "https://www.tcgberg.com/sets/base-set/pop-report"
+      ]
     }
   ]
 }
