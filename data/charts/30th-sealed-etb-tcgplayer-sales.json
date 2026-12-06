@@ -1,0 +1,53 @@
+{
+ "post": "pokemon-30th-celebration-sealed-price-guide",
+ "name": "30th-sealed-etb-tcgplayer-sales",
+ "type": "line",
+ "title": "30th Celebration Elite Trainer Box: TCGplayer sales",
+ "subtitle": "TCGplayer sales as listed by PriceCharting (one sale per point), read Dec 6, 2026.",
+ "unit": "usd",
+ "points": [
+  {
+   "x": "Sep 11",
+   "y": 173.65
+  },
+  {
+   "x": "Sep 23",
+   "y": 178.99
+  },
+  {
+   "x": "Oct 4",
+   "y": 159
+  },
+  {
+   "x": "Oct 14",
+   "y": 138.9
+  },
+  {
+   "x": "Oct 24",
+   "y": 120.95
+  },
+  {
+   "x": "Nov 3",
+   "y": 119.95
+  },
+  {
+   "x": "Nov 13",
+   "y": 105
+  },
+  {
+   "x": "Nov 23",
+   "y": 115.95
+  },
+  {
+   "x": "Dec 3",
+   "y": 119.94
+  }
+ ],
+ "source": "Source: TCGplayer sale rows on PriceCharting, pricecharting.com/game/pokemon-30th-celebration/elite-trainer-box",
+ "note": "Down 30.9% from Sep 11 to Dec 3, 2026. A record of past sales, not a forecast.",
+ "alt": "Line chart of TCGplayer sales of the 30th Celebration Elite Trainer Box: $173.65 Sep 11, $178.99 Sep 23, $159 Oct 4, $138.90 Oct 14, $120.95 Oct 24, $119.95 Nov 3, $105 Nov 13, $115.95 Nov 23, $119.94 Dec 3, 2026.",
+ "caption": "Original chart by Satoshi Finds, drawn from the dated sales listed in this article.",
+ "data_sources": [
+  "https://www.pricecharting.com/game/pokemon-30th-celebration/elite-trainer-box"
+ ]
+}

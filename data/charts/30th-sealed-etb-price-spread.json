@@ -1,0 +1,38 @@
+{
+ "post": "pokemon-30th-celebration-sealed-price-guide",
+ "name": "30th-sealed-etb-price-spread",
+ "type": "bar",
+ "title": "Where the 29 Elite Trainer Box sales landed",
+ "subtitle": "Single sealed ETBs, eBay sold rows dated Dec 6, 2026 on PriceCharting.",
+ "unit": "count",
+ "bars": [
+  {
+   "label": "Under $110",
+   "value": 5
+  },
+  {
+   "label": "$110 to $119.99",
+   "value": 8,
+   "highlight": true
+  },
+  {
+   "label": "$120 to $129.99",
+   "value": 8,
+   "highlight": true
+  },
+  {
+   "label": "$130 to $139.99",
+   "value": 4
+  },
+  {
+   "label": "$140 and up",
+   "value": 4
+  }
+ ],
+ "source": "Source: eBay sold rows on PriceCharting's 30th Celebration Elite Trainer Box page, read December 6, 2026.",
+ "alt": "Bar chart counting 29 eBay sales of the sealed 30th Celebration Elite Trainer Box by price: 5 under $110, 8 from $110 to $119.99, 8 from $120 to $129.99, 4 from $130 to $139.99, 4 at $140 and up.",
+ "caption": "Original chart by Satoshi Finds, drawn from the dated sales listed in this article.",
+ "data_sources": [
+  "https://www.pricecharting.com/game/pokemon-30th-celebration/elite-trainer-box"
+ ]
+}

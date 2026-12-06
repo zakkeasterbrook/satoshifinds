@@ -8218,6 +8218,257 @@
         "https://goldin.co/item/2006-pokemon-ex-dragon-frontiers-gold-star-holo-100-charizard-cgc-gemtn32d",
         "https://goldin.co/item/2006-pokemon-ex-dragon-frontiers-gold-star-holo-100-charizard-delta-spq8lua"
       ]
+    },
+    {
+      "file": "/images/blog/pokemon-30th-celebration-sealed-price-guide/30th-sealed-90-day-drop.svg",
+      "kind": "original",
+      "post": "pokemon-30th-celebration-sealed-price-guide",
+      "title": "How far 30th Celebration sealed fell in 90 days",
+      "author": "Satoshi Finds",
+      "author_url": "https://satoshifinds.org",
+      "source_url": "",
+      "license": "Original work by Satoshi Finds",
+      "license_url": "",
+      "checked": "2026-12-06",
+      "sha256": "aa0e674fc63a0c48858a28cc35c1f8556278eb4ceba72461f68d39c7ea510697",
+      "changes": "none",
+      "alt": "Bar chart of 90-day drops in TCGplayer market price per TickerMint as of December 5, 2026: Ultra-Premium Collection Night down 54% (now $304.83), Day down 52% (now $296.55), Elite Trainer Box down 35% (now $119.08).",
+      "caption": "Original chart by Satoshi Finds from TickerMint's published table.",
+      "subject_note": "Original diagram or chart drawn from scratch by Satoshi Finds. Contains no card art, logos or third-party images.",
+      "data_sources": [
+        "https://tickermint.cards/data/holiday-sealed-2026"
+      ]
+    },
+    {
+      "file": "/images/blog/pokemon-30th-celebration-sealed-price-guide/30th-sealed-bundle-tcgplayer-sales.svg",
+      "kind": "original",
+      "post": "pokemon-30th-celebration-sealed-price-guide",
+      "title": "30th Celebration Booster Bundle: TCGplayer sales",
+      "author": "Satoshi Finds",
+      "author_url": "https://satoshifinds.org",
+      "source_url": "",
+      "license": "Original work by Satoshi Finds",
+      "license_url": "",
+      "checked": "2026-12-06",
+      "sha256": "6dcc4e7378918cac3d4637328f77c6fb9b50d7569580c655ed3d8e1da323963c",
+      "changes": "none",
+      "alt": "Line chart of TCGplayer sales of the 30th Celebration Booster Bundle: $91.72 Sep 4 and $122.98 Sep 25 (before the Oct 2 launch), $74.90 Oct 4, $76.50 Oct 14, $73.99 Oct 24, $71.75 Nov 3, $61.39 Nov 13, $67 Nov 23, $64.95 Dec 3, 2026.",
+      "caption": "Original chart by Satoshi Finds, drawn from the dated sales listed in this article.",
+      "subject_note": "Original diagram or chart drawn from scratch by Satoshi Finds. Contains no card art, logos or third-party images.",
+      "data_sources": [
+        "https://www.pricecharting.com/game/pokemon-30th-celebration/booster-bundle"
+      ]
+    },
+    {
+      "file": "/images/blog/pokemon-30th-celebration-sealed-price-guide/30th-sealed-etb-price-spread.svg",
+      "kind": "original",
+      "post": "pokemon-30th-celebration-sealed-price-guide",
+      "title": "Where the 29 Elite Trainer Box sales landed",
+      "author": "Satoshi Finds",
+      "author_url": "https://satoshifinds.org",
+      "source_url": "",
+      "license": "Original work by Satoshi Finds",
+      "license_url": "",
+      "checked": "2026-12-06",
+      "sha256": "ef4331fb19b108d8b453195b41aa07cdd4b452d5e96806c204cf1a1c98f3ea5b",
+      "changes": "none",
+      "alt": "Bar chart counting 29 eBay sales of the sealed 30th Celebration Elite Trainer Box by price: 5 under $110, 8 from $110 to $119.99, 8 from $120 to $129.99, 4 from $130 to $139.99, 4 at $140 and up.",
+      "caption": "Original chart by Satoshi Finds, drawn from the dated sales listed in this article.",
+      "subject_note": "Original diagram or chart drawn from scratch by Satoshi Finds. Contains no card art, logos or third-party images.",
+      "data_sources": [
+        "https://www.pricecharting.com/game/pokemon-30th-celebration/elite-trainer-box"
+      ]
+    },
+    {
+      "file": "/images/blog/pokemon-30th-celebration-sealed-price-guide/30th-sealed-etb-tcgplayer-sales.svg",
+      "kind": "original",
+      "post": "pokemon-30th-celebration-sealed-price-guide",
+      "title": "30th Celebration Elite Trainer Box: TCGplayer sales",
+      "author": "Satoshi Finds",
+      "author_url": "https://satoshifinds.org",
+      "source_url": "",
+      "license": "Original work by Satoshi Finds",
+      "license_url": "",
+      "checked": "2026-12-06",
+      "sha256": "a52f3cad1e432d1764b48cfcbdb462434fe7c9b9d4e83c06ff61343e56b7ece0",
+      "changes": "none",
+      "alt": "Line chart of TCGplayer sales of the 30th Celebration Elite Trainer Box: $173.65 Sep 11, $178.99 Sep 23, $159 Oct 4, $138.90 Oct 14, $120.95 Oct 24, $119.95 Nov 3, $105 Nov 13, $115.95 Nov 23, $119.94 Dec 3, 2026.",
+      "caption": "Original chart by Satoshi Finds, drawn from the dated sales listed in this article.",
+      "subject_note": "Original diagram or chart drawn from scratch by Satoshi Finds. Contains no card art, logos or third-party images.",
+      "data_sources": [
+        "https://www.pricecharting.com/game/pokemon-30th-celebration/elite-trainer-box"
+      ]
+    },
+    {
+      "file": "/images/blog/pokemon-30th-celebration-sealed-price-guide/30th-sealed-median-ebay-sold.svg",
+      "kind": "original",
+      "post": "pokemon-30th-celebration-sealed-price-guide",
+      "title": "30th Celebration sealed: median eBay sold price",
+      "author": "Satoshi Finds",
+      "author_url": "https://satoshifinds.org",
+      "source_url": "",
+      "license": "Original work by Satoshi Finds",
+      "license_url": "",
+      "checked": "2026-12-06",
+      "sha256": "bf8d9886c49993d1551aeedf9809d7da005a156957864fd712dee4de6311a3ab",
+      "changes": "none",
+      "alt": "Bar chart of median eBay sold prices for sealed 30th Celebration products, read December 6, 2026: Ultra-Premium Collection Night $350 (18 sales), Ultra-Premium Collection Day $322 (24 sales), Elite Trainer Box $124 (29 sales), Booster Bundle $56 (27 sales).",
+      "caption": "Original chart by Satoshi Finds, drawn from the dated sales listed in this article.",
+      "subject_note": "Original diagram or chart drawn from scratch by Satoshi Finds. Contains no card art, logos or third-party images.",
+      "data_sources": [
+        "https://www.pricecharting.com/game/pokemon-30th-celebration/elite-trainer-box",
+        "https://www.pricecharting.com/game/pokemon-30th-celebration/booster-bundle",
+        "https://www.pricecharting.com/game/pokemon-30th-celebration/ultra-premium-collection-night",
+        "https://www.pricecharting.com/game/pokemon-30th-celebration/ultra-premium-collection-day"
+      ]
+    },
+    {
+      "file": "/images/blog/pokemon-30th-celebration-sealed-price-guide/30th-sealed-median-ebay-sold.png",
+      "kind": "original",
+      "post": "pokemon-30th-celebration-sealed-price-guide",
+      "title": "30th Celebration sealed: median eBay sold price",
+      "author": "Satoshi Finds",
+      "author_url": "https://satoshifinds.org",
+      "source_url": "",
+      "license": "Original work by Satoshi Finds",
+      "license_url": "",
+      "checked": "2026-12-06",
+      "sha256": "2700ca65f7710da220f7d37c355ea4de96c4b609e0439ad7614cd47ef267294b",
+      "changes": "none",
+      "alt": "Bar chart of median eBay sold prices for sealed 30th Celebration products, read December 6, 2026: Ultra-Premium Collection Night $350 (18 sales), Ultra-Premium Collection Day $322 (24 sales), Elite Trainer Box $124 (29 sales), Booster Bundle $56 (27 sales).",
+      "caption": "Original chart by Satoshi Finds, drawn from the dated sales listed in this article.",
+      "subject_note": "Original diagram or chart drawn from scratch by Satoshi Finds. Contains no card art, logos or third-party images.",
+      "data_sources": [
+        "https://www.pricecharting.com/game/pokemon-30th-celebration/elite-trainer-box",
+        "https://www.pricecharting.com/game/pokemon-30th-celebration/booster-bundle",
+        "https://www.pricecharting.com/game/pokemon-30th-celebration/ultra-premium-collection-night",
+        "https://www.pricecharting.com/game/pokemon-30th-celebration/ultra-premium-collection-day"
+      ]
+    },
+    {
+      "file": "/images/blog/pokemon-30th-celebration-sealed-price-guide/30th-sealed-price-per-pack.svg",
+      "kind": "original",
+      "post": "pokemon-30th-celebration-sealed-price-guide",
+      "title": "What each 30th Celebration pack costs, by product",
+      "author": "Satoshi Finds",
+      "author_url": "https://satoshifinds.org",
+      "source_url": "",
+      "license": "Original work by Satoshi Finds",
+      "license_url": "",
+      "checked": "2026-12-06",
+      "sha256": "0ace05487a44ab623098a9a8d7d79180dc1a42b99fff2929c766f35b96a656fb",
+      "changes": "none",
+      "alt": "Bar chart of cost per booster pack from median eBay sold prices, December 6, 2026: Elite Trainer Box $14 (9 packs), Ultra-Premium Collection Night $12 (30 packs), Day $11 (30 packs), Booster Bundle $9 (6 packs).",
+      "caption": "Original chart by Satoshi Finds, drawn from the dated sales listed in this article.",
+      "subject_note": "Original diagram or chart drawn from scratch by Satoshi Finds. Contains no card art, logos or third-party images.",
+      "data_sources": [
+        "https://www.pricecharting.com/game/pokemon-30th-celebration/elite-trainer-box",
+        "https://www.pokemon.com/us/pokemon-tcg/product-gallery/30th-celebration-elite-trainer-box"
+      ]
+    },
+    {
+      "file": "/images/blog/pokemon-30th-celebration-sealed-price-guide/30th-sealed-sold-vs-msrp.svg",
+      "kind": "original",
+      "post": "pokemon-30th-celebration-sealed-price-guide",
+      "title": "Median eBay sold price vs list price",
+      "author": "Satoshi Finds",
+      "author_url": "https://satoshifinds.org",
+      "source_url": "",
+      "license": "Original work by Satoshi Finds",
+      "license_url": "",
+      "checked": "2026-12-06",
+      "sha256": "ce38615f26e63a5a7bb2809931e4619152f252e18f03ee0bdba312841d7b0d08",
+      "changes": "none",
+      "alt": "Bar chart of median eBay sold price as a multiple of list price: Elite Trainer Box 2.5x ($124 vs $49.99), Ultra-Premium Collection Night 1.9x ($350 vs $179.99), Day 1.8x ($322 vs $179.99).",
+      "caption": "Original chart by Satoshi Finds, drawn from the dated sales listed in this article.",
+      "subject_note": "Original diagram or chart drawn from scratch by Satoshi Finds. Contains no card art, logos or third-party images.",
+      "data_sources": [
+        "https://www.pricecharting.com/game/pokemon-30th-celebration/elite-trainer-box",
+        "https://tickermint.cards/data/holiday-sealed-2026"
+      ]
+    },
+    {
+      "file": "/images/blog/pokemon-30th-celebration-sealed-price-guide/30th-sealed-tcgplayer-vs-ebay.svg",
+      "kind": "original",
+      "post": "pokemon-30th-celebration-sealed-price-guide",
+      "title": "Two measures, side by side: TCGplayer market vs eBay median",
+      "author": "Satoshi Finds",
+      "author_url": "https://satoshifinds.org",
+      "source_url": "",
+      "license": "Original work by Satoshi Finds",
+      "license_url": "",
+      "checked": "2026-12-06",
+      "sha256": "66033aba2d3033349561def340b43c2367dfdb26749b2ba46e646abcaf266db4",
+      "changes": "none",
+      "alt": "Bar chart comparing TCGplayer market price with eBay sold median, December 6, 2026: UPC Night $310 vs $350; UPC Day $289 vs $322; Elite Trainer Box $118 vs $124; Booster Bundle $63 vs $56.",
+      "caption": "Original chart by Satoshi Finds, drawn from the dated sales listed in this article.",
+      "subject_note": "Original diagram or chart drawn from scratch by Satoshi Finds. Contains no card art, logos or third-party images.",
+      "data_sources": [
+        "https://www.tcgplayer.com/search/pokemon/me-30th-celebration?productLineName=pokemon&view=grid&ProductTypeName=Sealed+Products&setName=me-30th-celebration",
+        "https://www.pricecharting.com/game/pokemon-30th-celebration/elite-trainer-box"
+      ]
+    },
+    {
+      "file": "/images/blog/pokemon-30th-celebration-sealed-price-guide/30th-sealed-upc-day-tcgplayer-sales.svg",
+      "kind": "original",
+      "post": "pokemon-30th-celebration-sealed-price-guide",
+      "title": "30th Celebration Ultra-Premium Collection [Day]: TCGplayer sales",
+      "author": "Satoshi Finds",
+      "author_url": "https://satoshifinds.org",
+      "source_url": "",
+      "license": "Original work by Satoshi Finds",
+      "license_url": "",
+      "checked": "2026-12-06",
+      "sha256": "6f63ec31e3815f3d8d1d20b49d744eff9a83109262537b4d52900cc46ebdf5c9",
+      "changes": "none",
+      "alt": "Line chart of TCGplayer sales of the 30th Celebration Ultra-Premium Collection Day: $611.83 Sep 7, $566.18 Sep 26, $559.99 Oct 8, $557.60 Oct 19, $524.99 Oct 29, $439.99 Nov 3 (all before the Nov 6 launch), $374.99 Nov 8, $321 Nov 18, $329.99 Nov 28, 2026.",
+      "caption": "Original chart by Satoshi Finds, drawn from the dated sales listed in this article.",
+      "subject_note": "Original diagram or chart drawn from scratch by Satoshi Finds. Contains no card art, logos or third-party images.",
+      "data_sources": [
+        "https://www.pricecharting.com/game/pokemon-30th-celebration/ultra-premium-collection-day"
+      ]
+    },
+    {
+      "file": "/images/blog/pokemon-30th-celebration-sealed-price-guide/30th-sealed-upc-night-tcgplayer-sales.svg",
+      "kind": "original",
+      "post": "pokemon-30th-celebration-sealed-price-guide",
+      "title": "30th Celebration Ultra-Premium Collection [Night]: TCGplayer sales",
+      "author": "Satoshi Finds",
+      "author_url": "https://satoshifinds.org",
+      "source_url": "",
+      "license": "Original work by Satoshi Finds",
+      "license_url": "",
+      "checked": "2026-12-06",
+      "sha256": "377741e3c366e4287ec7c49aa7a9e140002bd5609172af37cc46f5e472b13445",
+      "changes": "none",
+      "alt": "Line chart of TCGplayer sales of the 30th Celebration Ultra-Premium Collection Night: $722 Sep 23, $719.90 Oct 4, $684.47 Oct 14, $584.86 Oct 23, $450.90 Nov 3 (all before the Nov 6 launch), $419.99 Nov 8, $367.93 Nov 18, $354.99 Nov 28, $324.99 Dec 3, 2026.",
+      "caption": "Original chart by Satoshi Finds, drawn from the dated sales listed in this article.",
+      "subject_note": "Original diagram or chart drawn from scratch by Satoshi Finds. Contains no card art, logos or third-party images.",
+      "data_sources": [
+        "https://www.pricecharting.com/game/pokemon-30th-celebration/ultra-premium-collection-night"
+      ]
+    },
+    {
+      "file": "/images/blog/pokemon-30th-celebration-sealed-price-guide/30th-sealed-key-prices-card.png",
+      "kind": "original",
+      "post": "pokemon-30th-celebration-sealed-price-guide",
+      "title": "30th Celebration sealed key prices card",
+      "author": "Satoshi Finds",
+      "author_url": "https://satoshifinds.org",
+      "source_url": "",
+      "license": "Original work by Satoshi Finds",
+      "license_url": "",
+      "checked": "2026-12-06",
+      "sha256": "27c94c744af0f7bbd0c406676005755ccfbcf851f015f47e273fdfcbab235d37",
+      "changes": "none",
+      "alt": "Satoshi Finds card: 30th Celebration sealed, median eBay sold. Booster Bundle $56, Elite Trainer Box $124, Ultra-Premium Collection Night $350. PriceCharting eBay solds, read Dec 6, 2026.",
+      "caption": "Original Satoshi Finds design (Canva Pro, design DAHc74aiIr8), typography only, no card art or photos. Figures are the eBay medians in this article, read December 6, 2026.",
+      "subject_note": "Original diagram or chart drawn from scratch by Satoshi Finds. Contains no card art, logos or third-party images.",
+      "data_sources": [
+        "https://www.pricecharting.com/game/pokemon-30th-celebration/elite-trainer-box",
+        "https://www.pricecharting.com/game/pokemon-30th-celebration/booster-bundle",
+        "https://www.pricecharting.com/game/pokemon-30th-celebration/ultra-premium-collection-night"
+      ]
     }
   ]
 }

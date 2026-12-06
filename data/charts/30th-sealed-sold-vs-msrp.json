@@ -1,0 +1,34 @@
+{
+ "post": "pokemon-30th-celebration-sealed-price-guide",
+ "name": "30th-sealed-sold-vs-msrp",
+ "type": "bar",
+ "title": "Median eBay sold price vs list price",
+ "subtitle": "Median eBay sold (Dec 6, 2026) divided by US list price (MSRP per TickerMint).",
+ "unit": "x",
+ "bars": [
+  {
+   "label": "Elite Trainer Box",
+   "sublabel": "$124 vs $49.99",
+   "value": 2.5,
+   "highlight": true
+  },
+  {
+   "label": "Ultra-Premium Collection: Night",
+   "sublabel": "$350 vs $179.99",
+   "value": 1.9
+  },
+  {
+   "label": "Ultra-Premium Collection: Day",
+   "sublabel": "$322 vs $179.99",
+   "value": 1.8
+  }
+ ],
+ "source": "Sources: PriceCharting eBay sold rows and TickerMint MSRP column, read December 6, 2026.",
+ "note": "Rounded to one decimal. Booster Bundle list price not published in our sources.",
+ "alt": "Bar chart of median eBay sold price as a multiple of list price: Elite Trainer Box 2.5x ($124 vs $49.99), Ultra-Premium Collection Night 1.9x ($350 vs $179.99), Day 1.8x ($322 vs $179.99).",
+ "caption": "Original chart by Satoshi Finds, drawn from the dated sales listed in this article.",
+ "data_sources": [
+  "https://www.pricecharting.com/game/pokemon-30th-celebration/elite-trainer-box",
+  "https://tickermint.cards/data/holiday-sealed-2026"
+ ]
+}

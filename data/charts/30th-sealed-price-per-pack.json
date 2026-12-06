@@ -1,0 +1,38 @@
+{
+ "post": "pokemon-30th-celebration-sealed-price-guide",
+ "name": "30th-sealed-price-per-pack",
+ "type": "bar",
+ "title": "What each 30th Celebration pack costs, by product",
+ "subtitle": "Median eBay sold price divided by booster packs in the box (Dec 6, 2026). Promos and extras not valued.",
+ "unit": "usd",
+ "bars": [
+  {
+   "label": "Elite Trainer Box",
+   "sublabel": "9 packs",
+   "value": 13.78,
+   "highlight": true
+  },
+  {
+   "label": "Ultra-Premium Collection: Night",
+   "sublabel": "30 packs",
+   "value": 11.67
+  },
+  {
+   "label": "Ultra-Premium Collection: Day",
+   "sublabel": "30 packs",
+   "value": 10.73
+  },
+  {
+   "label": "Booster Bundle",
+   "sublabel": "6 packs",
+   "value": 9.33
+  }
+ ],
+ "source": "Sources: PriceCharting eBay sold rows (Dec 6, 2026); pack counts from pokemon.com product pages.",
+ "alt": "Bar chart of cost per booster pack from median eBay sold prices, December 6, 2026: Elite Trainer Box $14 (9 packs), Ultra-Premium Collection Night $12 (30 packs), Day $11 (30 packs), Booster Bundle $9 (6 packs).",
+ "caption": "Original chart by Satoshi Finds, drawn from the dated sales listed in this article.",
+ "data_sources": [
+  "https://www.pricecharting.com/game/pokemon-30th-celebration/elite-trainer-box",
+  "https://www.pokemon.com/us/pokemon-tcg/product-gallery/30th-celebration-elite-trainer-box"
+ ]
+}

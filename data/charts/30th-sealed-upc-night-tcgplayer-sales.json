@@ -1,0 +1,53 @@
+{
+ "post": "pokemon-30th-celebration-sealed-price-guide",
+ "name": "30th-sealed-upc-night-tcgplayer-sales",
+ "type": "line",
+ "title": "30th Celebration Ultra-Premium Collection [Night]: TCGplayer sales",
+ "subtitle": "TCGplayer sales as listed by PriceCharting (one sale per point), read Dec 6, 2026.",
+ "unit": "usd",
+ "points": [
+  {
+   "x": "Sep 23",
+   "y": 722
+  },
+  {
+   "x": "Oct 4",
+   "y": 719.9
+  },
+  {
+   "x": "Oct 14",
+   "y": 684.47
+  },
+  {
+   "x": "Oct 23",
+   "y": 584.86
+  },
+  {
+   "x": "Nov 3",
+   "y": 450.9
+  },
+  {
+   "x": "Nov 8",
+   "y": 419.99
+  },
+  {
+   "x": "Nov 18",
+   "y": 367.93
+  },
+  {
+   "x": "Nov 28",
+   "y": 354.99
+  },
+  {
+   "x": "Dec 3",
+   "y": 324.99
+  }
+ ],
+ "source": "Source: TCGplayer sale rows on PriceCharting, pricecharting.com/game/pokemon-30th-celebration/ultra-premium-collection-night",
+ "note": "Sales before Nov 6, 2026 were before launch. Down 22.6% from Nov 8 to Dec 3. Not a forecast.",
+ "alt": "Line chart of TCGplayer sales of the 30th Celebration Ultra-Premium Collection Night: $722 Sep 23, $719.90 Oct 4, $684.47 Oct 14, $584.86 Oct 23, $450.90 Nov 3 (all before the Nov 6 launch), $419.99 Nov 8, $367.93 Nov 18, $354.99 Nov 28, $324.99 Dec 3, 2026.",
+ "caption": "Original chart by Satoshi Finds, drawn from the dated sales listed in this article.",
+ "data_sources": [
+  "https://www.pricecharting.com/game/pokemon-30th-celebration/ultra-premium-collection-night"
+ ]
+}

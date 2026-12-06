@@ -86,6 +86,8 @@ id: 30th-elite-trainer-box
 
 This comparison uses the **standard nine-pack edition**. The [Pokémon Center edition](https://www.pokemon.com/uk/pokemon-tcg/product-gallery/30th-celebration-pokemon-center-elite-trainer-box) has eleven packs and two Nidorina promos, one carrying the Pokémon Center logo. Keep those editions separate when comparing prices or photos.
 
+For dated eBay sold prices on the ETB, Booster Bundle and Ultra-Premium Collections, see our [30th Celebration sealed price guide](/blog/pokemon-30th-celebration-sealed-price-guide).
+
 The standard box can suit someone who will use the sleeves, accessories and storage. Ask what they already own. Extra dice might matter to a player; they may add little for a collector who has several sets. A larger package can also look impressive while consuming budget that could have bought a more personal gift.
 
 ### Compare the cost with a simple example
