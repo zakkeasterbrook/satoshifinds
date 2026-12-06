@@ -63,7 +63,7 @@ AA-042 Squidward faces outward through this clear wrapper. The four existing pho
 
 The next useful evidence would be contemporaneous packaging documentation or another independently documented example. A visually similar wrapper alone would not resolve its origin.
 
-- [Inspect all four photographs and the Aquatic Amigos research](/blog/spongebob-trading-cards-aquatic-amigos-topps-price-guide#our-aquatic-amigos-pack-photographed-from-four-sides).
+- [Inspect all four photographs and the Aquatic Amigos research](/blog/spongebob-trading-cards-price-guide#our-aquatic-amigos-pack-photographed-from-four-sides).
 - [Our original X field note](https://x.com/satoshifinds/status/2129105639590785054).
 
 ## A checklist for your own finds
