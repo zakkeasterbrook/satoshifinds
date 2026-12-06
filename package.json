@@ -17,7 +17,7 @@
     "images:find": "node scripts/find-images.mjs",
     "images:charts": "node scripts/make-charts.mjs && node scripts/make-diagrams.mjs",
     "images:audit": "node scripts/audit-images.mjs",
-    "images:check": "node scripts/check-image-rights.mjs && node scripts/check-product-photos.mjs",
+    "images:check": "node scripts/check-image-rights.mjs && node scripts/check-product-photos.mjs && node scripts/check-asset-metadata.mjs",
     "products:check": "node scripts/check-product-photos.mjs",
     "share:verify": "node scripts/verify-share-cards.mjs",
     "test:tools": "node --test scripts/buying-cost.test.mjs scripts/ebay-sold.test.mjs scripts/population-math.test.mjs",
