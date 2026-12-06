@@ -189,3 +189,6 @@
 
 /* Long photo-credit URLs and other unbroken strings must wrap on phones, not push the page sideways. */
 .article-shell,.article-body{overflow-wrap:break-word}
+
+/* "Shop live listings" link on guides that have a /shop row (data/shop-taxonomy.json). */
+.shop-live-link{display:flex;flex-wrap:wrap;align-items:center;gap:6px 14px;margin:32px 0 8px;padding:14px 16px;border:1px solid var(--line);border-left:3px solid var(--green);background:#fbf9f1;font-size:13px}.shop-live-link a{display:inline-flex;align-items:center;gap:8px;font-weight:700;color:var(--green);text-decoration:underline;text-underline-offset:.2em}.shop-live-link span{color:var(--muted)}

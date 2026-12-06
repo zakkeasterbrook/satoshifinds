@@ -1,0 +1,483 @@
+{
+  "$comment": "Everything /shop shows: categories, rows, Browse API searches, eBay category IDs, price bands (USD), keyword excludes, no-keys fallback search tiles and intro copy. Validated by scripts/shop-taxonomy.test.mjs (npm run test:content). Edit copy freely; keep it factual. Never put prices, grades or sales here that are not on a live eBay listing.",
+  "version": 1,
+  "defaults": {
+    "minPrice": 30,
+    "maxPrice": 500,
+    "revalidateSeconds": 600,
+    "landingLimit": 4,
+    "categoryLimit": 12,
+    "previewLimit": 4,
+    "minSellerFeedbackPercent": 99,
+    "minSellerFeedbackScore": 500
+  },
+  "excludeKeywords": [
+    "reseal", "resealed", "re-sealed", "re sealed", "proxy", "proxies", "custom", "reprint", "reprints", "orica", "replica", "fake", "unofficial", "fan made", "fanmade", "fan art", "art card", "novelty", "metal card", "gold foil card",
+    "sleeve", "sleeves", "binder", "binders", "toploader", "toploaders", "top loader", "top loaders", "case", "cases", "storage", "lot of supplies", "supplies", "playmat", "play mat", "deck box", "card saver", "one touch", "magnetic holder", "acrylic", "protector", "protectors", "display stand", "portfolio", "album",
+    "empty box", "empty tin", "box only", "no cards", "wrapper only", "code card", "code cards", "online code", "digital", "nft",
+    "break", "breaks", "repack", "repacks", "mystery", "random", "you pick", "pick your", "choose your", "bulk"
+  ],
+  "leafGroups": {
+    "ccgSingles": ["183454"],
+    "ccgSealed": ["183456", "261044", "183457"],
+    "sportsSingles": ["261328"],
+    "sportsSealed": ["261331", "261332"],
+    "nonSportSingles": ["183050"],
+    "nonSportSealed": ["183053", "261035"]
+  },
+  "storefront": {
+    "url": "https://ebay.com/inf/satoshifinds",
+    "label": "The Satoshi Finds storefront on eBay",
+    "blurb": "Collections we keep on eBay: Vintage Star Wars Cards, Sealed Pokémon Games & Product, and Vintage One Piece & Japanese Rarities."
+  },
+  "categories": [
+    {
+      "slug": "pokemon",
+      "label": "Pokémon",
+      "eyebrow": "POKÉMON TCG",
+      "title": "Pokémon cards and sealed product on eBay",
+      "description": "Live eBay listings of graded WOTC holos, sealed booster boxes and ETBs, modern alt arts and SIRs, Japanese Pokémon and cards under $100. Paid links.",
+      "intro": "Graded vintage holos, sealed boxes, modern chase cards and Japanese releases, mostly $30 to $500. Every listing is a card or sealed product, not supplies.",
+      "hub": "/pokemon",
+      "mustMatch": ["pokemon", "pokémon"],
+      "sections": [
+        {
+          "id": "ending-soon",
+          "title": "Auctions ending soon",
+          "intro": "Pokémon card and sealed auctions, ending soonest first. Each one comes down when its auction ends.",
+          "buying": "auction",
+          "query": "pokemon (psa, cgc, bgs, holo, sealed, booster box, elite trainer box)",
+          "categoryId": "2536",
+          "leaves": ["ccgSingles", "ccgSealed"],
+          "tiles": [
+            { "label": "Pokémon card auctions ending soon", "query": "pokemon card", "categoryId": "183454" },
+            { "label": "Graded Pokémon auctions", "query": "pokemon psa", "categoryId": "183454" },
+            { "label": "Sealed Pokémon auctions", "query": "pokemon sealed booster box", "categoryId": "261044" }
+          ]
+        },
+        {
+          "id": "graded-wotc",
+          "title": "Graded vintage holos (WOTC)",
+          "intro": "Wizards of the Coast era holos, 1999 to 2003, in PSA, CGC or BGS slabs. Check the certificate number on the grader's site before you buy.",
+          "buying": "any",
+          "query": "pokemon holo (psa, cgc, bgs) (base set, jungle, fossil, team rocket, gym, neo)",
+          "categoryId": "183454",
+          "leaves": ["ccgSingles"],
+          "minPrice": 75,
+          "maxPrice": 1500,
+          "guide": "base-set-charizard-price-guide",
+          "guideLabel": "Base Set Charizard prices by grade",
+          "tiles": [
+            { "label": "PSA 9 WOTC holos", "query": "PSA 9 pokemon holo (base set, jungle, fossil, team rocket, neo)" },
+            { "label": "Base Set holos, graded", "query": "pokemon base set holo (psa, cgc, bgs)" },
+            { "label": "Base Set Charizard 4/102", "query": "base set charizard 4/102", "minPrice": 150, "maxPrice": 1000 },
+            { "label": "Neo Genesis holos, graded", "query": "pokemon neo genesis holo (psa, cgc, bgs)" },
+            { "label": "1st Edition holos, graded", "query": "pokemon 1st edition holo (psa, cgc, bgs) (jungle, fossil, team rocket, neo)", "maxPrice": 2500 }
+          ]
+        },
+        {
+          "id": "sealed",
+          "title": "Sealed boxes & ETBs",
+          "intro": "Factory-sealed booster boxes, Elite Trainer Boxes and bundles. Compare the shrink wrap and seals in the photos with the official product.",
+          "buying": "any",
+          "query": "pokemon (booster box, elite trainer box, booster bundle) sealed",
+          "categoryId": "2536",
+          "leaves": ["ccgSealed"],
+          "minPrice": 40,
+          "maxPrice": 600,
+          "guide": "prismatic-evolutions-sealed-price-guide",
+          "guideLabel": "Prismatic Evolutions sealed prices",
+          "tiles": [
+            { "label": "Pokémon booster boxes", "query": "pokemon booster box factory sealed", "categoryId": "261044" },
+            { "label": "Elite Trainer Boxes", "query": "pokemon elite trainer box sealed" },
+            { "label": "Prismatic Evolutions ETB", "query": "prismatic evolutions elite trainer box sealed" },
+            { "label": "Booster bundles", "query": "pokemon booster bundle sealed", "maxPrice": 200 }
+          ]
+        },
+        {
+          "id": "modern-chase",
+          "title": "Modern chase cards (alt arts & SIRs)",
+          "intro": "Alternate arts, special illustration rares and illustration rares from Sword & Shield onward, raw and graded.",
+          "buying": "any",
+          "query": "pokemon (alt art, alternate art, special illustration rare, illustration rare)",
+          "categoryId": "183454",
+          "leaves": ["ccgSingles"],
+          "guide": "umbreon-vmax-alt-art-215-203-value",
+          "guideLabel": "Moonbreon (Umbreon VMAX 215/203) value by grade",
+          "tiles": [
+            { "label": "Umbreon VMAX 215/203", "query": "umbreon vmax 215/203", "minPrice": 500, "maxPrice": 2500 },
+            { "label": "Special illustration rares, PSA 10", "query": "pokemon special illustration rare PSA 10" },
+            { "label": "Alt art Pokémon, PSA 10", "query": "pokemon alt art PSA 10" },
+            { "label": "Prismatic Evolutions SIRs", "query": "prismatic evolutions special illustration rare" }
+          ]
+        },
+        {
+          "id": "japanese",
+          "title": "Japanese Pokémon",
+          "intro": "Japanese promos, holos and sealed boxes. Many Japanese sets have no exact English match, so compare the set code and card number.",
+          "buying": "any",
+          "query": "japanese pokemon (promo, holo, psa, booster box)",
+          "categoryId": "2536",
+          "leaves": ["ccgSingles", "ccgSealed"],
+          "tiles": [
+            { "label": "Japanese Pokémon promos", "query": "japanese pokemon promo" },
+            { "label": "Japanese vintage holos, graded", "query": "japanese pokemon holo (psa, cgc) (base, neo, vs, web, e-series)" },
+            { "label": "Japanese booster boxes", "query": "japanese pokemon booster box sealed", "categoryId": "261044" },
+            { "label": "Pokémon Center Japan promos", "query": "pokemon center japan promo" }
+          ]
+        },
+        {
+          "id": "under-100",
+          "title": "Under $100",
+          "intro": "Graded cards, vintage holos and sealed product with a current price under $100.",
+          "buying": "any",
+          "query": "pokemon (psa, cgc, holo, elite trainer box, booster bundle)",
+          "categoryId": "2536",
+          "leaves": ["ccgSingles", "ccgSealed"],
+          "minPrice": 20,
+          "maxPrice": 100,
+          "tiles": [
+            { "label": "PSA 10 Pokémon under $100", "query": "pokemon PSA 10", "categoryId": "183454" },
+            { "label": "ETBs under $100", "query": "pokemon elite trainer box sealed" },
+            { "label": "Vintage holos under $100", "query": "pokemon holo (base set, jungle, fossil, team rocket, neo)", "categoryId": "183454" },
+            { "label": "Japanese promos under $100", "query": "japanese pokemon promo", "categoryId": "183454" }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "one-piece",
+      "label": "One Piece TCG",
+      "eyebrow": "ONE PIECE CARD GAME",
+      "title": "One Piece cards and sealed boxes on eBay",
+      "description": "Live eBay listings of One Piece Card Game alt arts, manga rares, sealed booster boxes and vintage Bandai Carddass. Paid links.",
+      "intro": "Alternate arts, manga rares, sealed booster boxes and vintage Bandai Carddass.",
+      "hub": "/one-piece",
+      "mustMatch": ["one piece", "onepiece", "luffy", "zoro", "nami", "shanks", "carddass"],
+      "sections": [
+        {
+          "id": "ending-soon",
+          "title": "Auctions ending soon",
+          "intro": "One Piece card and sealed auctions, ending soonest first.",
+          "buying": "auction",
+          "query": "one piece card (alt art, manga, parallel, psa, booster box)",
+          "categoryId": "2536",
+          "leaves": ["ccgSingles", "ccgSealed"],
+          "tiles": [
+            { "label": "One Piece auctions ending soon", "query": "one piece card game", "categoryId": "183454" },
+            { "label": "Graded One Piece auctions", "query": "one piece card psa", "categoryId": "183454" }
+          ]
+        },
+        {
+          "id": "singles",
+          "title": "Alt arts & manga rares",
+          "intro": "Parallel alternate arts, manga rares and SP cards, raw and graded.",
+          "buying": "any",
+          "query": "one piece card (manga rare, alt art, parallel, sp)",
+          "categoryId": "183454",
+          "leaves": ["ccgSingles"],
+          "minPrice": 30,
+          "maxPrice": 800,
+          "tiles": [
+            { "label": "One Piece manga rares", "query": "one piece manga rare" },
+            { "label": "One Piece alt arts, PSA 10", "query": "one piece alt art PSA 10" },
+            { "label": "Vintage One Piece Carddass", "query": "one piece carddass bandai", "categoryId": "2536" }
+          ]
+        },
+        {
+          "id": "sealed",
+          "title": "Sealed booster boxes",
+          "intro": "English and Japanese One Piece booster boxes. Check the language and set code in the listing.",
+          "buying": "any",
+          "query": "one piece booster box sealed",
+          "categoryId": "2536",
+          "leaves": ["ccgSealed"],
+          "minPrice": 60,
+          "maxPrice": 600,
+          "tiles": [
+            { "label": "English booster boxes", "query": "one piece booster box sealed english", "categoryId": "261044" },
+            { "label": "Japanese booster boxes", "query": "one piece booster box sealed japanese", "categoryId": "261044" }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "sports-cards",
+      "label": "Sports cards",
+      "eyebrow": "SPORTS CARDS",
+      "title": "Graded rookies and hobby boxes on eBay",
+      "description": "Live eBay listings of graded rookie cards and vintage across basketball, football and baseball, plus sealed hobby boxes. Paid links.",
+      "intro": "Graded rookies and vintage across basketball, football and baseball, plus sealed hobby boxes.",
+      "hub": "/sports-cards",
+      "mustMatch": [],
+      "sections": [
+        {
+          "id": "ending-soon",
+          "title": "Auctions ending soon",
+          "intro": "Graded rookie and vintage auctions, ending soonest first.",
+          "buying": "auction",
+          "query": "(rookie, rc, vintage) (psa, bgs, sgc)",
+          "categoryId": "261328",
+          "leaves": ["sportsSingles"],
+          "minPrice": 50,
+          "maxPrice": 1000,
+          "tiles": [
+            { "label": "Graded rookie auctions", "query": "rookie PSA 10", "categoryId": "261328" },
+            { "label": "Vintage baseball, graded", "query": "(1950s, 1960s, 1970s) baseball (psa, sgc)", "categoryId": "261328" }
+          ]
+        },
+        {
+          "id": "singles",
+          "title": "Graded rookies & vintage",
+          "intro": "Rookie cards and vintage singles in PSA, BGS or SGC slabs.",
+          "buying": "any",
+          "query": "rookie (psa, bgs, sgc) (prizm, topps chrome, bowman chrome, optic, fleer, upper deck)",
+          "categoryId": "261328",
+          "leaves": ["sportsSingles"],
+          "minPrice": 50,
+          "maxPrice": 1000,
+          "tiles": [
+            { "label": "Basketball rookies, graded", "query": "basketball rookie (psa, bgs) prizm" },
+            { "label": "Football rookies, graded", "query": "football rookie (psa, bgs) (prizm, optic)" },
+            { "label": "Baseball rookies, graded", "query": "baseball rookie (psa, bgs) (topps chrome, bowman chrome)" },
+            { "label": "Vintage baseball, graded", "query": "(1950s, 1960s, 1970s) baseball (psa, sgc)" }
+          ]
+        },
+        {
+          "id": "sealed",
+          "title": "Sealed hobby boxes",
+          "intro": "Factory-sealed hobby boxes. Hobby and retail boxes have different odds, so check which one is listed.",
+          "buying": "any",
+          "query": "hobby box factory sealed (prizm, topps chrome, bowman, optic, select, donruss)",
+          "categoryId": "261332",
+          "leaves": ["sportsSealed"],
+          "minPrice": 100,
+          "maxPrice": 1500,
+          "tiles": [
+            { "label": "Basketball hobby boxes", "query": "basketball hobby box factory sealed" },
+            { "label": "Football hobby boxes", "query": "football hobby box factory sealed" },
+            { "label": "Baseball hobby boxes", "query": "baseball hobby box factory sealed" }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "magic-the-gathering",
+      "label": "Magic: The Gathering",
+      "eyebrow": "MAGIC: THE GATHERING",
+      "title": "Magic: The Gathering cards on eBay",
+      "description": "Live eBay listings of Magic: The Gathering reserved list cards, early sets and sealed booster boxes. Paid links.",
+      "intro": "Reserved list cards, early sets and sealed booster boxes.",
+      "hub": null,
+      "mustMatch": ["mtg", "magic"],
+      "sections": [
+        {
+          "id": "ending-soon",
+          "title": "Auctions ending soon",
+          "intro": "Magic card and sealed auctions, ending soonest first.",
+          "buying": "auction",
+          "query": "mtg (reserved list, alpha, beta, unlimited, revised, legends, psa, collector booster)",
+          "categoryId": "2536",
+          "leaves": ["ccgSingles", "ccgSealed"],
+          "minPrice": 50,
+          "maxPrice": 1500,
+          "tiles": [
+            { "label": "Magic auctions ending soon", "query": "mtg magic the gathering", "categoryId": "183454" },
+            { "label": "Graded Magic auctions", "query": "mtg psa", "categoryId": "183454" }
+          ]
+        },
+        {
+          "id": "singles",
+          "title": "Reserved list & early sets",
+          "intro": "Cards on Wizards of the Coast's reserved list and cards from Alpha, Beta, Unlimited, Arabian Nights, Antiquities and Legends.",
+          "buying": "any",
+          "query": "mtg (reserved list, dual land, alpha, beta, unlimited, arabian nights, antiquities, legends)",
+          "categoryId": "183454",
+          "leaves": ["ccgSingles"],
+          "minPrice": 100,
+          "maxPrice": 2500,
+          "tiles": [
+            { "label": "Reserved list cards", "query": "mtg reserved list" },
+            { "label": "Dual lands", "query": "mtg dual land (revised, unlimited)" },
+            { "label": "Alpha and Beta cards", "query": "mtg (alpha, beta)" }
+          ]
+        },
+        {
+          "id": "sealed",
+          "title": "Sealed booster boxes",
+          "intro": "Factory-sealed play, set and collector booster boxes.",
+          "buying": "any",
+          "query": "mtg (collector booster box, play booster box, set booster box, draft booster box) sealed",
+          "categoryId": "2536",
+          "leaves": ["ccgSealed"],
+          "minPrice": 100,
+          "maxPrice": 1500,
+          "tiles": [
+            { "label": "Collector booster boxes", "query": "mtg collector booster box sealed", "categoryId": "261044" },
+            { "label": "Play booster boxes", "query": "mtg play booster box sealed", "categoryId": "261044" }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "yu-gi-oh",
+      "label": "Yu-Gi-Oh!",
+      "eyebrow": "YU-GI-OH! TCG",
+      "title": "Vintage, graded and sealed Yu-Gi-Oh! on eBay",
+      "description": "Live eBay listings of LOB-era Yu-Gi-Oh! cards, graded 1st Editions and sealed booster boxes. Paid links.",
+      "intro": "LOB-era 1st Editions, graded vintage and sealed booster boxes.",
+      "hub": null,
+      "mustMatch": ["yugioh", "yu-gi-oh", "yu gi oh"],
+      "sections": [
+        {
+          "id": "ending-soon",
+          "title": "Auctions ending soon",
+          "intro": "Yu-Gi-Oh! card and sealed auctions, ending soonest first.",
+          "buying": "auction",
+          "query": "yugioh (1st edition, psa, lob, booster box)",
+          "categoryId": "2536",
+          "leaves": ["ccgSingles", "ccgSealed"],
+          "tiles": [
+            { "label": "Yu-Gi-Oh! auctions ending soon", "query": "yugioh 1st edition", "categoryId": "183454" },
+            { "label": "Graded Yu-Gi-Oh! auctions", "query": "yugioh psa", "categoryId": "183454" }
+          ]
+        },
+        {
+          "id": "singles",
+          "title": "Vintage & graded singles",
+          "intro": "1st Edition cards from Legend of Blue Eyes, Metal Raiders, Spell Ruler, Pharaoh's Servant and other early sets.",
+          "buying": "any",
+          "query": "yugioh 1st edition (lob, mrd, srl, psv, lon, ldd) (psa, bgs, ultra rare, secret rare)",
+          "categoryId": "183454",
+          "leaves": ["ccgSingles"],
+          "minPrice": 50,
+          "maxPrice": 1000,
+          "tiles": [
+            { "label": "LOB 1st Edition", "query": "yugioh legend of blue eyes 1st edition" },
+            { "label": "Graded vintage Yu-Gi-Oh!", "query": "yugioh 1st edition PSA (lob, mrd, srl, psv)" }
+          ]
+        },
+        {
+          "id": "sealed",
+          "title": "Sealed booster boxes",
+          "intro": "Factory-sealed Yu-Gi-Oh! booster boxes and tins with their seals intact.",
+          "buying": "any",
+          "query": "yugioh booster box sealed",
+          "categoryId": "2536",
+          "leaves": ["ccgSealed"],
+          "minPrice": 60,
+          "maxPrice": 800,
+          "tiles": [
+            { "label": "Yu-Gi-Oh! booster boxes", "query": "yugioh booster box sealed", "categoryId": "261044" }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "lorcana",
+      "label": "Disney Lorcana",
+      "eyebrow": "DISNEY LORCANA",
+      "title": "Disney Lorcana enchanted and sealed on eBay",
+      "description": "Live eBay listings of Disney Lorcana enchanted rares, graded cards and sealed booster boxes. Paid links.",
+      "intro": "Enchanted rares, graded cards and sealed booster boxes.",
+      "hub": null,
+      "mustMatch": ["lorcana"],
+      "sections": [
+        {
+          "id": "ending-soon",
+          "title": "Auctions ending soon",
+          "intro": "Lorcana card and sealed auctions, ending soonest first.",
+          "buying": "auction",
+          "query": "lorcana (enchanted, psa, booster box, trove)",
+          "categoryId": "2536",
+          "leaves": ["ccgSingles", "ccgSealed"],
+          "tiles": [
+            { "label": "Lorcana auctions ending soon", "query": "disney lorcana", "categoryId": "183454" }
+          ]
+        },
+        {
+          "id": "singles",
+          "title": "Enchanted rares",
+          "intro": "Enchanted rares, raw and graded.",
+          "buying": "any",
+          "query": "lorcana enchanted",
+          "categoryId": "183454",
+          "leaves": ["ccgSingles"],
+          "minPrice": 50,
+          "maxPrice": 800,
+          "tiles": [
+            { "label": "Lorcana enchanted rares", "query": "lorcana enchanted" },
+            { "label": "Graded Lorcana", "query": "lorcana (psa, cgc, bgs)" }
+          ]
+        },
+        {
+          "id": "sealed",
+          "title": "Sealed boxes & troves",
+          "intro": "Factory-sealed booster boxes and Illumineer's Troves.",
+          "buying": "any",
+          "query": "lorcana (booster box, illumineer's trove) sealed",
+          "categoryId": "2536",
+          "leaves": ["ccgSealed"],
+          "minPrice": 50,
+          "maxPrice": 600,
+          "tiles": [
+            { "label": "Lorcana booster boxes", "query": "lorcana booster box sealed", "categoryId": "261044" },
+            { "label": "Illumineer's Troves", "query": "lorcana illumineer's trove sealed" }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "vintage-star-wars-marvel",
+      "label": "Vintage Star Wars & Marvel",
+      "eyebrow": "VINTAGE NON-SPORT",
+      "title": "Vintage Star Wars and Marvel cards on eBay",
+      "description": "Live eBay listings of 1977 Topps Star Wars and later Topps series, plus 1990s Marvel Universe and Marvel Masterpieces. Paid links.",
+      "intro": "Topps Star Wars from 1977 on and 1990s Marvel Universe and Masterpieces, singles and sealed wax.",
+      "hub": null,
+      "mustMatch": ["star wars", "marvel", "empire strikes back", "return of the jedi", "x-men"],
+      "sections": [
+        {
+          "id": "ending-soon",
+          "title": "Auctions ending soon",
+          "intro": "Vintage Star Wars and Marvel card auctions, ending soonest first.",
+          "buying": "auction",
+          "query": "(1977 topps star wars, 1980 empire strikes back, 1983 return of the jedi, 1990 marvel universe, 1992 marvel masterpieces)",
+          "categoryId": "182982",
+          "leaves": ["nonSportSingles", "nonSportSealed"],
+          "tiles": [
+            { "label": "1977 Topps Star Wars auctions", "query": "1977 topps star wars", "categoryId": "183050" },
+            { "label": "1990s Marvel auctions", "query": "(1990 marvel universe, 1992 marvel masterpieces)", "categoryId": "183050" }
+          ]
+        },
+        {
+          "id": "singles",
+          "title": "Topps Star Wars & 90s Marvel singles",
+          "intro": "Singles from the 1977 to 1983 Topps Star Wars series and 1990s Marvel sets, raw and graded.",
+          "buying": "any",
+          "query": "(1977 topps star wars, 1980 topps empire strikes back, 1990 marvel universe, 1992 marvel masterpieces, 1993 marvel masterpieces) (psa, sgc, card)",
+          "categoryId": "183050",
+          "leaves": ["nonSportSingles"],
+          "tiles": [
+            { "label": "1977 Topps Star Wars, graded", "query": "1977 topps star wars (psa, sgc)" },
+            { "label": "Marvel Masterpieces", "query": "(1992, 1993) marvel masterpieces" },
+            { "label": "1990 Marvel Universe", "query": "1990 marvel universe" }
+          ]
+        },
+        {
+          "id": "sealed",
+          "title": "Sealed wax",
+          "intro": "Unopened wax packs and boxes. Ask the seller about storage, and compare the wrapper with a known example.",
+          "buying": "any",
+          "query": "(topps star wars, marvel universe, marvel masterpieces) (wax pack, wax box, sealed box) (1977, 1978, 1980, 1983, 1990, 1991, 1992, 1993)",
+          "categoryId": "182982",
+          "leaves": ["nonSportSealed"],
+          "tiles": [
+            { "label": "Vintage Star Wars wax", "query": "topps star wars wax pack (1977, 1978, 1980, 1983)", "categoryId": "183053" },
+            { "label": "90s Marvel sealed boxes", "query": "marvel (universe, masterpieces) sealed box (1990, 1991, 1992, 1993)", "categoryId": "261035" }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+export type ShopBuying = "auction" | "any" | "fixed";
+export type ShopTile = { label: string; query: string; categoryId?: string; minPrice?: number; maxPrice?: number };
+export type ShopSection = { id: string; title: string; intro: string; buying: ShopBuying; query: string; categoryId: string; leaves: string[]; minPrice?: number; maxPrice?: number; guide?: string | null; guideLabel?: string; tiles: ShopTile[] };
+export type ShopCategory = { slug: string; label: string; eyebrow: string; title: string; description: string; intro: string; hub: string | null; mustMatch: string[]; sections: ShopSection[] };
+export type ShopDefaults = { minPrice: number; maxPrice: number; revalidateSeconds: number; landingLimit: number; categoryLimit: number; previewLimit: number; minSellerFeedbackPercent: number; minSellerFeedbackScore: number };
+export type ShopTaxonomy = { version: number; defaults: ShopDefaults; excludeKeywords: string[]; leafGroups: Record<string, string[]>; storefront: { url: string; label: string; blurb: string }; categories: ShopCategory[] };
+export type ShopListingKind = "graded" | "raw" | "sealed";
+export type ShopListing = { itemId: string; title: string; image: string; price: number; currency: string; auction: boolean; buyItNow: boolean; bidCount: number | null; endTime: string | null; grade: string | null; gradeValue: number | null; kind: ShopListingKind; url: string };
+export type ShopRules = { leaves: Set<string>; exclude: RegExp | null; mustMatch: string[]; minPrice: number; maxPrice: number; buying: ShopBuying; seller?: { minPercent?: number; minScore?: number }; now?: number; graceMs?: number };
+export type { FilterState } from "./shop-format.mjs";
+export function validateTaxonomy<T>(taxonomy: T): T;
+export function sectionRange(section: { minPrice?: number; maxPrice?: number }, defaults: { minPrice: number; maxPrice: number }): { minPrice: number; maxPrice: number };
+export function tileRange(tile: ShopTile, section: ShopSection, defaults: { minPrice: number; maxPrice: number }): { minPrice: number; maxPrice: number };
+export function buildExcludePattern(words: string[]): RegExp | null;
+export function excludedKeyword(title: string, pattern: RegExp | null): string;
+export function matchesCategory(title: string, terms: string[]): boolean;
+export function gradeFromTitle(title: string): { company: string; grade: number; label: string } | null;
+export function sellerQualifies(summary: unknown, options?: { minPercent?: number; minScore?: number }): boolean;
+export function listingPhoto(url: string): string;
+export function shopRejectReason(summary: unknown, rules: ShopRules): string;
+export function toShopListing(summary: unknown, sealedLeaves?: Set<string>): ShopListing;
+export function filterLiveListings<T extends { itemId: string; auction?: boolean; endTime?: string | null }>(listings: T[], now?: number | Date, options?: { graceMs?: number; limit?: number }): T[];
+export function browseParams(section: ShopSection, defaults: { minPrice: number; maxPrice: number }, options?: { limit?: number }): URLSearchParams;
+export function fallbackSearchLink(tile: ShopTile, section: ShopSection, defaults: { minPrice: number; maxPrice: number }, placement: string, env?: Record<string, string | undefined>): { href: string; rel: string; affiliate: boolean; minPrice: number; maxPrice: number };
+export function cleanSearchQuery(value: string): string;
+
+export { PRICE_BANDS, GRADE_BANDS, applyShopFilters, formatCountdownShort } from "./shop-format.mjs";

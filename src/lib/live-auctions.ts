@@ -71,7 +71,7 @@ const env = (key: string) => (process.env[key] || "").trim();
 // ---------------------------------------------------------------- eBay Browse
 let token: { value: string; expiresAt: number } | null = null;
 
-async function browseToken(): Promise<string> {
+export async function browseToken(): Promise<string> {
   if (token && token.expiresAt > Date.now() + 60_000) return token.value;
   const credentials = Buffer.from(`${env("EBAY_CLIENT_ID")}:${env("EBAY_CLIENT_SECRET")}`).toString("base64");
   const response = await fetch("https://api.ebay.com/identity/v1/oauth2/token", {

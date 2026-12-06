@@ -15,6 +15,7 @@ import ShopOnEbayBar from "../../../components/ShopOnEbayBar";
 import LiveOnEbay from "../../../components/LiveOnEbay";
 import { deriveArticleQuery } from "../../../lib/live-auctions-core.mjs";
 import { isLiveAuctionSourceConfigured } from "../../../lib/live-auctions";
+import { shopLinkForGuide } from "../../../lib/shop";
 import { getPostShoppingPicks } from "../../../lib/shopping-picks";
 import { siteOrigin } from "../../../lib/site";
 import { topicsForPost } from "../../../lib/blog-topics.mjs";
@@ -127,6 +128,8 @@ export default async function BlogPostPage({ params }: { params: Promise<{ slug:
   // Live card and sealed auctions on Pokémon articles, after the markdown.
   const isPokemon = post.category === "pokemon" || post.tags.some((tag) => /pok[eé]mon/i.test(tag));
   const liveEbay = isPokemon && isLiveAuctionSourceConfigured() && Boolean(deriveArticleQuery(post));
+  // Guides named in data/shop-taxonomy.json link back to their /shop row.
+  const shopLink = shopLinkForGuide(post.slug);
   const structuredData = (
     <>
       <JsonLd
@@ -254,6 +257,7 @@ export default async function BlogPostPage({ params }: { params: Promise<{ slug:
         <BlogMarkdown content={showEbayBuy ? (slots?.rest || "") : post.content} affiliateUrls={post.affiliateUrls} placement={`blog-${post.slug}`} slug={post.slug} ebayBuy={ebayBuy} />
         {ebayPlacement && <EbayListings key={post.slug} kind={ebayPlacement} placement={`blog-${post.slug}`} />}
         {liveEbay && <LiveOnEbay key={post.slug} slug={post.slug} />}
+        {shopLink && <p className="shop-live-link"><Link href={shopLink.href}>Shop live listings <Arrow /></Link><span>{shopLink.label}, on eBay. Paid links.</span></p>}
         <CollectorNextStep tags={post.tags} />
         <PostShare url={shareUrl} title={post.title} image={pinImage} variant="end" />
         <footer className="article-end">

@@ -51,7 +51,7 @@ export default function DecemberGiftDesk({ placement }: { placement: string }) {
           </article>
         ))}
       </div>
-      <p className={styles.footer}><Link href="/gifts">See the full gift guide</Link> · <Link href="/shop">Shop all collector picks</Link>. Check the exact quantity, language, seller and delivery estimate. No purchase is required to enjoy our research.</p>
+      <p className={styles.footer}><Link href="/gifts">See the full gift guide</Link> · <Link href="/collector-supplies">Shop all collector picks</Link>. Check the exact quantity, language, seller and delivery estimate. No purchase is required to enjoy our research.</p>
     </section>
   );
 }
