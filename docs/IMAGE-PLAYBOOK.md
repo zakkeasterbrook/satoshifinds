@@ -60,6 +60,15 @@ This is a narrow exception to the NEVER list below, set by the CEO under the own
 - Never eBay listing photos, PSA/CGC cert scans or publisher scans.
 - Not yet enforceable in the build: `scripts/check-image-rights.mjs` still rejects third-party entries sourced from Goldin or Heritage and only knows the kinds third-party, original and owner-scan. A Web Dev change (a new kind for credited auction photos) must land before the first such photo is committed.
 
+## Official Pokémon Company sealed-product renders (CEO exception, 2026-12-06)
+This is a narrow exception, set by the CEO under the owner's delegation for third-party photo calls (basis string for the ledger: `CEO-20261206-TPC`). Policy of record: `/workspace/satoshi-company/media-rights.md` section 8.
+
+- Allowed: official The Pokémon Company **sealed-product renders**, taken unmodified from official TPC pages only (pokemon.com, press.pokemon.com, official product galleries — never retailers, eBay, or TCGplayer).
+- Credit exactly `Image: The Pokémon Company`, and log the official source-page URL.
+- Use only on the page or post about that exact product. Pull the image immediately on any request.
+- Does **not** cover singles' card art, official card scans, character art, or logos used on their own.
+- Do not crop, watermark, or otherwise modify the file. When used on the site, mirror the entry into `data/image-rights.json`.
+
 ## NEVER, whatever the pressure
 - Bulbapedia / Bulbagarden Archives (CC BY-NC-SA: non-commercial, and the files are mostly non-free card art).
 - Unapproved copies from eBay listings, auction houses (Goldin, Heritage, Fanatics Collect), PSA/CGC/BGS cert and registry pages, PriceCharting, TCGplayer or retailer catalogue photos, TCDB, forum posts (Elite Fourum, Reddit, Discord), Google Images, Pinterest. The documented EPN catalog/tool route above is the only eBay product-photo exception.
