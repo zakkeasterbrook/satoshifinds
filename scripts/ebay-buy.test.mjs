@@ -5,6 +5,8 @@ import { readdirSync, readFileSync } from "node:fs";
 import { renderedEbayHrefs, isEbayStorefrontUrl } from "../src/lib/affiliates-core.mjs";
 import {
   ebayBuyLink,
+  tcgplayerBuyLink,
+  tcgplayerDestination,
   extractEbayBuyTokens,
   isPriceByGradeTable,
   isRawGrade,
@@ -243,4 +245,48 @@ test("rendered blog posts have no untagged ebay.com links (storefront /inf/ exce
     }
   }
   assert.equal(failures.length, 0, failures.join("\n"));
+});
+
+test("ebayBuyLink { slug, position } sets customid=<slug>-<position>", () => {
+  const env = { NEXT_PUBLIC_EBAY_CAMPAIGN_ID: "5339268282" };
+  const link = ebayBuyLink("Umbreon VMAX 215/203", { slug: "umbreon-vmax-alt-art-215-203-value", position: "hero" }, env);
+  const url = new URL(link.href);
+  assert.equal(url.searchParams.get("customid"), "umbreon-vmax-alt-art-215-203-value-hero");
+  assert.equal(url.searchParams.get("campid"), "5339268282");
+  assert.equal(link.query, "Umbreon VMAX 215/203");
+});
+
+test("tcgplayerDestination prefers a product URL and otherwise searches", () => {
+  const search = tcgplayerDestination({ label: "Moonbreon", query: "Umbreon VMAX 215/203" }, {});
+  assert.equal(search, "https://www.tcgplayer.com/search/all/product?q=Umbreon+VMAX+215%2F203");
+  const product = tcgplayerDestination(
+    { label: "Moonbreon", query: "Umbreon VMAX 215/203", tcgplayerProductId: "227168" },
+    {},
+  );
+  assert.equal(product, "https://www.tcgplayer.com/product/227168");
+  const fromConfig = tcgplayerDestination(
+    { label: "Moonbreon", query: "Umbreon VMAX 215/203" },
+    { tcgplayerUrl: "https://prices.pokemontcg.io/tcgplayer/227168" },
+  );
+  assert.equal(fromConfig, "https://www.tcgplayer.com/product/227168");
+});
+
+test("tcgplayerBuyLink tags the Impact vanity URL with the same slug and position as eBay", () => {
+  const tags = { slug: "umbreon-vmax-alt-art-215-203-value", position: "hero" };
+  const link = tcgplayerBuyLink({ label: "Moonbreon", query: "Umbreon VMAX 215/203" }, tags, {});
+  const url = new URL(link.href);
+  assert.equal(url.origin + url.pathname, "https://partner.tcgplayer.com/yZYLab");
+  assert.equal(url.searchParams.get("u"), "https://www.tcgplayer.com/search/all/product?q=Umbreon+VMAX+215%2F203");
+  assert.equal(url.searchParams.get("subId1"), "umbreon-vmax-alt-art-215-203-value");
+  assert.equal(url.searchParams.get("subId2"), "hero");
+  assert.equal(link.rel, "sponsored nofollow noopener");
+});
+
+test("parseEbayBuy accepts tcgplayerUrl and tcgplayerProductId", () => {
+  const parsed = parseEbayBuy({
+    raw: "Umbreon VMAX 215/203",
+    tcgplayerProductId: "227168",
+  }, "x.md");
+  assert.equal(parsed.tcgplayerProductId, "227168");
+  assert.throws(() => parseEbayBuy({ raw: "Umbreon", tcgplayerProductId: "not-a-number" }, "x.md"), /numeric/);
 });

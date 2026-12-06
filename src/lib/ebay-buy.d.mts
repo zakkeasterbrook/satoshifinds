@@ -3,6 +3,8 @@ export type EbayBuyGrades = Record<string, string>;
 export type EbayBuyButton = {
   label: string;
   query: string;
+  tcgplayerUrl?: string;
+  tcgplayerProductId?: string;
 };
 
 export type EbayBuyConfig = {
@@ -12,6 +14,8 @@ export type EbayBuyConfig = {
   graded?: string;
   grades?: EbayBuyGrades;
   buttons?: EbayBuyButton[];
+  tcgplayerUrl?: string;
+  tcgplayerProductId?: string;
 };
 
 export type EbayBuyLink = {
@@ -19,6 +23,8 @@ export type EbayBuyLink = {
   affiliate: boolean;
   rel: string;
   query: string;
+  slug?: string;
+  position?: string;
 };
 
 export function normalizeGradeLabel(value: unknown): string;
@@ -35,6 +41,13 @@ export function extractEbayBuyTokens(markdown: string | null | undefined): EbayB
 export function resolveBuyButtons(config: EbayBuyConfig | null | undefined, markdown: string | null | undefined): EbayBuyButton[];
 export function ebayBuyLink(
   query: string,
-  placement?: string,
+  tags?: string | { slug?: string; position?: string },
   env?: Record<string, string | undefined>,
 ): EbayBuyLink;
+export function tcgplayerDestination(button?: EbayBuyButton | null, config?: EbayBuyConfig | null): string;
+export function tcgplayerBuyLink(
+  button: EbayBuyButton | null | undefined,
+  tags?: { slug?: string; position?: string },
+  config?: EbayBuyConfig | null,
+  env?: Record<string, string | undefined>,
+): { href: string; affiliate: boolean; program: string; rel: string; slug: string; position: string };

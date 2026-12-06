@@ -6,6 +6,7 @@ import { track } from "@vercel/analytics";
 import { SpeedInsights } from "@vercel/speed-insights/next";
 import GoogleAnalytics from "./GoogleAnalytics";
 import { getGoogleAnalytics, trackGoogleInteraction } from "../lib/google-analytics";
+import { resolveClickSource } from "../lib/affiliates";
 
 const eventsEnabled = process.env.NEXT_PUBLIC_GROWTH_EVENTS_ENABLED === "true";
 const knownEvents = new Set([
@@ -82,7 +83,61 @@ export function growthEventForInteraction(input: GrowthInteraction): { name: str
 }
 
 /** Curated events never contain email addresses, tool inputs or search terms. */
+function trackAffiliateClick(link: HTMLAnchorElement) {
+  const retailer = link.getAttribute("data-affiliate");
+  if (retailer !== "ebay" && retailer !== "tcgplayer") return;
+  let clickSource = "direct";
+  try {
+    clickSource = resolveClickSource({
+      search: window.location.search,
+      referrer: document.referrer,
+      storage: window.sessionStorage,
+    });
+  } catch {
+    clickSource = "direct";
+  }
+  const params = {
+    retailer,
+    page_path: window.location.pathname,
+    item: link.getAttribute("data-affiliate-item") || "",
+    button_position: link.getAttribute("data-affiliate-position") || "",
+    click_source: clickSource,
+  };
+  try {
+    const gtag = (window as Window & { gtag?: (...args: unknown[]) => void }).gtag;
+    if (typeof gtag === "function") gtag("event", "affiliate_click", params);
+  } catch {
+    // Measurement must never block navigation, including when gtag is absent.
+  }
+}
+
 export default function GrowthAnalytics() {
+  useEffect(() => {
+    try {
+      resolveClickSource({
+        search: window.location.search,
+        referrer: document.referrer,
+        storage: window.sessionStorage,
+      });
+    } catch {
+      // sessionStorage may be unavailable.
+    }
+    const onAffiliate = (event: Event) => {
+      if (event.type === "auxclick" && (!(event instanceof MouseEvent) || event.button !== 1)) return;
+      if (event.type === "click" && event instanceof MouseEvent && event.button !== 0) return;
+      const target = event.target;
+      if (!(target instanceof Element)) return;
+      const link = target.closest<HTMLAnchorElement>("a[data-affiliate]");
+      if (link) trackAffiliateClick(link);
+    };
+    document.addEventListener("click", onAffiliate);
+    document.addEventListener("auxclick", onAffiliate);
+    return () => {
+      document.removeEventListener("click", onAffiliate);
+      document.removeEventListener("auxclick", onAffiliate);
+    };
+  }, []);
+
   useEffect(() => {
     if ((!eventsEnabled && !getGoogleAnalytics()) || navigator.doNotTrack === "1") return;
     const send = (event: Event) => {

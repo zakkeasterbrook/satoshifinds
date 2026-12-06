@@ -204,9 +204,9 @@ export default async function BlogPostPage({ params }: { params: Promise<{ slug:
           )}
         </header>
         {showEbayBuy && slots?.disclosure ? (
-          <BlogMarkdown content={slots.disclosure} affiliateUrls={post.affiliateUrls} placement={`blog-${post.slug}`} intro />
+          <BlogMarkdown content={slots.disclosure} affiliateUrls={post.affiliateUrls} placement={`blog-${post.slug}`} slug={post.slug} intro />
         ) : null}
-        {showEbayBuy ? <BuyOnEbay buttons={ebayBuyButtons} placement={`blog-${post.slug}`} variant="top" /> : null}
+        {showEbayBuy ? <BuyOnEbay buttons={ebayBuyButtons} slug={post.slug} config={ebayBuy} variant="top" /> : null}
         {showEbayBuy && post.heroImage && (
           <>
             <Image
@@ -242,10 +242,10 @@ export default async function BlogPostPage({ params }: { params: Promise<{ slug:
           </nav>
         )}
         {showEbayBuy && slots?.mid ? (
-          <BlogMarkdown content={slots.mid} affiliateUrls={post.affiliateUrls} placement={`blog-${post.slug}`} ebayBuy={ebayBuy} />
+          <BlogMarkdown content={slots.mid} affiliateUrls={post.affiliateUrls} placement={`blog-${post.slug}`} slug={post.slug} ebayBuy={ebayBuy} />
         ) : null}
-        {showEbayBuy && slots?.afterTable ? <BuyOnEbay buttons={ebayBuyButtons} placement={`blog-${post.slug}`} variant="after-table" /> : null}
-        <BlogMarkdown content={showEbayBuy ? (slots?.rest || "") : post.content} affiliateUrls={post.affiliateUrls} placement={`blog-${post.slug}`} ebayBuy={ebayBuy} />
+        {showEbayBuy && slots?.afterTable ? <BuyOnEbay buttons={ebayBuyButtons} slug={post.slug} config={ebayBuy} variant="after-table" /> : null}
+        <BlogMarkdown content={showEbayBuy ? (slots?.rest || "") : post.content} affiliateUrls={post.affiliateUrls} placement={`blog-${post.slug}`} slug={post.slug} ebayBuy={ebayBuy} />
         {ebayPlacement && <EbayListings key={post.slug} kind={ebayPlacement} placement={`blog-${post.slug}`} />}
         <CollectorNextStep tags={post.tags} />
         <PostShare url={shareUrl} title={post.title} image={pinImage} variant="end" />
@@ -266,7 +266,7 @@ export default async function BlogPostPage({ params }: { params: Promise<{ slug:
         )}
       </article>
       <EmailSignup heading="Get the next post" tag="blog" />
-      {showEbayBuy ? <ShopOnEbayBar buttons={ebayBuyButtons} placement={`blog-${post.slug}`} /> : null}
+      {showEbayBuy ? <ShopOnEbayBar buttons={ebayBuyButtons} slug={post.slug} config={ebayBuy} /> : null}
     </main>
   );
 }
