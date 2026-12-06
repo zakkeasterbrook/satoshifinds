@@ -16,7 +16,7 @@ export default function SubmitTermsPage() {
     <main id="content" className="wrap legal-page">
       <p className="kicker">SUBMISSIONS</p>
       <h1>Photo submission terms.</h1>
-      <p>These terms apply when you send photos and details of a collectible to Satoshi Finds through the <Link href="/submit">submission form</Link>. “We” and “us” mean Satoshi Finds, the operator of satoshifinds.org. “You” means the person submitting. Last updated December 6, 2026 (consent version <code>{CONSENT_VERSION}</code>).</p>
+      <p>These terms apply when you send photos and details of a collectible to Satoshi Finds through the <Link href="/submit">submission form</Link>. “We” and “us” mean Satoshi Finds, the operator of satoshifinds.org. “You” means the person submitting. Consent version <code>{CONSENT_VERSION}</code>.</p>
 
       <h2>The short version</h2>
       <ul>

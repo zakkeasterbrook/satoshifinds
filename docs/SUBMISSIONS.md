@@ -35,7 +35,7 @@ Preview deployments write under `preview/submissions/…` instead, mirroring the
   "status": "pending",                      // "pending" | "approved" | "rejected"
   "createdAt": "2026-12-06T05:10:00.000Z",  // ISO 8601, UTC
   "updatedAt": "2026-12-06T05:10:00.000Z",
-  "consentVersion": "sf-submit-consent-2026-12-06.1",
+  "consentVersion": "2026-12-05",
   "grants": { "site": true, "x": false, "instagram": true, "facebook": false },
   "showCertNumber": false,                  // cert publish opt-in, default false
   "publicDisplayName": "@collector",        // the only name used in credits

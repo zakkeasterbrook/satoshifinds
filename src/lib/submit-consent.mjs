@@ -1,6 +1,7 @@
-// The exact consent text shown on /submit. Bump CONSENT_VERSION whenever any
-// of these strings change; each stored submission records the version it saw.
-export const CONSENT_VERSION = "sf-submit-consent-2026-12-06.1";
+// The exact consent text shown on /submit. CONSENT_VERSION is stored on every
+// submission and must match the image ledger's collector-submission
+// consent_version (see PR #125). Bump it only together with that ledger.
+export const CONSENT_VERSION = "2026-12-05";
 
 export const CONSENT_TEXT = {
   site: "I took these photos or own the rights to them, and I grant Satoshi Finds a non-exclusive, perpetual, worldwide, royalty-free license to publish them on satoshifinds.org with credit, including on pages that carry ads and affiliate links.",

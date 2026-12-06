@@ -136,7 +136,7 @@ test("public display name is required and per-platform grants are separate", () 
 });
 
 test("consent text is versioned in one place", () => {
-  assert.match(CONSENT_VERSION, /^sf-submit-consent-\d{4}-\d{2}-\d{2}\.\d+$/);
+  assert.equal(CONSENT_VERSION, "2026-12-05");
   assert.match(CONSENT_TEXT.site, /non-exclusive, perpetual, worldwide, royalty-free/);
   assert.match(CONSENT_TEXT.site, /satoshifinds\.org/);
 });
