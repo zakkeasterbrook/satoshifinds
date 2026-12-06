@@ -1,0 +1,60 @@
+{
+ "post": "sylveon-ex-sir-156-131-prismatic-evolutions-value",
+ "name": "sylveon-ex-sir-156-131-price-by-grade",
+ "type": "bar",
+ "png": true,
+ "title": "Sylveon ex SIR 156/131: price by grade",
+ "subtitle": "Median of the five most recent sold rows per grade, via PriceCharting (read Dec 5, 2026).",
+ "unit": "usd",
+ "bars": [
+  {
+   "label": "PSA 9",
+   "sublabel": "",
+   "value": 300.0
+  },
+  {
+   "label": "Raw",
+   "sublabel": "eBay, condition not stated",
+   "value": 305.0
+  },
+  {
+   "label": "Raw NM",
+   "sublabel": "TCGplayer market",
+   "value": 340.02
+  },
+  {
+   "label": "CGC 10",
+   "sublabel": "",
+   "value": 550.0
+  },
+  {
+   "label": "BGS 9.5",
+   "sublabel": "",
+   "value": 700.0
+  },
+  {
+   "label": "PSA 10",
+   "sublabel": "",
+   "value": 905.0,
+   "highlight": true
+  },
+  {
+   "label": "TAG 10",
+   "sublabel": "",
+   "value": 1075.0
+  },
+  {
+   "label": "CGC 10 Pristine",
+   "sublabel": "",
+   "value": 1400.0
+  }
+ ],
+ "source": "Source: eBay sold rows on PriceCharting's Sylveon ex #156 (Prismatic Evolutions) page; TCGplayer market price via MyTCGValue, Dec 2026.",
+ "note": "Grades with fewer than three clean sales are left off. Past sales, not predictions.",
+ "alt": "Bar chart of median prices for Sylveon ex special illustration rare 156/131 by grade, December 2026: PSA 9 $300, raw on eBay $305, raw near mint on TCGplayer $340.02, CGC 10 $550, BGS 9.5 $700, PSA 10 $905, TAG 10 $1,075, CGC 10 Pristine $1,400.",
+ "caption": "Original chart by Satoshi Finds, drawn from the dated sold rows and market prices described in this article.",
+ "data_sources": [
+  "https://www.pricecharting.com/game/pokemon-prismatic-evolutions/sylveon-ex-156",
+  "https://mytcgvalue.com/card/pokemon/sv-prismatic-evolutions/156/sylveon-ex"
+ ]
+}

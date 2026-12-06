@@ -1,0 +1,65 @@
+{
+ "post": "umbreon-ex-sir-161-131-prismatic-evolutions-value",
+ "name": "umbreon-ex-sir-161-131-price-by-grade",
+ "type": "bar",
+ "png": true,
+ "title": "Umbreon ex SIR 161/131: price by grade",
+ "subtitle": "Median of the five most recent sold rows per grade, via PriceCharting (read Dec 5, 2026).",
+ "unit": "usd",
+ "bars": [
+  {
+   "label": "Raw",
+   "sublabel": "eBay, condition not stated",
+   "value": 849.99
+  },
+  {
+   "label": "PSA 9",
+   "sublabel": "",
+   "value": 999.99
+  },
+  {
+   "label": "Raw NM",
+   "sublabel": "TCGplayer market",
+   "value": 1053.81
+  },
+  {
+   "label": "BGS 9.5",
+   "sublabel": "",
+   "value": 1625.0
+  },
+  {
+   "label": "CGC 10",
+   "sublabel": "",
+   "value": 1705.0
+  },
+  {
+   "label": "PSA 10",
+   "sublabel": "",
+   "value": 3880.0,
+   "highlight": true
+  },
+  {
+   "label": "TAG 10",
+   "sublabel": "",
+   "value": 4250.0
+  },
+  {
+   "label": "CGC 10 Pristine",
+   "sublabel": "",
+   "value": 5999.99
+  },
+  {
+   "label": "BGS 10 Pristine",
+   "sublabel": "",
+   "value": 7600.0
+  }
+ ],
+ "source": "Source: eBay sold rows on PriceCharting's Umbreon ex #161 (Prismatic Evolutions) page; TCGplayer market price via MyTCGValue, Dec 2026.",
+ "note": "Grades with fewer than three clean sales are left off. Past sales, not predictions.",
+ "alt": "Bar chart of median prices for Umbreon ex special illustration rare 161/131 by grade, December 2026: raw on eBay $849.99, PSA 9 $999.99, raw near mint on TCGplayer $1,053.81, BGS 9.5 $1,625, CGC 10 $1,705, PSA 10 $3,880, TAG 10 $4,250, CGC 10 Pristine $5,999.99, BGS 10 Pristine $7,600.",
+ "caption": "Original chart by Satoshi Finds, drawn from the dated sold rows and market prices described in this article.",
+ "data_sources": [
+  "https://www.pricecharting.com/game/pokemon-prismatic-evolutions/umbreon-ex-161",
+  "https://mytcgvalue.com/card/pokemon/sv-prismatic-evolutions/161/umbreon-ex"
+ ]
+}
