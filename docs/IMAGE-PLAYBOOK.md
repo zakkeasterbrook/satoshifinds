@@ -68,7 +68,7 @@ This is a narrow exception to the NEVER list below, set by the CEO under the own
 - Screenshots of other sites, even "for commentary", unless the owner approves in writing.
 
 ## Card artwork is a separate question from the photo licence
-A CC licence covers the **photograph**, never the artwork on a card or pack in it. Pokémon art is © Nintendo / Creatures / GAME FREAK / The Pokémon Company. In the general editorial-photo pipeline, we show it only incidentally or as small cropped editorial comparison, never as a hero, wallpaper or product-selling image. Every ledger entry for a photo that includes card/pack art carries a `subject_note` saying so. Approved EPN product photographs follow the separate partner permission and matching-offer restrictions above; they are not general-purpose licensed artwork. When in doubt, use an original diagram instead of a card image.
+A CC licence covers the **photograph**, never the artwork on a card or pack in it. Pokémon art is © Nintendo / Creatures / GAME FREAK / The Pokémon Company. In the general editorial-photo pipeline, we show it only incidentally or as small cropped editorial comparison, never as a hero, wallpaper or product-selling image. Every ledger entry for a photo that includes card/pack art carries a `subject_note` saying so. Approved EPN product photographs follow the separate partner permission and matching-offer restrictions above; they are not general-purpose licensed artwork. Ledger kind `official-card-image` is the exception for official pokemontcg.io scans used only to identify the card discussed, never as a hero. When in doubt, use an original diagram instead of a card image.
 
 ## Per-post routine (copy into the PR description)
 1. List the images the post would benefit from (max 3 to 5).
@@ -106,7 +106,95 @@ A CC licence covers the **photograph**, never the artwork on a card or pack in i
 - Do not use identifiable photos of children or private individuals, even if the licence allows it.
 
 ## The ledger (`data/image-rights.json`)
-One entry per file under `public/images/blog/`. Required: `file`, `kind` (`third-party` | `original` | `owner-scan`), `post`, `title`, `author`, `license`, `checked` (date), `sha256`, `caption`, `alt`; third-party also `source_url` and `license_url`; owner scans also `captured` and `owner_approved: true`. `npm run check` fails if a file has no entry, the file changed since it was ledgered, the licence is not on the allow-list, a source is on the never-list, or a post embeds an unledgered or remote image.
+One entry per file under `public/images/blog/`, plus remote official card images (see below). Required: `file`, `kind` (`third-party` | `original` | `owner-scan` | `auction-credited` | `official-card-image` | `collector-submission`), `post`, `title`, `author`, `license`, `checked` (date), `caption`, `alt`; third-party also `source_url` and `license_url`; owner scans also `captured` and `owner_approved: true`; local files also `sha256`. `npm run check` fails if a file has no entry, the file changed since it was ledgered, the licence is not on the allow-list, a source is on the never-list, or a post embeds an unledgered or remote image (except a ledgered `official-card-image`).
+
+### `auction-credited` (CEO case-by-case, 2026-12-05)
+
+A narrow exception for 1–2 credited auction-house sale photos per post, of the exact copy discussed, when no owned or licensed photo exists. Removed immediately on request. Never eBay listing photos, PSA/CGC cert scans or publisher scans. Third-party entries sourced from Goldin, Heritage or another auction house are still rejected; use this kind instead.
+
+Required extra fields: `house` (non-empty), `lot_url` (https, host on the known auction-house list), `credit` (exactly `Photo: <House>`), `rights_log_id` (non-empty), `basis` (exactly `CEO case-by-case 2026-12-05`). `caption` must match `credit`. The site renders `Photo: <House>` as a link to `lot_url` with `rel="nofollow noopener"`. Known lot hosts (extend `AUCTION_HOUSE_DOMAINS` in `src/lib/image-ledger.mjs`): goldin.co, ha.com, heritageauctions.com, pwccmarketplace.com, pristineauction.com, alt.xyz, fanaticscollect.com, robertedwardauctions.com, lelands.com, memorylaneinc.com, rrauction.com, rr-auction.com.
+
+Copy-paste example:
+
+```json
+{
+  "file": "/images/blog/base-set-charizard-price-guide/goldin-psa-10-charizard.jpg",
+  "kind": "auction-credited",
+  "post": "base-set-charizard-price-guide",
+  "title": "1999 Pokémon Base Set 1st Edition Charizard PSA 10, Goldin lot",
+  "author": "Goldin",
+  "license": "Auction-house sale photo, credited under CEO case-by-case rule",
+  "checked": "2026-12-06",
+  "sha256": "<sha256 of the local file>",
+  "caption": "Photo: Goldin",
+  "alt": "PSA 10 1st Edition Base Set Charizard in a Goldin auction slab photo",
+  "house": "Goldin",
+  "lot_url": "https://goldin.co/item/1999-pokemon-base-set-1st-edition-holo-4-charizard-psa-gem-mt-1078q4a",
+  "credit": "Photo: Goldin",
+  "rights_log_id": "O-YYYYMMDD-NN",
+  "basis": "CEO case-by-case 2026-12-05"
+}
+```
+
+`rights_log_id` is the id of the matching entry in the media rights log. At most two `auction-credited` images may share the same `post` value.
+
+### `official-card-image` (identification only)
+
+Official Pokémon card scans served from `https://images.pokemontcg.io/…` (the same source the `/sets` pages use). Use only to identify the card discussed, never as a hero, wallpaper or decorative image. There is no per-post cap. The image may live only at pokemontcg.io: set `file` to the same URL as `src`. Embed it with `![alt](https://images.pokemontcg.io/…)`. `next/image` is allowed to optimize these hosts via `images.remotePatterns`.
+
+Required extra fields: `src` (`https://images.pokemontcg.io/…`), `card` (name plus set and number), `credit` (exactly `Card image: © The Pokémon Company / Nintendo, via pokemontcg.io`), `basis` (exactly `Identification image, official card art`). `caption` must match `credit`. `sha256` is not required when there is no local file.
+
+Copy-paste example:
+
+```json
+{
+  "file": "https://images.pokemontcg.io/base1/4_hires.png",
+  "kind": "official-card-image",
+  "post": "base-set-charizard-price-guide",
+  "title": "Charizard",
+  "author": "The Pokémon Company / Nintendo",
+  "license": "© The Pokémon Company / Nintendo",
+  "checked": "2026-12-06",
+  "caption": "Card image: © The Pokémon Company / Nintendo, via pokemontcg.io",
+  "alt": "Charizard, Base Set 4/102, official card image",
+  "src": "https://images.pokemontcg.io/base1/4_hires.png",
+  "card": "Charizard · Base Set 4/102",
+  "credit": "Card image: © The Pokémon Company / Nintendo, via pokemontcg.io",
+  "basis": "Identification image, official card art"
+}
+```
+
+### `collector-submission` (approved /submit photos)
+
+Photos a collector sent through satoshifinds.org/submit, after Curator approval. The ledger entry must point at the private submission with `webdev_ref` (the 22-character submission id) and record the consent version plus the per-platform grants from that submission. This checker is a site use: if `grants.site` is not true, the entry fails. Other platforms (`x`, `instagram`, `facebook`) are recorded so Growth can see what was granted; they are not a substitute for a site grant. `caption` must match `credit` (typically `Photo: <name or handle>`). There is no per-post cap. Current /submit terms version: `2026-12-05`.
+
+Copy-paste example:
+
+```json
+{
+  "file": "/images/blog/base-set-charizard-price-guide/collector-charizard-front.jpg",
+  "kind": "collector-submission",
+  "post": "base-set-charizard-price-guide",
+  "title": "Collector-submitted 1st Edition Charizard, front",
+  "author": "Ada Collector",
+  "license": "Collector submission, licensed per /submit/terms",
+  "checked": "2026-12-06",
+  "sha256": "<sha256 of the local file>",
+  "caption": "Photo: Ada Collector",
+  "alt": "Front of a collector-submitted 1st Edition Base Set Charizard",
+  "credit": "Photo: Ada Collector",
+  "webdev_ref": "collectorSubmitExampl1",
+  "consent_version": "2026-12-05",
+  "grants": {
+    "site": true,
+    "x": true,
+    "instagram": false,
+    "facebook": false
+  }
+}
+```
+
+`webdev_ref` is the /submit review-queue id (`^[A-Za-z0-9_-]{22}$`). Replace the example id and credit with the real submission’s values. Do not publish a submission until it is approved, and never put the submitter’s email or mailing address in the ledger or caption.
 
 ## Finding more material later
 - Re-run `npm run images:find` with new keywords whenever a post is added. Staged candidates are never committed.

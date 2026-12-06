@@ -5,6 +5,7 @@ import { tagSlug } from "../lib/blog-publish.mjs";
 import { displayDate } from "../lib/reports";
 import imageRights from "../../data/image-rights.json";
 import styles from "./Blog.module.css";
+import LedgerCaption from "./LedgerCaption";
 
 type PreviewImage = {
   file: string;
@@ -16,6 +17,9 @@ type PreviewImage = {
   license?: string;
   license_url?: string;
   caption?: string;
+  credit?: string;
+  house?: string;
+  lot_url?: string;
   alt?: string;
 };
 
@@ -55,6 +59,8 @@ export default function BlogPostPreview({ post, showTags = false }: BlogPostPrev
                 {image.license_url ? <a href={image.license_url} target="_blank" rel="noopener noreferrer">{image.license}</a> : image.license}
                 . Resized for this preview.
               </>
+            ) : image.kind === "auction-credited" || image.kind === "official-card-image" || image.kind === "collector-submission" ? (
+              <LedgerCaption entry={{ kind: image.kind, caption: image.caption || "", credit: image.credit, house: image.house, lot_url: image.lot_url }} />
             ) : image.caption || `Original image by ${image.author || "Satoshi Finds"}.`}
           </figcaption>
         </figure>
