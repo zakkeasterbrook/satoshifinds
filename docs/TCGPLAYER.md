@@ -76,3 +76,16 @@ Example tagged URLs on `/blog/umbreon-vmax-alt-art-215-203-value`:
 | In-article `{{EBAY}}` (and other in-body affiliate links) | `inline-1`, `inline-2`, … | eBay `customid=<slug>-inline-N` |
 | In-article `{{EBAY_SOLD}}` | `sold-comps`, `sold-comps-2`, … | eBay only |
 | Footer storefront | `footer` | eBay `customid=<slug>-footer` (slug from the current path) |
+
+## Exact product IDs
+
+Run `node scripts/map-tcgplayer-ids.mjs` (and `--write` to apply) to look up a numeric TCGplayer product id for every buy box and card record. The mapper:
+
+1. Identifies the pokemontcg.io card (`base1-4`, `swsh7-215`, …). Jungle is `base2`, Fossil is `base3`, Team Rocket is `base5`. List/search on api.pokemontcg.io often returns 500; the card-by-id endpoint and GitHub’s [PokemonTCG/pokemon-tcg-data](https://github.com/PokemonTCG/pokemon-tcg-data) dump are used for ids only (that dump does not include product ids, and this repo has no local product-id cache).
+2. Resolves `https://prices.pokemontcg.io/tcgplayer/<pokemontcg-id>`. The first `Location` hop is `tcgplayer.com/product/<id>` — the `<id>` on the prices URL itself is often the pokemontcg slug (`base1-4`), not the numeric product id, so the helper must not treat that slug as a TCGplayer product.
+3. Verifies name, set and number against the public TCGplayer catalog dump at tcgcsv.com (the product HTML is a JavaScript shell and is not used for matching).
+
+An id is written only when that match is clear. 1st Edition, Shadowless, error, exclusive, sealed, Japanese, promo and non-Pokémon cards stay on the search fallback. The Base Set ids are the primary “Base Set” catalog group (unlimited / shadowed). The first-edition museum and shopping directory keep eBay/TCGplayer *search* links, because 1st Edition and Shadowless are separate TCGplayer products.
+
+The report is `docs/TCGPLAYER-ID-MAP.md`. Article ids go on `ebayBuy.tcgplayerProductId`. Card-record ids go on `data/base-set/cards.json`, the Wizards set rosters under `data/checklists/sets/`, and clearly unlimited English Pikachu TCG set records in `src/data/pikachu/cards.json`. Buy boxes already call `tcgplayerDestination`, so a stored id turns “Buy on TCGplayer” into a product link. Card-record pages on this branch do not yet render TCGplayer buttons; `ChecklistCard.tcgplayerProductId` is passed through for the sitewide buy-box work.
+

@@ -63,7 +63,7 @@ parallels are variants (`non-foil`, `silver-foil`, `rainbow-foil`).
 
 ### How PR #6 uses the fields
 
-`printedNumber` (else `number`) is the number column; `name`, `rarity`, `type` fill their columns; each id in `variants`
+`tcgplayerProductId` is an optional numeric TCGplayer product id for the primary (unlimited / standard) product of that name, set and number, filled by `scripts/map-tcgplayer-ids.mjs`. 1st Edition and Shadowless remain separate products and are not implied by this field. `printedNumber` (else `number`) is the number column; `name`, `rarity`, `type` fill their columns; each id in `variants`
 becomes a checkbox labelled with the variant's `name`; `section` groups rows; `secret` flags the secret card; `image` is
 used only when set (all null today). `set.notes` is shown as the set note. Explanations for secret cards stay in each card's `notes`.
 

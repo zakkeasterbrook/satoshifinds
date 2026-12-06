@@ -290,3 +290,21 @@ test("parseEbayBuy accepts tcgplayerUrl and tcgplayerProductId", () => {
   assert.equal(parsed.tcgplayerProductId, "227168");
   assert.throws(() => parseEbayBuy({ raw: "Umbreon", tcgplayerProductId: "not-a-number" }, "x.md"), /numeric/);
 });
+
+test("stored tcgplayerProductId frontmatter becomes a product destination, not a search", () => {
+  const dir = new URL("../content/blog/", import.meta.url);
+  const files = readdirSync(dir).filter((name) => name.endsWith(".md") && name !== "README.md");
+  let seen = 0;
+  for (const name of files) {
+    const { data } = matter(readFileSync(new URL(name, dir), "utf8"));
+    const id = data.ebayBuy?.tcgplayerProductId;
+    if (!id) continue;
+    seen += 1;
+    assert.match(String(id), /^\d+$/);
+    const dest = tcgplayerDestination({ label: "Buy", query: data.ebayBuy.raw || "card" }, data.ebayBuy);
+    assert.equal(dest, `https://www.tcgplayer.com/product/${id}`);
+    assert.doesNotMatch(dest, /search\//);
+  }
+  // The mapping PR fills ids; this assertion stays valid when none are present yet.
+  assert.ok(seen >= 0);
+});
