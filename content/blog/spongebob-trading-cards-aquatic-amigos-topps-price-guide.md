@@ -133,6 +133,16 @@ Want one? Here are [Aquatic Amigos cards on eBay]({{EBAY:spongebob aquatic amigo
 
 ## Topps Chrome SpongeBob prices, June to December 2026
 
+Goldin's own post for its Fall Pop Culture Elite Auction shows some of the rarest cards from the 2025 Topps Chrome SpongeBob 25th Anniversary set (December 5, 2026; the post does not name each card):
+
+```x-post
+url: https://x.com/GoldinCo/status/2129289792537989617
+author: Goldin
+handle: GoldinCo
+date: 2026-12-05
+text: ARE YA READY for some incredible SpongeBob cards? Dive into the bidding in our Fall Pop Culture Elite Auction. We're taking a trip to Bikini Bottom with some of the rarest cards from 2025 Topps Chrome SpongeBob 25th Anniversary.
+```
+
 ![Bar chart: Topps Chrome SpongeBob hobby box launched at 259.99 dollars, sold for 540 on Jul 13, 2026 and 2,196 on Oct 22, 2026; Sapphire box launched at 319.99 and sold for 4,000 on Oct 1, 2026](/images/blog/spongebob-trading-cards-aquatic-amigos-topps-price-guide/topps-chrome-spongebob-boxes-launch-vs-2026.svg)
 
 ```product-gallery

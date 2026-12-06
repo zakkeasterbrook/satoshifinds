@@ -179,6 +179,16 @@ date: 2026-03-05
 text: The card that built a generation. 🔥🐉 Chase the origin in the Pokémon 151 30th Anniversary Auction that closes Sunday with Open Extended Bidding at 10pm ET. 1999 Base Set 1st Edition Holo #4 Charizard, PSA GEM MT 10 — fewer than 3% reach this level.
 ```
 
+Classic Auctions posted the result for a thick-stamp copy in PSA 6, which shows what the edition stamp and the slab label look like on a mid-grade 1st Edition (a sold lot, not a price we use in the tables):
+
+```x-post
+url: https://x.com/classic_auction/status/2128130843352727572
+author: Classic Auctions.net
+handle: classic_auction
+date: 2026-12-02
+text: SOLD! 1999 Pokemon Base Set 1st Edition Card #4 Charizard Holo (Thick Stamp) Graded PSA 6. Still unsure about consigning? This is your sign! Consign today with Classic Auctions!
+```
+
 ![Bar chart comparing median eBay sold prices at the same grade. PSA 7: Unlimited $700, Shadowless $3,700, 1st Edition $25,000. PSA 8: Unlimited $1,325, Shadowless $6,500, 1st Edition $40,500.](/images/blog/base-set-charizard-price-guide/base-set-charizard-print-premium.svg)
 
 | Grade | Median of five | Range of the five | Sale dates |

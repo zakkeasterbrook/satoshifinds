@@ -28,7 +28,7 @@ test("the thin set in the real data matches the spec's 'Number unlisted' definit
 test("thin card pages are noindex,follow and absent from the sitemap; others untouched", () => {
   const page = read("../src/app/luffy-files/cards/[slug]/page.tsx");
   assert.match(page, /isThinLuffyFile\(file\)\?\{robots:\{index:false,follow:true\}\}/);
-  const sitemap = read("../src/app/sitemap.ts");
+  const sitemap = read("../src/lib/sitemap-entries.ts");
   assert.match(sitemap, /if \(!isThinLuffyFile\(file\)\) entries\.push/);
 });
 

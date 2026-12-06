@@ -86,6 +86,25 @@ export function parseSitemap(xml) {
   return [...xml.matchAll(/<loc>\s*([^<\s]+)\s*<\/loc>/g)].map((m) => decodeEntities(m[1]));
 }
 
+/**
+ * Fetch a sitemap and return every page URL. Follows a <sitemapindex> (the site's
+ * /sitemap.xml lists /sitemap/guides.xml and /sitemap/archive.xml) one level deep.
+ * Returns { root, urls, failedChildren }; root is the fetchWithRetry result for `url`.
+ */
+export async function fetchSitemapUrls(url, options = {}) {
+  const root = await fetchWithRetry(url, { ...options, body: true });
+  if (root.status !== 200) return { root, urls: [], failedChildren: [] };
+  if (!/<sitemapindex\b/.test(root.body)) return { root, urls: parseSitemap(root.body), failedChildren: [] };
+  const urls = [];
+  const failedChildren = [];
+  for (const child of parseSitemap(root.body)) {
+    const res = await fetchWithRetry(child, { ...options, body: true });
+    if (res.status === 200) urls.push(...parseSitemap(res.body));
+    else failedChildren.push({ url: child, status: res.status, error: res.error });
+  }
+  return { root, urls: [...new Set(urls)], failedChildren };
+}
+
 export function decodeEntities(value) {
   return String(value)
     .replace(/&amp;/g, "&").replace(/&lt;/g, "<").replace(/&gt;/g, ">")

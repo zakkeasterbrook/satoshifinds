@@ -114,6 +114,16 @@ The PSA 10 price was 9.6 times the CGC 10 price, but they are different companie
 
 ## What a Gold Star is, and how many exist
 
+Goldin's December 5, 2026 post for a Delta Species Gold Star in its Goldin 100 Auction shows how the artwork breaks out of the card frame (a listed lot, not a sale; the post's own text is quoted):
+
+```x-post
+url: https://x.com/GoldinCo/status/2129033082585972847
+author: Goldin
+handle: GoldinCo
+date: 2026-12-05
+text: One of only THREE Gold Star Delta Species Pokémon ever created. Don't miss out on the incredible lineup in our historic Goldin 100 Auction that closes Sunday with Open Extended Bidding at 10pm ET.
+```
+
 A "Gold Star" is a collector's name for a card officially written "Pokémon ★": a shiny-colored Pokémon with a gold star after its name and artwork that breaks out of the picture window. Collectors count **27 English Gold Stars**: 25 across nine EX-era sets, plus Espeon ★ and Umbreon ★ from the small POP Series 5 organized-play set, released from **November 2004 to March 2007**, according to [Pooka](https://pooka.app/card-spotlights/gold-star-phenomenon) (updated September 27, 2026) and [Pokemon Pricing](https://pokemonpricing.com/how-many-english-pokemon-gold-star-cards-exist-the-27-card-checklist/) (August 11, 2026). We tallied the per-set numbers from their lists:
 
 ![Bar chart of English Gold Star cards per set: Team Rocket Returns 3, Deoxys 3, Unseen Forces 3, Delta Species 3, Legend Maker 3, Holon Phantoms 3, Crystal Guardians 2, Dragon Frontiers 2, Power Keepers 3, POP Series 5 2; total 27.](/images/blog/gold-star-pokemon-market-after-296k-charizard-sale/gold-stars-per-english-set.svg)

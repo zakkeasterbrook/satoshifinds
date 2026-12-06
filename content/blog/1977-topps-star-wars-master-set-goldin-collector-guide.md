@@ -15,8 +15,37 @@ shareStat: "314 PSA 10s"
 shareStatLabel: "In Goldin's 331-card 1977 Topps Star Wars master set"
 heroImage: "/images/blog/1977-topps-star-wars-master-set-goldin-collector-guide/1977-topps-luke-skywalker-1-by-grade.png"
 heroAlt: "Bar chart of PriceCharting estimates for the 1977 Topps Star Wars #1 Luke Skywalker card by grade, from $161 ungraded to $32,940 in grade 9.5"
+ebayBuy:
+  raw: "1977 Topps Star Wars Luke Skywalker 1"
+  graded: "1977 Topps Star Wars Luke Skywalker 1 PSA"
+  grades:
+    "Ungraded": "1977 Topps Star Wars Luke Skywalker 1"
+    "Grade 7": "1977 Topps Star Wars Luke Skywalker 1 PSA 7"
+    "Grade 8": "1977 Topps Star Wars Luke Skywalker 1 PSA 8"
+    "Grade 9": "1977 Topps Star Wars Luke Skywalker 1 PSA 9"
+    "Grade 9.5": "1977 Topps Star Wars Luke Skywalker 1 BGS 9.5"
 ---
-**Short version.** Goldin's **2026 Fall Pop Culture Elite Auction** has a **331-card PSA-graded master set of 1977 Topps Star Wars**: **314 cards in PSA 10 and 17 in PSA 9**, ranked **#2 All-Time Finest** on the PSA Set Registry. When we checked on December 5, 2026, the bid was **$140,000, or $170,800 with buyer's premium, from 5 bids**. Extended bidding starts at **10 PM ET on December 16**. Single cards set records this year: a **PSA 10 #1 Luke Skywalker sold for $687,500** at Heritage in May. An ungraded #1 Luke is about **$161** on PriceCharting. Prices and sources below; nothing here predicts the result.
+**Short version.** Goldin is auctioning a **331-card PSA-graded master set of 1977 Topps Star Wars**: **314 PSA 10s and 17 PSA 9s**, ranked **#2 All-Time Finest** on the PSA Set Registry. Single cards set records this year, led by a **PSA 10 #1 Luke Skywalker at $687,500** at Heritage in May. Prices and sources below; nothing here predicts the result.
+
+| Key facts | |
+| --- | --- |
+| Item | 1977 Topps Star Wars complete master set, Series 1–5 plus both #207 C-3PO versions (331 cards) |
+| Grades | 314 PSA 10, 17 PSA 9; 10.91 GPA; #2 All-Time Finest, PSA Set Registry |
+| Auction | Goldin 2026 Fall Pop Culture Elite; extended bidding from **10 PM ET, Dec 16, 2026** |
+| Current bid | **$140,000** ($170,800 with premium), 5 bids, checked Dec 5, 2026. A bid, not a sale |
+| Top single-card sale | #1 Luke Skywalker, PSA 10, **$687,500**, Heritage, May 2026 |
+| Entry point | Ungraded #1 Luke, about **$161** (PriceCharting estimate, Dec 5, 2026) |
+| Shop | [#1 Luke listings]({{EBAY:1977 Topps Star Wars Luke Skywalker 1}}) · [#1 Luke sold prices]({{EBAY_SOLD:1977 Topps Star Wars Luke Skywalker 1}}) |
+
+Goldin's own video of the set:
+
+```x-post
+url: https://x.com/GoldinCo/status/2126405801791164897
+author: Goldin
+handle: GoldinCo
+date: 2026-11-27
+text: The Force is STRONG with this collection! 🤯🌌 This incredible 331-card complete master set of 1977 Topps Star Wars, featuring all FIVE original series and both variations of the infamous C-3PO “Goldenrod” card was JUST CONSIGNED to our upcoming Fall Pop Culture Elite Auction! Ranked #2 All-Time Finest on the PSA Set Registry and inducted into its Hall of Fame, this collection features an unbelievable 314 PSA 10s and 17 PSA 9s, with the ENTIRE first series graded PSA 10!
+```
 
 ## What is in the Goldin master set?
 
@@ -27,15 +56,9 @@ From Goldin's lot description:
 - **Both versions of #207 C-3PO**, the standard card and the famous error, both PSA 10. Goldin says that second #207 is what makes it a "master" set rather than a basic one.
 - A **10.91 GPA** and **#2 All-Time Finest** placement on the PSA Set Registry.
 
-Goldin lists the border colours by series: **blue** (Series 1), then **red, yellow, green and orange**. Goldin's description notes those coloured margins were "notoriously unforgiving" of handling and wear.
+Goldin lists the border colours by series: **blue** (Series 1), then **red, yellow, green and orange**.
 
-```x-post
-url: https://x.com/GoldinCo/status/2126405801791164897
-author: Goldin
-handle: GoldinCo
-date: 2026-11-27
-text: This incredible 331-card complete master set of 1977 Topps Star Wars, featuring all FIVE original series and both variations of the infamous C-3PO card, was JUST CONSIGNED to our upcoming Fall Pop Culture Elite Auction! Ranked #2 All-Time Finest on the PSA Set Registry, with 314 PSA 10s and 17 PSA 9s.
-```
+Goldin's description notes those coloured margins were "notoriously unforgiving" of handling and wear. That is why a run of 314 PSA 10s stands out.
 
 ICv2 reported on December 1 that the set had a pre-bid of $100,000 at the time. Film Daily notes the same auction also has a **1980 Empire Strikes Back** set and **1977 stickers**.
 
@@ -46,7 +69,9 @@ caption: A look at this 1977 Topps Star Wars master set ahead of the Goldin auct
 
 ## What do single 1977 Topps Star Wars cards sell for?
 
-The top of the market moved in 2026. Heritage's **Star Wars Day auctions on May 4–5** set these PSA 10 records, per Heritage's Intelligent Collector:
+The top of the market moved in 2026.
+
+Heritage's **Star Wars Day auctions on May 4–5** set these PSA 10 records, per Heritage's Intelligent Collector:
 
 ![Bar chart of PSA 10 Star Wars card records at Heritage, May 4, 2026: 1977 Topps Luke Skywalker $687,500; O-Pee-Chee Luke $375,000; Topps Darth Vader #7 $206,250; C-3PO error #207 $41,250](/images/blog/1977-topps-star-wars-master-set-goldin-collector-guide/heritage-star-wars-day-2026-card-records.svg)
 
@@ -65,7 +90,7 @@ date: 2026-05-06
 text: The Star Wars Day auction set records, including the PSA 10 1977 Topps Star Wars Luke Skywalker Card, which sold for $687,500.
 ```
 
-Intelligent Collector notes the previous PSA 10 Luke sale was **$268,400 in 2025**.
+Heritage's post above shows the PSA 10 #1 Luke slab itself. Intelligent Collector notes the previous PSA 10 Luke sale was **$268,400 in 2025**.
 
 For everyone else, PriceCharting's estimates for the **#1 Luke** by grade (checked December 5, 2026):
 
@@ -79,7 +104,11 @@ For everyone else, PriceCharting's estimates for the **#1 Luke** by grade (check
 | Grade 9 | $17,205.00 |
 | Grade 9.5 | $32,940.00 |
 
-The jump from grade 8 to 9 is more than triple. PriceCharting's PSA 10 figure still shows $268,400; it has not caught up with Heritage's May sale, which is why we left it off the chart. Check [eBay sold results]({{EBAY_SOLD:1977 Topps Star Wars Luke Skywalker 1}}) before you buy; [current listings]({{EBAY:1977 Topps Star Wars Luke Skywalker 1}}) are asking prices, not sales.
+The jump from grade 8 to 9 is more than triple. These are tracker estimates, not single sales.
+
+PriceCharting's PSA 10 figure still shows $268,400; it has not caught up with Heritage's May sale, which is why we left it off the chart.
+
+Check [eBay sold results]({{EBAY_SOLD:1977 Topps Star Wars Luke Skywalker 1}}) before you buy; [current listings]({{EBAY:1977 Topps Star Wars Luke Skywalker 1}}) are asking prices, not sales.
 
 ## How do you start a 1977 Topps Star Wars set?
 
@@ -119,7 +148,7 @@ caption: Breakout Cards on the top 25 cards from the 1977 Topps Star Wars set.
 
 ## Sources
 
-All pages read December 4, 2026; the Goldin lot and PriceCharting pages re-checked December 5, 2026.
+All pages read December 4, 2026; the Goldin lot and PriceCharting pages re-checked December 5, 2026. Goldin and Heritage X posts re-read December 5, 2026.
 
 1. Goldin, 1977 Topps Star Wars PSA-Graded Complete Master Set (331): https://goldin.co/item/1977-topps-star-wars-psa-graded-complete-master-set-331-2-on-the-psa-sx2zb6
 2. PSA Set Registry, 1977 Topps Star Wars Basic, all-time set: https://www.psacard.com/psasetregistry/non-sports/company-sets/1977-topps-star-wars-basic/alltimeset/9072

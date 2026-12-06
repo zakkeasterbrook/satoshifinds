@@ -2,6 +2,26 @@ import { execFileSync } from "node:child_process";
 import path from "node:path";
 
 const cache = new Map<string, Date | undefined>();
+let shallow: boolean | undefined;
+
+/**
+ * Vercel builds from a shallow clone, where every file's "last commit" is the
+ * deploy commit. Those dates describe the build, not the content, so a shallow
+ * (or missing) history means "no honest file date".
+ */
+function historyIsReliable(): boolean {
+  if (shallow === undefined) {
+    try {
+      const out = execFileSync("git", ["rev-parse", "--is-shallow-repository"], {
+        cwd: process.cwd(), encoding: "utf8", stdio: ["ignore", "pipe", "ignore"],
+      }).trim();
+      shallow = out !== "false";
+    } catch {
+      shallow = true;
+    }
+  }
+  return !shallow;
+}
 const SRC_ROOT = path.join(process.cwd(), "src");
 const DATA_ROOT = path.join(process.cwd(), "data");
 
@@ -19,6 +39,7 @@ function resolveSourcePath(relativePath: string): string {
 
 function fileLastModified(relativePath: string): Date | undefined {
   const filePath = resolveSourcePath(relativePath);
+  if (!historyIsReliable()) return undefined;
   if (cache.has(filePath)) return cache.get(filePath);
 
   let date: Date | undefined;
