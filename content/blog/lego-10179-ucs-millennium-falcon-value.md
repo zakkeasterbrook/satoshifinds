@@ -3,9 +3,9 @@ title: "LEGO 10179 UCS Millennium Falcon value: what the 2007 set sells for seal
 description: "What the original 2007 LEGO Ultimate Collector's Millennium Falcon (10179) sold for on eBay to December 4, 2026, sealed and complete, how it compares with the 2017 UCS Falcon (75192), and what to check before buying."
 seoTitle: "LEGO 10179 UCS Millennium Falcon Value (2026)"
 seoDescription: "The 2007 LEGO 10179 UCS Millennium Falcon listed at $499.99. Sealed copies sold for a $2,200 median on eBay to Dec 4, 2026. Used, sealed, vs 75192."
-date: "2027-01-20"
+date: "2026-12-24"
 author: "Satoshi"
-draft: true
+draft: false
 category: "other"
 tags: ["LEGO", "Star Wars", "Vintage toys", "Price guide", "Buying guide"]
 keywords: ["lego 10179 value", "lego 10179 millennium falcon price", "ucs millennium falcon 2007 value", "lego 10179 vs 75192", "original ucs millennium falcon worth", "lego 75192 retiring"]
@@ -59,7 +59,7 @@ That two-year window, at a price most buyers would not pay for a toy in 2007, is
 
 ![Bar chart of price per piece: LEGO 10179 at list price 9.6 cents, sealed in 2026 42.3 cents; LEGO 75192 at list price 11.3 cents, sealed in 2026 11.8 cents.](/images/blog/lego-10179-ucs-millennium-falcon-value/lego-falcon-price-per-piece.svg)
 
-The 2017 UCS Millennium Falcon is bigger: LEGO's history page lists **7,541 pieces** and a four-minifigure cockpit with a detachable canopy. [Brickset](https://brickset.com/sets/75192-1/Millennium-Falcon) lists **8 minifigures** (2 unique), a US list price of **$849.99**, and launch and exit dates of **October 1, 2017 to December 31, 2026**, so Brickset expects it to leave LEGO's shelves at the end of this month. That is Brickset's listed date, not a LEGO announcement we could confirm.
+The 2017 UCS Millennium Falcon is bigger: LEGO's history page lists **7,541 pieces** and a four-minifigure cockpit with a detachable canopy. [Brickset](https://brickset.com/sets/75192-1/Millennium-Falcon) lists **8 minifigures** (2 unique), a US list price of **$849.99**, and launch and exit dates of **October 1, 2017 to December 31, 2026**, so Brickset expects it to leave LEGO's shelves on December 31, 2026. That is Brickset's listed date, not a LEGO announcement we could confirm.
 
 | | 10179 (2007) | 75192 (2017) |
 | --- | --- | --- |

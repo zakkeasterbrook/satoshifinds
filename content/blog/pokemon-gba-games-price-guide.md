@@ -2,10 +2,10 @@
 title: "Pokémon Ruby, Sapphire, Emerald, FireRed and LeafGreen price guide: loose, boxed and sealed"
 description: "What the five Game Boy Advance Pokémon games sold for on eBay to December 4, 2026, loose, complete in box and sealed; why Emerald costs twice as much; the dry-battery question; and how to avoid fakes."
 seoTitle: "Pokémon GBA Games Price Guide: Emerald, Ruby, FireRed (2026)"
-seoDescription: "Pokémon Emerald loose carts sold for a $190 median on eBay to Nov 29, 2026; Ruby $78, Sapphire $75, FireRed $100, LeafGreen $93. Boxed, sealed, dry batteries and fakes."
-date: "2027-01-09"
+seoDescription: "Pokémon Emerald loose carts sold for a $190 median on eBay to Nov 29, 2026; Ruby $78, FireRed $100. Boxed, sealed, dry batteries and fakes."
+date: "2026-12-31"
 author: "Satoshi"
-draft: true
+draft: false
 category: "other"
 tags: ["Retro games", "Pokémon games", "Game Boy Advance", "Price guide", "Fakes and reprints"]
 keywords: ["pokemon emerald price", "pokemon gba games value", "pokemon ruby value", "pokemon firered price", "pokemon sapphire cib price", "pokemon leafgreen value"]
@@ -15,6 +15,16 @@ heroImage: "/images/blog/pokemon-gba-games-price-guide/pokemon-gba-loose-cart-pr
 heroAlt: "Bar chart of median eBay sold prices for loose US Pokémon Game Boy Advance cartridges, ten sales each to December 4, 2026: Sapphire $75, Ruby $78, LeafGreen $93, FireRed $100, Emerald $190."
 ---
 **Short version.** Five core Pokémon games came out on the Game Boy Advance: **Ruby, Sapphire, FireRed, LeafGreen and Emerald**. A genuine loose US cartridge sold for **$75 to $100** for four of them in late November 2026, and about **$190 for Emerald**, the one Nintendo sold the fewest of. Complete in box, they sold for **$312 to $477**. Sealed copies run from about **$1,000 to $3,000**, and graded sealed copies have sold for **$60,000**. Dry clock batteries in Ruby, Sapphire and Emerald are normal, and fakes are common. All prices are dated sales, not forecasts.
+
+Sealed copies are a different market from the loose carts below. Goldin posted this Emerald sale in October 2026:
+
+```x-post
+url: https://x.com/GoldinCo/status/2114548149574336987
+author: Goldin
+handle: GoldinCo
+date: 2026-10-26
+text: Final Sale Price on this 2005 GBA Nintendo Game Boy Advance Pokemon Emerald Version Sealed Video Game: $122,732
+```
 
 ## The five games
 

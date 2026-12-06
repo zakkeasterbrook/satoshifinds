@@ -2,8 +2,8 @@
 slug: "1990-marvel-universe-cards-price-guide"
 url: "https://satoshifinds.org/blog/1990-marvel-universe-cards-price-guide"
 article: "content/blog/1990-marvel-universe-cards-price-guide.md"
-articleDate: "2027-01-02"
-status: "ready, not posted (article is a draft; post only after the owner approves and the article is live)"
+articleDate: "2026-12-22"
+status: "ready, not posted (article staged for Dec 22, 2026 in an unmerged PR; posting needs the owner's OK)"
 ---
 
 # Instagram pack: 1990-marvel-universe-cards-price-guide

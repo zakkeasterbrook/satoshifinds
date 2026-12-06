@@ -3,9 +3,9 @@ title: "The most valuable One Piece cards: a dated list of what actually sold, f
 description: "The most valuable One Piece cards by recorded sales to December 4, 2026: the prize and trophy cards at the top, then the ten pack cards with the highest PSA 10 eBay medians, and how much grading added to each."
 seoTitle: "Most Valuable One Piece Cards (Dated Sales, 2026)"
 seoDescription: "The most valuable One Piece cards by real sales: a $713,700 trophy card, then the red Luffy OP13-118 at $32,000 in PSA 10. Dated list of ten pack cards."
-date: "2026-12-16"
+date: "2026-12-08"
 author: "Satoshi"
-draft: true
+draft: false
 category: "one-piece"
 tags: ["One Piece", "Most valuable", "PSA 10", "Price guide", "Luffy"]
 keywords: ["most valuable one piece cards", "most expensive one piece card", "rarest one piece cards", "one piece card prices psa 10", "highest selling one piece cards"]
@@ -16,11 +16,21 @@ heroAlt: "Bar chart of the ten highest median PSA 10 eBay sold prices for One Pi
 ---
 **Short version.** The most valuable One Piece cards are not pack cards at all. The record we can document is a **one-of-one Luffy trophy card from the 2024 Chinese World Championship**, which sold for **$713,700** at Goldin in August 2026, per ICv2. Among cards anyone could pull from a pack, the top PSA 10 eBay median we found was the **red-foil Monkey D. Luffy OP13-118** at **$32,000** (Sep 5 to Nov 12, 2026), ahead of the **gold Gol D. Roger OP09-118** at **$17,000** and the **Luffy OP05-119 manga rare** at **$15,000**. This is an editorial list of **what sold**, dated, not a list of what to buy: prices for every card here have moved up and down, and a list like this goes stale fast.
 
+Goldin posted the record in August 2026:
+
+```x-post
+url: https://x.com/GoldinCo/status/2086643707818696764
+author: Goldin
+handle: GoldinCo
+date: 2026-08-10
+text: 🏴‍☠️🚨 BREAKING: A NEW RECORD FOR ANY ONE PIECE CARD! 🚨🏴‍☠️ Final Sale Price on this 2024 One Piece Chinese Year One World Championship 1st Place Monkey D. Luffy Trophy Card in 8 x 8-Inch Display: $713,700 The All-Time Highest Public Sale for any One Piece Card!
+```
+
 ## How we built this list
 
 - **Recorded sales only.** Every figure is a public sale: eBay sold rows recorded by PriceCharting or Courtyard, or an auction result reported by the auction house or press.
 - **PSA 10 for ranking pack cards.** Graded sales are the most comparable. We use the median of the five most recent PSA 10 sales, read December 4, 2026.
-- **English cards.** Japanese versions sell for less; see [Japanese vs English One Piece cards](/blog/japanese-vs-english-one-piece-cards).
+- **English cards.** Japanese versions sell for less.
 - **No asking prices** and no "estimated values".
 
 ## Tier 1: prize and trophy cards

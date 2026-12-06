@@ -2,8 +2,8 @@
 slug: "nintendo-64-games-price-guide"
 url: "https://satoshifinds.org/blog/nintendo-64-games-price-guide"
 article: "content/blog/nintendo-64-games-price-guide.md"
-articleDate: "2026-12-24"
-status: "ready, not posted (article is a draft; post only after the owner approves and the article is live)"
+articleDate: "2026-12-23"
+status: "ready, not posted (article staged for Dec 23, 2026 in an unmerged PR; posting needs the owner's OK)"
 ---
 
 # Instagram pack: nintendo-64-games-price-guide

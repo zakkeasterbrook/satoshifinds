@@ -2,10 +2,10 @@
 title: "Rare cards under $300: the 1989 Upper Deck Ken Griffey Jr. rookie card #1 in PSA 8"
 description: "Why the 1989 Upper Deck Ken Griffey Jr. #1 is the card that changed the hobby, what it sells for in every grade to December 4, 2026, and why PSA 8 is the sweet spot under $300."
 seoTitle: "1989 Upper Deck Ken Griffey Jr. Rookie Card: PSA 8 Value"
-seoDescription: "The 1989 Upper Deck Ken Griffey Jr. #1 rookie card sold for a $150 median in PSA 8 on eBay to Dec 4, 2026. Every grade dated, the history, and what to check."
-date: "2027-02-08"
+seoDescription: "The 1989 Upper Deck Ken Griffey Jr. #1 rookie sold for a $150 median in PSA 8 on eBay to Dec 4, 2026. Every grade dated, plus what to check."
+date: "2027-01-02"
 author: "Satoshi"
-draft: true
+draft: false
 category: "sports-cards"
 tags: ["Sports cards", "Baseball", "Rare cards under $300", "Price guide", "PSA", "Rookie cards"]
 keywords: ["1989 upper deck ken griffey jr rookie card", "1989 upper deck ken griffey jr psa 8", "ken griffey jr rookie card value", "1989 upper deck #1 griffey price", "griffey rookie card psa 9"]
@@ -16,6 +16,16 @@ heroAlt: "Bar chart of median eBay sold prices for the 1989 Upper Deck Ken Griff
 ---
 **Short version.** The **1989 Upper Deck #1 Ken Griffey Jr.** is the most famous baseball card of its era, and in **PSA 8** it is still a rare card under $300. In the five most recent PSA 8 sales on eBay (November 7 to 20, 2026), it sold for **$149.50 to $169.99**, a median of **$150**. One grade up, a PSA 9 median was **$446**; a PSA 10 was **$5,795**. A PSA 8 is labeled NM-MT (near mint to mint): a graded, authenticated copy of the card at about a third of the PSA 9 price. All prices are dated eBay sales, not forecasts.
 
+The card itself, in a signed PSA 10 pair Goldin offered in February 2026:
+
+```x-post
+url: https://x.com/GoldinCo/status/2025692130312647107
+author: Goldin
+handle: GoldinCo
+date: 2026-02-22
+text: JUNIOR. THE KID. ICONIC CARDS. 🔥 … 1989 Upper Deck Star Rookie #1 Ken Griffey Jr. signed & inscribed pair — PSA GEM MT 10 with PSA/DNA GEM MT 10 autos.
+```
+
 ## Why this card matters
 
 Upper Deck's first baseball set came out at the end of February 1989, and it changed what a card pack looked like. According to [Sports Collectors Digest's 25th-anniversary history (Greg Bates, July 22, 2014)](https://sportscollectorsdigest.com/collecting-101/25-years-later-hobby-still-sees-impact-from-upper-decks-debut):
@@ -25,7 +35,7 @@ Upper Deck's first baseball set came out at the end of February 1989, and it cha
 - **The price**: packs were 99 cents at drug stores and up to $2 to $2.50 in some card shops, when Topps, Donruss, Fleer and Score packs sold for about 35 to 40 cents.
 - **Card No. 1** went to Ken Griffey Jr., the No. 1 pick of the 1987 draft, then a 19-year-old Seattle Mariners outfielder. SCD calls it "the iconic card" of the modern era.
 
-The card is labeled "Star Rookie" on the front. If you are new to what makes a card a rookie card, our [rookie card guide](/blog/what-is-a-rookie-card) uses this card as its worked example.
+The card is labeled "Star Rookie" on the front.
 
 ## What does a 1989 Upper Deck Griffey sell for?
 
@@ -51,13 +61,13 @@ Source: eBay sold rows recorded on [PriceCharting's card page](https://www.price
 | Nov 9, 2026 | $160.00 | 307272462906 | 1989 Upper Deck Ken Griffey Jr #1 (RC) PSA 8 |
 | Nov 7, 2026 | $149.50 | 198760234470 | 1989 Upper Deck #1 KEN GRIFFEY JR. RC PSA 8 |
 
-**Other graders in the same weeks:** SGC 8 copies sold for $127.50 (Oct 13), $140 (Oct 7) and $148.38 (Nov 26, 2026); BGS 8.5 copies for $140.50 to $180 (November 2026). For how SGC and PSA compare on sports cards, see our [PSA vs SGC guide](/blog/psa-vs-sgc-for-sports-cards).
+**Other graders in the same weeks:** SGC 8 copies sold for $127.50 (Oct 13), $140 (Oct 7) and $148.38 (Nov 26, 2026); BGS 8.5 copies for $140.50 to $180 (November 2026).
 
 [Recent eBay sales of the 1989 Upper Deck Griffey #1 in PSA 8]({{EBAY_SOLD:1989 Upper Deck Ken Griffey Jr #1 PSA 8}}) | [Current PSA 8 listings]({{EBAY:1989 Upper Deck Ken Griffey Jr #1 PSA 8}})
 
 ## Why PSA 8 is the sweet spot under $300
 
-- **Raw is not much cheaper.** The ungraded median ($106) is only $44 below PSA 8, and ungraded titles mix conditions from "EX-EXMINT" to "NR-MINT". Grading one yourself costs more than that gap (PSA's lowest published tier was $31.99 a card in our [PSA vs SGC guide](/blog/psa-vs-sgc-for-sports-cards), plus shipping), and you might not get an 8.
+- **Raw is not much cheaper.** The ungraded median ($106) is only $44 below PSA 8, and ungraded titles mix conditions from "EX-EXMINT" to "NR-MINT". Grading one yourself costs more than that gap (PSA's Bulk tier was $31.99 a card for Collectors Club members on [PSA's rate sheet](https://www.psacard.com/services/tradingcardgrading) as listed on December 4, 2026, plus shipping), and you might not get an 8.
 - **PSA 9 is three times the price.** $446 against $150 for one grade step.
 - **PSA 10 is a different market.** At $5,795, it is nearly 39 times the PSA 8 price.
 - **The PSA 8 range was tight**: five sales within $20 of each other. Tight ranges make it easier to know when you are overpaying.

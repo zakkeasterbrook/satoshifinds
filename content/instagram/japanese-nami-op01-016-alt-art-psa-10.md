@@ -2,8 +2,8 @@
 slug: "japanese-nami-op01-016-alt-art-psa-10"
 url: "https://satoshifinds.org/blog/japanese-nami-op01-016-alt-art-psa-10"
 article: "content/blog/japanese-nami-op01-016-alt-art-psa-10.md"
-articleDate: "2027-02-27"
-status: "ready, not posted (article is a draft; post only after the owner approves and the article is live)"
+articleDate: "2026-12-15"
+status: "ready, not posted (article staged for Dec 15, 2026 in an unmerged PR; posting needs the owner's OK)"
 ---
 
 # Instagram pack: japanese-nami-op01-016-alt-art-psa-10

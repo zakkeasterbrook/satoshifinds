@@ -2,8 +2,8 @@
 slug: "1986-fleer-michael-jordan-rookie-fake-vs-real"
 url: "https://satoshifinds.org/blog/1986-fleer-michael-jordan-rookie-fake-vs-real"
 article: "content/blog/1986-fleer-michael-jordan-rookie-fake-vs-real.md"
-articleDate: "2027-03-02"
-status: "ready, not posted (article is a draft; post only after the owner approves and the article is live)"
+articleDate: "2026-12-20"
+status: "ready, not posted (article staged for Dec 20, 2026 in an unmerged PR; posting needs the owner's OK)"
 ---
 
 # X hook: 1986-fleer-michael-jordan-rookie-fake-vs-real

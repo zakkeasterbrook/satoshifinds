@@ -3,9 +3,9 @@ title: "One Piece Romance Dawn set list (OP-01): every rarity, every parallel, a
 description: "The OP-01 Romance Dawn card list by rarity from Bandai's own product pages, all 27 parallels and the six box toppers, plus dated eBay sold prices for the English chase cards."
 seoTitle: "One Piece Romance Dawn Set List (OP-01) and Prices"
 seoDescription: "OP-01 Romance Dawn has 121 cards: 8 leaders, 10 Super Rares, 2 Secret Rares and 27 parallels. Full rarity breakdown and dated eBay prices to Dec 4, 2026."
-date: "2027-01-16"
+date: "2026-12-28"
 author: "Satoshi"
-draft: true
+draft: false
 category: "one-piece"
 tags: ["One Piece", "Set list", "Price guide", "Romance Dawn", "Collector's guide"]
 keywords: ["one piece romance dawn set list", "op01 romance dawn card list", "romance dawn card list", "op01 alternate art list", "romance dawn chase cards", "op01 secret rare"]
@@ -15,6 +15,16 @@ heroImage: "/images/blog/one-piece-romance-dawn-set-list/romance-dawn-english-ch
 heroAlt: "Bar chart of median eBay sold prices for ungraded English Romance Dawn chase cards to December 4, 2026: Shanks manga OP01-120 $1,825, Luffy leader alternate art $750, Law leader alternate art $430, Nami alternate art $429, Zoro leader alternate art $428, Zoro Super Rare alternate art $250, Luffy Super Rare alternate art $200, Kaido leader alternate art $122, Yamato alternate art $95, Shanks alternate art $70."
 ---
 **Short version.** Romance Dawn (OP-01) is the first booster set of the One Piece Card Game. Bandai's product page lists **121 card types**: **8 Leaders, 45 Commons, 30 Uncommons, 26 Rares, 10 Super Rares and 2 Secret Rares** (Shanks and Yamato). On top of those, Bandai's Japanese page says the set has **27 parallel versions**, and every box holds one of **6 box-topper parallels**. The English set was released on **December 2, 2022** at **$4.19 a pack**. In recent eBay sales to December 4, 2026, the most valuable English singles were the **Shanks "manga" OP01-120** (about **$1,825** ungraded) and the **Luffy leader alternate art OP01-003** (about **$750**), and a sealed English booster box sold for a median of about **$895**.
+
+A factory-sealed case of English Romance Dawn boxes, as Goldin posted it in May 2026:
+
+```x-post
+url: https://x.com/GoldinCo/status/2053852761440076026
+author: Goldin
+handle: GoldinCo
+date: 2026-05-11
+text: A sealed case like this doesn’t come around often 🤩 … This 2022 One Piece Card Game Romance Dawn Factory-Sealed Blue Bottom Booster Box Case (12 Boxes) - Possible Alternate Art Monkey D. Luffy, Nami, Manga Shanks Cards is available now in our Spring TCG and Manga Elite Auction.
+```
 
 ## What is in the OP-01 Romance Dawn card list?
 
@@ -111,11 +121,11 @@ The money in this set is in the art, not the rarity letter: the regular Secret R
 
 ## Japanese or English?
 
-The same cards exist in both languages, and the Japanese set came out first (July 2022). Japanese copies sell for less on eBay: the Japanese Luffy OP01-003 leader alternate art sold for a median of **$199.99** ungraded (Sep 21 to Oct 19, 2026) against **$750** for the English one. Our guide to [buying One Piece cards from Japan](/blog/buy-one-piece-cards-from-japan) compares more cards and the cost of importing them.
+The same cards exist in both languages, and the Japanese set came out first (July 2022). Japanese copies sell for less on eBay: the Japanese Luffy OP01-003 leader alternate art sold for a median of **$199.99** ungraded (Sep 21 to Oct 19, 2026) against **$750** for the English one.
 
 ## Grading and fakes
 
-Before you grade a $70 alternate art, read [whether grading is worth it](/blog/is-grading-pokemon-cards-worth-it): the arithmetic is identical for One Piece. If you're buying raw cards over $100, see our guide to [spotting fake One Piece cards](/blog/how-to-spot-fake-one-piece-cards).
+Before you grade a $70 alternate art, read [whether grading is worth it](/blog/is-grading-pokemon-cards-worth-it): the arithmetic is identical for One Piece. If you're buying raw cards over $100, buy where you can return them.
 
 ```youtube
 id: yKdLEiRHWR0

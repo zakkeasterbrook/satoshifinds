@@ -3,20 +3,30 @@ title: "The biggest collectibles sales of 2026: a $16.49M Pikachu, a $15M Superm
 description: "Every big collectibles sale of 2026 we could verify, from the $16,492,000 PSA 10 Pikachu Illustrator to a $3M sealed Super Mario Bros. and a $713,700 One Piece trophy card. Sources and dates for each."
 seoTitle: "Biggest Collectibles Sales of 2026 | Satoshi Finds"
 seoDescription: "The biggest collectibles sales of 2026, verified: a $16.49M Pikachu Illustrator, $15M Action Comics #1, $14.55M Black Strat and hobby records."
-date: "2026-12-19"
-updated: "2026-12-20"
+date: "2026-12-30"
+updated: "2026-12-30"
 suggestedPublishDate: "2026-12-20"
-draft: true
+draft: false
 author: "Satoshi"
 category: "other"
 tags: ["Auction results", "Market news", "Pokémon", "One Piece", "Graded cards", "Video games"]
 keywords: ["biggest collectibles sales of 2026", "most expensive collectibles sold 2026", "most expensive trading card 2026", "record auction sales 2026", "pikachu illustrator 16 million"]
 shareStat: "$16,492,000"
 shareStatLabel: "PSA 10 Pikachu Illustrator, the year's biggest collectible sale we could verify"
-heroImage: "/images/blog/goldin-fall-tcg-elite-2026-results/3d-illustration-image-of-a-gavel-auction-hammer-free-to-use-.jpg"
-heroAlt: "A 3D illustration of a wooden auction gavel and sound block"
+heroImage: "/images/blog/biggest-collectibles-sales-of-2026/biggest-collectibles-sales-2026-top-ten.png"
+heroAlt: "Bar chart of the ten biggest verified collectibles sales of 2026: Pikachu Illustrator PSA 10 $16.49M; Action Comics #1 CGC 9.0 $15M; Black Strat guitar $14.55M; Jordan Game 2 jersey $14M; Jordan Game 3 jersey $12.26M; Ohtani Gold Logoman $11M; Cooper Flagg 1/1 $8.04M; Kobe/LeBron Dual Logoman $6.50M; Honus Wagner T206 Piedmont $5.86M; Aaron Judge Superfractor $5.2M."
 ---
 **Short version.** The biggest collectibles sale of 2026 that we could verify was a **Pokémon card**: the **PSA 10 Pikachu Illustrator at $16,492,000** in February, a Guinness World Record for any trading card at auction. Close behind: an **Action Comics #1 in CGC 9.0 at $15 million** (private sale, January, per CGC), **David Gilmour's "Black Strat" guitar at $14.55 million** (Christie's, March), and **Michael Jordan's 1998 Finals Game 2 and Game 3 jerseys at $14 million and $12.26 million**. Below that, records fell in sealed games (**$3M Super Mario Bros.**), Pokémon promos (**$2.44M Snap Squirtle**), One Piece (**$713,700 trophy Luffy**) and Star Wars cards (**$687,500 Luke**). Every figure has a source and date. Where a figure comes from one report, we say so.
+
+Goldin posted the record the night it closed:
+
+```x-post
+url: https://x.com/GoldinCo/status/2023280516334534759
+author: Goldin
+handle: GoldinCo
+date: 2026-02-16
+text: 🚨 BREAKING: NEW RECORD $$$ FOR A TRADING CARD 🚨 The Most Expensive Trading Card EVER! Final Sale Price on the @LoganPaul Pikachu Illustrator PSA GEM MT 10: $16,492,000
+```
 
 ## What were the ten biggest collectibles sales of 2026?
 
@@ -76,10 +86,10 @@ None of that tells you what will happen next. These were single sales to single 
 
 You will not be bidding on any of these, but the same tools apply at $50 as at $5 million:
 
-1. **Look at the smaller records too.** A PSA 10 Fortnite card sold for $27,500 in November; see our [Fortnite rarities piece](/blog/fortnite-rarest-items-pirate-token-odds-peely-card). And if you are thinking of grading your own cards, run the [PSA Bulk vs CGC Bulk cost math](/blog/psa-bulk-vs-cgc-bulk-grading-cost-december-2026) first.
-2. **Look up sold prices, not asking prices.** Our [eBay sold listings guide](/blog/how-to-value-pokemon-cards-ebay-sold-listings) shows how. [eBay's sold results]({{EBAY_SOLD:PSA 10 Pikachu}}) for a card are the honest number.
-3. **Check the slab.** Fake labels with real cert numbers turned up on eBay this month. Read our [fake PSA slab guide](/blog/fake-psa-slabs-ebay-authenticity-guarantee-buyer-guide) before you buy graded.
-4. **Shop graded with a guarantee.** eBay's Authenticity Guarantee covers graded cards over $200 for US buyers; browse [graded Pokémon cards with the guarantee]({{EBAY:PSA 10 Pokemon authenticity guarantee}}).
+1. **Look at the smaller records too.** A PSA 10 Fortnite card sold for $27,500 in November; see our [Fortnite rarities piece](/blog/fortnite-rarest-items-pirate-token-odds-peely-card).
+2. **Look up sold prices, not asking prices.** Our [eBay sold listings guide](/blog/how-to-value-pokemon-cards-ebay-sold-listings) shows how. eBay's sold results for a card are the honest number.
+3. **Check the slab.** Look up the cert number on the grader's own site and check that the card and label match its record before you buy graded.
+4. **Shop graded with a guarantee.** eBay's Authenticity Guarantee covers graded cards over $200 for US buyers.
 
 ## Biggest sales of 2026 FAQ
 

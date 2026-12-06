@@ -3,9 +3,9 @@ title: "Base Set Charizard price guide: Unlimited, Shadowless and 1st Edition, g
 description: "What the 1999 Base Set Charizard #4 sold for on eBay to December 4, 2026, raw and in every common grade, for Unlimited, Shadowless and 1st Edition, with each sale dated."
 seoTitle: "Base Set Charizard Price Guide by Grade (2026)"
 seoDescription: "Base Set Charizard sold for about $340 raw and $32,600 in PSA 10 (Unlimited) on eBay to Dec 4, 2026. Shadowless and 1st Edition by grade, every sale dated."
-date: "2027-01-27"
+date: "2026-12-09"
 author: "Satoshi"
-draft: true
+draft: false
 category: "pokemon"
 tags: ["Pokémon", "Base Set", "1st Edition", "Price guide", "Grading", "Buying guide"]
 keywords: ["base set charizard price", "base set charizard 1st edition", "shadowless charizard price", "charizard psa 9 price", "charizard psa 10 price", "unlimited charizard value", "base set charizard value"]
@@ -15,6 +15,16 @@ heroImage: "/images/blog/base-set-charizard-price-guide/base-set-charizard-unlim
 heroAlt: "Bar chart of median eBay sold prices for the Unlimited Base Set Charizard by grade, to December 4, 2026: raw $340, PSA 7 $700, PSA 8 $1,325, PSA 9 $3,100, BGS 9.5 $8,000, PSA 10 $32,600."
 ---
 **Short version.** The ordinary **Unlimited** Base Set Charizard sold on eBay for a median of **$340 raw**, **$700 in PSA 7**, **$1,325 in PSA 8**, **$3,100 in PSA 9** and **$32,600 in PSA 10**, in the most recent sales to December 4, 2026. The **Shadowless** print sold for roughly five times as much at the same grade (**$3,700** in PSA 7, **$6,500** in PSA 8), and **1st Edition** for roughly thirty to thirty-five times (**$25,000** in PSA 7, **$40,500** in PSA 8). Most of the price is the print and the grade, not the card. Every number below is a dated eBay sold row recorded by PriceCharting, plus a few Goldin auction results, and it is a snapshot, not a forecast.
+
+All three English prints side by side, as Goldin posted them in July 2026:
+
+```x-post
+url: https://x.com/GoldinCo/status/2082813652432764963
+author: Goldin
+handle: GoldinCo
+date: 2026-07-30
+text: Three Charizards. One legendary lineup. 💥 This remarkable trio brings together the 1st Edition, Shadowless, and Unlimited Base Set Charizard, each graded PSA NM-MT 8 and carrying sequential certification numbers.
+```
 
 ## Which Base Set Charizard do you have?
 

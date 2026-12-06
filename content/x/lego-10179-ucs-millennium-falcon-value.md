@@ -2,8 +2,8 @@
 slug: "lego-10179-ucs-millennium-falcon-value"
 url: "https://satoshifinds.org/blog/lego-10179-ucs-millennium-falcon-value"
 article: "content/blog/lego-10179-ucs-millennium-falcon-value.md"
-articleDate: "2026-12-16"
-status: "ready, not posted (article is a draft; post only after the owner approves and the article is live)"
+articleDate: "2026-12-24"
+status: "ready, not posted (article staged for Dec 24, 2026 in an unmerged PR; posting needs the owner's OK)"
 ---
 
 # X hook: lego-10179-ucs-millennium-falcon-value

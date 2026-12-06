@@ -2,10 +2,10 @@
 title: "Rare cards under $300: Base Set Unlimited Venusaur 15/102, raw, and the reprints that share its number"
 description: "What a raw Base Set Unlimited Venusaur 15/102 sells for to December 4, 2026, how it compares with PSA grades, how to tell it from Shadowless, 1st Edition and the 2021 Celebrations reprint, and what to check before you buy."
 seoTitle: "Base Set Venusaur 15/102 Value: Raw and PSA (2026)"
-seoDescription: "Base Set Unlimited Venusaur 15/102 value: raw copies sold for a $67 median on eBay to Dec 4, 2026; PSA 7 $170, PSA 8 $300. How to spot Shadowless, 1st Edition and reprints."
-date: "2027-01-30"
+seoDescription: "Base Set Unlimited Venusaur 15/102: raw copies sold for a $67 median on eBay to Dec 4, 2026; PSA 7 $170, PSA 8 $300. How to spot reprints."
+date: "2026-12-25"
 author: "Satoshi"
-draft: true
+draft: false
 category: "pokemon"
 tags: ["Pokémon cards", "Base Set", "Rare cards under $300", "Price guide", "Fakes and reprints", "PSA"]
 keywords: ["base set venusaur value", "venusaur 15/102 value", "base set unlimited venusaur", "venusaur base set psa 8", "shadowless venusaur vs unlimited"]
@@ -15,6 +15,16 @@ heroImage: "/images/blog/base-set-venusaur-15-102-value/base-set-venusaur-price-
 heroAlt: "Bar chart of median eBay sold prices for the Base Set Unlimited Venusaur 15/102 to December 4, 2026: raw $67, PSA 3 $75, PSA 4 $85, PSA 5 $93, PSA 6 $130, PSA 7 $170, PSA 8 $300, PSA 9 $610."
 ---
 **Short version.** The **Base Set Unlimited Venusaur 15/102** is the cheapest of the three original 1999 starter holos. Raw copies sold for a median of **$67** across **29 eBay sales** from November 29 to December 4, 2026, with a range of **$32 to $113.50** depending on wear. Graded copies stay under $300 all the way to **PSA 8 (about $300)**; PSA 9 is about **$610** and PSA 10 about **$3,900**. The catch is the number: at least four other English cards are printed **15/102** or show the same art, and one of them, the **2021 Celebrations reprint**, sells for about **$11**. All prices are dated sales, not forecasts.
+
+A 1st Edition Base Set Venusaur in PSA 10, as Goldin posted it in August 2026:
+
+```x-post
+url: https://x.com/GoldinCo/status/2083998796090884526
+author: Goldin
+handle: GoldinCo
+date: 2026-08-02
+text: An icon from the hobby's most legendary set 🌿🔥 The 1999 Pokémon Base Set 1st Edition Holo Venusaur in PSA GEM MT 10 is the cornerstone of any Pokémon collection
+```
 
 ## Why Venusaur matters
 
@@ -91,7 +101,7 @@ Print-run details from Bulbapedia's Base Set page; reprint list from Bulbapedia'
 - **The number and set symbol.** 15/102 with no symbol is Base Set; 18/130 is Base Set 2; 18/110 is Legendary Collection; 15/102 with a 25th Anniversary stamp is Celebrations.
 - **Is it real?** Holo pattern, font, card stock and the back's blue swirl are the usual tells; see [how to spot fake vintage Pokémon cards](/blog/how-to-spot-fake-vintage-pokemon-cards).
 - **The holo surface.** Base Set holos scratch easily. Ask for a photo tilted toward a light.
-- **Slab check.** For a graded copy, look up the cert on the grader's own site, and read our guide to [fake PSA slabs](/blog/fake-psa-slabs-ebay-authenticity-guarantee-buyer-guide).
+- **Slab check.** For a graded copy, look up the cert on the grader's own site.
 
 
 ```youtube

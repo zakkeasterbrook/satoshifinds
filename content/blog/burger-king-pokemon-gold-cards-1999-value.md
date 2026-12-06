@@ -3,9 +3,9 @@ title: "1999 Burger King Pokémon gold cards value: all six, raw and PSA graded"
 description: "What the six 23-karat gold-plated Burger King Pokémon cards from 1999 sold for on eBay to December 2026, why a PSA 9 Charizard sells for about 45 times a loose one, what came in the box, and the story of the 1999 Poké Ball recall."
 seoTitle: "1999 Burger King Gold Pokémon Cards Value (Charizard PSA 9)"
 seoDescription: "A loose 1999 Burger King gold Charizard sold for a $35 median on eBay to Dec 4, 2026; complete with Poké Ball $69; PSA 9 $1,588. All six gold cards priced."
-date: "2027-01-02"
+date: "2026-12-26"
 author: "Satoshi"
-draft: true
+draft: false
 category: "pokemon"
 tags: ["Pokémon", "Promos", "Burger King", "Price guide", "PSA", "Pokémon history"]
 keywords: ["burger king gold pokemon cards value", "1999 burger king charizard gold card", "23k gold pokemon cards worth", "burger king pokemon cards psa 9", "gold plated pokemon cards 1999", "burger king pokeball recall"]
@@ -58,7 +58,7 @@ Medians of the 20 most recent ungraded eBay sold rows per card on PriceCharting,
 
 PSA 9 Charizards sold for **$1,500 to $1,799.99** in October and November 2026. That is about **45 times** the loose-card median. Our reading, not a measured fact: the card is plated metal, so scratches, dents and wear show easily, and copies clean enough for a 9 seem to be scarce. PriceCharting recorded almost no graded sales for the other five cards (one PSA 9 Mewtwo at $29.56 in September 2023), so we cannot give graded prices for them.
 
-**Before you grade one:** PSA Bulk costs **$31.99 a card** for Collectors Club members, per our [PSA vs. CGC bulk cost guide](/blog/psa-bulk-vs-cgc-bulk-grading-cost-december-2026), before shipping. That is more than an ungraded Mewtwo or Pikachu sells for, with no graded market for either to sell into. For whether grading makes sense at all, see [is grading Pokémon cards worth it](/blog/is-grading-pokemon-cards-worth-it) and [how to read PSA population reports](/blog/how-to-read-psa-population-reports). We could not read PSA's population counts for these cards for this guide.
+**Before you grade one:** PSA Bulk costs **$31.99 a card** for Collectors Club members, per [PSA's grading rate sheet](https://www.psacard.com/services/tradingcardgrading) as listed on December 4, 2026, before shipping. That is more than an ungraded Mewtwo or Pikachu sells for, with no graded market for either to sell into. For whether grading makes sense at all, see [is grading Pokémon cards worth it](/blog/is-grading-pokemon-cards-worth-it) and [how to read PSA population reports](/blog/how-to-read-psa-population-reports). We could not read PSA's population counts for these cards for this guide.
 
 ## The 1999 Poké Ball recall
 
@@ -73,7 +73,6 @@ The gold cards came in a different Poké Ball with a button, per Bulbapedia. We 
 3. **Buy graded for a high-grade Charizard.** At $1,500+ for a PSA 9, check the certificate number on PSA's site; our guide to [verifying PSA-graded cards](/blog/how-to-verify-psa-graded-pokemon-cards-before-buying) shows how.
 4. **Watch out for lots.** Many listings are sets of six or pairs. Divide the price by the number of cards before comparing.
 
-For other promos, see our guide to [Pokémon promo cards worth money](/blog/pokemon-promo-cards-worth-money).
 
 ```youtube
 id: J0IBjHkuwOQ

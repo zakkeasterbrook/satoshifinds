@@ -1,11 +1,11 @@
 ---
 title: "Nintendo 64 games price guide: the most valuable N64 games, loose and boxed"
 description: "What the most valuable US Nintendo 64 games sold for on eBay to December 4, 2026, cartridge only and complete in box, from the $1,400 Blockbuster-only ClayFighter: Sculptor's Cut to Conker, Paper Mario and Majora's Mask, plus how to spot a reproduction cart."
-seoTitle: "Nintendo 64 Games Price Guide: Most Valuable N64 Games (2026)"
-seoDescription: "ClayFighter: Sculptor's Cut loose carts sold for a $1,400 median on eBay to Dec 3, 2026. Bomberman 64: The Second Attack $320, Conker $167. Boxed prices and repro checks."
-date: "2027-01-06"
+seoTitle: "N64 Games Price Guide: Most Valuable Nintendo 64 Games"
+seoDescription: "ClayFighter: Sculptor's Cut loose carts sold for a $1,400 median on eBay to Dec 3, 2026; Conker $167. Boxed N64 prices and repro checks."
+date: "2026-12-23"
 author: "Satoshi"
-draft: true
+draft: false
 category: "other"
 tags: ["Retro games", "Nintendo 64", "Price guide", "Fakes and reprints"]
 keywords: ["most valuable n64 games", "nintendo 64 games price guide", "clayfighter sculptor's cut value", "n64 games worth money", "conker's bad fur day price", "fake n64 cartridge"]
@@ -15,6 +15,16 @@ heroImage: "/images/blog/nintendo-64-games-price-guide/n64-most-valuable-loose-c
 heroAlt: "Bar chart of median eBay sold prices for loose US Nintendo 64 cartridges to December 4, 2026: ClayFighter Sculptor's Cut $1,400, Bomberman 64 The Second Attack $320, Ogre Battle 64 $179, Conker's Bad Fur Day $167, Majora's Mask $92, Pokémon Stadium 2 $87, Paper Mario $84, Harvest Moon 64 $65."
 ---
 **Short version.** Most Nintendo 64 games are cheap. The famous ones, **Super Mario 64, Mario Kart 64 and GoldenEye 007**, sold for **$33 to $48** as loose cartridges on eBay in early December 2026. A short list of late or scarce US releases sells for far more. **ClayFighter: Sculptor's Cut**, which was rented through Blockbuster and not sold in stores, had a median of **$1,400** for the cartridge alone. Next came **Bomberman 64: The Second Attack** at **$320**, then **Ogre Battle 64** and **Conker's Bad Fur Day** at about **$170 to $180**. A complete copy with box and manual usually costs about **two to four times** the loose cartridge. All prices are dated sales, not forecasts.
+
+Sealed copies are a separate market from the loose and boxed games below. Goldin posted this sealed Mario Kart 64 in December 2026:
+
+```x-post
+url: https://x.com/GoldinCo/status/2128972658280739157
+author: Goldin
+handle: GoldinCo
+date: 2026-12-04
+text: 30 years of Rainbow Road, blue shells and legendary rivalries 🏁🎮 … This sealed 1996 Nintendo 64 Mario Kart 64 is a nostalgic treasure from the game that brought four-player racing to a generation of Nintendo fans.
+```
 
 ## The console
 

@@ -3,9 +3,9 @@ title: "Neo Genesis Lugia price guide: Unlimited vs 1st Edition, by grade, and t
 description: "What Neo Genesis Lugia #9 sells for raw, in PSA 8 and in PSA 9, Unlimited and 1st Edition, from dated eBay sales to December 4, 2026, plus the 2026 PSA 10 record chain from $146,400 to $654,000."
 seoTitle: "Neo Genesis Lugia Price Guide: 1st Edition vs Unlimited"
 seoDescription: "1st Edition Neo Genesis Lugia sold for a $14,500 median in PSA 9 to Dec 4, 2026; Unlimited, $4,000. Raw and PSA 8 prices, the $654,000 PSA 10, sources."
-date: "2027-01-25"
+date: "2026-12-18"
 author: "Satoshi"
-draft: true
+draft: false
 category: "pokemon"
 tags: ["Neo Genesis", "Lugia", "1st Edition", "Price guide", "Grading", "PSA", "Auction results"]
 keywords: ["neo genesis lugia price", "1st edition lugia value", "lugia 9/111 value", "neo genesis lugia psa 10", "neo genesis lugia psa 9", "how much is a lugia card worth"]
@@ -63,7 +63,7 @@ In the same Fanatics auction, a 1st Edition **Typhlosion #17 in CGC Pristine 10*
 
 ## Should you grade your Lugia?
 
-Use the table as a rough guide. An Unlimited Lugia that is clean enough for a PSA 9 went from a $235 raw median to $4,000; one that comes back a PSA 8 sold for $2,225. A 1st Edition copy's PSA 8 to PSA 9 jump was about $9,100 in these medians. Whether the fee is worth it depends on condition, which you can judge with our [grading-prep guide](/blog/how-to-prepare-pokemon-cards-for-grading) and the fee maths in [is grading worth it?](/blog/is-grading-pokemon-cards-worth-it).
+Use the table as a rough guide. An Unlimited Lugia that is clean enough for a PSA 9 went from a $235 raw median to $4,000; one that comes back a PSA 8 sold for $2,225. A 1st Edition copy's PSA 8 to PSA 9 jump was about $9,100 in these medians. Whether the fee is worth it depends on condition, so check the fee maths in [is grading worth it?](/blog/is-grading-pokemon-cards-worth-it).
 
 
 ## How do you avoid a fake or a doctored copy?

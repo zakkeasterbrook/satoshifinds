@@ -2,12 +2,12 @@
 title: "How to spot reproduction vintage Kenner Star Wars figures and weapons"
 description: "Why reproduction weapons, capes and variant figures flood the vintage Kenner Star Wars market, the float, drop and light tests and their limits, and how bootlegs differ from fakes, with dated auction results."
 seoTitle: "How to Spot Reproduction Vintage Kenner Star Wars Weapons"
-seoDescription: "A double-telescoping saber Ben Kenobi sold for $105,182; a regular one in the same grade, $4,554. That gap is why fakes exist. The float, drop and light tests, and their limits."
-date: "2027-01-13"
+seoDescription: "A double-telescoping Ben Kenobi sold for $105,182; a regular one in the same grade, $4,554. How to spot repro Kenner weapons, capes and figures."
+date: "2026-12-27"
 author: "Satoshi"
-draft: true
+draft: false
 category: "other"
-tags: ["Star Wars", "Vintage toys", "Kenner", "Fakes and reprints", "Buyer's guide", "Action figures"]
+tags: ["Star Wars", "Vintage toys", "Kenner", "Fakes and reprints", "Buyer's guide", "Action figures", "Authentication"]
 keywords: ["reproduction star wars weapons", "how to spot repro kenner weapons", "vintage star wars float test", "fake vintage star wars figures", "star wars bootleg figures value", "original vs repro star wars accessories"]
 shareStat: "$105,182"
 shareStatLabel: "A 1978 Ben Kenobi with the double-telescoping lightsaber on a 12 Back-A card, AFA 85, at Hake's in January 2025. A regular Ben Kenobi in the same card and grade sold for $4,554 at LCG Auctions in November 2025."
@@ -15,6 +15,16 @@ heroImage: "/images/blog/how-to-spot-reproduction-vintage-kenner-star-wars/kenne
 heroAlt: "Bar chart of sold prices for 1978 Kenner figures on 12 Back-A cards graded AFA 85: Ben Kenobi with double-telescoping lightsaber $105,182 versus regular Ben Kenobi $4,554; R2-D2 with dark-blue dome $38,940 versus regular R2-D2 $4,042."
 ---
 **Short version.** Most vintage Kenner Star Wars figures (1978 to 1985) lost their weapons and capes decades ago, so there are more figures than original accessories. That gap, plus variants worth many times the regular figure, made **reproduction accessories** a big business. Honest repros are sold as repros, but some are passed off as originals. No single test proves a weapon is original. The **float, drop and light tests** help, collector reference sites help more, and for anything expensive, a graded and sealed example is the safest buy. A **bootleg**, an unlicensed figure from the 1980s, is not the same thing as a fake, and some sell for over $1,000 *as* bootlegs.
+
+Why fakers chase variant parts: a graded, carded double-telescoping Ben Kenobi, as Hake's posted it in November 2026:
+
+```x-post
+url: https://x.com/HakesAuctions/status/2121966569630630282
+author: Hake's Auctions
+handle: HakesAuctions
+date: 2026-11-15
+text: Hello there. An AFA 85 Star Wars Ben Kenobi 12-back-A double-telescoping sold at Hake’s for $105,182, a world record.
+```
 
 ## Why there are so many reproductions
 

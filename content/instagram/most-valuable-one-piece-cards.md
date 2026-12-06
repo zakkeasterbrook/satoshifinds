@@ -2,8 +2,8 @@
 slug: "most-valuable-one-piece-cards"
 url: "https://satoshifinds.org/blog/most-valuable-one-piece-cards"
 article: "content/blog/most-valuable-one-piece-cards.md"
-articleDate: "2027-02-08"
-status: "ready, not posted (article is a draft; post only after the owner approves and the article is live)"
+articleDate: "2026-12-08"
+status: "ready, not posted (article staged for Dec 8, 2026 in an unmerged PR; posting needs the owner's OK)"
 ---
 
 # Instagram pack: most-valuable-one-piece-cards

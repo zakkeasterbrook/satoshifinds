@@ -2,8 +2,8 @@
 slug: "1980-topps-rickey-henderson-rookie-card-psa-7"
 url: "https://satoshifinds.org/blog/1980-topps-rickey-henderson-rookie-card-psa-7"
 article: "content/blog/1980-topps-rickey-henderson-rookie-card-psa-7.md"
-articleDate: "2027-02-17"
-status: "ready, not posted (article is a draft; post only after the owner approves and the article is live)"
+articleDate: "2027-01-04"
+status: "ready, not posted (article staged for Jan 4, 2027 in an unmerged PR; posting needs the owner's OK)"
 ---
 
 # Instagram pack: 1980-topps-rickey-henderson-rookie-card-psa-7

@@ -3,9 +3,9 @@ title: "1952 Topps Mickey Mantle #311: history, how to identify one, and what it
 description: "The 1952 Topps Mickey Mantle #311: why it is the hobby's most famous card, how to tell Type 1 from Type 2, how to spot a fake, and dated 2026 eBay sales from PSA 1 to PSA 5."
 seoTitle: "1952 Topps Mickey Mantle #311: Value, History and Fakes"
 seoDescription: "1952 Topps Mickey Mantle #311: dated 2026 sales from $26,400 (PSA 1) to $198,000 (PSA 5), the $12.6M record, Type 1 vs Type 2, and how to spot a fake."
-date: "2027-02-01"
+date: "2026-12-13"
 author: "Satoshi"
-draft: true
+draft: false
 category: "sports-cards"
 tags: ["Mickey Mantle", "1952 Topps", "Baseball cards", "Authentication", "Vintage sports cards"]
 keywords: ["1952 topps mickey mantle", "1952 topps mantle value", "1952 topps mickey mantle psa 1", "1952 topps mantle type 1 vs type 2", "fake 1952 topps mantle"]
@@ -15,6 +15,16 @@ heroImage: "/images/blog/1952-topps-mickey-mantle/1952-topps-mantle-psa-1-sales-
 heroAlt: "Bar chart of 2026 eBay sales of the 1952 Topps Mickey Mantle #311 in PSA 1, in date order: Jan 17 $45,000; Feb 12 $39,000; Feb 27 $39,000; Mar 23 $28,500; Apr 30 $35,000; Jun 9 $26,400; Jul 15 $39,000; Jul 28 $40,000; Aug 17 $65,000; Aug 30 $85,000; Oct 21 $49,999; Oct 26 $88,740."
 ---
 **Short version.** The **1952 Topps Mickey Mantle #311** is the most famous post-war baseball card and, for a time, the most expensive sports collectible ever sold: an **SGC 9.5 copy brought $12.6 million** at Heritage Auctions on **August 28, 2022**. **This is not an under-$300 post.** Even the lowest number grade, **PSA 1**, sold on eBay in 2026 for between **$26,400** (June 9) and **$88,740** (October 26), and the most recent PSA 5 sale we found was **$198,000** (April 16). Because the card is so valuable, it is also one of the most counterfeited; this guide covers its history, the two printed types, what to check, and the dated sales. It is not investment advice, and past sales do not predict future ones.
+
+A PSA 8 copy at Goldin in June 2026, as Goldin posted it:
+
+```x-post
+url: https://x.com/GoldinCo/status/2068522609969365429
+author: Goldin
+handle: GoldinCo
+date: 2026-06-21
+text: 🚨 A BIG-TIME '52 MANTLE SALE! ⚾️👀 Final Sale Price: $1,830,000 This incredible 1952 Topps #311 Mickey Mantle PSA NM-MT 8—one of the finest pack-fresh copies known to exist—just sold in our June Vintage Elite Auction. ⚾👑
+```
 
 ## Why is the 1952 Topps Mantle so famous?
 
@@ -33,6 +43,7 @@ heroAlt: "Bar chart of 2026 eBay sales of the 1952 Topps Mickey Mantle #311 in P
 | Private sale, Jan 14, 2021 (same PSA 9) | PSA 9 | **$5.2 million** | FLOAT |
 | Auction, Jan 30, 2021 | PSA 8 | **$1,605,150** | FLOAT |
 | Auction, August 2024 | PSA 8 | **$1.38 million** | FLOAT |
+| Goldin, June 2026 | PSA 8 | **$1,830,000** | Goldin on X (June 21, 2026) |
 
 FLOAT says **three PSA 10s** are reported. Those top copies trade privately or at major auctions; the rest of this guide covers low grades.
 
@@ -84,7 +95,7 @@ BBC Emporium's counterfeit guide is the most detailed public reference. Its main
 4. **Artificial wear.** Low-grade fakes may show wear that looks applied rather than earned.
 5. **Buy from reputable sources.** BBC Emporium recommends major auction houses and established dealers, and says the only holder it had not yet seen faked was PSA's newest "lighthouse" label generation.
 
-**Always look up the certificate number** on the grader's website and compare the image to the card you are buying. Our guide to [fake PSA slabs](/blog/fake-psa-slabs-ebay-authenticity-guarantee-buyer-guide) explains eBay's Authenticity Guarantee and other checks, and [PSA vs SGC](/blog/psa-vs-sgc-for-sports-cards) compares the two graders most Mantles are in.
+**Always look up the certificate number** on the grader's website and compare the image to the card you are buying.
 
 ## Condition and what the grade means
 
@@ -114,3 +125,4 @@ caption: SMR Collectibles on buying a 1952 Topps Mickey Mantle #311. Prices in a
 3. [CGC, "What's the Difference Between a Type 1 and Type 2 1952 Topps #311 Mickey Mantle Card?"](https://www.cgcgrading.com/news/articles/what-s-the-difference-between-a-type-1-and-type-2-1952-topps-311-mickey-mantle-card-3dLeRg2JB2rDwYi8iVWsQ9/), Oct 18, 2022. Type 1 and Type 2 tells, the dumping story. Read December 4, 2026.
 4. [BBC Emporium, "1952 Topps Mickey Mantle Counterfeit Guide"](https://bbcemporium.com/index.php?step=counterfeit&step2=mickey_mantle). Series, second-year card, Type tells, counterfeit examples. Read December 4, 2026.
 5. [PriceCharting, 1952 Topps Mickey Mantle #311](https://www.pricecharting.com/game/baseball-cards-1952-topps/mickey-mantle-311). 2026 eBay sold rows by grade. Read December 4, 2026.
+6. Goldin on X, 1952 Topps #311 Mickey Mantle PSA 8 final sale price $1,830,000 (June 21, 2026): https://x.com/GoldinCo/status/2068522609969365429

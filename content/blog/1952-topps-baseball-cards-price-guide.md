@@ -3,9 +3,9 @@ title: "1952 Topps baseball cards price guide: the checklist, the high numbers, 
 description: "A collector's guide to the 1952 Topps baseball set: the six series and the high-number checklist, why condition is everything, and dated eBay prices for commons and stars from PSA 1 to PSA 5."
 seoTitle: "1952 Topps Baseball Cards Price Guide (2026 Prices)"
 seoDescription: "1952 Topps baseball cards price guide: the 407-card checklist by series, why high numbers 311-407 cost more, and dated eBay prices for commons and stars."
-date: "2027-02-03"
+date: "2027-01-03"
 author: "Satoshi"
-draft: true
+draft: false
 category: "sports-cards"
 tags: ["1952 Topps", "Baseball cards", "Vintage sports cards", "Price guide", "Checklist"]
 keywords: ["1952 topps baseball cards price guide", "1952 topps checklist", "1952 topps high numbers", "1952 topps value", "1952 topps commons price"]
@@ -15,6 +15,16 @@ heroImage: "/images/blog/1952-topps-baseball-cards-price-guide/1952-topps-stars-
 heroAlt: "Bar chart of median PSA 2 eBay sold prices for 1952 Topps stars to December 4, 2026: Jackie Robinson #312 $15,505, Ed Mathews #407 $5,130, Willie Mays #261 $5,000, Roy Campanella #314 $1,700, Pee Wee Reese #333 $1,225, Yogi Berra #191 $355, Andy Pafko #1 $230, Duke Snider #37 $125."
 ---
 **Short version.** The **1952 Topps** set is **407 cards** issued in **six series**, and the price of almost any card in it is set by three things: **which series it came from**, **its condition**, and **who is on it**. The last series, the **high numbers 311 to 407**, came out late in the season and sold poorly, so even an ordinary player from that series costs far more than one from the early series: on eBay to December 4, 2026, ungraded low-number commons sold for medians of about **$5 to $10**, and ungraded high-number commons for about **$147 to $200**. The stars start in the hundreds in low grades (**Duke Snider #37** about **$125** in PSA 2) and climb into five figures (**Jackie Robinson #312** about **$15,505** in PSA 2). The **Mickey Mantle #311** is its own market, covered in our next guide. Every price here is a dated sale, not a valuation.
+
+The set's key card, as Goldin posted a sale in June 2026:
+
+```x-post
+url: https://x.com/GoldinCo/status/2068524275330363464
+author: Goldin
+handle: GoldinCo
+date: 2026-06-21
+text: Final Sale Price on this 1952 Topps #311 Mickey Mantle - SGC NM 7: $579,500 The All-Time Highest Public Sale for a SGC 7!
+```
 
 ## What is the 1952 Topps set?
 

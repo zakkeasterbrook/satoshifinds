@@ -2,8 +2,8 @@
 slug: "pokemon-gold-silver-crystal-price-guide"
 url: "https://satoshifinds.org/blog/pokemon-gold-silver-crystal-price-guide"
 article: "content/blog/pokemon-gold-silver-crystal-price-guide.md"
-articleDate: "2026-12-26"
-status: "ready, not posted (article is a draft; post only after the owner approves and the article is live)"
+articleDate: "2026-12-14"
+status: "ready, not posted (article staged for Dec 14, 2026 in an unmerged PR; posting needs the owner's OK)"
 ---
 
 # X hook: pokemon-gold-silver-crystal-price-guide

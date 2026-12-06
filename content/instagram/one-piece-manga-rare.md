@@ -2,8 +2,8 @@
 slug: "one-piece-manga-rare"
 url: "https://satoshifinds.org/blog/one-piece-manga-rare"
 article: "content/blog/one-piece-manga-rare.md"
-articleDate: "2027-01-18"
-status: "ready, not posted (article is a draft; post only after the owner approves and the article is live)"
+articleDate: "2026-12-21"
+status: "ready, not posted (article staged for Dec 21, 2026 in an unmerged PR; posting needs the owner's OK)"
 ---
 
 # Instagram pack: one-piece-manga-rare

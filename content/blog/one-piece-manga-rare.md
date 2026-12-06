@@ -3,9 +3,9 @@ title: "One Piece manga rare: how to identify one, how it differs from an altern
 description: "What a One Piece manga rare is, how to tell it from the alternate art and the PRB-01 reprint that share its card number, and dated eBay sold prices for the main manga rares to December 4, 2026."
 seoTitle: "One Piece Manga Rare: Identification and Prices (2026)"
 seoDescription: "Shanks OP01-120: $11 as a Secret Rare, $70 as an alt art, $1,825 as the manga rare. How to tell them apart, and dated prices for every key manga rare."
-date: "2026-12-30"
+date: "2026-12-21"
 author: "Satoshi"
-draft: true
+draft: false
 category: "one-piece"
 tags: ["One Piece", "Manga rare", "Price guide", "Collector's guide", "Grading"]
 keywords: ["one piece manga rare", "one piece manga rare list", "manga rare vs alt art", "one piece comic parallel", "op05-119 manga luffy price", "shanks op01 120 manga"]
@@ -15,6 +15,16 @@ heroImage: "/images/blog/one-piece-manga-rare/one-piece-manga-rares-english-raw.
 heroAlt: "Bar chart of median ungraded eBay sold prices for English One Piece manga rares to December 4, 2026: Luffy OP13-118 red $12,000, Luffy OP05-119 $7,100, Luffy OP09-119 $2,700, Zoro OP06-118 $2,500, Luffy OP13-118 $1,900, Shanks OP01-120 $1,825, Nami OP01-016 $1,650, Hancock OP07-051 $1,200, Shanks OP17-022 $975, Mihawk OP14-119 $510, Law OP10-119 $500, Rayleigh OP08-118 $432."
 ---
 **Short version.** A **manga rare** is a One Piece card whose art is a black-and-white panel from the manga. It is a collectors' name, not a rarity Bandai prints: the Japanese term is **comic parallel** (コミパラ). It shares its card number with the ordinary card and the alternate art, so **the number alone does not tell you what you are buying**. The Shanks OP01-120 shows why that matters: in recent eBay sales the regular Secret Rare sold for about **$11**, the alternate art for about **$70**, and the manga rare for about **$1,825**. At the top, the English **Luffy OP05-119** manga rare sold for a median of **$7,100** ungraded and **$15,000** in PSA 10. All prices are dated sales to December 4, 2026, not forecasts.
+
+The manga rares together in PSA 10 (their PRB-01 printings), as Goldin posted them in May 2026:
+
+```x-post
+url: https://x.com/GoldinCo/status/2055060664381559270
+author: Goldin
+handle: GoldinCo
+date: 2026-05-14
+text: INCREDIBLE PSA 10 One Piece Complete Set! 🌟 … 2024 One Piece PRB01 Premium Booster: The Best Manga Alternate Art PSA GEM MT 10 Complete Set, all PSA 10 with sequential certs. From Shanks to Luffy to Nami, the full lineup of the most chased cards, lined up exactly how they released.
+```
 
 ## What is a One Piece manga rare?
 
@@ -77,13 +87,13 @@ Three things stand out. **Luffy is his own tier**: four of the top six are Luffy
 | Luffy OP05-119 | **$15,000** (Nov 3 to 7, 2026) | **$10,100** (Aug 20 to Nov 29, 2026) | **$6,299.99** (Sep 3 to Nov 23, 2026) |
 | Shanks OP01-120 | **$4,862.74** (Oct 29 to Nov 24, 2026) | **$2,200** (Mar 22 to Sep 3, 2026) | **$1,404.02** (Oct 25 to Nov 14, 2026) |
 
-Ungraded, the gap is similar: the Japanese Luffy OP05-119 sold for a median of **$3,480** (April to November 2026) and the Japanese Shanks OP01-120 for **$990** (June to October 2026), against $7,100 and $1,825 for the English originals. Japanese copies are the cheaper way to own the art; the English original is what holds the top price. Our guide to [buying One Piece cards from Japan](/blog/buy-one-piece-cards-from-japan) covers the costs of importing.
+Ungraded, the gap is similar: the Japanese Luffy OP05-119 sold for a median of **$3,480** (April to November 2026) and the Japanese Shanks OP01-120 for **$990** (June to October 2026), against $7,100 and $1,825 for the English originals. Japanese copies are the cheaper way to own the art; the English original is what holds the top price.
 
 ## Before you buy a manga rare
 
 1. **Match the art, the language and the printing** (original or PRB-01) to the sales you are comparing against. A Japanese or reprint sale is not a comp for an English original.
 2. **Ask for photos of the front, back and bottom edge**, in hand, not stock images.
-3. **Know the fakes.** Counterfeiters target exactly these cards. CGC published [an alert about a fake OP05-119 manga Luffy](https://www.cgcgrading.com/news/articles/counterfeit-card-alert-monkey-d-luffy-alternate-art-manga-rare-2qakR3R3XEyNTo6PynNXRm/) on August 8, 2024; our guide to [spotting fake One Piece cards](/blog/how-to-spot-fake-one-piece-cards) walks through the tells.
+3. **Know the fakes.** Counterfeiters target exactly these cards. CGC published [an alert about a fake OP05-119 manga Luffy](https://www.cgcgrading.com/news/articles/counterfeit-card-alert-monkey-d-luffy-alternate-art-manga-rare-2qakR3R3XEyNTo6PynNXRm/) on August 8, 2024. Buy high-value raw copies only where you can return them, or buy graded.
 4. **Check slabs** against the grader's certificate lookup before you pay; our guide to [verifying a PSA slab](/blog/how-to-verify-psa-graded-pokemon-cards-before-buying) applies to any card.
 
 ```youtube

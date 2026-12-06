@@ -3,9 +3,9 @@ title: "1977 Topps Star Wars cards: price guide for Luke, Vader, Leia, Han and t
 description: "What the key 1977 Topps Star Wars cards sold for on eBay to December 4, 2026, raw and graded, plus how the five color series work and how to tell the C-3PO error from the corrected card."
 seoTitle: "1977 Topps Star Wars Cards Price Guide (2026)"
 seoDescription: "1977 Topps Star Wars #1 Luke Skywalker sold for a $6,300 median in PSA 8 on eBay to Dec 4, 2026. Vader, Leia, Han and C-3PO error prices by grade, dated."
-date: "2027-01-11"
+date: "2026-12-17"
 author: "Satoshi"
-draft: true
+draft: false
 category: "other"
 tags: ["Star Wars", "Vintage toys", "Price guide", "Grading", "PSA", "Collector's guide"]
 keywords: ["1977 topps star wars cards value", "1977 star wars luke skywalker card", "1977 topps star wars price guide", "c-3po error card value", "1977 star wars darth vader card value", "star wars trading cards worth money"]
@@ -15,6 +15,16 @@ heroImage: "/images/blog/1977-topps-star-wars-cards-price-guide/1977-star-wars-p
 heroAlt: "Bar chart of median PSA 8 eBay sold prices for 1977 Topps Star Wars cards to December 4, 2026: Luke Skywalker #1 $6,300, Darth Vader #7 $2,862, Princess Leia #5 $1,025, Han Solo #4 $1,000, C-3PO #207 $375."
 ---
 **Short version.** Most 1977 Topps Star Wars cards are cheap raw, and the money is in high grades of a handful of cards. In the most recent eBay sales to December 4, 2026, the **#1 Luke Skywalker** sold for a median of about **$125 ungraded**, **$2,075 in PSA 7** and **$6,300 in PSA 8**. **#7 The Villainous Darth Vader** sold for about **$32 raw** and **$2,862 in PSA 8**. The **#207 C-3PO** "error" card, the set's famous mistake, sold for **$4,870 to $5,377 in PSA 9**, against **$450 to $850** for the corrected version at the same grade. Every price below is a dated eBay sale, and it is a snapshot, not a forecast.
+
+The top of the market for this set, as Heritage posted it in May 2026:
+
+```x-post
+url: https://x.com/HeritageAuction/status/2052116546730741866
+author: Heritage Auctions
+handle: HeritageAuction
+date: 2026-05-06
+text: *opening crawl* The Star Wars Day auction set records, including the @PSAcard 10 1977 Topps Star Wars Luke Skywalker Card, which sold for $687,500.
+```
 
 ## What is the 1977 Topps Star Wars set?
 
@@ -57,7 +67,7 @@ Medians of the five most recent sales per cell, unless stated. Sale dates: ungra
 | Oct 20, 2026 | $6,925.00 | 178568184381 | LUKE SKYWALKER PSA 8 1977 TOPPS STAR WARS #1 ROOKIE NM-MT RC |
 | Oct 16, 2026 | $6,800.00 | 327389419102 | 1977 Star Wars Set-Break # 1 Luke Skywalker PSA 8 NM-MT |
 
-The same grade ranged from $4,050 to $6,925 in six weeks. The records do not say why; within a grade, centering and eye appeal are common reasons buyers pay more, so compare photos, not just the number on the label. No PSA 10 Luke #1 sale appears in PriceCharting's table; PSA's 2015 article said five of 245 submitted had graded 10 at the time (March 2015 population).
+The same grade ranged from $4,050 to $6,925 in six weeks. The records do not say why; within a grade, centering and eye appeal are common reasons buyers pay more, so compare photos, not just the number on the label. No PSA 10 Luke #1 sale appears in PriceCharting's table, but Heritage reported one at **$687,500** in its May 2026 Star Wars Day auction (Heritage's post is above); PSA's 2015 article said five of 245 submitted had graded 10 at the time (March 2015 population).
 
 **Vader and Han.** One Vader PSA 8 sold for $6,000 on September 26, 2026, about twice the other four ($2,325 to $2,950). A single Han Solo PSA 10 sold for $40,000 on January 10, 2026 (eBay item 127483709839), against a PSA 9 median of $1,999: the gap between a 9 and a 10 on this set can be enormous, and one sale is not a price.
 
@@ -106,3 +116,4 @@ caption: Breakout Cards on the 25 most expensive 1977 Topps Star Wars cards. Pri
 4. [PriceCharting, Princess Leia Organa #5](https://www.pricecharting.com/game/star-wars-1977-topps/princess-leia-organa-5). Read December 4, 2026.
 5. [PriceCharting, Space Pirate Han Solo #4](https://www.pricecharting.com/game/star-wars-1977-topps/space-pirate-han-solo-4). Read December 4, 2026.
 6. [PriceCharting, C-3PO (Anthony Daniels) #207](https://www.pricecharting.com/game/star-wars-1977-topps/c-3po-anthony-daniels-207). Error and corrected versions on one page. Read December 4, 2026.
+7. Heritage Auctions on X, Star Wars Day auction results including a PSA 10 1977 Topps Luke Skywalker at $687,500 (May 6, 2026): https://x.com/HeritageAuction/status/2052116546730741866

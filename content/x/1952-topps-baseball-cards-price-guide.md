@@ -2,8 +2,8 @@
 slug: "1952-topps-baseball-cards-price-guide"
 url: "https://satoshifinds.org/blog/1952-topps-baseball-cards-price-guide"
 article: "content/blog/1952-topps-baseball-cards-price-guide.md"
-articleDate: "2027-02-10"
-status: "ready, not posted (article is a draft; post only after the owner approves and the article is live)"
+articleDate: "2027-01-03"
+status: "ready, not posted (article staged for Jan 3, 2027 in an unmerged PR; posting needs the owner's OK)"
 ---
 
 # X hook: 1952-topps-baseball-cards-price-guide

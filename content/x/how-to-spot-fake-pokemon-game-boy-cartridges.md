@@ -2,8 +2,8 @@
 slug: "how-to-spot-fake-pokemon-game-boy-cartridges"
 url: "https://satoshifinds.org/blog/how-to-spot-fake-pokemon-game-boy-cartridges"
 article: "content/blog/how-to-spot-fake-pokemon-game-boy-cartridges.md"
-articleDate: "2026-12-08"
-status: "ready, not posted (article is a draft; post only after the owner approves and the article is live)"
+articleDate: "2026-12-16"
+status: "ready, not posted (article staged for Dec 16, 2026 in an unmerged PR; posting needs the owner's OK)"
 ---
 
 # X hook: how-to-spot-fake-pokemon-game-boy-cartridges

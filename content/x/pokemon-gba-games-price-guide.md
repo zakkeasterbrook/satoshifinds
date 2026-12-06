@@ -2,8 +2,8 @@
 slug: "pokemon-gba-games-price-guide"
 url: "https://satoshifinds.org/blog/pokemon-gba-games-price-guide"
 article: "content/blog/pokemon-gba-games-price-guide.md"
-articleDate: "2027-03-01"
-status: "ready, not posted (article is a draft; post only after the owner approves and the article is live)"
+articleDate: "2026-12-31"
+status: "ready, not posted (article staged for Dec 31, 2026 in an unmerged PR; posting needs the owner's OK)"
 ---
 
 # X hook: pokemon-gba-games-price-guide

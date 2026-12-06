@@ -2,10 +2,10 @@
 title: "Rare cards under $300: the 1980 Topps Rickey Henderson rookie card #482 in PSA 7"
 description: "Why the 1980 Topps Rickey Henderson #482 is the key rookie of its set, what it sells for in every grade to December 4, 2026, how the PSA population is spread, and why the price jumps tenfold between PSA 8 and PSA 9."
 seoTitle: "1980 Topps Rickey Henderson Rookie Card Value (2026)"
-seoDescription: "1980 Topps Rickey Henderson rookie card value: PSA 7 sold for a $170 median on eBay to Dec 4, 2026; PSA 8 $362, PSA 9 $4,014. Every grade dated, plus pop counts."
-date: "2027-02-10"
+seoDescription: "1980 Topps Rickey Henderson rookie card value: PSA 7 sold for a $170 median on eBay to Dec 4, 2026; PSA 8 $362, PSA 9 $4,014. Pop counts too."
+date: "2027-01-04"
 author: "Satoshi"
-draft: true
+draft: false
 category: "sports-cards"
 tags: ["Sports cards", "Baseball", "Rare cards under $300", "Price guide", "PSA", "Rookie cards"]
 keywords: ["1980 topps rickey henderson rookie card value", "1980 topps rickey henderson 482", "rickey henderson rookie card psa 9", "rickey henderson rookie card price", "1980 topps henderson psa 10"]
@@ -15,6 +15,16 @@ heroImage: "/images/blog/1980-topps-rickey-henderson-rookie-card-psa-7/henderson
 heroAlt: "Bar chart of median eBay sold prices for the 1980 Topps Rickey Henderson #482 by grade to December 4, 2026: ungraded $44, PSA 2 $57, PSA 3 $50, PSA 4 $64, PSA 5 $85, PSA 6 $120, PSA 7 $170, PSA 8 $362, PSA 9 $4,014."
 ---
 **Short version.** The **1980 Topps Rickey Henderson #482** is the only Topps rookie card of baseball's all-time stolen-base leader, and the key rookie of the 726-card 1980 set. In **PSA 7** it sold for a median of **$170** on eBay (December 1 to 3, 2026), which makes it one of the most affordable graded rookie cards of an inner-circle Hall of Famer. Below PSA 7 the price barely moves (**$50 to $120**); above it, it leaps: **PSA 8 about $362**, **PSA 9 about $4,014**, and the last PSA 10 on eBay sold for **$180,100** in February 2021. Our pick for under $300 is PSA 7: the cheapest grade where a copy looks clean, and the last before the price doubles. All prices are dated sales, not forecasts.
+
+For scale at the top of the grade ladder, Goldin posted this PSA 10 sale in January 2026:
+
+```x-post
+url: https://x.com/GoldinCo/status/2007664264882831797
+author: Goldin
+handle: GoldinCo
+date: 2026-01-04
+text: Final Sale Price on this 1980 Topps #482 Rickey Henderson Rookie Card - PSA GEM MT 10: $183,000
+```
 
 ## Why the Henderson rookie matters
 
@@ -37,7 +47,7 @@ The card itself, per BaseballCardPedia: **1980 Topps** was a **726-card** set re
 | **PSA 7** | **$170** | Dec 1–3 (range $167.50–$198.75) |
 | PSA 8 | **$362** | Dec 2–4 |
 | PSA 9 | **$4,014** | all Nov 30 (range $3,500–$4,500) |
-| PSA 10 | **$180,100** | one eBay sale, Feb 16, 2021 |
+| PSA 10 | **$183,000** | one Goldin sale, January 2026 (Goldin on X; an eBay sale on Feb 16, 2021 was $180,100) |
 | SGC 9 | $2,500 and $2,195 | Nov 30 and Oct 26 |
 
 eBay sold rows recorded by PriceCharting, read December 4, 2026; median of the five most recent PSA sales per grade, excluding qualified grades (OC, MC, ST). Dates are as PriceCharting records them, one a day after our read date. **PSA 1** rows are left out: they ranged from $113 to $999.95 (September to November 2026), above several higher grades, and we could not explain why. My Card Post's PSA 7 table shows the same level: **15 eBay and Fanatics sales** from November 23 to December 3, 2026, averaging **$172.10**.
@@ -74,8 +84,8 @@ Those numbers explain the price curve. More than **half** of all PSA copies sit 
 **What to check before you buy:**
 - **Centering.** Look at the front borders yourself; within a grade, a well-centered copy often sells at the top of the range.
 - **Print dots and roller lines**, especially across Henderson's face and the white border.
-- **The cert number.** Look it up on PSA's site and compare the image. See our guide to [fake PSA slabs](/blog/fake-psa-slabs-ebay-authenticity-guarantee-buyer-guide).
-- **PSA vs SGC.** On this card, SGC 9 copies sold for about $2,200 to $2,500, against about $4,000 for PSA 9; our [PSA vs SGC guide](/blog/psa-vs-sgc-for-sports-cards) explains the difference.
+- **The cert number.** Look it up on PSA's site and compare the image.
+- **PSA vs SGC.** On this card, SGC 9 copies sold for about $2,200 to $2,500, against about $4,000 for PSA 9.
 
 
 ```youtube
@@ -97,3 +107,4 @@ caption: David Gonos with nine facts about the 1980 Topps Rickey Henderson rooki
 3. [Sports Illustrated, "1980 Topps Rickey Henderson: Behind the Card"](https://www.si.com/collectibles/hobby-101/1980-topps-rickey-henderson). Centering, print defects and wear on high-grade copies. Read December 4, 2026.
 4. [PriceCharting, 1980 Topps Rickey Henderson #482](https://www.pricecharting.com/game/baseball-cards-1980-topps/rickey-henderson-482). eBay sold rows by grade. Read December 4, 2026.
 5. [My Card Post, 1980 Topps Rickey Henderson PSA 7](https://mycardpost.com/marketplace/baseball/1980-topps-rickey-henderson/994027). 15 recent sales and GemRate population table, updated September 3, 2026. Read December 4, 2026.
+6. Goldin on X, 1980 Topps #482 Rickey Henderson PSA 10 final sale price $183,000 (Jan 4, 2026): https://x.com/GoldinCo/status/2007664264882831797

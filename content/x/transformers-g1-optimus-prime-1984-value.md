@@ -2,8 +2,8 @@
 slug: "transformers-g1-optimus-prime-1984-value"
 url: "https://satoshifinds.org/blog/transformers-g1-optimus-prime-1984-value"
 article: "content/blog/transformers-g1-optimus-prime-1984-value.md"
-articleDate: "2027-02-23"
-status: "ready, not posted (article is a draft; post only after the owner approves and the article is live)"
+articleDate: "2026-12-06"
+status: "ready, not posted (article staged for Dec 6, 2026 in an unmerged PR; posting needs the owner's OK)"
 ---
 
 # X hook: transformers-g1-optimus-prime-1984-value

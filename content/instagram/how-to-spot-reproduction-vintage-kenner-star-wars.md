@@ -2,8 +2,8 @@
 slug: "how-to-spot-reproduction-vintage-kenner-star-wars"
 url: "https://satoshifinds.org/blog/how-to-spot-reproduction-vintage-kenner-star-wars"
 article: "content/blog/how-to-spot-reproduction-vintage-kenner-star-wars.md"
-articleDate: "2027-03-03"
-status: "ready, not posted (article is a draft; post only after the owner approves and the article is live)"
+articleDate: "2026-12-27"
+status: "ready, not posted (article staged for Dec 27, 2026 in an unmerged PR; posting needs the owner's OK)"
 ---
 
 # Instagram pack: how-to-spot-reproduction-vintage-kenner-star-wars

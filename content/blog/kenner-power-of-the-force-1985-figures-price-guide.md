@@ -2,10 +2,10 @@
 title: "Kenner Power of the Force (1985) figures price guide: Yak Face, Anakin and the coins"
 description: "Dated LCG Auctions results for carded 1985 Kenner Star Wars Power of the Force figures, from $66 to $22,206: why Yak Face and Anakin lead, what an AFA 85 figure sells for, and what the coins and clear bubbles do to the price."
 seoTitle: "Kenner Power of the Force 1985 Figures Price Guide (POTF)"
-seoDescription: "A carded POTF Yak Face in AFA 85 sold for $15,168 at LCG Auctions in March 2026. A Darth Vader in AFA 85 sold for $1,774. Dated results for the last Kenner figures."
-date: "2026-12-26"
+seoDescription: "A carded POTF Yak Face in AFA 85 sold for $15,168 at LCG Auctions in March 2026; a Darth Vader in AFA 85, $1,774. Dated 1985 Kenner results."
+date: "2026-12-19"
 author: "Satoshi"
-draft: true
+draft: false
 category: "other"
 tags: ["Star Wars", "Vintage toys", "Kenner", "Price guide", "Action figures", "Auction results"]
 keywords: ["power of the force figures value", "kenner potf 1985 price guide", "yak face figure value", "potf anakin skywalker value", "92 back star wars", "potf coin"]
@@ -15,6 +15,16 @@ heroImage: "/images/blog/kenner-power-of-the-force-1985-figures-price-guide/potf
 heroAlt: "Bar chart of LCG Auctions sold prices for carded 1985 Kenner Power of the Force figures: Yak Face AFA 85 $22,206 (June 2022) and $15,168 (March 2026), Anakin Skywalker AFA 80 $12,860 (October 2021), Yak Face UKG 80 $5,009, AT-AT Driver AFA 75 $4,903, Anakin Skywalker with no grade listed $3,763, Gamorrean Guard AFA 70 $3,044, Nikto with Warok coin $2,827 (all October 2024)."
 ---
 **Short version.** *The Power of the Force* (POTF) was the last line of Kenner's original Star Wars figures. Each figure came with a metal **collector's coin**. Wikipedia says Kenner released **15 new figures** with coins in 1985 before ending the line that year. Today, carded POTF figures sell mostly between **$300 and $1,800** in AFA 85 at LCG Auctions. Two figures are far above the rest: **Yak Face**, which sold for **$15,168** in AFA 85 in March 2026, and **Anakin Skywalker**, which sold for **$12,860** in AFA 80 in 2021. Every price below is a dated auction result, not a valuation of your figure.
+
+A carded Power of the Force-era Yak Face, as Hake's posted it in November 2026:
+
+```x-post
+url: https://x.com/HakesAuctions/status/2121241899004522801
+author: Hake's Auctions
+handle: HakesAuctions
+date: 2026-11-13
+text: Oh, Canada! This Kenner Canada Yak Face 92-back, AFA 90Y sold at Hake’s for $23,400.
+```
 
 ## What was Power of the Force?
 

@@ -2,8 +2,8 @@
 slug: "one-piece-romance-dawn-set-list"
 url: "https://satoshifinds.org/blog/one-piece-romance-dawn-set-list"
 article: "content/blog/one-piece-romance-dawn-set-list.md"
-articleDate: "2027-01-16"
-status: "ready, not posted (article is a draft; post only after the owner approves and the article is live)"
+articleDate: "2026-12-28"
+status: "ready, not posted (article staged for Dec 28, 2026 in an unmerged PR; posting needs the owner's OK)"
 ---
 
 # Instagram pack: one-piece-romance-dawn-set-list

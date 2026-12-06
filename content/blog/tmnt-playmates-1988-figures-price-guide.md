@@ -2,10 +2,10 @@
 title: "Playmates TMNT 1988 figures price guide: the first ten, what carded copies sell for, and what really dates a first production"
 description: "A price guide to the ten original 1988 Playmates Teenage Mutant Ninja Turtles figures: dated eBay medians for carded copies, graded sales, and why 10-back cards, soft heads and fan club flyers don't prove a first production on their own."
 seoTitle: "1988 Playmates TMNT Figures Price Guide (2026 Prices)"
-seoDescription: "1988 Playmates TMNT figures: carded copies sold for $53 (April) to $275 (Rocksteady) on eBay in 2026. What 10-back, soft head and fan club flyer really mean."
-date: "2026-12-09"
+seoDescription: "1988 Playmates TMNT figures: carded copies sold for $53 (April) to $275 (Rocksteady) on eBay in 2026. What 10-back and soft head really mean."
+date: "2026-12-10"
 author: "Satoshi"
-draft: true
+draft: false
 category: "other"
 tags: ["TMNT", "Playmates", "Vintage toys", "Action figures", "Price guide"]
 keywords: ["tmnt playmates 1988 figures price guide", "1988 tmnt figures value", "vintage tmnt figures worth", "tmnt 10 back value", "soft head tmnt figure"]

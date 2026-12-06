@@ -2,8 +2,8 @@
 slug: "base-set-venusaur-15-102-value"
 url: "https://satoshifinds.org/blog/base-set-venusaur-15-102-value"
 article: "content/blog/base-set-venusaur-15-102-value.md"
-articleDate: "2027-02-24"
-status: "ready, not posted (article is a draft; post only after the owner approves and the article is live)"
+articleDate: "2026-12-25"
+status: "ready, not posted (article staged for Dec 25, 2026 in an unmerged PR; posting needs the owner's OK)"
 ---
 
 # X hook: base-set-venusaur-15-102-value
