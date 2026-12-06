@@ -12,7 +12,7 @@ keywords: ["japanese vs english one piece cards", "japanese one piece cards valu
 shareStat: "29% to 74%"
 shareStatLabel: "What a PSA 10 Japanese copy sold for as a share of the English PSA 10, across six One Piece chase cards (eBay medians, to December 4, 2026)."
 heroImage: "/images/blog/japanese-vs-english-one-piece-cards/one-piece-psa-10-english-vs-japanese.png"
-heroAlt: "Bar chart of median PSA 10 eBay sold prices, English vs Japanese, to December 4, 2026: Gol D. Roger OP09-118 $17,000 vs $5,649; Luffy OP05-119 $15,000 vs $6,300; Shanks OP01-120 $4,863 vs $1,404; Zoro OP06-118 $3,831 vs $2,055; Ace OP02-013 $2,476 vs $1,201; Rayleigh OP08-118 $750 vs $553."
+heroAlt: "Bar chart of median PSA 10 eBay sold prices, English vs Japanese, to December 4, 2026: Gol.D.Roger OP09-118 Super Parallel $17,000 vs $5,649; Luffy OP05-119 $15,000 vs $6,300; Shanks OP01-120 $4,863 vs $1,404; Zoro OP06-118 $3,831 vs $2,055; Ace OP02-013 $2,476 vs $1,201; Rayleigh OP08-118 $750 vs $553."
 ---
 **Short version.** Japanese and English One Piece cards share artwork and card numbers, but they trade as **separate markets**, and the English copy has sold for more on every chase card we checked. The gap is **widest in PSA 10**: on eBay to December 4, 2026, a PSA 10 Japanese copy sold for between **29%** (Shanks OP01-120 manga rare) and **74%** (Rayleigh OP08-118) of the English PSA 10. Ungraded, the gap was smaller, **52% to 89%** on the three cards with enough sales. We can measure the gap; we cannot prove its cause. If you want the art, Japanese is the cheaper way in; if you want the card most English-speaking buyers are bidding on, it is the English one.
 
@@ -27,11 +27,11 @@ This guide compares **graded and later-set** cards. For the Romance Dawn cards u
 
 ## Japanese vs English One Piece cards in PSA 10
 
-![Bar chart of median PSA 10 eBay sold prices, English vs Japanese, to December 4, 2026: Gol D. Roger OP09-118 $17,000 vs $5,649; Luffy OP05-119 $15,000 vs $6,300; Shanks OP01-120 $4,863 vs $1,404; Zoro OP06-118 $3,831 vs $2,055; Ace OP02-013 $2,476 vs $1,201; Rayleigh OP08-118 $750 vs $553.](/images/blog/japanese-vs-english-one-piece-cards/one-piece-psa-10-english-vs-japanese.svg)
+![Bar chart of median PSA 10 eBay sold prices, English vs Japanese, to December 4, 2026: Gol.D.Roger OP09-118 Super Parallel $17,000 vs $5,649; Luffy OP05-119 $15,000 vs $6,300; Shanks OP01-120 $4,863 vs $1,404; Zoro OP06-118 $3,831 vs $2,055; Ace OP02-013 $2,476 vs $1,201; Rayleigh OP08-118 $750 vs $553.](/images/blog/japanese-vs-english-one-piece-cards/one-piece-psa-10-english-vs-japanese.svg)
 
 | Card (PSA 10) | English | Japanese | Japanese as % of English |
 | --- | --- | --- | --- |
-| Gol D. Roger manga OP09-118 | **$17,000** (Oct 6–Nov 8) | **$5,649** (Oct 21–Nov 26) | 33% |
+| Gol.D.Roger OP09-118 Super Parallel ("gold manga") | **$17,000** (Oct 6–Nov 8) | **$5,649** (Oct 21–Nov 26) | 33% |
 | Monkey.D.Luffy manga OP05-119 | **$15,000** (Nov 3–7) | **$6,299.99** (Sep 3–Nov 23) | 42% |
 | Shanks manga OP01-120 | **$4,862.74** (Oct 29–Nov 24) | **$1,404.02** (Oct 25–Nov 14) | 29% |
 | Roronoa Zoro manga OP06-118 | **$3,830.61** (Nov 11–26) | **$2,055** (Oct 19–Dec 1) | 54% |
@@ -90,3 +90,5 @@ caption: TCG Monkey on English vs Japanese One Piece cards. Prices in any video 
 2. [Bandai, One Piece Card Game (English), products list](https://en.onepiece-cardgame.com/products/?page=18). English release December 2, 2022. Read December 4, 2026.
 3. PriceCharting, English card pages (eBay sold rows): [Roger OP09-118](https://www.pricecharting.com/game/one-piece-emperors-in-the-new-world/goldroger-manga-op09-118), [Luffy OP05-119](https://www.pricecharting.com/game/one-piece-awakening-of-the-new-era/monkeydluffy-alternate-art-manga-op05-119), [Luffy OP05-119 PRB-01](https://www.pricecharting.com/game/one-piece-awakening-of-the-new-era/monkeydluffy-manga-prb01-op05-119), [Shanks OP01-120](https://www.pricecharting.com/game/one-piece-romance-dawn/shanks-manga-alternate-art-op01-120), [Zoro OP06-118](https://www.pricecharting.com/game/one-piece-wings-of-the-captain/roronoa-zoro-alternate-art-manga-op06-118), [Ace OP02-013](https://www.pricecharting.com/game/one-piece-paramount-war/portgasdace-manga-op02-013), [Rayleigh OP08-118](https://www.pricecharting.com/game/one-piece-two-legends/silvers-rayleigh-manga-op08-118). Read December 4, 2026.
 4. PriceCharting, Japanese card pages (eBay sold rows): [Roger OP09-118](https://www.pricecharting.com/game/one-piece-japanese-emperors-in-the-new-world/goldroger-manga-op09-118), [Luffy OP05-119](https://www.pricecharting.com/game/one-piece-japanese-awakening-of-the-new-era/monkeydluffy-alternate-art-manga-op05-119), [Shanks OP01-120](https://www.pricecharting.com/game/one-piece-japanese-romance-dawn/shanks-manga-alternate-art-op01-120), [Zoro OP06-118](https://www.pricecharting.com/game/one-piece-japanese-wings-of-the-captain/roronoa-zoro-alternate-art-manga-op06-118), [Ace OP02-013](https://www.pricecharting.com/game/one-piece-japanese-paramount-war/portgasdace-manga-op02-013), [Rayleigh OP08-118](https://www.pricecharting.com/game/one-piece-japanese-two-legends/silvers-rayleigh-manga-op08-118). Read December 4, 2026.
+5. [ONE PIECE Card Game official card list, OP09-118](https://en.onepiece-cardgame.com/cardlist/?freewords=OP09-118&search=true) (Bandai). Gol.D.Roger: three SEC entries from OP-09 and one SP CARD entry from OP-13. Read December 5, 2026.
+6. [ONE PIECE Card Game Asia, OP-09 Emperors in the New World product page](https://asia-en.onepiece-cardgame.com/products/boosters/op09.php) (Bandai). "The super parallel rare card with a stunning golden effect will also make its debut!" Read December 5, 2026.

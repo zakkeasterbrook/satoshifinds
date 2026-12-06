@@ -13,7 +13,7 @@ status: "ready, not posted (article is a draft; post only after the owner approv
 ```
 Same One Piece card. Same PSA 10. Very different price. 🏴‍☠️
 
-Gol D. Roger manga OP09-118, PSA 10:
+Gol.D.Roger OP09-118 Super Parallel (the "gold manga"), PSA 10:
 English: $17,000
 Japanese: $5,649
 
@@ -43,7 +43,7 @@ No official card art, box art or scraped auction photos unless IMAGE-REQUESTS.md
 ## Optional Reel (30 seconds)
 
 - **0–3s** (text): "Same card. Same grade. Three times the price."
-- **3–15s** VO: "A PSA 10 English Gol D. Roger manga rare sold for about seventeen thousand dollars. The Japanese one, about fifty-six hundred."
+- **3–15s** VO: "A PSA 10 English Gol D. Roger Super Parallel, the gold manga card, sold for about seventeen thousand dollars. The Japanese one, about fifty-six hundred."
 - **15–25s** VO: "Ungraded, the gap is smaller. Grading widens it."
 - **25–30s** VO: "Which version to collect, at Satoshi Finds. Link in bio."
 - Visuals: our charts and text slides only.

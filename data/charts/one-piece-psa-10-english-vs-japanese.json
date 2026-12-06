@@ -8,12 +8,12 @@
  "unit": "usd",
  "bars": [
   {
-   "label": "Gol D. Roger OP09-118",
+   "label": "Gol.D.Roger OP09-118",
    "sublabel": "English",
    "value": 17000
   },
   {
-   "label": "Gol D. Roger OP09-118",
+   "label": "Gol.D.Roger OP09-118",
    "sublabel": "Japanese",
    "value": 5649,
    "highlight": true
@@ -76,7 +76,7 @@
  ],
  "source": "Source: eBay sold rows on PriceCharting card pages, read Dec 4, 2026.",
  "note": "All manga rares; all sales 2026. Japanese bars highlighted.",
- "alt": "Bar chart of median PSA 10 eBay sold prices, English vs Japanese, to December 4, 2026: Gol D. Roger OP09-118 $17,000 vs $5,649; Luffy OP05-119 $15,000 vs $6,300; Shanks OP01-120 $4,863 vs $1,404; Zoro OP06-118 $3,831 vs $2,055; Ace OP02-013 $2,476 vs $1,201; Rayleigh OP08-118 $750 vs $553.",
+ "alt": "Bar chart of median PSA 10 eBay sold prices, English vs Japanese, to December 4, 2026: Gol.D.Roger OP09-118 Super Parallel $17,000 vs $5,649; Luffy OP05-119 $15,000 vs $6,300; Shanks OP01-120 $4,863 vs $1,404; Zoro OP06-118 $3,831 vs $2,055; Ace OP02-013 $2,476 vs $1,201; Rayleigh OP08-118 $750 vs $553.",
  "caption": "Original chart by Satoshi Finds, drawn from the dated eBay sold rows described in this article.",
  "data_sources": [
   "https://www.pricecharting.com/game/one-piece-emperors-in-the-new-world/goldroger-manga-op09-118",
