@@ -56,11 +56,14 @@ export function renderedEbayHrefs(
 export const TCGPLAYER_AFFILIATE_BASE: "https://partner.tcgplayer.com/yZYLab";
 export const TCGPLAYER_SEARCH_URL: "https://www.tcgplayer.com/search/all/product";
 export const EBAY_STOREFRONT_URL: "https://www.ebay.com/inf/satoshifinds";
+export const AMAZON_TAG: "satoshifinds-20";
+export const AMAZON_ASIN_PATTERN: RegExp;
+export const AMAZON_ASSOCIATE_DISCLOSURE: "As an Amazon Associate I earn from qualifying purchases.";
 export const CLICK_SOURCE_STORAGE_KEY: "satoshifinds:click_source:v1";
 export const CLICK_SOURCES: readonly ["x", "ig", "fb", "organic", "direct"];
 
 export type ClickSource = (typeof CLICK_SOURCES)[number];
-export type AffiliateRetailer = "ebay" | "tcgplayer";
+export type AffiliateRetailer = "ebay" | "tcgplayer" | "amazon";
 export type AffiliateTags = { slug?: string; position?: string };
 
 export function normalizeAffiliateToken(value: unknown, max?: number): string;
@@ -74,6 +77,8 @@ export function resolveClickSource(input?: {
 export function numberedPosition(base: string, index: number): string;
 export function tcgplayerCanonicalUrl(target: string): string;
 export function tcgplayerSearchUrl(query: string): string;
+export function normalizeAmazonAsin(value: unknown): string;
+export function buildAmazonLink(asin: string): AffiliateLinkResult & { asin: string };
 export function buildTcgplayerLink(targetUrl?: string, tags?: AffiliateTags, env?: AffiliateEnv): AffiliateLinkResult & { slug: string; position: string };
 export function withAffiliateTags(result: AffiliateLinkResult, tags?: AffiliateTags): AffiliateLinkResult & { slug: string; position: string };
 export function affiliateLinkAttrs(input: {

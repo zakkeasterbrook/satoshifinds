@@ -85,7 +85,7 @@ export function growthEventForInteraction(input: GrowthInteraction): { name: str
 /** Curated events never contain email addresses, tool inputs or search terms. */
 function trackAffiliateClick(link: HTMLAnchorElement) {
   const retailer = link.getAttribute("data-affiliate");
-  if (retailer !== "ebay" && retailer !== "tcgplayer") return;
+  if (retailer !== "ebay" && retailer !== "tcgplayer" && retailer !== "amazon") return;
   let clickSource = "direct";
   try {
     clickSource = resolveClickSource({

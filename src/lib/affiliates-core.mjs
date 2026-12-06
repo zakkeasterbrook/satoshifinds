@@ -65,6 +65,10 @@ export function normalizeProgramKey(value) {
 export const TCGPLAYER_AFFILIATE_BASE = "https://partner.tcgplayer.com/yZYLab";
 export const TCGPLAYER_SEARCH_URL = "https://www.tcgplayer.com/search/all/product";
 export const EBAY_STOREFRONT_URL = "https://www.ebay.com/inf/satoshifinds";
+/** Associates tag. Do not ship until CEO confirms it. */
+export const AMAZON_TAG = "satoshifinds-20";
+export const AMAZON_ASIN_PATTERN = /^[A-Z0-9]{10}$/;
+export const AMAZON_ASSOCIATE_DISCLOSURE = "As an Amazon Associate I earn from qualifying purchases.";
 export const CLICK_SOURCE_STORAGE_KEY = "satoshifinds:click_source:v1";
 export const CLICK_SOURCES = ["x", "ig", "fb", "organic", "direct"];
 
@@ -75,7 +79,11 @@ export function programId(program, env = process.env) {
   if (value) return value;
   // TCGplayer is approved on Impact; the vanity base is a config constant so
   // production does not depend on a new Vercel env var.
-  return program === "tcgplayer" ? TCGPLAYER_AFFILIATE_BASE : "";
+  if (program === "tcgplayer") return TCGPLAYER_AFFILIATE_BASE;
+  // Amazon Associates tag is also a config constant. The program stays
+  // unapproved by default until CEO confirms the tag (see docs/AMAZON.md).
+  if (program === "amazon") return AMAZON_TAG;
+  return "";
 }
 
 const TRUTHY = new Set(["true", "1", "yes", "on"]);
@@ -291,6 +299,30 @@ export function tcgplayerCanonicalUrl(target) {
   return "";
 }
 
+export function normalizeAmazonAsin(value) {
+  const asin = clean(value).toUpperCase();
+  return AMAZON_ASIN_PATTERN.test(asin) ? asin : "";
+}
+
+/**
+ * Tagged Amazon product URL: https://www.amazon.com/dp/<ASIN>?tag=<AMAZON_TAG>.
+ * Throws if the ASIN is missing or not 10 alphanumeric characters.
+ */
+export function buildAmazonLink(asin) {
+  const id = normalizeAmazonAsin(asin);
+  if (!id) {
+    throw new Error(`Amazon ASIN must be 10 characters (A-Z and 0-9). Received: ${clean(asin) || "(empty)"}`);
+  }
+  const href = appendParams(`https://www.amazon.com/dp/${id}`, { tag: AMAZON_TAG });
+  return {
+    href,
+    affiliate: true,
+    program: "amazon",
+    rel: AFFILIATE_REL,
+    asin: id,
+  };
+}
+
 export function tcgplayerSearchUrl(query) {
   const q = clean(query).replace(/\s+/g, " ");
   const url = new URL(TCGPLAYER_SEARCH_URL);
@@ -343,8 +375,9 @@ export function withAffiliateTags(result, tags = {}) {
 }
 
 export function affiliateLinkAttrs({ retailer, item, position, slug } = {}) {
+  const allowed = retailer === "tcgplayer" || retailer === "amazon" || retailer === "ebay" ? retailer : "ebay";
   const attrs = {
-    "data-affiliate": retailer === "tcgplayer" ? "tcgplayer" : "ebay",
+    "data-affiliate": allowed,
     "data-affiliate-item": String(item || "").slice(0, 160),
     "data-affiliate-position": normalizeAffiliateToken(position),
   };

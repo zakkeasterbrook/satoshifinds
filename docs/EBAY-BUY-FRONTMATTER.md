@@ -42,6 +42,9 @@ ebayBuy:
 | `replace` | No | When `true`, only `buttons` are shown; article tokens are ignored. |
 | `off` or `ebayBuy: false` | No | Forces the feature off even if the article has tokens. |
 
+| `productType` | No | `sealed`, `book`, or `display` only. Required before an Amazon button can appear. Never set this on a single-card guide. |
+| `amazonAsin` | No | 10-character Amazon ASIN for the featured product. Requires `productType`. See [AMAZON.md](./AMAZON.md). |
+
 Do not add any other keys under `ebayBuy`. A typo fails `npm run check` / `npm run test:content` / the build.
 
 ## How “Shop this grade” builds a query
@@ -70,3 +73,7 @@ To add this to another guide, copy one of those blocks, swap in tighter queries 
 The same box also shows a **Buy on TCGplayer** button beside each **Buy on eBay** button. Links go through the Impact vanity base documented in [TCGPLAYER.md](./TCGPLAYER.md). Optional `ebayBuy.tcgplayerUrl` or `ebayBuy.tcgplayerProductId` (or the same keys on `buttons[]`) map to an exact product page; otherwise the button searches TCGplayer for the card name / eBay query.
 
 eBay Partner Network `customid` is now `<page-slug>-<position>` (for example `umbreon-vmax-alt-art-215-203-value-hero`), not `blog-<slug>-active`. The slug and position are the same values sent on the GA4 `affiliate_click` event and on TCGplayer `subId1` / `subId2`. See the placement table in `docs/TCGPLAYER.md` and the pull request body.
+
+## Buy on Amazon (hold: tag unverified)
+
+A **Buy on Amazon** button appears beside eBay and TCGplayer only when `productType` is `sealed`, `book`, or `display` and `amazonAsin` is set. It never appears on single cards. Do not merge Amazon work until CEO confirms the tag `satoshifinds-20`. Details, disclosure copy, and click tags are in [AMAZON.md](./AMAZON.md).
