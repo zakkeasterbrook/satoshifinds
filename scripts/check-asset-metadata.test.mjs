@@ -94,3 +94,16 @@ function buildJpegWithGps() {
     Buffer.from([0xff, 0xd9]),
   ]);
 }
+
+test("allows the archived Satoshi Finds PDF Author byline", () => {
+  const body = "%PDF-1.4\n1 0 obj\n<< /Author (satoshi | @satoshifinds) /Title (Test) >>\nendobj\ntrailer\n<< /Root 1 0 R >>\n%%EOF\n";
+  const hits = inspectBuffer(Buffer.from(body, "latin1"), "book.pdf");
+  assert.deepEqual(hits, []);
+});
+
+test("flags a non-brand PDF Author without printing the value", () => {
+  const body = "%PDF-1.4\n1 0 obj\n<< /Author (Example Person) >>\nendobj\n%%EOF\n";
+  const hits = inspectBuffer(Buffer.from(body, "latin1"), "other.pdf");
+  assert.ok(hits.some((h) => h.kind === "author/creator/artist metadata"));
+  assert.equal(/Example Person/.test(JSON.stringify(hits)), false);
+});

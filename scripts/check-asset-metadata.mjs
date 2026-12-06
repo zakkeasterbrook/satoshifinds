@@ -22,7 +22,9 @@ const AUTHOR_XML_RE = /<(?:dc:creator|pdf:Author|photoshop:AuthorsPosition|tiff:
 const AUTHOR_FIELD_RE = /\b(artist|author|authors|xpauthor|ownername|by-line|byline|dc:creator|pdf:author)\b/i;
 
 // Brand values that may remain on PDFs we produced ourselves.
-const ALLOWED_AUTHOR = /^(Satoshi|Satoshi Finds(?:\s*·\s*@satoshifinds)?)$/i;
+// Brand bylines we stamp on our own PDFs. Includes the archived One Piece book
+// Author "satoshi | @satoshifinds" (byte-identical download; do not rewrite).
+const ALLOWED_AUTHOR = /^(Satoshi|Satoshi Finds(?:\s*·\s*@satoshifinds)?|satoshi\s*\|\s*@satoshifinds)$/i;
 
 const GPS_EXIF_TAGS = new Set([
   0x0001, 0x0002, 0x0003, 0x0004, 0x0005, 0x0006, 0x0011, 0x0013, 0x0014, 0x0016, 0x0017, 0x001d, 0x001e,
