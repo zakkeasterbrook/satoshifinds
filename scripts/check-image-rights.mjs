@@ -13,6 +13,8 @@ import {
   auctionCreditedCountProblems,
   isOfficialPokemonTcgImageSrc,
   isRemoteOfficialCardFile,
+  officialProductPageProblems,
+  officialProductUseProblems,
 } from "../src/lib/image-ledger.mjs";
 
 const failures = [];
@@ -64,14 +66,20 @@ if (fs.existsSync(blogDir)) {
         if (!official || official.kind !== "official-card-image") {
           failures.push(`${name}: embeds remote image ${ref}. Download a licensed copy instead (no hotlinking).`);
         }
-      } else if (!lookup(ref)) {
-        failures.push(`${name}: embeds ${ref} which is not in the image ledger.`);
+      } else {
+        const entry = lookup(ref);
+        if (!entry) failures.push(`${name}: embeds ${ref} which is not in the image ledger.`);
+        else if (entry.kind === "official-product-render") failures.push(...officialProductUseProblems(entry, name));
       }
     }
     for (const gallery of src.matchAll(/^```photo-gallery\s*\n([\s\S]*?)^```\s*$/gm)) {
       const files = gallery[1].match(/^files:\s*(.+)$/m)?.[1].split(/[,\s]+/).filter(Boolean) || [];
       if (!files.length) failures.push(`${name}: photo-gallery needs ledgered files.`);
-      for (const file of files) if (!lookup(file)) failures.push(`${name}: photo-gallery image ${file} is not in the image ledger.`);
+      for (const file of files) {
+        const entry = lookup(file);
+        if (!entry) failures.push(`${name}: photo-gallery image ${file} is not in the image ledger.`);
+        else if (entry.kind === "official-product-render") failures.push(...officialProductUseProblems(entry, name));
+      }
     }
     const hero = src.match(/^heroImage:\s*["']?([^"'\n]+)/m);
     if (hero) {
@@ -79,8 +87,22 @@ if (fs.existsSync(blogDir)) {
       const entry = lookup(heroRef);
       if (heroRef.startsWith("/images/blog/") && !entry) failures.push(`${name}: heroImage ${heroRef} is not in the image ledger.`);
       if (entry?.kind === "official-card-image") failures.push(`${name}: heroImage ${heroRef} is an official-card-image. Official card art is only for identifying the card discussed, never the hero.`);
+      if (entry?.kind === "official-product-render") failures.push(...officialProductUseProblems(entry, name));
     }
   }
+}
+
+// official-product-render must be attached to the post whose frontmatter product matches exactly.
+const postSource = new Map();
+if (fs.existsSync(blogDir)) {
+  for (const name of fs.readdirSync(blogDir).filter((n) => /\.(md|mdx)$/i.test(n))) {
+    postSource.set(name.replace(/\.(md|mdx)$/i, ""), fs.readFileSync(path.join(blogDir, name), "utf8"));
+  }
+}
+for (const e of ledger.images) {
+  if (e.kind !== "official-product-render") continue;
+  const slug = e.post && String(e.post).trim();
+  failures.push(...officialProductPageProblems(e, slug && postSource.has(slug) ? postSource.get(slug) : null));
 }
 
 if (failures.length) {

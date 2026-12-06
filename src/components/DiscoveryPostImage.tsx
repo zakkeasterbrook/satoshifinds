@@ -80,7 +80,7 @@ export default function DiscoveryPostImage({
               : image.license}
             . Resized{cropPreview ? " and cropped for this preview" : ""}.
           </>
-        ) : image.kind === "auction-credited" || image.kind === "official-card-image" || image.kind === "collector-submission" ? (
+        ) : image.kind === "auction-credited" || image.kind === "official-card-image" || image.kind === "collector-submission" || image.kind === "official-product-render" ? (
           <LedgerCaption entry={{ kind: image.kind, caption: image.caption || "", credit: image.credit, house: image.house, lot_url: image.lot_url }} />
         ) : image.caption || `Original image by ${image.author || "Satoshi Finds"}.`}
       </figcaption>
