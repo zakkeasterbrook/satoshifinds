@@ -1,0 +1,32 @@
+{
+ "post": "pokemon-snap-cards-value",
+ "name": "snap-trainers-pikachu-by-grade",
+ "type": "bar",
+ "title": "Trainers Magazine Snap Pikachu by grade",
+ "subtitle": "Median of the sales PriceCharting lists (eBay). PSA 10 is a single sale.",
+ "unit": "usd",
+ "bars": [
+  {
+   "label": "Raw",
+   "sublabel": "Oct 16 to Nov 18, 2026",
+   "value": 329.99
+  },
+  {
+   "label": "PSA 9",
+   "sublabel": "Sep 5 to Oct 26, 2026",
+   "value": 2600,
+   "highlight": true
+  },
+  {
+   "label": "PSA 10",
+   "sublabel": "One sale, Feb 10, 2025",
+   "value": 5100.01
+  }
+ ],
+ "source": "Source: PriceCharting, Snap Pikachu #25 (Pokemon Japanese Promo), read Dec 4 and 5, 2026.",
+ "alt": "Bar chart of Trainers Magazine Snap Pikachu prices: raw median $329.99 (Oct 16 to Nov 18, 2026), PSA 9 median $2,600 (Sep 5 to Oct 26, 2026), PSA 10 one sale $5,100.01 (Feb 10, 2025).",
+ "caption": "Original chart by Satoshi Finds from the dated PriceCharting rows cited in this article.",
+ "data_sources": [
+  "https://www.pricecharting.com/game/pokemon-japanese-promo/snap-pikachu-25"
+ ]
+}
