@@ -1,0 +1,33 @@
+{
+ "post": "prismatic-evolutions-sealed-price-guide",
+ "name": "prismatic-etb-price-spread-dec-6",
+ "type": "bar",
+ "title": "Where 23 Prismatic Evolutions ETB sales landed",
+ "subtitle": "Single sealed ETBs, eBay sold rows dated Dec 5–6, 2026 on PriceCharting.",
+ "unit": "count",
+ "bars": [
+  {
+   "label": "Under $110",
+   "value": 1
+  },
+  {
+   "label": "$110 to $119.99",
+   "value": 7
+  },
+  {
+   "label": "$120 to $129.99",
+   "value": 11,
+   "highlight": true
+  },
+  {
+   "label": "$130 and up",
+   "value": 4
+  }
+ ],
+ "source": "Source: eBay sold rows on PriceCharting's Prismatic Evolutions Elite Trainer Box page, read December 6, 2026.",
+ "alt": "Bar chart counting 23 eBay sales of the sealed Prismatic Evolutions Elite Trainer Box, December 5 to 6, 2026: 1 under $110, 7 from $110 to $119.99, 11 from $120 to $129.99, 4 at $130 and up.",
+ "caption": "Original chart by Satoshi Finds, drawn from the dated sales listed in this article.",
+ "data_sources": [
+  "https://www.pricecharting.com/game/pokemon-prismatic-evolutions/elite-trainer-box"
+ ]
+}

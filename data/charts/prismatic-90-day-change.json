@@ -1,0 +1,28 @@
+{
+ "post": "prismatic-evolutions-sealed-price-guide",
+ "name": "prismatic-90-day-change",
+ "type": "bar",
+ "title": "How far Prismatic Evolutions sealed fell in 90 days",
+ "subtitle": "TickerMint's 90-day change in TCGplayer market price, as of Dec 5, 2026.",
+ "unit": "pct",
+ "bars": [
+  {
+   "label": "Booster Bundle",
+   "sublabel": "now $76.27",
+   "value": 16,
+   "highlight": true
+  },
+  {
+   "label": "Elite Trainer Box",
+   "sublabel": "now $128.21",
+   "value": 15
+  }
+ ],
+ "source": "Source: TickerMint, Holiday sealed report 2026, as of December 5, 2026 (tracker figures).",
+ "note": "Bars show the size of the drop.",
+ "alt": "Bar chart of 90-day drops in TCGplayer market price per TickerMint as of December 5, 2026: Booster Bundle down 16% (now $76.27), Elite Trainer Box down 15% (now $128.21).",
+ "caption": "Original chart by Satoshi Finds from TickerMint's published table.",
+ "data_sources": [
+  "https://tickermint.cards/data/holiday-sealed-2026"
+ ]
+}
