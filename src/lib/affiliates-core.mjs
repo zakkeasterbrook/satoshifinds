@@ -62,10 +62,20 @@ export function normalizeProgramKey(value) {
   return PROGRAM_KEYS.includes(key) ? key : null;
 }
 
+export const TCGPLAYER_AFFILIATE_BASE = "https://partner.tcgplayer.com/yZYLab";
+export const TCGPLAYER_SEARCH_URL = "https://www.tcgplayer.com/search/all/product";
+export const EBAY_STOREFRONT_URL = "https://www.ebay.com/inf/satoshifinds";
+export const CLICK_SOURCE_STORAGE_KEY = "satoshifinds:click_source:v1";
+export const CLICK_SOURCES = ["x", "ig", "fb", "organic", "direct"];
+
 export function programId(program, env = process.env) {
   const def = PROGRAMS[program];
   if (!def) return "";
-  return clean(env[def.envVar]);
+  const value = clean(env[def.envVar]);
+  if (value) return value;
+  // TCGplayer is approved on Impact; the vanity base is a config constant so
+  // production does not depend on a new Vercel env var.
+  return program === "tcgplayer" ? TCGPLAYER_AFFILIATE_BASE : "";
 }
 
 const TRUTHY = new Set(["true", "1", "yes", "on"]);
@@ -89,7 +99,7 @@ export function isProgramApproved(program, env = process.env) {
     .map((item) => item.trim().toLowerCase())
     .filter(Boolean);
   if (listed.includes(key)) return true;
-  return key === "ebay";
+  return key === "ebay" || key === "tcgplayer";
 }
 
 function isHttpsUrl(value) {
@@ -180,6 +190,174 @@ export function withEbayPlacement(result, placement) {
   return { ...result, href: url.href };
 }
 
+export function normalizeAffiliateToken(value, max = 80) {
+  return String(value || "")
+    .toLowerCase()
+    .replace(/[^a-z0-9]+/g, "-")
+    .replace(/^-|-$/g, "")
+    .slice(0, max);
+}
+
+/** Pathname -> page slug used in customid / subId1 and GA item tagging. */
+export function pageSlugFromPath(pathname) {
+  const path = String(pathname || "/").split(/[?#]/, 1)[0];
+  const parts = path.replace(/\/+$/, "").split("/").filter(Boolean);
+  if (!parts.length) return "home";
+  if (parts[0] === "blog" && parts[1]) return normalizeAffiliateToken(parts[1]);
+  return normalizeAffiliateToken(parts.join("-"));
+}
+
+/**
+ * GA4 click_source (never named "source"): utm_source twitter/x -> x,
+ * instagram/ig -> ig, facebook/fb -> fb; any other utm_source -> organic;
+ * no utm + external referrer -> organic; else direct.
+ */
+export function mapClickSource({ utmSource, referrer } = {}) {
+  const source = String(utmSource || "").trim().toLowerCase();
+  if (source === "twitter" || source === "x") return "x";
+  if (source === "instagram" || source === "ig") return "ig";
+  if (source === "facebook" || source === "fb") return "fb";
+  if (source) return "organic";
+  const ref = String(referrer || "").trim();
+  if (!ref) return "direct";
+  try {
+    const host = new URL(ref).hostname.replace(/^www\./, "").toLowerCase();
+    if (!host || host === "satoshifinds.org" || host.endsWith(".satoshifinds.org")) return "direct";
+    return "organic";
+  } catch {
+    return "direct";
+  }
+}
+
+export function resolveClickSource({ search, referrer, storage } = {}) {
+  if (storage) {
+    try {
+      const stored = storage.getItem(CLICK_SOURCE_STORAGE_KEY);
+      if (CLICK_SOURCES.includes(stored)) return stored;
+    } catch {
+      // sessionStorage may be unavailable; still compute from this page load.
+    }
+  }
+  let utmSource = "";
+  try {
+    utmSource = new URLSearchParams(search || "").get("utm_source") || "";
+  } catch {
+    utmSource = "";
+  }
+  const value = mapClickSource({ utmSource, referrer });
+  if (storage) {
+    try {
+      storage.setItem(CLICK_SOURCE_STORAGE_KEY, value);
+    } catch {
+      // Honor the computed source for this event even if it cannot be persisted.
+    }
+  }
+  return value;
+}
+
+/** hero, hero-2, after-table, after-table-2, grade-1, ... */
+export function numberedPosition(base, index) {
+  const stem = normalizeAffiliateToken(base);
+  const n = Number(index) + 1;
+  if (!stem) return "";
+  return n <= 1 ? stem : `${stem}-${n}`;
+}
+
+/**
+ * Turn a pokemontcg.io redirector, a numeric product id, or a tcgplayer.com
+ * URL into a tcgplayer.com/product/<id> (or search) URL. Impact only deep-links
+ * reliably when u= is a tcgplayer.com URL, not prices.pokemontcg.io.
+ */
+export function tcgplayerCanonicalUrl(target) {
+  const raw = clean(target);
+  if (!raw) return "";
+  if (/^\d+$/.test(raw)) return `https://www.tcgplayer.com/product/${raw}`;
+  try {
+    const url = new URL(raw);
+    if (url.protocol !== "https:") return "";
+    const host = url.hostname.replace(/^www\./, "").toLowerCase();
+    if (host === "prices.pokemontcg.io") {
+      const match = url.pathname.match(/^\/tcgplayer\/(\d+)\/?$/i);
+      return match ? `https://www.tcgplayer.com/product/${match[1]}` : "";
+    }
+    if (host === "tcgplayer.com") {
+      const match = url.pathname.match(/^\/product\/(\d+)/i);
+      if (match) return `https://www.tcgplayer.com/product/${match[1]}`;
+      return url.toString();
+    }
+  } catch {
+    return "";
+  }
+  return "";
+}
+
+export function tcgplayerSearchUrl(query) {
+  const q = clean(query).replace(/\s+/g, " ");
+  const url = new URL(TCGPLAYER_SEARCH_URL);
+  if (q) url.searchParams.set("q", q);
+  return url.toString();
+}
+
+/**
+ * Impact vanity link: TCGPLAYER_AFFILIATE_BASE?u=<encoded target>&subId1=<slug>&subId2=<position>.
+ */
+export function buildTcgplayerLink(targetUrl, tags = {}, env = process.env) {
+  const canonical = tcgplayerCanonicalUrl(targetUrl);
+  let destination = canonical;
+  if (!destination && isHttpsUrl(targetUrl)) {
+    try {
+      const host = new URL(targetUrl).hostname.replace(/^www\./, "").toLowerCase();
+      if (host === "tcgplayer.com") destination = String(targetUrl);
+    } catch {
+      destination = "";
+    }
+  }
+  if (!destination) destination = PROGRAMS.tcgplayer.defaultUrl;
+  const approved = isProgramApproved("tcgplayer", env);
+  if (!approved) {
+    return { href: destination, affiliate: false, program: "tcgplayer", rel: "noopener", slug: "", position: "" };
+  }
+  return withAffiliateTags({
+    href: wrapTcgplayer(destination),
+    affiliate: true,
+    program: "tcgplayer",
+    rel: AFFILIATE_REL,
+  }, tags);
+}
+
+/** Stamp EPN customid=<slug>-<position> or TCGplayer subId1/subId2. */
+export function withAffiliateTags(result, tags = {}) {
+  const slug = normalizeAffiliateToken(tags.slug);
+  const position = normalizeAffiliateToken(tags.position);
+  if (!result || !result.affiliate || !slug || !position) {
+    return { ...result, slug: slug || "", position: position || "" };
+  }
+  const url = new URL(result.href);
+  if (result.program === "ebay") {
+    url.searchParams.set("customid", `${slug}-${position}`.slice(0, 160));
+  } else if (result.program === "tcgplayer") {
+    url.searchParams.set("subId1", slug);
+    url.searchParams.set("subId2", position);
+  }
+  return { ...result, href: url.href, slug, position };
+}
+
+export function affiliateLinkAttrs({ retailer, item, position, slug } = {}) {
+  const attrs = {
+    "data-affiliate": retailer === "tcgplayer" ? "tcgplayer" : "ebay",
+    "data-affiliate-item": String(item || "").slice(0, 160),
+    "data-affiliate-position": normalizeAffiliateToken(position),
+  };
+  const pageSlug = normalizeAffiliateToken(slug);
+  if (pageSlug) attrs["data-affiliate-slug"] = pageSlug;
+  return attrs;
+}
+
+export function ebayStorefrontLink(tags = {}, env = process.env) {
+  const result = buildAffiliateLink("ebay", EBAY_STOREFRONT_URL, env);
+  return withAffiliateTags(result, { slug: tags.slug, position: tags.position || "footer" });
+}
+
 function wrapEbay(destination, id) {
   return appendParams(destination, {
     mkcid: "1",
@@ -231,16 +409,9 @@ function wrapUltrapro(destination, id) {
   return appendParams(destination, { rfsn });
 }
 
-function wrapTcgplayer(destination, id) {
-  let base;
-  if (isHttpsUrl(id)) {
-    base = id;
-  } else if (id.includes("/c/")) {
-    base = id.startsWith("/") ? `https://tcgplayer.pxf.io${id}` : `https://tcgplayer.pxf.io/${id.replace(/^\/+/, "")}`;
-  } else {
-    base = `https://tcgplayer.pxf.io/c/${id}`;
-  }
-  return wrapTrackingBase(base, destination, "u");
+function wrapTcgplayer(destination) {
+  const canonical = tcgplayerCanonicalUrl(destination) || destination;
+  return wrapTrackingBase(TCGPLAYER_AFFILIATE_BASE, canonical, "u");
 }
 
 function wrapBuyee(destination, id) {
@@ -411,9 +582,26 @@ export function resolveAffiliatePlaceholders(markdown, options = {}) {
   const env = options.env ?? process.env;
   const source = options.source ?? "content";
   const placement = options.placement ?? "";
+  const slug = normalizeAffiliateToken(options.slug || "");
   const text = String(markdown ?? "");
   const urls = [];
   const errors = [];
+  const counters = { inline: 0, sold: 0 };
+
+  function tagPlaceholder(result, kind) {
+    if (slug) {
+      if (kind === "sold") counters.sold += 1;
+      else counters.inline += 1;
+      const position = kind === "sold"
+        ? (counters.sold === 1 ? "sold-comps" : `sold-comps-${counters.sold}`)
+        : `inline-${counters.inline}`;
+      return withAffiliateTags(result, { slug, position });
+    }
+    if (!placement) return result;
+    if (kind === "sold") return withEbayPlacement(result, `${placement}-sold`);
+    if (kind === "active") return withEbayPlacement(result, `${placement}-active`);
+    return withEbayPlacement(result, placement);
+  }
 
   const content = text.replace(PLACEHOLDER, (full, inner) => {
     const trimmed = String(inner).trim();
@@ -429,7 +617,7 @@ export function resolveAffiliatePlaceholders(markdown, options = {}) {
         return full;
       }
       try {
-        const result = withEbayPlacement(buildAffiliateLink(key, dest, env), placement);
+        const result = tagPlaceholder(buildAffiliateLink(key, dest, env), "active");
         if (result.affiliate) urls.push(result.href);
         return result.href;
       } catch (error) {
@@ -446,7 +634,7 @@ export function resolveAffiliatePlaceholders(markdown, options = {}) {
         errors.push(`${source}: ${full} is missing search terms. Use {{EBAY:search terms}}.`);
         return full;
       }
-      const result = withEbayPlacement(sold ? ebaySoldLink(query, env) : ebayLink(query, env), placement ? `${placement}-${sold ? "sold" : "active"}` : "");
+      const result = tagPlaceholder(sold ? ebaySoldLink(query, env) : ebayLink(query, env), sold ? "sold" : "active");
       if (result.affiliate) urls.push(result.href);
       return result.href;
     }

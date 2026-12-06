@@ -1,5 +1,6 @@
 import { Children, cloneElement, isValidElement, type ReactElement, type ReactNode } from "react";
-import { ebayBuyLink, isPriceByGradeTable, queryForGrade } from "../lib/ebay-buy.mjs";
+import { affiliateLinkAttrs } from "../lib/affiliates";
+import { ebayBuyLink, isPriceByGradeTable, queryForGrade, tcgplayerBuyLink } from "../lib/ebay-buy.mjs";
 import type { EbayBuyConfig } from "../lib/ebay-buy.mjs";
 import styles from "./GradeShopTable.module.css";
 
@@ -25,11 +26,15 @@ export default function GradeShopTable({
   children,
   config,
   placement,
+  slug,
 }: {
   children: ReactNode;
   config: EbayBuyConfig;
   placement: string;
+  slug?: string;
 }) {
+  const pageSlug = slug || placement.replace(/^blog-/, "");
+
   const sections = elementChildren(children);
   const thead = sections.find((child) => child.type === "thead");
   const tbody = sections.find((child) => child.type === "tbody");
@@ -56,14 +61,40 @@ export default function GradeShopTable({
     const cells = elementChildren(row.props.children);
     const grade = nodeText(cells[0]?.props?.children);
     const query = queryForGrade(config, grade);
-    const link = query ? ebayBuyLink(query, `${placement}-grade-${index + 1}`) : null;
+    const position = `grade-${index + 1}`;
+    const tags = { slug: pageSlug, position };
+    const link = query ? ebayBuyLink(query, tags) : null;
+    const tcg = query ? tcgplayerBuyLink({ label: grade, query }, tags, config) : null;
     const shopCell = (
       <td key="shop-grade-cell" className={styles.cell}>
         {link ? (
-          <a className={styles.link} href={link.href} target="_blank" rel={link.rel}>
-            Shop this grade
-            <span className="sr-only">{` ${grade} on eBay. Paid link.`}</span>
-          </a>
+          <>
+            <a
+              className={styles.link}
+              href={link.href}
+              target="_blank"
+              rel={link.rel}
+              {...affiliateLinkAttrs({ retailer: "ebay", item: query, position, slug: pageSlug })}
+            >
+              Shop this grade
+              <span className="sr-only">{` ${grade} on eBay. Paid link.`}</span>
+            </a>
+            {tcg ? (
+              <>
+                {" · "}
+                <a
+                  className={styles.link}
+                  href={tcg.href}
+                  target="_blank"
+                  rel={tcg.rel}
+                  {...affiliateLinkAttrs({ retailer: "tcgplayer", item: query, position, slug: pageSlug })}
+                >
+                  TCGplayer
+                  <span className="sr-only">{` ${grade} on TCGplayer. Paid link.`}</span>
+                </a>
+              </>
+            ) : null}
+          </>
         ) : null}
       </td>
     );
