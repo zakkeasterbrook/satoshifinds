@@ -1,125 +1,102 @@
 import type { Metadata } from "next";
 import Link from "next/link";
+import { preconnect } from "react-dom";
 import JsonLd from "../../components/JsonLd";
-import ProductPhoto from "../../components/ProductPhoto";
-import ShopExplorer from "../../components/ShopExplorer";
-import { buildAffiliateLink, ebayLink, withEbayPlacement } from "../../lib/affiliates";
+import { CategoryBlock, CategoryNav, PaidLinkNote, ShopNotes, ShopRow, StorefrontCard } from "../../components/ShopBlocks";
+import ShopFilters from "../../components/ShopFilters";
+import ShopSearch from "../../components/ShopSearch";
+import styles from "../../components/Shop.module.css";
+import { getVisibleBlogPostMeta } from "../../lib/blog";
 import { pageMetadata } from "../../lib/page-metadata";
-import { getProductPhoto, productPhotoLink, type ProductPhotoRecord } from "../../lib/product-photos";
-import { shopCategories, shopProducts, type ShopProduct } from "../../lib/shop-products";
-import { getShoppingPicks } from "../../lib/shopping-picks";
+import { getSectionListings, guideForSection, isShopLive, otherCategories, pokemonCategory, sectionAnchor, shopCategories, shopCategoryPath, shopDefaults, shopStorefront, SEARCHABLE } from "../../lib/shop";
 import { breadcrumbJsonLd, collectionPageJsonLd } from "../../lib/structured-data";
-import styles from "./shop.module.css";
 
-export const revalidate = 3600;
-const title = "Shop Pokémon Gifts & Card Supplies";
-const description = "Browse Pokémon gifts, binders, sleeves, card holders, grading supplies and One Piece picks. Compare product photos, related guides and current retailer offers.";
+// ISR: one cached Browse request per row (src/lib/shop.ts). Auctions near their end are
+// dropped on the server and hidden again in the browser at their end time.
+export const revalidate = 600;
 
-export const metadata: Metadata = pageMetadata({ title, description, path: "/shop" });
+const PATH = "/shop";
+const TITLE = "Shop rare cards and sealed product on eBay";
+const DESCRIPTION = "Live eBay listings for collectors: graded WOTC holos, sealed Pokémon boxes, modern chase cards, plus One Piece, sports, Magic, Yu-Gi-Oh and Lorcana.";
 
-function ShopProductCard({ product, photo }: { product: ShopProduct; photo?: ProductPhotoRecord }) {
-  const category = shopCategories.find((item) => item.id === product.category);
-  const comparison = withEbayPlacement(ebayLink(product.ebayQuery), `shop-search-${product.id}`);
-  const pick = product.shoppingPickId ? getShoppingPicks([product.shoppingPickId])[0] : undefined;
-  const amazon = pick ? buildAffiliateLink("amazon", pick.amazonUrl) : undefined;
+export const metadata: Metadata = pageMetadata({ title: TITLE, description: DESCRIPTION, path: PATH });
+
+export default async function ShopPage() {
+  const live = isShopLive();
+  const [pokemonRows, previews] = await Promise.all([
+    Promise.all(pokemonCategory.sections.map((section) => getSectionListings(pokemonCategory, section, shopDefaults.landingLimit))),
+    Promise.all(otherCategories.map((category) => getSectionListings(category, category.sections[0], shopDefaults.previewLimit))),
+  ]);
+  const anyListings = pokemonRows.some((rows) => rows.length > 0) || previews.some((rows) => rows.length > 0);
+  if (anyListings) preconnect("https://i.ebayimg.com");
+  const visible = new Set(getVisibleBlogPostMeta().map((post) => post.slug));
+  const guides = pokemonCategory.sections.map((section) => guideForSection(section, visible)).filter((guide): guide is NonNullable<typeof guide> => Boolean(guide));
 
   return (
-    <article className={styles.card} aria-labelledby={`shop-title-${product.id}`}>
-      <header className={styles.cardHeader}>
-        <p className={styles.category}>{category?.label}</p>
-        <h3 id={`shop-title-${product.id}`}>{product.name}</h3>
-        <p className={styles.purpose}>{product.summary}</p>
-      </header>
-      {photo ? <ProductPhoto id={product.id} name={product.name} placement="shop" className={styles.photo} compact showDisclosure={false} /> : null}
-      <div className={styles.cardActions}>
-        {!photo && product.officialPhotoUrl ? (
-          <a href={product.officialPhotoUrl} target="_blank" rel="noopener noreferrer" className={styles.guideLink}>
-            View the manufacturer’s product photos
-          </a>
-        ) : null}
-        <div className={styles.merchants}>
-          {!photo?.catalogSearchQuery && <a
-            href={comparison.href}
-            rel={comparison.rel}
-            target="_blank"
-            className={styles.comparison}
-            aria-label={`Compare eBay listings for ${product.name} (opens a new tab)`}
-            data-growth="product_search"
-            data-product-id={product.id}
-            data-placement="shop"
-          >{photo ? "Compare other eBay listings" : "Compare listings on eBay"}</a>}
-          {amazon && pick ? (
-            <a
-              href={amazon.href}
-              rel={amazon.rel}
-              target="_blank"
-              className={styles.amazon}
-              aria-label={`${pick.amazonLinkType === "product" ? "View" : "Search for"} ${pick.name} on Amazon (opens a new tab)`}
-              data-growth={pick.amazonLinkType === "product" ? "product_view" : "product_search"}
-              data-product-id={product.id}
-              data-placement="shop"
-            >{pick.amazonLinkType === "product" ? "View on Amazon" : "Search Amazon"}</a>
-          ) : null}
+    <main id="content" className="wrap">
+      <JsonLd
+        data={collectionPageJsonLd({
+          name: TITLE,
+          description: DESCRIPTION,
+          url: PATH,
+          items: [
+            ...pokemonCategory.sections.map((section) => ({ name: `Pokémon: ${section.title}`, url: `${PATH}#${sectionAnchor(pokemonCategory, section)}` })),
+            ...otherCategories.map((category) => ({ name: category.label, url: shopCategoryPath(category) })),
+          ],
+        })}
+      />
+      <JsonLd data={breadcrumbJsonLd([{ name: "Satoshi Finds", url: "/" }, { name: "Shop", url: PATH }])} />
+
+      <header className={styles.hero}>
+        <div>
+          <p className="kicker">THE SATOSHI FINDS SHOP</p>
+          <h1>Rare cards, <em>live on eBay.</em></h1>
+          <p className={styles.deck}>
+            Graded vintage, sealed boxes and modern chase cards, Pok&eacute;mon first, mostly $30 to $500. Cards and sealed product only: no sleeves, binders or cases.
+          </p>
+          <PaidLinkNote />
         </div>
-        <Link href={product.guideHref} className={styles.guideLink}>{product.guideLabel}<span aria-hidden="true"> →</span></Link>
-      </div>
-    </article>
-  );
-}
+        <div className={styles.heroAside}>
+          <h2>Search eBay for a card, set or grade</h2>
+          <ShopSearch options={SEARCHABLE.map(({ slug, label }) => ({ slug, label }))} live={live} />
+        </div>
+      </header>
 
-export default function ShopPage() {
-  const entries = shopProducts.flatMap((product) => {
-    const photo = getProductPhoto(product.id);
-    return photo || product.officialPhotoUrl ? [{ product, photo }] : [];
-  });
-  const hasEbayAffiliates = entries.some(({ product, photo }) =>
-    photo ? productPhotoLink(photo, "shop").affiliate : ebayLink(product.ebayQuery).affiliate);
-  const hasAmazonAffiliates = entries.some(({ product }) => {
-    if (!product.shoppingPickId) return false;
-    const pick = getShoppingPicks([product.shoppingPickId])[0];
-    return buildAffiliateLink("amazon", pick.amazonUrl).affiliate;
-  });
-  const items = entries.map(({ product, photo }) => ({
-    id: product.id,
-    category: product.category,
-    searchText: [product.name, product.summary, product.id, photo?.brand, photo?.model, photo?.variant].filter(Boolean).join(" "),
-    card: <ShopProductCard key={product.id} product={product} photo={photo} />,
-  }));
+      <CategoryNav categories={shopCategories} current="all" />
 
-  return (
-    <main id="content" className={styles.page}>
-      <JsonLd data={breadcrumbJsonLd([{ name: "Satoshi Finds", url: "/" }, { name: "Shop", url: "/shop" }])} />
-      <JsonLd data={collectionPageJsonLd({
-        name: title,
-        description,
-        url: "/shop",
-        items: entries.map(({ product, photo }) => ({ name: product.name, url: `/shop#shop-${product.id}`, image: photo?.src })),
-      })} />
-      <div className={`wrap ${styles.inner}`}>
-        <nav className={styles.breadcrumbs} aria-label="Breadcrumb"><Link href="/">Home</Link><span aria-hidden="true">/</span><span aria-current="page">Shop</span></nav>
-        <header className={styles.intro}>
-          <p className={styles.eyebrow}>THE COLLECTOR’S SHORTLIST</p>
-          <h1>Find what fits<br /><em>your collection.</em></h1>
-          <p className={styles.deck}>Games, gifts and card supplies from our guides. Choose a purpose, compare the product, and check the exact offer before you buy.</p>
-          <nav className={styles.contextLinks} aria-label="Help with your choice">
-            <Link href="/gifts">Find a Pokémon gift</Link>
-            <Link href="/buying-guides">Read the buying guides</Link>
-            <Link href="/tools/buying-cost">Work out the full cost</Link>
-          </nav>
-        </header>
-        <aside className={styles.shoppingNote} aria-label="About these shopping links">
-          <p>The label below each photo tells you whether it opens a product page, an individual offer or a search for the pictured model. Check the model, quantity, condition and delivery estimate on eBay.</p>
-          {hasEbayAffiliates || hasAmazonAffiliates ? (
-            <p className={styles.disclosure}>
-              {hasAmazonAffiliates ? "As an Amazon Associate I earn from qualifying purchases. " : ""}
-              {hasEbayAffiliates ? `We may ${hasAmazonAffiliates ? "also " : ""}earn a commission from purchases through eBay links. ` : ""}
-              <Link href="/affiliate-disclosure">Affiliate disclosure</Link>.
-            </p>
-          ) : null}
-          <p className={styles.photoNote}>Product photos load from eBay as you browse. <Link href="/privacy">Privacy details</Link>.</p>
-        </aside>
-        <ShopExplorer categories={shopCategories} items={items} />
-      </div>
+      <ShopFilters enabled={anyListings}>
+        <div className={styles.categoryHead}>
+          <p className={styles.eyebrow}>{pokemonCategory.eyebrow}</p>
+          <h2>Pok&eacute;mon</h2>
+          <p className={styles.rowIntro}>{pokemonCategory.intro} <Link className={styles.guideLink} href={shopCategoryPath(pokemonCategory)}>See every Pok&eacute;mon row →</Link></p>
+        </div>
+        {pokemonCategory.sections.map((section, index) => (
+          <ShopRow key={section.id} category={pokemonCategory} section={section} listings={pokemonRows[index]} guide={guideForSection(section, visible)} priority={index === 0} />
+        ))}
+
+        <section className={styles.beyond} aria-labelledby="beyond-title">
+          <p className={styles.eyebrow}>BEYOND POK&Eacute;MON</p>
+          <h2 id="beyond-title">More categories</h2>
+          <p className={styles.beyondIntro}>Each category has its own page with auctions ending soon, singles and sealed product.</p>
+          <CategoryNav categories={otherCategories} label="More shop categories" />
+          <div className={styles.blocks}>
+            {otherCategories.map((category, index) => <CategoryBlock key={category.slug} category={category} listings={previews[index]} />)}
+          </div>
+        </section>
+      </ShopFilters>
+
+      {guides.length > 0 && (
+        <section className={styles.guides} aria-labelledby="shop-guides-title">
+          <h2 id="shop-guides-title">Check prices before you buy</h2>
+          <ul>
+            {guides.map((guide) => <li key={guide.href}><Link href={guide.href}><span>Price guide</span>{guide.title}</Link></li>)}
+          </ul>
+        </section>
+      )}
+
+      <StorefrontCard {...shopStorefront} />
+      <ShopNotes />
+      <p className={styles.notes}>Looking for sleeves, binders or card holders? See our <Link href="/collector-supplies">collector supplies</Link> and <Link href="/buying-guides">buying guides</Link>.</p>
     </main>
   );
 }

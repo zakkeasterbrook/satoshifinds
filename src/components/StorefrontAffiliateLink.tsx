@@ -7,13 +7,14 @@ import { affiliateLinkAttrs, ebayStorefrontLink, pageSlugFromPath } from "../lib
 export default function StorefrontAffiliateLink({
   children,
   className,
+  position = "footer",
 }: {
   children: ReactNode;
   className?: string;
+  position?: string;
 }) {
   const pathname = usePathname() || "/";
   const slug = pageSlugFromPath(pathname);
-  const position = "footer";
   const link = ebayStorefrontLink({ slug, position });
   return (
     <a

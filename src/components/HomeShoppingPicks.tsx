@@ -27,7 +27,7 @@ export default function HomeShoppingPicks() {
     <section className={`wrap ${styles.section}`} id="shop-the-finds" aria-labelledby="home-shopping-title">
       <header className={styles.header}>
         <div><p className={styles.eyebrow}>SHOP THE FINDS</p><h2 id="home-shopping-title">Start with a useful find.</h2><p className={styles.intro}>A first game, a card album, or everyday protection. Compare the product, then use the guide to check the fit.</p></div>
-        <Link className={styles.browse} href="/shop">Browse all {shopProducts.length} collector picks</Link>
+        <Link className={styles.browse} href="/collector-supplies">Browse all {shopProducts.length} collector picks</Link>
       </header>
       {(hasAmazon || hasEbay) && <p className={styles.disclosure}>{hasAmazon ? "As an Amazon Associate I earn from qualifying purchases. " : ""}{hasEbay ? `We may ${hasAmazon ? "also " : ""}earn a commission through eBay links. ` : ""}<Link href="/affiliate-disclosure">How our links work</Link>.</p>}
       <p className={styles.swipe}>Swipe to explore the three picks, or browse the full selection.</p>

@@ -195,7 +195,7 @@ function SocialStartContent({ instagram = false }: { instagram?: boolean }) {
       </section>
 
       <nav className={styles.shopping} aria-label="Find a gift or collecting supply">
-        <Link href="/shop"><strong>Shop the finds</strong><span>Browse product photos, useful supplies and retailer comparisons.</span></Link>
+        <Link href="/shop"><strong>Shop the finds</strong><span>Live eBay listings of graded cards and sealed product, Pokémon first.</span></Link>
         <Link href="/gifts"><strong>Find a Pokémon gift</strong><span>Choose for a player, pack opener or favorite-character fan.</span></Link>
       </nav>
 
