@@ -8,7 +8,7 @@ import fs from "node:fs";
 import { pathToFileURL } from "node:url";
 import {
   EBAY_CAMPID, SITE_ORIGIN, appendStepSummary, ebayTagProblem, escapeCell, extractLinks, fetchWithRetry, hostLimiter,
-  isDeadStatus, isEbayHost, parseArgs, parseSitemap, pool,
+  isDeadStatus, isEbayHost, parseArgs, fetchSitemapUrls, pool,
 } from "./lib.mjs";
 
 // Hosts that block bots or need JavaScript; a status from them proves nothing about the link.
@@ -68,9 +68,10 @@ export async function runLinkCheck({
   const siteHost = new URL(origin).host;
   const base = { attempts, backoffMs, timeoutMs, fetchImpl };
 
-  const sitemap = await fetchWithRetry(new URL("/sitemap.xml", origin).href, { ...base, body: true, timeoutMs: 30000 });
+  const { root: sitemap, urls: sitemapUrls, failedChildren } = await fetchSitemapUrls(new URL("/sitemap.xml", origin).href, { ...base, timeoutMs: 30000 });
   if (sitemap.status !== 200) throw new Error(`sitemap.xml returned ${sitemap.status || sitemap.error}`);
-  const pages = parseSitemap(sitemap.body).filter((u) => new URL(u).host === siteHost).slice(0, maxPages);
+  if (failedChildren.length) throw new Error(`child sitemap ${new URL(failedChildren[0].url).pathname} returned ${failedChildren[0].status || failedChildren[0].error}`);
+  const pages = sitemapUrls.filter((u) => new URL(u).host === siteHost).slice(0, maxPages);
 
   const pageStatus = new Map(); // internal URL -> status
   const internalSources = new Map(); // internal URL -> Set(source page)

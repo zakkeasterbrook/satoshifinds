@@ -4,6 +4,7 @@ import { Arrow } from "../../components/Icons";
 import BlogPostPreview from "../../components/BlogPostPreview";
 import styles from "../../components/Blog.module.css";
 import { getVisibleBlogPosts, getVisibleTags } from "../../lib/blog";
+import PriceGuideLinks from "../../components/PriceGuideLinks";
 import JsonLd from "../../components/JsonLd";
 import { pageMetadata } from "../../lib/page-metadata";
 import { isIndexableCount } from "../../lib/record-seo.mjs";
@@ -74,6 +75,7 @@ export default function BlogIndexPage() {
           )}
         </div>
       </section>
+      <PriceGuideLinks posts={posts} id="blog-price-guides" heading="Price guides" featured={12} />
       <section className="wrap journal-section">
         {posts.length === 0 ? (
           <div className="empty-panel">
