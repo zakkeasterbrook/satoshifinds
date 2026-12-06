@@ -35,6 +35,16 @@ text: Image post from the official Pokémon TCG account. Nintendo Wire identifie
 
 Pokémon's [November 1, 2024 announcement](https://press.pokemon.com/en/New-Pokemon-Trading-Card-Game-Scarlet-VioletPrismatic-Evolutions-Expan) and [January 17, 2025 launch alert](https://press.pokemon.com/en/MEDIA-ALERT-Pokemon-Trading-Card-Game-Scarlet-VioletPrismatic-Evolutio) list the products below. Pack counts come from those releases and the [pokemon.com product gallery](https://www.pokemon.com/us/pokemon-tcg/product-gallery/scarlet-violet-prismatic-evolutions-elite-trainer-box).
 
+The company's own launch-day post for the expansion, January 17, 2025:
+
+```x-post
+url: https://x.com/PokemonTCG/status/1880299143274414104
+author: Pokémon TCG
+handle: PokemonTCG
+date: 2025-01-17
+text: The Pokémon TCG: Scarlet & Violet—Prismatic Evolutions expansion is available starting today. More info on pokemon.com.
+```
+
 | Product | Packs | Launch | Where |
 | --- | --- | --- | --- |
 | [Elite Trainer Box](https://www.pokemon.com/us/pokemon-tcg/product-gallery/scarlet-violet-prismatic-evolutions-elite-trainer-box) | 9, plus an Eevee promo | Jan 17, 2025 | Hobby shops and retailers |
