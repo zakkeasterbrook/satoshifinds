@@ -29,7 +29,7 @@
 .storefrontPaid { font-size:9px; font-weight:600; letter-spacing:.4px; opacity:.85; }
 /* Phones: a slim full-width strip under the logo row, so nothing overflows. */
 @media (max-width:580px) {
-  .header { flex-wrap:wrap; row-gap:10px; }
+  .header:global(.masthead) { flex-wrap:wrap; row-gap:10px; height:auto; min-height:80px; padding-block:14px; }
   .storefront { order:3; flex:1 0 100%; flex-direction:row; gap:8px; margin-left:0; min-height:40px; padding:6px 12px; font-size:14px; }
   .storefront + .tools { margin-left:auto; }
   .storefrontPaid { font-size:11px; }

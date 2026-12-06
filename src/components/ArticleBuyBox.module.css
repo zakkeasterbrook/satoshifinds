@@ -186,13 +186,23 @@
     width: 64px;
     height: 64px;
   }
+  /* Buy and TCGplayer share a row; the sold-price check sits under them. */
   .buttons {
-    flex-direction: column;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 6px;
   }
   .buy,
   .sold,
   .tcg {
     width: 100%;
+    min-height: 44px;
+    padding: 8px 6px;
+    font-size: 14px;
+  }
+  .sold {
+    grid-column: 1 / -1;
+    order: 3;
   }
   /* The sticky bar carries the top call to action on phones. */
   .top {
