@@ -1,0 +1,42 @@
+{
+ "post": "pokemon-snap-cards-value",
+ "name": "snap-blockbuster-raw-medians",
+ "type": "bar",
+ "title": "Blockbuster Snap smart cards, raw",
+ "subtitle": "Median of the five most recent eBay sales per card, three-card lots removed.",
+ "unit": "usd",
+ "bars": [
+  {
+   "label": "Jigglypuff",
+   "sublabel": "Sep 1 to 28, 2026",
+   "value": 24
+  },
+  {
+   "label": "Squirtle",
+   "sublabel": "Sep 10 to Nov 6, 2026",
+   "value": 38
+  },
+  {
+   "label": "Pikachu",
+   "sublabel": "Oct 19 to Dec 1, 2026",
+   "value": 41
+  },
+  {
+   "label": "Charmander",
+   "sublabel": "Sep 9 to Oct 22, 2026",
+   "value": 42
+  },
+  {
+   "label": "Bulbasaur",
+   "sublabel": "Sep 8 to Dec 3, 2026",
+   "value": 52.77,
+   "highlight": true
+  }
+ ],
+ "source": "Source: PriceCharting, Pokemon Snap Blockbuster Video pages, read Dec 4, 2026 and rechecked Dec 5, 2026.",
+ "alt": "Bar chart of raw Blockbuster Pokémon Snap smart card medians: Jigglypuff $24, Squirtle $38, Pikachu $41, Charmander $42, Bulbasaur $52.77.",
+ "caption": "Original chart by Satoshi Finds from the dated PriceCharting rows cited in this article.",
+ "data_sources": [
+  "https://www.pricecharting.com/game/pokemon-snap-blockbuster-video/pikachu"
+ ]
+}

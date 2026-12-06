@@ -1,0 +1,27 @@
+{
+ "post": "umbreon-vmax-alt-art-215-203-value",
+ "name": "umbreon-vs-charizard-english-card-count",
+ "type": "bar",
+ "title": "English Umbreon cards vs English Charizard cards",
+ "subtitle": "Why collectors say Umbreon is scarce: far fewer cards to chase than Charizard. Count as reported by Dexerto, Feb 6, 2025.",
+ "unit": "count",
+ "bars": [
+  {
+   "label": "Charizard (more than)",
+   "sublabel": "English cards",
+   "value": 50
+  },
+  {
+   "label": "Umbreon",
+   "sublabel": "English cards",
+   "value": 26,
+   "highlight": true
+  }
+ ],
+ "source": "Source: Dexerto, 'Why is Umbreon the most expensive Eeveelution?' (Feb 6, 2025). Dexerto gives Charizard as 'more than 50'; the bar shows 50.",
+ "alt": "Bar chart of English card counts per Dexerto (Feb 6, 2025): Charizard more than 50, Umbreon 26.",
+ "caption": "Original chart by Satoshi Finds from Dexerto's February 2025 count.",
+ "data_sources": [
+  "https://www.dexerto.com/pokemon/why-is-umbreon-the-most-expensive-eeveelution-pokemon-tcg-values-explained-3058745/"
+ ]
+}

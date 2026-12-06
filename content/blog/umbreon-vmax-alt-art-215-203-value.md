@@ -20,7 +20,19 @@ ebayBuy:
 ---
 *We may earn a commission if you buy through our guide.*
 
-**Short version.** The **Umbreon VMAX alternate art, number 215/203, from Sword & Shield: Evolving Skies** (the card collectors call **Moonbreon**) was ranked the most expensive Sword & Shield card by TCGplayer in 2023, and the sales still show a premium card. In early December 2026 a **PSA 10** sold for a median of **$3,200**, a **PSA 9** for **$1,800**, and a **raw near-mint** copy for **$1,950** on TCGplayer. The surprise is the middle of the ladder: **PSA 8 ($1,840) and PSA 9 ($1,800) sold for about the same as, or less than, a raw near-mint copy**, so the big jump only comes at 10. At the very top, **BGS 10 Black Label** copies sold for **$25,500 to $34,800** in sales we could source between March and October 2026, with one reported sale at **$39,000**. Every figure below is a dated sale, not a forecast.
+**Short version.** The **Umbreon VMAX alternate art, number 215/203, from Sword & Shield: Evolving Skies** (the card collectors call **Moonbreon**) was ranked the most expensive Sword & Shield card by TCGplayer in 2023, and recent sales still show a premium card. In early December 2026 a **PSA 10** sold for a median of **$3,200**, a **PSA 9** for **$1,800**, and a **raw near-mint** copy for **$1,950** on TCGplayer. **PSA 8 ($1,840) and PSA 9 ($1,800) sold for about the same as, or less than, a raw copy**, so the big jump only comes at 10. At the top, **BGS 10 Black Label** copies sold for **$25,500 to $34,800** in sales we could source between March and October 2026, with one reported sale at **$39,000**. Every figure below is a dated sale, not a forecast.
+
+| Key facts | |
+| --- | --- |
+| Card | Umbreon VMAX alternate art, **215/203**, Sword & Shield: Evolving Skies (not the regular holo, which is 95/203) |
+| Released | August 27, 2021, per Pokémon.com |
+| PSA 10 | **$3,200** median of five eBay sales, Dec 3 to 4, 2026 (PriceCharting, read Dec 5, 2026) |
+| PSA 9 and raw | PSA 9 **$1,800** (Nov 27 to Dec 5); raw near mint **$1,950** (TCGplayer, Nov 18 to 30) |
+| BGS 10 Black Label | **$33,600** Fanatics Collect (Mar 20, 2026) and **$27,450** Goldin (Aug 9, 2026), both with premium, from the lot pages |
+| PSA population | PSA has graded **22,171** at 10 out of 32,248 (68.8%), per TCGScreener, Dec 5, 2026 |
+| Shop | Buy on eBay buttons are in the box above · [Sold PSA 10 prices]({{EBAY_SOLD:Umbreon VMAX 215/203 Evolving Skies PSA 10}}) |
+
+![Satoshi Finds card: Moonbreon, Umbreon VMAX alt art 215/203, Evolving Skies. PSA 10 $3,200; PSA 9 $1,800; raw near mint $1,950. Median of five latest sales, PriceCharting, Dec 5, 2026.](/images/blog/umbreon-vmax-alt-art-215-203-value/moonbreon-key-prices-card.png)
 
 ## Moonbreon at a glance
 
@@ -75,6 +87,12 @@ Three things stand out:
 2. **PSA 8 and PSA 9 give you no premium over a good raw copy right now.** On these numbers, a card that grades below 10 returns about what an ungraded one costs, before grading fees. Our guide to [whether grading is worth it](/blog/is-grading-pokemon-cards-worth-it) covers the math.
 3. **The price of a 10 has moved.** On Fanatics Collect's public sales records, the PSA 10 median was **$4,999 in May 2026** and **$3,240 in the first half of November 2026** (79 PSA 10 sales from May 1 to November 15, per [Polkastarter's analysis](https://polkastarter.com/blog/moonbreon-umbreon-vmax-alt-art-price), published November 21, 2026). That is a record of what happened, not a forecast.
 
+![Bar chart of the Moonbreon PSA 10 median price: May 2026 $4,999 and first half of November $3,240 (Fanatics Collect), Dec 3 to 4 $3,200 (five eBay sales).](/images/blog/umbreon-vmax-alt-art-215-203-value/umbreon-vmax-215-psa-10-median-2026.svg)
+
+![Bar chart of five Moonbreon PSA 10 eBay sales Dec 3 to 4, 2026: $3,200, $3,290, $3,199 (Best Offer), $3,250 and $3,200.](/images/blog/umbreon-vmax-alt-art-215-203-value/umbreon-vmax-215-psa-10-latest-five.svg)
+
+![Bar chart of Moonbreon PSA 9 sales (Dec 5 $1,800; Dec 2 $1,881; Nov 30 $1,923.55; Nov 28 $1,785; Nov 27 $1,776) and PSA 8 sales (Nov 29 $1,825 and $1,405.21; Nov 21 $1,844; Nov 19 $1,844; Nov 10 $1,840).](/images/blog/umbreon-vmax-alt-art-215-203-value/umbreon-vmax-215-psa-8-vs-9-latest-five.svg)
+
 ### The sales behind each median (eBay item numbers)
 
 | Grade | eBay item numbers (price, sale date) |
@@ -100,6 +118,8 @@ Current listings are asking prices, not sales. Read our guide to [valuing cards 
 
 A **BGS 10 Black Label** needs every subgrade (centering, corners, edges and surface) to be a 10. A Goldin lot description for one copy says about **3 percent** of the **more than 4,550** examples in Beckett's census had reached Black Label when the lot was posted for its August 2026 auction.
 
+![Satoshi Finds card: Moonbreon BGS 10 Black Label 2026 results. Fanatics Collect $33,600 (Mar 20); Goldin $27,450 (Aug 9), premium included; PSA 10 median $3,200 (Dec 3 to 4).](/images/blog/umbreon-vmax-alt-art-215-203-value/moonbreon-black-label-card.png)
+
 Dated Black Label sales we could read on the auction houses' own lot pages:
 
 | Date | House | Price (with buyer's premium) | Source |
@@ -110,6 +130,8 @@ Dated Black Label sales we could read on the auction houses' own lot pages:
 eBay Black Label sales recorded by PriceCharting in 2026: **$30,100** (Apr 6, item 287237191196), **$29,600** (Apr 19, item 287268032108), **$26,200** (Apr 27, item 287278252195), **$25,500** (May 3, item 287292295996) and **$28,300** (Jul 10, item 800278717209). PriceCharting also records a Heritage Auctions Black Label sale of **$32,500** on July 23, 2026.
 
 The highest Moonbreon sale we found is reported by Hoshino, a sales aggregator: **$39,000** for a BGS 10 Black Label at **Alt** on **August 6, 2026** (a $32,500 hammer plus a 20 percent premium). Hoshino also lists Fanatics Collect Black Label sales of **$34,800** (June 19, 2026), **$30,000** (October 5) and **$29,400** (October 12), which Polkastarter's Fanatics Collect data matches, and a Goldin sale of **$34,160** (June 15). We could not open the Alt, Heritage and those other lot pages ourselves, so treat those figures as reported, not confirmed; see "What we could not verify."
+
+![Bar chart of Moonbreon BGS 10 Black Label sales in 2026: Mar 20 Fanatics Collect $33,600; Apr 6 eBay $30,100; Apr 19 eBay $29,600; Apr 27 eBay $26,200; May 3 eBay $25,500; Jul 10 eBay $28,300; Jul 23 Heritage $32,500; Aug 9 Goldin $27,450.](/images/blog/umbreon-vmax-alt-art-215-203-value/umbreon-vmax-215-black-label-sales-2026.svg)
 
 For scale, that median is roughly **nine times** the PSA 10 median. Black Label prices vary widely from sale to sale (Hoshino's own median for 30 Black Label sales is $28,111), so one auction is not a market price.
 
@@ -132,13 +154,19 @@ For scale, that median is roughly **nine times** the PSA 10 median. Black Label 
 | 1 | 100 | 0.3% |
 | **All PSA grades** | **32,248** | |
 
+![Bar chart of PSA population for Umbreon VMAX 215/203 on Dec 5, 2026: PSA 10 22,171; PSA 9 6,749; PSA 8 1,728; PSA 7 564; PSA 6 404; PSA 5 211; PSA 4 147; PSA 1 100; PSA 3 77; PSA 2 44.](/images/blog/umbreon-vmax-alt-art-215-203-value/umbreon-vmax-215-psa-population-by-grade.svg)
+
 Population figures as listed by [TCGScreener](https://tcgscreener.com/pokemon/evolving-skies/umbreon-vmax-215), which says it takes them from PSA's published report, **as of December 5, 2026**. Counts only rise over time. Two other trackers show slightly different totals for the same days: [PokeInvest](https://www.pokeinvest.io/card/evolving-skies/umbreon-vmax-215-psa-10) shows 32,298 graded and 22,198 PSA 10s, and [Hoshino](https://hoshino.com/card/swsh7-215/2021-evolving-skies-umbreon-vmax-alternate-art-secret-215) shows 32,153 and 22,147. PSA's own page refused our research machine, so check [PSA's population report](https://www.psacard.com/pop) before you buy. Our guide explains [how to read PSA population reports](/blog/how-to-read-psa-population-reports).
 
 What it means: **about 7 in 10 PSA copies are PSA 10s**, so a 10 is the normal outcome for a copy that gets graded, not a scarce one. That fits the price picture above: the premium for a 10 is real but modest next to the cards where a 10 is rare.
 
 Other graders: PriceCharting's population page lists **2,993** CGC copies as of October 2026 (it updates monthly). The BGS census had more than 4,550 copies when the August 2026 Goldin lot above was posted. Compare [PSA, CGC and TAG](/blog/psa-vs-cgc-vs-tag-grading-pokemon-cards) before you choose a slab.
 
+![Bar chart of Moonbreon graded counts: PSA 32,248 (Dec 5, 2026), BGS more than 4,550 (Goldin lot text, Aug 2026), CGC 2,993 (PriceCharting, Oct 2026).](/images/blog/umbreon-vmax-alt-art-215-203-value/umbreon-vmax-215-grader-totals.svg)
+
 ## Why Moonbreon is so sought after
+
+![Bar chart of English card counts per Dexerto (Feb 6, 2025): Charizard more than 50, Umbreon 26.](/images/blog/umbreon-vmax-alt-art-215-203-value/umbreon-vs-charizard-english-card-count.svg)
 
 - **A fan-favorite Pokémon on an alt art.** Dexerto's February 2025 explainer says Umbreon has similar popularity and nostalgia to Charizard but far fewer cards: it counts **26 English Umbreon cards against more than 50 Charizard**, which it ties to the high prices of any Umbreon release. For the vintage card that comparison usually means, see our [Base Set Charizard value guide](/blog/base-set-charizard-price-guide).
 - **The set was built around Eevee's evolutions.** Per [Pokémon.com](https://www.pokemon.com/us/news/umbreon-vmax-rayquaza-vmax-and-more-in-pokemon-tcg-sword-shield-evolving-skies), all eight of Eevee's evolutions appear in Evolving Skies, with Umbreon VMAX a Single Strike Pokémon.

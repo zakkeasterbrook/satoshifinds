@@ -1,0 +1,37 @@
+{
+ "post": "prismatic-evolutions-sealed-price-guide",
+ "name": "prismatic-sold-vs-list",
+ "type": "bar",
+ "title": "Median eBay sold price vs list price",
+ "subtitle": "Median eBay sold to Dec 5, 2026, divided by the reported list price.",
+ "unit": "x",
+ "bars": [
+  {
+   "label": "Pokémon Center ETB",
+   "sublabel": "$359.98 vs $59.99",
+   "value": 6.0,
+   "highlight": true
+  },
+  {
+   "label": "Super-Premium Collection",
+   "sublabel": "$225 vs $89.99",
+   "value": 2.5
+  },
+  {
+   "label": "Elite Trainer Box",
+   "sublabel": "$120 vs $49.99",
+   "value": 2.4
+  },
+  {
+   "label": "Booster Bundle",
+   "sublabel": "$65 vs $26.94",
+   "value": 2.4
+  }
+ ],
+ "source": "Sources: PriceCharting eBay sold rows (Dec 5, 2026); list prices as reported by Nintendo Wire, GamesRadar, ComicBook.com and Mantel.",
+ "alt": "Bar chart of median eBay sold price as a multiple of list price to December 5, 2026: Pokémon Center ETB 6.0x, Super-Premium Collection 2.5x, Elite Trainer Box 2.4x, Booster Bundle 2.4x.",
+ "caption": "Original chart by Satoshi Finds, drawn from the dated sales listed in this article.",
+ "data_sources": [
+  "https://www.pricecharting.com/game/pokemon-prismatic-evolutions/elite-trainer-box"
+ ]
+}

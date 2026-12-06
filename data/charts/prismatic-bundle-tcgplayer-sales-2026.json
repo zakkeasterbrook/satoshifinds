@@ -1,0 +1,57 @@
+{
+ "post": "prismatic-evolutions-sealed-price-guide",
+ "name": "prismatic-bundle-tcgplayer-sales-2026",
+ "type": "line",
+ "title": "Prismatic Evolutions Booster Bundle: TCGplayer sales, Aug to Dec 2026",
+ "subtitle": "TCGplayer sales as listed by PriceCharting (one sale per point), read Dec 6, 2026.",
+ "unit": "usd",
+ "points": [
+  {
+   "x": "Aug 3",
+   "y": 84.44
+  },
+  {
+   "x": "Aug 18",
+   "y": 94
+  },
+  {
+   "x": "Sep 2",
+   "y": 89.99
+  },
+  {
+   "x": "Sep 17",
+   "y": 92.48
+  },
+  {
+   "x": "Oct 3",
+   "y": 84.99
+  },
+  {
+   "x": "Oct 18",
+   "y": 85
+  },
+  {
+   "x": "Nov 2",
+   "y": 69.99
+  },
+  {
+   "x": "Nov 17",
+   "y": 77.98
+  },
+  {
+   "x": "Nov 27",
+   "y": 68.99
+  },
+  {
+   "x": "Dec 2",
+   "y": 77
+  }
+ ],
+ "source": "Source: TCGplayer sale rows on PriceCharting, pricecharting.com/game/pokemon-prismatic-evolutions/booster-bundle",
+ "note": "Down 8.8% from Aug 3 to Dec 2, 2026. Not a forecast.",
+ "alt": "Line chart of TCGplayer sales of the Prismatic Evolutions Booster Bundle in 2026: $84.44 Aug 3, $94 Aug 18, $89.99 Sep 2, $92.48 Sep 17, $84.99 Oct 3, $85 Oct 18, $69.99 Nov 2, $77.98 Nov 17, $68.99 Nov 27, $77 Dec 2.",
+ "caption": "Original chart by Satoshi Finds, drawn from the dated sales listed in this article.",
+ "data_sources": [
+  "https://www.pricecharting.com/game/pokemon-prismatic-evolutions/booster-bundle"
+ ]
+}

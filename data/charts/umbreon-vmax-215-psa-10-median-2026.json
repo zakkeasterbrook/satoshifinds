@@ -1,0 +1,33 @@
+{
+ "post": "umbreon-vmax-alt-art-215-203-value",
+ "name": "umbreon-vmax-215-psa-10-median-2026",
+ "type": "bar",
+ "title": "Moonbreon PSA 10 median price in 2026",
+ "subtitle": "Medians from different sources and windows: compare direction, not decimals.",
+ "unit": "usd",
+ "bars": [
+  {
+   "label": "May 2026",
+   "sublabel": "Fanatics Collect median",
+   "value": 4999
+  },
+  {
+   "label": "Nov 1 to 15, 2026",
+   "sublabel": "Fanatics Collect median",
+   "value": 3240
+  },
+  {
+   "label": "Dec 3 to 4, 2026",
+   "sublabel": "Median of five eBay sales",
+   "value": 3200,
+   "highlight": true
+  }
+ ],
+ "source": "Sources: Polkastarter analysis of Fanatics Collect sales (published Nov 21, 2026; 79 PSA 10 sales May 1 to Nov 15); PriceCharting eBay rows, read Dec 5, 2026.",
+ "alt": "Bar chart of the Moonbreon PSA 10 median price: May 2026 $4,999 and first half of November $3,240 (Fanatics Collect), Dec 3 to 4 $3,200 (five eBay sales).",
+ "caption": "Original chart by Satoshi Finds; a record of what sold, not a forecast.",
+ "data_sources": [
+  "https://polkastarter.com/blog/moonbreon-umbreon-vmax-alt-art-price",
+  "https://www.pricecharting.com/game/pokemon-evolving-skies/umbreon-vmax-215"
+ ]
+}

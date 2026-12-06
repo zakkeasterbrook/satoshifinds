@@ -1,0 +1,37 @@
+{
+ "post": "prismatic-evolutions-sealed-price-guide",
+ "name": "prismatic-tcgplayer-vs-ebay-dec-6",
+ "type": "bar",
+ "title": "Two measures, side by side: TCGplayer market vs eBay median",
+ "subtitle": "TCGplayer market price (search page) and eBay sold median (PriceCharting), read Dec 6, 2026.",
+ "unit": "usd",
+ "bars": [
+  {
+   "label": "ETB: TCGplayer market",
+   "value": 130.33
+  },
+  {
+   "label": "ETB: eBay median",
+   "value": 123.99,
+   "highlight": true
+  },
+  {
+   "label": "Bundle: TCGplayer market",
+   "value": 69
+  },
+  {
+   "label": "Bundle: eBay median",
+   "value": 69.5,
+   "highlight": true
+  }
+ ],
+ "source": "Sources: TCGplayer Prismatic Evolutions sealed search page; PriceCharting eBay sold rows. Read December 6, 2026.",
+ "note": "Different sources, never blended into one number.",
+ "alt": "Bar chart comparing TCGplayer market price with eBay sold median, December 6, 2026: Elite Trainer Box $130 vs $124; Booster Bundle $69 vs $70.",
+ "caption": "Original chart by Satoshi Finds, drawn from the dated sales listed in this article.",
+ "data_sources": [
+  "https://www.tcgplayer.com/search/pokemon/sv-prismatic-evolutions?productLineName=pokemon&view=grid&ProductTypeName=Sealed+Products&setName=sv-prismatic-evolutions",
+  "https://www.pricecharting.com/game/pokemon-prismatic-evolutions/elite-trainer-box",
+  "https://www.pricecharting.com/game/pokemon-prismatic-evolutions/booster-bundle"
+ ]
+}
