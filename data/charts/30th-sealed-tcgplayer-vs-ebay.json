@@ -1,0 +1,54 @@
+{
+ "post": "pokemon-30th-celebration-sealed-price-guide",
+ "name": "30th-sealed-tcgplayer-vs-ebay",
+ "type": "bar",
+ "title": "Two measures, side by side: TCGplayer market vs eBay median",
+ "subtitle": "TCGplayer market price (TCGplayer search page) and eBay sold median (PriceCharting), both read Dec 6, 2026.",
+ "unit": "usd",
+ "bars": [
+  {
+   "label": "UPC Night: TCGplayer market",
+   "value": 309.88
+  },
+  {
+   "label": "UPC Night: eBay median",
+   "value": 350,
+   "highlight": true
+  },
+  {
+   "label": "UPC Day: TCGplayer market",
+   "value": 289.31
+  },
+  {
+   "label": "UPC Day: eBay median",
+   "value": 322,
+   "highlight": true
+  },
+  {
+   "label": "ETB: TCGplayer market",
+   "value": 118
+  },
+  {
+   "label": "ETB: eBay median",
+   "value": 124,
+   "highlight": true
+  },
+  {
+   "label": "Bundle: TCGplayer market",
+   "value": 63.27
+  },
+  {
+   "label": "Bundle: eBay median",
+   "value": 56,
+   "highlight": true
+  }
+ ],
+ "source": "Sources: TCGplayer 30th Celebration sealed search page; PriceCharting eBay sold rows. Read December 6, 2026.",
+ "note": "Different sources, never blended into one number.",
+ "alt": "Bar chart comparing TCGplayer market price with eBay sold median, December 6, 2026: UPC Night $310 vs $350; UPC Day $289 vs $322; Elite Trainer Box $118 vs $124; Booster Bundle $63 vs $56.",
+ "caption": "Original chart by Satoshi Finds, drawn from the dated sales listed in this article.",
+ "data_sources": [
+  "https://www.tcgplayer.com/search/pokemon/me-30th-celebration?productLineName=pokemon&view=grid&ProductTypeName=Sealed+Products&setName=me-30th-celebration",
+  "https://www.pricecharting.com/game/pokemon-30th-celebration/elite-trainer-box"
+ ]
+}

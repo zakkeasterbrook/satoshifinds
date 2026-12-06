@@ -8,7 +8,7 @@
 |---|---|
 | `/submit` | The form (static page). The browser asks `/api/submit?op=start`; if storage or `REVIEW_TOKEN` is missing the API returns 503 and the form shows "Submissions open soon". |
 | `/submit/terms` | License and submission terms. Renders the consent text from `src/lib/submit-consent.mjs`. |
-| `/submit/review` | Private review queue (static shell, `noindex`, disallowed in robots, not in the sitemap). Needs `REVIEW_TOKEN`. |
+| `/submit/review` | Private review queue (static shell, `noindex` (robots.txt deliberately has no Disallow lines, so the page stays out of search through its robots meta tag and the token), not in the sitemap). Needs `REVIEW_TOKEN`. |
 | `/api/submit` | The only function for this feature (Hobby function budget). `op=start` (form token), `op=upload` (presigned upload), `op=finalize`, `op=login`/`logout`, `op=list`, `op=file`, `op=status`. |
 
 ## Storage

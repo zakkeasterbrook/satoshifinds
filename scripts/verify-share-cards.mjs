@@ -11,7 +11,12 @@ const sheetAt = args.includes("--sheet") ? args[args.indexOf("--sheet") + 1] : "
 const UA = "Twitterbot/1.0";
 const decode = (s) => s.replace(/&amp;/g, "&").replace(/&quot;/g, '"').replace(/&#x27;/g, "'").replace(/&#39;/g, "'").replace(/&lt;/g, "<").replace(/&gt;/g, ">");
 
-const sitemap = await (await fetch(`${base}/sitemap.xml`, { headers: { "User-Agent": UA } })).text();
+const fetchText = async (url) => (await fetch(url, { headers: { "User-Agent": UA } })).text();
+let sitemap = await fetchText(`${base}/sitemap.xml`);
+if (/<sitemapindex\b/.test(sitemap)) {
+  const children = [...sitemap.matchAll(/<loc>([^<]+)<\/loc>/g)].map((m) => decode(m[1].trim()));
+  sitemap = (await Promise.all(children.map(fetchText))).join("\n");
+}
 const posts = [...sitemap.matchAll(/<loc>[^<]*?(\/blog\/[a-z0-9-]+)<\/loc>/g)].map((m) => m[1]).filter((p) => !p.startsWith("/blog/tag"));
 const paths = [...new Set([...Object.values(PAGE_CARDS).map((c) => c.path), ...posts])];
 const need = ["og:title", "og:description", "og:url", "og:type", "og:site_name", "og:image", "og:image:width", "og:image:height", "og:image:alt", "twitter:card", "twitter:site", "twitter:image", "twitter:title"];

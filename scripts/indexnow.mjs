@@ -62,6 +62,12 @@ function unescapeXml(value) {
   });
 }
 
+/** Child sitemap URLs when `xml` is a <sitemapindex>, otherwise []. */
+export function sitemapChildUrls(xml) {
+  if (!/<sitemapindex\b/.test(xml)) return [];
+  return [...xml.matchAll(/<sitemap\b[^>]*>([\s\S]*?)<\/sitemap>/g)].map((match) => match[1].match(/<loc>([^<]+)<\/loc>/)?.[1]).filter(Boolean).map((loc) => unescapeXml(loc.trim()));
+}
+
 export function sitemapEntries(xml, origin) {
   if (!/<urlset\b/.test(xml) || !/<\/urlset>/.test(xml)) throw failure("The live sitemap is not a URL sitemap.");
   const entries = new Map();
@@ -128,7 +134,15 @@ export async function runIndexNow(argv = [], { env = process.env, fetchImpl = fe
       if (!response.ok) throw failure(`${new URL(url).pathname} returned HTTP ${response.status}.`, response.status === 429 || response.status >= 500 ? 75 : 1);
       return response.text();
     };
-    const entries = sitemapEntries(await readLive(`${origin}/sitemap.xml`), origin);
+    const rootXml = await readLive(`${origin}/sitemap.xml`);
+    const children = sitemapChildUrls(rootXml);
+    const entries = new Map();
+    if (children.length) {
+      for (const child of children) {
+        if (new URL(child).origin !== new URL(origin).origin) throw failure(`Child sitemap ${child} is not on ${origin}.`);
+        for (const [url, entry] of sitemapEntries(await readLive(child), origin)) entries.set(url, entry);
+      }
+    } else for (const [url, entry] of sitemapEntries(rootXml, origin)) entries.set(url, entry);
     urls = selectUrls(entries, options, { origin, days, now });
     if (urls.length > 10000) throw failure("IndexNow accepts at most 10,000 URLs per request; provide a smaller explicit list.");
     if (!urls.length) return { status: "no-changes", exitCode: 0, count: 0, urls, message: "No URLs matched; no submission was made." };

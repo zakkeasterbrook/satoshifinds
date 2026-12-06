@@ -1,0 +1,11 @@
+.section { padding-block: 56px; background: #f4f1e8; border-block: 1px solid #ddd8c6; }
+.inner { width: min(1120px, calc(100% - 40px)); margin-inline: auto; }
+.eyebrow { font-size: .75rem; font-weight: 700; letter-spacing: .12em; color: #4f5a3a; margin: 0 0 8px; }
+.inner h2 { font: clamp(1.7rem, 3vw, 2.4rem)/1.15 Georgia, serif; letter-spacing: -.03em; margin: 0 0 10px; color: #1c2014; }
+.deck { max-width: 640px; margin: 0 0 22px; color: #3d4331; font-size: 1rem; line-height: 1.55; }
+.list { list-style: none; margin: 0 0 8px; padding: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap: 8px 28px; }
+.list a { display: block; padding: 8px 0; color: #1c2014; font-weight: 600; line-height: 1.35; text-decoration: underline; text-decoration-color: #a7b494; text-underline-offset: 3px; }
+.list a:hover { text-decoration-color: currentColor; }
+.more { font-size: 1rem; margin: 22px 0 8px; color: #3d4331; }
+.all { margin: 18px 0 0; font-weight: 700; }
+.all a { color: #1c2014; }

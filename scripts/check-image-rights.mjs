@@ -4,56 +4,82 @@
 // every blog post that embeds an image from /images/blog/ must use a ledgered file.
 import fs from "node:fs";
 import path from "node:path";
-import { readLedger, walkImages, toPublicPath, sha256, ALLOWED_LICENSES, ORIGINAL_LICENSE } from "../src/lib/image-ledger.mjs";
+import {
+  readLedger,
+  walkImages,
+  toPublicPath,
+  sha256,
+  entryProblems,
+  auctionCreditedCountProblems,
+  isOfficialPokemonTcgImageSrc,
+  isRemoteOfficialCardFile,
+} from "../src/lib/image-ledger.mjs";
 
 const failures = [];
 const ledger = readLedger();
 const byFile = new Map();
+const bySrc = new Map();
 for (const e of ledger.images) {
   if (byFile.has(e.file)) failures.push(`${e.file}: duplicate ledger entry.`);
   byFile.set(e.file, e);
+  if (e.src) bySrc.set(e.src, e);
 }
-const need = (e, keys) => keys.forEach((k) => { if (!e[k] || !String(e[k]).trim()) failures.push(`${e.file}: ledger field "${k}" is empty.`); });
+
+const lookup = (ref) => byFile.get(ref) || bySrc.get(ref);
+const validated = new Set();
 
 for (const abs of walkImages()) {
   const file = toPublicPath(abs);
   const e = byFile.get(file);
   if (!e) { failures.push(`${file}: NOT in data/image-rights.json. Add it with scripts/find-images.mjs promote (third-party) or scripts/make-charts.mjs / make-diagrams.mjs (original). See docs/IMAGE-PLAYBOOK.md.`); continue; }
-  need(e, ["kind", "post", "title", "author", "license", "checked", "sha256", "caption", "alt"]);
-  if (!/^\d{4}-\d{2}-\d{2}$/.test(e.checked || "")) failures.push(`${file}: "checked" must be YYYY-MM-DD.`);
+  failures.push(...entryProblems(e));
+  validated.add(e);
   if (e.sha256 && e.sha256 !== sha256(abs)) failures.push(`${file}: file changed since it was ledgered (sha256 mismatch). Re-verify the licence and update the entry.`);
-  if (e.kind === "third-party") {
-    need(e, ["source_url", "license_url"]);
-    if (!ALLOWED_LICENSES.some((re) => re.test(e.license || ""))) failures.push(`${file}: licence "${e.license}" is not allowed (only CC0, Public Domain, CC BY, CC BY-SA).`);
-    if (!/^https:\/\//.test(e.source_url || "")) failures.push(`${file}: source_url must be an https page.`);
-    if (!String(e.caption || "").includes(e.license || "\0")) failures.push(`${file}: caption must name the licence (attribution).`);
-    if (e.author && !String(e.caption).includes(e.author.slice(0, 20))) failures.push(`${file}: caption must credit the author "${e.author}".`);
-    if (/bulbapedia|bulbagarden|ebay|goldin|psacard|heritage|pricecharting|tcdb|elitefourum/i.test(e.source_url || "")) failures.push(`${file}: source ${e.source_url} is on the never-use list.`);
-  } else if (e.kind === "original") {
-    if (e.license !== ORIGINAL_LICENSE) failures.push(`${file}: original images must use licence "${ORIGINAL_LICENSE}".`);
-  } else if (e.kind === "owner-scan") {
-    need(e, ["captured"]);
-    if (e.owner_approved !== true) failures.push(`${file}: owner-scan entries need "owner_approved": true.`);
-  } else failures.push(`${file}: unknown kind "${e.kind}" (third-party | original | owner-scan).`);
 }
-for (const f of byFile.keys()) if (!fs.existsSync(path.join(process.cwd(), "public", f))) failures.push(`${f}: ledger entry has no file in public/.`);
 
-// Posts may only embed ledgered images from /images/blog/.
+for (const e of ledger.images) {
+  if (validated.has(e)) continue;
+  failures.push(...entryProblems(e));
+  validated.add(e);
+  // Official identification images may live only at images.pokemontcg.io.
+  // Any other ledger entry must have a file under public/.
+  if (!isRemoteOfficialCardFile(e) || (e.file && String(e.file).startsWith("/") && !isOfficialPokemonTcgImageSrc(e.file))) {
+    if (!fs.existsSync(path.join(process.cwd(), "public", e.file || ""))) {
+      failures.push(`${e.file}: ledger entry has no file in public/.`);
+    }
+  }
+}
+
+failures.push(...auctionCreditedCountProblems(ledger.images));
+
+// Posts may only embed ledgered images from /images/blog/, or a ledgered official pokemontcg.io card image.
 const blogDir = path.join(process.cwd(), "content", "blog");
 if (fs.existsSync(blogDir)) {
   for (const name of fs.readdirSync(blogDir).filter((n) => /\.(md|mdx)$/i.test(n))) {
     const src = fs.readFileSync(path.join(blogDir, name), "utf8");
     for (const m of src.matchAll(/!\[[^\]]*\]\(([^)\s]+)/g)) {
-      if (/^https?:/i.test(m[1])) failures.push(`${name}: embeds remote image ${m[1]}. Download a licensed copy instead (no hotlinking).`);
-      else if (!byFile.has(m[1])) failures.push(`${name}: embeds ${m[1]} which is not in the image ledger.`);
+      const ref = m[1];
+      if (/^https?:/i.test(ref)) {
+        const official = isOfficialPokemonTcgImageSrc(ref) ? lookup(ref) : undefined;
+        if (!official || official.kind !== "official-card-image") {
+          failures.push(`${name}: embeds remote image ${ref}. Download a licensed copy instead (no hotlinking).`);
+        }
+      } else if (!lookup(ref)) {
+        failures.push(`${name}: embeds ${ref} which is not in the image ledger.`);
+      }
     }
     for (const gallery of src.matchAll(/^```photo-gallery\s*\n([\s\S]*?)^```\s*$/gm)) {
       const files = gallery[1].match(/^files:\s*(.+)$/m)?.[1].split(/[,\s]+/).filter(Boolean) || [];
       if (!files.length) failures.push(`${name}: photo-gallery needs ledgered files.`);
-      for (const file of files) if (!byFile.has(file)) failures.push(`${name}: photo-gallery image ${file} is not in the image ledger.`);
+      for (const file of files) if (!lookup(file)) failures.push(`${name}: photo-gallery image ${file} is not in the image ledger.`);
     }
     const hero = src.match(/^heroImage:\s*["']?([^"'\n]+)/m);
-    if (hero && hero[1].startsWith("/images/blog/") && !byFile.has(hero[1].trim())) failures.push(`${name}: heroImage ${hero[1]} is not in the image ledger.`);
+    if (hero) {
+      const heroRef = hero[1].trim();
+      const entry = lookup(heroRef);
+      if (heroRef.startsWith("/images/blog/") && !entry) failures.push(`${name}: heroImage ${heroRef} is not in the image ledger.`);
+      if (entry?.kind === "official-card-image") failures.push(`${name}: heroImage ${heroRef} is an official-card-image. Official card art is only for identifying the card discussed, never the hero.`);
+    }
   }
 }
 

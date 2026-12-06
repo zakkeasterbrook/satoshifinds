@@ -1,0 +1,34 @@
+{
+ "post": "gold-star-pokemon-market-after-296k-charizard-sale",
+ "name": "gold-star-charizard-grade-ladder-goldin",
+ "type": "bar",
+ "title": "Gold Star Charizard at Goldin: three grades, three different copies",
+ "subtitle": "Prices include Goldin's buyer's premium. Different slabs, different dates (2026); not a repeat-sale ladder.",
+ "unit": "usd",
+ "bars": [
+  {
+   "label": "PSA 10",
+   "sublabel": "Nov 29, 2026",
+   "value": 296188,
+   "highlight": true
+  },
+  {
+   "label": "CGC Gem Mint 10",
+   "sublabel": "Mar 29, 2026",
+   "value": 30805
+  },
+  {
+   "label": "BGS 8.5",
+   "sublabel": "Nov 29, 2026",
+   "value": 7320
+  }
+ ],
+ "source": "Source: Goldin lot pages (read December 2, 2026).",
+ "alt": "Bar chart of three Goldin sales of the 2006 Dragon Frontiers Gold Star Charizard, premium included: PSA 10 $296,188 on Nov 29, 2026; CGC Gem Mint 10 $30,805 on Mar 29, 2026; BGS 8.5 $7,320 on Nov 29, 2026.",
+ "caption": "Original chart by Satoshi Finds from the three Goldin lot pages linked in this article. Different copies, graders and dates.",
+ "data_sources": [
+  "https://goldin.co/item/2006-pokemon-ex-dragon-frontiers-gold-star-holo-100-charizard-psa-gem7jyze",
+  "https://goldin.co/item/2006-pokemon-ex-dragon-frontiers-gold-star-holo-100-charizard-cgc-gemtn32d",
+  "https://goldin.co/item/2006-pokemon-ex-dragon-frontiers-gold-star-holo-100-charizard-delta-spq8lua"
+ ]
+}

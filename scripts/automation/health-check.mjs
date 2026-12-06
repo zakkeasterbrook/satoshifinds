@@ -4,7 +4,7 @@
 import fs from "node:fs";
 import { pathToFileURL } from "node:url";
 import {
-  SITE_ORIGIN, appendStepSummary, certDaysRemaining, escapeCell, fetchWithRetry, parseArgs, parseSitemap, pool,
+  SITE_ORIGIN, appendStepSummary, certDaysRemaining, escapeCell, fetchWithRetry, fetchSitemapUrls, parseArgs, pool,
 } from "./lib.mjs";
 
 export const CRITICAL_PAGES = [
@@ -46,12 +46,13 @@ export async function runHealthCheck({ origin = SITE_ORIGIN, fetchImpl = fetch, 
   const problems = [];
   const warnings = [];
 
-  const sitemapRes = await fetchWithRetry(new URL("/sitemap.xml", origin).href, { body: true, attempts, backoffMs, timeoutMs: 30000, fetchImpl });
+  const { root: sitemapRes, urls: sitemapUrls, failedChildren } = await fetchSitemapUrls(new URL("/sitemap.xml", origin).href, { attempts, backoffMs, timeoutMs: 30000, fetchImpl });
   let blogUrls = [];
   if (sitemapRes.status !== 200) {
     problems.push(`/sitemap.xml: ${sitemapRes.status ? `HTTP ${sitemapRes.status}` : `no response (${sitemapRes.error})`}`);
   } else {
-    const urls = parseSitemap(sitemapRes.body);
+    const urls = sitemapUrls;
+    for (const child of failedChildren) problems.push(`${new URL(child.url).pathname}: ${child.status ? `HTTP ${child.status}` : `no response (${child.error})`}`);
     if (urls.length < minSitemapUrls) problems.push(`/sitemap.xml lists only ${urls.length} URLs (expected at least ${minSitemapUrls})`);
     const offOrigin = urls.filter((u) => new URL(u).origin !== new URL(origin).origin);
     if (offOrigin.length > urls.length * 0.5 && urls.length) warnings.push(`/sitemap.xml has ${offOrigin.length} URLs on another origin (for example ${offOrigin[0]})`);

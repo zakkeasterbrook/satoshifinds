@@ -1,0 +1,53 @@
+{
+ "post": "pokemon-30th-celebration-sealed-price-guide",
+ "name": "30th-sealed-bundle-tcgplayer-sales",
+ "type": "line",
+ "title": "30th Celebration Booster Bundle: TCGplayer sales",
+ "subtitle": "TCGplayer sales as listed by PriceCharting (one sale per point), read Dec 6, 2026.",
+ "unit": "usd",
+ "points": [
+  {
+   "x": "Sep 4",
+   "y": 91.72
+  },
+  {
+   "x": "Sep 25",
+   "y": 122.98
+  },
+  {
+   "x": "Oct 4",
+   "y": 74.9
+  },
+  {
+   "x": "Oct 14",
+   "y": 76.5
+  },
+  {
+   "x": "Oct 24",
+   "y": 73.99
+  },
+  {
+   "x": "Nov 3",
+   "y": 71.75
+  },
+  {
+   "x": "Nov 13",
+   "y": 61.39
+  },
+  {
+   "x": "Nov 23",
+   "y": 67
+  },
+  {
+   "x": "Dec 3",
+   "y": 64.95
+  }
+ ],
+ "source": "Source: TCGplayer sale rows on PriceCharting, pricecharting.com/game/pokemon-30th-celebration/booster-bundle",
+ "note": "Sales before Oct 2, 2026 were before the US launch. Down 13.3% from Oct 4 to Dec 3. Not a forecast.",
+ "alt": "Line chart of TCGplayer sales of the 30th Celebration Booster Bundle: $91.72 Sep 4 and $122.98 Sep 25 (before the Oct 2 launch), $74.90 Oct 4, $76.50 Oct 14, $73.99 Oct 24, $71.75 Nov 3, $61.39 Nov 13, $67 Nov 23, $64.95 Dec 3, 2026.",
+ "caption": "Original chart by Satoshi Finds, drawn from the dated sales listed in this article.",
+ "data_sources": [
+  "https://www.pricecharting.com/game/pokemon-30th-celebration/booster-bundle"
+ ]
+}

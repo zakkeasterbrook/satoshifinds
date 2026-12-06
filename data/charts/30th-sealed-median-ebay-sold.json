@@ -1,0 +1,41 @@
+{
+ "post": "pokemon-30th-celebration-sealed-price-guide",
+ "name": "30th-sealed-median-ebay-sold",
+ "type": "bar",
+ "png": true,
+ "title": "30th Celebration sealed: median eBay sold price",
+ "subtitle": "Single sealed units only. eBay sold rows as listed by PriceCharting, read Dec 6, 2026.",
+ "unit": "usd",
+ "bars": [
+  {
+   "label": "Ultra-Premium Collection: Night",
+   "sublabel": "18 sales",
+   "value": 350,
+   "highlight": true
+  },
+  {
+   "label": "Ultra-Premium Collection: Day",
+   "sublabel": "24 sales",
+   "value": 322
+  },
+  {
+   "label": "Elite Trainer Box",
+   "sublabel": "29 sales",
+   "value": 124
+  },
+  {
+   "label": "Booster Bundle",
+   "sublabel": "27 sales, Dec 3–6",
+   "value": 56
+  }
+ ],
+ "source": "Source: eBay sold rows on PriceCharting's 30th Celebration product pages, read December 6, 2026. Lots, Day + Night sets and damaged boxes removed.",
+ "alt": "Bar chart of median eBay sold prices for sealed 30th Celebration products, read December 6, 2026: Ultra-Premium Collection Night $350 (18 sales), Ultra-Premium Collection Day $322 (24 sales), Elite Trainer Box $124 (29 sales), Booster Bundle $56 (27 sales).",
+ "caption": "Original chart by Satoshi Finds, drawn from the dated sales listed in this article.",
+ "data_sources": [
+  "https://www.pricecharting.com/game/pokemon-30th-celebration/elite-trainer-box",
+  "https://www.pricecharting.com/game/pokemon-30th-celebration/booster-bundle",
+  "https://www.pricecharting.com/game/pokemon-30th-celebration/ultra-premium-collection-night",
+  "https://www.pricecharting.com/game/pokemon-30th-celebration/ultra-premium-collection-day"
+ ]
+}

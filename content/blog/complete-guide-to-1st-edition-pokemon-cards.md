@@ -136,7 +136,7 @@ So here is our rule: **do not identify a card from the Nintendo dates alone.** C
 
 Beyond the four prints, several Base Set variants are recognized on grading labels and in auction titles. These are the ones you are most likely to meet:
 
-- **Red Cheeks Pikachu (#58).** Goldin's lot description for a [1st Edition Red Cheeks Pikachu PSA 10](https://goldin.co/item/1999-pokemon-base-set-1st-edition-58-red-cheeks-pikachu-psa-gem-mt-10p0q9q) says the red-cheeked art was "quickly corrected by Wizards of the Coast to produce the Yellow Cheeks version in subsequent printings," and that PSA had validated 260 Red Cheeks and 550 Yellow Cheeks copies at PSA 10 when the lot was posted. That copy sold for **$19,520 on November 29, 2026**.
+- **Red Cheeks Pikachu (#58).** Goldin's lot description for a [1st Edition Red Cheeks Pikachu PSA 10](https://goldin.co/item/1999-pokemon-base-set-1st-edition-58-red-cheeks-pikachu-psa-gem-mt-10p0q9q) says the red-cheeked art was "quickly corrected by Wizards of the Coast to produce the Yellow Cheeks version in subsequent printings," and that PSA had validated 260 Red Cheeks and 550 Yellow Cheeks copies at PSA 10 when the lot was posted. That copy sold for **$19,520 on November 29, 2026**. Our [Red Cheeks Pikachu guide](/blog/1st-edition-red-cheeks-pikachu) covers the story, how to spot one, population and dated PSA 4 sales.
 - **Thin and thick stamps,** covered in Tell 1.
 - **Corrected errors.** Base Set also has printing errors that were later fixed. We will cover them, each with a grader or auction source, in the errors and misprints article later in this series.
 - **Prerelease stamps.** Prerelease and Staff stamps get their own article in this series.

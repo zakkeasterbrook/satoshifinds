@@ -3,6 +3,7 @@ import Link from "next/link";
 import Image from "next/image";
 import EmailSignup from "../components/EmailSignup";
 import DiscoveryPostImage from "../components/DiscoveryPostImage";
+import PriceGuideLinks from "../components/PriceGuideLinks";
 import HomeShoppingPicks from "../components/HomeShoppingPicks";
 import DecemberGiftDesk from "../components/DecemberGiftDesk";
 import HomeBaseSetDisplay from "../components/base-set/HomeBaseSetDisplay";
@@ -184,6 +185,7 @@ export default function Home() {
           </div>
         </section>
       )}
+      <PriceGuideLinks posts={posts} id="price-guides-title" heading="Price guides: what cards actually sold for." />
       <section className={`${styles.container} ${styles.standard}`} aria-labelledby="standards-title">
         <div><p className={styles.eyebrow}>RARE FINDS. REAL HISTORY.</p><h2 id="standards-title">The evidence stays<br />with the story.</h2></div>
         <div className={styles.standardCopy}><p>Sources you can open. Dates attached to changing figures. Image references identified as references. A clear distinction between what an object shows and what we infer.</p><p>See something we missed? A better scan, original packaging, or a contemporary advertisement can improve the record.</p><div className={styles.actions}><Link className={styles.secondaryButton} href="/about#contribute">Contribute a source</Link><Link className={styles.inlineLink} href="/support">Support the research</Link></div></div>

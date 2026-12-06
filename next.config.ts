@@ -8,10 +8,19 @@ const config: NextConfig = {
     "/luffy-files/browse": ["./data/luffy/*.json"],
     "/luffy-files/cards/*": ["./data/luffy/*.json"],
     "/sitemap.xml": ["./data/luffy/*.json"],
+    "/sitemap-index": ["./data/luffy/*.json"],
+    "/sitemap/*": ["./data/luffy/*.json"],
   },
   images: {
     // Local files under public/ (including /archive and /_projects) are eligible.
-    // remotePatterns is omitted because no next/image src is a remote URL.
+    // Official pokemontcg.io card scans are allowed for ledger kind official-card-image.
+    remotePatterns: [
+      {
+        protocol: "https",
+        hostname: "images.pokemontcg.io",
+        pathname: "/**",
+      },
+    ],
     formats: ["image/avif", "image/webp"],
   },
   // Per-page opengraph-image.ts routes each become a Hobby-plan serverless
@@ -28,6 +37,8 @@ const config: NextConfig = {
   },
   async rewrites() {
     return [
+      // The sitemap is split (src/app/sitemap.ts); /sitemap.xml is the index.
+      { source: "/sitemap.xml", destination: "/sitemap-index" },
       // Keep the legacy fallback URL without importing the image renderer
       // into every page through Next's root metadata file convention.
       { source: "/opengraph-image", destination: "/share/page/home/card.jpg" },

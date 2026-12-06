@@ -6,6 +6,7 @@ import CopyCitation from "../../../../components/CopyCitation";
 import EbayLink from "../../../../components/EbayLink";
 import JsonLd from "../../../../components/JsonLd";
 import { dateLabel, distinct, fileName, files, recordUrl, type LuffyFile, type LuffyRecord, researchDate } from "../../../../lib/luffy";
+import { isThinLuffyFile } from "../../../../lib/luffy-thin.mjs";
 import { pageMetadata } from "../../../../lib/page-metadata";
 import { organizationId, breadcrumbJsonLd } from "../../../../lib/structured-data";
 import { siteOrigin } from "../../../../lib/site";
@@ -34,7 +35,7 @@ export async function generateMetadata({params}:Props) {
   const r=file.records[0], raw=description(file);
   const desc=raw.length<=155?raw:raw.slice(0,152).replace(/\s+\S*$/,"")+"…";
   const title = fileName(file).includes(r.number) ? fileName(file) : `${r.number} · ${fileName(file)}`;
-  return pageMetadata({title,description:desc,path:"/luffy-files/cards/"+slug,type:"article",maxDocumentTitle:60});
+  return pageMetadata({title,description:desc,path:"/luffy-files/cards/"+slug,type:"article",maxDocumentTitle:60,...(isThinLuffyFile(file)?{robots:{index:false,follow:true}}:{})});
 }
 function Source({url,label}:{url:string;label:string}) {
   return <a href={url} target={url.startsWith("https://")?"_blank":undefined} rel={url.startsWith("https://")?"noopener noreferrer":undefined}>{label} ↗</a>;
@@ -67,7 +68,7 @@ export default async function CardFile({params}:Props) {
   const query = `"One Piece" Luffy "${r.number}"${r.era==="Modern Card Game"?"":" "+r.language} -proxy -custom`;
   return <main id="content" className={styles.page}><div className={styles.inner}>
     <JsonLd data={breadcrumbJsonLd([{name:"The Luffy Files",url:"/luffy-files"},{name:r.number+" · "+title,url}])}/>
-    <JsonLd data={{"@context":"https://schema.org","@type":"CollectionPage",name:title+" · "+r.number,url:origin+url,description:description(file),publisher:{"@id":organizationId()},dateModified:researchDate,citation:distinct(items.map(x=>new URL(x.source,origin).href)),isPartOf:{"@type":"Dataset",url:origin+"/luffy-files",name:"The Luffy Files"}}}/>
+    <JsonLd data={{"@context":"https://schema.org","@type":"CollectionPage",name:title+" · "+r.number,url:origin+url,description:description(file),publisher:{"@id":organizationId()},dateModified:researchDate,citation:distinct(items.map(x=>new URL(x.source,origin).href)),isPartOf:{"@type":"CollectionPage",url:origin+"/luffy-files",name:"The Luffy Files"}}}/>
     <header className={styles.catalogHeader}><Link className={styles.back} href="/luffy-files">← The Luffy Files</Link><p className={styles.label} style={{marginTop:18}}>{r.series} · {r.number}</p><h1>{title}</h1><p>{items.length} documented {items.length===1?"record":"records"} · {languages.join(" · ")}</p></header>
     {r.era==="Modern Card Game" && <PrintingPreview number={r.number}/>}
     {items.length>1 && <nav className={styles.fileNav} aria-label="Jump to a printing"><details><summary>Choose a language or printing ({items.length})</summary><ul>{sorted.map(x=><li key={x.id}><a href={"#"+x.id}>{[x.language,x.set,x.variant].filter(Boolean).join(" · ")}</a></li>)}</ul></details></nav>}

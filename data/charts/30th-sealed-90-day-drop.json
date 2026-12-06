@@ -1,0 +1,33 @@
+{
+ "post": "pokemon-30th-celebration-sealed-price-guide",
+ "name": "30th-sealed-90-day-drop",
+ "type": "bar",
+ "title": "How far 30th Celebration sealed fell in 90 days",
+ "subtitle": "TickerMint's 90-day change in TCGplayer market price, as of Dec 5, 2026.",
+ "unit": "pct",
+ "bars": [
+  {
+   "label": "Ultra-Premium Collection: Night",
+   "sublabel": "now $304.83",
+   "value": 54,
+   "highlight": true
+  },
+  {
+   "label": "Ultra-Premium Collection: Day",
+   "sublabel": "now $296.55",
+   "value": 52
+  },
+  {
+   "label": "Elite Trainer Box",
+   "sublabel": "now $119.08",
+   "value": 35
+  }
+ ],
+ "source": "Source: TickerMint, Holiday sealed report 2026, as of December 5, 2026 (tracker figures).",
+ "note": "Bars show the size of the drop. Booster Bundle not in the report.",
+ "alt": "Bar chart of 90-day drops in TCGplayer market price per TickerMint as of December 5, 2026: Ultra-Premium Collection Night down 54% (now $304.83), Day down 52% (now $296.55), Elite Trainer Box down 35% (now $119.08).",
+ "caption": "Original chart by Satoshi Finds from TickerMint's published table.",
+ "data_sources": [
+  "https://tickermint.cards/data/holiday-sealed-2026"
+ ]
+}

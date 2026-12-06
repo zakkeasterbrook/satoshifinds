@@ -1,4 +1,5 @@
 import { cache } from "react";
+import Image from "next/image";
 import Link from "next/link";
 import Markdown from "react-markdown";
 import remarkGfm from "remark-gfm";
@@ -10,13 +11,18 @@ import { siteOrigin } from "../lib/site";
 import { markdownHeadings } from "./MarkdownHeadings";
 import imageRights from "../../data/image-rights.json";
 import styles from "./Blog.module.css";
+import LedgerCaption from "./LedgerCaption";
 import { embedFromPre } from "./BlogEmbeds";
 import XWidgets from "./XWidgets";
 import GradeShopTable from "./GradeShopTable";
 import type { EbayBuyConfig } from "../lib/ebay-buy.mjs";
 
-type LedgerImage = { file: string; alt?: string; caption: string; width?: number; height?: number; source_url?: string; license_url?: string; kind: string };
-const ledger = new Map((imageRights.images as LedgerImage[]).map((entry) => [entry.file, entry]));
+type LedgerImage = { file: string; alt?: string; caption: string; credit?: string; house?: string; lot_url?: string; src?: string; width?: number; height?: number; source_url?: string; license_url?: string; kind: string };
+const ledger = new Map((imageRights.images as LedgerImage[]).flatMap((entry) => {
+  const rows: [string, LedgerImage][] = [[entry.file, entry]];
+  if (entry.src && entry.src !== entry.file) rows.push([entry.src, entry]);
+  return rows;
+}));
 // An illustrated long read can render many prose segments in one request.
 const getMarkdownCatalog = cache(getAllBlogPosts);
 
@@ -105,17 +111,30 @@ export default function BlogMarkdown({ content, affiliateUrls, placement = "blog
           img: ({ src, alt }) => {
             const entry = typeof src === "string" ? ledger.get(src) : undefined;
             if (!entry) return null;
+            const officialSrc = entry.kind === "official-card-image" ? entry.src || entry.file : undefined;
+            const label = alt || entry.alt || "article illustration";
             return (
               <span className={styles.figure}>
-                <a className={styles.figureLink} href={entry.file} target="_blank" rel="noopener noreferrer" aria-label={`Open full-size image: ${alt || entry.alt || "article illustration"}`}>
-                  {/* eslint-disable-next-line @next/next/no-img-element */}
-                  <img src={entry.file} alt={alt || entry.alt || ""} width={entry.width} height={entry.height} loading="lazy" decoding="async" />
-                </a>
-                <span className={styles.credit}>{entry.caption}</span>
+                {officialSrc ? (
+                  <a className={styles.figureLink} href={officialSrc} target="_blank" rel="nofollow noopener" aria-label={`Open official card image: ${label}`}>
+                    <Image src={officialSrc} alt={alt || entry.alt || ""} width={entry.width || 734} height={entry.height || 1024} />
+                  </a>
+                ) : (
+                  <a className={styles.figureLink} href={entry.file} target="_blank" rel="noopener noreferrer" aria-label={`Open full-size image: ${label}`}>
+                    {/* eslint-disable-next-line @next/next/no-img-element */}
+                    <img src={entry.file} alt={alt || entry.alt || ""} width={entry.width} height={entry.height} loading="lazy" decoding="async" />
+                  </a>
+                )}
+                <span className={styles.credit}><LedgerCaption entry={entry} /></span>
                 <span className={styles.imageActions}>
-                  <a href={entry.file} target="_blank" rel="noopener noreferrer">View full-size image</a>
+                  {officialSrc ? (
+                    <a href={officialSrc} target="_blank" rel="nofollow noopener">Official card image</a>
+                  ) : (
+                    <a href={entry.file} target="_blank" rel="noopener noreferrer">View full-size image</a>
+                  )}
                   {entry.kind === "third-party" && entry.source_url && <a href={entry.source_url} target="_blank" rel="noopener noreferrer">Photo source</a>}
                   {entry.kind === "third-party" && entry.license_url && <a href={entry.license_url} target="_blank" rel="noopener noreferrer">Image license</a>}
+                  {entry.kind === "auction-credited" && entry.lot_url && <a href={entry.lot_url} target="_blank" rel="nofollow noopener">Auction lot</a>}
                 </span>
               </span>
             );
