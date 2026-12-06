@@ -98,7 +98,8 @@
 }
 
 .top .label {
-  display: none;
+  margin-bottom: 6px;
+  font-size: 14px;
 }
 
 .buttons {

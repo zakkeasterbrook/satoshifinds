@@ -7,7 +7,7 @@ import styles from "./ArticleBuyBox.module.css";
 type Variant = "top" | "intro" | "mid" | "end";
 
 const headings: Record<Variant, string> = {
-  top: "Shop this card on eBay",
+  top: "Shop on eBay",
   intro: "Buy it on eBay",
   mid: "Ready to buy? Check eBay",
   end: "Shop this card on eBay",
