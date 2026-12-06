@@ -40,3 +40,15 @@ export function resolveAffiliatePlaceholders(
 ): PlaceholderResult;
 
 export function withEbayPlacement(result: AffiliateLinkResult, placement: string): AffiliateLinkResult;
+export function isEbayComUrl(value: string): boolean;
+export function isEbayStorefrontUrl(value: string): boolean;
+export function affiliateEbayLink(
+  destination: string,
+  placement?: string,
+  env?: AffiliateEnv,
+): AffiliateLinkResult & { skipped: boolean };
+export function rewriteEbayUrlsInMarkdown(markdown: string, placement?: string, env?: AffiliateEnv): string;
+export function renderedEbayHrefs(
+  markdown: string,
+  options?: { env?: AffiliateEnv; source?: string; placement?: string },
+): string[];

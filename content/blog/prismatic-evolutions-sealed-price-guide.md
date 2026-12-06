@@ -14,6 +14,8 @@ shareStatLabel: "Prismatic Evolutions Pokémon Center ETB: median eBay sold pric
 keywords: ["prismatic evolutions etb price", "prismatic evolutions elite trainer box value", "prismatic evolutions pokemon center etb price", "prismatic evolutions booster bundle price", "prismatic evolutions booster box", "prismatic evolutions booster bundle display price", "prismatic evolutions super premium collection price", "how to spot resealed prismatic evolutions etb"]
 heroImage: "/images/blog/prismatic-evolutions-sealed-price-guide/prismatic-evolutions-sealed-median-sold.png"
 heroAlt: "Bar chart of median eBay sold prices to December 5, 2026: Pokémon Center Elite Trainer Box $359.98, Super-Premium Collection $225, Elite Trainer Box $120, Binder Collection $99.99, Booster Bundle $65, Surprise Box $61."
+ebayBuy:
+  raw: "Prismatic Evolutions Elite Trainer Box"
 ---
 *We may earn a commission if you buy through our guide.*
 

@@ -349,3 +349,32 @@
 .topicCard span{display:block;font-size:12px;color:var(--muted);margin-top:4px}
 .crumbs{font-size:12px;color:var(--muted)}
 .crumbs a{text-decoration:underline;text-underline-offset:3px}
+
+/* Price-guide eBay CTAs: keep the Buy on eBay box in the first screen on a 390px phone. */
+.hasEbayBuy :global(.article-body-intro) {
+  margin-top: 8px;
+}
+.hasEbayBuy :global(.article-body-intro) + :global(.article-body) {
+  margin-top: 16px;
+}
+@media (max-width: 767px) {
+  .hasEbayBuy :global(.article-header) h1 {
+    font-size: 28px;
+    letter-spacing: -1px;
+    margin-top: 12px;
+    line-height: 1.15;
+  }
+  .hasEbayBuy :global(.article-deck) {
+    display: none;
+  }
+  .hasEbayBuy :global(.article-byline) {
+    margin: 12px 0 10px;
+  }
+  .hasEbayBuy :global(.article-cover) {
+    height: 220px;
+    margin-top: 12px;
+  }
+  .hasEbayBuy .toc {
+    margin-top: 18px;
+  }
+}

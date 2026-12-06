@@ -2,7 +2,7 @@ import { cache } from "react";
 import Link from "next/link";
 import Markdown from "react-markdown";
 import remarkGfm from "remark-gfm";
-import { AFFILIATE_REL } from "../lib/affiliates";
+import { AFFILIATE_REL, affiliateEbayLink, isEbayComUrl } from "../lib/affiliates";
 import { getAllBlogPosts } from "../lib/blog";
 import { findEmbeds } from "../lib/blog-embeds.mjs";
 import { internalBlogLinkState } from "../lib/blog-links.mjs";
@@ -12,13 +12,15 @@ import imageRights from "../../data/image-rights.json";
 import styles from "./Blog.module.css";
 import { embedFromPre } from "./BlogEmbeds";
 import XWidgets from "./XWidgets";
+import GradeShopTable from "./GradeShopTable";
+import type { EbayBuyConfig } from "../lib/ebay-buy.mjs";
 
 type LedgerImage = { file: string; alt?: string; caption: string; width?: number; height?: number; source_url?: string; license_url?: string; kind: string };
 const ledger = new Map((imageRights.images as LedgerImage[]).map((entry) => [entry.file, entry]));
 // An illustrated long read can render many prose segments in one request.
 const getMarkdownCatalog = cache(getAllBlogPosts);
 
-export default function BlogMarkdown({ content, affiliateUrls, placement = "blog", showAffiliateDisclosure = true }: { content: string; affiliateUrls: string[]; placement?: string; showAffiliateDisclosure?: boolean }) {
+export default function BlogMarkdown({ content, affiliateUrls, placement = "blog", showAffiliateDisclosure = true, ebayBuy, intro = false }: { content: string; affiliateUrls: string[]; placement?: string; showAffiliateDisclosure?: boolean; ebayBuy?: EbayBuyConfig; intro?: boolean }) {
   const sponsored = new Set(affiliateUrls);
   const hasAmazonLinks = affiliateUrls.some((href) => {
     const hostname = new URL(href).hostname;
@@ -30,7 +32,7 @@ export default function BlogMarkdown({ content, affiliateUrls, placement = "blog
   let disclosed = false;
   const hasXPosts = findEmbeds(content).some((embed) => embed.kind === "x-post");
   return (
-    <div className="article-body">
+    <div className={intro ? "article-body article-body-intro" : "article-body"}>
       <Markdown
         remarkPlugins={[remarkGfm]}
         components={{
@@ -61,9 +63,18 @@ export default function BlogMarkdown({ content, affiliateUrls, placement = "blog
               );
             }
 
-            if (sponsored.has(href)) {
+            let outbound = href;
+            let rel = "noopener noreferrer";
+            if (isEbayComUrl(href)) {
+              const ebay = affiliateEbayLink(href, placement);
+              outbound = ebay.href;
+              if (ebay.affiliate) rel = AFFILIATE_REL;
+            } else if (sponsored.has(href)) {
+              rel = AFFILIATE_REL;
+            }
+            if (rel === AFFILIATE_REL || sponsored.has(href) || sponsored.has(outbound)) {
               const link = (
-                <a href={href} target="_blank" rel={AFFILIATE_REL}>
+                <a href={outbound} target="_blank" rel={AFFILIATE_REL}>
                   {children}
                 </a>
               );
@@ -82,7 +93,7 @@ export default function BlogMarkdown({ content, affiliateUrls, placement = "blog
             }
             if (href.startsWith("http")) {
               return (
-                <a href={href} target="_blank" rel="noopener noreferrer">
+                <a href={outbound} target="_blank" rel={rel}>
                   {children}
                 </a>
               );
@@ -111,7 +122,9 @@ export default function BlogMarkdown({ content, affiliateUrls, placement = "blog
           },
           // ```youtube and ```x-post fences become embeds (see src/lib/blog-embeds.mjs).
           pre: ({ node, children }) => embedFromPre(node as never, placement) ?? <pre>{children}</pre>,
-          table: ({ children }) => <div className="table-scroll"><table>{children}</table></div>,
+          table: ({ children }) => ebayBuy
+            ? <GradeShopTable config={ebayBuy} placement={placement}>{children}</GradeShopTable>
+            : <div className="table-scroll"><table>{children}</table></div>,
         }}
       >
         {content}

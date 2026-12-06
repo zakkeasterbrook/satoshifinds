@@ -14,6 +14,9 @@ shareStat: "$3,200"
 shareStatLabel: "Median of the five most recent PSA 10 sales of the Umbreon VMAX alt art 215/203, December 3 to 4, 2026."
 heroImage: "/images/blog/umbreon-vmax-alt-art-215-203-value/umbreon-vmax-215-price-by-grade.png"
 heroAlt: "Bar chart of median sold prices for the Umbreon VMAX alt art 215/203 by grade, December 2026: raw near mint $1,950, PSA 9 $1,800, PSA 8 $1,840, BGS 9.5 $2,150, CGC 10 $2,430, PSA 10 $3,200, CGC 10 Pristine $3,800, TAG 10 $4,100, BGS 10 Pristine $4,500."
+ebayBuy:
+  raw: "Umbreon VMAX 215/203"
+  graded: "Umbreon VMAX 215/203 PSA"
 ---
 *We may earn a commission if you buy through our guide.*
 
