@@ -14,6 +14,7 @@ import {
   legacyItemId,
   rejectReason,
   toLot,
+  affiliateLotLink,
 } from "../src/lib/live-auctions-core.mjs";
 
 const NOW = Date.parse("2026-12-05T22:00:00Z");
@@ -183,4 +184,18 @@ test("sourced comps require every match term, including the exact grade", () => 
   assert.deepEqual(compsForTitle("Gold Star Charizard BGS 8.5", sales).map((s) => s.id), ["b"]);
   assert.deepEqual(compsForTitle("Snap Squirtle CGC 9.5", sales), []);
   assert.deepEqual(compsForTitle("Snap Squirtle CGC 9 Mint", sales).map((s) => s.id), ["c"]);
+});
+
+test("live lot links use customid=<page-slug>-<position>", () => {
+  const env = { NEXT_PUBLIC_EBAY_CAMPAIGN_ID: "test-camp-id" };
+  const first = affiliateLotLink("https://www.ebay.com/itm/123456789012", "ending-soon", 0, env);
+  const second = affiliateLotLink("https://www.ebay.com/itm/123456789012", "base-set-charizard-price-guide", 1, env);
+  const firstUrl = new URL(first.href);
+  const secondUrl = new URL(second.href);
+  assert.equal(firstUrl.searchParams.get("campid"), "test-camp-id");
+  assert.equal(firstUrl.searchParams.get("customid"), "ending-soon-live");
+  assert.equal(first.position, "live");
+  assert.equal(first.slug, "ending-soon");
+  assert.equal(secondUrl.searchParams.get("customid"), "base-set-charizard-price-guide-live-2");
+  assert.equal(second.position, "live-2");
 });

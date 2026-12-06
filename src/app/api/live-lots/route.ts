@@ -21,7 +21,7 @@ export async function GET(request: Request) {
   if (!post || !query || !isLiveAuctionSourceConfigured()) return NextResponse.json({ lots: [] }, { headers: headers(300) });
 
   const lots = await getArticleLots(query, post);
-  const views = toLotViews(lots, `blog-${slug}-live`, new Set(posts.map((item) => item.slug)));
+  const views = toLotViews(lots, { slug }, new Set(posts.map((item) => item.slug)));
   // The client hides each lot again at its end time, so a cached response can never show an ended auction.
   return NextResponse.json({ lots: filterActiveLots(views, Date.now(), { graceMs: END_GRACE_MS }) }, { headers: headers(60) });
 }

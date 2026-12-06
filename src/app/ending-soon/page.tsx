@@ -6,7 +6,7 @@ import LiveLots from "../../components/LiveLots";
 import { getVisibleBlogPostMeta } from "../../lib/blog";
 import { getEndingSoonLots, toLotViews } from "../../lib/live-auctions";
 import { pageMetadata } from "../../lib/page-metadata";
-import { EBAY_STOREFRONT_URL } from "../../lib/ending-soon-config";
+import StorefrontAffiliateLink from "../../components/StorefrontAffiliateLink";
 import { breadcrumbJsonLd, collectionPageJsonLd } from "../../lib/structured-data";
 import styles from "./ending-soon.module.css";
 
@@ -32,7 +32,7 @@ export async function generateMetadata(): Promise<Metadata> {
 
 export default async function EndingSoonPage() {
   const live = await getEndingSoonLots();
-  const lots = toLotViews(live, "ending-soon", live.length ? new Set(getVisibleBlogPostMeta().map((post) => post.slug)) : new Set());
+  const lots = toLotViews(live, { slug: "ending-soon" }, live.length ? new Set(getVisibleBlogPostMeta().map((post) => post.slug)) : new Set());
   if (lots.length) preconnect("https://i.ebayimg.com");
 
   return (
@@ -82,7 +82,7 @@ export default async function EndingSoonPage() {
           Collections we keep on eBay: Vintage Star Wars Cards, Sealed Pok&eacute;mon Games &amp; Product, and Vintage One Piece &amp; Japanese Rarities.
         </p>
         <p className={styles.storefrontLink}>
-          <a className="button primary" href={EBAY_STOREFRONT_URL} target="_blank" rel="sponsored nofollow noopener">Visit the Satoshi Finds storefront on eBay</a>
+          <StorefrontAffiliateLink className="button primary" position="storefront">Visit the Satoshi Finds storefront on eBay</StorefrontAffiliateLink>
           <span>Paid link. We may earn a commission if you buy.</span>
         </p>
       </section>

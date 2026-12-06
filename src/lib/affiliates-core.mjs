@@ -355,6 +355,12 @@ export function affiliateLinkAttrs({ retailer, item, position, slug } = {}) {
 
 export function ebayStorefrontLink(tags = {}, env = process.env) {
   const result = buildAffiliateLink("ebay", EBAY_STOREFRONT_URL, env);
+  // The owner's EPN storefront link uses toolid=80008 (search/link-generator tags use 10001).
+  if (result.affiliate) {
+    const url = new URL(result.href);
+    url.searchParams.set("toolid", "80008");
+    result.href = url.toString();
+  }
   return withAffiliateTags(result, { slug: tags.slug, position: tags.position || "footer" });
 }
 

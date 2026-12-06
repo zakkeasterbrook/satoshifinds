@@ -7,6 +7,8 @@
  * filterActiveLots() at request time and the client hides lots on a timer.
  */
 
+import { AFFILIATE_REL, buildAffiliateLink, numberedPosition, withAffiliateTags } from "./affiliates-core.mjs";
+
 /** Only these eBay leaf categories count as cards or sealed product. */
 export const CARD_LEAF_CATEGORIES = new Set([
   // Toys & Hobbies > Collectible Card Games
@@ -279,4 +281,20 @@ export function compsForTitle(title, sales, limit = 3) {
     }))
     .sort((a, b) => (a.date < b.date ? 1 : a.date > b.date ? -1 : 0))
     .slice(0, limit);
+}
+
+/**
+ * Tag a live-lot eBay URL with customid=<page-slug>-<position>.
+ * Positions are live, live-2, live-3, … so they match the sitewide convention.
+ */
+export function affiliateLotLink(url, slug, index, env = process.env, positionBase = "live") {
+  const position = numberedPosition(positionBase || "live", index);
+  const result = withAffiliateTags(buildAffiliateLink("ebay", url, env), { slug, position });
+  return {
+    href: result.href,
+    rel: result.rel || AFFILIATE_REL,
+    affiliate: Boolean(result.affiliate),
+    slug: result.slug || "",
+    position,
+  };
 }

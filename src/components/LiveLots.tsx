@@ -3,6 +3,7 @@
 import Link from "next/link";
 import { useEffect, useState } from "react";
 import { formatCountdown, formatEndTimeET } from "../lib/live-auctions-core.mjs";
+import { affiliateLinkAttrs } from "../lib/affiliates";
 import type { LotView } from "../lib/live-auctions";
 import styles from "./LiveLots.module.css";
 
@@ -54,9 +55,10 @@ export default function LiveLots({ lots, titleTag: Title = "h2", empty = null, p
       {visible.map((lot, index) => {
         const left = now === null ? null : Date.parse(lot.endTime) - 60_000 - now;
         const urgent = left !== null && left < 3_600_000;
+        const affiliate = affiliateLinkAttrs({ retailer: "ebay", item: lot.title, position: lot.position, slug: lot.slug });
         return (
           <li key={lot.itemId} id={lot.itemId} className={styles.lot} data-ends={lot.endTime}>
-            <a className={styles.photo} href={lot.href} target="_blank" rel={lot.rel} data-growth="marketplace_active" tabIndex={-1} aria-hidden="true">
+            <a className={styles.photo} href={lot.href} target="_blank" rel={lot.rel} data-growth="marketplace_active" tabIndex={-1} aria-hidden="true" {...affiliate}>
               {/* eBay-hosted listing photo; next/image would proxy a third-party image through our own function. */}
               {/* eslint-disable-next-line @next/next/no-img-element */}
               <img
@@ -72,7 +74,7 @@ export default function LiveLots({ lots, titleTag: Title = "h2", empty = null, p
             </a>
             <div className={styles.body}>
               <Title className={styles.title}>
-                <a href={lot.href} target="_blank" rel={lot.rel} data-growth="marketplace_active">
+                <a href={lot.href} target="_blank" rel={lot.rel} data-growth="marketplace_active" {...affiliate}>
                   {lot.title}<span className="sr-only"> (opens eBay in a new tab)</span>
                 </a>
               </Title>
@@ -110,7 +112,7 @@ export default function LiveLots({ lots, titleTag: Title = "h2", empty = null, p
                 </div>
               )}
               <p className={styles.actions}>
-                <a className={styles.view} href={lot.href} target="_blank" rel={lot.rel} data-growth="marketplace_active">View on eBay</a>
+                <a className={styles.view} href={lot.href} target="_blank" rel={lot.rel} data-growth="marketplace_active" {...affiliate}>View on eBay</a>
                 <a className={styles.anchor} href={`#${lot.itemId}`}>Link to this lot</a>
               </p>
             </div>

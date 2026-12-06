@@ -10,7 +10,7 @@
  * No eBay HTML is scraped.
  */
 import { cache } from "react";
-import { AFFILIATE_REL, buildAffiliateLink, withEbayPlacement } from "./affiliates";
+import { AFFILIATE_REL } from "./affiliates";
 import {
   articlePriceRange,
   categoriesForQuery,
@@ -21,6 +21,7 @@ import {
   SEARCH_CATEGORIES,
   toLot,
   type LiveLot,
+  affiliateLotLink,
 } from "./live-auctions-core.mjs";
 import { formatSalePrice, displaySaleDate, type NotableSale } from "./notable-sales.mjs";
 import { getNotableSales } from "./sales";
@@ -59,8 +60,8 @@ export type LotComp = {
   article: string;
 };
 
-/** What the client components render. `href` is already an EPN link. */
-export type LotView = Omit<LiveLot, "url"> & { href: string; rel: string; comps: LotComp[] };
+/** What the client components render. `href` is already an EPN link with customid=<slug>-<position>. */
+export type LotView = Omit<LiveLot, "url"> & { href: string; rel: string; comps: LotComp[]; slug: string; position: string };
 
 /** Ended lots are dropped a minute early so a link never lands on a closed auction. */
 export const END_GRACE_MS = 60_000;
@@ -151,12 +152,13 @@ function compsFor(title: string, sales: NotableSale[]): LotComp[] {
 }
 
 /** `visibleArticles`: slugs of published posts, so comps never link an unpublished article. */
-export function toLotViews(lots: LiveLot[], placement: string, visibleArticles: Set<string>): LotView[] {
+export function toLotViews(lots: LiveLot[], tags: { slug: string; position?: string }, visibleArticles: Set<string>): LotView[] {
   if (!lots.length) return [];
   const sales = getNotableSales().filter((sale) => visibleArticles.has(sale.article));
-  return lots.map(({ url, ...lot }) => {
-    const link = withEbayPlacement(buildAffiliateLink("ebay", url), `${placement}-${lot.itemId}`);
-    return { ...lot, href: link.href, rel: AFFILIATE_REL, comps: compsFor(lot.title, sales) };
+  const slug = tags.slug;
+  return lots.map(({ url, ...lot }, index) => {
+    const link = affiliateLotLink(url, slug, index, undefined, tags.position);
+    return { ...lot, href: link.href, rel: link.rel || AFFILIATE_REL, comps: compsFor(lot.title, sales), slug: link.slug, position: link.position };
   });
 }
 

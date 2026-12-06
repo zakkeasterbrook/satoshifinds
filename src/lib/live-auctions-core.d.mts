@@ -29,3 +29,4 @@ export function pickArticleLots<T extends { currentBid: number }>(lots: T[], ran
 export function categoriesForQuery(query: string): string[];
 export function normalizeTitle(value: string): string;
 export function compsForTitle<T extends { match: string[]; date: string }>(title: string, sales: T[], limit?: number): T[];
+export function affiliateLotLink(url: string, slug: string, index: number, env?: Record<string, string | undefined>, positionBase?: string): { href: string; rel: string; affiliate: boolean; slug: string; position: string };

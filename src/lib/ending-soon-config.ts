@@ -22,6 +22,3 @@ export const ENDING_SOON_CONFIG = {
   articleMin: 3,
   articleLimit: 6,
 };
-
-/** Our eBay storefront. Kept exactly as given; no EPN parameters are added. */
-export const EBAY_STOREFRONT_URL = "https://ebay.com/inf/satoshifinds";
