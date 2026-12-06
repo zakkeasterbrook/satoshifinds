@@ -2,7 +2,7 @@ import { cache } from "react";
 import Link from "next/link";
 import Markdown from "react-markdown";
 import remarkGfm from "remark-gfm";
-import { AFFILIATE_REL } from "../lib/affiliates";
+import { AFFILIATE_REL, affiliateEbayLink, isEbayComUrl } from "../lib/affiliates";
 import { getAllBlogPosts } from "../lib/blog";
 import { findEmbeds } from "../lib/blog-embeds.mjs";
 import { internalBlogLinkState } from "../lib/blog-links.mjs";
@@ -63,9 +63,18 @@ export default function BlogMarkdown({ content, affiliateUrls, placement = "blog
               );
             }
 
-            if (sponsored.has(href)) {
+            let outbound = href;
+            let rel = "noopener noreferrer";
+            if (isEbayComUrl(href)) {
+              const ebay = affiliateEbayLink(href, placement);
+              outbound = ebay.href;
+              if (ebay.affiliate) rel = AFFILIATE_REL;
+            } else if (sponsored.has(href)) {
+              rel = AFFILIATE_REL;
+            }
+            if (rel === AFFILIATE_REL || sponsored.has(href) || sponsored.has(outbound)) {
               const link = (
-                <a href={href} target="_blank" rel={AFFILIATE_REL}>
+                <a href={outbound} target="_blank" rel={AFFILIATE_REL}>
                   {children}
                 </a>
               );
@@ -84,7 +93,7 @@ export default function BlogMarkdown({ content, affiliateUrls, placement = "blog
             }
             if (href.startsWith("http")) {
               return (
-                <a href={href} target="_blank" rel="noopener noreferrer">
+                <a href={outbound} target="_blank" rel={rel}>
                   {children}
                 </a>
               );

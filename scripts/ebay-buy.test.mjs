@@ -1,16 +1,20 @@
 import assert from "node:assert/strict";
-import { readFileSync } from "node:fs";
 import { describe, test } from "node:test";
 import matter from "gray-matter";
+import { readdirSync, readFileSync } from "node:fs";
+import { renderedEbayHrefs, isEbayStorefrontUrl } from "../src/lib/affiliates-core.mjs";
 import {
   ebayBuyLink,
+  extractEbayBuyTokens,
   isPriceByGradeTable,
   isRawGrade,
   joinGradeQuery,
   normalizeGradeLabel,
   parseEbayBuy,
   queryForGrade,
+  resolveBuyButtons,
   splitArticleIntro,
+  splitBuyBoxSlots,
 } from "../src/lib/ebay-buy.mjs";
 
 test("parseEbayBuy treats missing frontmatter as off", () => {
@@ -21,8 +25,8 @@ test("parseEbayBuy treats missing frontmatter as off", () => {
 
 test("parseEbayBuy requires a mapping and a raw query", () => {
   assert.throws(() => parseEbayBuy("Umbreon", "x.md"), /mapping/);
-  assert.throws(() => parseEbayBuy({}, "x.md"), /raw is required/);
-  assert.throws(() => parseEbayBuy({ graded: "PSA" }, "x.md"), /raw is required/);
+  assert.deepEqual(parseEbayBuy({}, "x.md"), {});
+  assert.deepEqual(parseEbayBuy(false, "x.md"), { off: true });
   assert.throws(() => parseEbayBuy({ raw: "  " }, "x.md"), /nonempty string/);
   assert.throws(() => parseEbayBuy({ raw: "Charizard", extra: "nope" }, "x.md"), /unknown key/);
 });
@@ -140,4 +144,103 @@ describe("published price guides carry tight exact-card queries", () => {
       assert.match(intro, /Short version/);
     });
   }
+});
+
+test("extractEbayBuyTokens reads live {{EBAY:...}} labels and skips sold tokens", () => {
+  const markdown = [
+    "[Moonbreon PSA 10 sold results]({{EBAY_SOLD:Umbreon VMAX 215/203 Evolving Skies PSA 10}}) | [Current PSA 10 listings]({{EBAY:Umbreon VMAX 215/203 Evolving Skies PSA 10}})",
+    "- Elite Trainer Box: [live listings]({{EBAY:Pokemon Prismatic Evolutions Elite Trainer Box sealed}}) | [sold]({{EBAY_SOLD:Pokemon Prismatic Evolutions Elite Trainer Box sealed}})",
+    "[Current PSA 10 listings]({{EBAY:Umbreon VMAX 215/203 Evolving Skies PSA 10}})",
+  ].join("\n");
+  assert.deepEqual(extractEbayBuyTokens(markdown), [
+    { label: "Current PSA 10 listings", query: "Umbreon VMAX 215/203 Evolving Skies PSA 10" },
+    { label: "Elite Trainer Box", query: "Pokemon Prismatic Evolutions Elite Trainer Box sealed" },
+  ]);
+});
+
+test("frontmatter buttons override matching queries and can supplement or replace", () => {
+  const markdown = "[Current PSA 10 listings]({{EBAY:Umbreon VMAX 215/203 Evolving Skies PSA 10}}) [Raw copies, listed now]({{EBAY:Umbreon VMAX 215/203 Evolving Skies alt art ungraded}})";
+  const config = parseEbayBuy({
+    buttons: [{ label: "PSA 10, listed now", query: "Umbreon VMAX 215/203 Evolving Skies PSA 10" }, { label: "TAG 10", query: "Umbreon VMAX 215/203 Evolving Skies TAG 10" }],
+  });
+  const buttons = resolveBuyButtons(config, markdown);
+  assert.deepEqual(buttons.map((button) => button.label), ["PSA 10, listed now", "TAG 10", "Raw copies, listed now"]);
+  const replaced = resolveBuyButtons({ ...config, replace: true }, markdown);
+  assert.deepEqual(replaced.map((button) => button.label), ["PSA 10, listed now", "TAG 10"]);
+  assert.deepEqual(resolveBuyButtons({ off: true }, markdown), []);
+});
+
+test("splitBuyBoxSlots puts the box under the commission line and after the main price table", () => {
+  const { data, content } = matter(readFileSync("content/blog/prismatic-evolutions-sealed-price-guide.md", "utf8"));
+  const slots = splitBuyBoxSlots(content);
+  assert.match(slots.disclosure, /We may earn a commission/);
+  assert.doesNotMatch(slots.disclosure, /Short version/);
+  assert.match(slots.mid, /Short version/);
+  assert.match(slots.mid, /Packs \| Launch/);
+  assert.match(slots.mid, /Median eBay sold/);
+  assert.match(slots.rest, /newest sales behind those medians/);
+  assert.doesNotMatch(slots.rest, /Median eBay sold/);
+  assert.equal(slots.afterTable, true);
+  void data;
+});
+
+describe("price guides use their {{EBAY:...}} tokens as buy buttons", () => {
+  const cases = [
+    ["content/blog/umbreon-vmax-alt-art-215-203-value.md", "Current PSA 10 listings", "Umbreon VMAX 215/203 Evolving Skies PSA 10", 5],
+    ["content/blog/base-set-charizard-price-guide.md", "Current Unlimited Charizard PSA 9 listings", "1999 Pokemon Base Set Charizard Holo 4/102 PSA 9", 5],
+    ["content/blog/prismatic-evolutions-sealed-price-guide.md", "Elite Trainer Box", "Pokemon Prismatic Evolutions Elite Trainer Box sealed", 7],
+  ];
+  for (const [file, firstLabel, firstQuery, count] of cases) {
+    test(file, () => {
+      const { data, content } = matter(readFileSync(file, "utf8"));
+      const buttons = resolveBuyButtons(parseEbayBuy(data.ebayBuy, file), content);
+      assert.equal(buttons.length, count);
+      assert.equal(buttons[0].label, firstLabel);
+      assert.equal(buttons[0].query, firstQuery);
+    });
+  }
+});
+
+test("affiliateEbayLink wraps every ebay.com href with campid 5339268282 except /inf/ storefront links", () => {
+  const env = { NEXT_PUBLIC_EBAY_CAMPAIGN_ID: "5339268282" };
+  const markdown = [
+    "[Current listings]({{EBAY:Umbreon VMAX 215/203 PSA 10}})",
+    "[Product Research](https://www.ebay.com/help/selling/selling-tools/terapeak?id=4853)",
+    "See https://www.ebay.com/authenticity-guarantee/tradingcards for the badge.",
+    "Sources: https://www.ebay.com/help/selling/selling-tools/terapeak?id=4853",
+    "[Our storefront](https://ebay.com/inf/satoshifinds)",
+  ].join("\n");
+  const hrefs = renderedEbayHrefs(markdown, { env, placement: "blog-test", source: "test.md" });
+  const storefront = hrefs.filter((href) => isEbayStorefrontUrl(href));
+  const tagged = hrefs.filter((href) => !isEbayStorefrontUrl(href));
+  assert.equal(storefront.length, 1);
+  assert.equal(storefront[0], "https://ebay.com/inf/satoshifinds");
+  assert.ok(tagged.length >= 3);
+  for (const href of tagged) {
+    assert.equal(new URL(href).searchParams.get("campid"), "5339268282", href);
+  }
+});
+
+test("rendered blog posts have no untagged ebay.com links (storefront /inf/ excepted)", () => {
+  const env = { NEXT_PUBLIC_EBAY_CAMPAIGN_ID: "5339268282" };
+  const failures = [];
+  const directory = "content/blog";
+  for (const name of readdirSync(directory)) {
+    if (!/\.(md|mdx)$/i.test(name) || name.toLowerCase() === "readme.md") continue;
+    const { content } = matter(readFileSync(`${directory}/${name}`, "utf8"));
+    const slug = name.replace(/\.(md|mdx)$/i, "");
+    const hrefs = renderedEbayHrefs(content, { env, source: name, placement: `blog-${slug}` });
+    for (const href of hrefs) {
+      if (isEbayStorefrontUrl(href)) {
+        if (new URL(href).searchParams.has("campid")) {
+          failures.push(`${name}: storefront link was tagged: ${href}`);
+        }
+        continue;
+      }
+      if (new URL(href).searchParams.get("campid") !== "5339268282") {
+        failures.push(`${name}: untagged eBay link: ${href}`);
+      }
+    }
+  }
+  assert.equal(failures.length, 0, failures.join("\n"));
 });

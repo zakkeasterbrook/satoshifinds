@@ -4,12 +4,22 @@ Price-guide and card articles can show eBay search links without any API keys. T
 
 Links are eBay searches (`https://www.ebay.com/sch/i.html?_nkw=…`) wrapped with the site's eBay Partner Network helper (campaign ID `5339268282` when `NEXT_PUBLIC_EBAY_CAMPAIGN_ID` is set). Every link uses `rel="sponsored nofollow noopener"` and opens in a new tab. Write tight, exact-card queries. Do not invent prices or comps in the article; these buttons only search live listings.
 
+## Buttons come from `{{EBAY:...}}` tokens
+
+Articles already use this Markdown form for live listings (sold comparisons use `{{EBAY_SOLD:...}}` and do not become buy buttons):
+
+```markdown
+[Current PSA 10 listings]({{EBAY:Umbreon VMAX 215/203 Evolving Skies PSA 10}})
+- Elite Trainer Box: [live listings]({{EBAY:Pokemon Prismatic Evolutions Elite Trainer Box sealed}})
+```
+
+When `ebayBuy` is set, the Buy on eBay box turns each unique live token into a large button, using that link's label. If the label is a generic phrase like “live listings”, the list-item name (for example “Elite Trainer Box”) is used instead. `{{EBAY_SOLD:...}}` links stay in the article as text links.
+
+Frontmatter can override or supplement those tokens (see below). It does not have to relist queries the article already contains.
+
 ## What appears when `ebayBuy` is set
 
-1. A **Buy on eBay** box immediately after the Short version / TL;DR opening (or after the first section, if the post has no Short version heading). It sits above the hero image so it can show on the first screen of a 390px phone.
-   - A large primary button for the exact card, using `raw`.
-   - A second button for graded copies when `graded` is set.
-   - The line “Paid link. We may earn a commission.” beside the buttons.
+1. A **Buy on eBay** box immediately under the commission / disclosure line at the top of the article, and **again after the main price table**. Each live `{{EBAY:...}}` token becomes one large primary button. The line “Paid link. We may earn a commission.” sits with the buttons.
 2. A **Shop this grade** link on each row of a price-by-grade table (a Markdown table whose first column is `Grade`, and whose other headers look like prices rather than eBay item numbers or population counts).
 3. A **Shop on eBay** bar, **mobile only** (viewports under 768px), using the `raw` query. The page reserves space for it (`safe-area-inset` included) so it does not cover the article or the footer.
 
@@ -25,9 +35,12 @@ ebayBuy:
 
 | Key | Required | Meaning |
 | --- | --- | --- |
-| `raw` | Yes, when `ebayBuy` is present | Exact-card search for ungraded / raw copies. Drives the primary button, the mobile bar, and “raw” table rows (labels that start with Raw or include “ungraded”). |
-| `graded` | No | Search for graded copies. Drives the second button, and is the base for “Shop this grade” when a row is not in `grades`. Omit it on sealed-product guides that have no graded market. |
+| `raw` | No | Fallback search used only if the article has no live `{{EBAY:...}}` tokens and no `buttons` list. Also used for “raw” rows in Shop this grade tables. |
+| `graded` | No | Fallback “Shop graded copies” button when there are no tokens or `buttons`. Also the default base for “Shop this grade”. |
 | `grades` | No | Map a table grade label to a full search query. Use this when the default would be too loose (Black Label, a different grader, a specific print). Keys should match the grade cell text, ignoring bold markdown and extra spaces. |
+| `buttons` | No | A list of `{ label, query }` buttons. These appear first and override the label of a matching article token. New queries are added (supplemented) unless `replace` is true. |
+| `replace` | No | When `true`, only `buttons` are shown; article tokens are ignored. |
+| `off` or `ebayBuy: false` | No | Forces the feature off even if the article has tokens. |
 
 Do not add any other keys under `ebayBuy`. A typo fails `npm run check` / `npm run test:content` / the build.
 

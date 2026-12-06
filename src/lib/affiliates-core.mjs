@@ -293,6 +293,109 @@ export function buildAffiliateLink(programKey, destination, env = process.env) {
   };
 }
 
+
+/** True for www.ebay.com, help.ebay.com, and other ebay.com hosts. */
+export function isEbayComUrl(value) {
+  try {
+    const host = new URL(value).hostname.replace(/^www\./, "").toLowerCase();
+    return host === "ebay.com" || host.endsWith(".ebay.com");
+  } catch {
+    return false;
+  }
+}
+
+/** The Satoshi Finds storefront (ebay.com/inf/...) stays untagged, URL unchanged. */
+export function isEbayStorefrontUrl(value) {
+  if (!isEbayComUrl(value)) return false;
+  try {
+    const path = new URL(value).pathname;
+    return path === "/inf" || path.startsWith("/inf/");
+  } catch {
+    return false;
+  }
+}
+
+/**
+ * Route an eBay URL through the Partner Network helper.
+ * Storefront /inf/ links are left alone. Other ebay.com links get campid when
+ * the campaign ID is set. Already-tagged links keep their destination and
+ * receive the configured campid.
+ */
+export function affiliateEbayLink(destination, placement, env = process.env) {
+  const href = clean(destination);
+  if (!isEbayComUrl(href) || isEbayStorefrontUrl(href)) {
+    return { href, affiliate: false, program: "ebay", rel: "noopener noreferrer", skipped: true };
+  }
+  const result = withEbayPlacement(buildAffiliateLink("ebay", href, env), placement);
+  return { ...result, skipped: false };
+}
+
+const FENCE = /^(```|~~~)/;
+
+/**
+ * Rewrite ebay.com links in Markdown (link hrefs, autolinks, and bare URLs)
+ * the same way the article renderer does. Code fences are left untouched.
+ */
+export function rewriteEbayUrlsInMarkdown(markdown, placement, env = process.env) {
+  const lines = String(markdown ?? "").split("\n");
+  let inFence = false;
+  const out = lines.map((line) => {
+    if (FENCE.test(line.trim())) {
+      inFence = !inFence;
+      return line;
+    }
+    if (inFence) return line;
+    return rewriteEbayUrlsInLine(line, placement, env);
+  });
+  return out.join("\n");
+}
+
+function rewriteEbayUrlsInLine(line, placement, env) {
+  // Markdown links and angle autolinks: ...](https://www.ebay.com/...) or <https://www.ebay.com/...>
+  let result = line.replace(/(\[[^\]]*\]\(|<)(https?:\/\/[^)\s>]+)([)>])/g, (full, open, url, close) => {
+    if (!isEbayComUrl(url)) return full;
+    return `${open}${affiliateEbayLink(url, placement, env).href}${close}`;
+  });
+  // Bare URLs not already inside a link or angle bracket.
+  result = result.replace(/(^|[^(\]<])(https?:\/\/[^\s<)]+)/g, (full, prefix, url) => {
+    const trimmed = url.replace(/[.,;:!?)]+$/, "");
+    const trail = url.slice(trimmed.length);
+    if (!isEbayComUrl(trimmed)) return full;
+    return `${prefix}${affiliateEbayLink(trimmed, placement, env).href}${trail}`;
+  });
+  return result;
+}
+
+/** hrefs that will appear in rendered article HTML after placeholder resolution and EPN wrapping. */
+export function renderedEbayHrefs(markdown, options = {}) {
+  const env = options.env ?? process.env;
+  const source = options.source ?? "content";
+  const placement = options.placement ?? "";
+  const resolved = resolveAffiliatePlaceholders(markdown, { env, source, placement });
+  const rewritten = rewriteEbayUrlsInMarkdown(resolved.content, placement, env);
+  const hrefs = [];
+  const seen = new Set();
+  const add = (url) => {
+    if (!isEbayComUrl(url) || seen.has(url)) return;
+    seen.add(url);
+    hrefs.push(url);
+  };
+  let inFence = false;
+  for (const line of rewritten.split("\n")) {
+    if (FENCE.test(line.trim())) {
+      inFence = !inFence;
+      continue;
+    }
+    if (inFence) continue;
+    for (const match of line.matchAll(/\[[^\]]*\]\((https?:\/\/[^)\s]+)\)/g)) add(match[1]);
+    for (const match of line.matchAll(/<(https?:\/\/[^>\s]+)>/g)) add(match[1]);
+    for (const match of line.matchAll(/(^|[^(\]<])(https?:\/\/[^\s<)]+)/g)) {
+      add(match[2].replace(/[.,;:!?)]+$/, ""));
+    }
+  }
+  return hrefs;
+}
+
 const PLACEHOLDER = /\{\{([^{}]+)\}\}/g;
 const AFFILIATE_TOKEN = /^AFFILIATE:([A-Za-z]+)(?::(https:\/\/[^}]+))?$/i;
 const EBAY_TOKEN = /^EBAY:(.*)$/i;

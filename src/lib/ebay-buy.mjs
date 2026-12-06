@@ -7,7 +7,7 @@
 import { AFFILIATE_REL, ebayLink, withEbayPlacement } from "./affiliates-core.mjs";
 
 const GRADERS = new Set(["PSA", "CGC", "BGS", "TAG", "SGC", "ACE", "HGA", "PCA", "GSG"]);
-const ALLOWED_KEYS = new Set(["raw", "graded", "grades"]);
+const ALLOWED_KEYS = new Set(["raw", "graded", "grades", "buttons", "replace", "off"]);
 const SHORT_VERSION = /^(?:\*\*)?(short version|tl;?dr)\b/i;
 const SOURCE_HEADER = /item\s*no|item numbers|listing title|\bcert\b/i;
 const PRICE_HEADER = /median|price|value|range|sold|unlimited|shadowless|1st edition|first edition/i;
@@ -87,23 +87,28 @@ function requireQuery(value, name, field) {
   return query;
 }
 
+const GENERIC_BUTTON_LABEL = /^(?:live|current|available|shop|browse)?\s*(?:listings|listed now|shop now|buy(?: on eBay)?)\s*$/i;
+const DISCLOSURE_LINE = /^(?:\*|_)?\s*we may earn a commission\b/i;
+
 /**
- * Parse optional `ebayBuy` frontmatter. Missing / empty is off.
- * When present, `raw` is required; `graded` and `grades` are optional.
+ * Parse optional `ebayBuy` frontmatter. Missing / empty is off unless the
+ * article already has {{EBAY:...}} tokens (resolved later). `ebayBuy: false`
+ * forces the feature off. `raw` is optional when buttons or body tokens exist.
  */
 export function parseEbayBuy(value, name = "frontmatter") {
   if (value === undefined || value === null || value === "") return undefined;
+  if (value === false) return { off: true };
   if (typeof value !== "object" || Array.isArray(value)) {
-    throw new Error(`${name}: ebayBuy must be a mapping with a raw query, for example ebayBuy: { raw: "Umbreon VMAX 215/203", graded: "Umbreon VMAX 215/203 PSA" }.`);
+    throw new Error(`${name}: ebayBuy must be a mapping, for example ebayBuy: { raw: "Umbreon VMAX 215/203", graded: "Umbreon VMAX 215/203 PSA" }.`);
   }
   const unknown = Object.keys(value).filter((key) => !ALLOWED_KEYS.has(key));
   if (unknown.length) {
-    throw new Error(`${name}: ebayBuy has unknown key${unknown.length === 1 ? "" : "s"} "${unknown.join('", "')}". Use raw, graded, and optional grades.`);
+    throw new Error(`${name}: ebayBuy has unknown key${unknown.length === 1 ? "" : "s"} "${unknown.join('", "')}". Use raw, graded, grades, buttons, and replace.`);
   }
-  if (value.raw === undefined || value.raw === null || value.raw === "") {
-    throw new Error(`${name}: ebayBuy.raw is required when ebayBuy is set (the exact-card search for the primary button and the mobile bar).`);
-  }
-  const raw = requireQuery(value.raw, name, "raw");
+  if (value.off === true) return { off: true };
+  const raw = value.raw === undefined || value.raw === null || value.raw === ""
+    ? undefined
+    : requireQuery(value.raw, name, "raw");
   const graded = value.graded === undefined || value.graded === null || value.graded === ""
     ? undefined
     : requireQuery(value.graded, name, "graded");
@@ -121,7 +126,39 @@ export function parseEbayBuy(value, name = "frontmatter") {
       grades[label] = requireQuery(query, name, `grades.${key}`);
     }
   }
-  return { raw, ...(graded ? { graded } : {}), ...(grades && Object.keys(grades).length ? { grades } : {}) };
+  let buttons;
+  if (value.buttons !== undefined && value.buttons !== null && value.buttons !== "") {
+    if (!Array.isArray(value.buttons)) {
+      throw new Error(`${name}: ebayBuy.buttons must be a list of { label, query } mappings.`);
+    }
+    buttons = value.buttons.map((item, index) => parseButton(item, name, index));
+  }
+  const replace = value.replace === true;
+  if (replace && !(buttons && buttons.length)) {
+    throw new Error(`${name}: ebayBuy.replace is true, but ebayBuy.buttons is empty.`);
+  }
+  if (!raw && !graded && !(buttons && buttons.length) && !grades) {
+    // Empty mapping is allowed: the box is filled from {{EBAY:...}} tokens in the article.
+  }
+  return {
+    ...(raw ? { raw } : {}),
+    ...(graded ? { graded } : {}),
+    ...(grades && Object.keys(grades).length ? { grades } : {}),
+    ...(buttons && buttons.length ? { buttons } : {}),
+    ...(replace ? { replace: true } : {}),
+  };
+}
+
+function parseButton(item, name, index) {
+  if (!item || typeof item !== "object" || Array.isArray(item)) {
+    throw new Error(`${name}: ebayBuy.buttons[${index}] must be a { label, query } mapping.`);
+  }
+  const label = normalizeGradeLabel(item.label ?? item.title ?? item.text);
+  const query = requireQuery(item.query ?? item.search, name, `buttons[${index}].query`);
+  if (!label) {
+    throw new Error(`${name}: ebayBuy.buttons[${index}] needs a nonempty label.`);
+  }
+  return { label, query };
 }
 
 /** True when this markdown table is a price-by-grade table we should add shop links to. */
@@ -192,4 +229,137 @@ export function ebayBuyLink(query, placement, env = process.env) {
     rel: AFFILIATE_REL,
     query: q,
   };
+}
+
+const LIVE_EBAY_TOKEN_LINK = /\[([^\]]+)\]\(\{\{\s*EBAY:(?!_SOLD)([^}]+)\s*\}\}\)/gi;
+
+function normalizeQuery(value) {
+  return clean(value).replace(/\s+/g, " ");
+}
+
+/** Visible label for a generic "live listings" link, using the list-item prefix when present. */
+export function buttonLabelForToken(label, query, line) {
+  const rawLabel = normalizeGradeLabel(label);
+  if (rawLabel && !GENERIC_BUTTON_LABEL.test(rawLabel)) return rawLabel;
+  const prefix = (line || "").match(/^\s*[-*]\s+(?:\*\*)?(.+?)(?:\*\*)?\s*:/) ;
+  if (prefix) {
+    const fromList = normalizeGradeLabel(prefix[1]);
+    if (fromList) return fromList;
+  }
+  return rawLabel || normalizeQuery(query);
+}
+
+/**
+ * Live {{EBAY:query}} Markdown links in article source (not {{EBAY_SOLD:...}}).
+ * First unique query wins. Generic labels borrow the surrounding list label.
+ */
+export function extractEbayBuyTokens(markdown) {
+  const buttons = [];
+  const seen = new Set();
+  for (const line of String(markdown || "").split(/\r?\n/)) {
+    LIVE_EBAY_TOKEN_LINK.lastIndex = 0;
+    let match;
+    while ((match = LIVE_EBAY_TOKEN_LINK.exec(line))) {
+      const query = normalizeQuery(match[2]);
+      const key = query.toLowerCase();
+      if (!query || seen.has(key)) continue;
+      seen.add(key);
+      buttons.push({ label: buttonLabelForToken(match[1], query, line), query });
+    }
+  }
+  return buttons;
+}
+
+/**
+ * Buttons for the Buy on eBay box: article {{EBAY:...}} tokens by default,
+ * with frontmatter buttons overriding or (when not replace) supplementing them.
+ * raw/graded frontmatter is a fallback only when the article has no live tokens.
+ */
+export function resolveBuyButtons(config, markdown) {
+  if (!config || config.off) return [];
+  const fromArticle = extractEbayBuyTokens(markdown);
+  const fromMatter = Array.isArray(config.buttons) ? config.buttons : [];
+  if (config.replace) return fromMatter;
+  const merged = [];
+  const seen = new Set();
+  const add = (button) => {
+    const key = normalizeQuery(button.query).toLowerCase();
+    if (!key || seen.has(key)) return;
+    seen.add(key);
+    merged.push({ label: button.label, query: normalizeQuery(button.query) });
+  };
+  fromMatter.forEach(add);
+  fromArticle.forEach(add);
+  if (!merged.length) {
+    if (config.raw) add({ label: "Shop raw copies", query: config.raw });
+    if (config.graded) add({ label: "Shop graded copies", query: config.graded });
+  }
+  return merged;
+}
+
+function tableHeaderCells(line) {
+  return line.split("|").slice(1, -1).map((cell) => normalizeGradeLabel(cell));
+}
+
+function isFenceOrHeading(line) {
+  return /^#{1,6}\s/.test(line) || /^```/.test(line.trim());
+}
+
+/** A sold-price or grade-price table, not a product-contents or sources table. */
+export function isMainPriceTable(headers) {
+  const labels = (headers || []).map((header) => normalizeGradeLabel(header));
+  if (labels.length < 2) return false;
+  if (labels.some((header) => SOURCE_HEADER.test(header))) return false;
+  return labels.some((header) => PRICE_HEADER.test(header));
+}
+
+function firstPriceTableEnd(lines) {
+  let i = 0;
+  while (i < lines.length) {
+    const line = lines[i];
+    if (isFenceOrHeading(line) && /^```/.test(line.trim())) {
+      i += 1;
+      while (i < lines.length && !/^```/.test(lines[i].trim())) i += 1;
+      i += 1;
+      continue;
+    }
+    if (/^\s*\|/.test(line) && i + 1 < lines.length && /^\s*\|?\s*:?-{3,}/.test(lines[i + 1].replace(/\|/g, "|"))) {
+      const headers = tableHeaderCells(line);
+      let end = i + 1;
+      while (end + 1 < lines.length && /^\s*\|/.test(lines[end + 1])) end += 1;
+      if (isMainPriceTable(headers)) return end;
+      i = end + 1;
+      continue;
+    }
+    i += 1;
+  }
+  return -1;
+}
+
+function isDisclosureLine(line) {
+  return DISCLOSURE_LINE.test(normalizeGradeLabel(line));
+}
+
+/**
+ * Split the body so a Buy on eBay box can sit under the commission line
+ * and again after the main price table.
+ */
+export function splitBuyBoxSlots(content) {
+  const lines = String(content || "").split(/\r?\n/);
+  let i = 0;
+  while (i < lines.length && !lines[i].trim()) i += 1;
+  let disclosureEnd = i;
+  if (i < lines.length && isDisclosureLine(lines[i])) {
+    disclosureEnd = i + 1;
+    if (disclosureEnd < lines.length && !lines[disclosureEnd].trim()) disclosureEnd += 1;
+  }
+  const disclosure = lines.slice(0, disclosureEnd).join("\n").trim();
+  const after = lines.slice(disclosureEnd);
+  const tableEnd = firstPriceTableEnd(after);
+  if (tableEnd < 0) {
+    return { disclosure, mid: after.join("\n").replace(/^\s*\n/, ""), rest: "", afterTable: false };
+  }
+  const mid = after.slice(0, tableEnd + 1).join("\n").trim();
+  const rest = after.slice(tableEnd + 1).join("\n").replace(/^\s*\n/, "");
+  return { disclosure, mid, rest, afterTable: true };
 }

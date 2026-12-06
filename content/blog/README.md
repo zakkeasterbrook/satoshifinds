@@ -160,14 +160,14 @@ Optional `ebayBuy` frontmatter adds a Buy on eBay box after the Short version / 
 
 ```yaml
 ebayBuy:
-  raw: "Umbreon VMAX 215/203"
-  graded: "Umbreon VMAX 215/203 PSA"
-  # optional per-grade overrides:
-  # grades:
-  #   "BGS 10 Black Label": "Umbreon VMAX 215/203 BGS 10 Black Label"
+  raw: "Umbreon VMAX 215/203"           # optional fallback
+  graded: "Umbreon VMAX 215/203 PSA"    # optional fallback
+  # buttons:                            # optional override / supplement
+  #   - label: "PSA 10, listed now"
+  #     query: "Umbreon VMAX 215/203 Evolving Skies PSA 10"
 ```
 
-`raw` is required when `ebayBuy` is set. `graded` and `grades` are optional. Queries must be tight and exact. A typo fails `npm run check` and the build.
+The box is filled from the article's `[label]({{EBAY:exact query}})` tokens by default (not `{{EBAY_SOLD:...}}`). Frontmatter `buttons` can override or add to them. `raw` and `graded` are optional fallbacks. A typo fails `npm run check` and the build. The box sits under the commission line and again after the main price table.
 
 ## Checklist for a new post
 
