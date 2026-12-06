@@ -1,0 +1,27 @@
+{
+ "post": "umbreon-vmax-alt-art-215-203-value",
+ "name": "umbreon-vmax-215-price-by-grade",
+ "type": "bar",
+ "png": true,
+ "title": "Umbreon VMAX alt art 215/203 (Moonbreon): price by grade",
+ "subtitle": "Median of the five most recent sold rows per grade, via PriceCharting (read Dec 5, 2026).",
+ "unit": "usd",
+ "bars": [
+  {"label": "Raw NM", "sublabel": "TCGplayer", "value": 1950},
+  {"label": "PSA 9", "sublabel": "", "value": 1800},
+  {"label": "PSA 8", "sublabel": "", "value": 1840},
+  {"label": "BGS 9.5", "sublabel": "", "value": 2150},
+  {"label": "CGC 10", "sublabel": "", "value": 2430},
+  {"label": "PSA 10", "sublabel": "Most traded 10", "value": 3200, "highlight": true},
+  {"label": "CGC 10 Pristine", "sublabel": "", "value": 3800},
+  {"label": "TAG 10", "sublabel": "", "value": 4100},
+  {"label": "BGS 10 Pristine", "sublabel": "", "value": 4500}
+ ],
+ "source": "Source: eBay and TCGplayer sold rows on PriceCharting's Umbreon VMAX #215 (Evolving Skies) page, read Dec 5, 2026.",
+ "note": "BGS 10 Black Label ($25,500 to $34,800 in 2026) is left off the scale. PSA 8 and PSA 9 sell near the raw price.",
+ "alt": "Bar chart of median sold prices for the Umbreon VMAX alt art 215/203 by grade, December 2026: raw near mint $1,950, PSA 9 $1,800, PSA 8 $1,840, BGS 9.5 $2,150, CGC 10 $2,430, PSA 10 $3,200, CGC 10 Pristine $3,800, TAG 10 $4,100, BGS 10 Pristine $4,500.",
+ "caption": "Original chart by Satoshi Finds, drawn from the dated sold rows described in this article.",
+ "data_sources": [
+  "https://www.pricecharting.com/game/pokemon-evolving-skies/umbreon-vmax-215"
+ ]
+}

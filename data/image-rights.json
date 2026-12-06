@@ -7897,6 +7897,46 @@
       "alt": "A vintage Generation 1 Optimus Prime toy in robot mode, red cab chest with chrome grille, blue legs and a black rifle, on a white background",
       "width": 715,
       "height": 1024
+    },
+    {
+      "file": "/images/blog/umbreon-vmax-alt-art-215-203-value/umbreon-vmax-215-price-by-grade.svg",
+      "kind": "original",
+      "post": "umbreon-vmax-alt-art-215-203-value",
+      "title": "Umbreon VMAX alt art 215/203 (Moonbreon): price by grade",
+      "author": "Satoshi Finds",
+      "author_url": "https://satoshifinds.org",
+      "source_url": "",
+      "license": "Original work by Satoshi Finds",
+      "license_url": "",
+      "checked": "2026-12-06",
+      "sha256": "11902f514470d4a7e108797e4f8c452150534fd0e4deb96b786a4dcb93f0cc59",
+      "changes": "none",
+      "alt": "Bar chart of median sold prices for the Umbreon VMAX alt art 215/203 by grade, December 2026: raw near mint $1,950, PSA 9 $1,800, PSA 8 $1,840, BGS 9.5 $2,150, CGC 10 $2,430, PSA 10 $3,200, CGC 10 Pristine $3,800, TAG 10 $4,100, BGS 10 Pristine $4,500.",
+      "caption": "Original chart by Satoshi Finds, drawn from the dated sold rows described in this article.",
+      "subject_note": "Original diagram or chart drawn from scratch by Satoshi Finds. Contains no card art, logos or third-party images.",
+      "data_sources": [
+        "https://www.pricecharting.com/game/pokemon-evolving-skies/umbreon-vmax-215"
+      ]
+    },
+    {
+      "file": "/images/blog/umbreon-vmax-alt-art-215-203-value/umbreon-vmax-215-price-by-grade.png",
+      "kind": "original",
+      "post": "umbreon-vmax-alt-art-215-203-value",
+      "title": "Umbreon VMAX alt art 215/203 (Moonbreon): price by grade",
+      "author": "Satoshi Finds",
+      "author_url": "https://satoshifinds.org",
+      "source_url": "",
+      "license": "Original work by Satoshi Finds",
+      "license_url": "",
+      "checked": "2026-12-06",
+      "sha256": "513dfc420ef067b657319567d3dd58156db588e443c80b411e76c590e6009b1d",
+      "changes": "none",
+      "alt": "Bar chart of median sold prices for the Umbreon VMAX alt art 215/203 by grade, December 2026: raw near mint $1,950, PSA 9 $1,800, PSA 8 $1,840, BGS 9.5 $2,150, CGC 10 $2,430, PSA 10 $3,200, CGC 10 Pristine $3,800, TAG 10 $4,100, BGS 10 Pristine $4,500.",
+      "caption": "Original chart by Satoshi Finds, drawn from the dated sold rows described in this article.",
+      "subject_note": "Original diagram or chart drawn from scratch by Satoshi Finds. Contains no card art, logos or third-party images.",
+      "data_sources": [
+        "https://www.pricecharting.com/game/pokemon-evolving-skies/umbreon-vmax-215"
+      ]
     }
   ]
 }
