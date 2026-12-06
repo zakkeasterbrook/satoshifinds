@@ -1,0 +1,18 @@
+{
+ "post": "blue-eyes-white-dragon-lob-001-1st-edition",
+ "name": "blue-eyes-lob-001-1st-by-grade",
+ "type": "bar",
+ "title": "1st Edition LOB-001 Blue-Eyes: PSA 9 vs PSA 10 in 2026",
+ "subtitle": "Highest and lowest 2026 public results we could date. PSA 9 eBay sales exclude premium; PSA 10 auction results include it.",
+ "unit": "usd",
+ "bars": [
+  {"label": "PSA 9, low (eBay, Nov 22)", "sublabel": "CardVolume", "value": 7200},
+  {"label": "PSA 9, high (eBay, Aug 11)", "sublabel": "CardVolume", "value": 10000},
+  {"label": "PSA 10, low (Goldin, Sep 9)", "sublabel": "incl. premium", "value": 56120},
+  {"label": "PSA 10, high (Fanatics, sold Nov 2)", "sublabel": "incl. premium, reported", "value": 78000, "highlight": true}
+ ],
+ "source": "Sources: CardVolume (PSA 9 eBay rows, Aug 11 to Nov 22, 2026, n=3); Goldin and Fanatics Collect lot pages. Read Dec 6, 2026.",
+ "alt": "Bar chart of 2026 1st Edition LOB-001 Blue-Eyes White Dragon results: PSA 9 eBay sales from $7,200 (Nov 22) to $10,000 (Aug 11), and PSA 10 auction results from $56,120 at Goldin (Sep 9) to $78,000 at Fanatics (sold Nov 2, reported).",
+ "caption": "Original chart by Satoshi Finds, drawn from the CardVolume, Goldin and Fanatics Collect pages cited in this article.",
+ "data_sources": ["https://cardvolume.com/yugioh/legend-of-blue-eyes/blue-eyes-white-dragon-lob-001/"]
+}
