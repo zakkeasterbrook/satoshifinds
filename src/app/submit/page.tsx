@@ -7,7 +7,7 @@ import styles from "./submit.module.css";
 
 export const metadata: Metadata = pageMetadata({
   title: "Submit Your Rare Collectible",
-  description: "Send Satoshi Finds photos of a rare card, sealed product, video game, toy, LEGO set or comic. Every submission is reviewed privately before anything is published.",
+  description: "Send photos of a rare card, sealed product, game, toy, LEGO set or comic. Every submission is reviewed privately before it is published.",
   path: "/submit",
 });
 
