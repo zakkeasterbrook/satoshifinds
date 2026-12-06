@@ -1,0 +1,25 @@
+{
+ "post": "blue-eyes-white-dragon-lob-001-1st-edition",
+ "name": "blue-eyes-lob-001-1st-psa-10-public-sales",
+ "type": "bar",
+ "png": true,
+ "title": "1st Edition LOB-001 Blue-Eyes in PSA 10: public sales",
+ "subtitle": "Price basis differs: the 2020 eBay sale excludes premium; the 2026 auction results include buyer's premium.",
+ "unit": "usd",
+ "bars": [
+  {"label": "eBay, Oct 28, 2020", "sublabel": "hammer, no premium (CardVolume)", "value": 85100, "highlight": true},
+  {"label": "Fanatics, sold Nov 2, 2026", "sublabel": "incl. premium, reported", "value": 78000},
+  {"label": "Fanatics, sold Oct 12, 2026", "sublabel": "incl. premium, reported", "value": 72000},
+  {"label": "Fanatics, sold Nov 23, 2026", "sublabel": "incl. premium, reported", "value": 66000},
+  {"label": "Goldin, Sep 9, 2026", "sublabel": "incl. premium ($46,000 hammer)", "value": 56120}
+ ],
+ "source": "Sources: CardVolume card page and records index (read Dec 6, 2026); Goldin and Fanatics Collect lot pages (read Dec 5-6, 2026). Fanatics results are reported; payment unconfirmed.",
+ "alt": "Bar chart of public 1st Edition LOB-001 Blue-Eyes White Dragon PSA 10 sales: $85,100 on eBay, October 28, 2020, excluding premium; and 2026 auction results including buyer's premium: Fanatics $78,000 (sold Nov 2), $72,000 (sold Oct 12) and $66,000 (sold Nov 23), and Goldin $56,120 (Sep 9, $46,000 hammer).",
+ "caption": "Original chart by Satoshi Finds, drawn from the CardVolume, Goldin and Fanatics Collect pages cited in this article.",
+ "data_sources": [
+  "https://cardvolume.com/yugioh/legend-of-blue-eyes/blue-eyes-white-dragon-lob-001/",
+  "https://cardvolume.com/records/",
+  "https://goldin.co/item/2002-yu-gi-oh-the-legend-of-blue-eyes-white-dragon-bewd-1st-edition-ulbbtn8",
+  "https://www.fanaticscollect.com/weekly/2c027124-bb60-11f1-a41c-02fffca747bb/2002-yu-gi-oh-legend-of-blue-eyes-1st-edition-blue-eyes-white-dragon-lob-001-psa-10-gem-mint"
+ ]
+}

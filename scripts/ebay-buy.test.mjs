@@ -194,8 +194,8 @@ test("splitBuyBoxSlots puts the box under the commission line and after the main
 describe("price guides use their {{EBAY:...}} tokens as buy buttons", () => {
   const cases = [
     ["content/blog/umbreon-vmax-alt-art-215-203-value.md", "Current PSA 10 listings", "Umbreon VMAX 215/203 Evolving Skies PSA 10", 5],
-    ["content/blog/base-set-charizard-price-guide.md", "Current Unlimited Charizard PSA 9 listings", "1999 Pokemon Base Set Charizard Holo 4/102 PSA 9", 5],
-    ["content/blog/prismatic-evolutions-sealed-price-guide.md", "Elite Trainer Box", "Pokemon Prismatic Evolutions Elite Trainer Box sealed", 7],
+    ["content/blog/base-set-charizard-price-guide.md", "Current raw Unlimited Charizard listings", "1999 Pokemon Base Set Charizard Holo 4/102 Unlimited", 6],
+    ["content/blog/prismatic-evolutions-sealed-price-guide.md", "Elite Trainer Box", "Pokemon Prismatic Evolutions Elite Trainer Box sealed", 8],
   ];
   for (const [file, firstLabel, firstQuery, count] of cases) {
     test(file, () => {

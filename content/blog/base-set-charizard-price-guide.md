@@ -4,7 +4,7 @@ description: "What the 1999 Base Set Charizard #4 sold for, raw and PSA 1 to 10,
 seoTitle: "Base Set Charizard Value Guide: Prices by Grade (Dec 2026)"
 seoDescription: "Base Set Charizard sold prices to Dec 5, 2026: Unlimited PSA 9 $3,100, Shadowless PSA 8 $6,500, 1st Edition PSA 8 $40,500. Every sale dated, plus fakes."
 date: "2026-12-05"
-updated: "2026-12-05"
+updated: "2026-12-06"
 author: "Satoshi"
 draft: false
 category: "pokemon"
@@ -31,6 +31,7 @@ We may earn a commission if you buy through our guide.
 | Prints | 1st Edition, Shadowless, Unlimited (and a later 2000 "1999-2000" copyright print) |
 | Population | PSA has graded **489** Unlimited, **58** Shadowless and **123** 1st Edition copies at 10 (PSA column on PriceCharting's pop pages, as of Dec 5, 2026) |
 | Recent sale | 1st Edition, PSA 8, **$40,000**, eBay item 307257367614, Nov 17, 2026 |
+| Unlimited raw, wider sample | **$130 to $495**, median **$325**, n=28 eBay sales, Dec 2 to Dec 5, 2026 |
 | Unlimited by grade | Raw $354 · PSA 7 $700 · PSA 8 $1,325 · PSA 9 $3,100 · PSA 10 $32,600 (medians of five, to Dec 5, 2026) |
 | Top 2026 auction | 1st Edition PSA 10, **$518,500** with premium, Goldin, Mar 8, 2026 |
 | Shop | Buy on eBay buttons are in the box above · [Sold prices]({{EBAY_SOLD:Base Set Charizard 4/102}}) |
@@ -39,15 +40,11 @@ We may earn a commission if you buy through our guide.
 
 The medians are medians of the five most recent matching sales per grade, not valuations, and thin grades say so. Goldin also sold the "Logan Paul Break" PSA 10 for **$954,800** on February 16, 2026; details below.
 
-All three English prints side by side, as Goldin posted them in July 2026:
+All three English prints side by side: the PSA 8 trio Goldin offered in its Summer TCG Elite Auction, with sequential PSA certification numbers (1st Edition, Shadowless, Unlimited):
 
-```x-post
-url: https://x.com/GoldinCo/status/2082813652432764963
-author: Goldin
-handle: GoldinCo
-date: 2026-07-30
-text: Three Charizards. One legendary lineup. 💥 This remarkable trio brings together the 1st Edition, Shadowless, and Unlimited Base Set Charizard, each graded PSA NM-MT 8 and carrying sequential certification numbers.
-```
+![Three PSA 8 Base Set Charizard slabs on stands, side by side: 1st Edition, Shadowless and Unlimited, with sequential PSA certification numbers, offered by Goldin in its Summer TCG Elite Auction.](/images/blog/base-set-charizard-price-guide/goldin-charizard-psa-8-trio-1st-shadowless-unlimited.jpg)
+
+Goldin announced the lot on X on July 30, 2026; the photo links to its lot page. It is shown to identify the three prints, and its price is not used in our tables.
 
 ## Price by grade at a glance
 
@@ -81,6 +78,10 @@ There are three English Base Set Charizard prints that collectors price separate
 
 A slab that says neither "1st Edition" nor "Shadowless" is, in practice, an Unlimited card. Read the label against the card anyway. CGC also describes a fourth, later English print from 2000 that changed the copyright line to "1999-2000"; it has Unlimited's drop shadow and sells separately. Reprints in later sets (Base Set 2, Evolutions, Celebrations and others) are different cards with their own prices, and we excluded them.
 
+The two checks, drawn as a diagram (no card art):
+
+![Diagram of three generic card outlines: the 1st Edition has a black EDITION 1 stamp below the left edge of the art box and no shadow; the Shadowless has neither a stamp nor a shadow; the Unlimited has a grey drop shadow on the right and bottom of the art box and bolder HP text.](/images/blog/base-set-charizard-price-guide/base-set-charizard-print-differences.png)
+
 ## How were these prices collected?
 
 - **Source.** eBay's own sold pages block automated access from our research machine, and 130point (a sold-price search site) is behind a bot check. The rows come from the sold-listing tables on PriceCharting's [Unlimited](https://www.pricecharting.com/game/pokemon-base-set/charizard-4), [Shadowless](https://www.pricecharting.com/game/pokemon-base-set/charizard-shadowless-4) and [1st Edition](https://www.pricecharting.com/game/pokemon-base-set/charizard-1st-edition-4) Charizard #4 pages, which record eBay sales with their eBay item numbers. We read them on December 5, 2026. Auction-house results (Goldin, Fanatics Collect) come from the lot pages linked beside each number.
@@ -90,6 +91,25 @@ A slab that says neither "1st Edition" nor "Shadowless" is, in practice, an Unli
 - **Population.** PSA's own population pages refuse our research machine, so population counts come from PriceCharting's PSA column and are cross-checked below.
 
 ## What is an Unlimited Base Set Charizard worth?
+
+The Unlimited print is the one with the drop shadow beside the art box; the right-hand slab in Goldin's PSA 8 trio at the top of this guide is an Unlimited copy.
+
+### What does a raw Unlimited Charizard sell for?
+
+Across a wider sample, **28 raw Unlimited Charizards** sold on eBay between **December 2 and December 5, 2026** for **$130 to $495**, with a median of **$325**. These are eBay sold rows recorded by PriceCharting, read December 5 and rechecked December 6, 2026; the December 6 raw sales on the same page ($155 to $360) fall inside that band.
+
+TCGplayer's own November 2026 report of top-selling Pokémon singles (sales November 1 to 29, 2026, cards averaging $50 or more) ranked the **Base Set Charizard #63**, with an **average sale price of $357.00** on TCGplayer ([TCGplayer, read December 6, 2026](https://seller.tcgplayer.com/blog/top-selling-pok%C3%A9mon-cards-on-tcgplayer-november-2026)). That is a TCGplayer average across conditions, kept separate from the eBay figures.
+
+That median sits a little below the **$354** median of the five most recent raw sales in the table below, which is what a five-sale snapshot does. Raw condition varies a lot, so a raw card's photos matter more than its title.
+
+| Raw Unlimited sample | Median | Range | Sales | Window |
+| --- | --- | --- | --- | --- |
+| Wider December sample | **$325** | $130 to $495 | 28 | Dec 2 to Dec 5, 2026 |
+| Five most recent | **$354** | $202.36 to $491.99 | 5 | Dec 4 to Dec 5, 2026 |
+
+[Raw Unlimited Charizard sold prices]({{EBAY_SOLD:1999 Pokemon Base Set Charizard Holo 4/102 Unlimited}}) | [Current raw Unlimited Charizard listings]({{EBAY:1999 Pokemon Base Set Charizard Holo 4/102 Unlimited}})
+
+### Unlimited prices by grade
 
 ![Bar chart of median eBay sold prices for the Unlimited Base Set Charizard by grade, read December 5, 2026: raw $354, PSA 7 $700, PSA 8 $1,325, PSA 9 $3,100, PSA 10 $32,600.](/images/blog/base-set-charizard-price-guide/base-set-charizard-unlimited-grade-ladder.svg)
 
@@ -129,6 +149,16 @@ The PSA 9 rows:
 | Nov 30, 2026 | $3,851 | 287744671202 | Pokemon Charizard Holo Base Set Unlimited 4/102 PSA 9 Mint 4/102 |
 | Nov 29, 2026 | $3,100 | 407395667350 | 1999 Pokémon Charizard Base Set Holo Rare PSA 9 Graded 004/102 |
 
+What a graded Unlimited copy looks like, front, back and PSA label in one photo, from Classic Auctions' November 2026 sale (a PSA 9):
+
+```x-post
+url: https://x.com/classic_auction/status/2121675809513464177
+author: Classic Auctions.net
+handle: classic_auction
+date: 2026-11-14
+text: Offered here is this copy of the Charizard Holographic card from the 1999 Pokemon Base Set: Unlimited Edition release. Discover more about this lot and bid today!
+```
+
 Other graders sell for less than PSA at the top. In the same Unlimited rows:
 
 | Grade | Median of five | Range of the five | Sale dates |
@@ -143,7 +173,9 @@ Other graders sell for less than PSA at the top. In the same Unlimited rows:
 
 ## What is a Shadowless Charizard worth?
 
-![Bar chart of median eBay sold prices for the Shadowless Base Set Charizard by grade, 2026: raw $1,225, PSA 1 $790, PSA 2 $910, PSA 3 $975, PSA 4 $980, PSA 5 $1,550, PSA 6 $2,275, PSA 7 $3,700, PSA 8 $6,500, PSA 9 $13,275.](/images/blog/base-set-charizard-price-guide/base-set-charizard-shadowless-grade-ladder.svg)
+A Shadowless card has no stamp and no shadow: the yellow border meets the art-box frame directly. The middle slab in Goldin's PSA 8 trio at the top of this guide is a Shadowless copy. The two places to look, zoomed in:
+
+![Six schematic zoom tiles, not photos. Top row, left edge below the art box: a black EDITION 1 stamp on the 1st Edition, a bare yellow border on the Shadowless and Unlimited. Bottom row, right edge of the art box: no shadow on the 1st Edition and Shadowless, a grey drop shadow on the Unlimited.](/images/blog/base-set-charizard-price-guide/base-set-charizard-stamp-and-shadow-closeups.png)
 
 | Grade | Median of five | Range of the five | Sale dates |
 | --- | --- | --- | --- |
@@ -209,8 +241,6 @@ text: SOLD! 1999 Pokemon Base Set 1st Edition Card #4 Charizard Holo (Thick Stam
 
 ![Bar chart comparing median eBay sold prices at the same grade. PSA 7: Unlimited $700, Shadowless $3,700, 1st Edition $25,000. PSA 8: Unlimited $1,325, Shadowless $6,500, 1st Edition $40,500.](/images/blog/base-set-charizard-price-guide/base-set-charizard-print-premium.svg)
 
-![Bar chart of median eBay sold prices for the 1st Edition Base Set Charizard by grade, 2026: raw titled 1st Edition $12,700, PSA 1 $10,000, PSA 2 $9,750, PSA 3 $10,100, PSA 4 $13,175, PSA 5 $15,487, PSA 6 $14,900, PSA 7 $25,000, PSA 8 $40,500.](/images/blog/base-set-charizard-price-guide/base-set-charizard-1st-edition-grade-ladder.svg)
-
 | Grade | Median of five | Range of the five | Sale dates |
 | --- | --- | --- | --- |
 | Raw (ungraded), titled 1st Edition | **$12,700** | $6,472.44 to $13,850 | Jul 20 to Sep 14, 2026 |
@@ -258,15 +288,9 @@ The $988,888.84 row is far from the three May and June sales, and we could not c
 
 ![Bar chart of 2026 public sales of PSA 10 1st Edition Base Set Charizards: Goldin Feb 16 Logan Paul Break copy $954,800 with premium; Goldin Mar 8 $518,500 with premium; eBay May 13 $362,900; eBay May 27 $325,700; eBay Jun 23 $343,098.](/images/blog/base-set-charizard-price-guide/base-set-charizard-1st-edition-psa-10-sales-2026.svg)
 
-**Thick and thin stamps.** 1st Edition Charizards exist with thick and thin edition stamps. A collector guide reports that stamp thickness is not a sign of a fake, and that PSA labels some copies "Thick Stamp" ([Rorz Cards](https://www.rorzcards.com/fake-pokemon-cards/charizard/)). Goldin's own February 2026 listing for a BGS 9.5 copy names it a "thick stamp" card:
+**Thick and thin stamps.** 1st Edition Charizards exist with thick and thin edition stamps. A collector guide reports that stamp thickness is not a sign of a fake, and that PSA labels some copies "Thick Stamp" ([Rorz Cards](https://www.rorzcards.com/fake-pokemon-cards/charizard/)). Goldin's own February 2026 listing for a BGS 9.5 copy names it a "thick stamp" card ("1999 Pokemon Base Set 1st Edition Thick Stamp Holo #4 Charizard - BGS GEM MINT 9.5", offered in its Pokémon 151 30th Anniversary Auction). Note the black stamp below the left edge of the art box and the missing drop shadow:
 
-```x-post
-url: https://x.com/GoldinCo/status/2027866455165841641
-author: Goldin
-handle: GoldinCo
-date: 2026-02-28
-text: Thick stamp. Holo shine. 1st Edition Charizard at Gem Mint level. 🔥 This 1999 Pokemon Base Set 1st Edition Thick Stamp Holo #4 Charizard - BGS GEM MINT 9.5 is available now in our Pokémon 151 30th Anniversary Auction.
-```
+![A 1st Edition thick-stamp Base Set Charizard in a Beckett BGS 9.5 Gem Mint slab, with the black EDITION 1 stamp below the left edge of the art box and no drop shadow.](/images/blog/base-set-charizard-price-guide/goldin-1st-edition-thick-stamp-charizard-bgs-9-5.jpg)
 
 We did not find a source that prices thick against thin stamps, so we do not.
 
@@ -321,10 +345,18 @@ Start by working out which print the card claims to be, then check the rest agai
 2. **The holo pattern.** CGC describes the real holofoil as a "Galaxy Star" pattern in which the stars change as you move the card ([CGC, Feb. 12, 2021](https://www.cgcgrading.com/news/articles/fake-pokemon-charizard-2Fm6gM1vmujW04XDRidcs0/)). Flat, grainy or all-over rainbow foil is wrong. But a correct pattern is not proof: CGC documented a counterfeit built on a genuine Wizards-era holo card with a printed Charizard glued on top, so the art looked as if it sat on the card instead of being printed into it.
 3. **Fonts and layout.** Compare the HP number, the attack text and the evolution box against a graded copy of the same print, such as the Goldin and Fanatics photos linked above. Fakes often drift in letter weight, spacing and size. Do not judge by color alone: one guide notes that real cards vary in color.
 4. **The light test.** Hold the edge under a bright light. Two collector guides say real vintage cards show a thin dark layer in the core ([Rorz Cards](https://www.rorzcards.com/fake-pokemon-cards/charizard/), [PullMarket](https://pullmarket.io/learn/1st-edition-charizard-guide)). We could not find a grader describing this as a test, so use it as a hint. CGC's lab test found that a genuine card had no UV-reactive inks, while the counterfeit lit up purple and red, and that the fake was roughly two to three times as thick as a normal card.
-5. **The back and the stock.** The back should be crisp and match a graded copy. Too-thin stock, over-laminated surfaces and a glossy, plastic feel are warnings (PullMarket; CGC's fake was extremely glossy).
+5. **The back and the stock.** Classic Auctions' lot photo of a 1st Edition thick-stamp PSA 6 shows the front, the back and the PSA label together, a useful reference for what a real back looks like (embedded below this list). The back should be crisp and match a graded copy. Too-thin stock, over-laminated surfaces and a glossy, plastic feel are warnings (PullMarket; CGC's fake was extremely glossy).
 6. **The slab.** A fake or altered slab is a separate risk from a fake card. Check that the label text matches the print (the PSA 10 label in Goldin's video reads "1ST EDITION"), that the cert number matches the PSA record and the photo, and that the case looks right. Our guides to [verifying a PSA slab before you buy](/blog/how-to-verify-psa-graded-pokemon-cards-before-buying), [fake vintage Pokémon cards](/blog/how-to-spot-fake-vintage-pokemon-cards) and [fake PSA slabs](/blog/fake-psa-slabs-ebay-authenticity-guarantee-buyer-guide) walk through it.
 7. **Reseals and re-slabs.** A card that has been cracked out and resubmitted is not a fake, but it changes the cert number and sometimes the grade. Goldin's March 2026 promotion of a 1st Edition PSA 10 described it as newly re-slabbed. Ask whether the card has been resubmitted, and compare the cert number with any older sale photos you can find.
 8. **The price.** A price far below the rows in this guide is a reason for suspicion before it is a bargain. The $2,500 "PSA 10" above is the example.
+
+```x-post
+url: https://x.com/classic_auction/status/2119807885257425266
+author: Classic Auctions.net
+handle: classic_auction
+date: 2026-11-09
+text: Offered here is this copy of the card regarded as the holy grail of Pokemon cards, the 1999 base set 1st edition holographic offering of Charizard that is also the thick stamp variation.
+```
 
 For any raw card above a few hundred dollars, buy with a return policy, or have the card authenticated or graded before you pay.
 
@@ -374,6 +406,8 @@ The raw rows behind every median are saved with their eBay item numbers in our r
 13. [Fanatics Collect, Shadowless Charizard PSA 10](https://www.fanaticscollect.com/premier/23c2c354-ba9a-11f1-a359-0afffab6ecab). $210,000 with buyer's premium, October 23, 2026.
 14. [Card Ladder, Charizard Shadowless Holo #4 PSA 10](https://www.cardladder.com/ladder/card/1999-pokemon-game-charizard-shadowless-holo-4-psa-10). Sales tracker; last sale $264,000, November 8, 2026. Read December 5, 2026.
 15. [PSA, 2025 Fraud Report](https://psacard.com/info/fraud-report). Grader. 1st Edition Charizard #4 fourth on the Top 10 Counterfeited Cards by Volume.
-16. Goldin on X: [three-Charizard lineup (July 30, 2026)](https://x.com/GoldinCo/status/2082813652432764963), [1st Edition PSA 10 (March 5, 2026)](https://x.com/GoldinCo/status/2029572943508852945), [1st Edition thick stamp BGS 9.5 (February 28, 2026)](https://x.com/GoldinCo/status/2027866455165841641).
+16. Goldin lot pages for the photos in this guide: [PSA 8 trio, 1st Edition / Shadowless / Unlimited](https://goldin.co/item/1999-pokemon-base-set-holo-4-charizard-psa-sequentially-graded-nm-mt-8pynyn) and [1st Edition thick stamp BGS 9.5](https://goldin.co/item/1999-pokemon-base-set-1st-edition-thick-stamp-holo-4-charizard-bgs-gemo1f3z). Read December 6, 2026. Goldin on X: [three-Charizard lineup (July 30, 2026)](https://x.com/GoldinCo/status/2082813652432764963), [1st Edition PSA 10 (March 5, 2026)](https://x.com/GoldinCo/status/2029572943508852945), [1st Edition thick stamp BGS 9.5 (February 28, 2026)](https://x.com/GoldinCo/status/2027866455165841641).
 17. [Rorz Cards, Fake Charizard cards](https://www.rorzcards.com/fake-pokemon-cards/charizard/) and [PullMarket, 1st Edition Charizard guide](https://pullmarket.io/learn/1st-edition-charizard-guide). Collector guides; used only where named in the text.
 18. [Polkastarter, Most Valuable Base Set Cards (Oct. 26, 2026)](https://polkastarter.com/blog/most-valuable-base-set-cards). Secondary report, used only in "What we could not verify".
+19. Classic Auctions on X: [Unlimited PSA 9 lot (Nov. 14, 2026)](https://x.com/classic_auction/status/2121675809513464177) and [1st Edition thick stamp PSA 6 lot (Nov. 9, 2026)](https://x.com/classic_auction/status/2119807885257425266). Lot photos only; their prices are not used.
+20. Raw Unlimited sample ($130 to $495, median $325, n=28, Dec 2 to Dec 5, 2026): eBay sold rows on [PriceCharting's Unlimited Charizard page](https://www.pricecharting.com/game/pokemon-base-set/charizard-4), read December 5, 2026, rechecked December 6, 2026.

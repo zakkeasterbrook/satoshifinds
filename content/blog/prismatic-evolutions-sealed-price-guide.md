@@ -16,6 +16,22 @@ heroImage: "/images/blog/prismatic-evolutions-sealed-price-guide/prismatic-evolu
 heroAlt: "Bar chart of median eBay sold prices to December 5, 2026: Pokémon Center Elite Trainer Box $359.98, Super-Premium Collection $225, Elite Trainer Box $120, Binder Collection $99.99, Booster Bundle $65, Surprise Box $61."
 ebayBuy:
   raw: "Prismatic Evolutions Elite Trainer Box"
+  buttons:
+    - label: "Elite Trainer Box"
+      query: "Pokemon Prismatic Evolutions Elite Trainer Box sealed"
+      tcgplayerProductId: "593355"
+    - label: "Pokémon Center ETB"
+      query: "Pokemon Center Prismatic Evolutions Elite Trainer Box sealed"
+      tcgplayerProductId: "593324"
+    - label: "Premium Figure Collection"
+      query: "Pokemon Prismatic Evolutions Premium Figure Collection sealed"
+      tcgplayerProductId: "650799"
+    - label: "Binder Collection"
+      query: "Pokemon Prismatic Evolutions Binder Collection sealed"
+      tcgplayerProductId: "593356"
+    - label: "Surprise Box"
+      query: "Pokemon Prismatic Evolutions Surprise Box sealed"
+      tcgplayerProductId: "593466"
 ---
 *We may earn a commission if you buy through our guide.*
 
@@ -24,11 +40,11 @@ ebayBuy:
 | Key facts | |
 | --- | --- |
 | Set | Pokémon TCG: Scarlet & Violet—Prismatic Evolutions, launched January 17, 2025 |
-| Products updated Dec 6 | Elite Trainer Box (9 packs) and Booster Bundle (6 packs). Other products stay on the December 5 table. |
+| Products updated Dec 6 | Elite Trainer Box (9 packs), Booster Bundle (6 packs), Pokémon Center ETB (eBay median **$349.39**, 22 sales, Nov 30 to Dec 6) and TCGplayer market prices for the Premium Figure Collection, Binder Collection and Surprise Box. Other products stay on the December 5 table. |
 | List price | ETB $49.99; Booster Bundle about $26.94 (Nintendo Wire and GamesRadar, as cited below) |
 | Recent sale | ETB **$124.99**, eBay, dated Dec 6, 2026 (item 298680794614) |
 | Price direction | ETB down **21.8%** on TCGplayer sales, Jul 19 to Dec 1, 2026; up **18.3%** from the Nov 12 low |
-| Shop | [Elite Trainer Box]({{EBAY:Pokemon Prismatic Evolutions Elite Trainer Box sealed}}) · [Booster Bundle]({{EBAY:Pokemon Prismatic Evolutions Booster Bundle 6 packs sealed}}) · [Pokémon Center ETB]({{EBAY:Pokemon Center Prismatic Evolutions Elite Trainer Box sealed}}) |
+| Shop | [Elite Trainer Box]({{EBAY:Pokemon Prismatic Evolutions Elite Trainer Box sealed}}) · [Booster Bundle]({{EBAY:Pokemon Prismatic Evolutions Booster Bundle 6 packs sealed}}) · [Pokémon Center ETB]({{EBAY:Pokemon Center Prismatic Evolutions Elite Trainer Box sealed}}) · [Premium Figure Collection]({{EBAY:Pokemon Prismatic Evolutions Premium Figure Collection sealed}}) |
 
 ![Satoshi Finds card: Prismatic Evolutions sealed, median eBay sold. Elite Trainer Box $123.99, Booster Bundle $69.50, Pokémon Center Elite Trainer Box $359.98. PriceCharting eBay solds, ETB and Bundle read Dec 6, 2026, Pokémon Center ETB Dec 5.](/images/blog/prismatic-evolutions-sealed-price-guide/prismatic-sealed-key-prices-card.png)
 
@@ -47,6 +63,21 @@ Eleven of the 23 ETB sales landed between $120 and $129.99. Seven of the 22 bund
 The same morning, TCGplayer's search-page market prices were **$130.33** for the ETB and **$69.00** for the Bundle (also **$252.13** for the Super-Premium Collection and **$371.27** for the Pokémon Center ETB). Those are list prices on that market, not completed eBay sales, so we keep them next to the eBay medians rather than blending them.
 
 ![Bar chart comparing TCGplayer market price with eBay sold median, December 6, 2026: Elite Trainer Box $130 vs $124; Booster Bundle $69 vs $70.](/images/blog/prismatic-evolutions-sealed-price-guide/prismatic-tcgplayer-vs-ebay-dec-6.svg)
+
+### December 6 update: Pokémon Center ETB, Premium Figure Collection, Binder and Surprise Box
+
+**Pokémon Center ETB.** We re-read PriceCharting's [Pokémon Center ETB](https://www.pricecharting.com/game/pokemon-prismatic-evolutions/elite-trainer-box-pokemon-center) eBay sold rows at about 9:32 AM ET on December 6, 2026. The median is **$349.39** from **22** single clean sealed sales dated **November 30 to December 6, 2026**, ranging from $270.52 to $398.94. That replaces the December 5 median of $359.98 (27 sales, Nov 25 to Dec 4).
+
+The newest sales ran lower: the **9** sales dated **December 5–6** alone have a median of **$305.65**. We left out listings with an acrylic case, a small hole, "see description" wording or mixed promos.
+
+**TCGplayer market prices**, read from TCGplayer's sealed-product search on December 6, 2026 (about 9:33 AM ET, rechecked about 10:00 AM ET). These are market prices on TCGplayer, not completed sales:
+
+- **Premium Figure Collection:** TCGplayer market **$189.38**; eBay sold median **$183.25** (22 sales, Nov 30 to Dec 6, 2026; $161.48 to $206.66).
+- **Binder Collection (5 packs):** TCGplayer market **$99.14**; eBay sold median $99.99 (28 sales, Nov 16 to Dec 4, 2026).
+- **Surprise Box (4 packs + promo):** TCGplayer market **$57.49**; eBay sold median $61.00 (27 sales, Nov 23 to Dec 2, 2026).
+- **Pokémon Center ETB:** TCGplayer market **$371.27**; eBay sold median **$349.39** (22 sales, Nov 30 to Dec 6, 2026).
+
+The Premium Figure Collection eBay median comes from PriceCharting's [Premium Figure Collection](https://www.pricecharting.com/game/pokemon-prismatic-evolutions/premium-figure-collection) rows, read December 6, 2026, with graded and multi-box lots removed. Buy buttons for all four products are in the box at the top of this guide.
 
 On TCGplayer sale rows listed by PriceCharting, the ETB sold for **$165.00** on July 19 and **$129.00** on December 1, a drop of **21.8%**. The same series bottomed at **$109.00** on November 12, so the December 1 sale is **18.3%** above that low. The Bundle sold for **$84.44** on August 3 and **$77.00** on December 2, a drop of **8.8%**. These are individual dated sales, not a forecast.
 
@@ -103,7 +134,7 @@ The Poster Collection (3 packs), Tech Sticker Collections (3 packs) and Mini Tin
 
 ## What are they worth? Sold prices to December 5, 2026
 
-The Elite Trainer Box and Booster Bundle figures in this table are the December 5 sample. The [December 6 update](#december-6-update-elite-trainer-box-and-booster-bundle) above has the newer medians for those two products.
+The Elite Trainer Box and Booster Bundle figures in this table are the December 5 sample; the Pokémon Center ETB and Premium Figure Collection rows were re-read on December 6. The chart above and the list-price and per-pack figures below still use the December 5 medians ($359.98 and $188.41). The [December 6 update](#december-6-update-elite-trainer-box-and-booster-bundle) above has the newer medians for those two products.
 
 How we collected the prices: eBay sold rows on PriceCharting's product pages ([Elite Trainer Box](https://www.pricecharting.com/game/pokemon-prismatic-evolutions/elite-trainer-box), [Pokémon Center ETB](https://www.pricecharting.com/game/pokemon-prismatic-evolutions/elite-trainer-box-pokemon-center), [Booster Bundle](https://www.pricecharting.com/game/pokemon-prismatic-evolutions/booster-bundle), [Display](https://www.pricecharting.com/game/pokemon-prismatic-evolutions/booster-bundle-display-box), [Super-Premium Collection](https://www.pricecharting.com/game/pokemon-prismatic-evolutions/super-premium-collection-box), [Surprise Box](https://www.pricecharting.com/game/pokemon-prismatic-evolutions/surprise-box), [Surprise Box + Booster Bundle](https://www.pricecharting.com/game/pokemon-prismatic-evolutions/surprise-box-+-booster-bundle), [Binder Collection](https://www.pricecharting.com/game/pokemon-prismatic-evolutions/binder-collection), [Accessory Pouch](https://www.pricecharting.com/game/pokemon-prismatic-evolutions/accessory-pouch-special-collection), [Premium Figure Collection](https://www.pricecharting.com/game/pokemon-prismatic-evolutions/premium-figure-collection)), read December 5, 2026. We took every sold row the page showed through December 5 and removed listings that were not a single clean sealed unit: multi-packs, mixed-set bundles, graded items, items with a damaged seal or a bonus acrylic case, one display-case-only listing and one unsealed display. The Display uses the 28 sales on its page, which run from February 4 to September 29, 2026. The median is our arithmetic on those rows. For how to read sold listings yourself, see [how to value Pokémon cards with eBay sold listings](/blog/how-to-value-pokemon-cards-ebay-sold-listings).
 
@@ -112,7 +143,7 @@ How we collected the prices: eBay sold rows on PriceCharting's product pages ([E
 | Product | Median eBay sold | Sample | Range |
 | --- | --- | --- | --- |
 | Elite Trainer Box (9 packs) | **$120.00** | 30 sales, Dec 2 to Dec 5, 2026 | $100.00 to $160.63 |
-| Pokémon Center Elite Trainer Box (11 packs) | **$359.98** | 27 sales, Nov 25 to Dec 4, 2026 | $270.00 to $432.17 |
+| Pokémon Center Elite Trainer Box (11 packs) | **$349.39** (Dec 6 read) | 22 sales, Nov 30 to Dec 6, 2026 | $270.52 to $398.94 |
 | Booster Bundle (6 packs) | **$65.00** | 24 sales, Dec 2 to Dec 5, 2026 | $49.00 to $83.02 |
 | Booster Bundle Display (10 bundles) | **$1,317.99** | 28 sales, Feb 4 to Sep 29, 2026 | $930.00 to $1,899.00 |
 | Super-Premium Collection (15 packs) | **$225.00** | 20 sales, Nov 28 to Dec 5, 2026 | $199.95 to $279.99 |
@@ -120,7 +151,7 @@ How we collected the prices: eBay sold rows on PriceCharting's product pages ([E
 | Surprise Box + Booster Bundle 2-pack (Sam's Club) | **$125.00** | 18 sales, Nov 9 to Dec 3, 2026 | $102.50 to $137.50 |
 | Binder Collection (5 packs) | **$99.99** | 28 sales, Nov 16 to Dec 4, 2026 | $73.27 to $123.56 |
 | Accessory Pouch Special Collection (5 packs) | **$74.99** | 13 sales, Nov 6 to Nov 28, 2026 | $46.00 to $85.25 |
-| Premium Figure Collection | **$188.41** | 25 sales, Nov 21 to Dec 3, 2026 | $170.00 to $234.99 |
+| Premium Figure Collection | **$183.25** (Dec 6 read) | 22 sales, Nov 30 to Dec 6, 2026 | $161.48 to $206.66 |
 
 The newest sales behind those medians, with eBay item numbers so you can check them:
 
@@ -210,6 +241,7 @@ Browse current eBay listings for the exact sealed products, or recent sold resul
 - Super-Premium Collection: [live listings]({{EBAY:Pokemon Prismatic Evolutions Super-Premium Collection sealed}}) | [sold]({{EBAY_SOLD:Pokemon Prismatic Evolutions Super-Premium Collection sealed}})
 - Surprise Box: [live listings]({{EBAY:Pokemon Prismatic Evolutions Surprise Box sealed}})
 - Binder Collection: [live listings]({{EBAY:Pokemon Prismatic Evolutions Binder Collection sealed}})
+- Premium Figure Collection: [live listings]({{EBAY:Pokemon Prismatic Evolutions Premium Figure Collection sealed}}) | [sold]({{EBAY_SOLD:Pokemon Prismatic Evolutions Premium Figure Collection sealed}})
 
 Search results can include multi-packs, opened boxes and other sets. Match the product name, pack count and seal against the checklist below before you pay. A Pokémon Center ETB listed near its $59.99 list price outside Pokémon Center is a warning sign, not a bargain.
 
@@ -223,7 +255,7 @@ No check is foolproof, and a good reseal can beat any photo. [Pokémon's own sup
 4. **Ask for a scale photo on expensive boxes.** Unopened copies of the same product should weigh about the same, but we found no official published weight, so compare with another sealed copy rather than a number from a forum. A light box is a reason to walk away; a matching weight proves nothing alone.
 5. **Be careful with loose packs.** Some eBay sellers sort Prismatic Evolutions packs by weight and put the weight in the title. For example, a "22.35g" pack sold for **$18.50** on December 4, 2026 (eBay item 407391380515), and a "21.88g" pack sold for **$8.50** the same day (item 407391380478), per [PriceCharting's booster pack page](https://www.pricecharting.com/game/pokemon-prismatic-evolutions/booster-pack). Our reading is that those packs were weighed, so a loose pack from such a seller may have been searched for the cards inside.
 6. **Treat "opened but complete" as not sealed.** TCGplayer's standard for factory sealed, as quoted by Pullnomics, is original unopened packaging with unbroken seals and no tampering, which rules out anything re-shrink-wrapped. A tidy rewrap is an opened product and should sell at opened prices.
-7. **Check the seller and the price.** Pay through eBay checkout, photograph the product on arrival and film the opening of a high-value box. A Pokémon Center ETB at a fraction of the $359.98 median is a red flag. Pokémon Center's real site is pokemoncenter.com; search results we saw showed other domains listing the Pokémon Center ETB at $12, which is about 20% of its $59.99 list price. We did not buy from or verify those sites.
+7. **Check the seller and the price.** Pay through eBay checkout, photograph the product on arrival and film the opening of a high-value box. A Pokémon Center ETB at a fraction of the $349.39 median (Dec 6) is a red flag. Pokémon Center's real site is pokemoncenter.com; search results we saw showed other domains listing the Pokémon Center ETB at $12, which is about 20% of its $59.99 list price. We did not buy from or verify those sites.
 
 ## What we could not verify
 
