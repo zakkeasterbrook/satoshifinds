@@ -1,0 +1,42 @@
+{
+ "post": "pokemon-snap-cards-value",
+ "name": "snap-blockbuster-psa-10-medians",
+ "type": "bar",
+ "title": "Blockbuster Snap smart cards, PSA 10",
+ "subtitle": "Median of the PSA 10 sales PriceCharting lists (eBay). Jigglypuff is one sale.",
+ "unit": "usd",
+ "bars": [
+  {
+   "label": "Jigglypuff",
+   "sublabel": "One sale, Jul 31, 2026",
+   "value": 192.46
+  },
+  {
+   "label": "Squirtle",
+   "sublabel": "Oct 8 to Nov 13, 2026",
+   "value": 606.96
+  },
+  {
+   "label": "Bulbasaur",
+   "sublabel": "Sep 18 to Nov 11, 2026",
+   "value": 1000
+  },
+  {
+   "label": "Charmander",
+   "sublabel": "Sep 25 to Oct 29, 2026",
+   "value": 1040
+  },
+  {
+   "label": "Pikachu",
+   "sublabel": "Jul 21 to Oct 8, 2026",
+   "value": 1600,
+   "highlight": true
+  }
+ ],
+ "source": "Source: PriceCharting, Pokemon Snap Blockbuster Video pages, read Dec 4, 2026 and rechecked Dec 5, 2026.",
+ "alt": "Bar chart of PSA 10 Blockbuster Pokémon Snap smart card medians: Jigglypuff $192.46 (one sale), Squirtle $606.96, Bulbasaur $1,000, Charmander $1,040, Pikachu $1,600.",
+ "caption": "Original chart by Satoshi Finds from the dated PriceCharting rows cited in this article.",
+ "data_sources": [
+  "https://www.pricecharting.com/game/pokemon-snap-blockbuster-video/pikachu"
+ ]
+}

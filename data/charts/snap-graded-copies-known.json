@@ -1,0 +1,33 @@
+{
+ "post": "pokemon-snap-cards-value",
+ "name": "snap-graded-copies-known",
+ "type": "bar",
+ "title": "How many graded copies are on record",
+ "subtitle": "Counts from different sources and dates. Graded counts, not surviving supply.",
+ "unit": "count",
+ "bars": [
+  {
+   "label": "Trainers Pikachu",
+   "sublabel": "PSA, Apr 10, 2024 (Fanatics Collect)",
+   "value": 445,
+   "highlight": true
+  },
+  {
+   "label": "Squirtle (64 Mario Stadium)",
+   "sublabel": "CGC 1 plus 10 at PSA and BGS (Goldin lot text)",
+   "value": 11
+  },
+  {
+   "label": "Bulbasaur (CoroCoro #1)",
+   "sublabel": "PSA census, per Goldin lot page",
+   "value": 7
+  }
+ ],
+ "source": "Sources: Fanatics Collect guide (April 2024); Goldin lot descriptions for the Squirtle and Bulbasaur lots (Nov 29 and Aug 9, 2026).",
+ "alt": "Bar chart of graded copies on record: Trainers Magazine Snap Pikachu 445 at PSA (Apr 10, 2024); 64 Mario Stadium Squirtle 11 across CGC, PSA and BGS; CoroCoro Bulbasaur 7 in PSA's census.",
+ "caption": "Original chart by Satoshi Finds from the counts cited in this article.",
+ "data_sources": [
+  "https://www.fanaticscollect.com/definitive-guides/pokemon-promo-and-trophy-spotlight-1999-japanese-best-photo-snap-cards",
+  "https://goldin.co/item/1999-pokemon-japanese-promo-corocoro-best-photo-1-bulbasaurqi4e0"
+ ]
+}
