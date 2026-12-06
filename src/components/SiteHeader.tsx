@@ -43,7 +43,7 @@ export default function SiteHeader({ hiddenHrefs = [], showGiftGuide = false }: 
         <span className="brand-seal">s.</span>
         <span>satoshi finds<span className="brand-caption">RARE FINDS. REAL HISTORY.</span></span>
       </Link>
-      <StorefrontAffiliateLink className={styles.storefront} position="header-storefront" title="Paid link. We may earn a commission." ariaLabel="Shop Satoshi’s eBay picks (paid link, opens in a new tab)">
+      <StorefrontAffiliateLink className={styles.storefront} position="header-storefront" title="Paid link. We may earn a commission." ariaLabel="Shop Satoshi’s eBay picks Paid link (opens in a new tab)">
         <span className={styles.storefrontFull}>Shop Satoshi&rsquo;s eBay picks</span>
         <small className={styles.storefrontPaid}>Paid link</small>
       </StorefrontAffiliateLink>
