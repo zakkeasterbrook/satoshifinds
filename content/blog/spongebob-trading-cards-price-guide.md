@@ -13,10 +13,24 @@ shareStat: "$259.99 → $2,196"
 shareStatLabel: "Topps Chrome SpongeBob hobby box: Topps launch price vs Goldin sale, Oct 22, 2026"
 heroImage: "/images/blog/spongebob-trading-cards-aquatic-amigos-topps-price-guide/aquatic-amigos-clear-cello-front.jpg"
 heroAlt: "The 2003 Upper Deck SpongeBob clear cello pack from Satoshi Finds’ collection, with the AA-042 Squidward card facing out."
+ebayBuy:
+  raw: "2003 Upper Deck SpongeBob Aquatic Amigos AA-001"
+  graded: "2003 SpongeBob Aquatic Amigos PSA 10"
 ---
 **Short version.** SpongeBob cards have had a loud 2026. A sealed 2025 Topps Chrome SpongeBob hobby box that Topps sold for **$259.99** on launch day brought **$2,196** at Goldin on October 22, 2026. A one-of-one Squidward "Bold and Brash" SuperFractor sold for **$58,560** in November. The 2003 Upper Deck **Aquatic Amigos** cards came along for the ride: the plain AA-001 SpongeBob common hit **$4,000** in PSA 10 on September 26, then cooled to **$1,175** by November 12. Below is the history of both sets, the unusual Aquatic Amigos cello pack from our own collection, and the dated sales behind every number.
 
 **Who made what.** Aquatic Amigos is **Upper Deck's** 2003 SpongeBob SquarePants card game, not a Topps product: ICv2 reported on February 23, 2003 that Upper Deck's first Nickelodeon release was a SpongeBob CCG, with Deep Sea Duel starter decks and nine-card Aquatic Amigos booster packs due in April. The **Topps** cards on this page are the separate 2025 Topps Chrome 25th Anniversary set.
+
+**Key facts**
+
+| | |
+| --- | --- |
+| Aquatic Amigos | Upper Deck, 2003 SpongeBob SquarePants card game (first release 2003) |
+| Promos | EX-001 Officer SpongeBob (foil promo) and AA-000 Super Size (limited-release foil) |
+| Topps set on this page | 2025 Topps Chrome SpongeBob 25th Anniversary, 200 cards, released Oct 1, 2025 |
+| Recent sale | AA-001 SpongeBob PSA 10: $1,175 on Nov 12, 2026 (eBay, via Courtyard) |
+| Sealed Topps Chrome hobby box | $259.99 at launch; $2,196 at Goldin, Oct 22, 2026 |
+| Shop | [Aquatic Amigos on eBay]({{EBAY:2003 Upper Deck SpongeBob Aquatic Amigos card}}) · [Topps Chrome SpongeBob on eBay]({{EBAY:2025 topps chrome spongebob}}) |
 
 Every price on this page is a completed sale with a date and a source. Asking prices are labeled as asks. Where the data is thin, we say so.
 
