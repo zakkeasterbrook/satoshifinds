@@ -91,13 +91,13 @@ The two checks, drawn as a diagram (no card art):
 
 ## What is an Unlimited Base Set Charizard worth?
 
-The Unlimited print is the one with the drop shadow beside the art box. The official card image, for identification:
-
-![Charizard, Base Set 4/102, official card image (Unlimited print, with the drop shadow beside the art box)](https://images.pokemontcg.io/base1/4_hires.png)
+The Unlimited print is the one with the drop shadow beside the art box; the right-hand slab in Goldin's PSA 8 trio at the top of this guide is an Unlimited copy.
 
 ### What does a raw Unlimited Charizard sell for?
 
 Across a wider sample, **28 raw Unlimited Charizards** sold on eBay between **December 2 and December 5, 2026** for **$130 to $495**, with a median of **$325**. These are eBay sold rows recorded by PriceCharting, read December 5 and rechecked December 6, 2026; the December 6 raw sales on the same page ($155 to $360) fall inside that band.
+
+TCGplayer's own November 2026 report of top-selling Pokémon singles (sales November 1 to 29, 2026, cards averaging $50 or more) ranked the **Base Set Charizard #63**, with an **average sale price of $357.00** on TCGplayer ([TCGplayer, read December 6, 2026](https://seller.tcgplayer.com/blog/top-selling-pok%C3%A9mon-cards-on-tcgplayer-november-2026)). That is a TCGplayer average across conditions, kept separate from the eBay figures.
 
 That median sits a little below the **$354** median of the five most recent raw sales in the table below, which is what a five-sale snapshot does. Raw condition varies a lot, so a raw card's photos matter more than its title.
 
@@ -409,4 +409,4 @@ The raw rows behind every median are saved with their eBay item numbers in our r
 17. [Rorz Cards, Fake Charizard cards](https://www.rorzcards.com/fake-pokemon-cards/charizard/) and [PullMarket, 1st Edition Charizard guide](https://pullmarket.io/learn/1st-edition-charizard-guide). Collector guides; used only where named in the text.
 18. [Polkastarter, Most Valuable Base Set Cards (Oct. 26, 2026)](https://polkastarter.com/blog/most-valuable-base-set-cards). Secondary report, used only in "What we could not verify".
 19. Classic Auctions on X: [Unlimited PSA 9 lot (Nov. 14, 2026)](https://x.com/classic_auction/status/2121675809513464177) and [1st Edition thick stamp PSA 6 lot (Nov. 9, 2026)](https://x.com/classic_auction/status/2119807885257425266). Lot photos only; their prices are not used.
-20. Raw Unlimited sample ($130 to $495, median $325, n=28, Dec 2 to Dec 5, 2026): eBay sold rows on [PriceCharting's Unlimited Charizard page](https://www.pricecharting.com/game/pokemon-base-set/charizard-4), read December 5, 2026, rechecked December 6, 2026. Official card image via [pokemontcg.io](https://images.pokemontcg.io/base1/4_hires.png).
+20. Raw Unlimited sample ($130 to $495, median $325, n=28, Dec 2 to Dec 5, 2026): eBay sold rows on [PriceCharting's Unlimited Charizard page](https://www.pricecharting.com/game/pokemon-base-set/charizard-4), read December 5, 2026, rechecked December 6, 2026.

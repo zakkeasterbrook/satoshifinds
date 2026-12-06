@@ -9204,23 +9204,6 @@
       "subject_note": "Shows the exact copy discussed. Card art is © Nintendo / Creatures / GAME FREAK / The Pokémon Company; shown only to identify the copy."
     },
     {
-      "file": "https://images.pokemontcg.io/base1/4_hires.png",
-      "kind": "official-card-image",
-      "post": "base-set-charizard-price-guide",
-      "title": "Charizard",
-      "author": "The Pokémon Company / Nintendo",
-      "source_url": "https://pokemontcg.io/",
-      "license_url": "",
-      "license": "© The Pokémon Company / Nintendo",
-      "checked": "2026-12-06",
-      "caption": "Card image: © The Pokémon Company / Nintendo, via pokemontcg.io",
-      "alt": "Charizard, Base Set 4/102, official card image (Unlimited print, with the drop shadow beside the art box)",
-      "src": "https://images.pokemontcg.io/base1/4_hires.png",
-      "card": "Charizard · Base Set 4/102",
-      "credit": "Card image: © The Pokémon Company / Nintendo, via pokemontcg.io",
-      "basis": "Identification image, official card art"
-    },
-    {
       "file": "/images/blog/1952-topps-mickey-mantle-311-price-guide/heritage-1952-topps-mantle-psa-8-3721000.jpg",
       "kind": "auction-credited",
       "post": "1952-topps-mickey-mantle-311-price-guide",
@@ -9240,6 +9223,93 @@
       "rights_log_id": "O-20261206-AB1",
       "basis": "CEO case-by-case 2026-12-05",
       "subject_note": "Shows the exact copy discussed (Heritage sale 50087, lot 80013). Card art © The Topps Company; shown only to identify the copy."
+    },
+    {
+      "file": "/images/blog/blue-eyes-white-dragon-lob-001-1st-edition/blue-eyes-lob-001-1st-psa-10-public-sales.svg",
+      "kind": "original",
+      "post": "blue-eyes-white-dragon-lob-001-1st-edition",
+      "title": "1st Edition LOB-001 Blue-Eyes in PSA 10: public sales",
+      "author": "Satoshi Finds",
+      "author_url": "https://satoshifinds.org",
+      "source_url": "",
+      "license": "Original work by Satoshi Finds",
+      "license_url": "",
+      "checked": "2026-12-06",
+      "sha256": "5dff3c2e4174fbe6c7747ce7967c39d4df971efc2d4853160309898e6c74986c",
+      "changes": "none",
+      "alt": "Bar chart of public 1st Edition LOB-001 Blue-Eyes White Dragon PSA 10 sales: $85,100 on eBay, October 28, 2020, excluding premium; and 2026 auction results including buyer's premium: Fanatics $78,000 (sold Nov 2), $72,000 (sold Oct 12) and $66,000 (sold Nov 23), and Goldin $56,120 (Sep 9, $46,000 hammer).",
+      "caption": "Original chart by Satoshi Finds, drawn from the CardVolume, Goldin and Fanatics Collect pages cited in this article.",
+      "subject_note": "Original diagram or chart drawn from scratch by Satoshi Finds. Contains no card art, logos or third-party images.",
+      "data_sources": [
+        "https://cardvolume.com/yugioh/legend-of-blue-eyes/blue-eyes-white-dragon-lob-001/",
+        "https://cardvolume.com/records/",
+        "https://goldin.co/item/2002-yu-gi-oh-the-legend-of-blue-eyes-white-dragon-bewd-1st-edition-ulbbtn8",
+        "https://www.fanaticscollect.com/weekly/2c027124-bb60-11f1-a41c-02fffca747bb/2002-yu-gi-oh-legend-of-blue-eyes-1st-edition-blue-eyes-white-dragon-lob-001-psa-10-gem-mint"
+      ]
+    },
+    {
+      "file": "/images/blog/blue-eyes-white-dragon-lob-001-1st-edition/blue-eyes-lob-001-1st-psa-10-public-sales.png",
+      "kind": "original",
+      "post": "blue-eyes-white-dragon-lob-001-1st-edition",
+      "title": "1st Edition LOB-001 Blue-Eyes in PSA 10: public sales",
+      "author": "Satoshi Finds",
+      "author_url": "https://satoshifinds.org",
+      "source_url": "",
+      "license": "Original work by Satoshi Finds",
+      "license_url": "",
+      "checked": "2026-12-06",
+      "sha256": "d2ed571af7f885731f45ea851ce5d604ad04df04783c654e880ce28876bfbb17",
+      "changes": "none",
+      "alt": "Bar chart of public 1st Edition LOB-001 Blue-Eyes White Dragon PSA 10 sales: $85,100 on eBay, October 28, 2020, excluding premium; and 2026 auction results including buyer's premium: Fanatics $78,000 (sold Nov 2), $72,000 (sold Oct 12) and $66,000 (sold Nov 23), and Goldin $56,120 (Sep 9, $46,000 hammer).",
+      "caption": "Original chart by Satoshi Finds, drawn from the CardVolume, Goldin and Fanatics Collect pages cited in this article.",
+      "subject_note": "Original diagram or chart drawn from scratch by Satoshi Finds. Contains no card art, logos or third-party images.",
+      "data_sources": [
+        "https://cardvolume.com/yugioh/legend-of-blue-eyes/blue-eyes-white-dragon-lob-001/",
+        "https://cardvolume.com/records/",
+        "https://goldin.co/item/2002-yu-gi-oh-the-legend-of-blue-eyes-white-dragon-bewd-1st-edition-ulbbtn8",
+        "https://www.fanaticscollect.com/weekly/2c027124-bb60-11f1-a41c-02fffca747bb/2002-yu-gi-oh-legend-of-blue-eyes-1st-edition-blue-eyes-white-dragon-lob-001-psa-10-gem-mint"
+      ]
+    },
+    {
+      "file": "/images/blog/blue-eyes-white-dragon-lob-001-1st-edition/blue-eyes-lob-001-1st-by-grade.svg",
+      "kind": "original",
+      "post": "blue-eyes-white-dragon-lob-001-1st-edition",
+      "title": "1st Edition LOB-001 Blue-Eyes: PSA 9 vs PSA 10 in 2026",
+      "author": "Satoshi Finds",
+      "author_url": "https://satoshifinds.org",
+      "source_url": "",
+      "license": "Original work by Satoshi Finds",
+      "license_url": "",
+      "checked": "2026-12-06",
+      "sha256": "95ae79007357eb09fd70c8209c43c5bbc5ba40ba16b0aa8f4318d0a737e4b5b1",
+      "changes": "none",
+      "alt": "Bar chart of 2026 1st Edition LOB-001 Blue-Eyes White Dragon results: PSA 9 eBay sales from $7,200 (Nov 22) to $10,000 (Aug 11), and PSA 10 auction results from $56,120 at Goldin (Sep 9) to $78,000 at Fanatics (sold Nov 2, reported).",
+      "caption": "Original chart by Satoshi Finds, drawn from the CardVolume, Goldin and Fanatics Collect pages cited in this article.",
+      "subject_note": "Original diagram or chart drawn from scratch by Satoshi Finds. Contains no card art, logos or third-party images.",
+      "data_sources": [
+        "https://cardvolume.com/yugioh/legend-of-blue-eyes/blue-eyes-white-dragon-lob-001/"
+      ]
+    },
+    {
+      "file": "/images/blog/blue-eyes-white-dragon-lob-001-1st-edition/goldin-blue-eyes-white-dragon-lob-001-1st-edition-psa-10.jpg",
+      "kind": "auction-credited",
+      "post": "blue-eyes-white-dragon-lob-001-1st-edition",
+      "title": "2002 Yu-Gi-Oh! LOB 1st Edition Blue-Eyes White Dragon LOB-001 PSA 10, Goldin, cert 40455839",
+      "author": "Goldin",
+      "source_url": "https://x.com/GoldinCo/status/2089457292508893431",
+      "license_url": "",
+      "license": "Auction-house sale photo, credited under CEO case-by-case rule",
+      "checked": "2026-12-06",
+      "sha256": "79611d31ec3e06c662073073c774aaa744be31980e1a058f336a4b81b7eb13b4",
+      "changes": "downloaded from Goldin's own X post (@GoldinCo, Aug 17, 2026), whose link resolves to the lot page; resized to 1400 px tall; metadata stripped",
+      "caption": "Photo: Goldin",
+      "alt": "Goldin photo of a 2002 Yu-Gi-Oh! Legend of Blue-Eyes White Dragon 1st Edition LOB-001 Blue-Eyes White Dragon in a PSA GEM MT 10 slab.",
+      "house": "Goldin",
+      "lot_url": "https://goldin.co/item/2002-yu-gi-oh-the-legend-of-blue-eyes-white-dragon-bewd-1st-edition-ulbbtn8",
+      "credit": "Photo: Goldin",
+      "rights_log_id": "O-20261206-AB4",
+      "basis": "CEO case-by-case 2026-12-05",
+      "subject_note": "Shows the exact copy discussed (Goldin lot, cert 40455839, closed Sep 9, 2026). Card art (c) Kazuki Takahashi / Konami; shown only to identify the copy."
     }
   ]
 }
