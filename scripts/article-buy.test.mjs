@@ -10,6 +10,7 @@ import {
   resolveArticleItems,
   splitArticleForBuyBoxes,
   storefrontLink,
+  BOX_POSITIONS,
   PAID_LINK_LINE,
 } from "../src/lib/article-buy.mjs";
 import { parseEbayBuy } from "../src/lib/ebay-buy.mjs";
@@ -17,34 +18,50 @@ import { isEbayStorefrontUrl, renderedEbayHrefs } from "../src/lib/affiliates-co
 
 const env = { NEXT_PUBLIC_EBAY_CAMPAIGN_ID: "5339268282" };
 
-test("buy links use campid 5339268282 with blog-<slug>-active and sold links add LH_Sold/LH_Complete with blog-<slug>-sold", () => {
-  const { buy, sold } = itemLinks({ query: "Umbreon VMAX 215/203 PSA 10" }, "umbreon-vmax-alt-art-215-203-value", env);
+test("buy links use campid 5339268282 with customid <page-slug>-<position>; sold links add LH_Sold/LH_Complete and <position>-sold", () => {
+  const slug = "umbreon-vmax-alt-art-215-203-value";
+  const { buy, sold, tcgplayer } = itemLinks({ label: "PSA 10", query: "Umbreon VMAX 215/203 PSA 10" }, slug, "top", 0, undefined, env);
   const b = new URL(buy.href);
   assert.equal(b.origin + b.pathname, "https://www.ebay.com/sch/i.html");
   assert.equal(b.searchParams.get("_nkw"), "Umbreon VMAX 215/203 PSA 10");
   assert.equal(b.searchParams.get("campid"), "5339268282");
-  assert.equal(b.searchParams.get("customid"), "blog-umbreon-vmax-alt-art-215-203-value-active");
+  assert.equal(b.searchParams.get("customid"), `${slug}-hero`);
   assert.equal(b.searchParams.has("LH_Sold"), false);
   const s = new URL(sold.href);
   assert.equal(s.searchParams.get("LH_Sold"), "1");
   assert.equal(s.searchParams.get("LH_Complete"), "1");
   assert.equal(s.searchParams.get("campid"), "5339268282");
-  assert.equal(s.searchParams.get("customid"), "blog-umbreon-vmax-alt-art-215-203-value-sold");
+  assert.equal(s.searchParams.get("customid"), `${slug}-hero-sold`);
   assert.equal(buy.rel, "sponsored nofollow noopener");
   assert.equal(sold.rel, "sponsored nofollow noopener");
+  const t = new URL(tcgplayer.href);
+  assert.equal(t.origin + t.pathname, "https://partner.tcgplayer.com/yZYLab");
+  assert.equal(t.searchParams.get("subId1"), slug);
+  assert.equal(t.searchParams.get("subId2"), "hero");
+  assert.match(t.searchParams.get("u"), /^https:\/\/www\.tcgplayer\.com\/search\/all\/product\?q=/);
   assert.equal(PAID_LINK_LINE, "Paid link. We may earn a commission.");
 });
 
-test("storefront link matches the owner's URL plus a per-placement customid", () => {
-  const link = storefrontLink("site-header", env);
-  assert.equal(link.href, "https://ebay.com/inf/satoshifinds?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339268282&toolid=80008&mkevt=1&customid=site-header");
-  assert.equal(new URL(storefrontLink("blog-charizard-storefront", env).href).searchParams.get("customid"), "blog-charizard-storefront");
-  assert.equal(storefrontLink("site-footer", {}).href, "https://ebay.com/inf/satoshifinds");
+test("every box position maps to the agreed position name, numbered per item", () => {
+  const item = { label: "x", query: "Charizard" };
+  const pos = (variant, index = 0) => itemLinks(item, "guide", variant, index, undefined, env).position;
+  assert.equal(BOX_POSITIONS.top, "hero");
+  assert.deepEqual(["top", "intro", "mid", "end", "sticky"].map((v) => pos(v)), ["hero", "intro", "mid", "end", "sticky"]);
+  assert.equal(pos("intro", 1), "intro-2");
+  assert.equal(new URL(itemLinks(item, "guide", "end", 2, undefined, env).sold.href).searchParams.get("customid"), "guide-end-sold-3");
+});
+
+test("storefront link matches the owner's URL plus customid <page-slug>-<position>", () => {
+  const link = storefrontLink({ slug: "home", position: "header-storefront" }, env);
+  assert.equal(link.href, "https://ebay.com/inf/satoshifinds?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339268282&toolid=80008&mkevt=1&customid=home-header-storefront");
+  assert.equal(new URL(storefrontLink({ slug: "charizard", position: "end-storefront" }, env).href).searchParams.get("customid"), "charizard-end-storefront");
+  assert.equal(new URL(storefrontLink({ slug: "shop", position: "banner-storefront" }, env).href).searchParams.get("customid"), "shop-banner-storefront");
+  assert.equal(storefrontLink({ slug: "x", position: "footer" }, {}).href, "https://ebay.com/inf/satoshifinds");
   assert.equal(link.rel, "sponsored nofollow noopener");
 });
 
 test("storefront URLs that already carry campid pass the EPN tagging check unchanged", () => {
-  const url = storefrontLink("blog-test-storefront", env).href;
+  const url = storefrontLink({ slug: "test", position: "end-storefront" }, env).href;
   const hrefs = renderedEbayHrefs(`[Shop Satoshi's eBay picks](${url})`, { env, placement: "blog-test", source: "t.md" });
   assert.equal(hrefs.length, 1);
   assert.equal(hrefs[0], url);
