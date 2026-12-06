@@ -1,0 +1,21 @@
+{
+  "note": "Set guides at /sets/<slug>. Add a row to backfill a set, then run `node scripts/build-set-data.mjs`. setId is the pokemontcg.io id; tcgcsvGroupId is the TCGplayer group id (tcgcsv.com/tcgplayer/3/groups). Slugs follow the SEO slug map (kebab-case official English name; 151 stays 151).",
+  "sets": [
+    { "setId": "rsv10pt5", "slug": "white-flare", "tcgcsvGroupId": 24326 },
+    { "setId": "zsv10pt5", "slug": "black-bolt", "tcgcsvGroupId": 24325 },
+    { "setId": "sv10", "slug": "destined-rivals", "tcgcsvGroupId": 24269 },
+    { "setId": "sv9", "slug": "journey-together", "tcgcsvGroupId": 24073 },
+    { "setId": "sv8pt5", "slug": "prismatic-evolutions", "tcgcsvGroupId": 23821 },
+    { "setId": "sv8", "slug": "surging-sparks", "tcgcsvGroupId": 23651 },
+    { "setId": "sv7", "slug": "stellar-crown", "tcgcsvGroupId": 23537 },
+    { "setId": "sv6pt5", "slug": "shrouded-fable", "tcgcsvGroupId": 23529 },
+    { "setId": "sv6", "slug": "twilight-masquerade", "tcgcsvGroupId": 23473 },
+    { "setId": "sv5", "slug": "temporal-forces", "tcgcsvGroupId": 23381 },
+    { "setId": "sv4pt5", "slug": "paldean-fates", "tcgcsvGroupId": 23353 },
+    { "setId": "sv4", "slug": "paradox-rift", "tcgcsvGroupId": 23286 },
+    { "setId": "sv3pt5", "slug": "151", "tcgcsvGroupId": 23237 },
+    { "setId": "sv3", "slug": "obsidian-flames", "tcgcsvGroupId": 23228 },
+    { "setId": "sv2", "slug": "paldea-evolved", "tcgcsvGroupId": 23120 },
+    { "setId": "sv1", "slug": "scarlet-violet", "tcgcsvGroupId": 22873 }
+  ]
+}
