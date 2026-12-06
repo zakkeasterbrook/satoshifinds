@@ -43,17 +43,11 @@ export default function SiteHeader({ hiddenHrefs = [], showGiftGuide = false }: 
         <span className="brand-seal">s.</span>
         <span>satoshi finds<span className="brand-caption">RARE FINDS. REAL HISTORY.</span></span>
       </Link>
-      <div className={styles.tools}>
-        <StorefrontAffiliateLink className={styles.storefront} position="header-storefront" title="Paid link. We may earn a commission." ariaLabel="Shop Satoshi’s eBay picks (paid link, opens in a new tab)">
+      <StorefrontAffiliateLink className={styles.storefront} position="header-storefront" title="Paid link. We may earn a commission." ariaLabel="Shop Satoshi’s eBay picks (paid link, opens in a new tab)">
         <span className={styles.storefrontFull}>Shop Satoshi&rsquo;s eBay picks</span>
         <small className={styles.storefrontPaid}>Paid link</small>
       </StorefrontAffiliateLink>
       <div className={styles.tools}>
-        <a className={styles.storefront} href={storefront.href} target="_blank" rel={storefront.rel} data-placement="site-header" title="Paid link. We may earn a commission." aria-label="Shop Satoshi’s eBay picks (paid link, opens in a new tab)">
-          <span className={styles.storefrontFull}>Shop Satoshi&rsquo;s eBay picks</span>
-          <span className={styles.storefrontShort} aria-hidden="true">eBay picks</span>
-          <small className={styles.storefrontPaid}>Paid link</small>
-        </a>
         <CardSearch />
         <button ref={toggle} className={styles.toggle} type="button" onClick={() => setMenuPath(open ? null : pathname)} aria-expanded={open} aria-controls="main-menu">
           {open ? "Close ×" : "Menu +"}

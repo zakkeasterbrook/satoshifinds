@@ -22,13 +22,15 @@
 }
 
 /* "Shop Satoshi's eBay picks" storefront button (customid=site-header). Always visible, outside the collapsible menu. */
-.storefront { display:inline-flex; flex-direction:column; align-items:center; justify-content:center; min-height:44px; padding:6px 14px; border-radius:4px; background:#1d3527; color:#fff; font-size:13px; font-weight:800; line-height:1.15; white-space:nowrap; }
+.storefront { display:inline-flex; flex-direction:column; align-items:center; justify-content:center; margin-left:auto; min-height:44px; padding:6px 14px; border-radius:4px; background:#1d3527; color:#fff; font-size:13px; font-weight:800; line-height:1.15; white-space:nowrap; }
+.storefront + .tools { margin-left:0; }
 .storefront:hover { background:#0f2218; }
 .storefront:focus-visible { outline:3px solid #a65d36; outline-offset:4px; }
-.storefrontShort { display:none; }
 .storefrontPaid { font-size:9px; font-weight:600; letter-spacing:.4px; opacity:.85; }
+/* Phones: a slim full-width strip under the logo row, so nothing overflows. */
 @media (max-width:580px) {
-  .storefront { padding:4px 9px; font-size:12px; min-height:44px; }
-  .storefrontFull { display:none; }
-  .storefrontShort { display:inline; }
+  .header { flex-wrap:wrap; row-gap:10px; }
+  .storefront { order:3; flex:1 0 100%; flex-direction:row; gap:8px; margin-left:0; min-height:40px; padding:6px 12px; font-size:14px; }
+  .storefront + .tools { margin-left:auto; }
+  .storefrontPaid { font-size:11px; }
 }
