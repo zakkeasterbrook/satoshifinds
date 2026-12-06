@@ -1,8 +1,10 @@
+import { DEFAULT_ARTICLE_PRICE_RANGE } from "./live-auctions-core.mjs";
+
 /** What /ending-soon and the article "Live on eBay" blocks select. Change the mix here. */
 export const ENDING_SOON_CONFIG = {
-  /** Price band (USD current bid) for the main list. */
-  minPrice: 30,
-  maxPrice: 500,
+  /** Price band (USD current bid) for /ending-soon and the default article block. Articles may override the article block with liveEbayPriceMin / liveEbayPriceMax. */
+  minPrice: DEFAULT_ARTICLE_PRICE_RANGE.minPrice,
+  maxPrice: DEFAULT_ARTICLE_PRICE_RANGE.maxPrice,
   /** How many lots /ending-soon shows. */
   limit: 15,
   /** Auctions ending within this many hours. */

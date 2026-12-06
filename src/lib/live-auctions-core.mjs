@@ -197,6 +197,61 @@ export function deriveArticleQuery(post) {
   return words.join(" ").slice(0, 80);
 }
 
+/** Site default USD band for "Live on eBay" when an article has no frontmatter override. */
+export const DEFAULT_ARTICLE_PRICE_RANGE = { minPrice: 30, maxPrice: 500 };
+
+function isFiniteNumber(value) {
+  return typeof value === "number" && Number.isFinite(value);
+}
+
+/**
+ * Validate optional frontmatter `liveEbayPriceMin` / `liveEbayPriceMax`.
+ * Unset is fine. If either is set, both must be finite numbers with min < max.
+ * `source` (a filename) is prefixed on errors for check-blog / blog.ts.
+ */
+export function parseArticlePriceOverride(post, source) {
+  const prefix = source ? `${source}: ` : "";
+  const hasMin = post?.liveEbayPriceMin != null && post.liveEbayPriceMin !== "";
+  const hasMax = post?.liveEbayPriceMax != null && post.liveEbayPriceMax !== "";
+  if (!hasMin && !hasMax) return undefined;
+  if (!hasMin || !hasMax) {
+    throw new Error(`${prefix}liveEbayPriceMin and liveEbayPriceMax must both be set when either is used.`);
+  }
+  if (!isFiniteNumber(post.liveEbayPriceMin)) {
+    throw new Error(`${prefix}liveEbayPriceMin must be a number.`);
+  }
+  if (!isFiniteNumber(post.liveEbayPriceMax)) {
+    throw new Error(`${prefix}liveEbayPriceMax must be a number.`);
+  }
+  if (!(post.liveEbayPriceMin < post.liveEbayPriceMax)) {
+    throw new Error(`${prefix}liveEbayPriceMin must be less than liveEbayPriceMax.`);
+  }
+  return { minPrice: post.liveEbayPriceMin, maxPrice: post.liveEbayPriceMax };
+}
+
+/**
+ * Price band (USD current bid) for an article's "Live on eBay" module.
+ * Frontmatter `liveEbayPriceMin` / `liveEbayPriceMax` override the default ($30–$500).
+ * /ending-soon always uses the site default, not this helper.
+ */
+export function articlePriceRange(post, defaults = DEFAULT_ARTICLE_PRICE_RANGE) {
+  return parseArticlePriceOverride(post) || { minPrice: defaults.minPrice, maxPrice: defaults.maxPrice };
+}
+
+/**
+ * Keep lots whose current bid is inside the article price band, in the given
+ * order (already end-time sorted), up to `limit`. Fewer than `minCount` matching
+ * lots looks broken, so the module stays hidden.
+ */
+export function pickArticleLots(lots, range, options = {}) {
+  const min = range.minPrice;
+  const max = range.maxPrice;
+  const inBand = (lots || []).filter((lot) => lot.currentBid >= min && lot.currentBid <= max);
+  const picked = inBand.slice(0, options.limit ?? inBand.length);
+  if (options.minCount && picked.length < options.minCount) return [];
+  return picked;
+}
+
 /** Which parent categories to search for a query. */
 export function categoriesForQuery(query) {
   const q = ascii(query).toLowerCase();

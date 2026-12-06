@@ -12,9 +12,11 @@
 import { cache } from "react";
 import { AFFILIATE_REL, buildAffiliateLink, withEbayPlacement } from "./affiliates";
 import {
+  articlePriceRange,
   categoriesForQuery,
   compsForTitle,
   filterActiveLots,
+  pickArticleLots,
   rejectReason,
   SEARCH_CATEGORIES,
   toLot,
@@ -174,15 +176,12 @@ export const getEndingSoonLots = cache(async (): Promise<LiveLot[]> => {
 
 export const ARTICLE_LOT_LIMIT = CONFIG.articleLimit;
 
-/** Card or sealed lots for an article's "Live on eBay" module. */
-export async function getArticleLots(q: string): Promise<LiveLot[]> {
+/** Card or sealed lots for an article's "Live on eBay" module. Optional frontmatter liveEbayPriceMin / liveEbayPriceMax override the $30–$500 default. */
+export async function getArticleLots(q: string, post?: { liveEbayPriceMin?: number; liveEbayPriceMax?: number }): Promise<LiveLot[]> {
   if (!q) return [];
+  const range = articlePriceRange(post, { minPrice: CONFIG.minPrice, maxPrice: CONFIG.maxPrice });
   // One category per article query and a 30-minute cache keep upstream calls well inside eBay's daily quota.
-  const lots = await safeSearch({ q, categoryIds: categoriesForQuery(q).slice(0, 1), minBid: CONFIG.minPrice, endWithinHours: 72, revalidate: 1800 });
+  const lots = await safeSearch({ q, categoryIds: categoriesForQuery(q).slice(0, 1), minBid: range.minPrice, maxBid: range.maxPrice, endWithinHours: 72, revalidate: 1800 });
   const active = filterActiveLots(lots, Date.now(), { graceMs: END_GRACE_MS });
-  // Lots in the main price band first, then the rest, keeping end-time order within each.
-  const inBand = active.filter((lot) => lot.currentBid <= CONFIG.maxPrice);
-  const picked = [...inBand, ...active.filter((lot) => lot.currentBid > CONFIG.maxPrice)].slice(0, ARTICLE_LOT_LIMIT);
-  // Fewer than three matching lots looks broken; show the block only with a real selection.
-  return picked.length >= CONFIG.articleMin ? picked : [];
+  return pickArticleLots(active, range, { limit: ARTICLE_LOT_LIMIT, minCount: CONFIG.articleMin });
 }

@@ -8,6 +8,7 @@ import { getRelatedBlogPosts as selectRelatedBlogPosts } from "./blog-related.mj
 import { parseBlogCategory } from "./categories-core.mjs";
 import { parseGiftAges, parseGiftBudgets } from "./gifts.mjs";
 import { parseEbayBuy, resolveBuyButtons, type EbayBuyButton, type EbayBuyConfig } from "./ebay-buy.mjs";
+import { parseArticlePriceOverride } from "./live-auctions-core.mjs";
 
 export type BlogCategory = "pokemon" | "one-piece" | "spongebob" | "sports-cards" | "other";
 
@@ -41,6 +42,9 @@ export type BlogPost = {
   shareStatLabel?: string;
   /** "Live on eBay" search override for the article module; "off" hides it. Derived from tags and title when unset. */
   liveEbayQuery?: string;
+  /** Optional USD band for the article "Live on eBay" module. Both must be set together, with min < max. Defaults to $30–$500. */
+  liveEbayPriceMin?: number;
+  liveEbayPriceMax?: number;
   giftAges: string[];
   giftBudgets: string[];
   /** Optional eBay search CTAs for price guides. Absent means the feature is off. */
@@ -141,6 +145,7 @@ function readPostFile(file: string): BlogPost {
 
   const resolved = resolveAffiliatePlaceholders(content, { source: name, slug, placement: `blog-${slug}` });
   const badge = postVisibilityBadge({ date, draft });
+  const ebayPrice = parseArticlePriceOverride(record, name);
 
   return {
     slug,
@@ -163,6 +168,8 @@ function readPostFile(file: string): BlogPost {
     shareStat: optionalString(record, "shareStat", name),
     shareStatLabel: optionalString(record, "shareStatLabel", name),
     liveEbayQuery: optionalString(record, "liveEbayQuery", name),
+    liveEbayPriceMin: ebayPrice?.minPrice,
+    liveEbayPriceMax: ebayPrice?.maxPrice,
     giftAges,
     giftBudgets,
     ebayBuy,
@@ -185,7 +192,7 @@ function blogFiles(): string[] {
     .sort();
 }
 
-export type BlogPostMeta = Pick<BlogPost, "slug" | "title" | "tags" | "date" | "draft" | "liveEbayQuery">;
+export type BlogPostMeta = Pick<BlogPost, "slug" | "title" | "tags" | "date" | "draft" | "liveEbayQuery" | "liveEbayPriceMin" | "liveEbayPriceMax">;
 
 /**
  * Front matter only (no Markdown or affiliate processing), for request-time
@@ -203,6 +210,8 @@ export function getVisibleBlogPostMeta(options?: { now?: Date; env?: Record<stri
       date: typeof record.date === "string" ? record.date.trim() : "",
       draft: record.draft === true,
       liveEbayQuery: typeof record.liveEbayQuery === "string" ? record.liveEbayQuery.trim() || undefined : undefined,
+      liveEbayPriceMin: typeof record.liveEbayPriceMin === "number" ? record.liveEbayPriceMin : undefined,
+      liveEbayPriceMax: typeof record.liveEbayPriceMax === "number" ? record.liveEbayPriceMax : undefined,
     };
     return meta.title && DATE.test(meta.date) && isPubliclyVisible(meta, options) ? [meta] : [];
   });

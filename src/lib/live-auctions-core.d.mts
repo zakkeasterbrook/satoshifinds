@@ -21,6 +21,11 @@ export function msUntilEnd(lot: { endTime: string }, now?: number | Date): numbe
 export function formatCountdown(ms: number): string;
 export function formatEndTimeET(iso: string): string;
 export function deriveArticleQuery(post: { liveEbayQuery?: string; tags?: string[] }): string;
+export const DEFAULT_ARTICLE_PRICE_RANGE: { minPrice: number; maxPrice: number };
+export type ArticlePriceRange = { minPrice: number; maxPrice: number };
+export function parseArticlePriceOverride(post: { liveEbayPriceMin?: unknown; liveEbayPriceMax?: unknown }, source?: string): ArticlePriceRange | undefined;
+export function articlePriceRange(post?: { liveEbayPriceMin?: number; liveEbayPriceMax?: number }, defaults?: ArticlePriceRange): ArticlePriceRange;
+export function pickArticleLots<T extends { currentBid: number }>(lots: T[], range: ArticlePriceRange, options?: { limit?: number; minCount?: number }): T[];
 export function categoriesForQuery(query: string): string[];
 export function normalizeTitle(value: string): string;
 export function compsForTitle<T extends { match: string[]; date: string }>(title: string, sales: T[], limit?: number): T[];

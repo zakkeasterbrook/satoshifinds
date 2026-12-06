@@ -2,9 +2,13 @@ import test from "node:test";
 import assert from "node:assert/strict";
 import {
   compsForTitle,
+  articlePriceRange,
+  DEFAULT_ARTICLE_PRICE_RANGE,
   deriveArticleQuery,
   ebayPhoto,
   filterActiveLots,
+  parseArticlePriceOverride,
+  pickArticleLots,
   formatCountdown,
   formatEndTimeET,
   legacyItemId,
@@ -101,6 +105,70 @@ test("article queries come from subject tags, with an override and an off switch
   assert.equal(deriveArticleQuery({ tags: ["Auction results", "Market news"] }), "");
   assert.equal(deriveArticleQuery({ tags: ["Pokémon"], liveEbayQuery: "Pokemon Snap promo PSA" }), "Pokemon Snap promo PSA");
   assert.equal(deriveArticleQuery({ tags: ["Pokémon"], liveEbayQuery: "off" }), "");
+});
+
+test("article price range defaults to $30–$500 and uses liveEbayPriceMin / liveEbayPriceMax when set", () => {
+  assert.deepEqual(DEFAULT_ARTICLE_PRICE_RANGE, { minPrice: 30, maxPrice: 500 });
+  assert.deepEqual(articlePriceRange({}), { minPrice: 30, maxPrice: 500 });
+  assert.deepEqual(articlePriceRange({ tags: ["Pokémon"] }), { minPrice: 30, maxPrice: 500 });
+  assert.deepEqual(
+    articlePriceRange({ liveEbayPriceMin: 150, liveEbayPriceMax: 1000 }),
+    { minPrice: 150, maxPrice: 1000 },
+  );
+  assert.deepEqual(
+    articlePriceRange({ liveEbayPriceMin: 500, liveEbayPriceMax: 2500 }),
+    { minPrice: 500, maxPrice: 2500 },
+  );
+  // A custom site default is used only when the article has no override.
+  assert.deepEqual(
+    articlePriceRange({}, { minPrice: 10, maxPrice: 50 }),
+    { minPrice: 10, maxPrice: 50 },
+  );
+  assert.deepEqual(
+    articlePriceRange({ liveEbayPriceMin: 150, liveEbayPriceMax: 1000 }, { minPrice: 10, maxPrice: 50 }),
+    { minPrice: 150, maxPrice: 1000 },
+  );
+});
+
+test("liveEbayPriceMin and liveEbayPriceMax must be numbers with min < max", () => {
+  assert.equal(parseArticlePriceOverride({}), undefined);
+  assert.throws(() => parseArticlePriceOverride({ liveEbayPriceMin: 150 }, "post.md"), /both be set/);
+  assert.throws(() => parseArticlePriceOverride({ liveEbayPriceMax: 1000 }, "post.md"), /both be set/);
+  assert.throws(() => parseArticlePriceOverride({ liveEbayPriceMin: "150", liveEbayPriceMax: 1000 }, "post.md"), /liveEbayPriceMin must be a number/);
+  assert.throws(() => parseArticlePriceOverride({ liveEbayPriceMin: 150, liveEbayPriceMax: "1000" }, "post.md"), /liveEbayPriceMax must be a number/);
+  assert.throws(() => parseArticlePriceOverride({ liveEbayPriceMin: 1000, liveEbayPriceMax: 150 }, "post.md"), /must be less than liveEbayPriceMax/);
+  assert.throws(() => parseArticlePriceOverride({ liveEbayPriceMin: 500, liveEbayPriceMax: 500 }, "post.md"), /must be less than liveEbayPriceMax/);
+  assert.throws(() => parseArticlePriceOverride({ liveEbayPriceMin: Number.NaN, liveEbayPriceMax: 1000 }, "post.md"), /liveEbayPriceMin must be a number/);
+  assert.deepEqual(parseArticlePriceOverride({ liveEbayPriceMin: 150, liveEbayPriceMax: 1000 }, "post.md"), { minPrice: 150, maxPrice: 1000 });
+});
+
+test("the article price override is used when picking Live on eBay lots", () => {
+  const lots = [
+    { itemId: "cheap", currentBid: 40 },
+    { itemId: "mid", currentBid: 200 },
+    { itemId: "mid2", currentBid: 350 },
+    { itemId: "charizard", currentBid: 800 },
+    { itemId: "umbreon", currentBid: 1950 },
+    { itemId: "high", currentBid: 4000 },
+  ];
+  const byId = (picked) => picked.map((lot) => lot.itemId);
+  // Site default $30–$500 keeps mid-range lots and drops a $800 Charizard and a $1,950 Moonbreon.
+  assert.deepEqual(byId(pickArticleLots(lots, articlePriceRange({}), { limit: 6, minCount: 3 })), ["cheap", "mid", "mid2"]);
+  // Charizard guide override: $150–$1,000 includes lower-grade Unlimited copies and drops the $40 lot.
+  assert.deepEqual(
+    byId(pickArticleLots(lots, articlePriceRange({ liveEbayPriceMin: 150, liveEbayPriceMax: 1000 }), { limit: 6, minCount: 3 })),
+    ["mid", "mid2", "charizard"],
+  );
+  // Umbreon 215/203 override: $500–$2,500 includes a raw Moonbreon and drops the default band.
+  assert.deepEqual(
+    byId(pickArticleLots(lots, articlePriceRange({ liveEbayPriceMin: 500, liveEbayPriceMax: 2500 }), { limit: 6, minCount: 1 })),
+    ["charizard", "umbreon"],
+  );
+  assert.equal(pickArticleLots(lots.filter((lot) => lot.itemId === "umbreon"), articlePriceRange({}), { limit: 6, minCount: 1 }).length, 0);
+  assert.deepEqual(
+    byId(pickArticleLots(lots.filter((lot) => lot.itemId === "umbreon"), articlePriceRange({ liveEbayPriceMin: 500, liveEbayPriceMax: 2500 }), { limit: 6, minCount: 1 })),
+    ["umbreon"],
+  );
 });
 
 test("sourced comps require every match term, including the exact grade", () => {
