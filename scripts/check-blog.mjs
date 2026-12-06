@@ -4,6 +4,7 @@ import matter from "gray-matter";
 import { resolveAffiliatePlaceholders } from "../src/lib/affiliates-core.mjs";
 import { parseBlogCategory } from "../src/lib/categories-core.mjs";
 import { parseGiftAges, parseGiftBudgets } from "../src/lib/gifts.mjs";
+import { parseEbayBuy } from "../src/lib/ebay-buy.mjs";
 import { findBrokenInternalBlogLinks } from "../src/lib/blog-links.mjs";
 import { embedProblems, findEmbeds } from "../src/lib/blog-embeds.mjs";
 import { giftCatalogueProblems, giftProductProblems } from "../src/lib/gift-products.mjs";
@@ -83,6 +84,11 @@ for (const name of fs.readdirSync(directory)) {
   try {
     parseGiftAges(data.giftAges, name);
     parseGiftBudgets(data.giftBudgets, name);
+  } catch (error) {
+    failures.push(error.message);
+  }
+  try {
+    parseEbayBuy(data.ebayBuy, name);
   } catch (error) {
     failures.push(error.message);
   }

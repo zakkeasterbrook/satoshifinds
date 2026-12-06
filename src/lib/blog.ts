@@ -7,6 +7,7 @@ import { isPubliclyVisible, postVisibilityBadge, tagSlug } from "./blog-publish.
 import { getRelatedBlogPosts as selectRelatedBlogPosts } from "./blog-related.mjs";
 import { parseBlogCategory } from "./categories-core.mjs";
 import { parseGiftAges, parseGiftBudgets } from "./gifts.mjs";
+import { parseEbayBuy, type EbayBuyConfig } from "./ebay-buy.mjs";
 
 export type BlogCategory = "pokemon" | "one-piece" | "spongebob" | "sports-cards" | "other";
 
@@ -40,6 +41,8 @@ export type BlogPost = {
   shareStatLabel?: string;
   giftAges: string[];
   giftBudgets: string[];
+  /** Optional eBay search CTAs for price guides. Absent means the feature is off. */
+  ebayBuy?: EbayBuyConfig;
   draft: boolean;
   scheduled: boolean;
   badge: "Draft" | "Scheduled" | null;
@@ -120,6 +123,7 @@ function readPostFile(file: string): BlogPost {
   const heroAlt = optionalString(record, "heroAlt", name);
   const giftAges = parseGiftAges(record.giftAges, name);
   const giftBudgets = parseGiftBudgets(record.giftBudgets, name);
+  const ebayBuy = parseEbayBuy(record.ebayBuy, name);
   const draft = record.draft === true;
 
   const slug = name.replace(/\.(md|mdx)$/i, "");
@@ -155,6 +159,7 @@ function readPostFile(file: string): BlogPost {
     shareStatLabel: optionalString(record, "shareStatLabel", name),
     giftAges,
     giftBudgets,
+    ebayBuy,
     draft,
     scheduled: badge === "Scheduled",
     badge,

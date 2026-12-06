@@ -12,13 +12,15 @@ import imageRights from "../../data/image-rights.json";
 import styles from "./Blog.module.css";
 import { embedFromPre } from "./BlogEmbeds";
 import XWidgets from "./XWidgets";
+import GradeShopTable from "./GradeShopTable";
+import type { EbayBuyConfig } from "../lib/ebay-buy.mjs";
 
 type LedgerImage = { file: string; alt?: string; caption: string; width?: number; height?: number; source_url?: string; license_url?: string; kind: string };
 const ledger = new Map((imageRights.images as LedgerImage[]).map((entry) => [entry.file, entry]));
 // An illustrated long read can render many prose segments in one request.
 const getMarkdownCatalog = cache(getAllBlogPosts);
 
-export default function BlogMarkdown({ content, affiliateUrls, placement = "blog", showAffiliateDisclosure = true }: { content: string; affiliateUrls: string[]; placement?: string; showAffiliateDisclosure?: boolean }) {
+export default function BlogMarkdown({ content, affiliateUrls, placement = "blog", showAffiliateDisclosure = true, ebayBuy, intro = false }: { content: string; affiliateUrls: string[]; placement?: string; showAffiliateDisclosure?: boolean; ebayBuy?: EbayBuyConfig; intro?: boolean }) {
   const sponsored = new Set(affiliateUrls);
   const hasAmazonLinks = affiliateUrls.some((href) => {
     const hostname = new URL(href).hostname;
@@ -30,7 +32,7 @@ export default function BlogMarkdown({ content, affiliateUrls, placement = "blog
   let disclosed = false;
   const hasXPosts = findEmbeds(content).some((embed) => embed.kind === "x-post");
   return (
-    <div className="article-body">
+    <div className={intro ? "article-body article-body-intro" : "article-body"}>
       <Markdown
         remarkPlugins={[remarkGfm]}
         components={{
@@ -111,7 +113,9 @@ export default function BlogMarkdown({ content, affiliateUrls, placement = "blog
           },
           // ```youtube and ```x-post fences become embeds (see src/lib/blog-embeds.mjs).
           pre: ({ node, children }) => embedFromPre(node as never, placement) ?? <pre>{children}</pre>,
-          table: ({ children }) => <div className="table-scroll"><table>{children}</table></div>,
+          table: ({ children }) => ebayBuy
+            ? <GradeShopTable config={ebayBuy} placement={placement}>{children}</GradeShopTable>
+            : <div className="table-scroll"><table>{children}</table></div>,
         }}
       >
         {content}

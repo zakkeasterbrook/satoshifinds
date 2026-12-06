@@ -31,9 +31,9 @@ draft: false                   # optional; true keeps the post off the public si
 
 Required: `title`, `description`, `date` (a real `YYYY-MM-DD` day).
 
-Optional: `updated` (also `YYYY-MM-DD`), `author`, `tags`, `category`, `keywords`, `heroImage`, `heroAlt`, `draft`, `giftAges`, `giftBudgets` (see Category hubs and Gift guide posts below).
+Optional: `updated` (also `YYYY-MM-DD`), `author`, `tags`, `category`, `keywords`, `heroImage`, `heroAlt`, `draft`, `giftAges`, `giftBudgets` (see Category hubs and Gift guide posts below), `ebayBuy` (see Buy on eBay boxes below).
 
-`tags` and `keywords` are YAML lists of strings. Tags become `/blog/tag/...` pages (accents and apostrophes are folded, so `Pokémon` is `/blog/tag/pokemon` and `Collector's guide` is `/blog/tag/collectors-guide`). `keywords` are used in the page `<meta>` tags and in BlogPosting JSON-LD. `category` also ranks related posts when two posts share the same number of tags. `giftAges` and `giftBudgets` are optional ID lists for the `/gifts` landing page (see below). Other frontmatter keys are ignored.
+`tags` and `keywords` are YAML lists of strings. Tags become `/blog/tag/...` pages (accents and apostrophes are folded, so `Pokémon` is `/blog/tag/pokemon` and `Collector's guide` is `/blog/tag/collectors-guide`). `keywords` are used in the page `<meta>` tags and in BlogPosting JSON-LD. `category` also ranks related posts when two posts share the same number of tags. `giftAges` and `giftBudgets` are optional ID lists for the `/gifts` landing page (see below). `ebayBuy` is an optional mapping that turns on Buy on eBay buttons for a price guide (see below). Other frontmatter keys are ignored.
 
 ## Category hubs
 
@@ -152,6 +152,22 @@ If that post is still a draft or its `date` has not arrived yet, production read
 `npm run check` fails with a `broken internal link` error if `/blog/<slug>` (or the equivalent satoshifinds.org URL) points at a filename that does not exist. Link to the scheduled post's slug even if it is not public yet; do not invent slugs. External URLs that merely contain `/blog/` in the path are left alone. `/blog/tag/...` is a tag page, not a post.
 
 The RSS feed at `/blog/rss.xml` uses each post's `description` only, not the body HTML, so this rewriting does not apply there.
+
+
+## Buy on eBay boxes
+
+Optional `ebayBuy` frontmatter adds a Buy on eBay box after the Short version / TL;DR, Shop this grade links on price-by-grade tables, and a mobile Shop on eBay bar. The feature stays off when the key is omitted. Full format, defaults, and examples: [docs/EBAY-BUY-FRONTMATTER.md](../../docs/EBAY-BUY-FRONTMATTER.md).
+
+```yaml
+ebayBuy:
+  raw: "Umbreon VMAX 215/203"
+  graded: "Umbreon VMAX 215/203 PSA"
+  # optional per-grade overrides:
+  # grades:
+  #   "BGS 10 Black Label": "Umbreon VMAX 215/203 BGS 10 Black Label"
+```
+
+`raw` is required when `ebayBuy` is set. `graded` and `grades` are optional. Queries must be tight and exact. A typo fails `npm run check` and the build.
 
 ## Checklist for a new post
 
