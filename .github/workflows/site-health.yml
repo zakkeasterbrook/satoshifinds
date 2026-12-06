@@ -1,0 +1,35 @@
+name: Site health
+# Free, no-AI uptime check. Every 30 minutes it fetches the pages that matter; on failure it re-checks
+# once after 90 seconds, then opens (or updates) one GitHub issue, which emails the repo owner.
+# When the site recovers the issue closes itself. Scheduled runs only start from the default branch.
+on:
+  schedule:
+    - cron: "7,37 * * * *"
+  workflow_dispatch:
+permissions:
+  contents: read
+  issues: write
+concurrency:
+  group: site-health
+  cancel-in-progress: false
+jobs:
+  health:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Check production
+        id: check
+        run: |
+          node scripts/automation/health-check.mjs --out health-report.md \
+            || { echo "First check failed; retrying in 90 seconds."; sleep 90; node scripts/automation/health-check.mjs --out health-report.md; }
+        continue-on-error: true
+      - name: Open, update or close the alert issue
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          node scripts/automation/sync-issue.mjs --title "Site health alert: satoshifinds.org" --label site-health \
+            --status "${{ steps.check.outcome == 'success' && 'ok' || 'fail' }}" --body-file health-report.md

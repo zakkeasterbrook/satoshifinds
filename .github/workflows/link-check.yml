@@ -1,0 +1,50 @@
+name: Link and affiliate check
+# Free, no-AI weekly crawl of every sitemap page: broken internal links, eBay links missing our campid,
+# and dead outside links. Opens or updates one GitHub issue when something is wrong; closes it when clean.
+on:
+  schedule:
+    - cron: "23 10 * * 1"
+  workflow_dispatch:
+    inputs:
+      max_pages:
+        description: "Limit pages crawled (blank = all)"
+        type: string
+        default: ""
+permissions:
+  contents: read
+  issues: write
+concurrency:
+  group: link-check
+  cancel-in-progress: false
+jobs:
+  links:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Crawl production
+        id: check
+        env:
+          MAX_PAGES: ${{ inputs.max_pages }}
+        run: |
+          args=()
+          if [ -n "$MAX_PAGES" ]; then args+=(--max-pages "$MAX_PAGES"); fi
+          node scripts/automation/link-check.mjs "${args[@]}" --out link-report.md --json link-report.json
+        continue-on-error: true
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: link-report
+          path: |
+            link-report.md
+            link-report.json
+          if-no-files-found: ignore
+      - name: Open, update or close the report issue
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          node scripts/automation/sync-issue.mjs --title "Link and affiliate check: problems found" --label link-check \
+            --status "${{ steps.check.outcome == 'success' && 'ok' || 'fail' }}" --body-file link-report.md

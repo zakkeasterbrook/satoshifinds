@@ -1,0 +1,29 @@
+name: X post queue report
+# Free, no-AI daily report of which content/x hooks are eligible to post today and why the others are not.
+# It NEVER posts. Publishing to Buffer is intentionally not part of this workflow (see docs/AUTOMATION.md).
+on:
+  schedule:
+    - cron: "3 11 * * *"
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: x-queue
+  cancel-in-progress: false
+jobs:
+  queue:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Build the queue report
+        run: node scripts/automation/x-queue.mjs --check-live --out x-queue.md --json x-queue.json
+      - uses: actions/upload-artifact@v4
+        with:
+          name: x-queue
+          path: |
+            x-queue.md
+            x-queue.json
