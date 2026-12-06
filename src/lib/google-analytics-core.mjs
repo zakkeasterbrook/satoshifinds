@@ -20,6 +20,7 @@ const eventNames = {
   "Collector marketplace_sold": "collector_marketplace_sold",
   "Collector download": "collector_download",
   "Collector newsletter_submit": "collector_newsletter_submit",
+  "Collector submit_cta": "collector_submit_cta",
 };
 const editorialId = /^[a-z0-9]+(?:-[a-z0-9]+)*$/;
 

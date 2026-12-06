@@ -9,7 +9,7 @@ import { getGoogleAnalytics, trackGoogleInteraction } from "../lib/google-analyt
 
 const eventsEnabled = process.env.NEXT_PUBLIC_GROWTH_EVENTS_ENABLED === "true";
 const knownEvents = new Set([
-  "follow", "rss", "marketplace_active", "marketplace_sold", "download", "newsletter_submit",
+  "follow", "rss", "marketplace_active", "marketplace_sold", "download", "newsletter_submit", "submit_cta",
 ]);
 const productActions = new Set(["product_photo", "product_photo_credit", "product_view", "product_search", "product_sold_search"]);
 const productEvents: Record<string, string> = {
@@ -78,6 +78,7 @@ export function growthEventForInteraction(input: GrowthInteraction): { name: str
   if (!knownEvents.has(action) && action !== "affiliate_click") return null;
   const properties: Record<string, string> = { page: input.pagePath.split(/[?#]/, 1)[0] };
   if (input.sponsored && destination) properties.merchant = destination.hostname;
+  if (action === "submit_cta" && input.placement && input.placement.length <= 100 && editorialId.test(input.placement)) properties.placement = input.placement;
   return { name: `Collector ${action}`, properties };
 }
 

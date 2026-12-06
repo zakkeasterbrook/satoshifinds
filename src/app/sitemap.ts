@@ -144,6 +144,8 @@ export default function sitemap(): MetadataRoute.Sitemap {
     { path: "/support" },
     { path: "/affiliate-disclosure" },
     { path: "/privacy" },
+    { path: "/submit", lastModified: sourceLastModified("src/app/submit/page.tsx", "src/components/SubmitForm.tsx") },
+    { path: "/submit/terms", lastModified: sourceLastModified("src/app/submit/terms/page.tsx") },
     { path: "/checklists", lastModified: sourceLastModified("src/lib/checklists.ts", "data/checklists/sets", ...CARDDASS_SOURCES, ...PROJECT_SOURCES) },
   ];
 
