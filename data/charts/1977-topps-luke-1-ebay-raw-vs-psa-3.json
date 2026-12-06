@@ -1,0 +1,27 @@
+{
+ "post": "1977-topps-luke-skywalker-1-price-guide",
+ "name": "1977-topps-luke-1-ebay-raw-vs-psa-3",
+ "type": "bar",
+ "title": "#1 Luke Skywalker on eBay: raw vs PSA 3",
+ "subtitle": "Median sold price. Raw: n=25, Nov 27 to Dec 5, 2026. PSA 3: n=12, Sep 6 to Nov 24, 2026.",
+ "unit": "usd",
+ "bars": [
+  {
+   "label": "Raw (ungraded)",
+   "sublabel": "range $43 to $316",
+   "value": 150
+  },
+  {
+   "label": "PSA 3",
+   "sublabel": "range $231 to $550",
+   "value": 391.48,
+   "highlight": true
+  }
+ ],
+ "source": "Source: eBay sold rows recorded by PriceCharting, read Dec 5, 2026.",
+ "alt": "Bar chart of median eBay sold prices for the 1977 Topps #1 Luke Skywalker: raw $150 (25 sales, $43 to $316, Nov 27 to Dec 5, 2026) and PSA 3 $391.48 (12 sales, $231 to $550, Sep 6 to Nov 24, 2026).",
+ "caption": "Original chart by Satoshi Finds, drawn from the dated eBay sold rows cited in this article.",
+ "data_sources": [
+  "https://www.pricecharting.com/game/star-wars-1977-topps/luke-skywalker-1"
+ ]
+}

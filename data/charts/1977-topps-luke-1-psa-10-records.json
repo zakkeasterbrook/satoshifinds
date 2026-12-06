@@ -1,0 +1,39 @@
+{
+ "post": "1977-topps-luke-skywalker-1-price-guide",
+ "name": "1977-topps-luke-1-psa-10-records",
+ "type": "bar",
+ "png": true,
+ "title": "#1 Luke Skywalker in PSA 10: Heritage's May 2026 records",
+ "subtitle": "Heritage prices realized, as reported by Intelligent Collector. Topps (U.S.) and O-Pee-Chee (Canada) are different cards.",
+ "unit": "usd",
+ "bars": [
+  {
+   "label": "Topps #1, Heritage, May 4-5, 2026",
+   "sublabel": "price realized",
+   "value": 687500,
+   "highlight": true
+  },
+  {
+   "label": "Topps #1, prior record (2025)",
+   "sublabel": "per Heritage",
+   "value": 268400
+  },
+  {
+   "label": "O-Pee-Chee #1, Heritage, May 2026",
+   "sublabel": "price realized",
+   "value": 375000
+  },
+  {
+   "label": "O-Pee-Chee #1, prior mark (Dec 2025)",
+   "sublabel": "per Heritage",
+   "value": 100000
+  }
+ ],
+ "source": "Source: Intelligent Collector (May 6, 2026), citing Heritage's press release; Comics Beat (May 7, 2026). Read Dec 6, 2026.",
+ "alt": "Bar chart of PSA 10 #1 Luke Skywalker results: 1977 Topps at Heritage, May 4-5, 2026, $687,500, against a prior record of $268,400 set in 2025; 1977 O-Pee-Chee at Heritage, May 2026, $375,000, against a prior mark of $100,000 in December 2025.",
+ "caption": "Original chart by Satoshi Finds, drawn from the Heritage results reported by Intelligent Collector and cited in this article.",
+ "data_sources": [
+  "https://intelligentcollector.com/luke-skywalker-psa-10-687500-heritage-star-wars-day-auctions-36-million/",
+  "https://www.comicsbeat.com/luke-skywalker-card-sells-for-687k-doubling-the-previous-record/"
+ ]
+}
