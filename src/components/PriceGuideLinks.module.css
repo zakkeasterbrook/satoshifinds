@@ -9,3 +9,7 @@
 .more { font-size: 1rem; margin: 22px 0 8px; color: #3d4331; }
 .all { margin: 18px 0 0; font-weight: 700; }
 .all a { color: #1c2014; }
+
+.sets { max-width: 800px; margin: 0 0 22px; color: #3d4331; font-size: 1rem; line-height: 1.55; }
+.sets a { color: #1c2014; font-weight: 700; text-decoration: underline; text-decoration-color: #a7b494; text-underline-offset: 3px; }
+.sets a:hover { text-decoration-color: currentColor; }

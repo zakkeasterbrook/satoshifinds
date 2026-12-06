@@ -68,7 +68,7 @@ This is a narrow exception to the NEVER list below, set by the CEO under the own
 - Screenshots of other sites, even "for commentary", unless the owner approves in writing.
 
 ## Card artwork is a separate question from the photo licence
-A CC licence covers the **photograph**, never the artwork on a card or pack in it. Pokémon art is © Nintendo / Creatures / GAME FREAK / The Pokémon Company. In the general editorial-photo pipeline, we show it only incidentally or as small cropped editorial comparison, never as a hero, wallpaper or product-selling image. Every ledger entry for a photo that includes card/pack art carries a `subject_note` saying so. Approved EPN product photographs follow the separate partner permission and matching-offer restrictions above; they are not general-purpose licensed artwork. Ledger kind `official-card-image` is the exception for official pokemontcg.io scans used only to identify the card discussed, never as a hero. When in doubt, use an original diagram instead of a card image.
+A CC licence covers the **photograph**, never the artwork on a card or pack in it. Pokémon art is © Nintendo / Creatures / GAME FREAK / The Pokémon Company. In the general editorial-photo pipeline, we show it only incidentally or as small cropped editorial comparison, never as a hero, wallpaper or product-selling image. Every ledger entry for a photo that includes card/pack art carries a `subject_note` saying so. Approved EPN product photographs follow the separate partner permission and matching-offer restrictions above; they are not general-purpose licensed artwork. Ledger kind `official-card-image` is the exception for official pokemontcg.io card scans (some sets are served from images.scrydex.com) used only to identify the card discussed, never as a hero. When in doubt, use an original diagram instead of a card image.
 
 ## Per-post routine (copy into the PR description)
 1. List the images the post would benefit from (max 3 to 5).
@@ -140,9 +140,9 @@ Copy-paste example:
 
 ### `official-card-image` (identification only)
 
-Official Pokémon card scans served from `https://images.pokemontcg.io/…` (the same source the `/sets` pages use). Use only to identify the card discussed, never as a hero, wallpaper or decorative image. There is no per-post cap. The image may live only at pokemontcg.io: set `file` to the same URL as `src`. Embed it with `![alt](https://images.pokemontcg.io/…)`. `next/image` is allowed to optimize these hosts via `images.remotePatterns`.
+Official Pokémon card scans served from `https://images.pokemontcg.io/…` or, for some sets, `https://images.scrydex.com/…` (the same sources the `/sets` pages use). pokemontcg.io now serves some sets, such as the 30th Celebration Classic Collection (`me55c`), from images.scrydex.com, and `images.pokemontcg.io/me55c/*` returns 404. Use only to identify the card discussed, never as a hero, wallpaper or decorative image. There is no per-post cap. The image may live only at one of those hosts: set `file` to the same URL as `src`. Embed it with `![alt](https://images.pokemontcg.io/…)` or `![alt](https://images.scrydex.com/…)`. `next/image` is allowed to optimize these hosts via `images.remotePatterns`.
 
-Required extra fields: `src` (`https://images.pokemontcg.io/…`), `card` (name plus set and number), `credit` (exactly `Card image: © The Pokémon Company / Nintendo, via pokemontcg.io`), `basis` (exactly `Identification image, official card art`). `caption` must match `credit`. `sha256` is not required when there is no local file.
+Required extra fields: `src` (`https://images.pokemontcg.io/…` or `https://images.scrydex.com/…`), `card` (name plus set and number), `credit` (exactly `Card image: © The Pokémon Company / Nintendo, via pokemontcg.io`), `basis` (exactly `Identification image, official card art`). `caption` must match `credit`. `sha256` is not required when there is no local file.
 
 Copy-paste example:
 

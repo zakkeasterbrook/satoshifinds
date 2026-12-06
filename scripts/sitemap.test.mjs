@@ -18,7 +18,7 @@ test("sitemap split has a guides and an archive sitemap", () => {
 });
 
 test("guides, hubs and tools go to guides; card records go to archive", () => {
-  for (const path of ["/", "/blog", "/blog/base-set-charizard-price-guide", "/blog/tag/price-guide", "/pokemon", "/one-piece", "/gifts", "/buying-guides", "/tools/population", "/checklists/topps-tv-series-1", "/stories/x", "/shop", "/about"]) {
+  for (const path of ["/", "/blog", "/blog/base-set-charizard-price-guide", "/blog/tag/price-guide", "/pokemon", "/one-piece", "/gifts", "/buying-guides", "/tools/population", "/checklists/topps-tv-series-1", "/sets", "/sets/151", "/sets/prismatic-evolutions", "/stories/x", "/shop", "/about"]) {
     assert.equal(sitemapGroup(path), "guides", path);
   }
   for (const path of ["/luffy-files", "/luffy-files/cards/bandai-st09-011", "/pikachu", "/pikachu/P001", "/carddass/001", "/carddass", "/research/1998-kfc-pokemon", "/research/x/cards/y"]) {

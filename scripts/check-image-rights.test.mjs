@@ -118,7 +118,14 @@ test("official-card-image rejects a credit mismatch and a non-pokemontcg src", (
   const credit = entryProblems({ ...validOfficial, credit: "Official Pokemon card" });
   assert.ok(credit.some((p) => p.includes("credit must be exactly") && p.includes(OFFICIAL_CARD_CREDIT)), credit.join(" | "));
   const src = entryProblems({ ...validOfficial, src: "https://example.com/base1/4.png" });
-  assert.ok(src.some((p) => p.includes("src must be") && p.includes("images.pokemontcg.io")), src.join(" | "));
+  assert.ok(src.some((p) => p.includes("src must be") && p.includes("images.pokemontcg.io") && p.includes("images.scrydex.com")), src.join(" | "));
+});
+
+test("official-card-image accepts a scrydex.com src used by pokemontcg.io for some sets", () => {
+  const src = "https://images.scrydex.com/me55c/1_hires.png";
+  const problems = entryProblems({ ...validOfficial, file: src, src });
+  assert.deepEqual(problems, []);
+  assert.ok(entryProblems({ ...validOfficial, src: "https://cdn.scrydex.com/me55c/1.png" }).some((p) => p.includes("images.scrydex.com")), "other scrydex hosts stay rejected");
 });
 
 test("auctionCreditFor builds the required Photo: <House> credit", () => {

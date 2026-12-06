@@ -1,0 +1,55 @@
+.block {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 8px;
+}
+
+.primary {
+  text-decoration: none;
+}
+
+.secondary {
+  font-size: 14px;
+  font-weight: 600;
+  color: inherit;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+.paid,
+.hedge {
+  margin: 0;
+  font-size: 13px;
+  color: var(--muted);
+  line-height: 1.5;
+}
+
+.hedge a {
+  color: inherit;
+}
+
+.compact {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 8px 14px;
+}
+
+.primaryCompact {
+  display: inline-block;
+  padding: 6px 10px;
+  border: 1px solid #1c2014;
+  background: #1c2014;
+  color: #f9f7ee;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 0.02em;
+  text-decoration: none;
+}
+
+.primaryCompact:hover,
+.primaryCompact:focus-visible {
+  background: #3d4331;
+  border-color: #3d4331;
+}

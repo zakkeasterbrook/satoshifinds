@@ -4,6 +4,7 @@ import type { MetadataRoute } from "next";
 import { getVisibleBlogPosts, getVisibleTags, isIndexableTag } from "./blog";
 import { indexableHubPaths } from "./categories";
 import { getChecklistSets } from "./checklists";
+import { getSetGuides } from "./set-guides";
 import { getGiftGuidePosts } from "./gifts.mjs";
 import { files as luffyFiles, researchDate as luffyDate } from "./luffy";
 import { isThinLuffyFile } from "./luffy-thin.mjs";
@@ -36,6 +37,10 @@ const PRODUCT_PHOTO_SOURCES = [
 ];
 const SHOPPING_PICK_SOURCES = [
   "src/lib/shopping-picks.ts", "src/components/ShoppingPicks.tsx", "src/components/ShoppingPicks.module.css",
+];
+const SET_GUIDE_SOURCES = [
+  "src/lib/set-guides.ts", "src/lib/set-guide-links.mjs", "src/data/sets", "data/sets/config.json",
+  "src/app/sets",
 ];
 const GIFT_PRODUCT_SOURCES = [
   "data/gift-products.json", "src/lib/gift-products.mjs",
@@ -157,6 +162,7 @@ export function buildSitemapEntries(): MetadataRoute.Sitemap {
     { path: "/affiliate-disclosure" },
     { path: "/privacy" },
     { path: "/checklists", lastModified: sourceLastModified("src/lib/checklists.ts", "data/checklists/sets", ...CARDDASS_SOURCES, ...PROJECT_SOURCES) },
+    { path: "/sets", lastModified: sourceLastModified(...SET_GUIDE_SOURCES) },
   ];
 
   // /blog uses the default INDEXABLE_ITEM_MINIMUM (3). /gifts is a curated
@@ -188,6 +194,10 @@ export function buildSitemapEntries(): MetadataRoute.Sitemap {
 
   for (const set of getChecklistSets()) {
     entries.push(entry(origin, `/checklists/${encodeURIComponent(set.slug)}`, sourceLastModified(...checklistSource(set.slug))));
+  }
+
+  for (const set of getSetGuides()) {
+    entries.push(entry(origin, `/sets/${encodeURIComponent(set.slug)}`, sourceLastModified(`src/data/sets/${set.setId}.json`)));
   }
 
   for (const report of reports) {
