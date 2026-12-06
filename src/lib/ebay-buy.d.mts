@@ -51,3 +51,4 @@ export function tcgplayerBuyLink(
   config?: EbayBuyConfig | null,
   env?: Record<string, string | undefined>,
 ): { href: string; affiliate: boolean; program: string; rel: string; slug: string; position: string };
+export function firstPriceTableEnd(lines: string[]): number;
