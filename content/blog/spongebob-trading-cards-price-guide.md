@@ -4,7 +4,7 @@ description: "From Upper Deck's 2003 Aquatic Amigos game to the 2025 Topps Chrom
 seoTitle: "SpongeBob Cards Price Guide: Aquatic Amigos & Topps Chrome"
 seoDescription: "SpongeBob card prices, June to Dec 2026: Aquatic Amigos PSA 10s, Topps Chrome boxes from $259.99 to $2,196, and a $58,560 Squidward 1/1. Dated and sourced."
 date: "2026-12-04"
-updated: "2026-12-04"
+updated: "2026-12-06"
 author: "Satoshi"
 category: "spongebob"
 tags: ["SpongeBob", "Price guide", "Market news", "Topps", "Upper Deck"]
@@ -15,6 +15,8 @@ heroImage: "/images/blog/spongebob-trading-cards-aquatic-amigos-topps-price-guid
 heroAlt: "The 2003 Upper Deck SpongeBob clear cello pack from Satoshi Finds’ collection, with the AA-042 Squidward card facing out."
 ---
 **Short version.** SpongeBob cards have had a loud 2026. A sealed 2025 Topps Chrome SpongeBob hobby box that Topps sold for **$259.99** on launch day brought **$2,196** at Goldin on October 22, 2026. A one-of-one Squidward "Bold and Brash" SuperFractor sold for **$58,560** in November. The 2003 Upper Deck **Aquatic Amigos** cards came along for the ride: the plain AA-001 SpongeBob common hit **$4,000** in PSA 10 on September 26, then cooled to **$1,175** by November 12. Below is the history of both sets, the unusual Aquatic Amigos cello pack from our own collection, and the dated sales behind every number.
+
+**Who made what.** Aquatic Amigos is **Upper Deck's** 2003 SpongeBob SquarePants card game, not a Topps product: ICv2 reported on February 23, 2003 that Upper Deck's first Nickelodeon release was a SpongeBob CCG, with Deep Sea Duel starter decks and nine-card Aquatic Amigos booster packs due in April. The **Topps** cards on this page are the separate 2025 Topps Chrome 25th Anniversary set.
 
 Every price on this page is a completed sale with a date and a source. Asking prices are labeled as asks. Where the data is thin, we say so.
 

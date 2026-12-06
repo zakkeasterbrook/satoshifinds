@@ -17,6 +17,8 @@ const config: NextConfig = {
   // URLs through the existing /share-image function instead.
   async redirects() {
     return [
+      // Renamed Dec 6, 2026: the old slug implied Topps made Aquatic Amigos (it is Upper Deck, 2003).
+      { source: "/blog/spongebob-trading-cards-aquatic-amigos-topps-price-guide", destination: "/blog/spongebob-trading-cards-price-guide", permanent: true },
       { source: "/before-the-booster", destination: "/carddass", permanent: true },
       // Slashless /archive/pikachu resolves relative links against /archive/.
       { source: "/archive/downloads/:path*", destination: "/archive/pikachu/downloads/:path*", permanent: true },

@@ -150,7 +150,7 @@ Write “unknown” where evidence is missing. A clearly identified gap is more 
 
 ### Does Pop 1 mean only one copy exists?
 
-It describes one result within the stated grader, item and grade scope when observed. It does not establish a worldwide surviving population. A serial number printed by the maker is a different kind of claim: the one-of-one Squidward SuperFractor in our [SpongeBob trading card price guide](/blog/spongebob-trading-cards-aquatic-amigos-topps-price-guide) is numbered 1/1 on the card itself, whatever any grading report says.
+It describes one result within the stated grader, item and grade scope when observed. It does not establish a worldwide surviving population. A serial number printed by the maker is a different kind of claim: the one-of-one Squidward SuperFractor in our [SpongeBob trading card price guide](/blog/spongebob-trading-cards-price-guide) is numbered 1/1 on the card itself, whatever any grading report says.
 
 ### Does a low PSA 10 share predict my card’s grade?
 
