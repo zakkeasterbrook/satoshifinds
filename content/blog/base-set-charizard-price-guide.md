@@ -33,6 +33,8 @@ We may earn a commission if you buy through our guide.
 | Top 2026 auction | 1st Edition PSA 10, **$518,500** with premium, Goldin, Mar 8, 2026 |
 | Shop | Buy on eBay buttons are in the box above · [Sold prices]({{EBAY_SOLD:Base Set Charizard 4/102}}) |
 
+![Satoshi Finds card: Base Set Charizard 4/102, 1st Edition, Shadowless, Unlimited. Unlimited PSA 9 $3,100; Shadowless PSA 9 $13,275; 1st Edition PSA 8 $40,500. PriceCharting eBay solds, Dec 5, 2026.](/images/blog/base-set-charizard-price-guide/base-set-charizard-key-prices-card.png)
+
 The medians are medians of the five most recent matching sales per grade, not valuations, and thin grades say so. Goldin also sold the "Logan Paul Break" PSA 10 for **$954,800** on February 16, 2026; details below.
 
 All three English prints side by side, as Goldin posted them in July 2026:
