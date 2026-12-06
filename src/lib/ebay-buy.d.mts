@@ -5,6 +5,9 @@ export type EbayBuyButton = {
   query: string;
   tcgplayerUrl?: string;
   tcgplayerProductId?: string;
+  tcgplayerPrinting?: string;
+  tcgplayerName?: string;
+  pagePrinting?: string;
 };
 
 export type EbayBuyConfig = {
@@ -16,6 +19,9 @@ export type EbayBuyConfig = {
   buttons?: EbayBuyButton[];
   tcgplayerUrl?: string;
   tcgplayerProductId?: string;
+  tcgplayerPrinting?: string;
+  tcgplayerName?: string;
+  pagePrinting?: string;
 };
 
 export type EbayBuyLink = {
@@ -44,6 +50,16 @@ export function ebayBuyLink(
   tags?: string | { slug?: string; position?: string },
   env?: Record<string, string | undefined>,
 ): EbayBuyLink;
+export function normalizePrinting(value: unknown): string;
+export function isFirstOrShadowlessPrinting(value: unknown): boolean;
+export function isUnlimitedPrinting(value: unknown): boolean;
+export function tcgplayerExactIdAllowed(productPrinting?: string, pagePrinting?: string): boolean;
+export function inferButtonPrinting(button?: EbayBuyButton | null): string;
+export function tcgplayerPagePrinting(button?: EbayBuyButton | null, config?: EbayBuyConfig | null): string;
+export function tcgplayerHasExactId(button?: EbayBuyButton | null, config?: EbayBuyConfig | null): boolean;
+export function shortenCardName(value: unknown): string;
+export function tcgplayerCardName(button?: EbayBuyButton | null, config?: EbayBuyConfig | null): string;
+export function tcgplayerButtonLabel(button?: EbayBuyButton | null, config?: EbayBuyConfig | null): string;
 export function tcgplayerDestination(button?: EbayBuyButton | null, config?: EbayBuyConfig | null): string;
 export function tcgplayerBuyLink(
   button: EbayBuyButton | null | undefined,

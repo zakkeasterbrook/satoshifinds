@@ -31,6 +31,7 @@ ebayBuy:
   raw: "Umbreon VMAX 215/203"
   graded: "Umbreon VMAX 215/203 PSA"
   tcgplayerProductId: "227168"
+  tcgplayerPrinting: "Alternate Art Secret"
   # or:
   # tcgplayerUrl: "https://www.tcgplayer.com/product/227168"
   # tcgplayerUrl also accepts https://prices.pokemontcg.io/tcgplayer/227168
@@ -55,7 +56,7 @@ Every outbound eBay and TCGplayer link should carry `data-affiliate`, `data-affi
 ## QA in GA4
 
 1. Open a guide with `?utm_source=x` (or `ig` / `fb`).
-2. Click **Buy on TCGplayer** and **Buy on eBay**.
+2. Click the TCGplayer button (exact-id labels name the printing, e.g. **Unlimited Charizard on TCGplayer**; search fallback stays **Buy on TCGplayer**) and **Buy on eBay**.
 3. In GA4: Admin → DebugView (or add `?sf_analytics_test=1` which already turns on `debug_mode`), or Reports → Realtime. Look for event `affiliate_click` with the params above.
 4. Confirm the clicked URL: eBay `customid` and TCGplayer `subId1`/`subId2` equal `<page-slug>-<position>` / the same slug and position.
 
@@ -85,7 +86,7 @@ Run `node scripts/map-tcgplayer-ids.mjs` (and `--write` to apply) to look up a n
 2. Resolves `https://prices.pokemontcg.io/tcgplayer/<pokemontcg-id>`. The first `Location` hop is `tcgplayer.com/product/<id>` — the `<id>` on the prices URL itself is often the pokemontcg slug (`base1-4`), not the numeric product id, so the helper must not treat that slug as a TCGplayer product.
 3. Verifies name, set and number against the public TCGplayer catalog dump at tcgcsv.com (the product HTML is a JavaScript shell and is not used for matching).
 
-An id is written only when that match is clear. 1st Edition, Shadowless, error, exclusive, sealed, Japanese, promo and non-Pokémon cards stay on the search fallback. The Base Set ids are the primary “Base Set” catalog group (unlimited / shadowed). The first-edition museum and shopping directory keep eBay/TCGplayer *search* links, because 1st Edition and Shadowless are separate TCGplayer products.
+An id is written only when that match is clear. 1st Edition, Shadowless, error, exclusive, sealed, Japanese, promo and non-Pokémon cards stay on the search fallback. The Base Set ids are the primary “Base Set” catalog group (unlimited / shadowed). The first-edition museum and shopping directory keep eBay/TCGplayer *search* links, because 1st Edition and Shadowless are separate TCGplayer products. A 1st Edition or Shadowless page must never receive an Unlimited `tcgplayerProductId`; `tcgplayerExactIdAllowed` drops the id and the button falls back to search.
 
-The report is `docs/TCGPLAYER-ID-MAP.md`. Article ids go on `ebayBuy.tcgplayerProductId`. Card-record ids go on `data/base-set/cards.json`, the Wizards set rosters under `data/checklists/sets/`, and clearly unlimited English Pikachu TCG set records in `src/data/pikachu/cards.json`. Buy boxes already call `tcgplayerDestination`, so a stored id turns “Buy on TCGplayer” into a product link. Card-record pages on this branch do not yet render TCGplayer buttons; `ChecklistCard.tcgplayerProductId` is passed through for the sitewide buy-box work.
+The report is `docs/TCGPLAYER-ID-MAP.md`. Article ids go on `ebayBuy.tcgplayerProductId` with `ebayBuy.tcgplayerPrinting` filled from the TCGplayer catalog product name, group, or variant. Card-record ids and printings go on `data/base-set/cards.json`, the Wizards set rosters under `data/checklists/sets/`, and clearly unlimited English Pikachu TCG set records in `src/data/pikachu/cards.json`. Buy boxes call `tcgplayerDestination` and `tcgplayerButtonLabel`, so a stored id becomes a product link whose label names the printing (e.g. “Unlimited Charizard on TCGplayer”). Search fallback stays “Buy on TCGplayer”. Card-record pages on this branch do not yet render TCGplayer buttons; `ChecklistCard.tcgplayerProductId` and `tcgplayerPrinting` are passed through for the sitewide buy-box work.
 

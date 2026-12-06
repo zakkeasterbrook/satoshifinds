@@ -5,6 +5,8 @@ import {
   classifyPikachuRecord,
   extractProductIdFromLocation,
   extractProductIdFromTcgplayerUrl,
+  catalogPrinting,
+  detectJsonIndent,
   insertEbayBuyProductId,
   namesMatch,
   numbersMatch,
@@ -129,4 +131,39 @@ test("classifyPikachuRecord ignores 1st and years when reading a printed number"
   const unlimitedNeo = classifyPikachuRecord(siblings[4], siblings);
   assert.equal(unlimitedNeo.action, "map");
   assert.equal(unlimitedNeo.pokemontcgId, "neo1-70");
+});
+
+
+test("catalogPrinting reads the TCGplayer product variant or vintage Unlimited default", () => {
+  assert.equal(catalogPrinting({ name: "Charizard", groupName: "Base Set" }, "base1"), "Unlimited");
+  assert.equal(catalogPrinting({ name: "Charizard", groupName: "Base Set (Shadowless)" }, "base1"), "Shadowless");
+  assert.equal(catalogPrinting({ name: "Charizard (1st Edition)", groupName: "Base Set" }, "base1"), "1st Edition");
+  assert.equal(
+    catalogPrinting({ name: "Umbreon VMAX (Alternate Art Secret)", groupName: "Evolving Skies" }, "swsh7"),
+    "Alternate Art Secret",
+  );
+  assert.equal(catalogPrinting({ name: "Pikachu", groupName: "Scarlet & Violet" }, "sv1"), null);
+  assert.equal(
+    catalogPrinting({ name: "Digger (Rocket's Secret Machine)", groupName: "Team Rocket" }, "base5"),
+    "Unlimited",
+  );
+  assert.equal(
+    catalogPrinting({ name: "Nightly Garbage Run (Rocket's Secret Machine)", groupName: "Team Rocket" }, "base5"),
+    "Unlimited",
+  );
+});
+
+test("insertEbayBuyProductId writes tcgplayerPrinting next to the product id", () => {
+  const input = `---\ntitle: x\nebayBuy:\n  raw: "Base Set Charizard 4/102"\n  graded: "Base Set Charizard PSA"\n---\nbody\n`;
+  const once = insertEbayBuyProductId(input, "42382", "Unlimited");
+  assert.match(once, /tcgplayerProductId: "42382"\n  tcgplayerPrinting: "Unlimited"\n/);
+  const twice = insertEbayBuyProductId(once, "42382", "Unlimited");
+  assert.equal((twice.match(/tcgplayerPrinting/g) || []).length, 1);
+});
+
+test("detectJsonIndent uses the JSON.stringify step, not the first key's absolute spaces", () => {
+  const arrayFile = `[\n  {\n    "number": 1,\n    "name": "Alakazam"\n  }\n]\n`;
+  const objectFile = `{\n "schemaVersion": 1,\n "cards": [\n  {\n   "id": "x"\n  }\n ]\n}\n`;
+  assert.equal(detectJsonIndent(arrayFile), 2);
+  assert.equal(detectJsonIndent(objectFile), 1);
 });

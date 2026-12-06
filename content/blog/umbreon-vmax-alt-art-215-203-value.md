@@ -18,6 +18,7 @@ ebayBuy:
   raw: "Umbreon VMAX 215/203"
   graded: "Umbreon VMAX 215/203 PSA"
   tcgplayerProductId: "246723"
+  tcgplayerPrinting: "Alternate Art Secret"
 ---
 *We may earn a commission if you buy through our guide.*
 

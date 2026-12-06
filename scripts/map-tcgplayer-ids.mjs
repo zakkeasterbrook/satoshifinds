@@ -188,7 +188,31 @@ export function productIsClearMatch(card, product) {
   );
 }
 
+export const VINTAGE_SET_IDS = new Set(["base1", "base2", "base3", "base4", "base5", "gym1", "gym2", "neo1"]);
+
+/** Printing of a single TCGplayer product, from its catalog name, group, or vintage set. */
+
+function isCatalogPrintingVariant(value) {
+  const text = String(value || "").trim();
+  if (!text) return false;
+  return /^(?:(?:1st|first) edition|shadowless|unlimited|reverse holo|holo(?:foil)?|non-?holo|alternate art(?: secret)?|alt art(?: secret)?|secret rare|full art|promo|staff(?: promo)?|pre-?release|exclusive)$/i.test(text);
+}
+
+export function catalogPrinting(product, setId) {
+  const name = String(product?.name || product?.cleanName || "");
+  const group = String(product?.groupName || "");
+  const blob = `${name} ${group}`;
+  if (/\bshadowless\b/i.test(blob)) return "Shadowless";
+  if (/\b1st edition\b|\bfirst edition\b/i.test(blob)) return "1st Edition";
+  if (/\breverse holo\b/i.test(blob)) return "Reverse Holo";
+  const paren = name.match(/\(([^)]+)\)\s*$/);
+  if (paren && isCatalogPrintingVariant(paren[1])) return paren[1].trim();
+  if (VINTAGE_SET_IDS.has(setId)) return "Unlimited";
+  return null;
+}
+
 export function productNumber(product) {
+
   const ext = Array.isArray(product?.extendedData) ? product.extendedData : [];
   const row = ext.find((item) => /number/i.test(item?.name || "") || /number/i.test(item?.displayName || ""));
   return row?.value || "";
@@ -305,13 +329,27 @@ export function detectSetKey(title) {
   return null;
 }
 
-export function insertEbayBuyProductId(markdown, productId) {
+export function insertEbayBuyProductId(markdown, productId, printing) {
   const id = String(productId);
   if (!/^\d+$/.test(id)) throw new Error(`Refusing to write non-numeric product id: ${productId}`);
-  if (/^ebayBuy:[\s\S]*?^\s*tcgplayerProductId:/m.test(markdown)) {
-    return markdown.replace(/^(\s*tcgplayerProductId:\s*)["']?\d+["']?\s*$/m, `$1"${id}"`);
+  let next = markdown;
+  if (/^ebayBuy:[\s\S]*?^\s*tcgplayerProductId:/m.test(next)) {
+    next = next.replace(/^(\s*tcgplayerProductId:\s*)["']?\d+["']?\s*$/m, `$1"${id}"`);
+  } else {
+    next = insertEbayBuyKey(next, `  tcgplayerProductId: "${id}"`);
   }
-  // Insert after the ebayBuy: line's last indented key, before the next top-level key.
+  if (printing) {
+    const line = `  tcgplayerPrinting: ${JSON.stringify(String(printing))}`;
+    if (/^ebayBuy:[\s\S]*?^\s*tcgplayerPrinting:/m.test(next)) {
+      next = next.replace(/^\s*tcgplayerPrinting:\s*.*$/m, line);
+    } else {
+      next = next.replace(/^(\s*tcgplayerProductId:\s*.*)$/m, `$1\n${line}`);
+    }
+  }
+  return next;
+}
+
+function insertEbayBuyKey(markdown, line) {
   const lines = markdown.split("\n");
   let start = -1;
   for (let i = 0; i < lines.length; i += 1) {
@@ -328,7 +366,7 @@ export function insertEbayBuyProductId(markdown, productId) {
   }
   let insertAt = end;
   while (insertAt > start + 1 && lines[insertAt - 1].trim() === "") insertAt -= 1;
-  lines.splice(insertAt, 0, `  tcgplayerProductId: "${id}"`);
+  lines.splice(insertAt, 0, line);
   return lines.join("\n");
 }
 
@@ -399,8 +437,38 @@ function readJson(file) {
   return JSON.parse(fs.readFileSync(file, "utf8"));
 }
 
+export function detectJsonIndent(existing) {
+  const trimmed = existing.trimStart();
+  if (trimmed.startsWith("[")) {
+    const brace = existing.match(/\n( +)\{/);
+    if (brace) return brace[1].length;
+  }
+  const key = existing.match(/\{\n( +)"/);
+  if (key) return key[1].length;
+  return 2;
+}
+
 function writeJson(file, value) {
-  fs.writeFileSync(file, `${JSON.stringify(value, null, 2)}\n`);
+  let indent = 2;
+  try {
+    indent = detectJsonIndent(fs.readFileSync(file, "utf8"));
+  } catch {
+    // New file.
+  }
+  fs.writeFileSync(file, `${JSON.stringify(value, null, indent)}\n`);
+}
+
+function assignProductFields(card, row) {
+  let edited = false;
+  if (card.tcgplayerProductId !== row.productId) {
+    card.tcgplayerProductId = row.productId;
+    edited = true;
+  }
+  if (row.printing && card.tcgplayerPrinting !== row.printing) {
+    card.tcgplayerPrinting = row.printing;
+    edited = true;
+  }
+  return edited;
 }
 
 function discoverTargets(root) {
@@ -575,6 +643,17 @@ export function mapTarget(target, cache, deps = {}) {
   };
   const match = findCatalogProduct(catalog, expected);
   if (match) {
+    const printing = catalogPrinting(match, target.setId);
+    if ((target.variant === "1st-edition" || target.variant === "shadowless") && printing === "Unlimited") {
+      return {
+        ...target,
+        result: "search",
+        productId: null,
+        catalogName: match.name,
+        detail: `refusing Unlimited product ${match.productId} for a ${target.variant} record`,
+        redirect,
+      };
+    }
     if (redirect.productId && String(match.productId) !== String(redirect.productId)) {
       return {
         ...target,
@@ -596,6 +675,7 @@ export function mapTarget(target, cache, deps = {}) {
       ...target,
       result: "exact",
       productId: String(match.productId),
+      printing: catalogPrinting(match, target.setId),
       catalogName: match.name,
       catalogNumber: productNumber(match),
       catalogGroup: match.groupName,
@@ -629,7 +709,7 @@ function applyWrites(root, results) {
   for (const row of articleUpdates) {
     const abs = path.join(root, row.file);
     const before = fs.readFileSync(abs, "utf8");
-    const after = insertEbayBuyProductId(before, row.productId);
+    const after = insertEbayBuyProductId(before, row.productId, row.printing);
     if (after !== before) {
       fs.writeFileSync(abs, after);
       changed.push(row.file);
@@ -651,18 +731,12 @@ function applyWrites(root, results) {
           if (row.kind === "base-set-card") return String(item.number) === String(row.number);
           return item.id === row.id;
         });
-        if (card && card.tcgplayerProductId !== row.productId) {
-          card.tcgplayerProductId = row.productId;
-          edited = true;
-        }
+        if (card && assignProductFields(card, row)) edited = true;
       }
     } else if (Array.isArray(data.cards)) {
       for (const row of rows) {
         const card = data.cards.find((item) => item.id === row.id);
-        if (card && card.tcgplayerProductId !== row.productId) {
-          card.tcgplayerProductId = row.productId;
-          edited = true;
-        }
+        if (card && assignProductFields(card, row)) edited = true;
       }
     }
     if (edited) {
@@ -754,6 +828,7 @@ function reportRow(row) {
     query: row.query || null,
     pokemontcgId: row.pokemontcgId || null,
     productId: row.productId || null,
+    printing: row.printing || null,
     catalogName: row.catalogName || null,
     catalogUrl: row.catalogUrl || null,
     detail: row.detail || row.reason || null,

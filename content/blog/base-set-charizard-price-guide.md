@@ -18,6 +18,7 @@ ebayBuy:
   raw: "Base Set Charizard 4/102"
   graded: "Base Set Charizard 4/102 PSA"
   tcgplayerProductId: "42382"
+  tcgplayerPrinting: "Unlimited"
 ---
 
 We may earn a commission if you buy through our guide.

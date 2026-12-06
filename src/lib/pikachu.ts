@@ -10,6 +10,7 @@ export type Card = {
   kind: string; note: string; variants: string[]; sources: string[];
   width: number; height: number; thumbnail: string; image: string; imageRotation?: number;
   tcgplayerProductId?: string;
+  tcgplayerPrinting?: string;
   history?:string[]; family?:string; timelineRole?:string; back?:CardBack | null;
 };
 

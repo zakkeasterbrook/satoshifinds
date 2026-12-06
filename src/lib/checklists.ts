@@ -23,6 +23,7 @@ export type ChecklistCard = {
   group: string;
   secret?: boolean;
   tcgplayerProductId?: string;
+  tcgplayerPrinting?: string;
 };
 
 export type ChecklistSet = {
@@ -163,6 +164,7 @@ type RosterCard = {
   secret?: boolean;
   notes?: string | null;
   tcgplayerProductId?: string;
+  tcgplayerPrinting?: string;
 };
 type RosterFile = {
   schemaVersion?: number;
@@ -323,6 +325,7 @@ function rosterSet(data: RosterFile, links: SiteCardLink[]): ChecklistSet | null
         group: card.section || "main",
         secret: Boolean(card.secret),
         tcgplayerProductId: card.tcgplayerProductId,
+        tcgplayerPrinting: card.tcgplayerPrinting,
       };
     });
 
