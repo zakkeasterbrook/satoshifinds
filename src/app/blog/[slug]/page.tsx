@@ -7,6 +7,7 @@ import BaseSetMuseum from "../../../components/base-set/BaseSetMuseum";
 import CollectorNextStep from "../../../components/CollectorNextStep";
 import EmailSignup from "../../../components/EmailSignup";
 import RelatedPosts from "../../../components/RelatedPosts";
+import SubmitCta from "../../../components/SubmitCta";
 import PostShare from "../../../components/PostShare";
 import ShoppingPicks from "../../../components/ShoppingPicks";
 import EbayListings, { type EbayListingsKind } from "../../../components/EbayListings";
@@ -253,6 +254,7 @@ export default async function BlogPostPage({ params }: { params: Promise<{ slug:
           <p>Have a source, a correction, or another piece of the story?</p>
           <Link className="text-link" href="/about#contribute">Add to the research <Arrow /></Link>
         </footer>
+        <SubmitCta placement={`blog-${post.slug}`} />
         <RelatedPosts posts={related} />
         {topics.length > 0 && (
           <nav className={styles.topicNav} aria-label="Topics in this article">

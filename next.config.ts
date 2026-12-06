@@ -1,6 +1,8 @@
 import type { NextConfig } from "next";
 
 const config: NextConfig = {
+  ...(process.env.SF_BUILD_CPUS ? { experimental: { cpus: Number(process.env.SF_BUILD_CPUS) } } : {}),
+  staticPageGenerationTimeout: Number(process.env.SF_BUILD_TIMEOUT || 60),
   devIndicators: false,
   outputFileTracingIncludes: {
     "/luffy-files/browse": ["./data/luffy/*.json"],

@@ -3,6 +3,7 @@ import Link from "next/link";
 import JsonLd from "../../components/JsonLd";
 import ProductPhoto from "../../components/ProductPhoto";
 import ShopExplorer from "../../components/ShopExplorer";
+import SubmitCta from "../../components/SubmitCta";
 import { buildAffiliateLink, ebayLink, withEbayPlacement } from "../../lib/affiliates";
 import { pageMetadata } from "../../lib/page-metadata";
 import { getProductPhoto, productPhotoLink, type ProductPhotoRecord } from "../../lib/product-photos";
@@ -119,6 +120,7 @@ export default function ShopPage() {
           <p className={styles.photoNote}>Product photos load from eBay as you browse. <Link href="/privacy">Privacy details</Link>.</p>
         </aside>
         <ShopExplorer categories={shopCategories} items={items} />
+        <SubmitCta placement="shop" />
       </div>
     </main>
   );
