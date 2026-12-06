@@ -1,0 +1,32 @@
+{
+ "post": "no-rarity-japanese-base-set-pokemon-cards",
+ "name": "no-rarity-psa-graded-vs-english-charizard",
+ "type": "bar",
+ "title": "PSA-graded Charizard counts, as Goldin quoted them",
+ "subtitle": "From the Mar 7, 2026 lot text. 'More than' and 'nearly' are Goldin's wording; bars show the rounded figure.",
+ "unit": "count",
+ "bars": [
+  {
+   "label": "English Shadowless (nearly)",
+   "sublabel": "PSA, Goldin lot text, Mar 2026",
+   "value": 13000
+  },
+  {
+   "label": "English 1st Edition (more than)",
+   "sublabel": "PSA, Goldin lot text, Mar 2026",
+   "value": 5200
+  },
+  {
+   "label": "No Rarity (more than)",
+   "sublabel": "PSA, Goldin lot text, Mar 2026",
+   "value": 1000,
+   "highlight": true
+  }
+ ],
+ "source": "Source: Goldin lot description, No Rarity Charizard PSA 10 case signed by Mitsuhiro Arita (sold Mar 7, 2026), observed Dec 2, 2026.",
+ "alt": "Bar chart of PSA-graded Charizard counts Goldin quoted in March 2026: English Shadowless nearly 13,000; English 1st Edition more than 5,200; No Rarity slightly more than 1,000.",
+ "caption": "Original chart by Satoshi Finds from the Goldin lot text cited in this article.",
+ "data_sources": [
+  "https://goldin.co/item/1996-pokemon-japanese-base-set-holo-6-charizard-no-rarity-symbol-case40u94"
+ ]
+}

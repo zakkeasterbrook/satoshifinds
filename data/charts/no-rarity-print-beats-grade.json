@@ -1,0 +1,34 @@
+{
+ "post": "no-rarity-japanese-base-set-pokemon-cards",
+ "name": "no-rarity-print-beats-grade",
+ "type": "bar",
+ "title": "The print beats the grade, Goldin, Oct 25, 2026",
+ "subtitle": "Japanese Base Set Charizard (#6). Price with buyer's premium. Different graders, so not a precise conversion.",
+ "unit": "usd",
+ "bars": [
+  {
+   "label": "No Rarity, CGC 7.5",
+   "sublabel": "36 bids",
+   "value": 13420
+  },
+  {
+   "label": "No Rarity, PSA 4",
+   "sublabel": "38 bids",
+   "value": 8550,
+   "highlight": true
+  },
+  {
+   "label": "Regular print, BGS 9.5",
+   "sublabel": "17 bids, rarity symbol present",
+   "value": 6232
+  }
+ ],
+ "source": "Source: Goldin lot pages, observed Dec 2, 2026 (closing dates Oct 25, 2026, Eastern time).",
+ "alt": "Bar chart of Goldin results on Oct 25, 2026: No Rarity Charizard CGC 7.5 $13,420; No Rarity Charizard PSA 4 $8,550; regular Japanese Base Set Charizard BGS 9.5 $6,232.",
+ "caption": "Original chart by Satoshi Finds from the Goldin lot pages cited in this article.",
+ "data_sources": [
+  "https://goldin.co/item/1996-pokemon-japanese-base-set-no-rarity-symbol-holo-6-charizard-cgc-nv4nxb",
+  "https://goldin.co/item/1996-pokemon-japanese-base-set-no-rarity-symbol-holo-6-charizard-psa-v16u2d",
+  "https://goldin.co/item/1996-pokemon-japanese-base-set-holo-6-charizard-bgs-gem-mint-9-50opg3"
+ ]
+}
