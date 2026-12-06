@@ -38,6 +38,20 @@ export function seededOrder(items, seed) {
   return [...items].sort((a, b) => score(a) - score(b));
 }
 
+/** Round-robin by hostname so workers never all queue behind one slow host. Order within a host is kept. */
+export function interleaveByHost(urls) {
+  const groups = new Map();
+  for (const u of urls) {
+    const host = new URL(u).hostname;
+    if (!groups.has(host)) groups.set(host, []);
+    groups.get(host).push(u);
+  }
+  const lists = [...groups.values()];
+  const out = [];
+  for (let i = 0; out.length < urls.length; i += 1) for (const list of lists) if (i < list.length) out.push(list[i]);
+  return out;
+}
+
 function internalKey(href, origin) {
   const url = new URL(href);
   url.hash = "";
@@ -109,10 +123,10 @@ export async function runLinkCheck({
   let externalChecked = 0;
   if (checkExternal) {
     const limited = hostLimiter(externalPerHost, externalGapMs);
-    const targets = seededOrder([...externalSources.keys()].filter((u) => !UNCHECKABLE_HOSTS.test(new URL(u).hostname)), seed);
+    const targets = interleaveByHost(seededOrder([...externalSources.keys()].filter((u) => !UNCHECKABLE_HOSTS.test(new URL(u).hostname)), seed));
     const deadline = Date.now() + externalBudgetMs;
     let done = 0;
-    const phase = pool(targets, 12, async (url) => {
+    const phase = pool(targets, 24, async (url) => {
       if (Date.now() > deadline) return;
       externalChecked += 1;
       if (++done % 200 === 0) log(`outside links checked: ${done}/${targets.length}`);

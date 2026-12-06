@@ -1,6 +1,6 @@
 import assert from "node:assert/strict";
 import test from "node:test";
-import { isoWeek, renderReport, runLinkCheck, seededOrder } from "./link-check.mjs";
+import { interleaveByHost, isoWeek, renderReport, runLinkCheck, seededOrder } from "./link-check.mjs";
 import { page, sitemapXml, startServer } from "./test-server.mjs";
 
 const opts = { attempts: 1, backoffMs: 1, externalGapMs: 0, timeoutMs: 3000 };
@@ -70,4 +70,9 @@ test("seededOrder is stable for a seed, differs across seeds, and isoWeek is san
   assert.deepEqual(seededOrder(items, 202649), seededOrder(items, 202649));
   assert.notDeepEqual(seededOrder(items, 202649), seededOrder(items, 202650));
   assert.equal(isoWeek(new Date("2026-12-05T12:00:00Z")), 202649);
+});
+
+test("interleaveByHost alternates hosts and keeps every URL", () => {
+  const urls = ["https://a.test/1", "https://a.test/2", "https://a.test/3", "https://b.test/1", "https://c.test/1", "https://c.test/2"];
+  assert.deepEqual(interleaveByHost(urls), ["https://a.test/1", "https://b.test/1", "https://c.test/1", "https://a.test/2", "https://c.test/2", "https://a.test/3"]);
 });
