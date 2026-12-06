@@ -13,6 +13,7 @@ import { isIndexableCount } from "./record-seo.mjs";
 import { bookReferencePath, onePieceReferences, pikachuIdentification } from "./book-references";
 import { getReports } from "./reports";
 import { isLiveAuctionSourceConfigured } from "./live-auctions";
+import { shopCategories } from "./shop";
 import { getPostShoppingPicks } from "./shopping-picks";
 import { siteOrigin } from "./site";
 import { parseContentDate, sourceLastModified } from "./source-dates";
@@ -145,7 +146,9 @@ export function buildSitemapEntries(): MetadataRoute.Sitemap {
     { path: "/tools/buying-cost", lastModified: sourceLastModified("src/app/tools/buying-cost/page.tsx", "src/lib/buying-cost.mjs") },
     { path: "/data", lastModified: sourceLastModified("src/app/data/page.tsx", ...PIKACHU_SOURCES) },
     { path: "/buying-guides", lastModified: latestDate(shoppingPickDate, sourceLastModified("src/app/buying-guides/page.tsx")) },
-    { path: "/shop", lastModified: latestDate(shoppingPickDate, giftProductDate, sourceLastModified("src/app/shop", "src/lib/shop-products.ts", "src/components/ShopExplorer.tsx", "src/components/ShopExplorer.module.css")) },
+    { path: "/shop", lastModified: sourceLastModified("src/app/shop", "data/shop-taxonomy.json", "src/lib/shop.ts", "src/components/ShopBlocks.tsx", "src/components/Shop.module.css") },
+    ...shopCategories.map((category) => ({ path: `/shop/${category.slug}`, lastModified: sourceLastModified("src/app/shop/[category]", "data/shop-taxonomy.json", "src/lib/shop.ts") })),
+    { path: "/collector-supplies", lastModified: latestDate(shoppingPickDate, giftProductDate, sourceLastModified("src/app/collector-supplies", "src/lib/shop-products.ts", "src/components/ShopExplorer.tsx", "src/components/ShopExplorer.module.css")) },
     { path: "/stories", lastModified: latestPostDate(reports) },
     { path: "/collections", lastModified: latestDate(projectDate, sourceLastModified("src/app/collections/page.tsx", "src/components/ResearchReferenceIndex.tsx")) },
     { path: "/luffy-files", lastModified: parseContentDate(luffyDate) },

@@ -24,7 +24,7 @@ function nextStepFor(tags: string[]) {
       description: "Match the holder to the card or slab, then compare materials, capacity and how you will use it.",
       imageGuide: "best-binders-for-vintage-pokemon-cards",
       links: [
-        { href: "/shop", label: "Shop sleeves, binders and holders" },
+        { href: "/collector-supplies", label: "Shop sleeves, binders and holders" },
         { href: "/blog/tag/storage-supplies", label: "Read more storage guides" },
         { href: "/tools/buying-cost", label: "Calculate the full cost" },
       ],
@@ -45,7 +45,7 @@ function nextStepFor(tags: string[]) {
       },
       { href: "/tools/buying-cost", label: "Calculate the full cost" },
       { href: "/checklists", label: "Find a set checklist" },
-      { href: "/shop", label: "Browse collector supplies and gifts" },
+      { href: "/collector-supplies", label: "Browse collector supplies and gifts" },
     ],
   };
 }
