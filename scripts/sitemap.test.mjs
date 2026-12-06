@@ -96,3 +96,9 @@ test("shallow-clone file dates are treated as unknown", () => {
   const src = fs.readFileSync(new URL("../src/lib/source-dates.ts", import.meta.url), "utf8");
   assert.match(src, /is-shallow-repository/);
 });
+
+test("single Luffy card pages do not emit an incomplete Dataset", () => {
+  const src = fs.readFileSync(new URL("../src/app/luffy-files/cards/[slug]/page.tsx", import.meta.url), "utf8");
+  assert.doesNotMatch(src, /"@type":"Dataset"/);
+  assert.match(src, /"@type":"CollectionPage"/);
+});
