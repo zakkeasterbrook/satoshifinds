@@ -28,10 +28,16 @@ import { site } from "../../../lib/site";
 import { blogShareUrl, loadLedger, postShareSpec } from "../../../lib/share-card.mjs";
 import { BASE_SET_SLUG, BASE_SET_REFERENCE_PATH, BASE_SET_REFERENCE_MARKDOWN_PATH, baseSetArticleExtensions, baseSetReferenceJsonLd } from "../../../lib/base-set-reference";
 import { splitBuyBoxSlots } from "../../../lib/ebay-buy.mjs";
+import LedgerCaption from "../../../components/LedgerCaption";
 
 // Hero images come from the licence ledger; their credit is printed under the image, like inline images.
-const heroLedger = new Map((imageRights.images as { file: string; caption: string }[]).map((e) => [e.file, e.caption]));
-const heroCredit = (file: string) => heroLedger.get(file) || "";
+type HeroLedgerImage = { file: string; caption: string; kind: string; credit?: string; house?: string; lot_url?: string; src?: string };
+const heroLedger = new Map((imageRights.images as HeroLedgerImage[]).flatMap((e) => {
+  const rows: [string, HeroLedgerImage][] = [[e.file, e]];
+  if (e.src && e.src !== e.file) rows.push([e.src, e]);
+  return rows;
+}));
+const heroEntry = (file: string) => heroLedger.get(file);
 const ebayPlacements: Record<string, EbayListingsKind> = {
   "best-binders-for-vintage-pokemon-cards": "albums",
   "best-card-sleeves-and-top-loaders-for-pokemon-cards": "protection",
@@ -193,8 +199,8 @@ export default async function BlogPostPage({ params }: { params: Promise<{ slug:
               priority
             />
           )}
-          {post.heroImage && !showEbayBuy && heroCredit(post.heroImage) && (
-            <span className={styles.heroCredit}>{heroCredit(post.heroImage)}</span>
+          {post.heroImage && !showEbayBuy && heroEntry(post.heroImage) && (
+            <span className={styles.heroCredit}><LedgerCaption entry={heroEntry(post.heroImage)!} /></span>
           )}
         </header>
         {showEbayBuy && slots?.disclosure ? (
@@ -211,8 +217,8 @@ export default async function BlogPostPage({ params }: { params: Promise<{ slug:
               height={800}
               unoptimized
             />
-            {heroCredit(post.heroImage) && (
-              <span className={styles.heroCredit}>{heroCredit(post.heroImage)}</span>
+            {heroEntry(post.heroImage) && (
+              <span className={styles.heroCredit}><LedgerCaption entry={heroEntry(post.heroImage)!} /></span>
             )}
           </>
         )}

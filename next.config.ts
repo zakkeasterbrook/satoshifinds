@@ -11,7 +11,14 @@ const config: NextConfig = {
   },
   images: {
     // Local files under public/ (including /archive and /_projects) are eligible.
-    // remotePatterns is omitted because no next/image src is a remote URL.
+    // Official pokemontcg.io card scans are allowed for ledger kind official-card-image.
+    remotePatterns: [
+      {
+        protocol: "https",
+        hostname: "images.pokemontcg.io",
+        pathname: "/**",
+      },
+    ],
     formats: ["image/avif", "image/webp"],
   },
   // Per-page opengraph-image.ts routes each become a Hobby-plan serverless

@@ -3,6 +3,7 @@ import Link from "next/link";
 import type { BlogPost } from "../lib/blog";
 import imageRights from "../../data/image-rights.json";
 import styles from "./DiscoveryPostImage.module.css";
+import LedgerCaption from "./LedgerCaption";
 
 type PostImageSource = Pick<BlogPost, "title" | "heroImage" | "heroAlt">;
 
@@ -16,6 +17,9 @@ type CreditedImage = {
   license?: string;
   license_url?: string;
   caption?: string;
+  credit?: string;
+  house?: string;
+  lot_url?: string;
   alt?: string;
   width?: number;
   height?: number;
@@ -76,6 +80,8 @@ export default function DiscoveryPostImage({
               : image.license}
             . Resized{cropPreview ? " and cropped for this preview" : ""}.
           </>
+        ) : image.kind === "auction-credited" || image.kind === "official-card-image" || image.kind === "collector-submission" ? (
+          <LedgerCaption entry={{ kind: image.kind, caption: image.caption || "", credit: image.credit, house: image.house, lot_url: image.lot_url }} />
         ) : image.caption || `Original image by ${image.author || "Satoshi Finds"}.`}
       </figcaption>
     </figure>
