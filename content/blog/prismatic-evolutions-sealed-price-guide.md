@@ -138,6 +138,8 @@ And per pack, from our medians (promos, sleeves and accessories not valued): Boo
 | [Sylveon ex #156](https://www.pricecharting.com/game/pokemon-prismatic-evolutions/sylveon-ex-156) | **$312.57** | Nov 27 to Dec 2, 2026 | $192.50 to $347.99 |
 | [Leafeon ex #144](https://www.pricecharting.com/game/pokemon-prismatic-evolutions/leafeon-ex-144) | **$203.45** | Nov 28 to Dec 3, 2026 | $182.96 to $336.91 |
 
+Full by-grade guides for the three chase singles: [Umbreon ex 161/131](/blog/umbreon-ex-sir-161-131-prismatic-evolutions-value), [Sylveon ex 156/131](/blog/sylveon-ex-sir-156-131-prismatic-evolutions-value) and [Espeon ex 155/131](/blog/espeon-ex-sir-155-131-prismatic-evolutions-value).
+
 Graded copies are far higher: Umbreon ex #161 PSA 10 sold for **$3,880** (December 3, eBay item 840162985597), **$4,350** (December 3, 117539329726) and **$4,000** (December 1, 147686616837), per the same page's PSA 10 rows. Before paying for grading, see whether [grading Pokémon cards is worth it](/blog/is-grading-pokemon-cards-worth-it). Umbreon ex #161 is a different card from the Evolving Skies Umbreon VMAX alternate art 215/203, nicknamed Moonbreon; that earlier chase is priced by grade in our [Moonbreon value guide](/blog/umbreon-vmax-alt-art-215-203-value). Those singles sit in a different market from sealed boxes, and from vintage cards such as the [Base Set Charizard](/blog/base-set-charizard-price-guide).
 
 ## Live listings

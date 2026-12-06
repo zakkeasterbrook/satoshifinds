@@ -1,0 +1,60 @@
+{
+ "post": "espeon-ex-sir-155-131-prismatic-evolutions-value",
+ "name": "espeon-ex-sir-155-131-price-by-grade",
+ "type": "bar",
+ "png": true,
+ "title": "Espeon ex SIR 155/131: price by grade",
+ "subtitle": "Median of the five most recent sold rows per grade, via PriceCharting (read Dec 5, 2026).",
+ "unit": "usd",
+ "bars": [
+  {
+   "label": "Raw",
+   "sublabel": "eBay, condition not stated",
+   "value": 162.87
+  },
+  {
+   "label": "PSA 9",
+   "sublabel": "",
+   "value": 195.0
+  },
+  {
+   "label": "Raw NM",
+   "sublabel": "TCGplayer market",
+   "value": 196.9
+  },
+  {
+   "label": "CGC 10",
+   "sublabel": "",
+   "value": 314.0
+  },
+  {
+   "label": "BGS 9.5",
+   "sublabel": "",
+   "value": 381.0
+  },
+  {
+   "label": "PSA 10",
+   "sublabel": "",
+   "value": 686.0,
+   "highlight": true
+  },
+  {
+   "label": "CGC 10 Pristine",
+   "sublabel": "",
+   "value": 950.0
+  },
+  {
+   "label": "TAG 10",
+   "sublabel": "",
+   "value": 1275.0
+  }
+ ],
+ "source": "Source: eBay sold rows on PriceCharting's Espeon ex #155 (Prismatic Evolutions) page; TCGplayer market price via MyTCGValue, Dec 2026.",
+ "note": "Grades with fewer than three clean sales are left off. Past sales, not predictions.",
+ "alt": "Bar chart of median prices for Espeon ex special illustration rare 155/131 by grade, December 2026: raw on eBay $162.87, PSA 9 $195, raw near mint on TCGplayer $196.90, CGC 10 $314, BGS 9.5 $381, PSA 10 $686, CGC 10 Pristine $950, TAG 10 $1,275.",
+ "caption": "Original chart by Satoshi Finds, drawn from the dated sold rows and market prices described in this article.",
+ "data_sources": [
+  "https://www.pricecharting.com/game/pokemon-prismatic-evolutions/espeon-ex-155",
+  "https://mytcgvalue.com/card/pokemon/sv-prismatic-evolutions/155/espeon-ex"
+ ]
+}
