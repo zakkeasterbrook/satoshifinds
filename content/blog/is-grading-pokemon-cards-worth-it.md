@@ -155,7 +155,7 @@ Also decide how long you are comfortable being without the card. PSA's [submissi
 
 ### Is a card worth grading just because the PSA 10 price is high?
 
-A single top-grade price leaves out the condition of your copy, other outcomes, the raw-sale alternative and the full submission and selling costs. Work through those inputs first.
+A single top-grade price leaves out the condition of your copy, other outcomes, the raw-sale alternative and the full submission and selling costs. Work through those inputs first. Two current examples: on the [Moonbreon (Umbreon VMAX 215/203)](/blog/umbreon-vmax-alt-art-215-203-value), PSA 8 and PSA 9 recently sold near the raw near-mint price, so the jump is at 10; on the [Base Set Charizard](/blog/base-set-charizard-price-guide), the Unlimited PSA 10 median is many times the PSA 9.
 
 ### Should I count the card's cost if I already own it?
 

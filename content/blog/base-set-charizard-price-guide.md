@@ -299,6 +299,8 @@ Our links go to eBay searches for the exact print and grade named, and results c
 - **Shadowless:** [PSA 8]({{EBAY:1999 Pokemon Base Set Shadowless Charizard PSA 8}}).
 - **1st Edition:** [PSA 8]({{EBAY:1999 Pokemon Base Set 1st Edition Charizard PSA 8}}), [PSA 9]({{EBAY:1999 Pokemon Base Set 1st Edition Charizard PSA 9}}).
 
+For modern chase cards priced the same way, grade by grade, see our [Moonbreon (Umbreon VMAX 215/203) value guide](/blog/umbreon-vmax-alt-art-215-203-value). For current sealed product built around later Eeveelution chases, including Umbreon ex #161, see our [Prismatic Evolutions sealed price guide](/blog/prismatic-evolutions-sealed-price-guide).
+
 ```youtube
 id: JPU2ToBJWRw
 caption: BoosterBros on the 1st Edition, Shadowless and Unlimited Base Set Charizard, their prices and fakes. Prices in any video date from when it was made; the tables above are dated.

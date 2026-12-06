@@ -136,7 +136,7 @@ Once your comparison group is defined, use matching sold and active searches tog
 
 These are search results, not endorsed individual listings. Confirm the printing, grade, actual photographs and total cost yourself; the sold filter does not resolve every accepted-offer amount. Our [buying guides](/buying-guides) provide more paired searches.
 
-Before paying, use the [PSA slab verification checklist](/blog/how-to-verify-psa-graded-pokemon-cards-before-buying). If you are comparing a raw card with a graded alternative, work through [whether grading is worth the cost](/blog/is-grading-pokemon-cards-worth-it). Keep claims about scarcity separate using our [population-report guide](/blog/how-to-read-psa-population-reports).
+Before paying, use the [PSA slab verification checklist](/blog/how-to-verify-psa-graded-pokemon-cards-before-buying). If you are comparing a raw card with a graded alternative, work through [whether grading is worth the cost](/blog/is-grading-pokemon-cards-worth-it). Keep claims about scarcity separate using our [population-report guide](/blog/how-to-read-psa-population-reports). We used this method in our current price guides for the [Base Set Charizard](/blog/base-set-charizard-price-guide), [Moonbreon (Umbreon VMAX 215/203)](/blog/umbreon-vmax-alt-art-215-203-value) and [Prismatic Evolutions sealed product](/blog/prismatic-evolutions-sealed-price-guide).
 
 ## Frequently asked questions
 

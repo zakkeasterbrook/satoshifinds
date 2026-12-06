@@ -137,10 +137,10 @@ Other graders: PriceCharting's population page lists **2,993** CGC copies as of 
 
 ## Why Moonbreon is so sought after
 
-- **A fan-favorite Pokémon on an alt art.** Dexerto's February 2025 explainer says Umbreon has similar popularity and nostalgia to Charizard but far fewer cards: it counts **26 English Umbreon cards against more than 50 Charizard**, which it ties to the high prices of any Umbreon release.
+- **A fan-favorite Pokémon on an alt art.** Dexerto's February 2025 explainer says Umbreon has similar popularity and nostalgia to Charizard but far fewer cards: it counts **26 English Umbreon cards against more than 50 Charizard**, which it ties to the high prices of any Umbreon release. For the vintage card that comparison usually means, see our [Base Set Charizard value guide](/blog/base-set-charizard-price-guide).
 - **The set was built around Eevee's evolutions.** Per [Pokémon.com](https://www.pokemon.com/us/news/umbreon-vmax-rayquaza-vmax-and-more-in-pokemon-tcg-sword-shield-evolving-skies), all eight of Eevee's evolutions appear in Evolving Skies, with Umbreon VMAX a Single Strike Pokémon.
 - **It is hard to pull.** Dexerto points to the set's very low pull rates. The Pokémon Company does not publish pull rates, so we do not quote a figure.
-- **It sold at the peak of the pandemic boom.** Dexerto links the card's rise to the 2020 to 2023 surge in Pokémon TCG demand and shortages that were under way when Evolving Skies released.
+- **It sold at the peak of the pandemic boom.** Dexerto links the card's rise to the 2020 to 2023 surge in Pokémon TCG demand and shortages that were under way when Evolving Skies released. A later Umbreon chase is the special illustration rare Umbreon ex #161 from Prismatic Evolutions. Our [Prismatic Evolutions sealed price guide](/blog/prismatic-evolutions-sealed-price-guide) prices the boxes that card comes from, and records ungraded #161 sales around $875 in early December 2026.
 - **Price feeds price.** TCGplayer's February 2023 ranking of the most expensive Sword & Shield cards put the Umbreon VMAX alt art first, and said you had to go back about a decade, to Plasma Storm, to find a more valuable card available in regular boosters. Its theory: at that price, owning the most valuable modern Pokémon card has its own appeal. That is TCGplayer's view, not a measured cause.
 - **Graders talk about it.** PSA's own X account called it the "legendary 'Moonbreon' from Evolving Skies" in a February 2025 post about a different Umbreon card.
 

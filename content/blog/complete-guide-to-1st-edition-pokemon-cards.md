@@ -150,7 +150,7 @@ id: JPU2ToBJWRw
 caption: Base Set Charizard across its prints, with notes on prices and fakes.
 ```
 
-**Charizard (#4).** The anchor of the whole category. Goldin's lot descriptions credit the art to Mitsuhiro Arita and say 1st Edition copies are 17 times scarcer than Unlimited ones by PSA's census counts ([Goldin lot, March 8, 2026](https://goldin.co/item/1999-pokemon-base-set-1st-edition-holo-4-charizard-psa-gem-mt-1078q4a)). Prices are in the ledger below.
+**Charizard (#4).** The anchor of the whole category. Goldin's lot descriptions credit the art to Mitsuhiro Arita and say 1st Edition copies are 17 times scarcer than Unlimited ones by PSA's census counts ([Goldin lot, March 8, 2026](https://goldin.co/item/1999-pokemon-base-set-1st-edition-holo-4-charizard-psa-gem-mt-1078q4a)). Prices are in the ledger below, and in our [Base Set Charizard value guide](/blog/base-set-charizard-price-guide), which prices Unlimited, Shadowless and 1st Edition copies grade by grade.
 
 **Blastoise (#2) and Venusaur (#15).** The other two fully evolved starters. Goldin's [1st Edition Blastoise PSA 10 lot](https://goldin.co/item/1999-pokemon-base-set-1st-edition-holo-2-blastoise-psa-gem-mt-10vz9o4) (posted for its May 17, 2026 sale) says just 101 Blastoise of more than 3,920 graded had reached PSA 10, against 125 Charizard and 144 Venusaur. That is why a PSA 10 Blastoise can outsell a PSA 10 Venusaur by about two to one at the same auction (see the ledger).
 
