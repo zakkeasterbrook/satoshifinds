@@ -8007,6 +8007,151 @@
       "data_sources": [
         "https://ccgindex.com/item/593324"
       ]
+    },
+    {
+      "kind": "owner-scan",
+      "post": "1st-edition-red-cheeks-pikachu",
+      "author": "Satoshi Finds",
+      "author_url": "https://satoshifinds.org",
+      "source_url": "",
+      "license": "Owner's own photo, supplied for Satoshi Finds",
+      "license_url": "",
+      "checked": "2026-12-05",
+      "captured": "2026-12-05",
+      "owner_approved": true,
+      "file": "/images/blog/1st-edition-red-cheeks-pikachu/red-cheeks-pikachu-psa-4-satoshi-finds-collection.jpg",
+      "title": "1st Edition Red Cheeks Pikachu PSA 4, Satoshi Finds collection",
+      "sha256": "87a79f21257a28e5af6ab08ac8e8ec897de15fcd9c00c22d05e8621b8938b231",
+      "changes": "Certification number, barcodes and QR code pixelated; EXIF stripped",
+      "alt": "Front and back of a PSA 4 VG-EX 1999 Pokémon Base Set 1st Edition Red Cheeks Pikachu #58 slab, certification number and QR code blurred.",
+      "caption": "Satoshi Finds collection. Photo supplied by the owner; certification details blurred.",
+      "subject_note": "Owner's own graded card, image supplied by the owner on Dec 5, 2026 with a request to publish it with the cert blurred."
+    },
+    {
+      "kind": "owner-scan",
+      "post": "1st-edition-red-cheeks-pikachu",
+      "author": "Satoshi Finds",
+      "author_url": "https://satoshifinds.org",
+      "source_url": "",
+      "license": "Owner's own photo, supplied for Satoshi Finds",
+      "license_url": "",
+      "checked": "2026-12-05",
+      "captured": "2026-12-05",
+      "owner_approved": true,
+      "file": "/images/blog/1st-edition-red-cheeks-pikachu/no-rarity-japanese-pikachu-psa-1-satoshi-finds-collection.jpg",
+      "title": "1996 Japanese No Rarity Pikachu PSA 1, Satoshi Finds collection",
+      "sha256": "fc16767cd3daabd6af13d219c30807592a7e5ea4ad09cced78d373fea9989b72",
+      "changes": "Still frame from the owner's screen recording; app interface cropped out; certification number and barcode pixelated",
+      "alt": "PSA 1 1996 Japanese Basic No Rarity Symbol Pikachu #25 with yellow cheeks, certification details blurred.",
+      "caption": "Satoshi Finds collection. Certification details blurred.",
+      "subject_note": "Owner's own graded card, from a screen recording the owner supplied on Dec 5, 2026."
+    },
+    {
+      "file": "/images/blog/base-set-charizard-price-guide/base-set-charizard-shadowless-grade-ladder.svg",
+      "kind": "original",
+      "post": "base-set-charizard-price-guide",
+      "title": "Shadowless Base Set Charizard: median sold price by grade",
+      "author": "Satoshi Finds",
+      "author_url": "https://satoshifinds.org",
+      "source_url": "",
+      "license": "Original work by Satoshi Finds",
+      "license_url": "",
+      "checked": "2026-12-06",
+      "sha256": "d256b75ead7b7c0a54c5d5faa1f3e6090f6ae010451808398acaecbc1ee31e38",
+      "changes": "none",
+      "alt": "Bar chart of median eBay sold prices for the Shadowless Base Set Charizard by grade, 2026: raw $1,225, PSA 1 $790, PSA 2 $910, PSA 3 $975, PSA 4 $980, PSA 5 $1,550, PSA 6 $2,275, PSA 7 $3,700, PSA 8 $6,500, PSA 9 $13,275.",
+      "caption": "Original chart by Satoshi Finds, drawn from the dated eBay sold rows listed in this article.",
+      "subject_note": "Original diagram or chart drawn from scratch by Satoshi Finds. Contains no card art, logos or third-party images.",
+      "data_sources": [
+        "https://www.pricecharting.com/game/pokemon-base-set/charizard-shadowless-4"
+      ]
+    },
+    {
+      "file": "/images/blog/base-set-charizard-price-guide/base-set-charizard-1st-edition-grade-ladder.svg",
+      "kind": "original",
+      "post": "base-set-charizard-price-guide",
+      "title": "1st Edition Base Set Charizard: median sold price by grade",
+      "author": "Satoshi Finds",
+      "author_url": "https://satoshifinds.org",
+      "source_url": "",
+      "license": "Original work by Satoshi Finds",
+      "license_url": "",
+      "checked": "2026-12-06",
+      "sha256": "b6faa9f55ed75f301bf066c9d38e57187b327d2ffcdca10714734d461d0e8ddc",
+      "changes": "none",
+      "alt": "Bar chart of median eBay sold prices for the 1st Edition Base Set Charizard by grade, 2026: raw titled 1st Edition $12,700, PSA 1 $10,000, PSA 2 $9,750, PSA 3 $10,100, PSA 4 $13,175, PSA 5 $15,487, PSA 6 $14,900, PSA 7 $25,000, PSA 8 $40,500.",
+      "caption": "Original chart by Satoshi Finds, drawn from the dated eBay sold rows listed in this article.",
+      "subject_note": "Original diagram or chart drawn from scratch by Satoshi Finds. Contains no card art, logos or third-party images.",
+      "data_sources": [
+        "https://www.pricecharting.com/game/pokemon-base-set/charizard-1st-edition-4"
+      ]
+    },
+    {
+      "file": "/images/blog/base-set-charizard-price-guide/base-set-charizard-1st-edition-psa-10-sales-2026.svg",
+      "kind": "original",
+      "post": "base-set-charizard-price-guide",
+      "title": "1st Edition Charizard PSA 10: public sales in 2026",
+      "author": "Satoshi Finds",
+      "author_url": "https://satoshifinds.org",
+      "source_url": "",
+      "license": "Original work by Satoshi Finds",
+      "license_url": "",
+      "checked": "2026-12-06",
+      "sha256": "d453be2702af2d15eb951bc98ade377e17f4e6dcfa8fcd189b8c1b38e5bd7ba1",
+      "changes": "none",
+      "alt": "Bar chart of 2026 public sales of PSA 10 1st Edition Base Set Charizards: Goldin Feb 16 Logan Paul Break copy $954,800 with premium; Goldin Mar 8 $518,500 with premium; eBay May 13 $362,900; eBay May 27 $325,700; eBay Jun 23 $343,098.",
+      "caption": "Original chart by Satoshi Finds from the Goldin lot pages and eBay sold rows cited in this article.",
+      "subject_note": "Original diagram or chart drawn from scratch by Satoshi Finds. Contains no card art, logos or third-party images.",
+      "data_sources": [
+        "https://www.pricecharting.com/game/pokemon-base-set/charizard-1st-edition-4",
+        "https://goldin.co/item/1999-pokemon-base-set-1st-edition-holo-4-charizard-psa-gem-mt-1078q4a",
+        "https://goldin.co/item/1999-pokemon-base-set-1st-edition-rare-holofoil-logan-paul-break-4-chajdvc5"
+      ]
+    },
+    {
+      "file": "/images/blog/base-set-charizard-price-guide/base-set-charizard-psa-10-population-by-print.svg",
+      "kind": "original",
+      "post": "base-set-charizard-price-guide",
+      "title": "How many PSA 10s? Base Set Charizard by print",
+      "author": "Satoshi Finds",
+      "author_url": "https://satoshifinds.org",
+      "source_url": "",
+      "license": "Original work by Satoshi Finds",
+      "license_url": "",
+      "checked": "2026-12-06",
+      "sha256": "c1d070c82837c0c53021f9064a15a11c22e5955a11dcf6c52d010f3232b5f1fd",
+      "changes": "none",
+      "alt": "Bar chart of PSA 10 counts for the Base Set Charizard as of December 5, 2026: PSA has graded 489 Unlimited, 58 Shadowless and 123 1st Edition copies at 10.",
+      "caption": "Original chart by Satoshi Finds from the PSA population figures cited in this article.",
+      "subject_note": "Original diagram or chart drawn from scratch by Satoshi Finds. Contains no card art, logos or third-party images.",
+      "data_sources": [
+        "https://www.pricecharting.com/pop/item/pokemon-base-set/charizard-4",
+        "https://www.pricecharting.com/pop/item/pokemon-base-set/charizard-shadowless-4",
+        "https://www.pricecharting.com/pop/item/pokemon-base-set/charizard-1st-edition-4",
+        "https://www.tcgberg.com/sets/base-set/pop-report"
+      ]
+    },
+    {
+      "file": "/images/blog/base-set-charizard-price-guide/base-set-charizard-key-prices-card.png",
+      "kind": "original",
+      "post": "base-set-charizard-price-guide",
+      "title": "Base Set Charizard key prices card",
+      "author": "Satoshi Finds",
+      "author_url": "https://satoshifinds.org",
+      "source_url": "",
+      "license": "Original work by Satoshi Finds",
+      "license_url": "",
+      "checked": "2026-12-06",
+      "sha256": "765acd45161fbe5b436e90a6ad7bb2788fd9b5a4a58381f6096bdd8e79a370a4",
+      "changes": "none",
+      "alt": "Satoshi Finds card: Base Set Charizard 4/102, 1st Edition, Shadowless, Unlimited. Unlimited PSA 9 $3,100; Shadowless PSA 9 $13,275; 1st Edition PSA 8 $40,500. PriceCharting eBay solds, Dec 5, 2026.",
+      "caption": "Original Satoshi Finds design (Canva Pro, design DAHc6zDqDUk), typography only, no card art or photos. Figures are the eBay medians of five in this article, read December 5, 2026.",
+      "subject_note": "Original diagram or chart drawn from scratch by Satoshi Finds. Contains no card art, logos or third-party images.",
+      "data_sources": [
+        "https://www.pricecharting.com/game/pokemon-base-set/charizard-4",
+        "https://www.pricecharting.com/game/pokemon-base-set/charizard-shadowless-4",
+        "https://www.pricecharting.com/game/pokemon-base-set/charizard-1st-edition-4"
+      ]
     }
   ]
 }

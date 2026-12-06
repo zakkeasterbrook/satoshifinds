@@ -1,0 +1,62 @@
+{
+ "post": "base-set-charizard-price-guide",
+ "name": "base-set-charizard-1st-edition-grade-ladder",
+ "type": "bar",
+ "title": "1st Edition Base Set Charizard: median sold price by grade",
+ "subtitle": "Median of the five most recent eBay sold rows per grade, 2026 (read Dec 5, 2026). PSA 9 and 10 are too thin for a median.",
+ "unit": "usd",
+ "bars": [
+  {
+   "label": "Raw, titled 1st Ed.",
+   "sublabel": "Jul 20 to Sep 14",
+   "value": 12700
+  },
+  {
+   "label": "PSA 1",
+   "sublabel": "Oct 10 to Oct 29",
+   "value": 10000
+  },
+  {
+   "label": "PSA 2",
+   "sublabel": "May 27 to Sep 28",
+   "value": 9750
+  },
+  {
+   "label": "PSA 3",
+   "sublabel": "Oct 14 to Oct 31",
+   "value": 10100
+  },
+  {
+   "label": "PSA 4",
+   "sublabel": "Oct 10 to Nov 5",
+   "value": 13175
+  },
+  {
+   "label": "PSA 5",
+   "sublabel": "Oct 29 to Nov 15",
+   "value": 15487.04
+  },
+  {
+   "label": "PSA 6",
+   "sublabel": "Nov 9 to Nov 27",
+   "value": 14900
+  },
+  {
+   "label": "PSA 7",
+   "sublabel": "Nov 8 to Nov 26",
+   "value": 25000
+  },
+  {
+   "label": "PSA 8",
+   "sublabel": "Sep 22 to Nov 17",
+   "value": 40500,
+   "highlight": true
+  }
+ ],
+ "source": "Source: eBay sold rows on PriceCharting's 1st Edition Charizard page, read December 5, 2026.",
+ "alt": "Bar chart of median eBay sold prices for the 1st Edition Base Set Charizard by grade, 2026: raw titled 1st Edition $12,700, PSA 1 $10,000, PSA 2 $9,750, PSA 3 $10,100, PSA 4 $13,175, PSA 5 $15,487, PSA 6 $14,900, PSA 7 $25,000, PSA 8 $40,500.",
+ "caption": "Original chart by Satoshi Finds, drawn from the dated eBay sold rows listed in this article.",
+ "data_sources": [
+  "https://www.pricecharting.com/game/pokemon-base-set/charizard-1st-edition-4"
+ ]
+}

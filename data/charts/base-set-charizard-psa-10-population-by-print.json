@@ -1,0 +1,35 @@
+{
+ "post": "base-set-charizard-price-guide",
+ "name": "base-set-charizard-psa-10-population-by-print",
+ "type": "bar",
+ "title": "How many PSA 10s? Base Set Charizard by print",
+ "subtitle": "PSA 10 count per print, PSA column on PriceCharting's pop pages (read Dec 5, 2026). A graded count, not a print run.",
+ "unit": "count",
+ "bars": [
+  {
+   "label": "Unlimited",
+   "sublabel": "of 107,527 PSA-graded",
+   "value": 489
+  },
+  {
+   "label": "Shadowless",
+   "sublabel": "of 13,006 PSA-graded",
+   "value": 58
+  },
+  {
+   "label": "1st Edition",
+   "sublabel": "of 5,383 PSA-graded",
+   "value": 123,
+   "highlight": true
+  }
+ ],
+ "source": "Source: PriceCharting pop pages (PSA column), read December 5, 2026; TCGBerg agrees as of November 29, 2026.",
+ "alt": "Bar chart of PSA 10 counts for the Base Set Charizard as of December 5, 2026: PSA has graded 489 Unlimited, 58 Shadowless and 123 1st Edition copies at 10.",
+ "caption": "Original chart by Satoshi Finds from the PSA population figures cited in this article.",
+ "data_sources": [
+  "https://www.pricecharting.com/pop/item/pokemon-base-set/charizard-4",
+  "https://www.pricecharting.com/pop/item/pokemon-base-set/charizard-shadowless-4",
+  "https://www.pricecharting.com/pop/item/pokemon-base-set/charizard-1st-edition-4",
+  "https://www.tcgberg.com/sets/base-set/pop-report"
+ ]
+}

@@ -1,0 +1,43 @@
+{
+ "post": "base-set-charizard-price-guide",
+ "name": "base-set-charizard-1st-edition-psa-10-sales-2026",
+ "type": "bar",
+ "title": "1st Edition Charizard PSA 10: public sales in 2026",
+ "subtitle": "Goldin prices include buyer's premium; eBay prices do not. One unconfirmed $988,888.84 eBay row is left out.",
+ "unit": "usd",
+ "bars": [
+  {
+   "label": "Goldin, Feb 16 (Logan Paul Break copy)",
+   "sublabel": "with premium",
+   "value": 954800
+  },
+  {
+   "label": "Goldin, Mar 8",
+   "sublabel": "with premium",
+   "value": 518500
+  },
+  {
+   "label": "eBay, May 13",
+   "sublabel": "no premium",
+   "value": 362900
+  },
+  {
+   "label": "eBay, May 27",
+   "sublabel": "no premium",
+   "value": 325700
+  },
+  {
+   "label": "eBay, Jun 23",
+   "sublabel": "no premium",
+   "value": 343098
+  }
+ ],
+ "source": "Sources: Goldin lot pages; eBay sold rows on PriceCharting's 1st Edition Charizard page; read December 5, 2026.",
+ "alt": "Bar chart of 2026 public sales of PSA 10 1st Edition Base Set Charizards: Goldin Feb 16 Logan Paul Break copy $954,800 with premium; Goldin Mar 8 $518,500 with premium; eBay May 13 $362,900; eBay May 27 $325,700; eBay Jun 23 $343,098.",
+ "caption": "Original chart by Satoshi Finds from the Goldin lot pages and eBay sold rows cited in this article.",
+ "data_sources": [
+  "https://www.pricecharting.com/game/pokemon-base-set/charizard-1st-edition-4",
+  "https://goldin.co/item/1999-pokemon-base-set-1st-edition-holo-4-charizard-psa-gem-mt-1078q4a",
+  "https://goldin.co/item/1999-pokemon-base-set-1st-edition-rare-holofoil-logan-paul-break-4-chajdvc5"
+ ]
+}

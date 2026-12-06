@@ -1,0 +1,67 @@
+{
+ "post": "base-set-charizard-price-guide",
+ "name": "base-set-charizard-shadowless-grade-ladder",
+ "type": "bar",
+ "title": "Shadowless Base Set Charizard: median sold price by grade",
+ "subtitle": "Median of the five most recent eBay sold rows per grade, 2026 (read Dec 5, 2026).",
+ "unit": "usd",
+ "bars": [
+  {
+   "label": "Raw",
+   "sublabel": "Nov 26 to Dec 2",
+   "value": 1225
+  },
+  {
+   "label": "PSA 1",
+   "sublabel": "Nov 5 to Dec 4",
+   "value": 790
+  },
+  {
+   "label": "PSA 2",
+   "sublabel": "Apr 23 to Jul 12",
+   "value": 910
+  },
+  {
+   "label": "PSA 3",
+   "sublabel": "Oct 22 to Nov 27",
+   "value": 975
+  },
+  {
+   "label": "PSA 4",
+   "sublabel": "Nov 24 to Nov 30",
+   "value": 980
+  },
+  {
+   "label": "PSA 5",
+   "sublabel": "Nov 19 to Nov 29",
+   "value": 1550
+  },
+  {
+   "label": "PSA 6",
+   "sublabel": "Nov 10 to Nov 24",
+   "value": 2275
+  },
+  {
+   "label": "PSA 7",
+   "sublabel": "Nov 9 to Nov 28",
+   "value": 3700
+  },
+  {
+   "label": "PSA 8",
+   "sublabel": "Nov 3 to Nov 25",
+   "value": 6500
+  },
+  {
+   "label": "PSA 9",
+   "sublabel": "Oct 15 to Nov 3",
+   "value": 13275,
+   "highlight": true
+  }
+ ],
+ "source": "Source: eBay sold rows on PriceCharting's Shadowless Charizard page, read December 5, 2026.",
+ "alt": "Bar chart of median eBay sold prices for the Shadowless Base Set Charizard by grade, 2026: raw $1,225, PSA 1 $790, PSA 2 $910, PSA 3 $975, PSA 4 $980, PSA 5 $1,550, PSA 6 $2,275, PSA 7 $3,700, PSA 8 $6,500, PSA 9 $13,275.",
+ "caption": "Original chart by Satoshi Finds, drawn from the dated eBay sold rows listed in this article.",
+ "data_sources": [
+  "https://www.pricecharting.com/game/pokemon-base-set/charizard-shadowless-4"
+ ]
+}
