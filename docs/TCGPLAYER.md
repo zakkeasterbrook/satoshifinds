@@ -44,7 +44,7 @@ Every outbound eBay and TCGplayer link should carry `data-affiliate`, `data-affi
 
 | Param | Values |
 | --- | --- |
-| `retailer` | `ebay` or `tcgplayer` |
+| `retailer` | `ebay`, `tcgplayer`, or `amazon` |
 | `page_path` | `window.location.pathname` |
 | `item` | card name or search term |
 | `button_position` | see the table in the pull request / below |

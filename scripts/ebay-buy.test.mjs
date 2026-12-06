@@ -6,6 +6,8 @@ import { renderedEbayHrefs, isEbayStorefrontUrl } from "../src/lib/affiliates-co
 import {
   ebayBuyLink,
   tcgplayerBuyLink,
+  amazonBuyLink,
+  isAmazonProductType,
   tcgplayerDestination,
   extractEbayBuyTokens,
   isPriceByGradeTable,
@@ -289,4 +291,43 @@ test("parseEbayBuy accepts tcgplayerUrl and tcgplayerProductId", () => {
   }, "x.md");
   assert.equal(parsed.tcgplayerProductId, "227168");
   assert.throws(() => parseEbayBuy({ raw: "Umbreon", tcgplayerProductId: "not-a-number" }, "x.md"), /numeric/);
+});
+
+test("parseEbayBuy accepts amazonAsin only with sealed, book, or display productType", () => {
+  const parsed = parseEbayBuy({
+    raw: "Prismatic Evolutions Elite Trainer Box",
+    productType: "Sealed",
+    amazonAsin: "b0abcde123",
+  }, "x.md");
+  assert.equal(parsed.productType, "sealed");
+  assert.equal(parsed.amazonAsin, "B0ABCDE123");
+  const book = parseEbayBuy({ raw: "A card book", productType: "book", amazonAsin: "1234567890" }, "y.md");
+  assert.equal(book.productType, "book");
+  const display = parseEbayBuy({ raw: "A display", productType: "display", amazonAsin: "B00TEST123" }, "z.md");
+  assert.equal(display.productType, "display");
+  assert.throws(
+    () => parseEbayBuy({ raw: "Umbreon VMAX 215/203", amazonAsin: "B0ABCDE123" }, "card.md"),
+    /requires productType/,
+  );
+  assert.throws(
+    () => parseEbayBuy({ raw: "Umbreon VMAX 215/203", productType: "card", amazonAsin: "B0ABCDE123" }, "card.md"),
+    /sealed, book, or display/,
+  );
+  assert.throws(
+    () => parseEbayBuy({ raw: "ETB", productType: "sealed", amazonAsin: "short" }, "etb.md"),
+    /10-character/,
+  );
+});
+
+test("amazonBuyLink is only returned for featured sealed, book, or display products", () => {
+  assert.equal(isAmazonProductType("sealed"), true);
+  assert.equal(isAmazonProductType("card"), false);
+  const link = amazonBuyLink({ productType: "sealed", amazonAsin: "B0ABCDE123", raw: "Prismatic Evolutions Elite Trainer Box" });
+  assert.equal(link.href, "https://www.amazon.com/dp/B0ABCDE123?tag=satoshifinds-20");
+  assert.equal(link.rel, "sponsored nofollow noopener");
+  assert.equal(link.asin, "B0ABCDE123");
+  assert.equal(amazonBuyLink({ productType: "sealed" }), null);
+  assert.equal(amazonBuyLink({ amazonAsin: "B0ABCDE123" }), null);
+  assert.equal(amazonBuyLink({ productType: "card", amazonAsin: "B0ABCDE123" }), null);
+  assert.equal(amazonBuyLink(undefined), null);
 });

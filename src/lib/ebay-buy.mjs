@@ -4,10 +4,11 @@
  * by the existing eBay Partner Network helper — never scraped HTML.
  */
 
-import { AFFILIATE_REL, ebayLink, withEbayPlacement, withAffiliateTags, buildTcgplayerLink, tcgplayerCanonicalUrl, tcgplayerSearchUrl } from "./affiliates-core.mjs";
+import { AFFILIATE_REL, ebayLink, withEbayPlacement, withAffiliateTags, buildTcgplayerLink, tcgplayerCanonicalUrl, tcgplayerSearchUrl, buildAmazonLink, normalizeAmazonAsin } from "./affiliates-core.mjs";
 
 const GRADERS = new Set(["PSA", "CGC", "BGS", "TAG", "SGC", "ACE", "HGA", "PCA", "GSG"]);
-const ALLOWED_KEYS = new Set(["raw", "graded", "grades", "buttons", "replace", "off", "tcgplayerUrl", "tcgplayerProductId"]);
+const ALLOWED_KEYS = new Set(["raw", "graded", "grades", "buttons", "replace", "off", "tcgplayerUrl", "tcgplayerProductId", "amazonAsin", "productType"]);
+export const AMAZON_PRODUCT_TYPES = ["sealed", "book", "display"];
 const SHORT_VERSION = /^(?:\*\*)?(short version|tl;?dr)\b/i;
 const SOURCE_HEADER = /item\s*no|item numbers|listing title|\bcert\b/i;
 const PRICE_HEADER = /median|price|value|range|sold|unlimited|shadowless|1st edition|first edition/i;
@@ -103,7 +104,7 @@ export function parseEbayBuy(value, name = "frontmatter") {
   }
   const unknown = Object.keys(value).filter((key) => !ALLOWED_KEYS.has(key));
   if (unknown.length) {
-    throw new Error(`${name}: ebayBuy has unknown key${unknown.length === 1 ? "" : "s"} "${unknown.join('", "')}". Use raw, graded, grades, buttons, replace, tcgplayerUrl, and tcgplayerProductId.`);
+    throw new Error(`${name}: ebayBuy has unknown key${unknown.length === 1 ? "" : "s"} "${unknown.join('", "')}". Use raw, graded, grades, buttons, replace, tcgplayerUrl, tcgplayerProductId, amazonAsin, and productType.`);
   }
   if (value.off === true) return { off: true };
   const raw = value.raw === undefined || value.raw === null || value.raw === ""
@@ -138,7 +139,8 @@ export function parseEbayBuy(value, name = "frontmatter") {
     throw new Error(`${name}: ebayBuy.replace is true, but ebayBuy.buttons is empty.`);
   }
   const tcg = parseTcgplayerFields(value, name, "ebayBuy");
-  if (!raw && !graded && !(buttons && buttons.length) && !grades && !tcg.tcgplayerUrl && !tcg.tcgplayerProductId) {
+  const amazon = parseAmazonFields(value, name, "ebayBuy");
+  if (!raw && !graded && !(buttons && buttons.length) && !grades && !tcg.tcgplayerUrl && !tcg.tcgplayerProductId && !amazon.amazonAsin && !amazon.productType) {
     // Empty mapping is allowed: the box is filled from {{EBAY:...}} tokens in the article.
   }
   return {
@@ -148,6 +150,7 @@ export function parseEbayBuy(value, name = "frontmatter") {
     ...(buttons && buttons.length ? { buttons } : {}),
     ...(replace ? { replace: true } : {}),
     ...tcg,
+    ...amazon,
   };
 }
 
@@ -195,6 +198,43 @@ export function tcgplayerDestination(button, config) {
 
 export function tcgplayerBuyLink(button, tags, config, env = process.env) {
   return buildTcgplayerLink(tcgplayerDestination(button, config), tags, env);
+}
+
+export function isAmazonProductType(value) {
+  return AMAZON_PRODUCT_TYPES.includes(clean(value).toLowerCase());
+}
+
+/**
+ * Featured-product Amazon link. Only when productType is sealed, book, or
+ * display and a valid ASIN is set. Never for single cards.
+ */
+export function amazonBuyLink(config) {
+  if (!config || !isAmazonProductType(config.productType)) return null;
+  const asin = normalizeAmazonAsin(config.amazonAsin);
+  if (!asin) return null;
+  return buildAmazonLink(asin);
+}
+
+function parseAmazonFields(item, name, prefix) {
+  const result = {};
+  if (item.productType !== undefined && item.productType !== null && item.productType !== "") {
+    const type = clean(item.productType).toLowerCase();
+    if (!AMAZON_PRODUCT_TYPES.includes(type)) {
+      throw new Error(`${name}: ${prefix}.productType must be sealed, book, or display. Amazon buttons are not allowed on single cards.`);
+    }
+    result.productType = type;
+  }
+  if (item.amazonAsin !== undefined && item.amazonAsin !== null && item.amazonAsin !== "") {
+    const asin = clean(item.amazonAsin).toUpperCase();
+    if (!/^[A-Z0-9]{10}$/.test(asin)) {
+      throw new Error(`${name}: ${prefix}.amazonAsin must be a 10-character Amazon ASIN (A-Z and 0-9).`);
+    }
+    result.amazonAsin = asin;
+  }
+  if (result.amazonAsin && !result.productType) {
+    throw new Error(`${name}: ${prefix}.amazonAsin requires productType of sealed, book, or display.`);
+  }
+  return result;
 }
 
 

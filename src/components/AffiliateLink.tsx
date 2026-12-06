@@ -1,5 +1,5 @@
 import type { ReactNode } from "react";
-import { buildAffiliateLink, buildTcgplayerLink, AFFILIATE_REL, affiliateLinkAttrs, withAffiliateTags, type ProgramKey } from "../lib/affiliates";
+import { buildAffiliateLink, buildTcgplayerLink, buildAmazonLink, normalizeAmazonAsin, AFFILIATE_REL, affiliateLinkAttrs, withAffiliateTags, type ProgramKey } from "../lib/affiliates";
 
 type Props = {
   program: ProgramKey;
@@ -17,11 +17,14 @@ type Props = {
  * Otherwise the href is the plain destination and rel is "noopener".
  */
 export default function AffiliateLink({ program, href, className, children, slug, position, item }: Props) {
+  const amazonAsin = program === "amazon" ? normalizeAmazonAsin(href) : "";
   const built = program === "tcgplayer"
     ? buildTcgplayerLink(href, { slug, position })
-    : buildAffiliateLink(program, href);
+    : amazonAsin
+      ? buildAmazonLink(amazonAsin)
+      : buildAffiliateLink(program, href);
   const link = slug && position ? withAffiliateTags(built, { slug, position }) : built;
-  const retailer = program === "ebay" || program === "tcgplayer" ? program : null;
+  const retailer = program === "ebay" || program === "tcgplayer" || program === "amazon" ? program : null;
   const attrs = retailer
     ? affiliateLinkAttrs({ retailer, item: item || href || program, position, slug })
     : {};

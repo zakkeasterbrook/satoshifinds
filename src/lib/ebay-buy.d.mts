@@ -7,6 +7,8 @@ export type EbayBuyButton = {
   tcgplayerProductId?: string;
 };
 
+export type AmazonProductType = "sealed" | "book" | "display";
+
 export type EbayBuyConfig = {
   off?: boolean;
   replace?: boolean;
@@ -16,6 +18,8 @@ export type EbayBuyConfig = {
   buttons?: EbayBuyButton[];
   tcgplayerUrl?: string;
   tcgplayerProductId?: string;
+  amazonAsin?: string;
+  productType?: AmazonProductType;
 };
 
 export type EbayBuyLink = {
@@ -51,3 +55,8 @@ export function tcgplayerBuyLink(
   config?: EbayBuyConfig | null,
   env?: Record<string, string | undefined>,
 ): { href: string; affiliate: boolean; program: string; rel: string; slug: string; position: string };
+export const AMAZON_PRODUCT_TYPES: readonly ["sealed", "book", "display"];
+export function isAmazonProductType(value: unknown): value is AmazonProductType;
+export function amazonBuyLink(
+  config?: EbayBuyConfig | null,
+): { href: string; affiliate: boolean; program: string; rel: string; asin: string } | null;

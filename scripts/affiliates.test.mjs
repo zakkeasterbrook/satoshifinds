@@ -10,11 +10,16 @@ import {
   PROGRAM_KEYS,
   PROGRAMS,
   TCGPLAYER_AFFILIATE_BASE,
+  AMAZON_TAG,
+  AMAZON_ASSOCIATE_DISCLOSURE,
+  affiliateLinkAttrs,
   buildAffiliateLink,
+  buildAmazonLink,
   buildTcgplayerLink,
   ebayLink,
   isProgramApproved,
   mapClickSource,
+  normalizeAmazonAsin,
   pageSlugFromPath,
   resolveAffiliatePlaceholders,
   resolveClickSource,
@@ -412,4 +417,47 @@ test("resolveClickSource persists the first landing value in sessionStorage", ()
   assert.equal(resolveClickSource({ search: "?utm_source=ig", referrer: "https://instagram.com/", storage }), "ig");
   assert.equal(resolveClickSource({ search: "", referrer: "", storage }), "ig");
   assert.equal(resolveClickSource({ search: "?utm_source=x", referrer: "https://t.co/x", storage }), "ig");
+});
+
+test("buildAmazonLink tags a valid ASIN and rejects invalid ones", () => {
+  assert.equal(AMAZON_TAG, "satoshifinds-20");
+  assert.equal(AMAZON_ASSOCIATE_DISCLOSURE, "As an Amazon Associate I earn from qualifying purchases.");
+  assert.equal(normalizeAmazonAsin("b0abcde123"), "B0ABCDE123");
+  assert.equal(normalizeAmazonAsin("short"), "");
+  const link = buildAmazonLink("b0abcde123");
+  assert.equal(link.affiliate, true);
+  assert.equal(link.program, "amazon");
+  assert.equal(link.rel, AFFILIATE_REL);
+  assert.equal(link.asin, "B0ABCDE123");
+  assert.equal(link.href, "https://www.amazon.com/dp/B0ABCDE123?tag=satoshifinds-20");
+  assert.throws(() => buildAmazonLink(""), /10 characters/);
+  assert.throws(() => buildAmazonLink("not-an-asin"), /10 characters/);
+  assert.throws(() => buildAmazonLink("B0ABCDE12"), /10 characters/);
+  assert.throws(() => buildAmazonLink("B0ABCDE1234"), /10 characters/);
+  assert.throws(() => buildAmazonLink("B0ABCD-123"), /10 characters/);
+});
+
+test("Amazon placeholders stay untagged unless the program is approved", () => {
+  assert.equal(isProgramApproved("amazon", {}), false);
+  const dest = "https://www.amazon.com/dp/B0ABCDE123";
+  const off = buildAffiliateLink("amazon", dest, {});
+  assert.equal(off.affiliate, false);
+  assert.equal(off.href, dest);
+  const on = buildAffiliateLink("amazon", dest, { NEXT_PUBLIC_AMAZON_AFFILIATE_APPROVED: "true" });
+  assert.equal(on.affiliate, true);
+  assert.equal(new URL(on.href).searchParams.get("tag"), AMAZON_TAG);
+  assert.equal(on.rel, AFFILIATE_REL);
+});
+
+test("affiliateLinkAttrs records amazon as the retailer", () => {
+  const attrs = affiliateLinkAttrs({
+    retailer: "amazon",
+    item: "B0ABCDE123",
+    position: "hero",
+    slug: "prismatic-evolutions-sealed-price-guide",
+  });
+  assert.equal(attrs["data-affiliate"], "amazon");
+  assert.equal(attrs["data-affiliate-item"], "B0ABCDE123");
+  assert.equal(attrs["data-affiliate-position"], "hero");
+  assert.equal(attrs["data-affiliate-slug"], "prismatic-evolutions-sealed-price-guide");
 });
