@@ -54,7 +54,9 @@ export function validateTaxonomy(taxonomy) {
   for (const key of ["conditions", "sorts"]) {
     for (const [id, entry] of Object.entries(ref[key] || {})) if (typeof entry?.verify !== "boolean") throw new Error(`shop taxonomy ebayReference.${key}.${id}: verify (true|false) is required.`);
   }
-  if (!/^https:\/\/(www\.)?ebay\.com\//.test(taxonomy.storefront?.url || "")) throw new Error("shop taxonomy storefront.url must be an https ebay.com URL.");
+  const storefrontUrl = String(taxonomy.storefront?.url || "");
+  const officialStorefront = "https://ebay.com/inf/satoshifinds?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339268282&toolid=80008&mkevt=1";
+  if (storefrontUrl !== officialStorefront) throw new Error(`shop taxonomy storefront.url must be the official EPN storefront link exactly (${officialStorefront}).`);
   const categories = taxonomy.categories;
   if (!Array.isArray(categories) || !categories.length) throw new Error("shop taxonomy: categories is required.");
   if (categories[0].slug !== "pokemon") throw new Error("shop taxonomy: Pokémon must be the first category.");

@@ -1,6 +1,7 @@
 import Link from "next/link";
 import { sectionAnchor, sectionTiles, shopCategoryPath, type ShopCategory, type ShopListingView, type ShopSection, type TileView } from "../lib/shop";
 import ShopListingGrid from "./ShopListingGrid";
+import StorefrontAffiliateLink from "./StorefrontAffiliateLink";
 import styles from "./Shop.module.css";
 
 const usd = (value: number) => `$${value.toLocaleString("en-US")}`;
@@ -90,14 +91,14 @@ export function PaidLinkNote() {
   );
 }
 
-export function StorefrontCard({ url, label, blurb }: { url: string; label: string; blurb: string }) {
+export function StorefrontCard({ label, blurb }: { url?: string; label: string; blurb: string }) {
   return (
     <aside className={styles.storefront} aria-labelledby="storefront-title">
       <p className={styles.eyebrow}>OUR EBAY STOREFRONT</p>
       <h2 id="storefront-title">{label}</h2>
       <p>{blurb}</p>
       <p className={styles.storefrontLink}>
-        <a className={styles.buy} href={url} target="_blank" rel="sponsored nofollow noopener">Visit the storefront on eBay</a>
+        <StorefrontAffiliateLink className={styles.buy} position="storefront">Visit the storefront on eBay</StorefrontAffiliateLink>
         <small>Paid link. We may earn a commission if you buy.</small>
       </p>
     </aside>

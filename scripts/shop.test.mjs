@@ -259,3 +259,14 @@ test("filters, sort and search input", () => {
   assert.equal(cleanSearchQuery("  Umbreon VMAX 215/203 <script>"), "Umbreon VMAX 215/203 script");
   assert.equal(cleanSearchQuery("a"), "");
 });
+
+test("storefront.url is the official EPN storefront link with campid and toolid=80008", () => {
+  validateTaxonomy(taxonomy);
+  assert.equal(
+    taxonomy.storefront.url,
+    "https://ebay.com/inf/satoshifinds?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339268282&toolid=80008&mkevt=1",
+  );
+  const url = new URL(taxonomy.storefront.url);
+  assert.equal(url.searchParams.get("campid"), "5339268282");
+  assert.equal(url.searchParams.get("toolid"), "80008");
+});
