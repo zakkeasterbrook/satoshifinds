@@ -12,7 +12,7 @@ export function ShopTiles({ tiles, compact = false }: { tiles: TileView[]; compa
       {tiles.map((tile) => (
         <li key={tile.href}>
           <a className={styles.tile} href={tile.href} target="_blank" rel={tile.rel} data-growth="product_search">
-            <span className={styles.tileMeta}>{tile.auction ? "Auctions · ending soonest" : "Live listings"}</span>
+            <span className={styles.tileMeta}>{tile.auction ? "Auctions · ending soonest" : "Buy It Now"}</span>
             <strong className={styles.tileLabel}>{tile.label}</strong>
             <span className={styles.tileBand}>{usd(tile.minPrice)}–{usd(tile.maxPrice)}</span>
             <span className={styles.tileCta}>Search on eBay <span aria-hidden="true">↗</span><span className="visually-hidden"> (opens eBay in a new tab)</span></span>

@@ -5,12 +5,13 @@
  * EBAY_CLIENT_SECRET nothing is fetched and every row shows its curated
  * affiliate search tiles instead.
  *
- * API budget: one Browse request per row, cached in the Next data cache for
- * defaults.revalidateSeconds (600 s). The landing page shares the Pokémon
- * rows and each category's "ending soon" row with the category pages (same
- * request URL), so the whole store is at most ~24 distinct requests per
- * window, about 3,500 a day at the worst case, inside the Browse API's
- * default 5,000 calls a day.
+ * API budget (every Browse call sends X-EBAY-C-ENDUSERCTX so itemAffiliateWebUrl
+ * comes back tagged with our campaign): each row is one request per category ID
+ * plus up to defaults.maxWatchlistCalls named-SKU requests, 58 distinct requests
+ * across the whole store. Auction rows cache for 600 s, other rows for 1,800 s
+ * (Shop's 30-minute TTL), and pages share requests (same URL), so the worst case
+ * is about 7 x 144 + 51 x 48 = 3,456 calls a day, plus about 170 extra from the
+ * hourly itemEndDate bound, inside the Browse API's default 5,000 calls a day.
  */
 import { cache } from "react";
 import taxonomyJson from "../../data/shop-taxonomy.json";
@@ -19,16 +20,22 @@ import { browseToken, isLiveAuctionSourceConfigured } from "./live-auctions";
 import {
   browseParams,
   buildExcludePattern,
+  dedupeListings,
+  endUserContext,
   fallbackSearchLink,
   filterLiveListings,
+  orderListings,
+  sealedCategoryIds,
   sectionRange,
   shopRejectReason,
   toShopListing,
   validateTaxonomy,
+  watchlistQueries,
   type ShopCategory,
   type ShopListing,
   type ShopSection,
   type ShopTaxonomy,
+  type WatchEntry,
 } from "./shop-core.mjs";
 
 export type { ShopCategory, ShopSection, ShopListing } from "./shop-core.mjs";
@@ -39,80 +46,96 @@ export const shopCategories: ShopCategory[] = taxonomy.categories;
 export const pokemonCategory = shopCategories[0];
 export const otherCategories = shopCategories.slice(1);
 export const shopStorefront = taxonomy.storefront;
-export const SHOP_REVALIDATE = shopDefaults.revalidateSeconds;
 
 export const getShopCategory = (slug: string) => shopCategories.find((category) => category.slug === slug);
 export const shopCategoryPath = (category: ShopCategory) => `/shop/${category.slug}`;
 export const sectionAnchor = (category: ShopCategory, section: ShopSection) => `${category.slug}-${section.id}`;
 
-/** Search categories the /api/shop-search route may query (never supplies). */
-export const SEARCHABLE = shopCategories.map((category) => ({
-  slug: category.slug,
-  label: category.label,
-  categoryId: category.sections.find((section) => section.id !== "ending-soon")?.categoryId || category.sections[0].categoryId,
-  mustMatch: category.mustMatch,
-  leaves: [...new Set(category.sections.flatMap((section) => section.leaves))],
-}));
+/** Search targets for /api/shop-search: each category's card and sealed leaf categories (never supplies). */
+export const SEARCHABLE = shopCategories.map((category) => {
+  const ids = [...new Set(category.sections.flatMap((section) => section.categoryIds))];
+  return { slug: category.slug, label: category.label, categoryId: ids.find((id) => taxonomy.ebayReference.categories[id]?.group === "singles") || ids[0], mustMatch: category.mustMatch, leaves: ids };
+});
 
 const exclude = buildExcludePattern(taxonomy.excludeKeywords);
-const sealedLeaves = new Set(Object.entries(taxonomy.leafGroups).filter(([name]) => /sealed/i.test(name)).flatMap(([, ids]) => ids));
-const leafSet = (names: string[]) => new Set(names.flatMap((name) => taxonomy.leafGroups[name] || []));
+const sealedIds = sealedCategoryIds(taxonomy);
 
 /** Auctions this close to their end are left off cached pages; the client hides the rest at their end time. */
 export const SHOP_END_GRACE_MS = 5 * 60_000;
 
-/** What client components render: listing plus its EPN link. */
-export type ShopListingView = Omit<ShopListing, "url"> & { href: string; rel: string };
+/** What client components render: listing plus its outbound link. */
+export type ShopListingView = Omit<ShopListing, "url" | "affiliateUrl" | "seller" | "watched"> & { href: string; rel: string };
 
 export function isShopLive() {
   return isLiveAuctionSourceConfigured();
 }
 
+/** Prefer eBay's own itemAffiliateWebUrl (tagged via X-EBAY-C-ENDUSERCTX); fall back to the EPN helper. */
 function toView(listing: ShopListing, placement: string): ShopListingView {
-  const { url, ...rest } = listing;
-  const link = withEbayPlacement(buildAffiliateLink("ebay", url), `${placement}-${listing.itemId}`);
-  return { ...rest, href: link.href, rel: AFFILIATE_REL };
+  const { url, affiliateUrl, seller: _seller, watched: _watched, ...rest } = listing;
+  void _seller;
+  void _watched;
+  const href = affiliateUrl || withEbayPlacement(buildAffiliateLink("ebay", url), `${placement}-${listing.itemId}`).href;
+  return { ...rest, href, rel: AFFILIATE_REL };
 }
 
-async function browse(params: URLSearchParams): Promise<unknown[]> {
+/** One Browse request. Cached in the Next data cache for `revalidate` seconds, keyed by URL and headers. */
+async function browse(params: URLSearchParams, reference: string, revalidate: number): Promise<unknown[]> {
   const bearer = await browseToken();
+  const headers: Record<string, string> = { Authorization: `Bearer ${bearer}`, "X-EBAY-C-MARKETPLACE-ID": (process.env.EBAY_MARKETPLACE_ID || "").trim() || taxonomy.api.marketplaceId };
+  const context = endUserContext(process.env.NEXT_PUBLIC_EBAY_CAMPAIGN_ID, `${taxonomy.api.affiliateReferencePrefix}${reference}`);
+  if (context) headers["X-EBAY-C-ENDUSERCTX"] = context;
   const response = await fetch(`https://api.ebay.com/buy/browse/v1/item_summary/search?${params}`, {
-    headers: { Authorization: `Bearer ${bearer}`, "X-EBAY-C-MARKETPLACE-ID": (process.env.EBAY_MARKETPLACE_ID || "").trim() || "EBAY_US" },
-    next: { revalidate: SHOP_REVALIDATE, tags: ["shop-listings"] },
+    headers,
+    next: { revalidate, tags: ["shop-listings"] },
   });
   if (!response.ok) throw new Error(`eBay Browse returned ${response.status}`);
   const body = (await response.json()) as { itemSummaries?: unknown[] };
   return body.itemSummaries || [];
 }
 
-type Rules = { leaves: Set<string>; mustMatch: string[]; minPrice: number; maxPrice: number; buying: ShopSection["buying"] };
+type Rules = { leaves: Set<string>; mustMatch: string[]; minPrice: number; maxPrice: number; buying: ShopSection["buying"]; sectionExclude?: RegExp | null; watchlist?: WatchEntry[]; maxVsMarket?: number };
 
+/** Quality gates (Shop's config): seller 500+/99%+, photos, excludes, price band and market cap, applied after the fetch. */
 export function qualify(items: unknown[], rules: Rules, now = Date.now()): ShopListing[] {
-  const seller = { minPercent: shopDefaults.minSellerFeedbackPercent, minScore: shopDefaults.minSellerFeedbackScore };
+  const q = taxonomy.quality;
+  // Apply the photo-count gate only when the response reports additionalImages at all.
+  const enforceImages = items.some((item) => Array.isArray((item as { additionalImages?: unknown[] })?.additionalImages));
   return items
-    .filter((item) => !shopRejectReason(item, { ...rules, exclude, seller, now, graceMs: SHOP_END_GRACE_MS }))
-    .map((item) => toShopListing(item, sealedLeaves));
+    .filter((item) => !shopRejectReason(item, { ...rules, exclude, seller: { minPercent: q.minSellerFeedbackPercent, minScore: q.minSellerFeedbackScore }, minImages: q.minImages, enforceImages, now, graceMs: SHOP_END_GRACE_MS }))
+    .map((item) => toShopListing(item, sealedIds, rules.watchlist));
 }
 
-/** One batched Browse request per row; the same URL is shared by every page that shows the row. */
+/** Batched requests for one row: its query per category ID plus up to maxWatchlistCalls named-SKU searches. Shared by every page that shows the row. */
 const fetchSection = cache(async (categorySlug: string, sectionId: string): Promise<ShopListing[]> => {
   if (!isShopLive()) return [];
   const category = getShopCategory(categorySlug);
   const section = category?.sections.find((item) => item.id === sectionId);
   if (!category || !section) return [];
-  try {
-    const items = await browse(browseParams(section, shopDefaults, { limit: 50 }));
-    const range = sectionRange(section, shopDefaults);
-    return qualify(items, { leaves: leafSet(section.leaves), mustMatch: category.mustMatch, buying: section.buying, ...range });
-  } catch (error) {
-    console.error(`Shop ${categorySlug}/${sectionId}: ${(error as Error).message}`);
-    return [];
-  }
+  const revalidate = section.buying === "auction" ? shopDefaults.endingSoonCacheSeconds : shopDefaults.listingCacheSeconds;
+  const queries = [section.query, ...watchlistQueries(section, shopDefaults.maxWatchlistCalls)];
+  const requests = section.categoryIds.flatMap((categoryId, index) => (index === 0 ? queries : [section.query]).map((q) => browseParams(section, taxonomy, { categoryId, q })));
+  const results = await Promise.allSettled(requests.map((params) => browse(params, section.shopKey, revalidate)));
+  const items = results.flatMap((result) => (result.status === "fulfilled" ? result.value : []));
+  for (const result of results) if (result.status === "rejected") console.error(`Shop ${categorySlug}/${sectionId}: ${(result.reason as Error).message}`);
+  const range = sectionRange(section, shopDefaults);
+  const listings = qualify(items, {
+    leaves: new Set(section.categoryIds),
+    mustMatch: category.mustMatch,
+    buying: section.buying,
+    sectionExclude: buildExcludePattern(section.titleExcludeExtra || []),
+    watchlist: section.watchlist,
+    maxVsMarket: section.maxVsMarket,
+    ...range,
+  });
+  const unique = filterLiveListings(listings, Date.now(), { graceMs: SHOP_END_GRACE_MS });
+  return dedupeListings(orderListings(unique, section.sort), { maxPerSeller: taxonomy.quality.maxPerSeller, maxPerTitle: taxonomy.quality.maxPerTitle });
 });
 
+/** `limit` caps the row (landing preview); the row never shows more than its configured `show`. */
 export async function getSectionListings(category: ShopCategory, section: ShopSection, limit: number): Promise<ShopListingView[]> {
   const listings = await fetchSection(category.slug, section.id);
-  return filterLiveListings(listings, Date.now(), { graceMs: SHOP_END_GRACE_MS, limit }).map((item) => toView(item, `shop-${category.slug}-${section.id}`));
+  return filterLiveListings(listings, Date.now(), { graceMs: SHOP_END_GRACE_MS, limit: Math.min(limit, section.show) }).map((item) => toView(item, `shop-${category.slug}-${section.id}`));
 }
 
 export type TileView = { label: string; href: string; rel: string; minPrice: number; maxPrice: number; auction: boolean };
@@ -127,15 +150,10 @@ export function sectionTiles(category: ShopCategory, section: ShopSection): Tile
 /** Live search for the search box (server route only). */
 export async function searchListings(slug: string, query: string): Promise<ShopListingView[]> {
   const target = SEARCHABLE.find((item) => item.slug === slug) || SEARCHABLE[0];
-  const params = new URLSearchParams({
-    q: query,
-    category_ids: target.categoryId,
-    filter: `price:[${shopDefaults.minPrice}..10000],priceCurrency:USD,buyingOptions:{FIXED_PRICE|AUCTION}`,
-    limit: "50",
-  });
-  const items = await browse(params);
-  const listings = qualify(items, { leaves: leafSet(target.leaves), mustMatch: target.mustMatch, buying: "any", minPrice: shopDefaults.minPrice, maxPrice: 10000 });
-  return filterLiveListings(listings, Date.now(), { graceMs: SHOP_END_GRACE_MS, limit: 24 }).map((item) => toView(item, `shop-search-${target.slug}`));
+  const section = { id: "search", shopKey: `search_${target.slug}`, title: "", intro: "", buying: "fixed", query, categoryIds: [target.categoryId], minPrice: shopDefaults.minPrice, maxPrice: 10000, sort: "newlyListed", show: 24, tiles: [] } as ShopSection;
+  const items = await browse(browseParams(section, taxonomy), section.shopKey, 600);
+  const listings = qualify(items, { leaves: new Set(target.leaves), mustMatch: target.mustMatch, buying: "fixed", minPrice: shopDefaults.minPrice, maxPrice: 10000 });
+  return dedupeListings(filterLiveListings(listings, Date.now(), { graceMs: SHOP_END_GRACE_MS, limit: 48 }), taxonomy.quality).slice(0, 24).map((item) => toView(item, `shop-search-${target.slug}`));
 }
 
 /** Guides that link to a shop row, and the "Shop live listings" link back from each guide. */

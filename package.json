@@ -27,7 +27,8 @@
     "test:automation": "node --test scripts/automation/*.test.mjs",
     "monitor:health": "node scripts/automation/health-check.mjs",
     "monitor:links": "node scripts/automation/link-check.mjs",
-    "queue:x": "node scripts/automation/x-queue.mjs"
+    "queue:x": "node scripts/automation/x-queue.mjs",
+    "ebay:verify": "node scripts/verify-ebay-taxonomy.mjs"
   },
   "dependencies": {
     "@vercel/analytics": "2.0.1",

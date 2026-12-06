@@ -18,8 +18,7 @@ const escapeRegExp = (value) => value.replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
 
 // ------------------------------------------------------------------ taxonomy
 const SLUG = /^[a-z0-9]+(?:-[a-z0-9]+)*$/;
-const CATEGORY_ID = /^\d{2,7}$/;
-const BUYING = new Set(["auction", "any", "fixed"]);
+const BUYING = new Set(["auction", "fixed"]);
 
 function band(min, max, where) {
   if (!Number.isFinite(min) || !Number.isFinite(max) || min < 0 || !(min < max)) {
@@ -27,22 +26,33 @@ function band(min, max, where) {
   }
 }
 
+const positiveInt = (value) => Number.isInteger(value) && value > 0;
+
 /** Throws a readable error when data/shop-taxonomy.json is malformed. Returns it unchanged. */
 export function validateTaxonomy(taxonomy) {
   if (!taxonomy || typeof taxonomy !== "object") throw new Error("shop taxonomy: not an object.");
   const d = taxonomy.defaults || {};
   band(d.minPrice, d.maxPrice, "shop taxonomy defaults");
-  for (const key of ["revalidateSeconds", "landingLimit", "categoryLimit", "previewLimit"]) {
-    if (!Number.isInteger(d[key]) || d[key] <= 0) throw new Error(`shop taxonomy defaults.${key} must be a positive integer.`);
+  for (const key of ["revalidateSeconds", "listingCacheSeconds", "endingSoonCacheSeconds", "landingLimit", "categoryLimit", "previewLimit", "maxWatchlistCalls"]) {
+    if (!positiveInt(d[key])) throw new Error(`shop taxonomy defaults.${key} must be a positive integer.`);
   }
-  if (d.revalidateSeconds < 300) throw new Error("shop taxonomy defaults.revalidateSeconds must be at least 300 to stay inside eBay API limits.");
+  if (d.revalidateSeconds < 300 || d.endingSoonCacheSeconds < 300 || d.listingCacheSeconds < 300) throw new Error("shop taxonomy: cache and revalidate times must be at least 300 seconds to stay inside eBay API limits.");
+  const q = taxonomy.quality || {};
+  if (!(q.minSellerFeedbackScore >= 0) || !(q.minSellerFeedbackPercent >= 0 && q.minSellerFeedbackPercent <= 100)) throw new Error("shop taxonomy quality: seller feedback thresholds are required.");
+  if (!positiveInt(q.minImages) || !positiveInt(q.maxPerSeller) || !positiveInt(q.maxPerTitle)) throw new Error("shop taxonomy quality: minImages, maxPerSeller and maxPerTitle must be positive integers.");
+  const api = taxonomy.api || {};
+  if (!/^EBAY_[A-Z]{2}$/.test(api.marketplaceId || "") || !positiveInt(api.limit) || api.limit > 200) throw new Error("shop taxonomy api: marketplaceId and limit (1-200) are required.");
   if (!Array.isArray(taxonomy.excludeKeywords) || !taxonomy.excludeKeywords.length) throw new Error("shop taxonomy: excludeKeywords is required.");
   for (const word of ["reseal", "proxy", "custom", "reprint", "orica", "sleeves", "binder", "toploader", "case", "storage"]) {
     if (!taxonomy.excludeKeywords.includes(word)) throw new Error(`shop taxonomy: excludeKeywords must include "${word}".`);
   }
-  const groups = taxonomy.leafGroups || {};
-  for (const [name, ids] of Object.entries(groups)) {
-    if (!Array.isArray(ids) || !ids.length || !ids.every((id) => CATEGORY_ID.test(id))) throw new Error(`shop taxonomy leafGroups.${name}: list eBay leaf category IDs.`);
+  const ref = taxonomy.ebayReference || {};
+  const cats = ref.categories || {};
+  for (const [id, entry] of Object.entries(cats)) {
+    if (!/^\d{2,7}$/.test(id) || !["singles", "sealed"].includes(entry?.group) || typeof entry.verify !== "boolean") throw new Error(`shop taxonomy ebayReference.categories.${id}: needs group (singles|sealed) and verify (true|false).`);
+  }
+  for (const key of ["conditions", "sorts"]) {
+    for (const [id, entry] of Object.entries(ref[key] || {})) if (typeof entry?.verify !== "boolean") throw new Error(`shop taxonomy ebayReference.${key}.${id}: verify (true|false) is required.`);
   }
   if (!/^https:\/\/(www\.)?ebay\.com\//.test(taxonomy.storefront?.url || "")) throw new Error("shop taxonomy storefront.url must be an https ebay.com URL.");
   const categories = taxonomy.categories;
@@ -68,18 +78,30 @@ export function validateTaxonomy(taxonomy) {
       if (!SLUG.test(section?.id || "")) throw new Error(`${sw}: id must be lower-case-kebab.`);
       if (ids.has(section.id)) throw new Error(`${sw}: duplicate id.`);
       ids.add(section.id);
-      for (const key of ["title", "intro", "query"]) if (!clean(section[key])) throw new Error(`${sw}: ${key} is required.`);
-      if (!BUYING.has(section.buying)) throw new Error(`${sw}: buying must be auction, any or fixed.`);
-      if (!CATEGORY_ID.test(section.categoryId || "")) throw new Error(`${sw}: categoryId must be an eBay category ID.`);
-      if (!Array.isArray(section.leaves) || !section.leaves.length || !section.leaves.every((name) => groups[name])) throw new Error(`${sw}: leaves must name leafGroups.`);
-      const range = sectionRange(section, d);
-      band(range.minPrice, range.maxPrice, sw);
+      for (const key of ["title", "intro", "query", "shopKey"]) if (!clean(section[key])) throw new Error(`${sw}: ${key} is required.`);
+      if (!BUYING.has(section.buying)) throw new Error(`${sw}: buying must be auction or fixed.`);
+      if (!Array.isArray(section.categoryIds) || !section.categoryIds.length || !section.categoryIds.every((id) => cats[id])) throw new Error(`${sw}: categoryIds must list categories from ebayReference.categories.`);
+      if (section.conditionIds != null && (!Array.isArray(section.conditionIds) || !section.conditionIds.every((id) => ref.conditions?.[id]))) throw new Error(`${sw}: conditionIds must come from ebayReference.conditions.`);
+      if (!ref.sorts?.[section.sort]) throw new Error(`${sw}: sort must come from ebayReference.sorts.`);
+      if (!positiveInt(section.show)) throw new Error(`${sw}: show must be a positive integer.`);
+      if (section.endWithinHours != null && !positiveInt(section.endWithinHours)) throw new Error(`${sw}: endWithinHours must be a positive integer.`);
+      band(section.minPrice ?? d.minPrice, section.maxPrice ?? d.maxPrice, sw);
+      if (section.titleExcludeExtra != null && (!Array.isArray(section.titleExcludeExtra) || !section.titleExcludeExtra.every((w) => clean(w)))) throw new Error(`${sw}: titleExcludeExtra must be a list of words.`);
+      if (section.watchlist != null) {
+        if (!Array.isArray(section.watchlist)) throw new Error(`${sw}: watchlist must be a list.`);
+        for (const entry of section.watchlist) {
+          if (!clean(entry?.name)) throw new Error(`${sw}: every watchlist entry needs a name.`);
+          if (entry.market != null && !(Number(entry.market) > 0)) throw new Error(`${sw} watchlist "${entry.name}": market must be a positive number.`);
+        }
+        if (section.maxVsMarket != null && !(section.maxVsMarket >= 1)) throw new Error(`${sw}: maxVsMarket must be at least 1.`);
+        if (section.watchQuery != null && !section.watchQuery.includes("{name}")) throw new Error(`${sw}: watchQuery must contain {name}.`);
+      }
       if (section.guide != null && !SLUG.test(section.guide)) throw new Error(`${sw}: guide must be a blog slug.`);
       if (section.guide != null && !clean(section.guideLabel)) throw new Error(`${sw}: guideLabel is required with guide.`);
       if (!Array.isArray(section.tiles) || !section.tiles.length) throw new Error(`${sw}: at least one fallback tile is required.`);
       for (const tile of section.tiles) {
         if (!clean(tile?.label) || !clean(tile?.query)) throw new Error(`${sw}: every tile needs a label and query.`);
-        if (tile.categoryId != null && !CATEGORY_ID.test(tile.categoryId)) throw new Error(`${sw} tile "${tile.label}": categoryId must be an eBay category ID.`);
+        if (tile.categoryId != null && !/^\d{2,7}$/.test(tile.categoryId)) throw new Error(`${sw} tile "${tile.label}": categoryId must be an eBay category ID.`);
         const t = tileRange(tile, section, d);
         band(t.minPrice, t.maxPrice, `${sw} tile "${tile.label}"`);
       }
@@ -95,6 +117,22 @@ export function sectionRange(section, defaults) {
 export function tileRange(tile, section, defaults) {
   const s = sectionRange(section, defaults);
   return { minPrice: tile.minPrice ?? s.minPrice, maxPrice: tile.maxPrice ?? s.maxPrice };
+}
+
+/** Category IDs whose eBay reference group is "sealed". */
+export function sealedCategoryIds(taxonomy) {
+  return new Set(Object.entries(taxonomy.ebayReference?.categories || {}).filter(([, entry]) => entry.group === "sealed").map(([id]) => id));
+}
+
+/** Every unconfirmed eBay value (verify: true) the verify script should test. */
+export function unverifiedReferences(taxonomy) {
+  const ref = taxonomy.ebayReference || {};
+  const out = [];
+  for (const [id, entry] of Object.entries(ref.categories || {})) if (entry.verify) out.push({ kind: "category", value: id, name: entry.name });
+  for (const [id, entry] of Object.entries(ref.conditions || {})) if (entry.verify) out.push({ kind: "condition", value: id, name: entry.name });
+  for (const [id, entry] of Object.entries(ref.sorts || {})) if (entry.verify) out.push({ kind: "sort", value: id, name: id });
+  if (ref.queryOrSyntax?.verify) out.push({ kind: "query-or", value: ref.queryOrSyntax.example, name: "OR syntax in q" });
+  return out;
 }
 
 // ------------------------------------------------------------------ title rules
@@ -160,6 +198,11 @@ function priceOf(summary, isAuction) {
   return Number.isFinite(value) ? { value, currency: clean(source?.currency) || "USD" } : null;
 }
 
+/** image + additionalImages. */
+export function imageCount(summary) {
+  return (summary?.image?.imageUrl ? 1 : 0) + (Array.isArray(summary?.additionalImages) ? summary.additionalImages.filter((img) => img?.imageUrl).length : 0);
+}
+
 /** Larger eBay photo size from a thumbnail URL (s-l225 -> s-l500). */
 export function listingPhoto(url) {
   const value = clean(url);
@@ -167,25 +210,50 @@ export function listingPhoto(url) {
   return value.replace(/\/s-l\d+\.(jpg|jpeg|png|webp)$/i, "/s-l500.$1");
 }
 
+/** The tagged itemAffiliateWebUrl when it is an https eBay URL, else "". */
+export function affiliateWebUrl(summary) {
+  const value = clean(summary?.itemAffiliateWebUrl);
+  try {
+    const url = new URL(value);
+    return url.protocol === "https:" && /(^|\.)ebay\.com$/.test(url.hostname) ? url.href : "";
+  } catch {
+    return "";
+  }
+}
+
+/** The watchlist entry a title matches: every `must` term (default: every word of the name) present, no `not` term. */
+export function watchEntryFor(title, watchlist) {
+  if (!watchlist?.length) return null;
+  const text = ` ${ascii(title).toLowerCase().replace(/[^a-z0-9#'&.\/-]+/g, " ")} `;
+  const has = (term) => text.includes(` ${ascii(term).toLowerCase().trim()}`) || text.includes(ascii(term).toLowerCase().trim());
+  for (const entry of watchlist) {
+    const must = entry.must?.length ? entry.must : ascii(entry.name).toLowerCase().replace(/\([^)]*\)/g, " ").split(/\s+/).filter((w) => w && w !== "#");
+    if (must.every(has) && !(entry.not || []).some(has)) return entry;
+  }
+  return null;
+}
+
 /**
  * Why a Browse item summary is rejected for a section, or "" when it qualifies.
- * `rules`: { leaves:Set, exclude:RegExp, mustMatch:string[], minPrice, maxPrice, buying, seller:{minPercent,minScore}, now }
+ * rules: { leaves:Set, exclude:RegExp, sectionExclude:RegExp|null, mustMatch, minPrice, maxPrice, buying,
+ *          seller:{minPercent,minScore}, minImages, enforceImages, watchlist, maxVsMarket, now, graceMs }
  */
 export function shopRejectReason(summary, rules) {
   if (!summary || typeof summary !== "object") return "not an item";
   const options = Array.isArray(summary.buyingOptions) ? summary.buyingOptions : [];
   const isAuction = options.includes("AUCTION");
+  const isFixed = options.includes("FIXED_PRICE") || options.includes("BEST_OFFER");
   if (rules.buying === "auction" && !isAuction) return "not an auction";
-  if (rules.buying === "fixed" && !options.includes("FIXED_PRICE")) return "not Buy It Now";
-  if (!isAuction && !options.includes("FIXED_PRICE")) return "no supported buying option";
+  if (rules.buying === "fixed" && (!isFixed || isAuction)) return "not Buy It Now";
   if (!legacyId(summary)) return "no item id";
   const leaves = leafIds(summary);
   if (!leaves.length || !leaves.every((id) => rules.leaves.has(id))) return "not a card or sealed category";
   const title = clean(summary.title);
   if (!title) return "no title";
-  if (excludedKeyword(title, rules.exclude)) return "excluded keyword";
+  if (excludedKeyword(title, rules.exclude) || excludedKeyword(title, rules.sectionExclude)) return "excluded keyword";
   if (!matchesCategory(title, rules.mustMatch)) return "off-category title";
   if (!sellerQualifies(summary, rules.seller)) return "seller feedback below bar";
+  if (rules.enforceImages !== false && rules.minImages && imageCount(summary) < rules.minImages) return "too few photos";
   if (isAuction) {
     const end = Date.parse(summary.itemEndDate || "");
     if (!Number.isFinite(end)) return "no end time";
@@ -196,18 +264,20 @@ export function shopRejectReason(summary, rules) {
   if (price.currency !== "USD") return "not USD";
   if (price.value < rules.minPrice) return "below price band";
   if (price.value > rules.maxPrice) return "above price band";
+  const watch = watchEntryFor(title, rules.watchlist);
+  if (watch?.market && rules.maxVsMarket && price.value > watch.market * rules.maxVsMarket) return "above market cap";
   if (!listingPhoto(summary.image?.imageUrl || summary.thumbnailImages?.[0]?.imageUrl)) return "no photo";
   return "";
 }
 
 /** Browse item summary -> the minimal listing the shop renders (no link yet). */
-export function toShopListing(summary, sealedLeaves) {
+export function toShopListing(summary, sealedIds, watchlist) {
   const options = summary.buyingOptions || [];
   const isAuction = options.includes("AUCTION");
   const itemId = legacyId(summary);
   const price = priceOf(summary, isAuction);
   const grade = gradeFromTitle(summary.title);
-  const sealed = leafIds(summary).some((id) => sealedLeaves?.has(id));
+  const sealed = leafIds(summary).some((id) => sealedIds?.has(id)) || clean(summary.conditionId) === "1000" && !grade;
   const condition = clean(summary.condition);
   const kind = sealed ? "sealed" : grade || /^graded$/i.test(condition) || clean(summary.conditionId) === "2750" ? "graded" : "raw";
   return {
@@ -217,12 +287,15 @@ export function toShopListing(summary, sealedLeaves) {
     price: price.value,
     currency: price.currency,
     auction: isAuction,
-    buyItNow: options.includes("FIXED_PRICE"),
+    buyItNow: !isAuction,
     bidCount: isAuction && Number.isFinite(Number(summary.bidCount)) ? Number(summary.bidCount) : null,
     endTime: isAuction ? new Date(Date.parse(summary.itemEndDate)).toISOString() : null,
     grade: grade ? grade.label : null,
     gradeValue: grade ? grade.grade : null,
     kind,
+    seller: clean(summary.seller?.username).toLowerCase(),
+    watched: Boolean(watchEntryFor(summary.title, watchlist)),
+    affiliateUrl: affiliateWebUrl(summary),
     url: `https://www.ebay.com/itm/${itemId}`,
   };
 }
@@ -230,7 +303,7 @@ export function toShopListing(summary, sealedLeaves) {
 /**
  * Listings still buyable at `now`: auctions within `graceMs` of their end are
  * dropped (eBay reuses ended item URLs). Fixed-price listings have no end here.
- * De-duplicated by item ID; auctions keep end-time order.
+ * De-duplicated by item ID; order kept.
  */
 export function filterLiveListings(listings, now = Date.now(), { graceMs = 60_000, limit = Infinity } = {}) {
   const at = now instanceof Date ? now.getTime() : Number(now);
@@ -249,20 +322,59 @@ export function filterLiveListings(listings, now = Date.now(), { graceMs = 60_00
   return out;
 }
 
-/** Browse API search parameters for a section (one category per request, as the API requires). */
-export function browseParams(section, defaults, { limit = 50 } = {}) {
-  const range = sectionRange(section, defaults);
-  const filters = [`price:[${range.minPrice}..${range.maxPrice}]`, "priceCurrency:USD"];
-  if (section.buying === "auction") filters.push("buyingOptions:{AUCTION}");
-  else if (section.buying === "fixed") filters.push("buyingOptions:{FIXED_PRICE}");
-  else filters.push("buyingOptions:{FIXED_PRICE|AUCTION}");
-  return new URLSearchParams({
-    q: section.query,
-    category_ids: section.categoryId,
-    filter: filters.join(","),
-    sort: section.buying === "auction" ? "endingSoonest" : "newlyListed",
-    limit: String(limit),
-  });
+/** At most `maxPerSeller` listings per seller and `maxPerTitle` per identical title, in order. */
+export function dedupeListings(listings, { maxPerSeller = 1, maxPerTitle = 2 } = {}) {
+  const sellers = new Map();
+  const titles = new Map();
+  const out = [];
+  for (const item of listings || []) {
+    const fingerprint = ascii(item.title).toLowerCase().replace(/[^a-z0-9]+/g, " ").trim();
+    if (item.seller && (sellers.get(item.seller) || 0) >= maxPerSeller) continue;
+    if ((titles.get(fingerprint) || 0) >= maxPerTitle) continue;
+    if (item.seller) sellers.set(item.seller, (sellers.get(item.seller) || 0) + 1);
+    titles.set(fingerprint, (titles.get(fingerprint) || 0) + 1);
+    out.push(item);
+  }
+  return out;
+}
+
+/** Section order: watchlist matches first (Shop's high-velocity SKUs), then the section's sort. */
+export function orderListings(listings, sort) {
+  const value = (item) => (sort === "price" ? item.price : sort === "-price" ? -item.price : sort === "endingSoonest" ? Date.parse(item.endTime || "") || Infinity : 0);
+  return [...listings].sort((a, b) => Number(b.watched) - Number(a.watched) || (sort === "newlyListed" ? 0 : value(a) - value(b)));
+}
+
+/** ISO bound for itemEndDate, rounded up to the hour so request URLs stay cacheable. */
+export function endBound(hours, now = Date.now()) {
+  const ms = now + hours * 3_600_000;
+  return new Date(Math.ceil(ms / 3_600_000) * 3_600_000).toISOString().replace(/\.\d{3}Z$/, "Z");
+}
+
+/** Browse API search parameters for one section and one category (one category per request). */
+export function browseParams(section, taxonomy, { categoryId = section.categoryIds[0], q = section.query, now = Date.now() } = {}) {
+  const range = sectionRange(section, taxonomy.defaults);
+  const g = taxonomy.api.globalFilter || {};
+  const filters = [`price:[${range.minPrice}..${range.maxPrice}]`, `priceCurrency:${g.priceCurrency || "USD"}`];
+  if (g.itemLocationCountry) filters.push(`itemLocationCountry:${g.itemLocationCountry}`);
+  if (g.deliveryCountry) filters.push(`deliveryCountry:${g.deliveryCountry}`);
+  filters.push(section.buying === "auction" ? "buyingOptions:{AUCTION}" : `buyingOptions:{${(taxonomy.api.fixedBuyingOptions || ["FIXED_PRICE"]).join("|")}}`);
+  if (section.conditionIds?.length) filters.push(`conditionIds:{${section.conditionIds.join("|")}}`);
+  if (section.endWithinHours) filters.push(`itemEndDate:[..${endBound(section.endWithinHours, now)}]`);
+  return new URLSearchParams({ q, category_ids: categoryId, filter: filters.join(","), sort: section.sort, limit: String(taxonomy.api.limit) });
+}
+
+/** The extra watchlist searches for a section (capped), as query strings. */
+export function watchlistQueries(section, max) {
+  if (!section.watchQuery || !section.watchlist?.length) return [];
+  return section.watchlist.slice(0, max).map((entry) => section.watchQuery.replace("{name}", entry.name.replace(/\([^)]*\)/g, " ").replace(/\s+/g, " ").trim()));
+}
+
+/** X-EBAY-C-ENDUSERCTX value so Browse returns itemAffiliateWebUrl tagged with our campaign. */
+export function endUserContext(campaignId, referenceId) {
+  const id = clean(campaignId);
+  if (!/^\d{6,12}$/.test(id)) return "";
+  const ref = clean(referenceId).replace(/[^a-z0-9_-]/gi, "-").slice(0, 64);
+  return ref ? `affiliateCampaignId=${id},affiliateReferenceId=${ref}` : `affiliateCampaignId=${id}`;
 }
 
 // ------------------------------------------------------------------ fallback tiles
@@ -275,13 +387,14 @@ export function fallbackSearchLink(tile, section, defaults, placement, env = pro
   const range = tileRange(tile, section, defaults);
   const base = withEbayPlacement(ebayLink(tile.query, env), placement);
   const url = new URL(base.href);
-  url.searchParams.set("_sacat", tile.categoryId || section.categoryId);
+  url.searchParams.set("_sacat", tile.categoryId || section.categoryIds[0]);
   url.searchParams.set("_udlo", String(range.minPrice));
   url.searchParams.set("_udhi", String(range.maxPrice));
   if (section.buying === "auction") {
     url.searchParams.set("LH_Auction", "1");
     url.searchParams.set("_sop", "1");
   }
+  else url.searchParams.set("LH_BIN", "1");
   return { href: url.href, rel: base.rel, affiliate: base.affiliate, minPrice: range.minPrice, maxPrice: range.maxPrice };
 }
 

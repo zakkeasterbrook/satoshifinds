@@ -8,6 +8,8 @@ export type LiveLot = {
   endTime: string;
   condition: string | null;
   url: string;
+  /** itemAffiliateWebUrl from the Browse API, when returned. */
+  affiliateUrl?: string;
 };
 export type BrowseItemSummary = Record<string, unknown>;
 export const CARD_LEAF_CATEGORIES: Set<string>;

@@ -26,6 +26,7 @@ import {
 import { formatSalePrice, displaySaleDate, type NotableSale } from "./notable-sales.mjs";
 import { getNotableSales } from "./sales";
 import { ENDING_SOON_CONFIG as CONFIG } from "./ending-soon-config";
+import { affiliateWebUrl, endUserContext } from "./shop-core.mjs";
 
 export type AuctionQuery = {
   q: string;
@@ -61,7 +62,7 @@ export type LotComp = {
 };
 
 /** What the client components render. `href` is already an EPN link with customid=<slug>-<position>. */
-export type LotView = Omit<LiveLot, "url"> & { href: string; rel: string; comps: LotComp[]; slug: string; position: string };
+export type LotView = Omit<LiveLot, "url" | "affiliateUrl"> & { href: string; rel: string; comps: LotComp[]; slug: string; position: string };
 
 /** Ended lots are dropped a minute early so a link never lands on a closed auction. */
 export const END_GRACE_MS = 60_000;
@@ -108,12 +109,17 @@ export const ebayBrowseSource: LiveAuctionSource = {
         limit: "100",
       });
       const response = await fetch(`https://api.ebay.com/buy/browse/v1/item_summary/search?${params}`, {
-        headers: { Authorization: `Bearer ${bearer}`, "X-EBAY-C-MARKETPLACE-ID": env("EBAY_MARKETPLACE_ID") || "EBAY_US" },
+        headers: {
+          Authorization: `Bearer ${bearer}`,
+          "X-EBAY-C-MARKETPLACE-ID": env("EBAY_MARKETPLACE_ID") || "EBAY_US",
+          // Tags itemAffiliateWebUrl with our EPN campaign (eBay Browse API end-user context).
+          ...(endUserContext(env("NEXT_PUBLIC_EBAY_CAMPAIGN_ID"), "ending-soon") ? { "X-EBAY-C-ENDUSERCTX": endUserContext(env("NEXT_PUBLIC_EBAY_CAMPAIGN_ID"), "ending-soon") } : {}),
+        },
         next: { revalidate: query.revalidate, tags: ["live-auctions"] },
       });
       if (!response.ok) throw new Error(`eBay Browse returned ${response.status} for "${query.q}"`);
       const body = (await response.json()) as { itemSummaries?: unknown[] };
-      return (body.itemSummaries || []).filter((item) => !rejectReason(item, { minBid: query.minBid, maxBid: query.maxBid })).map(toLot);
+      return (body.itemSummaries || []).filter((item) => !rejectReason(item, { minBid: query.minBid, maxBid: query.maxBid })).map((item) => ({ ...toLot(item), affiliateUrl: affiliateWebUrl(item) }));
     }));
     return results.flat();
   },
@@ -156,8 +162,9 @@ export function toLotViews(lots: LiveLot[], tags: { slug: string; position?: str
   if (!lots.length) return [];
   const sales = getNotableSales().filter((sale) => visibleArticles.has(sale.article));
   const slug = tags.slug;
-  return lots.map(({ url, ...lot }, index) => {
-    const link = affiliateLotLink(url, slug, index, undefined, tags.position);
+  return lots.map(({ url, affiliateUrl, ...lot }, index) => {
+    // Prefer eBay's tagged itemAffiliateWebUrl, then apply customid=<slug>-<position>.
+    const link = affiliateLotLink(affiliateUrl || url, slug, index, undefined, tags.position);
     return { ...lot, href: link.href, rel: link.rel || AFFILIATE_REL, comps: compsFor(lot.title, sales), slug: link.slug, position: link.position };
   });
 }
