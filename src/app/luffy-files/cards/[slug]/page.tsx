@@ -6,6 +6,7 @@ import CopyCitation from "../../../../components/CopyCitation";
 import EbayLink from "../../../../components/EbayLink";
 import JsonLd from "../../../../components/JsonLd";
 import { dateLabel, distinct, fileName, files, recordUrl, type LuffyFile, type LuffyRecord, researchDate } from "../../../../lib/luffy";
+import { isThinLuffyFile } from "../../../../lib/luffy-thin.mjs";
 import { pageMetadata } from "../../../../lib/page-metadata";
 import { organizationId, breadcrumbJsonLd } from "../../../../lib/structured-data";
 import { siteOrigin } from "../../../../lib/site";
@@ -34,7 +35,7 @@ export async function generateMetadata({params}:Props) {
   const r=file.records[0], raw=description(file);
   const desc=raw.length<=155?raw:raw.slice(0,152).replace(/\s+\S*$/,"")+"…";
   const title = fileName(file).includes(r.number) ? fileName(file) : `${r.number} · ${fileName(file)}`;
-  return pageMetadata({title,description:desc,path:"/luffy-files/cards/"+slug,type:"article",maxDocumentTitle:60});
+  return pageMetadata({title,description:desc,path:"/luffy-files/cards/"+slug,type:"article",maxDocumentTitle:60,...(isThinLuffyFile(file)?{robots:{index:false,follow:true}}:{})});
 }
 function Source({url,label}:{url:string;label:string}) {
   return <a href={url} target={url.startsWith("https://")?"_blank":undefined} rel={url.startsWith("https://")?"noopener noreferrer":undefined}>{label} ↗</a>;

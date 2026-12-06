@@ -8,6 +8,7 @@ import { getGiftGuidePosts } from "../lib/gifts.mjs";
 import { files as luffyFiles, researchDate as luffyDate } from "../lib/luffy";
 import { cards, marketing } from "../lib/pikachu";
 import { getProjects } from "../lib/projects";
+import { isThinLuffyFile } from "../lib/luffy-thin.mjs";
 import { isIndexableCount } from "../lib/record-seo.mjs";
 import { bookReferencePath, onePieceReferences, pikachuIdentification } from "../lib/book-references";
 import { getReports } from "../lib/reports";
@@ -168,7 +169,10 @@ export default function sitemap(): MetadataRoute.Sitemap {
     entries.push(entry(origin, bookReferencePath(page), referenceDate));
   }
 
-  for (const slug of luffyFiles().keys()) entries.push(entry(origin, "/luffy-files/cards/" + slug, luffyDate));
+  // Thin records (no printed number) are noindex,follow, so they stay out of the sitemap.
+  for (const [slug, file] of luffyFiles()) {
+    if (!isThinLuffyFile(file)) entries.push(entry(origin, "/luffy-files/cards/" + slug, luffyDate));
+  }
 
   for (const set of getChecklistSets()) {
     entries.push(entry(origin, `/checklists/${encodeURIComponent(set.slug)}`, sourceLastModified(...checklistSource(set.slug))));
